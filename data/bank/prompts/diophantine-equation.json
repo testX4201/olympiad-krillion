@@ -224,6 +224,14 @@
       "aliases": [
         "Erdos-Moser"
       ]
+    },
+    {
+      "canonical": "Lebesgue-Nagell Equation",
+      "tier": "deep_cut",
+      "detail": "x^2 + D = y^n, studied by Lebesgue (1850) and Nagell.",
+      "aliases": [
+        "Lebesgue-Nagell"
+      ]
     }
   ]
 }

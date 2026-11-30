@@ -1,0 +1,143 @@
+{
+  "id": "named-quadrilateral-type",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named type of quadrilateral",
+  "scopeNote": "Special quadrilaterals from school and olympiad geometry (square, rhombus, trapezoid, kite, cyclic, tangential, harmonic, orthodiagonal, etc.).",
+  "placeholder": "e.g. Cyclic quadrilateral or Rhombus",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "quadrilateral",
+    "quad"
+  ],
+  "sourceLabel": "Euclidean Geometry",
+  "answers": [
+    {
+      "canonical": "Square",
+      "tier": "plankton",
+      "detail": "Regular quadrilateral: 4 equal sides and 4 right angles."
+    },
+    {
+      "canonical": "Rectangle",
+      "tier": "plankton",
+      "detail": "Equiangular quadrilateral with 4 right angles."
+    },
+    {
+      "canonical": "Rhombus",
+      "tier": "plankton",
+      "detail": "Equilateral quadrilateral with 4 equal sides."
+    },
+    {
+      "canonical": "Parallelogram",
+      "tier": "plankton",
+      "detail": "Two pairs of parallel opposite sides."
+    },
+    {
+      "canonical": "Trapezoid",
+      "tier": "plankton",
+      "detail": "At least one pair of parallel sides.",
+      "aliases": [
+        "Trapezium"
+      ]
+    },
+    {
+      "canonical": "Kite",
+      "tier": "too_clever",
+      "detail": "Two pairs of adjacent equal sides; perpendicular diagonals."
+    },
+    {
+      "canonical": "Isosceles Trapezoid",
+      "tier": "too_clever",
+      "detail": "Trapezoid with equal legs and equal base angles (always cyclic)."
+    },
+    {
+      "canonical": "Cyclic Quadrilateral",
+      "tier": "too_clever",
+      "detail": "All four vertices lie on a common circle (opposite angles sum to 180°)."
+    },
+    {
+      "canonical": "Right Trapezoid",
+      "tier": "schooler",
+      "detail": "Trapezoid with two adjacent right angles."
+    },
+    {
+      "canonical": "Tangential Quadrilateral",
+      "tier": "schooler",
+      "detail": "Has an incircle tangent to all four sides (a + c = b + d)."
+    },
+    {
+      "canonical": "Dart",
+      "tier": "schooler",
+      "detail": "Concave kite / arrowhead quadrilateral.",
+      "aliases": [
+        "Arrowhead",
+        "Concave kite"
+      ]
+    },
+    {
+      "canonical": "Orthodiagonal Quadrilateral",
+      "tier": "schooler",
+      "detail": "Quadrilateral with perpendicular diagonals (a^2 + c^2 = b^2 + d^2)."
+    },
+    {
+      "canonical": "Harmonic Quadrilateral",
+      "tier": "rare",
+      "detail": "Cyclic quadrilateral with AB * CD = BC * DA (olympiad geometry favorite!)."
+    },
+    {
+      "canonical": "Bicentric Quadrilateral",
+      "tier": "rare",
+      "detail": "Both cyclic and tangential (Fuss's theorem)."
+    },
+    {
+      "canonical": "Complete Quadrilateral",
+      "tier": "rare",
+      "detail": "Four lines in general position and their six intersection points (Miquel point, Gauss-Newton line)."
+    },
+    {
+      "canonical": "Varignon Parallelogram",
+      "tier": "rare",
+      "detail": "Parallelogram formed by the midpoints of any quadrilateral's sides."
+    },
+    {
+      "canonical": "Equidiagonal Quadrilateral",
+      "tier": "rare",
+      "detail": "Quadrilateral whose two diagonals have equal length."
+    },
+    {
+      "canonical": "Ex-Tangential Quadrilateral",
+      "tier": "deep_cut",
+      "detail": "Extensions of all four sides are tangent to a common excircle."
+    },
+    {
+      "canonical": "Saccheri Quadrilateral",
+      "tier": "deep_cut",
+      "detail": "Two equal sides perpendicular to a base (used in non-Euclidean geometry)."
+    },
+    {
+      "canonical": "Lambert Quadrilateral",
+      "tier": "deep_cut",
+      "detail": "Quadrilateral with three right angles (fourth angle <, =, or > 90° by curvature)."
+    },
+    {
+      "canonical": "Brahmagupta Quadrilateral",
+      "tier": "deep_cut",
+      "detail": "Cyclic quadrilateral with integer sides, diagonals, and area."
+    },
+    {
+      "canonical": "Midsquare Quadrilateral",
+      "tier": "krillion",
+      "detail": "Orthodiagonal AND equidiagonal quadrilateral (Varignon parallelogram is a square)."
+    },
+    {
+      "canonical": "Watt Quadrilateral",
+      "tier": "krillion",
+      "detail": "Quadrilateral with a pair of opposite sides of equal length."
+    },
+    {
+      "canonical": "Golden Rectangle",
+      "tier": "krillion",
+      "detail": "Rectangle with aspect ratio phi = (1 + sqrt(5))/2."
+    }
+  ]
+}

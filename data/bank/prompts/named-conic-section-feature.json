@@ -1,0 +1,167 @@
+{
+  "id": "named-conic-section-feature",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a conic section or a named feature of a conic",
+  "scopeNote": "Conics and their geometric parts/properties (ellipse, parabola, hyperbola, focus, directrix, eccentricity, asymptote, latus rectum, Dandelin spheres, etc.).",
+  "placeholder": "e.g. Eccentricity or Latus rectum",
+  "matchMode": "text",
+  "sourceLabel": "Conic Sections",
+  "answers": [
+    {
+      "canonical": "Circle",
+      "tier": "plankton",
+      "detail": "Conic of eccentricity e = 0."
+    },
+    {
+      "canonical": "Ellipse",
+      "tier": "plankton",
+      "detail": "Conic with 0 < e < 1: constant sum of focal distances."
+    },
+    {
+      "canonical": "Parabola",
+      "tier": "plankton",
+      "detail": "Conic with e = 1: equidistant from focus and directrix."
+    },
+    {
+      "canonical": "Hyperbola",
+      "tier": "plankton",
+      "detail": "Conic with e > 1: constant difference of focal distances."
+    },
+    {
+      "canonical": "Focus",
+      "tier": "plankton",
+      "detail": "Defining focal point(s) of a conic section.",
+      "aliases": [
+        "Foci"
+      ]
+    },
+    {
+      "canonical": "Directrix",
+      "tier": "too_clever",
+      "detail": "Line such that dist(P, F) / dist(P, directrix) = e."
+    },
+    {
+      "canonical": "Eccentricity",
+      "tier": "too_clever",
+      "detail": "Dimensionless shape invariant e classifying circles, ellipses, parabolas, hyperbolas."
+    },
+    {
+      "canonical": "Asymptote",
+      "tier": "too_clever",
+      "detail": "Line approached arbitrarily closely by a hyperbola at infinity."
+    },
+    {
+      "canonical": "Vertex",
+      "tier": "too_clever",
+      "detail": "Extreme point where a conic intersects its principal axis.",
+      "aliases": [
+        "Vertices"
+      ]
+    },
+    {
+      "canonical": "Major Axis",
+      "tier": "schooler",
+      "detail": "Longest diameter of an ellipse passing through both foci.",
+      "aliases": [
+        "Semi-major axis"
+      ]
+    },
+    {
+      "canonical": "Minor Axis",
+      "tier": "schooler",
+      "detail": "Shortest diameter of an ellipse perpendicular to the major axis.",
+      "aliases": [
+        "Semi-minor axis"
+      ]
+    },
+    {
+      "canonical": "Latus Rectum",
+      "tier": "schooler",
+      "detail": "Chord through a focus parallel to the directrix (length 2b^2/a or 4p)."
+    },
+    {
+      "canonical": "Tangent Line",
+      "tier": "schooler",
+      "detail": "Line touching a conic at a single point with equal focal-angle reflection."
+    },
+    {
+      "canonical": "Focal Chord",
+      "tier": "schooler",
+      "detail": "Any chord of a conic passing through a focus."
+    },
+    {
+      "canonical": "Pole and Polar",
+      "tier": "rare",
+      "detail": "Projective duality pairing points and lines with respect to a conic.",
+      "aliases": [
+        "Polar",
+        "Pole"
+      ]
+    },
+    {
+      "canonical": "Optical Property",
+      "tier": "rare",
+      "detail": "Rays from one focus reflect off the conic to the other focus (or parallel to axis).",
+      "aliases": [
+        "Reflective property"
+      ]
+    },
+    {
+      "canonical": "Dandelin Spheres",
+      "tier": "rare",
+      "detail": "Two spheres tangent to both the cone and cutting plane, proving the focal definition visually!"
+    },
+    {
+      "canonical": "Director Circle",
+      "tier": "rare",
+      "detail": "Locus of points from which two tangents to an ellipse/hyperbola are perpendicular (radius sqrt(a^2 +- b^2)).",
+      "aliases": [
+        "Orthoptic circle"
+      ]
+    },
+    {
+      "canonical": "Degenerate Conic",
+      "tier": "rare",
+      "detail": "Point, single line, or pair of intersecting lines when the plane passes through the cone apex."
+    },
+    {
+      "canonical": "Confocal Conics",
+      "tier": "deep_cut",
+      "detail": "Families of ellipses and hyperbolas sharing the same foci — they intersect orthogonally!"
+    },
+    {
+      "canonical": "Conjugate Hyperbola",
+      "tier": "deep_cut",
+      "detail": "Hyperbola sharing the same asymptotes with transverse and conjugate axes swapped."
+    },
+    {
+      "canonical": "Pedal Circle",
+      "tier": "deep_cut",
+      "detail": "Feet of perpendiculars from a focus to tangents of a conic lie on the auxiliary circle.",
+      "aliases": [
+        "Auxiliary circle"
+      ]
+    },
+    {
+      "canonical": "Conic Discriminant",
+      "tier": "deep_cut",
+      "detail": "B^2 - 4AC classifying Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0."
+    },
+    {
+      "canonical": "Poncelet's Porism",
+      "tier": "krillion",
+      "detail": "If one n-gon is inscribed in conic C_1 and circumscribed about C_2, infinitely many are."
+    },
+    {
+      "canonical": "Pascal's Mystic Hexagram",
+      "tier": "krillion",
+      "detail": "Opposite sides of a hexagon inscribed in a conic meet at three collinear points."
+    },
+    {
+      "canonical": "Brianchon's Theorem",
+      "tier": "krillion",
+      "detail": "Main diagonals of a hexagon circumscribed around a conic are concurrent."
+    }
+  ]
+}

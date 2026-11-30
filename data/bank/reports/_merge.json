@@ -670,9 +670,14 @@
     "culture-selective.json",
     "Locally integrable",
     "Riemann integrable on an interval"
+   ],
+   [
+    "playtest-aliases.json",
+    "Bounded on an Interval",
+    "Bounded on an interval"
    ]
   ],
-  "aliases_absorbed": 3,
+  "aliases_absorbed": 5,
   "aliases_dropped": [],
   "invalid": [],
   "warnings": [],
@@ -680,6 +685,10 @@
    "culture-selective.json": {
     "entries": 8,
     "added": 6
+   },
+   "playtest-aliases.json": {
+    "entries": 1,
+    "added": 0
    }
   },
   "tiers_changed": 2,
@@ -1580,9 +1589,14 @@
     "culture-selective.json",
     "Stewart bash",
     "Length Bash"
+   ],
+   [
+    "playtest-aliases.json",
+    "Cartesian Coordinates",
+    "Coordinates"
    ]
   ],
-  "aliases_absorbed": 1,
+  "aliases_absorbed": 2,
   "aliases_dropped": [],
   "invalid": [],
   "warnings": [],
@@ -1590,6 +1604,10 @@
    "culture-selective.json": {
     "entries": 15,
     "added": 14
+   },
+   "playtest-aliases.json": {
+    "entries": 1,
+    "added": 0
    }
   },
   "tiers_changed": 3,

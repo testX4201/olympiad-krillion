@@ -38,8 +38,15 @@
    "slug": "olympus-video-2",
    "start": 770,
    "end": 1155,
-   "status": "running",
-   "pushed": 1796033730.096853
+   "status": "done",
+   "pushed": 1796033730.096853,
+   "kaggle": "COMPLETE",
+   "wall_s": 5732,
+   "gpu_s": 5700.3,
+   "first": 770,
+   "last": 1154,
+   "mean_s": 13.54,
+   "tar": "frames_00770_01154.tar"
   },
   {
    "type": "anim",
@@ -127,7 +134,8 @@
     0.492857,
     0.5
    ],
-   "status": "pending"
+   "status": "running",
+   "pushed": 1796039464.490554
   },
   {
    "type": "stills",
@@ -212,6 +220,8 @@
   "21:15:26 v0 done: frames 0-384, 13.5 s/frame, complete=True",
   "21:15:30 pushed v2 (olympus-video-2)",
   "21:39:54 v1 done: frames 385-769, 17.6 s/frame, complete=True",
-  "21:39:57 pushed v3 (olympus-video-3)"
+  "21:39:57 pushed v3 (olympus-video-3)",
+  "03:51:02 v2 done: frames 770-1154, 13.5 s/frame, complete=True",
+  "03:51:04 pushed sa (olympus-stills-a)"
  ]
 }

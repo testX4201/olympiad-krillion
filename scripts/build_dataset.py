@@ -1172,6 +1172,22 @@ imo_hunter("imo-sequence",
     "Name an IMO problem with the word 'sequence' in its statement",
     "IMO problems (1959\u20132025) mentioning sequences. Format: e.g. '2018 P2'.",
     "e.g. 2018 P2", r"\bsequences?\b", r"sequences?")
+imo_hunter("imo-real",
+    "Name an IMO problem mentioning 'real numbers'",
+    "IMO problems (1959\u20132025) mentioning real numbers. Format: e.g. '2019 P1'.",
+    "e.g. 2019 P1", r"\breal numbers?\b", r"real numbers?")
+imo_hunter("imo-integer",
+    "Name an IMO problem mentioning 'positive integers'",
+    "IMO problems (1959\u20132025) mentioning positive integers. Format: e.g. '2019 P4'.",
+    "e.g. 2019 P4", r"\bpositive integers?\b", r"positive integers?")
+usamo_hunter("usamo-integer",
+    "Name a USAMO problem mentioning 'positive integers'",
+    "USAMO problems mentioning positive integers. Format: e.g. '2019 P1'.",
+    "e.g. 2019 P1", r"\bpositive integers?\b", r"positive integers?")
+usamo_hunter("usamo-function",
+    "Name a USAMO problem mentioning 'function'",
+    "USAMO problems mentioning functions. Format: e.g. '2018 P1'.",
+    "e.g. 2018 P1", r"\bfunctions?\b", r"functions?")
 
 imosl_hunter("imosl-geo-midpoint",
     "Name an IMO Shortlist Geometry problem with 'midpoint' in its statement",
