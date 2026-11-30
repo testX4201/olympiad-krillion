@@ -267,6 +267,15 @@
         "sle"
       ],
       "detail": "Conformally invariant family of random planar fractal curves (Fields Medals for Werner & Smirnov!)!"
+    },
+    {
+      "canonical": "Galton Board",
+      "tier": "too_clever",
+      "aliases": [
+        "quincunx",
+        "bean machine"
+      ],
+      "detail": "Pegboard dropping balls left/right 50/50 — physically builds the Binomial → Normal bell curve!"
     }
   ]
 }
