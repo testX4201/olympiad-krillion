@@ -502,5 +502,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('thirty_two_divisors'), '841').status).toBe('rejected');
     expect(matchAnswer(numPrompt('square_plus_five'), '41').status).toBe('accepted');
     expect(matchAnswer(numPrompt('square_plus_five'), '42').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_minus_five'), '59').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_minus_five'), '60').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_twenty_five'), '15625').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_twenty_five'), '3125').status).toBe('rejected');
   });
 });

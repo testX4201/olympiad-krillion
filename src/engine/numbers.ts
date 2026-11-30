@@ -2103,4 +2103,27 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${s}² + 5.`);
     },
   },
+
+  square_minus_five: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 4n) return no('Numbers of the form k² − 5 (k ≥ 3) start at 4 (4, 11, 20, 31, 44, 59, …).');
+      const s = isqrt(n + 5n);
+      if (s * s !== n + 5n || s < 3n) return no(`${n} + 5 = ${n + 5n} is not a perfect square ≥ 9.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² − 5 (every odd prime factor is 5 or ≡ ±1 mod 5!).`);
+    },
+  },
+
+  power_of_twenty_five: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 25 start at 25^0 = 1 (1, 25, 625, 15625, 390625, …).');
+      let x = n, k = 0n;
+      while (x % 25n === 0n) { x /= 25n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 25 (must be an even power of 5: 5^{2k}).`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 5n ? 'too_clever' : k <= 8n ? 'schooler' : k <= 12n ? 'rare' : k <= 18n ? 'deep_cut' : 'krillion';
+      return yes(tier, `25^${k} = 5^${2n * k} = ${n}.`);
+    },
+  },
 };
