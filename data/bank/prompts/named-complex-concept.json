@@ -201,6 +201,23 @@
       "tier": "plankton",
       "detail": "|z + w| <= |z| + |w| in the complex plane.",
       "aliases": []
+    },
+    {
+      "canonical": "Cauchy's Integral Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy integral theorem",
+        "cauchy-goursat theorem"
+      ],
+      "detail": "Contour integral of a holomorphic function over a closed loop in a simply connected domain is 0."
+    },
+    {
+      "canonical": "Argument Principle",
+      "tier": "rare",
+      "aliases": [
+        "cauchy's argument principle"
+      ],
+      "detail": "Winding number of f(z) around 0 equals zeros minus poles inside the contour."
     }
   ]
 }

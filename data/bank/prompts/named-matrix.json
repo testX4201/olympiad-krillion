@@ -222,6 +222,14 @@
         "Positive definite",
         "PSD matrix"
       ]
+    },
+    {
+      "canonical": "Incidence Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "graph incidence matrix"
+      ],
+      "detail": "Vertex-edge matrix encoding which vertices belong to each edge of a graph."
     }
   ]
 }

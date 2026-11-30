@@ -340,6 +340,14 @@
       "tier": "rare",
       "detail": "F_n(x) = x F_{n-1}(x) + F_{n-2}(x), evaluating to Fibonacci numbers at x = 1.",
       "aliases": []
+    },
+    {
+      "canonical": "Dickson Polynomials",
+      "tier": "deep_cut",
+      "aliases": [
+        "dickson polynomial"
+      ],
+      "detail": "Finite-field relatives of Chebyshev polynomials: D_n(x + a/x, a) = x^n + (a/x)^n."
     }
   ]
 }

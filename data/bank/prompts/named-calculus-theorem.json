@@ -193,6 +193,15 @@
       "tier": "krillion",
       "detail": "Every derivative has the intermediate value property, even if discontinuous.",
       "aliases": []
+    },
+    {
+      "canonical": "Cauchy's Mean Value Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy mean value theorem",
+        "extended mean value theorem"
+      ],
+      "detail": "Generalizes MVT to two functions: (f(b)-f(a))/(g(b)-g(a)) = f'(c)/g'(c)."
     }
   ]
 }

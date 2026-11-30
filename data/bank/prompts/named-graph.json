@@ -308,6 +308,14 @@
         "pappus"
       ],
       "detail": "18-vertex 3-regular bipartite Levi graph of the Pappus configuration."
+    },
+    {
+      "canonical": "Line Graph",
+      "tier": "rare",
+      "aliases": [
+        "edge graph"
+      ],
+      "detail": "Graph whose vertices are the edges of G, adjacent when they share an endpoint."
     }
   ]
 }
