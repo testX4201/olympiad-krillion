@@ -916,6 +916,26 @@ country_gold_prompt("imo-russia-gold",
     "Name a Russia or USSR IMO Gold Medalist",
     "Contestants who won at least one IMO Gold Medal representing Russia or the USSR (1959\u20132025).",
     "e.g. Grigori Perelman or Stanislav Smirnov", {"RUS", "USS"})
+country_gold_prompt("imo-hungary-gold",
+    "Name a Hungary IMO Gold Medalist",
+    "Contestants who won at least one IMO Gold Medal representing Hungary (1959\u20132025).",
+    "e.g. László Lovász or Béla Bollobás", {"HUN"})
+country_gold_prompt("imo-romania-gold",
+    "Name a Romania IMO Gold Medalist",
+    "Contestants who won at least one IMO Gold Medal representing Romania (1959\u20132025).",
+    "e.g. Ciprian Manolescu", {"ROU"})
+country_gold_prompt("imo-korea-gold",
+    "Name a South Korea IMO Gold Medalist",
+    "Contestants who won at least one IMO Gold Medal representing South Korea (1988\u20132025).",
+    "e.g. Dongryul Kim", {"KOR"})
+country_gold_prompt("imo-vietnam-gold",
+    "Name a Vietnam IMO Gold Medalist",
+    "Contestants who won at least one IMO Gold Medal representing Vietnam (1974\u20132025).",
+    "e.g. Ngô Bảo Châu", {"VNM"})
+country_gold_prompt("imo-germany-gold",
+    "Name a Germany IMO Gold Medalist",
+    "Contestants who won at least one IMO Gold Medal representing Germany (1959\u20132025).",
+    "e.g. Peter Scholze or Lisa Sauermann", {"GER", "GDR"})
 
 # Recent IMO Gold Medalists (2020-2025)
 rec_g = []
@@ -1349,6 +1369,26 @@ imosl_hunter("imosl-combo-graph",
     "Name an IMO Shortlist Combinatorics problem mentioning graphs or vertices",
     "IMOSL 2006\u20132023 Combinatorics problems mentioning graphs, vertices, or edges. Format: e.g. '2016 C2'.",
     "e.g. 2016 C2", "C", r"\b(graphs?|vertices|vertex|edges?)\b", r"graphs?|vertices|vertex|edges?")
+imosl_hunter("imosl-geo-altitude",
+    "Name an IMO Shortlist Geometry problem with 'altitude' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning altitudes. Format: e.g. '2018 G2'.",
+    "e.g. 2018 G2", "G", r"\baltitudes?\b", r"altitudes?")
+imosl_hunter("imosl-geo-incircle",
+    "Name an IMO Shortlist Geometry problem with 'incircle' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning an incircle. Format: e.g. '2017 G1'.",
+    "e.g. 2017 G1", "G", r"\bincircles?\b", r"incircles?")
+imosl_hunter("imosl-geo-parallel",
+    "Name an IMO Shortlist Geometry problem with 'parallel' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning parallel lines. Format: e.g. '2019 G1'.",
+    "e.g. 2019 G1", "G", r"\bparallel\b", r"parallel")
+imosl_hunter("imosl-geo-collinear",
+    "Name an IMO Shortlist Geometry problem with 'collinear' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning collinear points. Format: e.g. '2016 G1'.",
+    "e.g. 2016 G1", "G", r"\bcollinear\b", r"collinear")
+imosl_hunter("imosl-geo-concurrent",
+    "Name an IMO Shortlist Geometry problem with 'concurrent' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning concurrent lines. Format: e.g. '2015 G1'.",
+    "e.g. 2015 G1", "G", r"\bconcur(?:rent|s)?\b", r"concur(?:rent|s)?")
 
 # ---------------------------------------------------------------- tier coverage enforcement for small factual sets
 def ensure_coverage(prompt, donor_pref=None):
