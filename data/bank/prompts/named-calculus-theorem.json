@@ -202,6 +202,164 @@
         "extended mean value theorem"
       ],
       "detail": "Generalizes MVT to two functions: (f(b)-f(a))/(g(b)-g(a)) = f'(c)/g'(c)."
+    },
+    {
+      "canonical": "Derivative",
+      "tier": "plankton",
+      "aliases": [
+        "differentiation"
+      ],
+      "detail": "Instantaneous rate of change f'(x)."
+    },
+    {
+      "canonical": "Integral",
+      "tier": "plankton",
+      "aliases": [
+        "antiderivative",
+        "integration"
+      ],
+      "detail": "Signed area under a curve ∫ f(x) dx."
+    },
+    {
+      "canonical": "Limit",
+      "tier": "plankton",
+      "aliases": [
+        "epsilon-delta limit"
+      ],
+      "detail": "Value a function approaches as x → a."
+    },
+    {
+      "canonical": "Power Rule",
+      "tier": "plankton",
+      "aliases": [
+        "nx^(n-1)"
+      ],
+      "detail": "(x^n)' = n x^{n−1}."
+    },
+    {
+      "canonical": "U-Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "substitution rule",
+        "change of variables"
+      ],
+      "detail": "Reverse of the chain rule for integrals."
+    },
+    {
+      "canonical": "Riemann Sum",
+      "tier": "plankton",
+      "aliases": [
+        "trapezoidal rule",
+        "simpson's rule"
+      ],
+      "detail": "Approximating an integral by summing thin rectangles."
+    },
+    {
+      "canonical": "Implicit Differentiation",
+      "tier": "too_clever",
+      "aliases": [
+        "implicit derivative"
+      ],
+      "detail": "Differentiating F(x, y) = 0 directly with respect to x."
+    },
+    {
+      "canonical": "Related Rates",
+      "tier": "too_clever",
+      "aliases": [
+        "rate of change"
+      ],
+      "detail": "Differentiating a geometric relation with respect to time t."
+    },
+    {
+      "canonical": "Critical Point",
+      "tier": "plankton",
+      "aliases": [
+        "stationary point",
+        "local extremum"
+      ],
+      "detail": "Point where f'(x) = 0 or fails to exist."
+    },
+    {
+      "canonical": "Inflection Point",
+      "tier": "too_clever",
+      "aliases": [
+        "point of inflection"
+      ],
+      "detail": "Point where concavity changes sign (f'' changes sign)."
+    },
+    {
+      "canonical": "Improper Integral",
+      "tier": "too_clever",
+      "aliases": [
+        "infinite integral"
+      ],
+      "detail": "Integral over an unbounded interval or across a vertical asymptote."
+    },
+    {
+      "canonical": "Ratio Test",
+      "tier": "too_clever",
+      "aliases": [
+        "d'alembert ratio test"
+      ],
+      "detail": "Series ∑ a_n converges absolutely if lim |a_{n+1}/a_n| < 1."
+    },
+    {
+      "canonical": "Integral Test",
+      "tier": "schooler",
+      "aliases": [
+        "maclaurin-cauchy test"
+      ],
+      "detail": "For positive decreasing f, ∑ f(n) converges iff ∫_1^∞ f(x) dx converges."
+    },
+    {
+      "canonical": "Alternating Series Test",
+      "tier": "too_clever",
+      "aliases": [
+        "leibniz test"
+      ],
+      "detail": "∑ (−1)^n b_n converges if b_n ↓ 0."
+    },
+    {
+      "canonical": "Newton's Method",
+      "tier": "too_clever",
+      "aliases": [
+        "newton-raphson"
+      ],
+      "detail": "x_{n+1} = x_n − f(x_n)/f'(x_n) converges quadratically to a root!"
+    },
+    {
+      "canonical": "Partial Derivative",
+      "tier": "too_clever",
+      "aliases": [
+        "gradient",
+        "directional derivative"
+      ],
+      "detail": "Derivative of a multivariable function holding all other variables fixed."
+    },
+    {
+      "canonical": "Lagrange Multipliers",
+      "tier": "schooler",
+      "aliases": [
+        "constrained optimization"
+      ],
+      "detail": "∇f = λ ∇g finds extrema subject to a constraint g(x) = 0."
+    },
+    {
+      "canonical": "King's Property",
+      "tier": "deep_cut",
+      "aliases": [
+        "king's rule"
+      ],
+      "detail": "∫_a^b f(x) dx = ∫_a^b f(a + b − x) dx — iconic JEE/olympiad definite-integral shortcut!"
+    },
+    {
+      "canonical": "Weierstrass Substitution",
+      "tier": "krillion",
+      "aliases": [
+        "tangent half-angle substitution",
+        "t = tan(x/2)"
+      ],
+      "detail": "t = tan(x/2) converts any rational function of sin x and cos x into a rational function of t!"
     }
   ]
 }

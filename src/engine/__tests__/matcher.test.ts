@@ -408,5 +408,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('seven_divisors'), '4096').status).toBe('rejected');
     expect(matchAnswer(numPrompt('power_of_six'), '46656').status).toBe('accepted');
     expect(matchAnswer(numPrompt('power_of_six'), '46655').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('product_of_consecutive_primes'), '323').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('product_of_consecutive_primes'), '33').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('factorial_plus_one'), '5041').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('factorial_plus_one'), '5040').status).toBe('rejected');
   });
 });

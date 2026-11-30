@@ -1454,4 +1454,39 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `6^${k} = ${n}.`);
     },
   },
+
+  product_of_consecutive_primes: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 6n) return no('Products of two consecutive primes start at 2 × 3 = 6 (6, 15, 35, 77, 143, …).');
+      const r = isqrt(n);
+      let p = r;
+      while (p >= 2n && !isPrime(p)) p--;
+      if (p < 2n || n % p !== 0n) return no(`${n} is not a product of two consecutive primes p_k × p_{k+1}.`);
+      const q = n / p;
+      if (q <= p || !isPrime(q)) return no(`${n} is not a product of two consecutive primes.`);
+      for (let x = p + 1n; x < q; x++) {
+        if (isPrime(x)) return no(`${n} = ${p} × ${q}, but ${x} is a prime between them (not consecutive!).`);
+      }
+      const tier: Tier = p <= 11n ? 'plankton' : p <= 29n ? 'too_clever' : p <= 79n ? 'schooler' : p <= 250n ? 'rare' : p <= 1500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${p} × ${q} (consecutive primes!).`);
+    },
+  },
+
+  factorial_plus_one: {
+    arity: 1, max: 10n ** 40n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Numbers of the form k! + 1 (k ≥ 1) start at 1! + 1 = 2 (2, 3, 7, 25, 121, 721, 5041, …).');
+      const target = n - 1n;
+      let f = 1n, k = 1n;
+      while (f < target) {
+        k++;
+        f *= k;
+      }
+      if (f !== target) return no(`${n} − 1 = ${target} is not a factorial k!.`);
+      const brocard = k === 4n || k === 5n || k === 7n;
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 6n ? 'too_clever' : k <= 9n ? 'schooler' : k <= 13n ? 'rare' : k <= 20n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${k}! + 1${brocard ? ` = ${isqrt(n)}² (Brocard's problem solution!)` : ''}.`);
+    },
+  },
 };
