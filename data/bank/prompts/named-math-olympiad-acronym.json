@@ -1,0 +1,266 @@
+{
+  "id": "named-math-olympiad-acronym",
+  "title": "Name a famous Math Olympiad or math competition acronym",
+  "scopeNote": "Standard abbreviations used across international, national, and AoPS math competitions (e.g. IMO, USAMO, RMM, EGMO).",
+  "placeholder": "e.g. IMO, USAMO, AIME, MOP, RMM, EGMO...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "stripSuffixes": [],
+  "answers": [
+    {
+      "canonical": "IMO",
+      "tier": "plankton",
+      "aliases": [
+        "international mathematical olympiad"
+      ],
+      "detail": "International Mathematical Olympiad."
+    },
+    {
+      "canonical": "AMC",
+      "tier": "plankton",
+      "aliases": [
+        "amc 8",
+        "amc 10",
+        "amc 12"
+      ],
+      "detail": "American Mathematics Competitions."
+    },
+    {
+      "canonical": "AIME",
+      "tier": "plankton",
+      "aliases": [
+        "american invitational mathematics examination"
+      ],
+      "detail": "American Invitational Mathematics Examination."
+    },
+    {
+      "canonical": "USAMO",
+      "tier": "plankton",
+      "aliases": [
+        "usa mathematical olympiad"
+      ],
+      "detail": "United States of America Mathematical Olympiad."
+    },
+    {
+      "canonical": "USAJMO",
+      "tier": "plankton",
+      "aliases": [
+        "jmo"
+      ],
+      "detail": "United States of America Junior Mathematical Olympiad."
+    },
+    {
+      "canonical": "MOP",
+      "tier": "too_clever",
+      "aliases": [
+        "mosp"
+      ],
+      "detail": "Mathematical Olympiad Program (formerly MOSP)."
+    },
+    {
+      "canonical": "HMMT",
+      "tier": "too_clever",
+      "aliases": [
+        "harvard mit math tournament"
+      ],
+      "detail": "Harvard-MIT Mathematics Tournament."
+    },
+    {
+      "canonical": "ARML",
+      "tier": "too_clever",
+      "aliases": [
+        "american regions mathematics league"
+      ],
+      "detail": "American Regions Mathematics League."
+    },
+    {
+      "canonical": "EGMO",
+      "tier": "too_clever",
+      "aliases": [
+        "european girls mathematical olympiad"
+      ],
+      "detail": "European Girls' Mathematical Olympiad (also Evan Chen's geometry textbook!)."
+    },
+    {
+      "canonical": "APMO",
+      "tier": "too_clever",
+      "aliases": [
+        "asian pacific mathematics olympiad"
+      ],
+      "detail": "Asian Pacific Mathematics Olympiad."
+    },
+    {
+      "canonical": "RMM",
+      "tier": "schooler",
+      "aliases": [
+        "romanian master of mathematics"
+      ],
+      "detail": "Romanian Master of Mathematics."
+    },
+    {
+      "canonical": "TST",
+      "tier": "schooler",
+      "aliases": [
+        "usa tst",
+        "team selection test"
+      ],
+      "detail": "Team Selection Test."
+    },
+    {
+      "canonical": "TSTST",
+      "tier": "schooler",
+      "aliases": [
+        "team selection test selection test"
+      ],
+      "detail": "Team Selection Test Selection Test (held at the end of MOP)."
+    },
+    {
+      "canonical": "IMOSL",
+      "tier": "schooler",
+      "aliases": [
+        "imo sl",
+        "imo shortlist"
+      ],
+      "detail": "IMO Shortlist — the ~30 candidate problems proposed for each IMO."
+    },
+    {
+      "canonical": "PUMaC",
+      "tier": "schooler",
+      "aliases": [
+        "princeton university mathematics competition"
+      ],
+      "detail": "Princeton University Mathematics Competition."
+    },
+    {
+      "canonical": "CMIMC",
+      "tier": "schooler",
+      "aliases": [
+        "carnegie mellon informatics and mathematics competition"
+      ],
+      "detail": "Carnegie Mellon Informatics and Mathematics Competition."
+    },
+    {
+      "canonical": "BMT",
+      "tier": "schooler",
+      "aliases": [
+        "berkeley math tournament"
+      ],
+      "detail": "Berkeley Math Tournament."
+    },
+    {
+      "canonical": "SMT",
+      "tier": "schooler",
+      "aliases": [
+        "stanford math tournament"
+      ],
+      "detail": "Stanford Math Tournament."
+    },
+    {
+      "canonical": "BMO",
+      "tier": "rare",
+      "aliases": [
+        "british mathematical olympiad",
+        "balkan mathematical olympiad"
+      ],
+      "detail": "British Mathematical Olympiad (or Balkan Mathematical Olympiad)."
+    },
+    {
+      "canonical": "CMO",
+      "tier": "rare",
+      "aliases": [
+        "canadian mathematical olympiad",
+        "chinese mathematical olympiad"
+      ],
+      "detail": "Canadian Mathematical Olympiad (or Chinese Mathematical Olympiad)."
+    },
+    {
+      "canonical": "AMO",
+      "tier": "rare",
+      "aliases": [
+        "australian mathematical olympiad"
+      ],
+      "detail": "Australian Mathematical Olympiad."
+    },
+    {
+      "canonical": "INMO",
+      "tier": "rare",
+      "aliases": [
+        "indian national mathematical olympiad"
+      ],
+      "detail": "Indian National Mathematical Olympiad."
+    },
+    {
+      "canonical": "USEMO",
+      "tier": "rare",
+      "aliases": [
+        "us ersatz math olympiad"
+      ],
+      "detail": "US Ersatz Math Olympiad."
+    },
+    {
+      "canonical": "ELMO",
+      "tier": "rare",
+      "aliases": [
+        "elmo contest"
+      ],
+      "detail": "MOP's returning-students mock olympiad (acronym changes every year)."
+    },
+    {
+      "canonical": "OMO",
+      "tier": "deep_cut",
+      "aliases": [
+        "online math open"
+      ],
+      "detail": "Online Math Open on AoPS."
+    },
+    {
+      "canonical": "NIMO",
+      "tier": "deep_cut",
+      "aliases": [
+        "national internet math olympiad"
+      ],
+      "detail": "National Internet Math Olympiad."
+    },
+    {
+      "canonical": "MEMO",
+      "tier": "deep_cut",
+      "aliases": [
+        "middle european mathematical olympiad"
+      ],
+      "detail": "Middle European Mathematical Olympiad."
+    },
+    {
+      "canonical": "MPfG",
+      "tier": "deep_cut",
+      "aliases": [
+        "math prize for girls"
+      ],
+      "detail": "Advantage Testing Foundation Math Prize for Girls at MIT."
+    },
+    {
+      "canonical": "AIMO",
+      "tier": "krillion",
+      "aliases": [
+        "australian intermediate mathematics olympiad"
+      ],
+      "detail": "Australian Intermediate Mathematics Olympiad (also AI Mathematical Olympiad)."
+    },
+    {
+      "canonical": "IZhO",
+      "tier": "krillion",
+      "aliases": [
+        "international zhautykov olympiad"
+      ],
+      "detail": "International Zhautykov Olympiad in Almaty, Kazakhstan."
+    },
+    {
+      "canonical": "BAMO",
+      "tier": "krillion",
+      "aliases": [
+        "bay area mathematical olympiad"
+      ],
+      "detail": "Bay Area Mathematical Olympiad."
+    }
+  ]
+}

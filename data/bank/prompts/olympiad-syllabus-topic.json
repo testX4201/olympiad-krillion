@@ -1,0 +1,295 @@
+{
+  "id": "olympiad-syllabus-topic",
+  "title": "Name a core topic from the unofficial Math Olympiad syllabus",
+  "scopeNote": "Standard algebra, combinatorics, geometry, and number theory topics tested on USAMO/IMO.",
+  "placeholder": "e.g. Pigeonhole Principle, Inversion, LTE, Vieta Jumping...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "topic",
+    "theory"
+  ],
+  "answers": [
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "php",
+        "dirichlet box principle"
+      ],
+      "detail": "If n+1 pigeons occupy n holes, at least one hole holds two pigeons."
+    },
+    {
+      "canonical": "Mathematical Induction",
+      "tier": "plankton",
+      "aliases": [
+        "induction",
+        "strong induction"
+      ],
+      "detail": "Base case + inductive step (plus strong and Cauchy forward-backward induction)."
+    },
+    {
+      "canonical": "Modular Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "congruences",
+        "mod"
+      ],
+      "detail": "Arithmetic modulo m — backbone of olympiad number theory."
+    },
+    {
+      "canonical": "Functional Equations",
+      "tier": "plankton",
+      "aliases": [
+        "fe",
+        "functional equation"
+      ],
+      "detail": "Finding all functions satisfying an algebraic relation (substitutions, injectivity, Cauchy FE)."
+    },
+    {
+      "canonical": "Inequalities",
+      "tier": "plankton",
+      "aliases": [
+        "am-gm",
+        "cauchy-schwarz",
+        "cauchy-schwarz inequality"
+      ],
+      "detail": "Proving algebraic bounds via AM-GM, Cauchy-Schwarz, Hölder, Jensen, Schur, and smoothing."
+    },
+    {
+      "canonical": "Graph Theory",
+      "tier": "plankton",
+      "aliases": [
+        "graphs"
+      ],
+      "detail": "Vertices, edges, trees, Hall's Marriage, Turán, Ramsey, and Eulerian/Hamiltonian paths."
+    },
+    {
+      "canonical": "Invariants",
+      "tier": "too_clever",
+      "aliases": [
+        "invariant",
+        "parity"
+      ],
+      "detail": "Quantities that remain unchanged under every allowed move in a process."
+    },
+    {
+      "canonical": "Monovariants",
+      "tier": "too_clever",
+      "aliases": [
+        "monovariant",
+        "semi-invariant"
+      ],
+      "detail": "Quantities that strictly increase or decrease on every move, proving termination."
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "extremal"
+      ],
+      "detail": "Choosing a minimal or maximal object to force a contradiction or structure."
+    },
+    {
+      "canonical": "Double Counting",
+      "tier": "too_clever",
+      "aliases": [
+        "counting in two ways"
+      ],
+      "detail": "Counting the same set of pairs in two different ways to equate sums or prove bounds."
+    },
+    {
+      "canonical": "Polynomials",
+      "tier": "too_clever",
+      "aliases": [
+        "integer polynomials",
+        "roots of unity",
+        "polynomial roots"
+      ],
+      "detail": "Vieta's formulas, irreducibility, Lagrange interpolation, and integer-valued divisibility (a-b | P(a)-P(b))."
+    },
+    {
+      "canonical": "Power of a Point",
+      "tier": "too_clever",
+      "aliases": [
+        "radical axis",
+        "pop"
+      ],
+      "detail": "Circle-secant products and radical axes/centers."
+    },
+    {
+      "canonical": "Inversion",
+      "tier": "schooler",
+      "aliases": [
+        "geometric inversion",
+        "sqrt bc inversion"
+      ],
+      "detail": "Mapping circles through the center to lines to untangle tangencies."
+    },
+    {
+      "canonical": "Projective Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "harmonic bundles",
+        "pole and polar"
+      ],
+      "detail": "Cross-ratios, harmonic conjugates, Pascal, Brianchon, and Brocard."
+    },
+    {
+      "canonical": "Spiral Similarity",
+      "tier": "schooler",
+      "aliases": [
+        "miquel point"
+      ],
+      "detail": "Rotation + scaling pairing similar triangles and Miquel points."
+    },
+    {
+      "canonical": "Lifting the Exponent",
+      "tier": "schooler",
+      "aliases": [
+        "lte",
+        "p-adic valuation"
+      ],
+      "detail": "Computing v_p(a^n ± b^n) for prime p dividing a ± b."
+    },
+    {
+      "canonical": "Quadratic Residues",
+      "tier": "schooler",
+      "aliases": [
+        "legendre symbol",
+        "quadratic reciprocity"
+      ],
+      "detail": "Squares modulo p, Euler's criterion, and Law of Quadratic Reciprocity."
+    },
+    {
+      "canonical": "Orders and Primitive Roots",
+      "tier": "schooler",
+      "aliases": [
+        "multiplicative order",
+        "primitive roots"
+      ],
+      "detail": "Smallest k with a^k ≡ 1 (mod m), cyclic units mod p, and Zsigmondy's theorem."
+    },
+    {
+      "canonical": "Generating Functions",
+      "tier": "rare",
+      "aliases": [
+        "gf",
+        "roots of unity filter"
+      ],
+      "detail": "Encoding sequences as formal power series for recurrences and roots-of-unity filtering."
+    },
+    {
+      "canonical": "Probabilistic Method",
+      "tier": "rare",
+      "aliases": [
+        "linearity of expectation",
+        "expected value"
+      ],
+      "detail": "Proving existence of a combinatorial structure via expected value or random choices."
+    },
+    {
+      "canonical": "Game Theory",
+      "tier": "rare",
+      "aliases": [
+        "combinatorial games",
+        "winning strategy"
+      ],
+      "detail": "Strategy stealing, symmetry pairing, Nim, and Sprague-Grundy."
+    },
+    {
+      "canonical": "Complex Numbers in Geometry",
+      "tier": "rare",
+      "aliases": [
+        "complex bash",
+        "unit circle"
+      ],
+      "detail": "Placing a circumcircle on the unit circle to turn geometry into algebra."
+    },
+    {
+      "canonical": "Barycentric Coordinates",
+      "tier": "rare",
+      "aliases": [
+        "bary bash"
+      ],
+      "detail": "Normalized mass coordinates (x, y, z) relative to reference triangle ABC."
+    },
+    {
+      "canonical": "Vieta Jumping",
+      "tier": "rare",
+      "aliases": [
+        "root flipping"
+      ],
+      "detail": "Descending along integer solutions of a quadratic Diophantine equation."
+    },
+    {
+      "canonical": "Pell's Equation",
+      "tier": "deep_cut",
+      "aliases": [
+        "pell equation"
+      ],
+      "detail": "x^2 - D y^2 = 1 and its infinite family of generated integer solutions."
+    },
+    {
+      "canonical": "Directed Angles",
+      "tier": "deep_cut",
+      "aliases": [
+        "directed angles mod 180"
+      ],
+      "detail": "Angle chasing modulo 180° to eliminate configuration-case splits."
+    },
+    {
+      "canonical": "Combinatorial Nullstellensatz",
+      "tier": "deep_cut",
+      "aliases": [
+        "alon nullstellensatz",
+        "polynomial method"
+      ],
+      "detail": "Alon's polynomial non-vanishing theorem on Cartesian grids."
+    },
+    {
+      "canonical": "Hensel's Lemma",
+      "tier": "krillion",
+      "aliases": [
+        "hensel lifting"
+      ],
+      "detail": "Lifting roots of a polynomial modulo p to arbitrary prime powers p^k."
+    },
+    {
+      "canonical": "Moving Points",
+      "tier": "krillion",
+      "aliases": [
+        "projective moving points"
+      ],
+      "detail": "Degree-counting rational maps in projective geometry to prove coincidences."
+    },
+    {
+      "canonical": "Thue-Siegel / Bounding",
+      "tier": "krillion",
+      "aliases": [
+        "zsigmondy",
+        "kobayashi"
+      ],
+      "detail": "Advanced prime-divisor bounding methods (Zsigmondy, Kobayashi, Schur's theorem on prime divisors)."
+    },
+    {
+      "canonical": "Inclusion-Exclusion",
+      "tier": "plankton",
+      "aliases": [
+        "pie",
+        "principle of inclusion exclusion"
+      ],
+      "detail": "Alternating-sum counting formula for the union of overlapping sets."
+    },
+    {
+      "canonical": "Cyclic Quadrilaterals",
+      "tier": "plankton",
+      "aliases": [
+        "angle chasing",
+        "cyclic quad"
+      ],
+      "detail": "Opposite angles summing to 180° — the bread and butter of olympiad geometry."
+    }
+  ]
+}

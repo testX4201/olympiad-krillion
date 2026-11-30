@@ -195,6 +195,105 @@
       "aliases": [
         "1981 P3"
       ]
+    },
+    {
+      "canonical": "Frog (IMO 2016 P6)",
+      "tier": "schooler",
+      "aliases": [
+        "frog",
+        "frogs",
+        "imo 2016 p6",
+        "2016 p6"
+      ],
+      "detail": "Notorious IMO 2016 combinatorics problem about frogs jumping along line segments."
+    },
+    {
+      "canonical": "Anti-Pascal Triangle (IMO 2018 P3)",
+      "tier": "schooler",
+      "aliases": [
+        "anti-pascal triangle",
+        "anti pascal",
+        "imo 2018 p3",
+        "2018 p3"
+      ],
+      "detail": "Can an anti-Pascal triangle with 2018 rows contain every integer from 1 to 1+2+...+2018?"
+    },
+    {
+      "canonical": "Bank of Bath (IMO 2019 P5)",
+      "tier": "schooler",
+      "aliases": [
+        "bank of bath",
+        "imo 2019 p5",
+        "2019 p5"
+      ],
+      "detail": "Harry's coin-flipping game at the Bank of Bath (IMO 2019 in Bath, UK)."
+    },
+    {
+      "canonical": "Liar's Guessing Game (IMO 2012 P3)",
+      "tier": "rare",
+      "aliases": [
+        "liars guessing game",
+        "liar's game",
+        "imo 2012 p3",
+        "2012 p3"
+      ],
+      "detail": "Infamous Argentina IMO P3 where B may lie at most k times in a row."
+    },
+    {
+      "canonical": "Coin Boxes (IMO 2010 P5)",
+      "tier": "rare",
+      "aliases": [
+        "coin boxes",
+        "imo 2010 p5",
+        "2010 p5"
+      ],
+      "detail": "Kazakhstan IMO P5: reaching 2010^(2010^2010) coins in box 6 via two box operations."
+    },
+    {
+      "canonical": "Peaceful Rooks (IMO 2014 P2)",
+      "tier": "schooler",
+      "aliases": [
+        "peaceful rooks",
+        "imo 2014 p2",
+        "2014 p2"
+      ],
+      "detail": "Largest k such that any peaceful configuration of n rooks has an empty k x k square."
+    },
+    {
+      "canonical": "Iran 1996 Inequality",
+      "tier": "rare",
+      "aliases": [
+        "iran 1996",
+        "iran 96"
+      ],
+      "detail": "Legendary 3-variable symmetric inequality that launched modern SOS/uvw/Schur olympiad methods."
+    },
+    {
+      "canonical": "IMO 2001 P2",
+      "tier": "schooler",
+      "aliases": [
+        "2001 p2"
+      ],
+      "detail": "Iconic 3-variable inequality a/sqrt(a^2+8bc) + ... >= 1 (famous Hölder / homogenization benchmark)."
+    },
+    {
+      "canonical": "IMO 2006 P3",
+      "tier": "deep_cut",
+      "aliases": [
+        "2006 p3"
+      ],
+      "detail": "Best constant M = 9 sqrt(2) / 32 in |ab(a^2-b^2) + bc(b^2-c^2) + ca(c^2-a^2)| <= M(a^2+b^2+c^2)^2."
+    },
+    {
+      "canonical": "4n Pebbles (IMO 2020 P3)",
+      "tier": "deep_cut",
+      "aliases": [
+        "4n pebbles",
+        "pebbles",
+        "imo 2020 p3",
+        "2020 p3"
+      ],
+      "detail": "4n pebbles of weights 1..4n colored in n colors (4 of each): split into two equal-weight piles."
     }
   ]
 }

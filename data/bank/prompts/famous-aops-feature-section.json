@@ -1,0 +1,285 @@
+{
+  "id": "famous-aops-feature-section",
+  "title": "Name a famous AoPS (Art of Problem Solving) feature, book, course, or forum",
+  "scopeNote": "Features, courses, forums, and textbooks from Art of Problem Solving (AoPS).",
+  "placeholder": "e.g. Alcumus, AoPS Wiki, FTW!, WOOT, Volume 1...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "forum",
+    "book",
+    "course"
+  ],
+  "answers": [
+    {
+      "canonical": "Alcumus",
+      "tier": "plankton",
+      "aliases": [
+        "aops alcumus"
+      ],
+      "detail": "AoPS's free adaptive online problem-solving system with XP, quests, and ratings."
+    },
+    {
+      "canonical": "AoPS Wiki",
+      "tier": "plankton",
+      "aliases": [
+        "wiki"
+      ],
+      "detail": "Community-edited encyclopedia of math competition problems, solutions, and theorems."
+    },
+    {
+      "canonical": "FTW!",
+      "tier": "plankton",
+      "aliases": [
+        "for the win",
+        "aops ftw"
+      ],
+      "detail": "Real-time multiplayer MATHCOUNTS-style buzzer game on AoPS."
+    },
+    {
+      "canonical": "Contest Collections",
+      "tier": "plankton",
+      "aliases": [
+        "aops contest collections",
+        "contest collection"
+      ],
+      "detail": "Comprehensive archive of IMO, USAMO, AMC, AIME, and national olympiad problems."
+    },
+    {
+      "canonical": "AoPS Volume 1",
+      "tier": "plankton",
+      "aliases": [
+        "volume 1",
+        "vol 1",
+        "the basics"
+      ],
+      "detail": "Art of Problem Solving Volume 1: The Basics by Sandor Lehoczky & Richard Rusczyk."
+    },
+    {
+      "canonical": "AoPS Volume 2",
+      "tier": "plankton",
+      "aliases": [
+        "volume 2",
+        "vol 2",
+        "and beyond"
+      ],
+      "detail": "Art of Problem Solving Volume 2: and Beyond — classic AMC/AIME bible."
+    },
+    {
+      "canonical": "Community Blogs",
+      "tier": "too_clever",
+      "aliases": [
+        "aops blogs",
+        "blogs"
+      ],
+      "detail": "Home of MOP blogs, contest recaps, problem collections, and olympiad culture."
+    },
+    {
+      "canonical": "Beast Academy",
+      "tier": "too_clever",
+      "aliases": [
+        "ba"
+      ],
+      "detail": "AoPS's comic-book elementary math curriculum featuring monsters."
+    },
+    {
+      "canonical": "WOOT",
+      "tier": "too_clever",
+      "aliases": [
+        "worldwide online olympiad training"
+      ],
+      "detail": "AoPS's flagship year-long online olympiad training course."
+    },
+    {
+      "canonical": "Mock Contests",
+      "tier": "too_clever",
+      "aliases": [
+        "mock contest forum",
+        "mock aime"
+      ],
+      "detail": "AoPS forum where students write and host community Mock AMC/AIME/USAMO contests."
+    },
+    {
+      "canonical": "High School Olympiads",
+      "tier": "schooler",
+      "aliases": [
+        "olympiads forum",
+        "hs olympiads"
+      ],
+      "detail": "Main AoPS forum for IMO, USAMO, and national proof olympiad discussions."
+    },
+    {
+      "canonical": "Middle School Math",
+      "tier": "schooler",
+      "aliases": [
+        "middle school forum"
+      ],
+      "detail": "AoPS forum for MATHCOUNTS, AMC 8, and middle-school problems."
+    },
+    {
+      "canonical": "College Math",
+      "tier": "schooler",
+      "aliases": [
+        "college math forum"
+      ],
+      "detail": "AoPS forum for Putnam, analysis, abstract algebra, and research math."
+    },
+    {
+      "canonical": "AoPS Online School",
+      "tier": "schooler",
+      "aliases": [
+        "online school",
+        "aops classes"
+      ],
+      "detail": "Live text-based interactive math classes run on AoPS."
+    },
+    {
+      "canonical": "AoPS Academy",
+      "tier": "schooler",
+      "aliases": [
+        "academy"
+      ],
+      "detail": "In-person AoPS learning centers across the US."
+    },
+    {
+      "canonical": "Introduction to Number Theory",
+      "tier": "schooler",
+      "aliases": [
+        "intro to nt",
+        "intro nt"
+      ],
+      "detail": "Mathew Crawford's classic AoPS introductory number theory textbook."
+    },
+    {
+      "canonical": "Introduction to Counting & Probability",
+      "tier": "schooler",
+      "aliases": [
+        "intro to c&p",
+        "intro cp",
+        "counting and probability"
+      ],
+      "detail": "David Patrick's classic AoPS combinatorics textbook."
+    },
+    {
+      "canonical": "Introduction to Geometry",
+      "tier": "rare",
+      "aliases": [
+        "intro to geo",
+        "intro geo"
+      ],
+      "detail": "Richard Rusczyk's AoPS geometry textbook."
+    },
+    {
+      "canonical": "Intermediate Counting & Probability",
+      "tier": "rare",
+      "aliases": [
+        "intermediate cp",
+        "int cp"
+      ],
+      "detail": "David Patrick's AIME-level combinatorics textbook."
+    },
+    {
+      "canonical": "Intermediate Algebra",
+      "tier": "rare",
+      "aliases": [
+        "int alg"
+      ],
+      "detail": "AoPS textbook covering polynomials, inequalities, sequences, and complex numbers."
+    },
+    {
+      "canonical": "MathJam",
+      "tier": "rare",
+      "aliases": [
+        "mathjams",
+        "math jam"
+      ],
+      "detail": "Free live AoPS interactive sessions on AMC/AIME/USAMO problem reviews and topics."
+    },
+    {
+      "canonical": "MathLinks",
+      "tier": "rare",
+      "aliases": [
+        "mathlinks.ro"
+      ],
+      "detail": "Historic European olympiad forum merged with AoPS."
+    },
+    {
+      "canonical": "AoPS TeXeR",
+      "tier": "deep_cut",
+      "aliases": [
+        "texer",
+        "latex forum"
+      ],
+      "detail": "Online LaTeX/Asymptote previewer and renderer built into AoPS."
+    },
+    {
+      "canonical": "Asymptote",
+      "tier": "deep_cut",
+      "aliases": [
+        "asy",
+        "asymptote diagrams"
+      ],
+      "detail": "Vector graphics language embedded in AoPS posts for drawing olympiad geometry diagrams."
+    },
+    {
+      "canonical": "CodeWOOT",
+      "tier": "deep_cut",
+      "aliases": [
+        "chemwoot",
+        "physicswoot"
+      ],
+      "detail": "Sister WOOT olympiad training courses for USACO, USAPhO, and USNCO."
+    },
+    {
+      "canonical": "Precalculus",
+      "tier": "deep_cut",
+      "aliases": [
+        "aops precalculus"
+      ],
+      "detail": "Richard Rusczyk's AoPS textbook covering trig, complex numbers, vectors, and matrices."
+    },
+    {
+      "canonical": "MathCounts Trainer",
+      "tier": "krillion",
+      "aliases": [
+        "mathcounts trainer"
+      ],
+      "detail": "AoPS's timed adaptive practice tool specifically built for MATHCOUNTS rounds."
+    },
+    {
+      "canonical": "AoPS Community Awards",
+      "tier": "krillion",
+      "aliases": [
+        "community awards"
+      ],
+      "detail": "AoPS Wiki hall of fame celebrating community IMO/USAMO/MOP awardees."
+    },
+    {
+      "canonical": "Reaper",
+      "tier": "krillion",
+      "aliases": [
+        "aops reaper"
+      ],
+      "detail": "Infamous AoPS forum/countdown social game where users try to hold the longest timer."
+    },
+    {
+      "canonical": "AoPS Forums",
+      "tier": "plankton",
+      "aliases": [
+        "forums",
+        "aops community"
+      ],
+      "detail": "Main Art of Problem Solving discussion boards for contests, homework, and math talk."
+    },
+    {
+      "canonical": "Introduction to Algebra",
+      "tier": "schooler",
+      "aliases": [
+        "intro to algebra",
+        "intro alg"
+      ],
+      "detail": "Richard Rusczyk's AoPS introductory algebra textbook."
+    }
+  ]
+}
