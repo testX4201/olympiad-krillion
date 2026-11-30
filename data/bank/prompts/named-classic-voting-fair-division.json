@@ -50,7 +50,8 @@
         "instant runoff voting",
         "irv",
         "ranked choice voting",
-        "alternative vote"
+        "alternative vote",
+        "instant runoff"
       ],
       "detail": "Iteratively eliminate the last-place candidate and transfer their ballots until someone hits >50%!"
     },

@@ -222,7 +222,9 @@
       "canonical": "SOS Method",
       "tier": "rare",
       "aliases": [
-        "sum of squares"
+        "sum of squares",
+        "sos",
+        "s.o.s."
       ],
       "detail": "Rewriting a symmetric inequality as S_a(b−c)² + S_b(c−a)² + S_c(a−b)² ≥ 0!"
     },

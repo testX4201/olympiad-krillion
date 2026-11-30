@@ -23,7 +23,8 @@
       "aliases": [
         "constant",
         "f(x) = c",
-        "f(x)=c"
+        "f(x)=c",
+        "constant f(x)=c"
       ],
       "detail": "f(x) = c — always check constant solutions first on every olympiad FE!"
     },
@@ -34,7 +35,8 @@
         "zero",
         "f(x) = 0",
         "f(x)=0",
-        "trivial solution"
+        "trivial solution",
+        "zero f(x)=0"
       ],
       "detail": "f(x) ≡ 0 — the #1 trap solution students forget to state!"
     },
@@ -44,7 +46,8 @@
       "aliases": [
         "identity",
         "f(x) = x",
-        "f(x)=x"
+        "f(x)=x",
+        "identity f(x)=x"
       ],
       "detail": "f(x) = x — satisfies almost every symmetric FE."
     },
@@ -55,7 +58,9 @@
         "affine",
         "f(x) = ax + b",
         "f(x) = x + c",
-        "shift"
+        "shift",
+        "affine f(x)=ax+b",
+        "f(x)=ax+b"
       ],
       "detail": "f(x) = ax + b (solution to Jensen's FE f((x+y)/2) = (f(x)+f(y))/2)."
     },
@@ -75,7 +80,9 @@
       "aliases": [
         "quadratic",
         "f(x) = x^2",
-        "f(x) = cx^2"
+        "f(x) = cx^2",
+        "quadratic f(x)=cx^2",
+        "f(x)=cx^2"
       ],
       "detail": "f(x) = cx² — classic solution to the parallelogram law f(x+y) + f(x−y) = 2f(x) + 2f(y)!"
     },
@@ -85,7 +92,9 @@
       "aliases": [
         "exponential",
         "f(x) = a^x",
-        "f(x) = e^(cx)"
+        "f(x) = e^(cx)",
+        "exponential f(x)=a^x",
+        "f(x)=a^x"
       ],
       "detail": "f(x) = a^x — solves f(x + y) = f(x) f(y)."
     },
@@ -95,7 +104,9 @@
       "aliases": [
         "logarithm",
         "f(x) = c log x",
-        "log"
+        "log",
+        "logarithmic f(x)=c log x",
+        "f(x)=c log x"
       ],
       "detail": "f(x) = c log x — solves f(xy) = f(x) + f(y)."
     },
@@ -105,7 +116,9 @@
       "aliases": [
         "f(x) = x^c",
         "monomial",
-        "power"
+        "power",
+        "power f(x)=x^a",
+        "f(x)=x^a"
       ],
       "detail": "f(x) = x^c — solves multiplicative Cauchy FE f(xy) = f(x) f(y)."
     },
@@ -143,7 +156,9 @@
       "aliases": [
         "f(f(x)) = x",
         "self-inverse",
-        "f(x) = c - x"
+        "f(x) = c - x",
+        "involution f(f(x))=x",
+        "f(f(x))=x"
       ],
       "detail": "Any function satisfying f(f(x)) = x (like c − x or c/x)."
     },

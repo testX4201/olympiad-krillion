@@ -230,18 +230,21 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bprinc\b/gi, 'principle')
     .replace(/\balg\b/gi, 'algorithm')
     .replace(/\bsub\b/gi, 'substitution')
-    .replace(/\bvol\b/gi, 'volume');
+    .replace(/\bvol\b/gi, 'volume')
+    .replace(/\btri\b/gi, 'triangle');
   const altIn = normalizeText(expandedRaw);
   const altInProb = /\bprob\b/i.test(rawInput) ? normalizeText(expandedRaw.replace(/\bprobability\b/gi, 'problem')) : '';
   const colonPrefix = rawInput.includes(':') ? normalizeText(expandedRaw.split(':')[0]) : '';
-  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the/colon-prefix normalized
+  const parenStripped = /\([^)]*\)/.test(expandedRaw) ? normalizeText(expandedRaw.replace(/\s*\([^)]*\)\s*/g, ' ')) : '';
+  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the/colon-prefix/paren-stripped normalized
   for (const c of cands) {
     if (
       c.raw === rIn ||
       c.key === nIn ||
       (altIn.length >= 3 && c.key === altIn) ||
       (altInProb.length >= 3 && c.key === altInProb) ||
-      (colonPrefix.length >= 5 && c.key === colonPrefix)
+      (colonPrefix.length >= 5 && c.key === colonPrefix) ||
+      (parenStripped.length >= 4 && c.key === parenStripped)
     ) {
       return { status: 'accepted', entry: c.entry, matchKind: 'exact' };
     }
@@ -255,6 +258,10 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
   if (colonPrefix.length >= 5) {
     const r3 = fuzzyText(prompt, colonPrefix, cands);
     if (r3.status === 'accepted') return r3;
+  }
+  if (parenStripped.length >= 4) {
+    const r4 = fuzzyText(prompt, parenStripped, cands);
+    if (r4.status === 'accepted') return r4;
   }
   return r1;
 }

@@ -275,6 +275,15 @@
         "tribar"
       ],
       "detail": "Iconic impossible 3D object popularized by Lionel & Roger Penrose and M. C. Escher!"
+    },
+    {
+      "canonical": "Peg Solitaire",
+      "tier": "plankton",
+      "aliases": [
+        "hi-q",
+        "solitaire board"
+      ],
+      "detail": "Classic 33-hole cross board puzzle solved using Conway's pagoda-function / golden-ratio invariant!"
     }
   ]
 }
