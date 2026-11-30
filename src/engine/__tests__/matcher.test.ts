@@ -412,5 +412,7 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('product_of_consecutive_primes'), '33').status).toBe('rejected');
     expect(matchAnswer(numPrompt('factorial_plus_one'), '5041').status).toBe('accepted');
     expect(matchAnswer(numPrompt('factorial_plus_one'), '5040').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('factorial_minus_one'), '5039').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('factorial_minus_one'), '5038').status).toBe('rejected');
   });
 });

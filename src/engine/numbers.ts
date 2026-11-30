@@ -1489,4 +1489,20 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${k}! + 1${brocard ? ` = ${isqrt(n)}² (Brocard's problem solution!)` : ''}.`);
     },
   },
+
+  factorial_minus_one: {
+    arity: 1, max: 10n ** 40n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive numbers of the form k! − 1 (k ≥ 2) start at 2! − 1 = 1 (1, 5, 23, 119, 719, 5039, …).');
+      const target = n + 1n;
+      let f = 1n, k = 1n;
+      while (f < target) {
+        k++;
+        f *= k;
+      }
+      if (f !== target || k < 2n) return no(`${n} + 1 = ${target} is not a factorial k! (k ≥ 2).`);
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 6n ? 'too_clever' : k <= 9n ? 'schooler' : k <= 13n ? 'rare' : k <= 20n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${k}! − 1${n <= 10n ** 12n && isPrime(n) ? ' (factorial prime!)' : ''}.`);
+    },
+  },
 };

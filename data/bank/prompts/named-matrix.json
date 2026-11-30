@@ -416,6 +416,15 @@
         "jordan canonical form"
       ],
       "detail": "Nearly diagonal block form achievable for every complex matrix!"
+    },
+    {
+      "canonical": "Gram Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "gramian",
+        "gramian matrix"
+      ],
+      "detail": "Matrix of pairwise inner products G_{ij} = ⟨v_i, v_j⟩ — positive semidefinite, with det = squared parallelotope volume!"
     }
   ]
 }

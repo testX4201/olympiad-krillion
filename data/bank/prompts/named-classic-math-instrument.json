@@ -257,6 +257,15 @@
         "ellipsograph"
       ],
       "detail": "Two-slider mechanical linkage whose tracing point draws an exact ellipse!"
+    },
+    {
+      "canonical": "Quadrant",
+      "tier": "too_clever",
+      "aliases": [
+        "astronomical quadrant",
+        "davis quadrant"
+      ],
+      "detail": "Quarter-circle angle-measuring instrument used for centuries in astronomy and navigation."
     }
   ]
 }
