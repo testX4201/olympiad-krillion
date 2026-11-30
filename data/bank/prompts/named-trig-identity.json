@@ -380,6 +380,24 @@
         "prosthaphaeresis"
       ],
       "detail": "Pre-logarithm 16th-century astronomical trick turning products into sums via cos A cos B = ½(cos(A−B) + cos(A+B))!"
+    },
+    {
+      "canonical": "Werner Formulas (Product-to-Sum)",
+      "tier": "rare",
+      "aliases": [
+        "werner formulas",
+        "werner's formulas"
+      ],
+      "detail": "sin A cos B = ½(sin(A+B) + sin(A−B)) — inverse of prosthaphaeresis!"
+    },
+    {
+      "canonical": "Napier's Analogies (Spherical Trigonometry)",
+      "tier": "deep_cut",
+      "aliases": [
+        "napier's analogies",
+        "napiers analogies"
+      ],
+      "detail": "Four half-angle identities relating sides and angles of any spherical triangle!"
     }
   ]
 }

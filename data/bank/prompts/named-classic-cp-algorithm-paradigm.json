@@ -284,6 +284,24 @@
         "union find"
       ],
       "detail": "Near-O(1) amortized α(n) connected-component tracking with path compression & union by rank!"
+    },
+    {
+      "canonical": "Divide and Conquer DP Optimization",
+      "tier": "rare",
+      "aliases": [
+        "d&c dp",
+        "divide and conquer dp"
+      ],
+      "detail": "Speeds up O(kn²) DP to O(kn log n) when the optimal split point is monotone!"
+    },
+    {
+      "canonical": "Sum Over Subsets (SOS) DP",
+      "tier": "schooler",
+      "aliases": [
+        "sum over subsets dp",
+        "sos dp"
+      ],
+      "detail": "Computes F[mask] = Σ_{sub ⊆ mask} A[sub] for all 2^n bitmasks in O(n 2^n) time!"
     }
   ],
   "stripSuffixes": [

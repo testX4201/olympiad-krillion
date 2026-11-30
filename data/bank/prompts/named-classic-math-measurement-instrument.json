@@ -273,6 +273,48 @@
         "abdank-abakanowicz integraph"
       ],
       "detail": "19th-century rolling-knife linkage that traces the EXACT antiderivative curve F(x) = ∫ f(t) dt as you trace f(x)!"
+    },
+    {
+      "canonical": "Gunter's Scale",
+      "tier": "deep_cut",
+      "aliases": [
+        "gunters scale",
+        "gunter scale"
+      ],
+      "detail": "1620 logarithmic ruler with trig and log scales used with dividers — direct ancestor of the slide rule!"
+    },
+    {
+      "canonical": "Quadrant (Astronomical / Navigational)",
+      "tier": "too_clever",
+      "aliases": [
+        "quadrant"
+      ],
+      "detail": "90° graduated arc with plumb bob for measuring solar/stellar altitudes!"
+    },
+    {
+      "canonical": "Cross-Staff (Jacob's Staff)",
+      "tier": "rare",
+      "aliases": [
+        "cross-staff",
+        "cross staff",
+        "jacob's staff",
+        "jacobs staff"
+      ],
+      "detail": "Sliding transom rod used by Renaissance astronomers and navigators to measure angular separation!"
+    },
+    {
+      "canonical": "Graphometer (Semicircle)",
+      "tier": "deep_cut",
+      "aliases": [
+        "graphometer"
+      ],
+      "detail": "180° brass surveying semicircle with fixed and rotating alidades for triangulation!"
+    },
+    {
+      "canonical": "Armillary Sphere",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Nested graduated celestial rings modeling the ecliptic, equator, and meridian!"
     }
   ]
 }

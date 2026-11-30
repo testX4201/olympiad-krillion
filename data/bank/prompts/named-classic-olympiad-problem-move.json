@@ -337,6 +337,47 @@
         "am gm"
       ],
       "detail": "Bounding a sum below by a geometric mean (or splitting terms with weights)!"
+    },
+    {
+      "canonical": "Infinite Descent",
+      "tier": "plankton",
+      "aliases": [
+        "fermat descent"
+      ],
+      "detail": "Construct a strictly smaller positive integer solution to force a contradiction!"
+    },
+    {
+      "canonical": "Invariant (Check What Never Changes)",
+      "tier": "plankton",
+      "aliases": [
+        "invariant"
+      ],
+      "detail": "Find a parity, mod-3 sum, or coloring quantity conserved by every move!"
+    },
+    {
+      "canonical": "Monovariant (Strictly Increasing/Decreasing Quantity)",
+      "tier": "too_clever",
+      "aliases": [
+        "monovariant"
+      ],
+      "detail": "Prove a process must halt or bound its steps via a strictly monotone quantity!"
+    },
+    {
+      "canonical": "Power of a Point (Radical Axis)",
+      "tier": "plankton",
+      "aliases": [
+        "power of a point",
+        "pop"
+      ],
+      "detail": "Use PA · PB = PC · PD and radical center to prove concyclicity and concurrence!"
+    },
+    {
+      "canonical": "Spiral Similarity (Miquel Point)",
+      "tier": "too_clever",
+      "aliases": [
+        "spiral similarity"
+      ],
+      "detail": "Rotation + homothety sending segment AB to CD — unlocks half of IMO geometry!"
     }
   ]
 }

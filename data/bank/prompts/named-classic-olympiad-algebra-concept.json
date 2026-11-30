@@ -299,6 +299,15 @@
         "triangle inequality"
       ],
       "detail": "The algebraic and metric bound underlying every distance and norm proof!"
+    },
+    {
+      "canonical": "Nesbitt's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "nesbitt inequality",
+        "nesbitts inequality"
+      ],
+      "detail": "a/(b+c) + b/(c+a) + c/(a+b) ≥ 3/2 for positive reals — the gateway olympiad inequality!"
     }
   ],
   "stripSuffixes": [

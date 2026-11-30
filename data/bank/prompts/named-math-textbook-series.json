@@ -266,6 +266,24 @@
       "canonical": "Oxford University Press (Oxford Mathematical Monographs)",
       "tier": "plankton",
       "detail": "Publisher of Hardy & Wright's Number Theory and classic Oxford Graduate Texts!"
+    },
+    {
+      "canonical": "Kvant Selecta (AMS Mathematical World)",
+      "tier": "schooler",
+      "aliases": [
+        "kvant selecta",
+        "kvant"
+      ],
+      "detail": "Iconic Soviet/Russian math-physics magazine problem collections translated by the AMS!"
+    },
+    {
+      "canonical": "Nauka (Fizmatlit Russian Math Series)",
+      "tier": "rare",
+      "aliases": [
+        "nauka",
+        "fizmatlit"
+      ],
+      "detail": "Legendary Soviet scientific publisher behind Sharygin, Prasolov, Yaglom, and Arnol'd!"
     }
   ]
 }

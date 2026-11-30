@@ -567,6 +567,23 @@
         "conways soldiers"
       ],
       "detail": "Peg-jumping solitaire proved by Conway using powers of φ = (√5−1)/2 to be impossible to reach row 5!"
+    },
+    {
+      "canonical": "Northcott's Game",
+      "tier": "rare",
+      "aliases": [
+        "northcott game",
+        "northcotts game"
+      ],
+      "detail": "Chess-like row-sliding game on a strip that is secretly isomorphic to Nim!"
+    },
+    {
+      "canonical": "Silver Dollar Game (de Bruijn's Nim)",
+      "tier": "rare",
+      "aliases": [
+        "silver dollar game"
+      ],
+      "detail": "Coin-sliding game on a strip with a special dollar coin — reduces to Nim via gaps between paired coins!"
     }
   ],
   "stripSuffixes": [

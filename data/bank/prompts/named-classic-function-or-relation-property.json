@@ -275,6 +275,15 @@
         "intermediate value property"
       ],
       "detail": "Hits every value between f(a) and f(b) — held by EVERY derivative even when discontinuous (like sin(1/x)!)!"
+    },
+    {
+      "canonical": "Total Relation (Serial / Complete)",
+      "tier": "schooler",
+      "aliases": [
+        "total",
+        "total relation"
+      ],
+      "detail": "Every element of the domain is related to at least one element (or every pair is comparable)!"
     }
   ]
 }

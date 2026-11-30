@@ -217,6 +217,45 @@
         "prufer sequence"
       ],
       "detail": "Bijection between labeled trees on n vertices and length-(n−2) sequences proving Cayley's n^{n−2}!"
+    },
+    {
+      "canonical": "Möbius Inversion",
+      "tier": "schooler",
+      "aliases": [
+        "mobius inversion"
+      ],
+      "detail": "Inverts divisor or poset sums via the Möbius function μ — generalizes Inclusion-Exclusion!"
+    },
+    {
+      "canonical": "Exponential Generating Functions (EGF)",
+      "tier": "schooler",
+      "aliases": [
+        "exponential generating functions",
+        "egf"
+      ],
+      "detail": "Σ a_n x^n / n! — turns labeled combinatorial product into plain multiplication!"
+    },
+    {
+      "canonical": "Transfer-Matrix Method",
+      "tier": "rare",
+      "aliases": [
+        "transfer matrix method"
+      ],
+      "detail": "Counts grid tilings, walks, and colorings of length n via the trace/powers of a transition matrix!"
+    },
+    {
+      "canonical": "Rook Polynomial",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Counts non-attacking rook placements on restricted boards to solve derangements and ménages!"
+    },
+    {
+      "canonical": "Cycle Index (Pólya Enumeration)",
+      "tier": "rare",
+      "aliases": [
+        "cycle index"
+      ],
+      "detail": "Multivariate polynomial encoding cycle structures of a symmetry group for counting inequivalent colorings!"
     }
   ],
   "stripSuffixes": [

@@ -378,6 +378,15 @@
       "tier": "krillion",
       "detail": "Binary-path representation of every positive rational number in lowest terms.",
       "aliases": []
+    },
+    {
+      "canonical": "Mixed Radix (Factorial / Time Base)",
+      "tier": "schooler",
+      "aliases": [
+        "mixed radix",
+        "mixed base"
+      ],
+      "detail": "Positional system whose base changes at each digit (like days:hours:minutes:seconds or factoradic)!"
     }
   ]
 }

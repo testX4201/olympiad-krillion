@@ -357,6 +357,61 @@
       "canonical": "Courant Institute of Mathematical Sciences (NYU)",
       "tier": "too_clever",
       "detail": "NYU's powerhouse applied-math & PDE institute founded by Richard Courant!"
+    },
+    {
+      "canonical": "Institut des Hautes Études Scientifiques (IHÉS)",
+      "tier": "schooler",
+      "aliases": [
+        "ihes",
+        "institut des hautes etudes scientifiques"
+      ],
+      "detail": "Paris-area research institute where Grothendieck, Deligne, Connes, and Kontsevich reshaped modern math!"
+    },
+    {
+      "canonical": "Isaac Newton Institute for Mathematical Sciences (Cambridge)",
+      "tier": "schooler",
+      "aliases": [
+        "isaac newton institute",
+        "newton institute"
+      ],
+      "detail": "Cambridge's national research institute where Andrew Wiles first announced the proof of Fermat's Last Theorem in 1993!"
+    },
+    {
+      "canonical": "Max Planck Institute for Mathematics (Bonn)",
+      "tier": "schooler",
+      "aliases": [
+        "mpim",
+        "max planck institute for mathematics"
+      ],
+      "detail": "Founded by Friedrich Hirzebruch in Bonn — world hub for number theory, geometry, and topology!"
+    },
+    {
+      "canonical": "Hausdorff Center for Mathematics (Bonn)",
+      "tier": "rare",
+      "aliases": [
+        "hausdorff center",
+        "hausdorff center for mathematics"
+      ],
+      "detail": "Bonn's Cluster of Excellence home to Peter Scholze and the Hausdorff Research Institute!"
+    },
+    {
+      "canonical": "Research Institute for Mathematical Sciences (RIMS, Kyoto)",
+      "tier": "rare",
+      "aliases": [
+        "rims",
+        "rims kyoto",
+        "research institute for mathematical sciences"
+      ],
+      "detail": "Kyoto University's premier math institute home to Sato, Kashiwara, Mori, and Mochizuki!"
+    },
+    {
+      "canonical": "Euler International Mathematical Institute (St. Petersburg)",
+      "tier": "deep_cut",
+      "aliases": [
+        "euler institute",
+        "euler international mathematical institute"
+      ],
+      "detail": "St. Petersburg branch of the Steklov Institute founded by Ludwig Faddeev!"
     }
   ]
 }

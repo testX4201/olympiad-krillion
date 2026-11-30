@@ -260,6 +260,39 @@
         "loop strategy"
       ],
       "detail": "Cycle-following strategy raises 100 prisoners' survival probability from 2⁻¹⁰⁰ to > 31%!"
+    },
+    {
+      "canonical": "Bertrand's Ballot Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "bertrand ballot problem",
+        "ballot problem"
+      ],
+      "detail": "Candidate A (p votes) stays strictly ahead of B (q votes) throughout the count with probability (p−q)/(p+q)!"
+    },
+    {
+      "canonical": "Banach's Matchbox Problem",
+      "tier": "schooler",
+      "aliases": [
+        "banach matchbox problem",
+        "banach's matchbox"
+      ],
+      "detail": "Distribution of matches left in the other pocket when the first pocket is found empty!"
+    },
+    {
+      "canonical": "Problème des Ménages",
+      "tier": "rare",
+      "aliases": [
+        "probleme des menages",
+        "menage problem"
+      ],
+      "detail": "Ways to seat n married couples around a circular table alternating men/women with no spouses adjacent!"
+    },
+    {
+      "canonical": "German Tank Problem",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Estimating total population N from maximum observed serial number m: N̂ = m + m/k − 1!"
     }
   ],
   "matchMode": "text",

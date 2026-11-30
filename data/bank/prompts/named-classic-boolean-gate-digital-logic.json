@@ -281,6 +281,63 @@
         "reed-muller expansion"
       ],
       "detail": "Unique XOR-of-ANDs polynomial over F_2 representing every Boolean function!"
+    },
+    {
+      "canonical": "Consensus Theorem (XY + X'Z + YZ = XY + X'Z)",
+      "tier": "rare",
+      "aliases": [
+        "consensus theorem"
+      ],
+      "detail": "Eliminates redundant consensus terms and static-1 hazards in Boolean circuits!"
+    },
+    {
+      "canonical": "Quine–McCluskey Method",
+      "tier": "schooler",
+      "aliases": [
+        "quine mccluskey",
+        "quine-mccluskey method"
+      ],
+      "detail": "Tabular exact algorithm for minimizing Boolean expressions to minimal sum of products!"
+    },
+    {
+      "canonical": "Don't-Care Condition (X)",
+      "tier": "too_clever",
+      "aliases": [
+        "don't-care condition",
+        "dont care condition",
+        "don't care"
+      ],
+      "detail": "Unreachable input combinations that can be assigned 0 or 1 freely to shrink a Karnaugh map!"
+    },
+    {
+      "canonical": "Carry-Lookahead Adder (CLA)",
+      "tier": "schooler",
+      "aliases": [
+        "carry-lookahead adder",
+        "carry lookahead adder"
+      ],
+      "detail": "Computes carry bits in O(log n) gate depth using propagate P_i and generate G_i signals!"
+    },
+    {
+      "canonical": "Priority Encoder",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Combinational circuit outputting the binary index of the highest-priority active input!"
+    },
+    {
+      "canonical": "Master–Slave Flip-Flop",
+      "tier": "schooler",
+      "aliases": [
+        "master slave flip flop",
+        "master-slave flip-flop"
+      ],
+      "detail": "Two cascaded latches clocked on opposite edges to eliminate race-around oscillation!"
+    },
+    {
+      "canonical": "Mealy Machine",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Finite-state transducer whose outputs depend on BOTH the current state and the current input!"
     }
   ],
   "stripSuffixes": [
