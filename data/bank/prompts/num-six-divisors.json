@@ -1,0 +1,81 @@
+{
+  "id": "num-six-divisors",
+  "title": "Write down a positive integer with exactly 6 positive divisors (p⁵ or p²q)",
+  "scopeNote": "Any integer with τ(n) = 6: either a fifth power of a prime p⁵ (32, 243, …) or p²q (12, 18, 20, 28, 44, 45, 50, …).",
+  "placeholder": "e.g. 12, 18, 20, 28, 32, 45, 243...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "six_divisors",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "n ≤ 45 (12, 18, 20, 28, 32, 44, 45)",
+    "too_clever": "46..150 (50, 52, 63, 68, 75, 98, 99, …)",
+    "schooler": "151..1000 (including 243 = 3⁵!)",
+    "rare": "1001..15000",
+    "deep_cut": "15001..250000",
+    "krillion": "n > 250000"
+  },
+  "answers": [
+    {
+      "canonical": "12",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 3 (divisors 1, 2, 3, 4, 6, 12)."
+    },
+    {
+      "canonical": "18",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2 × 3²."
+    },
+    {
+      "canonical": "20",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 5."
+    },
+    {
+      "canonical": "32",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ (smallest prime fifth power!)."
+    },
+    {
+      "canonical": "50",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2 × 5²."
+    },
+    {
+      "canonical": "75",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "3 × 5²."
+    },
+    {
+      "canonical": "243",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "3⁵."
+    },
+    {
+      "canonical": "3125",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "5⁵."
+    },
+    {
+      "canonical": "16807",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "7⁵."
+    },
+    {
+      "canonical": "371293",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "13⁵."
+    }
+  ]
+}

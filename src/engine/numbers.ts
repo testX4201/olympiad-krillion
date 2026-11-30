@@ -1327,4 +1327,30 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 2 distinct prime factors (${f[0][0]} and ${f[1][0]}).`);
     },
   },
+
+  power_of_seven: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 7 start at 7^0 = 1 (1, 7, 49, 343, 2401, …).');
+      let x = n, k = 0n;
+      while (x % 7n === 0n) { x /= 7n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 7.`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 5n ? 'too_clever' : k <= 8n ? 'schooler' : k <= 12n ? 'rare' : k <= 18n ? 'deep_cut' : 'krillion';
+      return yes(tier, `7^${k} = ${n}.`);
+    },
+  },
+
+  six_divisors: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 12n) return no('Smallest positive integer with 6 positive divisors is 12 = 2² × 3.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 6) return no(`${n} has ${tau} positive divisors, not 6 (needs p⁵ or p²q).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 45n ? 'plankton' : n <= 150n ? 'too_clever' : n <= 1000n ? 'schooler' : n <= 15000n ? 'rare' : n <= 250000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 6 positive divisors.`);
+    },
+  },
 };
