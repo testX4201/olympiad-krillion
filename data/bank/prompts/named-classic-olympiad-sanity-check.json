@@ -13,7 +13,8 @@
       "aliases": [
         "small cases",
         "plug in n=1,2,3",
-        "try small values"
+        "try small values",
+        "plug in simple values"
       ],
       "detail": "Always compute n = 1, 2, 3, 4 by hand before guessing a general formula!"
     },
@@ -97,7 +98,8 @@
       "aliases": [
         "degenerate triangle",
         "collinear points",
-        "limiting case"
+        "limiting case",
+        "check degenerate triangle"
       ],
       "detail": "Push a vertex to infinity or collapse a triangle to a segment to test if your formula survives!"
     },
@@ -107,7 +109,9 @@
       "aliases": [
         "extreme cases",
         "boundary cases",
-        "edge cases"
+        "edge cases",
+        "check boundary values",
+        "check extremal case"
       ],
       "detail": "Test a = 0, a → ∞, or n = 1 to spot hidden constraints!"
     },
