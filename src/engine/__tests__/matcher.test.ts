@@ -432,5 +432,7 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('nine_divisors'), '144').status).toBe('rejected');
     expect(matchAnswer(numPrompt('centered_triangular'), '64').status).toBe('accepted');
     expect(matchAnswer(numPrompt('centered_triangular'), '65').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sum_of_first_k_cubes'), '2025').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sum_of_first_k_cubes'), '2026').status).toBe('rejected');
   });
 });

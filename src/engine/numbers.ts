@@ -1633,4 +1633,19 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = (3×${k}² + 3×${k} + 2)/2 (centered triangular #${k + 1n}).`);
     },
   },
+
+  sum_of_first_k_cubes: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Sums of the first k cubes 1³ + 2³ + … + k³ = (k(k+1)/2)² start at 1 (1, 9, 36, 100, 225, 441, 784, 1296, 2025, …).');
+      const s = isqrt(n);
+      if (s * s !== n) return no(`${n} is not a perfect square, so it cannot equal (k(k+1)/2)² (Nicomachus's Theorem!).`);
+      const d = 8n * s + 1n;
+      const r = isqrt(d);
+      if (r * r !== d || (r - 1n) % 2n !== 0n) return no(`${n} = ${s}², but ${s} is not a triangular number k(k+1)/2.`);
+      const k = (r - 1n) / 2n;
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 10n ? 'too_clever' : k <= 20n ? 'schooler' : k <= 50n ? 'rare' : k <= 200n ? 'deep_cut' : 'krillion';
+      return yes(tier, `1³ + 2³ + … + ${k}³ = ${s}² = ${n}${k === 9n ? ' (the year 2025!)' : ''}.`);
+    },
+  },
 };

@@ -1,0 +1,93 @@
+{
+  "id": "num-sum-of-first-k-cubes",
+  "title": "Write down a sum of the first k cubes 1³ + 2³ + … + k³ = (k(k+1)/2)²",
+  "scopeNote": "Squared triangular numbers (Nicomachus's Theorem): 1, 9, 36, 100, 225, 441, 784, 1296, 2025 = 45², 3025, …",
+  "placeholder": "e.g. 9, 36, 100, 225, 441, 1296, 2025...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "sum_of_first_k_cubes",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 5 (1, 9, 36, 100, 225)",
+    "too_clever": "6 ≤ k ≤ 10 (441, 784, 1296, 2025, 3025)",
+    "schooler": "11 ≤ k ≤ 20",
+    "rare": "21 ≤ k ≤ 50",
+    "deep_cut": "51 ≤ k ≤ 200",
+    "krillion": "k > 200"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1³ = 1²."
+    },
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1³ + 2³ = 3²."
+    },
+    {
+      "canonical": "36",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1³ + 2³ + 3³ = 6²."
+    },
+    {
+      "canonical": "100",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1³ + … + 4³ = 10²."
+    },
+    {
+      "canonical": "225",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1³ + … + 5³ = 15²."
+    },
+    {
+      "canonical": "441",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "1³ + … + 6³ = 21²."
+    },
+    {
+      "canonical": "2025",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "1³ + … + 9³ = 45² (the year 2025!)."
+    },
+    {
+      "canonical": "3025",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "1³ + … + 10³ = 55²."
+    },
+    {
+      "canonical": "44100",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "1³ + … + 20³ = 210²."
+    },
+    {
+      "canonical": "1625625",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "1³ + … + 50³ = 1275²."
+    },
+    {
+      "canonical": "25502500",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "1³ + … + 100³ = 5050²."
+    },
+    {
+      "canonical": "250500250000",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1³ + … + 1000³ = 500500²."
+    }
+  ]
+}
