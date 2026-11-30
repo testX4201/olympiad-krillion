@@ -916,4 +916,32 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `3^${k} = ${n}.`);
     },
   },
+
+  four_divisors: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 6n) return no('Smallest positive integer with 4 divisors is 6 (1, 2, 3, 6).');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 4) return no(`${n} has ${tau} positive divisors, not 4.`);
+      const isCube = f.length === 1 && f[0][1] === 3;
+      const desc = isCube ? `${f[0][0]}³` : `${f[0][0]} × ${f[1][0]}`;
+      const tier: Tier = n <= 15n ? 'plankton' : n <= 50n ? 'too_clever' : n <= 300n ? 'schooler' : n <= 5000n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 4 positive divisors.`);
+    },
+  },
+
+  square_plus_one: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Numbers of the form k² + 1 (k ≥ 1) start at 2 (2, 5, 10, 17, 26, …).');
+      const m = n - 1n;
+      const r = isqrt(m);
+      if (r * r !== m) return no(`${n} − 1 = ${m} is not a perfect square.`);
+      const prime = isPrime(n);
+      const tier: Tier = r <= 5n ? 'plankton' : r <= 12n ? 'too_clever' : r <= 30n ? 'schooler' : r <= 100n ? 'rare' : r <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${r}² + 1${prime ? ' (prime!)' : ''}.`);
+    },
+  },
 };

@@ -338,5 +338,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('perfect_square'), '9802').status).toBe('rejected');
     expect(matchAnswer(numPrompt('power_of_three'), '19683').status).toBe('accepted');
     expect(matchAnswer(numPrompt('power_of_three'), '19684').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('four_divisors'), '27').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('four_divisors'), '12').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_plus_one'), '257').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_plus_one'), '258').status).toBe('rejected');
   });
 });
