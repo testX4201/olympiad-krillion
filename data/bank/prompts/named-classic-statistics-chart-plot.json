@@ -274,6 +274,148 @@
         "multivariate faces"
       ],
       "detail": "Maps high-dimensional data features onto cartoon face shapes (eyes, nose, mouth) exploiting human facial recognition!"
+    },
+    {
+      "canonical": "Number Line",
+      "tier": "plankton",
+      "aliases": [
+        "real line"
+      ],
+      "detail": "1D geometric line displaying every real number in order."
+    },
+    {
+      "canonical": "Cartesian Plane",
+      "tier": "plankton",
+      "aliases": [
+        "coordinate plane",
+        "xy plane"
+      ],
+      "detail": "2D orthogonal (x, y) grid uniting algebra and geometry!"
+    },
+    {
+      "canonical": "Argand Diagram",
+      "tier": "too_clever",
+      "aliases": [
+        "complex plane"
+      ],
+      "detail": "Plots complex numbers z = a + bi with real horizontal axis and imaginary vertical axis!"
+    },
+    {
+      "canonical": "Unit Circle",
+      "tier": "plankton",
+      "aliases": [
+        "trig circle"
+      ],
+      "detail": "Radius-1 circle encoding (cos θ, sin θ) for every angle θ!"
+    },
+    {
+      "canonical": "Hasse Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "poset diagram"
+      ],
+      "detail": "Draws a partially ordered set with transitive edges stripped away (e.g. divisor lattice of 12!)."
+    },
+    {
+      "canonical": "Cayley Table",
+      "tier": "too_clever",
+      "aliases": [
+        "multiplication table",
+        "group table"
+      ],
+      "detail": "Square grid showing every product a * b in a finite group (always a Latin square!)!"
+    },
+    {
+      "canonical": "Cayley Graph",
+      "tier": "schooler",
+      "aliases": [
+        "group graph"
+      ],
+      "detail": "Colored directed graph showing how generators move elements around a group!"
+    },
+    {
+      "canonical": "Karnaugh Map",
+      "tier": "schooler",
+      "aliases": [
+        "k-map",
+        "truth table"
+      ],
+      "detail": "Gray-code grid simplifying Boolean logic expressions visually by circling powers-of-two blocks!"
+    },
+    {
+      "canonical": "Bifurcation Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "logistic map diagram",
+        "feigenbaum diagram"
+      ],
+      "detail": "Iconic period-doubling cascade into chaos for x_{n+1} = r x_n (1 − x_n)!"
+    },
+    {
+      "canonical": "Cobweb Plot",
+      "tier": "schooler",
+      "aliases": [
+        "verhulst diagram"
+      ],
+      "detail": "Bounces vertically to y = f(x) and horizontally to y = x to visualize iterated-function orbits!"
+    },
+    {
+      "canonical": "Commutative Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "arrow diagram"
+      ],
+      "detail": "Directed graph of objects and morphisms where every path with the same endpoints composes to the SAME map!"
+    },
+    {
+      "canonical": "Young Diagram",
+      "tier": "rare",
+      "aliases": [
+        "ferrers diagram"
+      ],
+      "detail": "Rows of boxes representing an integer partition — stars in Hook Length Formula and RSK!"
+    },
+    {
+      "canonical": "Dynkin Diagram",
+      "tier": "deep_cut",
+      "aliases": [
+        "coxeter-dynkin diagram"
+      ],
+      "detail": "Tiny node-and-edge graphs classifying ALL finite reflection groups and simple Lie algebras (A_n, B_n, C_n, D_n, E_6, E_7, E_8)!"
+    },
+    {
+      "canonical": "Penrose Diagram",
+      "tier": "krillion",
+      "aliases": [
+        "conformal diagram"
+      ],
+      "detail": "Conformal map compactifying ALL of infinite spacetime (including black hole horizons!) onto a finite diamond!"
+    },
+    {
+      "canonical": "Bell Curve",
+      "tier": "plankton",
+      "aliases": [
+        "normal curve",
+        "gaussian curve"
+      ],
+      "detail": "Symmetric bell-shaped density of the normal distribution."
+    },
+    {
+      "canonical": "Voronoi Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "voronoi tessellation",
+        "dirichlet tessellation"
+      ],
+      "detail": "Partitions the plane into regions closest to each seed point!"
+    },
+    {
+      "canonical": "Delaunay Triangulation",
+      "tier": "schooler",
+      "aliases": [
+        "delaunay"
+      ],
+      "detail": "Dual of the Voronoi diagram — maximizes the minimum triangle angle!"
     }
   ]
 }

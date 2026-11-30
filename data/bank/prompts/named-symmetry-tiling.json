@@ -350,6 +350,138 @@
         "60-120 rhombus tiling"
       ],
       "detail": "Classic isometric-cube optical illusion tiling of the plane by 60°–120° rhombi!"
+    },
+    {
+      "canonical": "Scale Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "self-similarity",
+        "dilation symmetry"
+      ],
+      "detail": "Zooming in reveals exact smaller copies of the whole (signature of fractals!)!"
+    },
+    {
+      "canonical": "Polyhedral Symmetry",
+      "tier": "too_clever",
+      "aliases": [
+        "tetrahedral symmetry",
+        "octahedral symmetry",
+        "icosahedral symmetry"
+      ],
+      "detail": "3D rotational groups of the Platonic solids: A_4 (size 12), S_4 (size 24), and A_5 (size 60)!"
+    },
+    {
+      "canonical": "Crystallographic Restriction Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "2 3 4 6 fold restriction"
+      ],
+      "detail": "Proves a periodic 2D/3D crystal lattice can ONLY have 2-, 3-, 4-, or 6-fold rotational symmetry — NEVER 5-fold!"
+    },
+    {
+      "canonical": "Bieberbach's Theorem (230 Space Groups)",
+      "tier": "krillion",
+      "aliases": [
+        "230 space groups",
+        "3d crystallographic groups"
+      ],
+      "detail": "In every dimension n there are only FINITELY many crystallographic space groups (17 in 2D, 230 in 3D, 4,894 in 4D)!"
+    },
+    {
+      "canonical": "Dilation",
+      "tier": "plankton",
+      "aliases": [
+        "homothety",
+        "scaling",
+        "enlargement"
+      ],
+      "detail": "Scales all distances from a center O by a constant ratio k — maps every line to a parallel line!"
+    },
+    {
+      "canonical": "Shear",
+      "tier": "too_clever",
+      "aliases": [
+        "shear transformation",
+        "transvection"
+      ],
+      "detail": "Slides parallel layers proportionally to distance — preserves ALL areas and volumes!"
+    },
+    {
+      "canonical": "Inversion",
+      "tier": "too_clever",
+      "aliases": [
+        "circle inversion",
+        "inversive transformation"
+      ],
+      "detail": "Maps P → P' with OP · OP' = R² — turns circles through O into straight lines and preserves angles!"
+    },
+    {
+      "canonical": "Spiral Similarity",
+      "tier": "too_clever",
+      "aliases": [
+        "dilative rotation",
+        "rotational homothety"
+      ],
+      "detail": "Rotation + homothety about the same center — #1 modern olympiad geometry weapon (Miquel point!)!"
+    },
+    {
+      "canonical": "Point Reflection",
+      "tier": "plankton",
+      "aliases": [
+        "half-turn"
+      ],
+      "detail": "180° rotation about a center M: sends every point P to 2M − P!"
+    },
+    {
+      "canonical": "Isometry",
+      "tier": "plankton",
+      "aliases": [
+        "rigid motion",
+        "congruence transformation"
+      ],
+      "detail": "Transformation preserving ALL distances between points."
+    },
+    {
+      "canonical": "Similarity Transformation",
+      "tier": "plankton",
+      "aliases": [
+        "similarity"
+      ],
+      "detail": "Transformation preserving all angles and scaling all distances by a constant k."
+    },
+    {
+      "canonical": "Affine Transformation",
+      "tier": "too_clever",
+      "aliases": [
+        "linear transformation"
+      ],
+      "detail": "Maps x ↦ Ax + b — preserves parallel lines, midpoints, and area ratios!"
+    },
+    {
+      "canonical": "Projective Transformation",
+      "tier": "schooler",
+      "aliases": [
+        "homography",
+        "collineation",
+        "mobius transformation"
+      ],
+      "detail": "Preserves collinearity and cross-ratios — sends any quad to a square or any conic to a circle!"
+    },
+    {
+      "canonical": "Einstein Tile",
+      "tier": "schooler",
+      "aliases": [
+        "the hat tile"
+      ],
+      "detail": "2023 breakthrough ('ein Stein' = one stone): a SINGLE 13-sided polygon that tiles the plane ONLY aperiodically!"
+    },
+    {
+      "canonical": "Crystallographic Space Group",
+      "tier": "deep_cut",
+      "aliases": [
+        "bravais lattice"
+      ],
+      "detail": "There are EXACTLY 230 3D crystal symmetry groups classifying every mineral lattice in nature!"
     }
   ]
 }
