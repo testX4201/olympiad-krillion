@@ -11,12 +11,14 @@
     {
       "canonical": "Nim",
       "tier": "plankton",
-      "detail": "Foundation of impartial game theory (Sprague-Grundy theorem)."
+      "detail": "Foundation of impartial game theory (Sprague-Grundy theorem).",
+      "aliases": []
     },
     {
       "canonical": "Chess",
       "tier": "plankton",
-      "detail": "Classic two-player perfect-information strategy game."
+      "detail": "Classic two-player perfect-information strategy game.",
+      "aliases": []
     },
     {
       "canonical": "Tic-Tac-Toe",
@@ -29,37 +31,44 @@
     {
       "canonical": "Go",
       "tier": "plankton",
-      "detail": "Ancient territory game that inspired Conway's surreal numbers."
+      "detail": "Ancient territory game that inspired Conway's surreal numbers.",
+      "aliases": []
     },
     {
       "canonical": "Hex",
       "tier": "too_clever",
-      "detail": "Connection game on a rhombic hex board; first player wins by strategy stealing."
+      "detail": "Connection game on a rhombic hex board; first player wins by strategy stealing.",
+      "aliases": []
     },
     {
       "canonical": "Dots and Boxes",
       "tier": "too_clever",
-      "detail": "Classic pencil-and-paper loony endgame game analyzed in Winning Ways."
+      "detail": "Classic pencil-and-paper loony endgame game analyzed in Winning Ways.",
+      "aliases": []
     },
     {
       "canonical": "Connect Four",
       "tier": "too_clever",
-      "detail": "7x6 vertical four-in-a-row, solved as a first-player win (1988)."
+      "detail": "7x6 vertical four-in-a-row, solved as a first-player win (1988).",
+      "aliases": []
     },
     {
       "canonical": "Chomp",
       "tier": "schooler",
-      "detail": "Chocolate-bar grid game; first player wins non-constructively by strategy stealing."
+      "detail": "Chocolate-bar grid game; first player wins non-constructively by strategy stealing.",
+      "aliases": []
     },
     {
       "canonical": "Sprouts",
       "tier": "schooler",
-      "detail": "John Conway & Michael Paterson's topological pencil-and-paper game."
+      "detail": "John Conway & Michael Paterson's topological pencil-and-paper game.",
+      "aliases": []
     },
     {
       "canonical": "Hackenbush",
       "tier": "schooler",
-      "detail": "Graph-chopping game modeling dyadic rationals and surreal numbers."
+      "detail": "Graph-chopping game modeling dyadic rationals and surreal numbers.",
+      "aliases": []
     },
     {
       "canonical": "Wythoff's Game",
@@ -96,7 +105,8 @@
     {
       "canonical": "Kayles",
       "tier": "rare",
-      "detail": "Bowling-pin impartial game with periodic nim-values."
+      "detail": "Bowling-pin impartial game with periodic nim-values.",
+      "aliases": []
     },
     {
       "canonical": "Bridg-It",
@@ -110,39 +120,43 @@
       "canonical": "Misère Nim",
       "tier": "rare",
       "detail": "Last player to move loses; same strategy as Nim except near the end.",
-      "aliases": [
-        "Misere Nim"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Sylver Coinage",
       "tier": "deep_cut",
-      "detail": "Conway's number-theory game of naming positive integers not expressible as sums."
+      "detail": "Conway's number-theory game of naming positive integers not expressible as sums.",
+      "aliases": []
     },
     {
       "canonical": "Toads and Frogs",
       "tier": "deep_cut",
-      "detail": "Conway's 1D sliding/jumping game producing fractional game values."
+      "detail": "Conway's 1D sliding/jumping game producing fractional game values.",
+      "aliases": []
     },
     {
       "canonical": "Phutball",
       "tier": "deep_cut",
-      "detail": "Conway's Philosopher's Football; checking a 1-move win is NP-complete."
+      "detail": "Conway's Philosopher's Football; checking a 1-move win is NP-complete.",
+      "aliases": []
     },
     {
       "canonical": "Maker-Breaker Game",
       "tier": "deep_cut",
-      "detail": "Positional game on a hypergraph (Erdős-Selfridge theorem)."
+      "detail": "Positional game on a hypergraph (Erdős-Selfridge theorem).",
+      "aliases": []
     },
     {
       "canonical": "Cops and Robbers",
       "tier": "krillion",
-      "detail": "Pursuit-evasion graph game defining the cop number of a graph."
+      "detail": "Pursuit-evasion graph game defining the cop number of a graph.",
+      "aliases": []
     },
     {
       "canonical": "Rengo Kriegspiel",
       "tier": "krillion",
-      "detail": "Hidden-information Go variant; or Kriegspiel chess."
+      "detail": "Hidden-information Go variant; or Kriegspiel chess.",
+      "aliases": []
     },
     {
       "canonical": "Turning Turtles",

@@ -11,7 +11,8 @@
     {
       "canonical": "Angle Chasing",
       "tier": "plankton",
-      "detail": "Tracking equal and supplementary angles around triangles and cyclic quads."
+      "detail": "Tracking equal and supplementary angles around triangles and cyclic quads.",
+      "aliases": []
     },
     {
       "canonical": "Similar Triangles",
@@ -64,12 +65,14 @@
     {
       "canonical": "Inversion",
       "tier": "too_clever",
-      "detail": "Circle inversion swapping lines and circles to untangle tangencies."
+      "detail": "Circle inversion swapping lines and circles to untangle tangencies.",
+      "aliases": []
     },
     {
       "canonical": "Spiral Similarity",
       "tier": "schooler",
-      "detail": "Rotation + homothety centered at the Miquel point."
+      "detail": "Rotation + homothety centered at the Miquel point.",
+      "aliases": []
     },
     {
       "canonical": "Coordinate Bashing",
@@ -110,12 +113,14 @@
     {
       "canonical": "Phantom Points",
       "tier": "schooler",
-      "detail": "Redefining a point by its desired property and proving it coincides with the original."
+      "detail": "Redefining a point by its desired property and proving it coincides with the original.",
+      "aliases": []
     },
     {
       "canonical": "Mass Points",
       "tier": "schooler",
-      "detail": "Center-of-mass lever weights for cevian ratios."
+      "detail": "Center-of-mass lever weights for cevian ratios.",
+      "aliases": []
     },
     {
       "canonical": "Projective Geometry",
@@ -144,15 +149,15 @@
     {
       "canonical": "Reflection",
       "tier": "rare",
-      "detail": "Reflecting points/lines across a side or angle bisector (e.g. reflecting H onto the circumcircle!)."
+      "detail": "Reflecting points/lines across a side or angle bisector (e.g. reflecting H onto the circumcircle!).",
+      "aliases": []
     },
     {
       "canonical": "Sqrt-bc Inversion",
       "tier": "deep_cut",
       "detail": "Inversion centered at A with radius sqrt(AB * AC) composed with angle-bisector reflection.",
       "aliases": [
-        "Inversion + reflection",
-        "sqrt(bc) inversion"
+        "Inversion + reflection"
       ]
     },
     {
@@ -166,17 +171,20 @@
     {
       "canonical": "Isogonal Conjugation",
       "tier": "deep_cut",
-      "detail": "Reflecting cevians across angle bisectors (O <-> H, G <-> K)."
+      "detail": "Reflecting cevians across angle bisectors (O <-> H, G <-> K).",
+      "aliases": []
     },
     {
       "canonical": "Poles and Polars",
       "tier": "deep_cut",
-      "detail": "La Hire's theorem and Brokard's theorem for cyclic quads."
+      "detail": "La Hire's theorem and Brokard's theorem for cyclic quads.",
+      "aliases": []
     },
     {
       "canonical": "Pascal's Theorem",
       "tier": "krillion",
-      "detail": "Collinearity of opposite side intersections of an inscribed hexagon."
+      "detail": "Collinearity of opposite side intersections of an inscribed hexagon.",
+      "aliases": []
     },
     {
       "canonical": "Desargues's Involution Theorem",
@@ -189,7 +197,8 @@
     {
       "canonical": "DDIT",
       "tier": "krillion",
-      "detail": "Dual Desargues Involution Theorem for lines tangent to a conic."
+      "detail": "Dual Desargues Involution Theorem for lines tangent to a conic.",
+      "aliases": []
     },
     {
       "canonical": "Menelaus's Theorem",

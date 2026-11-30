@@ -99,7 +99,8 @@
     {
       "canonical": "Euler's Proof of Infinite Primes",
       "tier": "rare",
-      "detail": "Divergence of sum 1/p via the Euler product of the harmonic series."
+      "detail": "Divergence of sum 1/p via the Euler product of the harmonic series.",
+      "aliases": []
     },
     {
       "canonical": "Furstenberg's Proof of Infinite Primes",
@@ -162,7 +163,8 @@
     {
       "canonical": "Kelly's Proof of Sylvester-Gallai",
       "tier": "deep_cut",
-      "detail": "Minimal point-line distance extremal proof of the Sylvester-Gallai theorem."
+      "detail": "Minimal point-line distance extremal proof of the Sylvester-Gallai theorem.",
+      "aliases": []
     },
     {
       "canonical": "Brouwer Fixed-Point via Sperner's Lemma",
@@ -208,9 +210,7 @@
       "canonical": "Gödel's Incompleteness Proof",
       "tier": "too_clever",
       "detail": "1931 Gödel numbering & self-referential sentence G proving incompleteness.",
-      "aliases": [
-        "Godel's incompleteness proof"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Euler's Proof of the Polyhedron Formula",

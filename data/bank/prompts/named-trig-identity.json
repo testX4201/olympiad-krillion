@@ -17,7 +17,8 @@
     {
       "canonical": "Pythagorean Identity",
       "tier": "plankton",
-      "detail": "sin^2(x) + cos^2(x) = 1."
+      "detail": "sin^2(x) + cos^2(x) = 1.",
+      "aliases": []
     },
     {
       "canonical": "Law of Sines",
@@ -71,7 +72,8 @@
     {
       "canonical": "Euler's Formula",
       "tier": "too_clever",
-      "detail": "e^{ix} = cos x + i sin x."
+      "detail": "e^{ix} = cos x + i sin x.",
+      "aliases": []
     },
     {
       "canonical": "Sum-to-Product",
@@ -79,8 +81,7 @@
       "detail": "sin a + sin b = 2 sin((a+b)/2) cos((a-b)/2), etc.",
       "aliases": [
         "Prosthaphaeresis",
-        "Sum-to-product formula",
-        "Sum to product"
+        "Sum-to-product formula"
       ]
     },
     {
@@ -88,8 +89,7 @@
       "tier": "schooler",
       "detail": "2 sin a cos b = sin(a+b) + sin(a-b), etc.",
       "aliases": [
-        "Product-to-sum formula",
-        "Product to sum"
+        "Product-to-sum formula"
       ]
     },
     {
@@ -119,7 +119,8 @@
     {
       "canonical": "Mollweide's Formula",
       "tier": "rare",
-      "detail": "(a + b)/c = cos((A - B)/2) / sin(C/2)."
+      "detail": "(a + b)/c = cos((A - B)/2) / sin(C/2).",
+      "aliases": []
     },
     {
       "canonical": "Tangent Sum in a Triangle",
@@ -132,12 +133,14 @@
     {
       "canonical": "Morrie's Law",
       "tier": "deep_cut",
-      "detail": "cos(20 deg) cos(40 deg) cos(80 deg) = 1/8."
+      "detail": "cos(20 deg) cos(40 deg) cos(80 deg) = 1/8.",
+      "aliases": []
     },
     {
       "canonical": "Law of Cotangents",
       "tier": "deep_cut",
-      "detail": "cot(A/2) / (s - a) = 1 / r in a triangle."
+      "detail": "cot(A/2) / (s - a) = 1 / r in a triangle.",
+      "aliases": []
     },
     {
       "canonical": "Lagrange's Trigonometric Identities",
@@ -151,20 +154,20 @@
     {
       "canonical": "Hermite's Cotangent Identity",
       "tier": "krillion",
-      "detail": "sum cot(x - a_k) prod cot(a_k - a_j) identity."
+      "detail": "sum cot(x - a_k) prod cot(a_k - a_j) identity.",
+      "aliases": []
     },
     {
       "canonical": "Viète's Formula",
       "tier": "krillion",
       "detail": "Infinite nested-radical cosine product for 2/pi.",
-      "aliases": [
-        "Viete's formula"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Spherical Law of Cosines",
       "tier": "krillion",
-      "detail": "cos c = cos a cos b + sin a sin b cos C on a unit sphere."
+      "detail": "cos c = cos a cos b + sin a sin b cos C on a unit sphere.",
+      "aliases": []
     },
     {
       "canonical": "Cofunction Identity",

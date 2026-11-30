@@ -37,7 +37,8 @@
     {
       "canonical": "Power Series",
       "tier": "plankton",
-      "detail": "Infinite polynomial sum a_n (x - c)^n."
+      "detail": "Infinite polynomial sum a_n (x - c)^n.",
+      "aliases": []
     },
     {
       "canonical": "Convergent Sequence",
@@ -58,12 +59,14 @@
     {
       "canonical": "Alternating Series",
       "tier": "too_clever",
-      "detail": "Series whose terms alternate in sign (+, -, +, -)."
+      "detail": "Series whose terms alternate in sign (+, -, +, -).",
+      "aliases": []
     },
     {
       "canonical": "Linear Recurrence",
       "tier": "too_clever",
-      "detail": "a_n = c_1 a_{n-1} + ... + c_k a_{n-k} solved via its characteristic polynomial."
+      "detail": "a_n = c_1 a_{n-1} + ... + c_k a_{n-k} solved via its characteristic polynomial.",
+      "aliases": []
     },
     {
       "canonical": "Generating Function",
@@ -86,22 +89,26 @@
     {
       "canonical": "Cauchy Sequence",
       "tier": "schooler",
-      "detail": "Terms become arbitrarily close to each other: |a_m - a_n| < eps."
+      "detail": "Terms become arbitrarily close to each other: |a_m - a_n| < eps.",
+      "aliases": []
     },
     {
       "canonical": "Monotone Sequence",
       "tier": "schooler",
-      "detail": "Entirely non-decreasing or non-increasing sequence."
+      "detail": "Entirely non-decreasing or non-increasing sequence.",
+      "aliases": []
     },
     {
       "canonical": "Periodic Sequence",
       "tier": "schooler",
-      "detail": "Repeats with fixed period T: a_{n+T} = a_n."
+      "detail": "Repeats with fixed period T: a_{n+T} = a_n.",
+      "aliases": []
     },
     {
       "canonical": "Subsequence",
       "tier": "schooler",
-      "detail": "Sequence formed by deleting some terms without changing order."
+      "detail": "Sequence formed by deleting some terms without changing order.",
+      "aliases": []
     },
     {
       "canonical": "Taylor Series",
@@ -114,22 +121,26 @@
     {
       "canonical": "Fourier Series",
       "tier": "schooler",
-      "detail": "Decomposing a periodic function into sines and cosines."
+      "detail": "Decomposing a periodic function into sines and cosines.",
+      "aliases": []
     },
     {
       "canonical": "p-Series",
       "tier": "rare",
-      "detail": "sum 1/n^p: converges iff p > 1."
+      "detail": "sum 1/n^p: converges iff p > 1.",
+      "aliases": []
     },
     {
       "canonical": "Absolute Convergence",
       "tier": "rare",
-      "detail": "sum |a_n| converges, allowing arbitrary rearrangement of terms."
+      "detail": "sum |a_n| converges, allowing arbitrary rearrangement of terms.",
+      "aliases": []
     },
     {
       "canonical": "Conditional Convergence",
       "tier": "rare",
-      "detail": "sum a_n converges but sum |a_n| diverges (Riemann rearrangement theorem applies!)."
+      "detail": "sum a_n converges but sum |a_n| diverges (Riemann rearrangement theorem applies!).",
+      "aliases": []
     },
     {
       "canonical": "Arithmetic-Geometric Progression",
@@ -142,50 +153,56 @@
     {
       "canonical": "Master Theorem",
       "tier": "rare",
-      "detail": "Asymptotic solver for divide-and-conquer recurrences T(n) = a T(n/b) + f(n)."
+      "detail": "Asymptotic solver for divide-and-conquer recurrences T(n) = a T(n/b) + f(n).",
+      "aliases": []
     },
     {
       "canonical": "Dirichlet Series",
       "tier": "deep_cut",
-      "detail": "sum a_n / n^s, central to analytic number theory."
+      "detail": "sum a_n / n^s, central to analytic number theory.",
+      "aliases": []
     },
     {
       "canonical": "Formal Power Series",
       "tier": "deep_cut",
-      "detail": "Algebraic ring R[[x]] treating power series without worrying about convergence."
+      "detail": "Algebraic ring R[[x]] treating power series without worrying about convergence.",
+      "aliases": []
     },
     {
       "canonical": "Akra-Bazzi Method",
       "tier": "krillion",
-      "detail": "Generalization of the Master Theorem to unequal divide-and-conquer subproblems."
+      "detail": "Generalization of the Master Theorem to unequal divide-and-conquer subproblems.",
+      "aliases": []
     },
     {
       "canonical": "Cesàro Summation",
       "tier": "krillion",
       "detail": "Assigns a generalized sum via the limit of averages of partial sums.",
-      "aliases": [
-        "Cesaro summation"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Borel Summation",
       "tier": "krillion",
-      "detail": "Resummation method giving finite values to factorially divergent asymptotic series."
+      "detail": "Resummation method giving finite values to factorially divergent asymptotic series.",
+      "aliases": []
     },
     {
       "canonical": "Fibonacci Sequence",
       "tier": "plankton",
-      "detail": "F_n = F_{n-1} + F_{n-2}: most famous linear recurrence."
+      "detail": "F_n = F_{n-1} + F_{n-2}: most famous linear recurrence.",
+      "aliases": []
     },
     {
       "canonical": "Telescoping Series",
       "tier": "too_clever",
-      "detail": "Series whose partial sums cancel term by term."
+      "detail": "Series whose partial sums cancel term by term.",
+      "aliases": []
     },
     {
       "canonical": "Recurrence Relation",
       "tier": "plankton",
-      "detail": "Equation defining each term of a sequence from preceding terms."
+      "detail": "Equation defining each term of a sequence from preceding terms.",
+      "aliases": []
     }
   ]
 }

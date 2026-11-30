@@ -43,12 +43,14 @@
     {
       "canonical": "Alcumus",
       "tier": "too_clever",
-      "detail": "AoPS adaptive practice system."
+      "detail": "AoPS adaptive practice system.",
+      "aliases": []
     },
     {
       "canonical": "Project Euler",
       "tier": "too_clever",
-      "detail": "Classic math + programming problem archive."
+      "detail": "Classic math + programming problem archive.",
+      "aliases": []
     },
     {
       "canonical": "IMO Official",
@@ -101,14 +103,14 @@
       "tier": "schooler",
       "detail": "AoPS real-time countdown math game.",
       "aliases": [
-        "FTW",
-        "FTW!"
+        "FTW"
       ]
     },
     {
       "canonical": "Numberphile",
       "tier": "schooler",
-      "detail": "Popular math video channel hosted by Brady Haran."
+      "detail": "Popular math video channel hosted by Brady Haran.",
+      "aliases": []
     },
     {
       "canonical": "Encyclopedia of Triangle Centers",
@@ -121,37 +123,44 @@
     {
       "canonical": "Cut-the-Knot",
       "tier": "rare",
-      "detail": "Alexander Bogomolny's classic interactive math miscellany."
+      "detail": "Alexander Bogomolny's classic interactive math miscellany.",
+      "aliases": []
     },
     {
       "canonical": "ProofWiki",
       "tier": "rare",
-      "detail": "Collaborative compendium of mathematical proofs."
+      "detail": "Collaborative compendium of mathematical proofs.",
+      "aliases": []
     },
     {
       "canonical": "Mathigon",
       "tier": "rare",
-      "detail": "Interactive mathematics textbook and Polypad."
+      "detail": "Interactive mathematics textbook and Polypad.",
+      "aliases": []
     },
     {
       "canonical": "nLab",
       "tier": "deep_cut",
-      "detail": "Wiki for category theory, homotopy theory, and higher math."
+      "detail": "Wiki for category theory, homotopy theory, and higher math.",
+      "aliases": []
     },
     {
       "canonical": "LMFDB",
       "tier": "deep_cut",
-      "detail": "L-functions and Modular Forms Database."
+      "detail": "L-functions and Modular Forms Database.",
+      "aliases": []
     },
     {
       "canonical": "Stacks Project",
       "tier": "deep_cut",
-      "detail": "Open-source algebraic geometry textbook and reference."
+      "detail": "Open-source algebraic geometry textbook and reference.",
+      "aliases": []
     },
     {
       "canonical": "IMO Compendium",
       "tier": "deep_cut",
-      "detail": "Archive of IMO and shortlist problems (also a famous book)."
+      "detail": "Archive of IMO and shortlist problems (also a famous book).",
+      "aliases": []
     },
     {
       "canonical": "Cubic in the Triangle Plane",
@@ -174,14 +183,13 @@
       "canonical": "MathCounts Trainer",
       "tier": "krillion",
       "detail": "AoPS MATHCOUNTS training tool.",
-      "aliases": [
-        "MATHCOUNTS Trainer"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Khan Academy",
       "tier": "plankton",
-      "detail": "Free online math lessons and practice exercises."
+      "detail": "Free online math lessons and practice exercises.",
+      "aliases": []
     },
     {
       "canonical": "MAA AMC",

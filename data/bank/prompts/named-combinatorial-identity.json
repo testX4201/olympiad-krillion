@@ -97,7 +97,8 @@
     {
       "canonical": "Handshaking Lemma",
       "tier": "schooler",
-      "detail": "Sum of vertex degrees in any graph equals 2|E|."
+      "detail": "Sum of vertex degrees in any graph equals 2|E|.",
+      "aliases": []
     },
     {
       "canonical": "Euler's Polyhedral Formula",
@@ -131,8 +132,7 @@
       "aliases": [
         "cayley tree formula",
         "prufer bijection",
-        "prufer code",
-        "prüfer code"
+        "prufer code"
       ]
     },
     {
@@ -147,9 +147,7 @@
       "canonical": "Möbius Inversion",
       "tier": "rare",
       "detail": "g(n) = sum_{d|n} f(d) iff f(n) = sum_{d|n} mu(d) g(n/d).",
-      "aliases": [
-        "Mobius inversion"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Hook Length Formula",
@@ -162,32 +160,38 @@
     {
       "canonical": "Dixon's Identity",
       "tier": "deep_cut",
-      "detail": "sum (-1)^k C(2n, n+k)^3 = (3n)! / (n!)^3."
+      "detail": "sum (-1)^k C(2n, n+k)^3 = (3n)! / (n!)^3.",
+      "aliases": []
     },
     {
       "canonical": "Euler's Pentagonal Number Theorem",
       "tier": "deep_cut",
-      "detail": "prod (1 - x^k) = sum (-1)^m x^{m(3m-1)/2}, giving the partition recurrence."
+      "detail": "prod (1 - x^k) = sum (-1)^m x^{m(3m-1)/2}, giving the partition recurrence.",
+      "aliases": []
     },
     {
       "canonical": "Stirling's Approximation",
       "tier": "deep_cut",
-      "detail": "n! ~ sqrt(2 pi n) (n/e)^n."
+      "detail": "n! ~ sqrt(2 pi n) (n/e)^n.",
+      "aliases": []
     },
     {
       "canonical": "Jacobi Triple Product",
       "tier": "krillion",
-      "detail": "Fundamental q-series identity linking infinite products and theta series."
+      "detail": "Fundamental q-series identity linking infinite products and theta series.",
+      "aliases": []
     },
     {
       "canonical": "Rogers-Ramanujan Identities",
       "tier": "krillion",
-      "detail": "Miraculous partition identities connecting mod-5 parts and gap-2 parts."
+      "detail": "Miraculous partition identities connecting mod-5 parts and gap-2 parts.",
+      "aliases": []
     },
     {
       "canonical": "MacMahon Master Theorem",
       "tier": "krillion",
-      "detail": "Generating-function identity relating permanent/determinant coefficients."
+      "detail": "Generating-function identity relating permanent/determinant coefficients.",
+      "aliases": []
     },
     {
       "canonical": "Stirling Numbers of the Second Kind",

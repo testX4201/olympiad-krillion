@@ -108,14 +108,14 @@
     {
       "canonical": "Planar Graph",
       "tier": "schooler",
-      "detail": "Graph embeddable in the plane without edge crossings."
+      "detail": "Graph embeddable in the plane without edge crossings.",
+      "aliases": []
     },
     {
       "canonical": "Turán Graph",
       "tier": "rare",
       "detail": "Complete multipartite graph maximizing edges with no K_{r+1}.",
       "aliases": [
-        "Turan graph",
         "t(n,r)"
       ]
     },
@@ -197,7 +197,6 @@
       "tier": "krillion",
       "detail": "11-vertex triangle-free graph with chromatic number 4.",
       "aliases": [
-        "Grotzsch graph",
         "grotzsch"
       ]
     },

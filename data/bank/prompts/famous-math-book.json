@@ -19,12 +19,14 @@
     {
       "canonical": "How to Solve It",
       "tier": "plankton",
-      "detail": "George Pólya's 1945 classic on mathematical heuristics."
+      "detail": "George Pólya's 1945 classic on mathematical heuristics.",
+      "aliases": []
     },
     {
       "canonical": "Flatland",
       "tier": "plankton",
-      "detail": "Edwin A. Abbott's 1884 romance of many dimensions."
+      "detail": "Edwin A. Abbott's 1884 romance of many dimensions.",
+      "aliases": []
     },
     {
       "canonical": "Principia Mathematica",
@@ -37,31 +39,34 @@
     {
       "canonical": "Proofs from THE BOOK",
       "tier": "too_clever",
-      "detail": "Aigner & Ziegler's collection of Paul Erdős's most elegant proofs."
+      "detail": "Aigner & Ziegler's collection of Paul Erdős's most elegant proofs.",
+      "aliases": []
     },
     {
       "canonical": "Gödel, Escher, Bach",
       "tier": "too_clever",
       "detail": "Douglas Hofstadter's Pulitzer-winning exploration of self-reference.",
       "aliases": [
-        "Godel Escher Bach",
         "GEB"
       ]
     },
     {
       "canonical": "A Mathematician's Apology",
       "tier": "too_clever",
-      "detail": "G. H. Hardy's 1940 essay on the beauty of pure mathematics."
+      "detail": "G. H. Hardy's 1940 essay on the beauty of pure mathematics.",
+      "aliases": []
     },
     {
       "canonical": "Disquisitiones Arithmeticae",
       "tier": "schooler",
-      "detail": "Gauss's 1801 treatise founding modern number theory."
+      "detail": "Gauss's 1801 treatise founding modern number theory.",
+      "aliases": []
     },
     {
       "canonical": "Concrete Mathematics",
       "tier": "schooler",
-      "detail": "Graham, Knuth, and Patashnik's foundation for discrete math."
+      "detail": "Graham, Knuth, and Patashnik's foundation for discrete math.",
+      "aliases": []
     },
     {
       "canonical": "Fermat's Enigma",
@@ -74,12 +79,14 @@
     {
       "canonical": "What Is Mathematics?",
       "tier": "schooler",
-      "detail": "Courant and Robbins's classic survey of mathematics."
+      "detail": "Courant and Robbins's classic survey of mathematics.",
+      "aliases": []
     },
     {
       "canonical": "The Man Who Loved Only Numbers",
       "tier": "schooler",
-      "detail": "Paul Hoffman's biography of Paul Erdős."
+      "detail": "Paul Hoffman's biography of Paul Erdős.",
+      "aliases": []
     },
     {
       "canonical": "The Art of Computer Programming",
@@ -92,7 +99,8 @@
     {
       "canonical": "Men of Mathematics",
       "tier": "rare",
-      "detail": "E. T. Bell's influential 1937 collection of mathematician biographies."
+      "detail": "E. T. Bell's influential 1937 collection of mathematician biographies.",
+      "aliases": []
     },
     {
       "canonical": "Principles of Mathematical Analysis",
@@ -105,7 +113,8 @@
     {
       "canonical": "Linear Algebra Done Right",
       "tier": "rare",
-      "detail": "Sheldon Axler's determinant-free linear algebra classic."
+      "detail": "Sheldon Axler's determinant-free linear algebra classic.",
+      "aliases": []
     },
     {
       "canonical": "An Introduction to the Theory of Numbers",
@@ -118,7 +127,8 @@
     {
       "canonical": "Generatingfunctionology",
       "tier": "rare",
-      "detail": "Herbert Wilf's beloved book on generating functions."
+      "detail": "Herbert Wilf's beloved book on generating functions.",
+      "aliases": []
     },
     {
       "canonical": "The Princeton Companion to Mathematics",
@@ -139,7 +149,8 @@
     {
       "canonical": "Visual Complex Analysis",
       "tier": "deep_cut",
-      "detail": "Tristan Needham's geometric approach to complex analysis."
+      "detail": "Tristan Needham's geometric approach to complex analysis.",
+      "aliases": []
     },
     {
       "canonical": "Éléments de géométrie algébrique",
@@ -152,22 +163,26 @@
     {
       "canonical": "Ars Conjectandi",
       "tier": "krillion",
-      "detail": "Jacob Bernoulli's 1713 foundational treatise on probability and combinatorics."
+      "detail": "Jacob Bernoulli's 1713 foundational treatise on probability and combinatorics.",
+      "aliases": []
     },
     {
       "canonical": "Liber Abaci",
       "tier": "krillion",
-      "detail": "Fibonacci's 1202 book introducing Hindu-Arabic numerals and the rabbit problem."
+      "detail": "Fibonacci's 1202 book introducing Hindu-Arabic numerals and the rabbit problem.",
+      "aliases": []
     },
     {
       "canonical": "The Number Devil",
       "tier": "plankton",
-      "detail": "Hans Magnus Enzensberger's illustrated mathematical adventure for young readers."
+      "detail": "Hans Magnus Enzensberger's illustrated mathematical adventure for young readers.",
+      "aliases": []
     },
     {
       "canonical": "The Joy of X",
       "tier": "schooler",
-      "detail": "Steven Strogatz's accessible tour of mathematics from arithmetic to calculus."
+      "detail": "Steven Strogatz's accessible tour of mathematics from arithmetic to calculus.",
+      "aliases": []
     },
     {
       "canonical": "The Art and Craft of Problem Solving",
@@ -181,17 +196,20 @@
     {
       "canonical": "The Cauchy-Schwarz Master Class",
       "tier": "schooler",
-      "detail": "J. Michael Steele's beloved book on inequalities."
+      "detail": "J. Michael Steele's beloved book on inequalities.",
+      "aliases": []
     },
     {
       "canonical": "Problems from the Book",
       "tier": "schooler",
-      "detail": "Titu Andreescu & Gabriel Dospinescu's advanced olympiad problem collection."
+      "detail": "Titu Andreescu & Gabriel Dospinescu's advanced olympiad problem collection.",
+      "aliases": []
     },
     {
       "canonical": "Geometry Revisited",
       "tier": "schooler",
-      "detail": "H. S. M. Coxeter & S. L. Greitzer's classic Euclidean geometry book."
+      "detail": "H. S. M. Coxeter & S. L. Greitzer's classic Euclidean geometry book.",
+      "aliases": []
     },
     {
       "canonical": "Combinatorial Problems and Exercises",
@@ -214,8 +232,7 @@
       "tier": "deep_cut",
       "detail": "Atiyah & MacDonald's concise classic on commutative algebra.",
       "aliases": [
-        "Atiyah-MacDonald",
-        "Atiyah-Macdonald"
+        "Atiyah-MacDonald"
       ]
     },
     {

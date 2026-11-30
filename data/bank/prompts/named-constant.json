@@ -17,7 +17,6 @@
       "tier": "plankton",
       "detail": "Ratio of a circle's circumference to its diameter (~3.14159).",
       "aliases": [
-        "π",
         "archimedes constant",
         "3.14159"
       ]
@@ -37,7 +36,6 @@
       "detail": "phi = (1 + sqrt(5))/2 (~1.61803).",
       "aliases": [
         "phi",
-        "φ",
         "golden mean"
       ]
     },
@@ -47,7 +45,6 @@
       "detail": "Pythagoras's constant (~1.41421).",
       "aliases": [
         "sqrt(2)",
-        "sqrt 2",
         "Pythagoras constant",
         "root 2"
       ]
@@ -65,7 +62,6 @@
       "tier": "too_clever",
       "detail": "tau = 2*pi (~6.28318).",
       "aliases": [
-        "τ",
         "2pi"
       ]
     },
@@ -75,7 +71,6 @@
       "detail": "gamma = lim (H_n - ln n) (~0.57721).",
       "aliases": [
         "gamma",
-        "γ",
         "Euler's constant",
         "Euler-Mascheroni",
         "euler gamma"
@@ -94,7 +89,6 @@
       "tier": "schooler",
       "detail": "zeta(3) = sum 1/n^3 (~1.20205), proved irrational by Apéry.",
       "aliases": [
-        "Apery's constant",
         "zeta(3)",
         "apery"
       ]
@@ -167,7 +161,6 @@
       "tier": "deep_cut",
       "detail": "Smallest A such that floor(A^(3^n)) is always prime (~1.30637).",
       "aliases": [
-        "Mills constant",
         "mills"
       ]
     },

@@ -11,22 +11,26 @@
     {
       "canonical": "Array",
       "tier": "plankton",
-      "detail": "Contiguous O(1)-indexed sequence of elements."
+      "detail": "Contiguous O(1)-indexed sequence of elements.",
+      "aliases": []
     },
     {
       "canonical": "Linked List",
       "tier": "plankton",
-      "detail": "Nodes connected sequentially by pointers."
+      "detail": "Nodes connected sequentially by pointers.",
+      "aliases": []
     },
     {
       "canonical": "Stack",
       "tier": "plankton",
-      "detail": "LIFO (last-in, first-out) container."
+      "detail": "LIFO (last-in, first-out) container.",
+      "aliases": []
     },
     {
       "canonical": "Queue",
       "tier": "plankton",
-      "detail": "FIFO (first-in, first-out) container."
+      "detail": "FIFO (first-in, first-out) container.",
+      "aliases": []
     },
     {
       "canonical": "Hash Table",
@@ -57,7 +61,8 @@
     {
       "canonical": "Deque",
       "tier": "too_clever",
-      "detail": "Double-ended queue supporting O(1) push/pop at both ends."
+      "detail": "Double-ended queue supporting O(1) push/pop at both ends.",
+      "aliases": []
     },
     {
       "canonical": "Trie",
@@ -90,62 +95,68 @@
       "detail": "Union-Find with path compression and union by rank.",
       "aliases": [
         "DSU",
-        "Union-Find",
-        "Union find"
+        "Union-Find"
       ]
     },
     {
       "canonical": "Red-Black Tree",
       "tier": "schooler",
-      "detail": "Self-balancing binary search tree with O(log n) worst-case ops."
+      "detail": "Self-balancing binary search tree with O(log n) worst-case ops.",
+      "aliases": []
     },
     {
       "canonical": "AVL Tree",
       "tier": "schooler",
-      "detail": "Height-balanced BST (Adelson-Velsky & Landis, 1962)."
+      "detail": "Height-balanced BST (Adelson-Velsky & Landis, 1962).",
+      "aliases": []
     },
     {
       "canonical": "Sparse Table",
       "tier": "rare",
-      "detail": "O(1) static range minimum/maximum query structure."
+      "detail": "O(1) static range minimum/maximum query structure.",
+      "aliases": []
     },
     {
       "canonical": "Skip List",
       "tier": "rare",
-      "detail": "Randomized layered linked list with expected O(log n) search."
+      "detail": "Randomized layered linked list with expected O(log n) search.",
+      "aliases": []
     },
     {
       "canonical": "Bloom Filter",
       "tier": "rare",
-      "detail": "Space-efficient probabilistic set with no false negatives."
+      "detail": "Space-efficient probabilistic set with no false negatives.",
+      "aliases": []
     },
     {
       "canonical": "Treap",
       "tier": "rare",
-      "detail": "Randomized BST + heap hybrid supporting split and merge."
+      "detail": "Randomized BST + heap hybrid supporting split and merge.",
+      "aliases": []
     },
     {
       "canonical": "Suffix Array",
       "tier": "rare",
-      "detail": "Sorted array of all suffixes of a string for fast substring queries."
+      "detail": "Sorted array of all suffixes of a string for fast substring queries.",
+      "aliases": []
     },
     {
       "canonical": "Suffix Tree",
       "tier": "deep_cut",
-      "detail": "Compressed trie of all suffixes of a string (Ukkonen's algorithm)."
+      "detail": "Compressed trie of all suffixes of a string (Ukkonen's algorithm).",
+      "aliases": []
     },
     {
       "canonical": "Splay Tree",
       "tier": "deep_cut",
-      "detail": "Self-adjusting BST with amortized O(log n) access (Sleator & Tarjan)."
+      "detail": "Self-adjusting BST with amortized O(log n) access (Sleator & Tarjan).",
+      "aliases": []
     },
     {
       "canonical": "B-Tree",
       "tier": "deep_cut",
       "detail": "Balanced multiway search tree optimized for disk/database pages.",
-      "aliases": [
-        "B+ tree"
-      ]
+      "aliases": []
     },
     {
       "canonical": "KD-Tree",
@@ -158,17 +169,20 @@
     {
       "canonical": "Link-Cut Tree",
       "tier": "krillion",
-      "detail": "Dynamic tree structure supporting path aggregates and link/cut in O(log n) amortized."
+      "detail": "Dynamic tree structure supporting path aggregates and link/cut in O(log n) amortized.",
+      "aliases": []
     },
     {
       "canonical": "Wavelet Tree",
       "tier": "krillion",
-      "detail": "Succinct structure answering range k-th smallest and frequency queries in O(log sigma)."
+      "detail": "Succinct structure answering range k-th smallest and frequency queries in O(log sigma).",
+      "aliases": []
     },
     {
       "canonical": "Fibonacci Heap",
       "tier": "krillion",
-      "detail": "Amortized O(1) insert and decrease-key heap improving Dijkstra's bound."
+      "detail": "Amortized O(1) insert and decrease-key heap improving Dijkstra's bound.",
+      "aliases": []
     }
   ]
 }

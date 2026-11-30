@@ -11,12 +11,14 @@
     {
       "canonical": "RSA",
       "tier": "plankton",
-      "detail": "Public-key cryptosystem based on integer factorization and Euler's theorem."
+      "detail": "Public-key cryptosystem based on integer factorization and Euler's theorem.",
+      "aliases": []
     },
     {
       "canonical": "Caesar Cipher",
       "tier": "plankton",
-      "detail": "Monoalphabetic shift cipher (shift by k mod 26)."
+      "detail": "Monoalphabetic shift cipher (shift by k mod 26).",
+      "aliases": []
     },
     {
       "canonical": "Hash Function",
@@ -54,9 +56,7 @@
       "canonical": "Vigenère Cipher",
       "tier": "too_clever",
       "detail": "Polyalphabetic shift cipher using a repeating keyword.",
-      "aliases": [
-        "Vigenere cipher"
-      ]
+      "aliases": []
     },
     {
       "canonical": "One-Time Pad",
@@ -77,7 +77,8 @@
     {
       "canonical": "Digital Signature",
       "tier": "schooler",
-      "detail": "Cryptographic proof of message authenticity and integrity."
+      "detail": "Cryptographic proof of message authenticity and integrity.",
+      "aliases": []
     },
     {
       "canonical": "Elliptic-Curve Cryptography",
@@ -99,12 +100,14 @@
     {
       "canonical": "Enigma",
       "tier": "schooler",
-      "detail": "WWII electro-mechanical rotor cipher broken by Polish & Bletchley Park mathematicians."
+      "detail": "WWII electro-mechanical rotor cipher broken by Polish & Bletchley Park mathematicians.",
+      "aliases": []
     },
     {
       "canonical": "Substitution Cipher",
       "tier": "schooler",
-      "detail": "Replacing each plaintext letter by a fixed permutation of the alphabet."
+      "detail": "Replacing each plaintext letter by a fixed permutation of the alphabet.",
+      "aliases": []
     },
     {
       "canonical": "Shamir's Secret Sharing",
@@ -117,17 +120,20 @@
     {
       "canonical": "Merkle Tree",
       "tier": "rare",
-      "detail": "Hash tree enabling O(log n) inclusion proofs."
+      "detail": "Hash tree enabling O(log n) inclusion proofs.",
+      "aliases": []
     },
     {
       "canonical": "ElGamal",
       "tier": "rare",
-      "detail": "Discrete-log public-key encryption and signature scheme."
+      "detail": "Discrete-log public-key encryption and signature scheme.",
+      "aliases": []
     },
     {
       "canonical": "Homomorphic Encryption",
       "tier": "rare",
-      "detail": "Allows computation directly on ciphertexts without decrypting."
+      "detail": "Allows computation directly on ciphertexts without decrypting.",
+      "aliases": []
     },
     {
       "canonical": "Lattice-Based Cryptography",
@@ -141,27 +147,32 @@
     {
       "canonical": "Playfair Cipher",
       "tier": "deep_cut",
-      "detail": "Classical 5x5 digraph substitution cipher."
+      "detail": "Classical 5x5 digraph substitution cipher.",
+      "aliases": []
     },
     {
       "canonical": "Hill Cipher",
       "tier": "deep_cut",
-      "detail": "Polygraphic cipher multiplying plaintext vectors by an invertible matrix mod 26."
+      "detail": "Polygraphic cipher multiplying plaintext vectors by an invertible matrix mod 26.",
+      "aliases": []
     },
     {
       "canonical": "Fiat-Shamir Heuristic",
       "tier": "krillion",
-      "detail": "Converts an interactive zero-knowledge proof into a non-interactive one using a hash."
+      "detail": "Converts an interactive zero-knowledge proof into a non-interactive one using a hash.",
+      "aliases": []
     },
     {
       "canonical": "Paillier Cryptosystem",
       "tier": "krillion",
-      "detail": "Additively homomorphic public-key scheme based on composite residuosity."
+      "detail": "Additively homomorphic public-key scheme based on composite residuosity.",
+      "aliases": []
     },
     {
       "canonical": "Oblivious Transfer",
       "tier": "krillion",
-      "detail": "Fundamental secure-multiparty primitive where sender doesn't learn which item receiver chose."
+      "detail": "Fundamental secure-multiparty primitive where sender doesn't learn which item receiver chose.",
+      "aliases": []
     },
     {
       "canonical": "DES",

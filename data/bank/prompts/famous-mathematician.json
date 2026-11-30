@@ -43,7 +43,8 @@
     {
       "canonical": "Pythagoras",
       "tier": "plankton",
-      "detail": "Ancient Greek mathematician of the Pythagorean theorem."
+      "detail": "Ancient Greek mathematician of the Pythagorean theorem.",
+      "aliases": []
     },
     {
       "canonical": "Srinivasa Ramanujan",
@@ -58,7 +59,6 @@
       "tier": "too_clever",
       "detail": "Combinatorics and number theory legend with 1,500+ papers.",
       "aliases": [
-        "Paul Erdos",
         "Erdos"
       ]
     },
@@ -100,7 +100,6 @@
       "tier": "schooler",
       "detail": "Founder of Galois theory and group theory.",
       "aliases": [
-        "Evariste Galois",
         "Galois"
       ]
     },
@@ -231,7 +230,6 @@
       "tier": "schooler",
       "detail": "Incompleteness theorems and foundations of logic.",
       "aliases": [
-        "Kurt Godel",
         "Godel"
       ]
     },
@@ -256,7 +254,6 @@
       "tier": "schooler",
       "detail": "Poincaré conjecture, algebraic topology, and chaos theory.",
       "aliases": [
-        "Henri Poincare",
         "Poincare"
       ]
     },

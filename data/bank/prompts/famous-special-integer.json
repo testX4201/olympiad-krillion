@@ -43,7 +43,8 @@
     {
       "canonical": "42",
       "tier": "plankton",
-      "detail": "5th Catalan number, pronic 6x7, sum of three cubes (-80538738812075974)^3 + ..., and pop-math legend."
+      "detail": "5th Catalan number, pronic 6x7, sum of three cubes (-80538738812075974)^3 + ..., and pop-math legend.",
+      "aliases": []
     },
     {
       "canonical": "1729",
@@ -56,76 +57,88 @@
     {
       "canonical": "28",
       "tier": "too_clever",
-      "detail": "Second perfect number (1 + 2 + 4 + 7 + 14)."
+      "detail": "Second perfect number (1 + 2 + 4 + 7 + 14).",
+      "aliases": []
     },
     {
       "canonical": "6174",
       "tier": "too_clever",
-      "detail": "Kaprekar's constant for 4-digit numbers."
+      "detail": "Kaprekar's constant for 4-digit numbers.",
+      "aliases": []
     },
     {
       "canonical": "561",
       "tier": "schooler",
-      "detail": "Smallest Carmichael number (3 x 11 x 17)."
+      "detail": "Smallest Carmichael number (3 x 11 x 17).",
+      "aliases": []
     },
     {
       "canonical": "137",
       "tier": "schooler",
-      "detail": "33rd prime; approximate inverse of the fine-structure constant."
+      "detail": "33rd prime; approximate inverse of the fine-structure constant.",
+      "aliases": []
     },
     {
       "canonical": "142857",
       "tier": "schooler",
-      "detail": "Most famous cyclic number (repeating digits of 1/7)."
+      "detail": "Most famous cyclic number (repeating digits of 1/7).",
+      "aliases": []
     },
     {
       "canonical": "2520",
       "tier": "schooler",
-      "detail": "lcm(1, 2, ..., 10) — smallest number divisible by 1 through 10."
+      "detail": "lcm(1, 2, ..., 10) — smallest number divisible by 1 through 10.",
+      "aliases": []
     },
     {
       "canonical": "496",
       "tier": "schooler",
-      "detail": "Third perfect number (2^4 * 31)."
+      "detail": "Third perfect number (2^4 * 31).",
+      "aliases": []
     },
     {
       "canonical": "8128",
       "tier": "schooler",
-      "detail": "Fourth perfect number (2^6 * 127)."
+      "detail": "Fourth perfect number (2^6 * 127).",
+      "aliases": []
     },
     {
       "canonical": "163",
       "tier": "rare",
-      "detail": "Largest Heegner number; e^(pi sqrt(163)) is shockingly close to an integer!"
+      "detail": "Largest Heegner number; e^(pi sqrt(163)) is shockingly close to an integer!",
+      "aliases": []
     },
     {
       "canonical": "65537",
       "tier": "rare",
-      "detail": "Largest known Fermat prime (2^16 + 1); regular 65537-gon is constructible."
+      "detail": "Largest known Fermat prime (2^16 + 1); regular 65537-gon is constructible.",
+      "aliases": []
     },
     {
       "canonical": "1000000007",
       "tier": "rare",
       "detail": "10^9 + 7 — competitive programming's favorite prime modulus.",
       "aliases": [
-        "10^9+7",
-        "10^9 + 7"
+        "10^9+7"
       ]
     },
     {
       "canonical": "998244353",
       "tier": "rare",
-      "detail": "119 * 2^23 + 1 — NTT-friendly prime modulus in competitive programming."
+      "detail": "119 * 2^23 + 1 — NTT-friendly prime modulus in competitive programming.",
+      "aliases": []
     },
     {
       "canonical": "73",
       "tier": "rare",
-      "detail": "Sheldon prime: 21st prime, mirror 37 is 12th prime, binary 1001001 palindrome."
+      "detail": "Sheldon prime: 21st prime, mirror 37 is 12th prime, binary 1001001 palindrome.",
+      "aliases": []
     },
     {
       "canonical": "495",
       "tier": "rare",
-      "detail": "Kaprekar's constant for 3-digit numbers."
+      "detail": "Kaprekar's constant for 3-digit numbers.",
+      "aliases": []
     },
     {
       "canonical": "196883",
@@ -138,32 +151,38 @@
     {
       "canonical": "5040",
       "tier": "deep_cut",
-      "detail": "7! — Plato's ideal city population, superior highly composite number with 60 divisors."
+      "detail": "7! — Plato's ideal city population, superior highly composite number with 60 divisors.",
+      "aliases": []
     },
     {
       "canonical": "41",
       "tier": "deep_cut",
-      "detail": "Euler's prime-generating polynomial n^2 + n + 41 gives 40 consecutive primes."
+      "detail": "Euler's prime-generating polynomial n^2 + n + 41 gives 40 consecutive primes.",
+      "aliases": []
     },
     {
       "canonical": "1093",
       "tier": "deep_cut",
-      "detail": "Smallest Wieferich prime (1093^2 divides 2^1092 - 1)."
+      "detail": "Smallest Wieferich prime (1093^2 divides 2^1092 - 1).",
+      "aliases": []
     },
     {
       "canonical": "341",
       "tier": "krillion",
-      "detail": "Smallest Fermat pseudoprime to base 2 (11 x 31)."
+      "detail": "Smallest Fermat pseudoprime to base 2 (11 x 31).",
+      "aliases": []
     },
     {
       "canonical": "641",
       "tier": "krillion",
-      "detail": "Euler's factor of the 5th Fermat number F_5 = 2^32 + 1 = 641 x 6700417."
+      "detail": "Euler's factor of the 5th Fermat number F_5 = 2^32 + 1 = 641 x 6700417.",
+      "aliases": []
     },
     {
       "canonical": "8191",
       "tier": "krillion",
-      "detail": "5th Mersenne prime (2^13 - 1); Mersenne's 2^8191 - 1 is famously composite."
+      "detail": "5th Mersenne prime (2^13 - 1); Mersenne's 2^8191 - 1 is famously composite.",
+      "aliases": []
     }
   ]
 }

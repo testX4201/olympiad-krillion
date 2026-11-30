@@ -14,22 +14,26 @@
     {
       "canonical": "Circle",
       "tier": "plankton",
-      "detail": "Locus of points equidistant from a center."
+      "detail": "Locus of points equidistant from a center.",
+      "aliases": []
     },
     {
       "canonical": "Parabola",
       "tier": "plankton",
-      "detail": "Conic with eccentricity 1."
+      "detail": "Conic with eccentricity 1.",
+      "aliases": []
     },
     {
       "canonical": "Ellipse",
       "tier": "plankton",
-      "detail": "Conic with eccentricity 0 < e < 1."
+      "detail": "Conic with eccentricity 0 < e < 1.",
+      "aliases": []
     },
     {
       "canonical": "Hyperbola",
       "tier": "plankton",
-      "detail": "Conic with eccentricity e > 1."
+      "detail": "Conic with eccentricity e > 1.",
+      "aliases": []
     },
     {
       "canonical": "Cycloid",
@@ -43,7 +47,8 @@
     {
       "canonical": "Cardioid",
       "tier": "too_clever",
-      "detail": "Heart-shaped epicycloid r = a(1 + cos theta)."
+      "detail": "Heart-shaped epicycloid r = a(1 + cos theta).",
+      "aliases": []
     },
     {
       "canonical": "Catenary",
@@ -99,14 +104,14 @@
     {
       "canonical": "Hypocycloid",
       "tier": "rare",
-      "detail": "Curve traced by a circle rolling inside another circle."
+      "detail": "Curve traced by a circle rolling inside another circle.",
+      "aliases": []
     },
     {
       "canonical": "Limaçon",
       "tier": "rare",
       "detail": "r = a + b cos theta (Pascal's limaçon).",
       "aliases": [
-        "Limacon",
         "Limacon of Pascal"
       ]
     },
@@ -122,7 +127,8 @@
     {
       "canonical": "Nephroid",
       "tier": "rare",
-      "detail": "2-cusped epicycloid, caustic of a circle."
+      "detail": "2-cusped epicycloid, caustic of a circle.",
+      "aliases": []
     },
     {
       "canonical": "Witch of Agnesi",

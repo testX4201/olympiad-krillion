@@ -11,130 +11,152 @@
     {
       "canonical": "Emmy Noether",
       "tier": "plankton",
-      "detail": "Revolutionized abstract algebra (Noetherian rings) and physics (Noether's theorem)."
+      "detail": "Revolutionized abstract algebra (Noetherian rings) and physics (Noether's theorem).",
+      "aliases": []
     },
     {
       "canonical": "Ada Lovelace",
       "tier": "plankton",
-      "detail": "Wrote the first published algorithm for Babbage's Analytical Engine."
+      "detail": "Wrote the first published algorithm for Babbage's Analytical Engine.",
+      "aliases": []
     },
     {
       "canonical": "Maryam Mirzakhani",
       "tier": "plankton",
-      "detail": "2014 Fields Medalist (first woman) and 2x IMO Gold Medalist (1994, 1995 perfect 42/42)."
+      "detail": "2014 Fields Medalist (first woman) and 2x IMO Gold Medalist (1994, 1995 perfect 42/42).",
+      "aliases": []
     },
     {
       "canonical": "Sophie Germain",
       "tier": "plankton",
-      "detail": "Pioneered Fermat's Last Theorem (Sophie Germain primes) and elasticity theory."
+      "detail": "Pioneered Fermat's Last Theorem (Sophie Germain primes) and elasticity theory.",
+      "aliases": []
     },
     {
       "canonical": "Katherine Johnson",
       "tier": "too_clever",
-      "detail": "NASA orbital mechanics mathematician celebrated in Hidden Figures."
+      "detail": "NASA orbital mechanics mathematician celebrated in Hidden Figures.",
+      "aliases": []
     },
     {
       "canonical": "Hypatia",
       "tier": "too_clever",
-      "detail": "Alexandrian mathematician, astronomer, and philosopher (~355-415 CE)."
+      "detail": "Alexandrian mathematician, astronomer, and philosopher (~355-415 CE).",
+      "aliases": []
     },
     {
       "canonical": "Maryna Viazovska",
       "tier": "too_clever",
-      "detail": "2022 Fields Medalist who solved sphere packing in dimensions 8 and 24."
+      "detail": "2022 Fields Medalist who solved sphere packing in dimensions 8 and 24.",
+      "aliases": []
     },
     {
       "canonical": "Sofia Kovalevskaya",
       "tier": "too_clever",
-      "detail": "First major Russian female mathematician (Cauchy-Kovalevskaya theorem, spinning top)."
+      "detail": "First major Russian female mathematician (Cauchy-Kovalevskaya theorem, spinning top).",
+      "aliases": []
     },
     {
       "canonical": "Grace Hopper",
       "tier": "schooler",
-      "detail": "Computer science pioneer who built the first compiler and COBOL."
+      "detail": "Computer science pioneer who built the first compiler and COBOL.",
+      "aliases": []
     },
     {
       "canonical": "Julia Robinson",
       "tier": "schooler",
-      "detail": "Key contributor to solving Hilbert's 10th problem (MRDP theorem); first female AMS president."
+      "detail": "Key contributor to solving Hilbert's 10th problem (MRDP theorem); first female AMS president.",
+      "aliases": []
     },
     {
       "canonical": "Karen Uhlenbeck",
       "tier": "schooler",
-      "detail": "2019 Abel Prize laureate (first woman) for geometric PDEs and gauge theory."
+      "detail": "2019 Abel Prize laureate (first woman) for geometric PDEs and gauge theory.",
+      "aliases": []
     },
     {
       "canonical": "Lisa Sauermann",
       "tier": "schooler",
-      "detail": "4x IMO Gold Medalist (2011 perfect 42/42) and leading combinatorics professor."
+      "detail": "4x IMO Gold Medalist (2011 perfect 42/42) and leading combinatorics professor.",
+      "aliases": []
     },
     {
       "canonical": "Ingrid Daubechies",
       "tier": "schooler",
-      "detail": "Pioneer of compactly supported wavelets (Daubechies wavelets); first female IMU president."
+      "detail": "Pioneer of compactly supported wavelets (Daubechies wavelets); first female IMU president.",
+      "aliases": []
     },
     {
       "canonical": "Maria Gaetana Agnesi",
       "tier": "rare",
-      "detail": "Wrote the first surviving math handbook by a woman; Witch of Agnesi curve."
+      "detail": "Wrote the first surviving math handbook by a woman; Witch of Agnesi curve.",
+      "aliases": []
     },
     {
       "canonical": "Émilie du Châtelet",
       "tier": "rare",
       "detail": "Translated Newton's Principia into French and formulated kinetic energy ~ mv^2.",
-      "aliases": [
-        "Emilie du Chatelet"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Florence Nightingale",
       "tier": "rare",
-      "detail": "Pioneered statistical graphics (polar area / coxcomb charts)."
+      "detail": "Pioneered statistical graphics (polar area / coxcomb charts).",
+      "aliases": []
     },
     {
       "canonical": "Fan Chung",
       "tier": "rare",
-      "detail": "Spectral graph theory leader and prolific Erdős collaborator."
+      "detail": "Spectral graph theory leader and prolific Erdős collaborator.",
+      "aliases": []
     },
     {
       "canonical": "Claire Voisin",
       "tier": "rare",
-      "detail": "Leading algebraic geometer (Hodge theory, Shaw Prize)."
+      "detail": "Leading algebraic geometer (Hodge theory, Shaw Prize).",
+      "aliases": []
     },
     {
       "canonical": "Olga Ladyzhenskaya",
       "tier": "deep_cut",
-      "detail": "Pioneered PDEs and Navier-Stokes regularity; mentor to Grigori Perelman."
+      "detail": "Pioneered PDEs and Navier-Stokes regularity; mentor to Grigori Perelman.",
+      "aliases": []
     },
     {
       "canonical": "Sylvia Serfaty",
       "tier": "deep_cut",
-      "detail": "Gauss Prize laureate working on Ginzburg-Landau vortices and Coulomb gases."
+      "detail": "Gauss Prize laureate working on Ginzburg-Landau vortices and Coulomb gases.",
+      "aliases": []
     },
     {
       "canonical": "Marina Ratner",
       "tier": "deep_cut",
-      "detail": "Proved Ratner's theorems on unipotent flows in ergodic theory."
+      "detail": "Proved Ratner's theorems on unipotent flows in ergodic theory.",
+      "aliases": []
     },
     {
       "canonical": "Joan Birman",
       "tier": "deep_cut",
-      "detail": "Pioneer of braid groups and knot theory."
+      "detail": "Pioneer of braid groups and knot theory.",
+      "aliases": []
     },
     {
       "canonical": "Dusa McDuff",
       "tier": "krillion",
-      "detail": "Symplectic geometry pioneer (Satter Prize, Sylvester Medal)."
+      "detail": "Symplectic geometry pioneer (Satter Prize, Sylvester Medal).",
+      "aliases": []
     },
     {
       "canonical": "Amie Wilkinson",
       "tier": "krillion",
-      "detail": "Leader in smooth ergodic theory and partially hyperbolic dynamics."
+      "detail": "Leader in smooth ergodic theory and partially hyperbolic dynamics.",
+      "aliases": []
     },
     {
       "canonical": "Nina Bari",
       "tier": "krillion",
-      "detail": "Soviet mathematician renowned for trigonometric series and real analysis."
+      "detail": "Soviet mathematician renowned for trigonometric series and real analysis.",
+      "aliases": []
     }
   ]
 }

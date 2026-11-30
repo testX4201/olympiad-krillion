@@ -11,17 +11,20 @@
     {
       "canonical": "Euclid",
       "tier": "plankton",
-      "detail": "Author of Elements (~300 BCE), father of axiomatic geometry."
+      "detail": "Author of Elements (~300 BCE), father of axiomatic geometry.",
+      "aliases": []
     },
     {
       "canonical": "Archimedes",
       "tier": "plankton",
-      "detail": "Greatest mathematician of antiquity: pi bounds, levers, buoyancy, method of exhaustion."
+      "detail": "Greatest mathematician of antiquity: pi bounds, levers, buoyancy, method of exhaustion.",
+      "aliases": []
     },
     {
       "canonical": "Pythagoras",
       "tier": "plankton",
-      "detail": "Ancient Greek philosopher-mathematician associated with the Pythagorean theorem."
+      "detail": "Ancient Greek philosopher-mathematician associated with the Pythagorean theorem.",
+      "aliases": []
     },
     {
       "canonical": "Fibonacci",
@@ -34,7 +37,8 @@
     {
       "canonical": "Eratosthenes",
       "tier": "too_clever",
-      "detail": "Sieve of Eratosthenes for primes and accurate measurement of Earth's circumference."
+      "detail": "Sieve of Eratosthenes for primes and accurate measurement of Earth's circumference.",
+      "aliases": []
     },
     {
       "canonical": "Al-Khwarizmi",
@@ -55,7 +59,8 @@
     {
       "canonical": "Diophantus",
       "tier": "too_clever",
-      "detail": "Author of Arithmetica; father of Diophantine equations."
+      "detail": "Author of Arithmetica; father of Diophantine equations.",
+      "aliases": []
     },
     {
       "canonical": "Apollonius",
@@ -68,12 +73,14 @@
     {
       "canonical": "Aryabhata",
       "tier": "schooler",
-      "detail": "5th-century Indian mathematician: sine tables, pi ~ 3.1416, linear Diophantine equations."
+      "detail": "5th-century Indian mathematician: sine tables, pi ~ 3.1416, linear Diophantine equations.",
+      "aliases": []
     },
     {
       "canonical": "Brahmagupta",
       "tier": "schooler",
-      "detail": "7th-century Indian mathematician: zero rules, cyclic quadrilateral area formula, Pell's equation."
+      "detail": "7th-century Indian mathematician: zero rules, cyclic quadrilateral area formula, Pell's equation.",
+      "aliases": []
     },
     {
       "canonical": "Heron of Alexandria",
@@ -87,12 +94,14 @@
     {
       "canonical": "Ptolemy",
       "tier": "schooler",
-      "detail": "Ptolemy's theorem on cyclic quadrilaterals and the Almagest."
+      "detail": "Ptolemy's theorem on cyclic quadrilaterals and the Almagest.",
+      "aliases": []
     },
     {
       "canonical": "Omar Khayyam",
       "tier": "schooler",
-      "detail": "Solved cubic equations geometrically via intersecting conics."
+      "detail": "Solved cubic equations geometrically via intersecting conics.",
+      "aliases": []
     },
     {
       "canonical": "Pappus",
@@ -113,12 +122,14 @@
     {
       "canonical": "Liu Hui",
       "tier": "rare",
-      "detail": "3rd-century Chinese commentator on Nine Chapters; computed pi with 3072-gon."
+      "detail": "3rd-century Chinese commentator on Nine Chapters; computed pi with 3072-gon.",
+      "aliases": []
     },
     {
       "canonical": "Zu Chongzhi",
       "tier": "rare",
-      "detail": "5th-century Chinese mathematician who found 355/113 for pi."
+      "detail": "5th-century Chinese mathematician who found 355/113 for pi.",
+      "aliases": []
     },
     {
       "canonical": "Gerolamo Cardano",
@@ -133,8 +144,7 @@
       "tier": "rare",
       "detail": "Vieta's formulas and pioneer of symbolic algebra (1540-1603).",
       "aliases": [
-        "Vieta",
-        "Francois Viete"
+        "Vieta"
       ]
     },
     {
@@ -188,7 +198,8 @@
     {
       "canonical": "Qin Jiushao",
       "tier": "krillion",
-      "detail": "13th-century Chinese mathematician: general CRT algorithm and Horner-like root finding."
+      "detail": "13th-century Chinese mathematician: general CRT algorithm and Horner-like root finding.",
+      "aliases": []
     }
   ]
 }

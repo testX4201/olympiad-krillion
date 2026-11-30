@@ -13,8 +13,7 @@
       "tier": "plankton",
       "detail": "Base-10 positional system.",
       "aliases": [
-        "Base 10",
-        "Base-10"
+        "Base 10"
       ]
     },
     {
@@ -22,8 +21,7 @@
       "tier": "plankton",
       "detail": "Base-2 positional system (0 and 1).",
       "aliases": [
-        "Base 2",
-        "Base-2"
+        "Base 2"
       ]
     },
     {
@@ -40,8 +38,7 @@
       "detail": "Base-16 system using 0-9 and A-F.",
       "aliases": [
         "Hex",
-        "Base 16",
-        "Base-16"
+        "Base 16"
       ]
     },
     {
@@ -49,22 +46,21 @@
       "tier": "too_clever",
       "detail": "Base-8 positional system.",
       "aliases": [
-        "Base 8",
-        "Base-8"
+        "Base 8"
       ]
     },
     {
       "canonical": "Scientific Notation",
       "tier": "too_clever",
-      "detail": "Representing numbers as a x 10^b."
+      "detail": "Representing numbers as a x 10^b.",
+      "aliases": []
     },
     {
       "canonical": "Ternary",
       "tier": "too_clever",
       "detail": "Base-3 positional system.",
       "aliases": [
-        "Base 3",
-        "Base-3"
+        "Base 3"
       ]
     },
     {
@@ -78,7 +74,8 @@
     {
       "canonical": "Balanced Ternary",
       "tier": "schooler",
-      "detail": "Base-3 using digits {-1, 0, +1}; solves the two-pan balance weight puzzle."
+      "detail": "Base-3 using digits {-1, 0, +1}; solves the two-pan balance weight puzzle.",
+      "aliases": []
     },
     {
       "canonical": "Sexagesimal",
@@ -101,12 +98,14 @@
     {
       "canonical": "Two's Complement",
       "tier": "schooler",
-      "detail": "Standard binary representation of signed integers in computers."
+      "detail": "Standard binary representation of signed integers in computers.",
+      "aliases": []
     },
     {
       "canonical": "Gray Code",
       "tier": "rare",
-      "detail": "Reflected binary code where consecutive integers differ in exactly one bit."
+      "detail": "Reflected binary code where consecutive integers differ in exactly one bit.",
+      "aliases": []
     },
     {
       "canonical": "Zeckendorf Representation",
@@ -137,15 +136,14 @@
     {
       "canonical": "Egyptian Fractions",
       "tier": "rare",
-      "detail": "Sum of distinct unit fractions 1/n_1 + 1/n_2 + ..."
+      "detail": "Sum of distinct unit fractions 1/n_1 + 1/n_2 + ...",
+      "aliases": []
     },
     {
       "canonical": "Negabinary",
       "tier": "deep_cut",
       "detail": "Base -2 positional system representing all integers without a minus sign.",
-      "aliases": [
-        "Base -2"
-      ]
+      "aliases": []
     },
     {
       "canonical": "p-adic Expansion",
@@ -183,12 +181,14 @@
     {
       "canonical": "Conway Chained Arrow Notation",
       "tier": "krillion",
-      "detail": "Notation for ultra-large numbers surpassing up-arrows."
+      "detail": "Notation for ultra-large numbers surpassing up-arrows.",
+      "aliases": []
     },
     {
       "canonical": "Stern-Brocot Tree",
       "tier": "krillion",
-      "detail": "Binary-path representation of every positive rational number in lowest terms."
+      "detail": "Binary-path representation of every positive rational number in lowest terms.",
+      "aliases": []
     },
     {
       "canonical": "Unary",
@@ -202,7 +202,8 @@
     {
       "canonical": "Egyptian Numerals",
       "tier": "schooler",
-      "detail": "Ancient additive base-10 hieroglyphic numeral system."
+      "detail": "Ancient additive base-10 hieroglyphic numeral system.",
+      "aliases": []
     }
   ]
 }

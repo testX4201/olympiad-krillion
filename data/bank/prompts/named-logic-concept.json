@@ -11,32 +11,38 @@
     {
       "canonical": "Contrapositive",
       "tier": "plankton",
-      "detail": "P => Q is logically equivalent to (not Q) => (not P)."
+      "detail": "P => Q is logically equivalent to (not Q) => (not P).",
+      "aliases": []
     },
     {
       "canonical": "Converse",
       "tier": "plankton",
-      "detail": "Reversing P => Q to Q => P."
+      "detail": "Reversing P => Q to Q => P.",
+      "aliases": []
     },
     {
       "canonical": "Contradiction",
       "tier": "plankton",
-      "detail": "Statement that is always false (P and not P)."
+      "detail": "Statement that is always false (P and not P).",
+      "aliases": []
     },
     {
       "canonical": "Tautology",
       "tier": "plankton",
-      "detail": "Propositional formula true under every truth assignment."
+      "detail": "Propositional formula true under every truth assignment.",
+      "aliases": []
     },
     {
       "canonical": "Modus Ponens",
       "tier": "too_clever",
-      "detail": "From P and (P => Q), infer Q."
+      "detail": "From P and (P => Q), infer Q.",
+      "aliases": []
     },
     {
       "canonical": "Modus Tollens",
       "tier": "too_clever",
-      "detail": "From (P => Q) and (not Q), infer not P."
+      "detail": "From (P => Q) and (not Q), infer not P.",
+      "aliases": []
     },
     {
       "canonical": "De Morgan's Laws",
@@ -65,7 +71,8 @@
     {
       "canonical": "Vacuous Truth",
       "tier": "schooler",
-      "detail": "A conditional P => Q is true whenever P is false."
+      "detail": "A conditional P => Q is true whenever P is false.",
+      "aliases": []
     },
     {
       "canonical": "Universal Quantifier",
@@ -86,7 +93,8 @@
     {
       "canonical": "Truth Table",
       "tier": "schooler",
-      "detail": "Table enumerating truth values of a formula across all inputs."
+      "detail": "Table enumerating truth values of a formula across all inputs.",
+      "aliases": []
     },
     {
       "canonical": "Biconditional",
@@ -100,12 +108,14 @@
     {
       "canonical": "Zorn's Lemma",
       "tier": "rare",
-      "detail": "Equivalent to AC: a poset where every chain has an upper bound has a maximal element."
+      "detail": "Equivalent to AC: a poset where every chain has an upper bound has a maximal element.",
+      "aliases": []
     },
     {
       "canonical": "Well-Ordering Principle",
       "tier": "rare",
-      "detail": "Every nonempty subset of N has a least element (or every set can be well-ordered)."
+      "detail": "Every nonempty subset of N has a least element (or every set can be well-ordered).",
+      "aliases": []
     },
     {
       "canonical": "Continuum Hypothesis",
@@ -118,7 +128,8 @@
     {
       "canonical": "Peano Axioms",
       "tier": "rare",
-      "detail": "Axiomatic foundation of the natural numbers and induction."
+      "detail": "Axiomatic foundation of the natural numbers and induction.",
+      "aliases": []
     },
     {
       "canonical": "ZFC",
@@ -131,7 +142,8 @@
     {
       "canonical": "Compactness Theorem",
       "tier": "deep_cut",
-      "detail": "A first-order theory has a model iff every finite subset of its axioms has a model."
+      "detail": "A first-order theory has a model iff every finite subset of its axioms has a model.",
+      "aliases": []
     },
     {
       "canonical": "Löwenheim-Skolem Theorem",
@@ -152,7 +164,8 @@
     {
       "canonical": "Craig Interpolation",
       "tier": "krillion",
-      "detail": "If A => C in first-order logic, there exists B in their shared vocabulary with A => B => C."
+      "detail": "If A => C in first-order logic, there exists B in their shared vocabulary with A => B => C.",
+      "aliases": []
     },
     {
       "canonical": "Gentzen's Cut-Elimination",
@@ -165,30 +178,33 @@
     {
       "canonical": "Tarski's Undefinability Theorem",
       "tier": "krillion",
-      "detail": "Arithmetical truth cannot be defined within arithmetic itself."
+      "detail": "Arithmetical truth cannot be defined within arithmetic itself.",
+      "aliases": []
     },
     {
       "canonical": "Law of Noncontradiction",
       "tier": "schooler",
-      "detail": "No proposition can be both true and false simultaneously: not(P and not P)."
+      "detail": "No proposition can be both true and false simultaneously: not(P and not P).",
+      "aliases": []
     },
     {
       "canonical": "Disjunctive Syllogism",
       "tier": "schooler",
-      "detail": "From (P or Q) and (not P), infer Q."
+      "detail": "From (P or Q) and (not P), infer Q.",
+      "aliases": []
     },
     {
       "canonical": "Hypothetical Syllogism",
       "tier": "schooler",
-      "detail": "Transitivity of implication: from (P => Q) and (Q => R), infer (P => R)."
+      "detail": "Transitivity of implication: from (P => Q) and (Q => R), infer (P => R).",
+      "aliases": []
     },
     {
       "canonical": "Gödel's Completeness Theorem",
       "tier": "rare",
       "detail": "Every semantically valid first-order formula is syntactically provable.",
       "aliases": [
-        "Godel completeness theorem",
-        "Godel's completeness theorem"
+        "Godel completeness theorem"
       ]
     }
   ]

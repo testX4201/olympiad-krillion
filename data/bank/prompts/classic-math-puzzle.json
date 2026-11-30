@@ -23,7 +23,8 @@
     {
       "canonical": "Sudoku",
       "tier": "plankton",
-      "detail": "9x9 Latin square with 3x3 box constraints."
+      "detail": "9x9 Latin square with 3x3 box constraints.",
+      "aliases": []
     },
     {
       "canonical": "Tower of Hanoi",
@@ -78,7 +79,8 @@
     {
       "canonical": "Tangram",
       "tier": "schooler",
-      "detail": "7-piece Chinese dissection puzzle."
+      "detail": "7-piece Chinese dissection puzzle.",
+      "aliases": []
     },
     {
       "canonical": "Josephus Problem",
@@ -107,12 +109,14 @@
     {
       "canonical": "Lights Out",
       "tier": "rare",
-      "detail": "5x5 toggle grid solved via linear algebra over F_2."
+      "detail": "5x5 toggle grid solved via linear algebra over F_2.",
+      "aliases": []
     },
     {
       "canonical": "Peg Solitaire",
       "tier": "rare",
-      "detail": "Jump pegs on a cross-shaped board; analyzed via Klein four-group invariants."
+      "detail": "Jump pegs on a cross-shaped board; analyzed via Klein four-group invariants.",
+      "aliases": []
     },
     {
       "canonical": "Mutilated Chessboard Problem",
@@ -125,12 +129,14 @@
     {
       "canonical": "Soma Cube",
       "tier": "rare",
-      "detail": "Piet Hein's 7-piece 3D polycube dissection puzzle."
+      "detail": "Piet Hein's 7-piece 3D polycube dissection puzzle.",
+      "aliases": []
     },
     {
       "canonical": "Hexaflexagon",
       "tier": "deep_cut",
-      "detail": "Folded paper hexagon revealing hidden faces when flexed."
+      "detail": "Folded paper hexagon revealing hidden faces when flexed.",
+      "aliases": []
     },
     {
       "canonical": "Conway's Soldiers",
@@ -176,7 +182,8 @@
     {
       "canonical": "Mrs. Perkins's Quilt",
       "tier": "krillion",
-      "detail": "Dissecting an n x n square into the minimum number of smaller integer squares."
+      "detail": "Dissecting an n x n square into the minimum number of smaller integer squares.",
+      "aliases": []
     },
     {
       "canonical": "Monty Hall Problem",
@@ -189,20 +196,20 @@
     {
       "canonical": "Bulgarian Solitaire",
       "tier": "deep_cut",
-      "detail": "Card-pile redistribution always converging to triangular partitions."
+      "detail": "Card-pile redistribution always converging to triangular partitions.",
+      "aliases": []
     },
     {
       "canonical": "Sylver Coinage",
       "tier": "krillion",
-      "detail": "Conway's Frobenius-coin-problem impartial game."
+      "detail": "Conway's Frobenius-coin-problem impartial game.",
+      "aliases": []
     },
     {
       "canonical": "Wolf, Goat and Cabbage",
       "tier": "plankton",
       "detail": "Classic river-crossing puzzle dating to Alcuin (~800 CE).",
-      "aliases": [
-        "River crossing puzzle"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Missionaries and Cannibals",
@@ -215,7 +222,8 @@
     {
       "canonical": "Magic Square",
       "tier": "plankton",
-      "detail": "Grid of distinct numbers with equal row, column, and diagonal sums."
+      "detail": "Grid of distinct numbers with equal row, column, and diagonal sums.",
+      "aliases": []
     },
     {
       "canonical": "Conway's Game of Life",

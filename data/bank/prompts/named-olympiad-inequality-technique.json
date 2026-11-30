@@ -19,7 +19,6 @@
       "tier": "plankton",
       "aliases": [
         "am-gm",
-        "am gm",
         "weighted am-gm"
       ],
       "detail": "Arithmetic mean ≥ geometric mean for nonnegative reals."
@@ -29,7 +28,6 @@
       "tier": "plankton",
       "aliases": [
         "cauchy-schwarz",
-        "cauchy schwarz",
         "cs"
       ],
       "detail": "(Σ a_i^2)(Σ b_i^2) ≥ (Σ a_i b_i)^2."

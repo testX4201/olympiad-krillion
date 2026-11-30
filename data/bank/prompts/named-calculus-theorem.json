@@ -24,24 +24,26 @@
     {
       "canonical": "Chain Rule",
       "tier": "plankton",
-      "detail": "Derivative of a composite function: (f(g(x)))' = f'(g(x)) g'(x)."
+      "detail": "Derivative of a composite function: (f(g(x)))' = f'(g(x)) g'(x).",
+      "aliases": []
     },
     {
       "canonical": "Product Rule",
       "tier": "plankton",
-      "detail": "(fg)' = f'g + fg' (Leibniz rule)."
+      "detail": "(fg)' = f'g + fg' (Leibniz rule).",
+      "aliases": []
     },
     {
       "canonical": "Quotient Rule",
       "tier": "plankton",
-      "detail": "(f/g)' = (f'g - fg') / g^2."
+      "detail": "(f/g)' = (f'g - fg') / g^2.",
+      "aliases": []
     },
     {
       "canonical": "L'Hôpital's Rule",
       "tier": "plankton",
       "detail": "Evaluates 0/0 or inf/inf limits via derivatives.",
       "aliases": [
-        "L'Hopital's rule",
         "LHopital",
         "L'Hopital"
       ]
@@ -65,7 +67,8 @@
     {
       "canonical": "Rolle's Theorem",
       "tier": "too_clever",
-      "detail": "If f(a) = f(b) for differentiable f, then f'(c) = 0 for some c in (a, b)."
+      "detail": "If f(a) = f(b) for differentiable f, then f'(c) = 0 for some c in (a, b).",
+      "aliases": []
     },
     {
       "canonical": "Squeeze Theorem",
@@ -78,7 +81,8 @@
     {
       "canonical": "Integration by Parts",
       "tier": "schooler",
-      "detail": "int u dv = uv - int v du."
+      "detail": "int u dv = uv - int v du.",
+      "aliases": []
     },
     {
       "canonical": "Taylor's Theorem",
@@ -107,12 +111,14 @@
     {
       "canonical": "Green's Theorem",
       "tier": "schooler",
-      "detail": "Relates a line integral around a closed curve to a double integral over its interior."
+      "detail": "Relates a line integral around a closed curve to a double integral over its interior.",
+      "aliases": []
     },
     {
       "canonical": "Stokes' Theorem",
       "tier": "rare",
-      "detail": "Generalizes Green's theorem to surfaces in R^3 and differential forms."
+      "detail": "Generalizes Green's theorem to surfaces in R^3 and differential forms.",
+      "aliases": []
     },
     {
       "canonical": "Divergence Theorem",
@@ -133,17 +139,20 @@
     {
       "canonical": "Fubini's Theorem",
       "tier": "rare",
-      "detail": "Justifies swapping the order of integration in a double integral."
+      "detail": "Justifies swapping the order of integration in a double integral.",
+      "aliases": []
     },
     {
       "canonical": "Heine-Borel Theorem",
       "tier": "rare",
-      "detail": "Subsets of R^n are compact iff they are closed and bounded."
+      "detail": "Subsets of R^n are compact iff they are closed and bounded.",
+      "aliases": []
     },
     {
       "canonical": "Monotone Convergence Theorem",
       "tier": "deep_cut",
-      "detail": "Bounded monotone sequences converge (and Lebesgue integral version)."
+      "detail": "Bounded monotone sequences converge (and Lebesgue integral version).",
+      "aliases": []
     },
     {
       "canonical": "Dominated Convergence Theorem",
@@ -156,12 +165,14 @@
     {
       "canonical": "Inverse Function Theorem",
       "tier": "deep_cut",
-      "detail": "Nonzero Jacobian guarantees a smooth local inverse."
+      "detail": "Nonzero Jacobian guarantees a smooth local inverse.",
+      "aliases": []
     },
     {
       "canonical": "Implicit Function Theorem",
       "tier": "deep_cut",
-      "detail": "Solves F(x, y) = 0 locally for y = g(x) when dF/dy is invertible."
+      "detail": "Solves F(x, y) = 0 locally for y = g(x) when dF/dy is invertible.",
+      "aliases": []
     },
     {
       "canonical": "Arzelà-Ascoli Theorem",
@@ -174,12 +185,14 @@
     {
       "canonical": "Stone-Weierstrass Theorem",
       "tier": "krillion",
-      "detail": "Polynomials (and separating subalgebras) are dense in C(K)."
+      "detail": "Polynomials (and separating subalgebras) are dense in C(K).",
+      "aliases": []
     },
     {
       "canonical": "Darboux's Theorem",
       "tier": "krillion",
-      "detail": "Every derivative has the intermediate value property, even if discontinuous."
+      "detail": "Every derivative has the intermediate value property, even if discontinuous.",
+      "aliases": []
     }
   ]
 }

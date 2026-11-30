@@ -26,8 +26,7 @@
       "tier": "plankton",
       "detail": "One-to-one: f(x) = f(y) implies x = y.",
       "aliases": [
-        "One-to-one",
-        "One to one"
+        "One-to-one"
       ]
     },
     {
@@ -49,12 +48,14 @@
     {
       "canonical": "Even",
       "tier": "plankton",
-      "detail": "f(-x) = f(x) for all x."
+      "detail": "f(-x) = f(x) for all x.",
+      "aliases": []
     },
     {
       "canonical": "Odd",
       "tier": "plankton",
-      "detail": "f(-x) = -f(x) for all x."
+      "detail": "f(-x) = -f(x) for all x.",
+      "aliases": []
     },
     {
       "canonical": "Monotone",
@@ -69,12 +70,14 @@
     {
       "canonical": "Periodic",
       "tier": "too_clever",
-      "detail": "f(x + T) = f(x) for some nonzero period T."
+      "detail": "f(x + T) = f(x) for some nonzero period T.",
+      "aliases": []
     },
     {
       "canonical": "Differentiable",
       "tier": "too_clever",
-      "detail": "Has a derivative at every point in its domain."
+      "detail": "Has a derivative at every point in its domain.",
+      "aliases": []
     },
     {
       "canonical": "Convex",
@@ -87,17 +90,20 @@
     {
       "canonical": "Bounded",
       "tier": "schooler",
-      "detail": "|f(x)| <= M for some constant M over the domain."
+      "detail": "|f(x)| <= M for some constant M over the domain.",
+      "aliases": []
     },
     {
       "canonical": "Linear",
       "tier": "schooler",
-      "detail": "f(ax + by) = a f(x) + b f(y)."
+      "detail": "f(ax + by) = a f(x) + b f(y).",
+      "aliases": []
     },
     {
       "canonical": "Additive",
       "tier": "schooler",
-      "detail": "Satisfies Cauchy's functional equation f(x + y) = f(x) + f(y)."
+      "detail": "Satisfies Cauchy's functional equation f(x + y) = f(x) + f(y).",
+      "aliases": []
     },
     {
       "canonical": "Multiplicative",
@@ -110,12 +116,14 @@
     {
       "canonical": "Involution",
       "tier": "schooler",
-      "detail": "Self-inverse function satisfying f(f(x)) = x."
+      "detail": "Self-inverse function satisfying f(f(x)) = x.",
+      "aliases": []
     },
     {
       "canonical": "Idempotent",
       "tier": "rare",
-      "detail": "Satisfies f(f(x)) = f(x)."
+      "detail": "Satisfies f(f(x)) = f(x).",
+      "aliases": []
     },
     {
       "canonical": "Lipschitz",
@@ -128,55 +136,62 @@
     {
       "canonical": "Uniformly Continuous",
       "tier": "rare",
-      "detail": "Delta depends only on epsilon, not on the point x."
+      "detail": "Delta depends only on epsilon, not on the point x.",
+      "aliases": []
     },
     {
       "canonical": "Smooth",
       "tier": "rare",
-      "detail": "Infinitely differentiable (C^infinity)."
+      "detail": "Infinitely differentiable (C^infinity).",
+      "aliases": []
     },
     {
       "canonical": "Analytic",
       "tier": "rare",
-      "detail": "Locally given by a convergent power series."
+      "detail": "Locally given by a convergent power series.",
+      "aliases": []
     },
     {
       "canonical": "Holomorphic",
       "tier": "deep_cut",
-      "detail": "Complex-differentiable on an open subset of C."
+      "detail": "Complex-differentiable on an open subset of C.",
+      "aliases": []
     },
     {
       "canonical": "Harmonic",
       "tier": "deep_cut",
-      "detail": "Twice continuously differentiable with Laplacian Delta f = 0."
+      "detail": "Twice continuously differentiable with Laplacian Delta f = 0.",
+      "aliases": []
     },
     {
       "canonical": "Subadditive",
       "tier": "deep_cut",
-      "detail": "f(x + y) <= f(x) + f(y) (Fekete's lemma)."
+      "detail": "f(x + y) <= f(x) + f(y) (Fekete's lemma).",
+      "aliases": []
     },
     {
       "canonical": "Homogeneous",
       "tier": "deep_cut",
-      "detail": "f(tx) = t^k f(x) for degree k."
+      "detail": "f(tx) = t^k f(x) for degree k.",
+      "aliases": []
     },
     {
       "canonical": "Hölder Continuous",
       "tier": "krillion",
       "detail": "|f(x) - f(y)| <= C |x - y|^alpha.",
-      "aliases": [
-        "Holder continuous"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Measurable",
       "tier": "krillion",
-      "detail": "Preimages of measurable sets are measurable."
+      "detail": "Preimages of measurable sets are measurable.",
+      "aliases": []
     },
     {
       "canonical": "Equicontinuous",
       "tier": "krillion",
-      "detail": "Family of functions sharing a common modulus of continuity."
+      "detail": "Family of functions sharing a common modulus of continuity.",
+      "aliases": []
     }
   ]
 }

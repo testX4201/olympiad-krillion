@@ -40,7 +40,8 @@
     {
       "canonical": "Integral Test",
       "tier": "plankton",
-      "detail": "Comparing a monotone decreasing series with an improper integral."
+      "detail": "Comparing a monotone decreasing series with an improper integral.",
+      "aliases": []
     },
     {
       "canonical": "Eisenstein's Criterion",
@@ -159,9 +160,7 @@
       "canonical": "Pépin's Test",
       "tier": "deep_cut",
       "detail": "Deterministic primality test for Fermat numbers F_n = 2^{2^n} + 1.",
-      "aliases": [
-        "Pepin's test"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Solovay-Strassen Test",

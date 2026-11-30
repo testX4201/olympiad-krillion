@@ -20,17 +20,20 @@
     {
       "canonical": "Prime Factorization",
       "tier": "plankton",
-      "detail": "Unique decomposition into prime powers (Fundamental Theorem of Arithmetic)."
+      "detail": "Unique decomposition into prime powers (Fundamental Theorem of Arithmetic).",
+      "aliases": []
     },
     {
       "canonical": "Euclidean Algorithm",
       "tier": "plankton",
-      "detail": "gcd(a, b) = gcd(b, a mod b)."
+      "detail": "gcd(a, b) = gcd(b, a mod b).",
+      "aliases": []
     },
     {
       "canonical": "Parity",
       "tier": "plankton",
-      "detail": "Even/odd analysis mod 2."
+      "detail": "Even/odd analysis mod 2.",
+      "aliases": []
     },
     {
       "canonical": "Fermat's Little Theorem",
@@ -51,7 +54,8 @@
     {
       "canonical": "Infinite Descent",
       "tier": "too_clever",
-      "detail": "Fermat's minimal-solution contradiction method."
+      "detail": "Fermat's minimal-solution contradiction method.",
+      "aliases": []
     },
     {
       "canonical": "Bounding",
@@ -81,7 +85,8 @@
     {
       "canonical": "Vieta Jumping",
       "tier": "schooler",
-      "detail": "Generating a smaller solution to a quadratic Diophantine equation via Vieta's formulas."
+      "detail": "Generating a smaller solution to a quadratic Diophantine equation via Vieta's formulas.",
+      "aliases": []
     },
     {
       "canonical": "Order of an Element",
@@ -107,14 +112,13 @@
       "canonical": "Bézout's Identity",
       "tier": "schooler",
       "detail": "ax + by = gcd(a, b) has integer solutions.",
-      "aliases": [
-        "Bezout's identity"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Legendre's Formula",
       "tier": "schooler",
-      "detail": "v_p(n!) = sum floor(n / p^k)."
+      "detail": "v_p(n!) = sum floor(n / p^k).",
+      "aliases": []
     },
     {
       "canonical": "Quadratic Reciprocity",
@@ -135,7 +139,8 @@
     {
       "canonical": "Wilson's Theorem",
       "tier": "rare",
-      "detail": "(p - 1)! ≡ -1 (mod p) iff p is prime."
+      "detail": "(p - 1)! ≡ -1 (mod p) iff p is prime.",
+      "aliases": []
     },
     {
       "canonical": "Zsigmondy's Theorem",
@@ -148,47 +153,56 @@
     {
       "canonical": "Hensel's Lemma",
       "tier": "rare",
-      "detail": "Lifting a polynomial root mod p to mod p^k."
+      "detail": "Lifting a polynomial root mod p to mod p^k.",
+      "aliases": []
     },
     {
       "canonical": "Lucas's Theorem",
       "tier": "deep_cut",
-      "detail": "C(m, n) mod p from base-p digit expansions."
+      "detail": "C(m, n) mod p from base-p digit expansions.",
+      "aliases": []
     },
     {
       "canonical": "Thue's Lemma",
       "tier": "deep_cut",
-      "detail": "Pigeonhole existence of small x, y with ax ≡ +-y (mod m) and |x|, |y| <= sqrt(m)."
+      "detail": "Pigeonhole existence of small x, y with ax ≡ +-y (mod m) and |x|, |y| <= sqrt(m).",
+      "aliases": []
     },
     {
       "canonical": "Pell Equation",
       "tier": "deep_cut",
-      "detail": "x^2 - Dy^2 = 1 solved via continued fractions, giving infinitely many solutions."
+      "detail": "x^2 - Dy^2 = 1 solved via continued fractions, giving infinitely many solutions.",
+      "aliases": []
     },
     {
       "canonical": "Cyclotomic Polynomials",
       "tier": "deep_cut",
-      "detail": "Factoring x^n - 1 = prod Phi_d(x) and prime divisors of Phi_n(a) being 1 mod n."
+      "detail": "Factoring x^n - 1 = prod Phi_d(x) and prime divisors of Phi_n(a) being 1 mod n.",
+      "aliases": []
     },
     {
       "canonical": "Kummer's Theorem",
       "tier": "krillion",
-      "detail": "v_p(C(m+n, m)) equals the number of carries adding m and n in base p."
+      "detail": "v_p(C(m+n, m)) equals the number of carries adding m and n in base p.",
+      "aliases": []
     },
     {
       "canonical": "Dirichlet's Theorem on Primes",
       "tier": "krillion",
-      "detail": "Infinitely many primes in any coprime arithmetic progression a + kd."
+      "detail": "Infinitely many primes in any coprime arithmetic progression a + kd.",
+      "aliases": []
     },
     {
       "canonical": "Chebotarev Density Theorem",
       "tier": "krillion",
-      "detail": "Analytic generalization of Frobenius / primes splitting in polynomial extensions."
+      "detail": "Analytic generalization of Frobenius / primes splitting in polynomial extensions.",
+      "aliases": []
     },
     {
       "canonical": "Divisibility",
       "tier": "plankton",
-      "detail": "Basic divisibility rules and factor analysis."
+      "detail": "Basic divisibility rules and factor analysis.",
+      "aliases": []
     },
     {
       "canonical": "Greatest Common Divisor",

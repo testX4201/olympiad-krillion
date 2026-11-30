@@ -19,20 +19,20 @@
     {
       "canonical": "Median",
       "tier": "plankton",
-      "detail": "Middle value of a sorted dataset."
+      "detail": "Middle value of a sorted dataset.",
+      "aliases": []
     },
     {
       "canonical": "Mode",
       "tier": "plankton",
-      "detail": "Most frequently occurring value."
+      "detail": "Most frequently occurring value.",
+      "aliases": []
     },
     {
       "canonical": "p-value",
       "tier": "plankton",
       "detail": "Probability of observing data at least as extreme under the null hypothesis.",
-      "aliases": [
-        "P value"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Linear Regression",
@@ -46,7 +46,8 @@
     {
       "canonical": "Confidence Interval",
       "tier": "too_clever",
-      "detail": "Range estimate with a specified long-run coverage probability."
+      "detail": "Range estimate with a specified long-run coverage probability.",
+      "aliases": []
     },
     {
       "canonical": "Correlation",
@@ -99,7 +100,8 @@
     {
       "canonical": "Null Hypothesis",
       "tier": "schooler",
-      "detail": "Baseline hypothesis H_0 tested against an alternative."
+      "detail": "Baseline hypothesis H_0 tested against an alternative.",
+      "aliases": []
     },
     {
       "canonical": "R-Squared",
@@ -122,12 +124,14 @@
     {
       "canonical": "Bootstrap",
       "tier": "rare",
-      "detail": "Resampling with replacement to estimate sampling distributions."
+      "detail": "Resampling with replacement to estimate sampling distributions.",
+      "aliases": []
     },
     {
       "canonical": "Fisher's Exact Test",
       "tier": "rare",
-      "detail": "Exact p-value test for 2x2 contingency tables."
+      "detail": "Exact p-value test for 2x2 contingency tables.",
+      "aliases": []
     },
     {
       "canonical": "Kolmogorov-Smirnov Test",
@@ -148,7 +152,8 @@
     {
       "canonical": "Bayes Factor",
       "tier": "deep_cut",
-      "detail": "Ratio of marginal likelihoods comparing two statistical models."
+      "detail": "Ratio of marginal likelihoods comparing two statistical models.",
+      "aliases": []
     },
     {
       "canonical": "Akaike Information Criterion",
@@ -162,34 +167,37 @@
       "canonical": "Cramér-Rao Bound",
       "tier": "deep_cut",
       "detail": "Lower bound on the variance of any unbiased estimator via Fisher information.",
-      "aliases": [
-        "Cramer-Rao bound"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Rao-Blackwell Theorem",
       "tier": "krillion",
-      "detail": "Conditioning an estimator on a sufficient statistic never increases its MSE."
+      "detail": "Conditioning an estimator on a sufficient statistic never increases its MSE.",
+      "aliases": []
     },
     {
       "canonical": "Neyman-Pearson Lemma",
       "tier": "krillion",
-      "detail": "Likelihood-ratio test is the most powerful test for simple hypotheses."
+      "detail": "Likelihood-ratio test is the most powerful test for simple hypotheses.",
+      "aliases": []
     },
     {
       "canonical": "James-Stein Estimator",
       "tier": "krillion",
-      "detail": "Shrinkage estimator dominating the sample mean in dimension >= 3."
+      "detail": "Shrinkage estimator dominating the sample mean in dimension >= 3.",
+      "aliases": []
     },
     {
       "canonical": "Standard Deviation",
       "tier": "plankton",
-      "detail": "Square root of variance, measuring spread around the mean."
+      "detail": "Square root of variance, measuring spread around the mean.",
+      "aliases": []
     },
     {
       "canonical": "Odds Ratio",
       "tier": "schooler",
-      "detail": "Ratio of odds of an event between two groups."
+      "detail": "Ratio of odds of an event between two groups.",
+      "aliases": []
     }
   ]
 }

@@ -36,7 +36,8 @@
     {
       "canonical": "Hamming Distance",
       "tier": "too_clever",
-      "detail": "Number of positions at which two equal-length strings differ."
+      "detail": "Number of positions at which two equal-length strings differ.",
+      "aliases": []
     },
     {
       "canonical": "Chebyshev Distance",
@@ -44,7 +45,6 @@
       "detail": "L_infinity chessboard king-move distance max |x_i - y_i|.",
       "aliases": [
         "L_infinity",
-        "L infinity",
         "Chessboard distance"
       ]
     },
@@ -84,32 +84,38 @@
     {
       "canonical": "Geodesic Distance",
       "tier": "schooler",
-      "detail": "Shortest path length along a curved surface or Riemannian manifold."
+      "detail": "Shortest path length along a curved surface or Riemannian manifold.",
+      "aliases": []
     },
     {
       "canonical": "Graph Distance",
       "tier": "schooler",
-      "detail": "Length of the shortest path between two vertices in a graph."
+      "detail": "Length of the shortest path between two vertices in a graph.",
+      "aliases": []
     },
     {
       "canonical": "Jaccard Distance",
       "tier": "schooler",
-      "detail": "1 - |A cap B| / |A cup B| comparing two sets."
+      "detail": "1 - |A cap B| / |A cup B| comparing two sets.",
+      "aliases": []
     },
     {
       "canonical": "Discrete Metric",
       "tier": "rare",
-      "detail": "d(x, y) = 0 if x = y, else 1."
+      "detail": "d(x, y) = 0 if x = y, else 1.",
+      "aliases": []
     },
     {
       "canonical": "Hausdorff Distance",
       "tier": "rare",
-      "detail": "Distance between two nonempty compact subsets of a metric space."
+      "detail": "Distance between two nonempty compact subsets of a metric space.",
+      "aliases": []
     },
     {
       "canonical": "Mahalanobis Distance",
       "tier": "rare",
-      "detail": "Covariance-normalized distance sqrt((x-y)^T Sigma^{-1} (x-y))."
+      "detail": "Covariance-normalized distance sqrt((x-y)^T Sigma^{-1} (x-y)).",
+      "aliases": []
     },
     {
       "canonical": "KL Divergence",
@@ -140,40 +146,44 @@
     {
       "canonical": "Total Variation Distance",
       "tier": "deep_cut",
-      "detail": "Maximum difference in probabilities assigned to any event: (1/2) sum |P(x) - Q(x)|."
+      "detail": "Maximum difference in probabilities assigned to any event: (1/2) sum |P(x) - Q(x)|.",
+      "aliases": []
     },
     {
       "canonical": "Hellinger Distance",
       "tier": "deep_cut",
-      "detail": "Symmetric probability metric bounded in [0, 1]."
+      "detail": "Symmetric probability metric bounded in [0, 1].",
+      "aliases": []
     },
     {
       "canonical": "Hyperbolic Distance",
       "tier": "deep_cut",
-      "detail": "Poincaré disk / upper half-plane metric of constant curvature -1."
+      "detail": "Poincaré disk / upper half-plane metric of constant curvature -1.",
+      "aliases": []
     },
     {
       "canonical": "Jensen-Shannon Divergence",
       "tier": "deep_cut",
-      "detail": "Symmetrized, smoothed version of KL divergence."
+      "detail": "Symmetrized, smoothed version of KL divergence.",
+      "aliases": []
     },
     {
       "canonical": "Gromov-Hausdorff Distance",
       "tier": "krillion",
-      "detail": "Measures how far two compact metric spaces are from being isometric."
+      "detail": "Measures how far two compact metric spaces are from being isometric.",
+      "aliases": []
     },
     {
       "canonical": "Fréchet Distance",
       "tier": "krillion",
       "detail": "Dog-walking distance between two parameterized curves.",
-      "aliases": [
-        "Frechet distance"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Bhattacharyya Distance",
       "tier": "krillion",
-      "detail": "-ln(sum sqrt(p_i q_i)) measuring overlap of two distributions."
+      "detail": "-ln(sum sqrt(p_i q_i)) measuring overlap of two distributions.",
+      "aliases": []
     }
   ]
 }

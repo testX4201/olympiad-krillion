@@ -64,72 +64,86 @@
     {
       "canonical": "Cuboctahedron",
       "tier": "schooler",
-      "detail": "Archimedean solid with 8 triangles and 6 squares."
+      "detail": "Archimedean solid with 8 triangles and 6 squares.",
+      "aliases": []
     },
     {
       "canonical": "Truncated Octahedron",
       "tier": "schooler",
-      "detail": "Space-filling Archimedean solid (14 faces)."
+      "detail": "Space-filling Archimedean solid (14 faces).",
+      "aliases": []
     },
     {
       "canonical": "Rhombic Dodecahedron",
       "tier": "schooler",
-      "detail": "Catalan dual of the cuboctahedron (12 rhombic faces)."
+      "detail": "Catalan dual of the cuboctahedron (12 rhombic faces).",
+      "aliases": []
     },
     {
       "canonical": "Truncated Tetrahedron",
       "tier": "schooler",
-      "detail": "Archimedean solid with 4 triangles and 4 hexagons."
+      "detail": "Archimedean solid with 4 triangles and 4 hexagons.",
+      "aliases": []
     },
     {
       "canonical": "Truncated Cube",
       "tier": "schooler",
-      "detail": "Archimedean solid with 8 triangles and 6 octagons."
+      "detail": "Archimedean solid with 8 triangles and 6 octagons.",
+      "aliases": []
     },
     {
       "canonical": "Icosidodecahedron",
       "tier": "rare",
-      "detail": "Archimedean solid with 20 triangles and 12 pentagons."
+      "detail": "Archimedean solid with 20 triangles and 12 pentagons.",
+      "aliases": []
     },
     {
       "canonical": "Rhombicuboctahedron",
       "tier": "rare",
-      "detail": "Archimedean solid with 8 triangles and 18 squares."
+      "detail": "Archimedean solid with 8 triangles and 18 squares.",
+      "aliases": []
     },
     {
       "canonical": "Snub Cube",
       "tier": "rare",
-      "detail": "Chiral Archimedean solid with 32 triangles and 6 squares."
+      "detail": "Chiral Archimedean solid with 32 triangles and 6 squares.",
+      "aliases": []
     },
     {
       "canonical": "Snub Dodecahedron",
       "tier": "rare",
-      "detail": "Chiral Archimedean solid with 80 triangles and 12 pentagons."
+      "detail": "Chiral Archimedean solid with 80 triangles and 12 pentagons.",
+      "aliases": []
     },
     {
       "canonical": "Rhombic Triacontahedron",
       "tier": "rare",
-      "detail": "Catalan solid with 30 rhombic faces."
+      "detail": "Catalan solid with 30 rhombic faces.",
+      "aliases": []
     },
     {
       "canonical": "Great Stellated Dodecahedron",
       "tier": "deep_cut",
-      "detail": "Kepler-Poinsot star polyhedron with 12 pentagram faces."
+      "detail": "Kepler-Poinsot star polyhedron with 12 pentagram faces.",
+      "aliases": []
     },
     {
       "canonical": "Small Stellated Dodecahedron",
       "tier": "deep_cut",
-      "detail": "Kepler-Poinsot star polyhedron with 12 pentagram faces."
+      "detail": "Kepler-Poinsot star polyhedron with 12 pentagram faces.",
+      "aliases": []
     },
     {
       "canonical": "Deltoidal Icositetrahedron",
       "tier": "deep_cut",
-      "detail": "Catalan dual of the rhombicuboctahedron (24 kite faces)."
+      "detail": "Catalan dual of the rhombicuboctahedron (24 kite faces).",
+      "aliases": []
     },
     {
       "canonical": "Rhombicosidodecahedron",
       "tier": "deep_cut",
-      "detail": "Archimedean solid with 62 faces."
+      "detail": "Archimedean solid with 62 faces.",
+      "aliases": []
     },
     {
       "canonical": "Szilassi Polyhedron",
@@ -144,8 +158,7 @@
       "tier": "krillion",
       "detail": "Toroidal 14-face polyhedron with no diagonals (dual of Szilassi).",
       "aliases": [
-        "Csaszar",
-        "Csaszar polyhedron"
+        "Csaszar"
       ]
     },
     {
@@ -159,17 +172,20 @@
     {
       "canonical": "Great Icosahedron",
       "tier": "deep_cut",
-      "detail": "Kepler-Poinsot star polyhedron with 20 intersecting triangle faces."
+      "detail": "Kepler-Poinsot star polyhedron with 20 intersecting triangle faces.",
+      "aliases": []
     },
     {
       "canonical": "Disdyakis Triacontahedron",
       "tier": "deep_cut",
-      "detail": "Catalan solid with 120 scalene triangle faces."
+      "detail": "Catalan solid with 120 scalene triangle faces.",
+      "aliases": []
     },
     {
       "canonical": "Pentagonal Hexecontahedron",
       "tier": "krillion",
-      "detail": "Catalan dual of the snub dodecahedron (60 pentagonal faces)."
+      "detail": "Catalan dual of the snub dodecahedron (60 pentagonal faces).",
+      "aliases": []
     }
   ]
 }

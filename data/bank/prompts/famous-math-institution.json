@@ -103,8 +103,7 @@
       "detail": "ENS Paris — unmatched Fields Medal per-capita producer.",
       "aliases": [
         "ENS",
-        "ENS Paris",
-        "Ecole Normale Superieure"
+        "ENS Paris"
       ]
     },
     {
@@ -135,7 +134,8 @@
     {
       "canonical": "UCLA",
       "tier": "schooler",
-      "detail": "University of California, Los Angeles (home to Terence Tao)."
+      "detail": "University of California, Los Angeles (home to Terence Tao).",
+      "aliases": []
     },
     {
       "canonical": "Carnegie Mellon University",
@@ -149,9 +149,7 @@
       "canonical": "IHÉS",
       "tier": "rare",
       "detail": "Institut des Hautes Études Scientifiques near Paris (Grothendieck, Deligne).",
-      "aliases": [
-        "IHES"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Clay Mathematics Institute",
@@ -205,21 +203,22 @@
     {
       "canonical": "Steklov Institute",
       "tier": "deep_cut",
-      "detail": "Steklov Institute of Mathematics in Moscow / St. Petersburg."
+      "detail": "Steklov Institute of Mathematics in Moscow / St. Petersburg.",
+      "aliases": []
     },
     {
       "canonical": "University of Göttingen",
       "tier": "deep_cut",
       "detail": "Gauss, Riemann, Dirichlet, Hilbert, and Emmy Noether's historic center.",
       "aliases": [
-        "Gottingen",
-        "University of Gottingen"
+        "Gottingen"
       ]
     },
     {
       "canonical": "Fields Institute",
       "tier": "deep_cut",
-      "detail": "Fields Institute for Research in Mathematical Sciences in Toronto."
+      "detail": "Fields Institute for Research in Mathematical Sciences in Toronto.",
+      "aliases": []
     },
     {
       "canonical": "Budapest Semesters in Mathematics",
@@ -232,7 +231,8 @@
     {
       "canonical": "Banach Center",
       "tier": "krillion",
-      "detail": "Stefan Banach International Mathematical Center in Warsaw."
+      "detail": "Stefan Banach International Mathematical Center in Warsaw.",
+      "aliases": []
     },
     {
       "canonical": "Tata Institute of Fundamental Research",

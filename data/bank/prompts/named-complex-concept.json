@@ -27,7 +27,8 @@
     {
       "canonical": "Argument",
       "tier": "plankton",
-      "detail": "Angle arg(z) measured counterclockwise from the positive real axis."
+      "detail": "Angle arg(z) measured counterclockwise from the positive real axis.",
+      "aliases": []
     },
     {
       "canonical": "Imaginary Unit",
@@ -74,14 +75,14 @@
       "tier": "schooler",
       "detail": "f(z) = (az + b)/(cz + d) mapping circles and lines to circles and lines.",
       "aliases": [
-        "Mobius transformation",
         "Linear fractional transformation"
       ]
     },
     {
       "canonical": "Riemann Sphere",
       "tier": "schooler",
-      "detail": "Extended complex plane C U {infinity} identified with S^2."
+      "detail": "Extended complex plane C U {infinity} identified with S^2.",
+      "aliases": []
     },
     {
       "canonical": "Cauchy-Riemann Equations",
@@ -94,7 +95,8 @@
     {
       "canonical": "Contour Integral",
       "tier": "schooler",
-      "detail": "Line integral of a complex function along a curve in C."
+      "detail": "Line integral of a complex function along a curve in C.",
+      "aliases": []
     },
     {
       "canonical": "Residue Theorem",
@@ -107,17 +109,20 @@
     {
       "canonical": "Cauchy's Integral Formula",
       "tier": "rare",
-      "detail": "f(a) = (1 / 2 pi i) oint f(z)/(z - a) dz."
+      "detail": "f(a) = (1 / 2 pi i) oint f(z)/(z - a) dz.",
+      "aliases": []
     },
     {
       "canonical": "Liouville's Theorem",
       "tier": "rare",
-      "detail": "Every bounded entire function is constant."
+      "detail": "Every bounded entire function is constant.",
+      "aliases": []
     },
     {
       "canonical": "Laurent Series",
       "tier": "rare",
-      "detail": "Power series with both positive and negative powers around a singularity."
+      "detail": "Power series with both positive and negative powers around a singularity.",
+      "aliases": []
     },
     {
       "canonical": "Conformal Map",
@@ -130,35 +135,38 @@
     {
       "canonical": "Winding Number",
       "tier": "rare",
-      "detail": "Integer count of how many times a closed curve wraps around a point."
+      "detail": "Integer count of how many times a closed curve wraps around a point.",
+      "aliases": []
     },
     {
       "canonical": "Maximum Modulus Principle",
       "tier": "deep_cut",
-      "detail": "A nonconstant holomorphic function cannot attain a local max of |f| in the interior."
+      "detail": "A nonconstant holomorphic function cannot attain a local max of |f| in the interior.",
+      "aliases": []
     },
     {
       "canonical": "Rouché's Theorem",
       "tier": "deep_cut",
       "detail": "Counts zeros inside a contour by comparing |f| and |g| on the boundary.",
-      "aliases": [
-        "Rouche's theorem"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Analytic Continuation",
       "tier": "deep_cut",
-      "detail": "Extending a holomorphic function uniquely beyond its original domain."
+      "detail": "Extending a holomorphic function uniquely beyond its original domain.",
+      "aliases": []
     },
     {
       "canonical": "Identity Theorem",
       "tier": "deep_cut",
-      "detail": "Two holomorphic functions agreeing on a set with an accumulation point are identical."
+      "detail": "Two holomorphic functions agreeing on a set with an accumulation point are identical.",
+      "aliases": []
     },
     {
       "canonical": "Riemann Mapping Theorem",
       "tier": "krillion",
-      "detail": "Every nonempty simply connected proper open subset of C is biholomorphic to the unit disk."
+      "detail": "Every nonempty simply connected proper open subset of C is biholomorphic to the unit disk.",
+      "aliases": []
     },
     {
       "canonical": "Picard's Great Theorem",
@@ -171,12 +179,14 @@
     {
       "canonical": "Schwarz Lemma",
       "tier": "krillion",
-      "detail": "Self-maps of the unit disk fixing 0 satisfy |f(z)| <= |z| and |f'(0)| <= 1."
+      "detail": "Self-maps of the unit disk fixing 0 satisfy |f(z)| <= |z| and |f'(0)| <= 1.",
+      "aliases": []
     },
     {
       "canonical": "Euler's Formula",
       "tier": "plankton",
-      "detail": "e^{i theta} = cos theta + i sin theta (and e^{i pi} + 1 = 0)."
+      "detail": "e^{i theta} = cos theta + i sin theta (and e^{i pi} + 1 = 0).",
+      "aliases": []
     },
     {
       "canonical": "De Moivre's Theorem",
@@ -189,7 +199,8 @@
     {
       "canonical": "Triangle Inequality",
       "tier": "plankton",
-      "detail": "|z + w| <= |z| + |w| in the complex plane."
+      "detail": "|z + w| <= |z| + |w| in the complex plane.",
+      "aliases": []
     }
   ]
 }

@@ -41,12 +41,14 @@
     {
       "canonical": "Infinity",
       "tier": "plankton",
-      "detail": "Lemniscate symbol introduced by John Wallis in 1655."
+      "detail": "Lemniscate symbol introduced by John Wallis in 1655.",
+      "aliases": []
     },
     {
       "canonical": "Factorial",
       "tier": "too_clever",
-      "detail": "n!, introduced by Christian Kramp in 1808."
+      "detail": "n!, introduced by Christian Kramp in 1808.",
+      "aliases": []
     },
     {
       "canonical": "Sigma Notation",
@@ -137,7 +139,8 @@
     {
       "canonical": "Kronecker Delta",
       "tier": "rare",
-      "detail": "delta_{ij} = 1 if i = j else 0."
+      "detail": "delta_{ij} = 1 if i = j else 0.",
+      "aliases": []
     },
     {
       "canonical": "Legendre Symbol",
@@ -159,7 +162,8 @@
     {
       "canonical": "Iverson Bracket",
       "tier": "deep_cut",
-      "detail": "[P] = 1 if statement P is true, 0 otherwise."
+      "detail": "[P] = 1 if statement P is true, 0 otherwise.",
+      "aliases": []
     },
     {
       "canonical": "Knuth Up-Arrow Notation",
@@ -181,7 +185,8 @@
     {
       "canonical": "Vinculum",
       "tier": "krillion",
-      "detail": "Horizontal overbar used in fractions, radicals, and repeating decimals."
+      "detail": "Horizontal overbar used in fractions, radicals, and repeating decimals.",
+      "aliases": []
     },
     {
       "canonical": "Turnstile",
@@ -253,7 +258,6 @@
       "tier": "too_clever",
       "detail": "∂: partial differentiation symbol.",
       "aliases": [
-        "del",
         "partial"
       ]
     }

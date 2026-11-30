@@ -16,12 +16,14 @@
     {
       "canonical": "Fields Medal",
       "tier": "plankton",
-      "detail": "Awarded every 4 years at the ICM to mathematicians under 40."
+      "detail": "Awarded every 4 years at the ICM to mathematicians under 40.",
+      "aliases": []
     },
     {
       "canonical": "Abel Prize",
       "tier": "plankton",
-      "detail": "Annual Norwegian prize often called the Nobel Prize of mathematics."
+      "detail": "Annual Norwegian prize often called the Nobel Prize of mathematics.",
+      "aliases": []
     },
     {
       "canonical": "Millennium Prize",
@@ -51,12 +53,14 @@
     {
       "canonical": "Shaw Prize",
       "tier": "schooler",
-      "detail": "Hong Kong international prize in Mathematical Sciences."
+      "detail": "Hong Kong international prize in Mathematical Sciences.",
+      "aliases": []
     },
     {
       "canonical": "Chern Medal",
       "tier": "schooler",
-      "detail": "IMU lifetime achievement award in mathematics."
+      "detail": "IMU lifetime achievement award in mathematics.",
+      "aliases": []
     },
     {
       "canonical": "Carl Friedrich Gauss Prize",
@@ -69,7 +73,8 @@
     {
       "canonical": "Cole Prize",
       "tier": "schooler",
-      "detail": "AMS prizes in Algebra and Number Theory."
+      "detail": "AMS prizes in Algebra and Number Theory.",
+      "aliases": []
     },
     {
       "canonical": "Leroy P. Steele Prize",
@@ -90,12 +95,14 @@
     {
       "canonical": "Salem Prize",
       "tier": "rare",
-      "detail": "Awarded to young mathematicians in Fourier analysis and related fields."
+      "detail": "Awarded to young mathematicians in Fourier analysis and related fields.",
+      "aliases": []
     },
     {
       "canonical": "Fermat Prize",
       "tier": "rare",
-      "detail": "Biennial Toulouse prize in number theory, probability, and analysis."
+      "detail": "Biennial Toulouse prize in number theory, probability, and analysis.",
+      "aliases": []
     },
     {
       "canonical": "Abacus Medal",
@@ -117,7 +124,8 @@
     {
       "canonical": "Crafoord Prize",
       "tier": "deep_cut",
-      "detail": "Royal Swedish Academy prize rotating through mathematics."
+      "detail": "Royal Swedish Academy prize rotating through mathematics.",
+      "aliases": []
     },
     {
       "canonical": "Bôcher Memorial Prize",
@@ -138,7 +146,8 @@
     {
       "canonical": "Fulkerson Prize",
       "tier": "deep_cut",
-      "detail": "Prize for outstanding papers in discrete mathematics."
+      "detail": "Prize for outstanding papers in discrete mathematics.",
+      "aliases": []
     },
     {
       "canonical": "George Pólya Prize",
@@ -159,17 +168,20 @@
     {
       "canonical": "Ostrowski Prize",
       "tier": "krillion",
-      "detail": "Biennial prize for achievements in pure and numerical mathematics."
+      "detail": "Biennial prize for achievements in pure and numerical mathematics.",
+      "aliases": []
     },
     {
       "canonical": "Rollo Davidson Prize",
       "tier": "krillion",
-      "detail": "Annual Cambridge prize for early-career probabilists."
+      "detail": "Annual Cambridge prize for early-career probabilists.",
+      "aliases": []
     },
     {
       "canonical": "Clay Research Award",
       "tier": "rare",
-      "detail": "Annual award by the Clay Mathematics Institute for major breakthroughs."
+      "detail": "Annual award by the Clay Mathematics Institute for major breakthroughs.",
+      "aliases": []
     },
     {
       "canonical": "Nemmers Prize",
@@ -198,24 +210,10 @@
       "aliases": []
     },
     {
-      "canonical": "Bôcher Prize",
-      "tier": "rare",
-      "detail": "AMS Bôcher Memorial Prize for outstanding research in analysis.",
-      "aliases": []
-    },
-    {
-      "canonical": "Erdős Prize",
-      "tier": "deep_cut",
-      "detail": "Paul Erdős Award (WFNMC) / Erdős Prize in Mathematics (Israel Mathematical Union).",
-      "aliases": []
-    },
-    {
       "canonical": "Gödel Prize",
       "tier": "deep_cut",
       "detail": "EATCS/SIGACT prize for outstanding papers in theoretical computer science.",
-      "aliases": [
-        "Godel Prize"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Brouwer Medal",
@@ -228,8 +226,7 @@
       "tier": "rare",
       "detail": "IAMP triennial prize in mathematical physics.",
       "aliases": [
-        "Poincare Prize",
-        "Poincaré Prize"
+        "Poincare Prize"
       ]
     }
   ]

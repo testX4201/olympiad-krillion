@@ -29,7 +29,8 @@
     {
       "canonical": "Cylinder",
       "tier": "plankton",
-      "detail": "Surface swept by a line moving parallel to itself along a circle."
+      "detail": "Surface swept by a line moving parallel to itself along a circle.",
+      "aliases": []
     },
     {
       "canonical": "Cone",
@@ -51,21 +52,21 @@
     {
       "canonical": "Pyramid",
       "tier": "too_clever",
-      "detail": "Polyhedron formed by connecting a polygonal base to an apex."
+      "detail": "Polyhedron formed by connecting a polygonal base to an apex.",
+      "aliases": []
     },
     {
       "canonical": "Prism",
       "tier": "too_clever",
-      "detail": "Polyhedron with two congruent parallel polygonal bases."
+      "detail": "Polyhedron with two congruent parallel polygonal bases.",
+      "aliases": []
     },
     {
       "canonical": "Möbius Strip",
       "tier": "too_clever",
       "detail": "Non-orientable surface with one side and one boundary.",
       "aliases": [
-        "Mobius strip",
-        "Mobius band",
-        "möbius band"
+        "Mobius band"
       ]
     },
     {
@@ -108,17 +109,20 @@
     {
       "canonical": "Hemisphere",
       "tier": "schooler",
-      "detail": "Half of a sphere cut by a plane through its center."
+      "detail": "Half of a sphere cut by a plane through its center.",
+      "aliases": []
     },
     {
       "canonical": "Frustum",
       "tier": "schooler",
-      "detail": "Portion of a cone or pyramid between two parallel planes."
+      "detail": "Portion of a cone or pyramid between two parallel planes.",
+      "aliases": []
     },
     {
       "canonical": "Catenoid",
       "tier": "rare",
-      "detail": "Minimal surface obtained by rotating a catenary about an axis."
+      "detail": "Minimal surface obtained by rotating a catenary about an axis.",
+      "aliases": []
     },
     {
       "canonical": "Helicoid",
@@ -161,14 +165,13 @@
       "canonical": "Gömböc",
       "tier": "deep_cut",
       "detail": "Convex homogeneous 3D body with exactly one stable and one unstable equilibrium.",
-      "aliases": [
-        "Gomboc"
-      ]
+      "aliases": []
     },
     {
       "canonical": "Oloid",
       "tier": "deep_cut",
-      "detail": "Convex hull of two perpendicular interlocking circles of equal radius."
+      "detail": "Convex hull of two perpendicular interlocking circles of equal radius.",
+      "aliases": []
     },
     {
       "canonical": "Enneper Surface",
