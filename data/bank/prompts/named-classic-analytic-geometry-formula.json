@@ -1,0 +1,265 @@
+{
+  "id": "named-classic-analytic-geometry-formula",
+  "title": "Name a classic coordinate or analytic geometry formula",
+  "scopeNote": "Essential coordinate-bash and analytic geometry formulas (e.g. Distance Formula, Midpoint Formula, Point-to-Line Distance, Shoelace Formula).",
+  "placeholder": "e.g. Distance Formula, Midpoint Formula, Slope-Intercept Form...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Distance Formula",
+      "tier": "plankton",
+      "aliases": [
+        "euclidean distance"
+      ],
+      "detail": "√((x_2 − x_1)² + (y_2 − y_1)²)."
+    },
+    {
+      "canonical": "Midpoint Formula",
+      "tier": "plankton",
+      "aliases": [
+        "midpoint"
+      ],
+      "detail": "((x_1 + x_2)/2, (y_1 + y_2)/2)."
+    },
+    {
+      "canonical": "Slope Formula",
+      "tier": "plankton",
+      "aliases": [
+        "gradient formula"
+      ],
+      "detail": "m = (y_2 − y_1) / (x_2 − x_1)."
+    },
+    {
+      "canonical": "Slope-Intercept Form",
+      "tier": "plankton",
+      "aliases": [
+        "y = mx + b",
+        "y = mx + c"
+      ],
+      "detail": "Line with slope m and y-intercept b."
+    },
+    {
+      "canonical": "Point-Slope Form",
+      "tier": "plankton",
+      "aliases": [
+        "y - y1 = m(x - x1)"
+      ],
+      "detail": "Line through (x_1, y_1) with slope m."
+    },
+    {
+      "canonical": "Standard Form of a Line",
+      "tier": "plankton",
+      "aliases": [
+        "ax + by = c",
+        "general line equation"
+      ],
+      "detail": "Ax + By + C = 0."
+    },
+    {
+      "canonical": "Circle Equation",
+      "tier": "plankton",
+      "aliases": [
+        "equation of a circle"
+      ],
+      "detail": "(x − h)² + (y − k)² = r²."
+    },
+    {
+      "canonical": "Point-to-Line Distance",
+      "tier": "too_clever",
+      "aliases": [
+        "distance from point to line"
+      ],
+      "detail": "|Ax_0 + By_0 + C| / √(A² + B²) — coordinate-bash MVP!"
+    },
+    {
+      "canonical": "Shoelace Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "gauss area formula",
+        "surveyor's formula"
+      ],
+      "detail": "½ |∑ (x_i y_{i+1} − x_{i+1} y_i)| — exact area of any simple polygon from coordinates!"
+    },
+    {
+      "canonical": "Section Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "internal division formula",
+        "ratio formula"
+      ],
+      "detail": "Point dividing AB in ratio m:n is ((m x_2 + n x_1)/(m+n), (m y_2 + n y_1)/(m+n))."
+    },
+    {
+      "canonical": "Centroid Coordinates",
+      "tier": "plankton",
+      "aliases": [
+        "centroid formula"
+      ],
+      "detail": "((x_1 + x_2 + x_3)/3, (y_1 + y_2 + y_3)/3)."
+    },
+    {
+      "canonical": "Ellipse Equation",
+      "tier": "plankton",
+      "aliases": [
+        "equation of an ellipse"
+      ],
+      "detail": "(x − h)²/a² + (y − k)²/b² = 1."
+    },
+    {
+      "canonical": "Parabola Equation",
+      "tier": "plankton",
+      "aliases": [
+        "vertex form",
+        "y = ax^2 + bx + c"
+      ],
+      "detail": "y = a(x − h)² + k or y² = 4px."
+    },
+    {
+      "canonical": "Hyperbola Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "equation of a hyperbola"
+      ],
+      "detail": "x²/a² − y²/b² = 1."
+    },
+    {
+      "canonical": "Sphere Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "equation of a sphere"
+      ],
+      "detail": "(x − h)² + (y − k)² + (z − l)² = r²."
+    },
+    {
+      "canonical": "Plane Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "equation of a plane"
+      ],
+      "detail": "Ax + By + Cz = D with normal vector (A, B, C)."
+    },
+    {
+      "canonical": "Intercept Form",
+      "tier": "too_clever",
+      "aliases": [
+        "x/a + y/b = 1"
+      ],
+      "detail": "x/a + y/b = 1 for a line with x-intercept a and y-intercept b."
+    },
+    {
+      "canonical": "Angle Between Two Lines",
+      "tier": "too_clever",
+      "aliases": [
+        "tan theta = |(m1-m2)/(1+m1m2)|"
+      ],
+      "detail": "tan θ = |(m_1 − m_2)/(1 + m_1 m_2)|."
+    },
+    {
+      "canonical": "Perpendicular Slopes",
+      "tier": "plankton",
+      "aliases": [
+        "negative reciprocal slopes",
+        "m1 m2 = -1"
+      ],
+      "detail": "Two non-vertical lines are perpendicular iff m_1 · m_2 = −1."
+    },
+    {
+      "canonical": "Dot Product Angle Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "cos theta = u.v/(|u||v|)"
+      ],
+      "detail": "u · v = |u||v| cos θ."
+    },
+    {
+      "canonical": "Incenter Coordinates",
+      "tier": "schooler",
+      "aliases": [
+        "incenter formula"
+      ],
+      "detail": "(aA + bB + cC) / (a + b + c) — weighted by opposite side lengths!"
+    },
+    {
+      "canonical": "Rotation Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "2d rotation formula"
+      ],
+      "detail": "[[cos θ, −sin θ], [sin θ, cos θ]] rotates vectors counterclockwise by θ."
+    },
+    {
+      "canonical": "Tangent to a Circle",
+      "tier": "schooler",
+      "aliases": [
+        "xx0 + yy0 = r^2"
+      ],
+      "detail": "Tangent at (x_0, y_0) on x² + y² = r² is simply x x_0 + y y_0 = r²!"
+    },
+    {
+      "canonical": "Conic Discriminant",
+      "tier": "schooler",
+      "aliases": [
+        "b^2 - 4ac conic"
+      ],
+      "detail": "B² − 4AC < 0 ellipse, = 0 parabola, > 0 hyperbola."
+    },
+    {
+      "canonical": "Parametric Line Equation",
+      "tier": "schooler",
+      "aliases": [
+        "vector line equation"
+      ],
+      "detail": "r(t) = P + t v."
+    },
+    {
+      "canonical": "Collinearity Determinant",
+      "tier": "schooler",
+      "aliases": [
+        "triangle area determinant"
+      ],
+      "detail": "Three points are collinear iff det [[x_1,y_1,1],[x_2,y_2,1],[x_3,y_3,1]] = 0."
+    },
+    {
+      "canonical": "Radical Axis Equation",
+      "tier": "rare",
+      "aliases": [
+        "c1 - c2 = 0"
+      ],
+      "detail": "Subtracting two normalized circle equations C_1(x,y) − C_2(x,y) = 0 gives their radical axis!"
+    },
+    {
+      "canonical": "Polar Conic Equation",
+      "tier": "rare",
+      "aliases": [
+        "r = ed/(1 + e cos theta)"
+      ],
+      "detail": "r = ed / (1 + e cos θ) unifies ellipses, parabolas, and hyperbolas in polar coordinates!"
+    },
+    {
+      "canonical": "Point-to-Plane Distance",
+      "tier": "schooler",
+      "aliases": [
+        "distance from point to plane"
+      ],
+      "detail": "|Ax_0 + By_0 + Cz_0 + D| / √(A² + B² + C²)."
+    },
+    {
+      "canonical": "Barycentric Distance Formula",
+      "tier": "deep_cut",
+      "aliases": [
+        "conway barycentric distance"
+      ],
+      "detail": "|PQ|² = −(a² yz + b² zx + c² xy) for displacement vector (x, y, z) with x + y + z = 0!"
+    },
+    {
+      "canonical": "Complex Reflection Formula",
+      "tier": "krillion",
+      "aliases": [
+        "foot of altitude complex"
+      ],
+      "detail": "Foot of z onto chord ab on the unit circle is ½(a + b + z − ab z̄) — complex-bash gold!"
+    }
+  ]
+}

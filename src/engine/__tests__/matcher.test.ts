@@ -376,5 +376,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('sixth_power'), '15626').status).toBe('rejected');
     expect(matchAnswer(numPrompt('cube_plus_one'), '1729').status).toBe('accepted');
     expect(matchAnswer(numPrompt('cube_plus_one'), '1728').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('cube_minus_one'), '999').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('cube_minus_one'), '998').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sum_of_two_consecutive_cubes'), '1729').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sum_of_two_consecutive_cubes'), '1728').status).toBe('rejected');
   });
 });

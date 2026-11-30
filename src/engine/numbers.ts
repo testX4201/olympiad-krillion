@@ -1205,4 +1205,45 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return no(`${n} − 1 = ${m} is not a perfect cube.`);
     },
   },
+
+  cube_minus_one: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 7n) return no('Positive numbers of the form k³ − 1 (k ≥ 2) start at 7 (7, 26, 63, 124, …).');
+      const m = n + 1n;
+      let lo = 2n, hi = 2n;
+      while (hi * hi * hi < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const c = mid * mid * mid;
+        if (c === m) {
+          const tier: Tier = mid <= 4n ? 'plankton' : mid <= 9n ? 'too_clever' : mid <= 20n ? 'schooler' : mid <= 50n ? 'rare' : mid <= 150n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}³ − 1 = (${mid - 1n})(${mid * mid + mid + 1n}).`);
+        }
+        if (c < m) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} + 1 = ${m} is not a perfect cube.`);
+    },
+  },
+
+  sum_of_two_consecutive_cubes: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 9n) return no('Sums of two consecutive positive cubes k³ + (k+1)³ start at 1³ + 2³ = 9.');
+      let lo = 1n, hi = 1n;
+      while (hi * hi * hi + (hi + 1n) * (hi + 1n) * (hi + 1n) < n) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const s = mid * mid * mid + (mid + 1n) * (mid + 1n) * (mid + 1n);
+        if (s === n) {
+          const tier: Tier = mid <= 3n ? 'plankton' : mid <= 8n ? 'too_clever' : mid <= 16n ? 'schooler' : mid <= 45n ? 'rare' : mid <= 150n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${mid}³ + ${mid + 1n}³ = ${n}.`);
+        }
+        if (s < n) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} is not of the form k³ + (k+1)³.`);
+    },
+  },
 };
