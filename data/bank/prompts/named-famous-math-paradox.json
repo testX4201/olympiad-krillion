@@ -280,6 +280,15 @@
         "curry paradox"
       ],
       "detail": "Self-referential sentence 'If this sentence is true, then X' proves ANY claim without negation!"
+    },
+    {
+      "canonical": "Sorites Paradox (Heap Paradox)",
+      "tier": "too_clever",
+      "aliases": [
+        "sorites paradox",
+        "heap paradox"
+      ],
+      "detail": "Removing one grain of sand never stops a heap from being a heap — until 0 grains remain!"
     }
   ],
   "stripSuffixes": [

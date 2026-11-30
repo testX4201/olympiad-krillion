@@ -312,6 +312,32 @@
         "graphs"
       ],
       "detail": "Study of vertices, edges, paths, trees, matchings, and colorings!"
+    },
+    {
+      "canonical": "Max-Flow Min-Cut (Network Flow)",
+      "tier": "too_clever",
+      "aliases": [
+        "max flow",
+        "network flow"
+      ],
+      "detail": "Maximum flow through a capacitated network equals the minimum separating cut!"
+    },
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "php",
+        "dirichlet box principle"
+      ],
+      "detail": "n + 1 pigeons in n holes force at least one hole with ≥ 2 pigeons!"
+    },
+    {
+      "canonical": "Modular Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "mod arithmetic"
+      ],
+      "detail": "Remainder arithmetic mod n powering hashing, cryptography, and discrete math!"
     }
   ],
   "stripSuffixes": [

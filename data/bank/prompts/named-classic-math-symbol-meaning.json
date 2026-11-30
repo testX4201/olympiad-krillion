@@ -335,6 +335,16 @@
         "blitz"
       ],
       "detail": "Lightning bolt ↯ (or colliding arrows ⇒⇐) marking a proof-by-contradiction blowup!"
+    },
+    {
+      "canonical": "∃ (There Exists / Existential Quantifier)",
+      "tier": "plankton",
+      "aliases": [
+        "exists",
+        "there exists",
+        "existential quantifier"
+      ],
+      "detail": "Peano's flipped E asserting at least one element satisfies a predicate!"
     }
   ]
 }

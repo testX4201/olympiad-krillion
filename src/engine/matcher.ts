@@ -185,7 +185,10 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bpt\b/gi, 'point')
     .replace(/\binterp\b/gi, 'interpolation')
     .replace(/\bprob\b/gi, 'probability')
-    .replace(/\bperp\b/gi, 'perpendicular');
+    .replace(/\bperp\b/gi, 'perpendicular')
+    .replace(/\bnums\b/gi, 'numbers')
+    .replace(/\bnum\b/gi, 'number')
+    .replace(/\bdiv\b/gi, 'division');
   const altIn = normalizeText(expandedRaw);
   // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the normalized
   for (const c of cands) {

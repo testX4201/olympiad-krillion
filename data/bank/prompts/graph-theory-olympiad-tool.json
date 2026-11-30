@@ -285,6 +285,15 @@
         "n^(n-2)"
       ],
       "detail": "There are exactly n^{n−2} labeled trees on n vertices!"
+    },
+    {
+      "canonical": "Graph Matching (Bipartite / Perfect Matching)",
+      "tier": "plankton",
+      "aliases": [
+        "matching",
+        "maximum matching"
+      ],
+      "detail": "Disjoint edge sets pairing vertices (Hall's Marriage, König's, Tutte's theorems)!"
     }
   ],
   "stripSuffixes": [

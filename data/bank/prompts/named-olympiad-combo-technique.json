@@ -340,6 +340,15 @@
         "casework"
       ],
       "detail": "Split the counting space cleanly into disjoint exhaustive cases!"
+    },
+    {
+      "canonical": "Minimal Counterexample (Extremal Principle)",
+      "tier": "plankton",
+      "aliases": [
+        "minimal counterexample",
+        "smallest counterexample"
+      ],
+      "detail": "Assume a counterexample exists, pick the smallest one, and derive an even smaller one!"
     }
   ],
   "stripSuffixes": [

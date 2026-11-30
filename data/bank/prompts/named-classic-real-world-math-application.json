@@ -69,7 +69,8 @@
         "machine learning",
         "ai",
         "deep learning",
-        "gradient descent"
+        "gradient descent",
+        "neural nets"
       ],
       "detail": "Matrix multiplication, chain-rule backpropagation, and high-dimensional optimization!"
     },
@@ -101,7 +102,8 @@
         "ct scan",
         "medical imaging",
         "radon transform",
-        "ct scanning"
+        "ct scanning",
+        "mri (fourier)"
       ],
       "detail": "Reconstructs 3D cross-sections of the human body using inverse Radon and Fourier transforms!"
     },
@@ -320,10 +322,22 @@
       "canonical": "Public-Key Cryptography",
       "tier": "plankton",
       "aliases": [
-        "public key cryptography",
         "rsa encryption"
       ],
       "detail": "Modular exponentiation, prime factorization, and elliptic curves securing the internet!"
+    },
+    {
+      "canonical": "Neural Networks (Deep Learning)",
+      "tier": "plankton",
+      "aliases": [
+        "backpropagation"
+      ],
+      "detail": "Matrix multiplication + chain-rule gradient descent powering modern AI!"
+    },
+    {
+      "canonical": "MRI Medical Imaging (Fourier Transform)",
+      "tier": "too_clever",
+      "detail": "Reconstructing 3D brain & body scans by inverting 2D/3D Fourier transforms of radio echoes!"
     }
   ]
 }

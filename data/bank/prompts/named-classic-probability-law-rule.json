@@ -65,7 +65,9 @@
       "tier": "plankton",
       "aliases": [
         "e[x+y] = e[x]+e[y]",
-        "indicator variables"
+        "indicator variables",
+        "linearity of exp",
+        "loe"
       ],
       "detail": "E[X + Y] = E[X] + E[Y] ALWAYS — even when X and Y are wildly DEPENDENT! #1 olympiad probability superpower!"
     },

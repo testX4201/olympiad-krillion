@@ -124,7 +124,7 @@
   "tiers_bad": []
  },
  "alg-theorem": {
-  "added": 658,
+  "added": 659,
   "duplicates": [
    [
     "playtest-aliases.json",
@@ -148,6 +148,11 @@
   ],
   "invalid": [],
   "warnings": [
+   [
+    "deepseek-sweep.json",
+    "Newton's Inequalities",
+    "no source"
+   ],
    [
     "theorems-mathworld.json",
     "Mills-Robbins-Rumsey Determinant Formula",
@@ -380,6 +385,10 @@
    ]
   ],
   "files": {
+   "deepseek-sweep.json": {
+    "entries": 1,
+    "added": 1
+   },
    "playtest-aliases.json": {
     "entries": 2,
     "added": 1

@@ -55,7 +55,9 @@
       "canonical": "Volume of a Sphere",
       "tier": "plankton",
       "aliases": [
-        "sphere volume"
+        "sphere volume",
+        "sphere volume formula",
+        "volume of a sphere"
       ],
       "detail": "V = (4/3)πr³ (Archimedes' proudest discovery!)."
     },
@@ -108,7 +110,9 @@
       "tier": "plankton",
       "aliases": [
         "cone volume",
-        "volume of a pyramid"
+        "volume of a pyramid",
+        "cone volume formula",
+        "volume of a cone"
       ],
       "detail": "V = (1/3)Bh (one third base times height)."
     },
