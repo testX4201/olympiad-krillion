@@ -1,0 +1,318 @@
+{
+  "id": "named-imo-country-code",
+  "title": "Name an IMO 3-letter country code",
+  "scopeNote": "Official 3-letter IMO team codes from imo-official.org (e.g. USA, CHN, AUS, GBR, ROU, KOR).",
+  "placeholder": "e.g. USA, CHN, AUS, KOR, GBR...",
+  "pack": "imo_lore",
+  "dailySlot": "imo_history",
+  "answers": [
+    {
+      "canonical": "USA",
+      "tier": "plankton",
+      "aliases": [
+        "united states"
+      ],
+      "detail": "United States of America — 9-time #1 IMO team."
+    },
+    {
+      "canonical": "CHN",
+      "tier": "plankton",
+      "aliases": [
+        "china"
+      ],
+      "detail": "People's Republic of China — record 25-time #1 IMO team."
+    },
+    {
+      "canonical": "AUS",
+      "tier": "plankton",
+      "aliases": [
+        "australia"
+      ],
+      "detail": "Australia — host of IMO 1988 (Canberra) and IMO 2025 (Sunshine Coast)!"
+    },
+    {
+      "canonical": "GBR",
+      "tier": "plankton",
+      "aliases": [
+        "united kingdom",
+        "uk"
+      ],
+      "detail": "United Kingdom — host of IMO 1979, 2002, 2019, and 2024 (Bath)."
+    },
+    {
+      "canonical": "CAN",
+      "tier": "plankton",
+      "aliases": [
+        "canada"
+      ],
+      "detail": "Canada — host of IMO 1995 (Toronto)."
+    },
+    {
+      "canonical": "KOR",
+      "tier": "plankton",
+      "aliases": [
+        "south korea",
+        "korea"
+      ],
+      "detail": "Republic of Korea — 3-time #1 IMO team."
+    },
+    {
+      "canonical": "RUS",
+      "tier": "plankton",
+      "aliases": [
+        "russia"
+      ],
+      "detail": "Russian Federation — perennial top-3 IMO powerhouse."
+    },
+    {
+      "canonical": "ROU",
+      "tier": "too_clever",
+      "aliases": [
+        "romania"
+      ],
+      "detail": "Romania — founder and host of the very first IMO in 1959!"
+    },
+    {
+      "canonical": "HUN",
+      "tier": "too_clever",
+      "aliases": [
+        "hungary"
+      ],
+      "detail": "Hungary — competed in every single IMO since 1959."
+    },
+    {
+      "canonical": "VNM",
+      "tier": "too_clever",
+      "aliases": [
+        "vietnam"
+      ],
+      "detail": "Vietnam — top-10 powerhouse and host of IMO 2007 (Hanoi)."
+    },
+    {
+      "canonical": "JPN",
+      "tier": "too_clever",
+      "aliases": [
+        "japan"
+      ],
+      "detail": "Japan — host of IMO 2003 (Tokyo) and IMO 2023 (Chiba)."
+    },
+    {
+      "canonical": "IND",
+      "tier": "too_clever",
+      "aliases": [
+        "india"
+      ],
+      "detail": "India — host of IMO 1996 (Mumbai) and 4th overall in 2024."
+    },
+    {
+      "canonical": "POL",
+      "tier": "too_clever",
+      "aliases": [
+        "poland"
+      ],
+      "detail": "Poland — competed in every single IMO since 1959."
+    },
+    {
+      "canonical": "DEU",
+      "tier": "too_clever",
+      "aliases": [
+        "germany"
+      ],
+      "detail": "Germany — host of IMO 2009 (Bremen)."
+    },
+    {
+      "canonical": "TWN",
+      "tier": "schooler",
+      "aliases": [
+        "taiwan"
+      ],
+      "detail": "Taiwan — consistent top-15 IMO team."
+    },
+    {
+      "canonical": "SGP",
+      "tier": "schooler",
+      "aliases": [
+        "singapore"
+      ],
+      "detail": "Singapore — powerhouse relative to population."
+    },
+    {
+      "canonical": "HKG",
+      "tier": "schooler",
+      "aliases": [
+        "hong kong"
+      ],
+      "detail": "Hong Kong — host of IMO 1994 and IMO 2016."
+    },
+    {
+      "canonical": "IRN",
+      "tier": "schooler",
+      "aliases": [
+        "iran"
+      ],
+      "detail": "Islamic Republic of Iran — #1 overall at IMO 1998."
+    },
+    {
+      "canonical": "FRA",
+      "tier": "schooler",
+      "aliases": [
+        "france"
+      ],
+      "detail": "France — host of IMO 1983 (Paris)."
+    },
+    {
+      "canonical": "UKR",
+      "tier": "schooler",
+      "aliases": [
+        "ukraine"
+      ],
+      "detail": "Ukraine — perennial top-15 IMO team."
+    },
+    {
+      "canonical": "ITA",
+      "tier": "schooler",
+      "aliases": [
+        "italy"
+      ],
+      "detail": "Italy — consistent top-20 European team."
+    },
+    {
+      "canonical": "BRA",
+      "tier": "schooler",
+      "aliases": [
+        "brazil"
+      ],
+      "detail": "Brazil — host of IMO 2017 (Rio de Janeiro)."
+    },
+    {
+      "canonical": "BGR",
+      "tier": "rare",
+      "aliases": [
+        "bulgaria"
+      ],
+      "detail": "Bulgaria — competed in every single IMO since 1959; #1 in 2003."
+    },
+    {
+      "canonical": "ISR",
+      "tier": "rare",
+      "aliases": [
+        "israel"
+      ],
+      "detail": "Israel — frequent top-15 finisher."
+    },
+    {
+      "canonical": "TUR",
+      "tier": "rare",
+      "aliases": [
+        "turkey"
+      ],
+      "detail": "Türkiye — host of IMO 1993 (Istanbul)."
+    },
+    {
+      "canonical": "THA",
+      "tier": "rare",
+      "aliases": [
+        "thailand"
+      ],
+      "detail": "Thailand — host of IMO 2015 (Chiang Mai)."
+    },
+    {
+      "canonical": "PER",
+      "tier": "rare",
+      "aliases": [
+        "peru"
+      ],
+      "detail": "Peru — South America's top IMO medalist factory."
+    },
+    {
+      "canonical": "NZL",
+      "tier": "rare",
+      "aliases": [
+        "new zealand"
+      ],
+      "detail": "New Zealand — competes annually since 1988."
+    },
+    {
+      "canonical": "SRB",
+      "tier": "rare",
+      "aliases": [
+        "serbia"
+      ],
+      "detail": "Serbia — strong Balkan olympiad tradition."
+    },
+    {
+      "canonical": "NLD",
+      "tier": "rare",
+      "aliases": [
+        "netherlands"
+      ],
+      "detail": "Netherlands — host of IMO 2011 (Amsterdam)."
+    },
+    {
+      "canonical": "NOR",
+      "tier": "deep_cut",
+      "aliases": [
+        "norway"
+      ],
+      "detail": "Norway — host of IMO 2022 (Oslo)."
+    },
+    {
+      "canonical": "ZAF",
+      "tier": "deep_cut",
+      "aliases": [
+        "south africa"
+      ],
+      "detail": "South Africa — host of IMO 2014 (Cape Town), first IMO in Africa."
+    },
+    {
+      "canonical": "KAZ",
+      "tier": "deep_cut",
+      "aliases": [
+        "kazakhstan"
+      ],
+      "detail": "Kazakhstan — host of IMO 2010 (Astana)."
+    },
+    {
+      "canonical": "MNG",
+      "tier": "deep_cut",
+      "aliases": [
+        "mongolia"
+      ],
+      "detail": "Mongolia — participating in IMO since 1964."
+    },
+    {
+      "canonical": "CZE",
+      "tier": "deep_cut",
+      "aliases": [
+        "czech republic",
+        "czechia"
+      ],
+      "detail": "Czech Republic — continuing Czechoslovakia's 1959 founding legacy."
+    },
+    {
+      "canonical": "USS",
+      "tier": "krillion",
+      "aliases": [
+        "ussr",
+        "soviet union"
+      ],
+      "detail": "Historical IMO code for the USSR (14-time #1 IMO team!)."
+    },
+    {
+      "canonical": "GDR",
+      "tier": "krillion",
+      "aliases": [
+        "east germany"
+      ],
+      "detail": "Historical IMO code for East Germany (#1 in 1968 and 1974)."
+    },
+    {
+      "canonical": "CSK",
+      "tier": "krillion",
+      "aliases": [
+        "czechoslovakia"
+      ],
+      "detail": "Historical IMO code for founding 1959 participant Czechoslovakia."
+    }
+  ]
+}

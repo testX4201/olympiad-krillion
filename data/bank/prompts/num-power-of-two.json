@@ -1,0 +1,92 @@
+{
+  "id": "num-power-of-two",
+  "title": "Write down a power of 2 (2^k)",
+  "scopeNote": "Any power of two 2^k (k ≥ 0). Higher memorized powers score higher — 2^37+ hits Krillion!",
+  "placeholder": "e.g. 64, 1024, 65536, 1048576...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "numberRule": "power_of_two",
+  "tierNotes": {
+    "plankton": "2^0..2^6 (1..64)",
+    "too_clever": "2^7..2^10 (128..1024)",
+    "schooler": "2^11..2^16 (2048..65536)",
+    "rare": "2^17..2^24 (131072..16777216)",
+    "deep_cut": "2^25..2^36",
+    "krillion": "2^37 and beyond (e.g. 2^64 = 18446744073709551616)"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2^0."
+    },
+    {
+      "canonical": "16",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2^4."
+    },
+    {
+      "canonical": "64",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2^6."
+    },
+    {
+      "canonical": "256",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2^8."
+    },
+    {
+      "canonical": "1024",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2^10 (1 kilobyte)."
+    },
+    {
+      "canonical": "2048",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2^11."
+    },
+    {
+      "canonical": "65536",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2^16 (Fermat-friendly power of 2)."
+    },
+    {
+      "canonical": "1048576",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2^20 (1 megabyte)."
+    },
+    {
+      "canonical": "16777216",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2^24 (24-bit color)."
+    },
+    {
+      "canonical": "1073741824",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2^30 (1 gigabyte)."
+    },
+    {
+      "canonical": "4294967296",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2^32 (32-bit unsigned limit)."
+    },
+    {
+      "canonical": "18446744073709551616",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "2^64 (chessboard wheat-and-chessboard count + 1!)."
+    }
+  ]
+}

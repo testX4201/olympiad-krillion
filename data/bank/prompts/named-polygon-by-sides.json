@@ -1,0 +1,244 @@
+{
+  "id": "named-polygon-by-sides",
+  "title": "Name a polygon by its number of sides",
+  "scopeNote": "Standard Greek/Latin polygon names from 3 sides up to apeirogon (e.g. Hexagon, Dodecagon, Heptadecagon).",
+  "placeholder": "e.g. Pentagon, Dodecagon, Heptadecagon...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "answers": [
+    {
+      "canonical": "Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "trigon",
+        "3-gon"
+      ],
+      "detail": "3-sided polygon."
+    },
+    {
+      "canonical": "Quadrilateral",
+      "tier": "plankton",
+      "aliases": [
+        "tetragon",
+        "4-gon",
+        "quadrangle"
+      ],
+      "detail": "4-sided polygon."
+    },
+    {
+      "canonical": "Pentagon",
+      "tier": "plankton",
+      "aliases": [
+        "5-gon"
+      ],
+      "detail": "5-sided polygon."
+    },
+    {
+      "canonical": "Hexagon",
+      "tier": "plankton",
+      "aliases": [
+        "6-gon"
+      ],
+      "detail": "6-sided polygon."
+    },
+    {
+      "canonical": "Octagon",
+      "tier": "plankton",
+      "aliases": [
+        "8-gon"
+      ],
+      "detail": "8-sided polygon."
+    },
+    {
+      "canonical": "Heptagon",
+      "tier": "too_clever",
+      "aliases": [
+        "septagon",
+        "7-gon"
+      ],
+      "detail": "7-sided polygon; smallest regular polygon not constructible by compass and straightedge."
+    },
+    {
+      "canonical": "Nonagon",
+      "tier": "too_clever",
+      "aliases": [
+        "enneagon",
+        "9-gon"
+      ],
+      "detail": "9-sided polygon."
+    },
+    {
+      "canonical": "Decagon",
+      "tier": "too_clever",
+      "aliases": [
+        "10-gon"
+      ],
+      "detail": "10-sided polygon."
+    },
+    {
+      "canonical": "Dodecagon",
+      "tier": "too_clever",
+      "aliases": [
+        "12-gon"
+      ],
+      "detail": "12-sided polygon."
+    },
+    {
+      "canonical": "Hendecagon",
+      "tier": "schooler",
+      "aliases": [
+        "undecagon",
+        "11-gon"
+      ],
+      "detail": "11-sided polygon."
+    },
+    {
+      "canonical": "Tridecagon",
+      "tier": "schooler",
+      "aliases": [
+        "triskaidecagon",
+        "13-gon"
+      ],
+      "detail": "13-sided polygon."
+    },
+    {
+      "canonical": "Tetradecagon",
+      "tier": "schooler",
+      "aliases": [
+        "14-gon"
+      ],
+      "detail": "14-sided polygon."
+    },
+    {
+      "canonical": "Pentadecagon",
+      "tier": "schooler",
+      "aliases": [
+        "15-gon"
+      ],
+      "detail": "15-sided polygon; constructible since 15 = 3 × 5."
+    },
+    {
+      "canonical": "Hexadecagon",
+      "tier": "schooler",
+      "aliases": [
+        "16-gon"
+      ],
+      "detail": "16-sided polygon."
+    },
+    {
+      "canonical": "Heptadecagon",
+      "tier": "schooler",
+      "aliases": [
+        "17-gon"
+      ],
+      "detail": "17-sided polygon — famously constructed by 19-year-old Gauss in 1796."
+    },
+    {
+      "canonical": "Icosagon",
+      "tier": "schooler",
+      "aliases": [
+        "20-gon"
+      ],
+      "detail": "20-sided polygon."
+    },
+    {
+      "canonical": "Octadecagon",
+      "tier": "rare",
+      "aliases": [
+        "18-gon"
+      ],
+      "detail": "18-sided polygon."
+    },
+    {
+      "canonical": "Enneadecagon",
+      "tier": "rare",
+      "aliases": [
+        "19-gon"
+      ],
+      "detail": "19-sided polygon."
+    },
+    {
+      "canonical": "Icositetragon",
+      "tier": "rare",
+      "aliases": [
+        "24-gon"
+      ],
+      "detail": "24-sided polygon."
+    },
+    {
+      "canonical": "Triacontagon",
+      "tier": "rare",
+      "aliases": [
+        "30-gon"
+      ],
+      "detail": "30-sided polygon."
+    },
+    {
+      "canonical": "Hectogon",
+      "tier": "rare",
+      "aliases": [
+        "100-gon",
+        "hecatontagon"
+      ],
+      "detail": "100-sided polygon."
+    },
+    {
+      "canonical": "Chiliagon",
+      "tier": "deep_cut",
+      "aliases": [
+        "1000-gon"
+      ],
+      "detail": "1,000-sided polygon, famously used by Descartes to distinguish imagination from intellect."
+    },
+    {
+      "canonical": "Myriagon",
+      "tier": "deep_cut",
+      "aliases": [
+        "10000-gon"
+      ],
+      "detail": "10,000-sided polygon."
+    },
+    {
+      "canonical": "Megagon",
+      "tier": "deep_cut",
+      "aliases": [
+        "1000000-gon"
+      ],
+      "detail": "1,000,000-sided polygon."
+    },
+    {
+      "canonical": "257-gon",
+      "tier": "deep_cut",
+      "aliases": [
+        "dihectopentacontaheptagon"
+      ],
+      "detail": "Constructible regular polygon corresponding to the Fermat prime 257."
+    },
+    {
+      "canonical": "65537-gon",
+      "tier": "krillion",
+      "aliases": [
+        "hexamyriapentachiliapentahectotriacontaheptagon"
+      ],
+      "detail": "Largest known prime-sided constructible polygon; Hermes spent 10 years writing its construction."
+    },
+    {
+      "canonical": "Apeirogon",
+      "tier": "krillion",
+      "aliases": [
+        "infinite-gon"
+      ],
+      "detail": "Generalized polygon with a countably infinite number of sides."
+    },
+    {
+      "canonical": "Digon",
+      "tier": "krillion",
+      "aliases": [
+        "2-gon",
+        "bigon",
+        "lune"
+      ],
+      "detail": "2-sided polygon — degenerate in the Euclidean plane, non-degenerate on a sphere."
+    }
+  ]
+}

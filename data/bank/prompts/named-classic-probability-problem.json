@@ -1,0 +1,246 @@
+{
+  "id": "named-classic-probability-problem",
+  "title": "Name a classic probability or combinatorics problem",
+  "scopeNote": "Famous named probability, counting, or discrete-math problems (e.g. Monty Hall, Birthday Paradox, Coupon Collector).",
+  "placeholder": "e.g. Monty Hall Problem, Birthday Paradox, Gambler's Ruin...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "answers": [
+    {
+      "canonical": "Birthday Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "birthday problem"
+      ],
+      "detail": "23 people suffice for a >50% chance of a shared birthday."
+    },
+    {
+      "canonical": "Monty Hall Problem",
+      "tier": "plankton",
+      "aliases": [
+        "monty hall"
+      ],
+      "detail": "Switching doors doubles your win probability from 1/3 to 2/3."
+    },
+    {
+      "canonical": "Gambler's Ruin",
+      "tier": "too_clever",
+      "aliases": [
+        "gamblers ruin",
+        "random walk ruin"
+      ],
+      "detail": "Probability of hitting one barrier before another in a 1D random walk."
+    },
+    {
+      "canonical": "Coupon Collector's Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "coupon collector"
+      ],
+      "detail": "Expected draws to collect all n coupons is n H_n ≈ n ln n."
+    },
+    {
+      "canonical": "Buffon's Needle",
+      "tier": "too_clever",
+      "aliases": [
+        "buffon needle",
+        "buffon's noodle"
+      ],
+      "detail": "Dropping a needle on lined paper estimates π via 2L/(πd)."
+    },
+    {
+      "canonical": "Hat-Check Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "derangements problem",
+        "matching problem"
+      ],
+      "detail": "Probability no one gets their own hat approaches 1/e."
+    },
+    {
+      "canonical": "Tower of Hanoi",
+      "tier": "plankton",
+      "aliases": [
+        "towers of hanoi"
+      ],
+      "detail": "Minimum moves for n disks is 2^n − 1."
+    },
+    {
+      "canonical": "Josephus Problem",
+      "tier": "schooler",
+      "aliases": [
+        "josephus"
+      ],
+      "detail": "Eliminating every k-th person in a circle; for k=2, J(2^m + l) = 2l + 1."
+    },
+    {
+      "canonical": "Seven Bridges of Königsberg",
+      "tier": "plankton",
+      "aliases": [
+        "konigsberg bridges",
+        "bridges of konigsberg"
+      ],
+      "detail": "Euler's 1736 problem that founded graph theory."
+    },
+    {
+      "canonical": "Secretary Problem",
+      "tier": "schooler",
+      "aliases": [
+        "marriage problem",
+        "best choice problem",
+        "37% rule"
+      ],
+      "detail": "Skip the first n/e candidates, then pick the first record — wins with probability 1/e."
+    },
+    {
+      "canonical": "St. Petersburg Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "saint petersburg paradox"
+      ],
+      "detail": "Coin-flip lottery with infinite expected value."
+    },
+    {
+      "canonical": "Bertrand's Ballot Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "ballot problem",
+        "ballot theorem"
+      ],
+      "detail": "Probability candidate A stays strictly ahead of B throughout counting is (p − q)/(p + q)."
+    },
+    {
+      "canonical": "Stable Marriage Problem",
+      "tier": "schooler",
+      "aliases": [
+        "stable matching",
+        "gale-shapley"
+      ],
+      "detail": "Always admits a stable matching via Gale-Shapley deferred acceptance."
+    },
+    {
+      "canonical": "Traveling Salesman Problem",
+      "tier": "plankton",
+      "aliases": [
+        "tsp"
+      ],
+      "detail": "Shortest Hamiltonian cycle visiting all cities."
+    },
+    {
+      "canonical": "Simpson's Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "simpson paradox"
+      ],
+      "detail": "A trend appearing in every subgroup reverses when groups are combined."
+    },
+    {
+      "canonical": "Benford's Law",
+      "tier": "schooler",
+      "aliases": [
+        "first-digit law"
+      ],
+      "detail": "Leading digit d occurs with probability log_10(1 + 1/d)."
+    },
+    {
+      "canonical": "Sleeping Beauty Problem",
+      "tier": "rare",
+      "aliases": [
+        "sleeping beauty"
+      ],
+      "detail": "Famous halfers (1/2) vs thirders (1/3) self-locating credence puzzle."
+    },
+    {
+      "canonical": "Two Envelopes Problem",
+      "tier": "rare",
+      "aliases": [
+        "exchange paradox"
+      ],
+      "detail": "Fallacious expected-value argument for always switching envelopes."
+    },
+    {
+      "canonical": "Boy or Girl Paradox",
+      "tier": "rare",
+      "aliases": [
+        "two child problem",
+        "tuesday birthday problem"
+      ],
+      "detail": "Conditional probability subtlety: 1/3 vs 1/2 depending on phrasing."
+    },
+    {
+      "canonical": "Bertrand's Box Paradox",
+      "tier": "rare",
+      "aliases": [
+        "bertrand box"
+      ],
+      "detail": "Drawing a gold coin from a box of 2 gold, 2 silver, or 1 of each leaves 2/3 chance the other is gold."
+    },
+    {
+      "canonical": "Pólya's Urn",
+      "tier": "rare",
+      "aliases": [
+        "polya urn"
+      ],
+      "detail": "Drawing a ball and replacing it with two of the same color yields a Beta limit."
+    },
+    {
+      "canonical": "Drunkard's Walk",
+      "tier": "too_clever",
+      "aliases": [
+        "random walk",
+        "polya's random walk"
+      ],
+      "detail": "Recurrent in 1D and 2D, transient in 3D+ (Pólya's theorem)."
+    },
+    {
+      "canonical": "Problem of Points",
+      "tier": "deep_cut",
+      "aliases": [
+        "division of stakes"
+      ],
+      "detail": "1654 Pascal–Fermat correspondence dividing stakes of an interrupted game; birthed probability theory."
+    },
+    {
+      "canonical": "Necklace Splitting Problem",
+      "tier": "deep_cut",
+      "aliases": [
+        "necklace problem"
+      ],
+      "detail": "Solved via Borsuk-Ulam / Alon's theorem."
+    },
+    {
+      "canonical": "Ehrenfest Urn Model",
+      "tier": "deep_cut",
+      "aliases": [
+        "ehrenfest model",
+        "dog-flea model"
+      ],
+      "detail": "Discrete diffusion Markov chain illustrating statistical reversibility."
+    },
+    {
+      "canonical": "Penney's Game",
+      "tier": "krillion",
+      "aliases": [
+        "penneys game",
+        "penney ante"
+      ],
+      "detail": "Non-transitive coin-flip sequence game where player 2 always has a winning counter-string."
+    },
+    {
+      "canonical": "Goulden-Jackson Cluster Method",
+      "tier": "krillion",
+      "aliases": [
+        "cluster method"
+      ],
+      "detail": "Generating-function method for counting words avoiding forbidden substrings."
+    },
+    {
+      "canonical": "Rencontres Numbers",
+      "tier": "krillion",
+      "aliases": [
+        "partial derangements"
+      ],
+      "detail": "Number of permutations of n elements with exactly k fixed points."
+    }
+  ]
+}

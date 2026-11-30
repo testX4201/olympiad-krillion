@@ -849,4 +849,16 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `P_${idx} = ${n}.`);
     },
   },
+
+  power_of_two: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Powers of 2 start at 2^0 = 1.');
+      if ((n & (n - 1n)) !== 0n) return no(`${n} is not a power of 2.`);
+      let k = 0n, x = n;
+      while (x > 1n) { x >>= 1n; k++; }
+      const tier: Tier = k <= 6n ? 'plankton' : k <= 10n ? 'too_clever' : k <= 16n ? 'schooler' : k <= 24n ? 'rare' : k <= 36n ? 'deep_cut' : 'krillion';
+      return yes(tier, `2^${k} = ${n}.`);
+    },
+  },
 };
