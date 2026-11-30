@@ -1070,4 +1070,35 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `1³ + 2³ + … + ${k}³ = ${s}² = ${n}.`);
     },
   },
+
+  product_of_three_consecutive: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 6n) return no('Products of 3 consecutive positive integers start at 1·2·3 = 6.');
+      let lo = 1n, hi = 1n;
+      while (hi * (hi + 1n) * (hi + 2n) < n) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const p = mid * (mid + 1n) * (mid + 2n);
+        if (p === n) {
+          const tier: Tier = mid <= 4n ? 'plankton' : mid <= 10n ? 'too_clever' : mid <= 25n ? 'schooler' : mid <= 80n ? 'rare' : mid <= 300n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${mid} × ${mid + 1n} × ${mid + 2n} = ${n}.`);
+        }
+        if (p < n) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} is not a product of 3 consecutive positive integers m(m+1)(m+2).`);
+    },
+  },
+
+  prime_1_mod_4: {
+    arity: 1, max: 10n ** 18n,
+    judge: ([n]) => {
+      if (n < 5n) return no('Primes ≡ 1 (mod 4) start at 5 (5, 13, 17, 29, 37, …).');
+      if (n % 4n !== 1n) return no(`${n} ≡ ${n % 4n} (mod 4), not 1 (mod 4).`);
+      if (!isPrime(n)) return no(`${n} ≡ 1 (mod 4), but ${n} is composite.`);
+      const tier: Tier = n <= 41n ? 'plankton' : n <= 113n ? 'too_clever' : n <= 500n ? 'schooler' : n <= 5000n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} is prime and ≡ 1 (mod 4) — uniquely a sum of two squares!`);
+    },
+  },
 };

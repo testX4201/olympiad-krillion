@@ -1,0 +1,311 @@
+{
+  "id": "named-classic-math-law-or-rule",
+  "title": "Name a famous rule, law, or principle in mathematics",
+  "scopeNote": "Core laws, rules, and principles from arithmetic, calculus, logic, probability, and combinatorics (e.g. Pigeonhole Principle, Chain Rule, De Morgan's Laws).",
+  "placeholder": "e.g. Pigeonhole Principle, Chain Rule, De Morgan's Laws...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "php",
+        "dirichlet's box principle"
+      ],
+      "detail": "n + 1 pigeons in n holes guarantees at least one hole with ≥ 2 pigeons."
+    },
+    {
+      "canonical": "Mathematical Induction",
+      "tier": "plankton",
+      "aliases": [
+        "principle of mathematical induction",
+        "strong induction"
+      ],
+      "detail": "Base case + inductive step proves P(n) for all natural numbers n."
+    },
+    {
+      "canonical": "Chain Rule",
+      "tier": "plankton",
+      "aliases": [
+        "derivative chain rule"
+      ],
+      "detail": "(f(g(x)))' = f'(g(x)) · g'(x)."
+    },
+    {
+      "canonical": "Product Rule",
+      "tier": "plankton",
+      "aliases": [
+        "leibniz rule"
+      ],
+      "detail": "(fg)' = f'g + fg'."
+    },
+    {
+      "canonical": "Quotient Rule",
+      "tier": "plankton",
+      "aliases": [
+        "derivative quotient rule"
+      ],
+      "detail": "(f/g)' = (f'g − fg') / g²."
+    },
+    {
+      "canonical": "Power Rule",
+      "tier": "plankton",
+      "aliases": [
+        "derivative power rule"
+      ],
+      "detail": "(x^n)' = n x^{n−1}."
+    },
+    {
+      "canonical": "Law of Sines",
+      "tier": "plankton",
+      "aliases": [
+        "sine rule"
+      ],
+      "detail": "a / sin A = b / sin B = c / sin C = 2R."
+    },
+    {
+      "canonical": "Law of Cosines",
+      "tier": "plankton",
+      "aliases": [
+        "cosine rule"
+      ],
+      "detail": "c² = a² + b² − 2ab cos C."
+    },
+    {
+      "canonical": "De Morgan's Laws",
+      "tier": "plankton",
+      "aliases": [
+        "de morgan's law",
+        "de morgan"
+      ],
+      "detail": "¬(A ∧ B) ≡ ¬A ∨ ¬B and (A ∪ B)^c = A^c ∩ B^c."
+    },
+    {
+      "canonical": "Commutative Law",
+      "tier": "plankton",
+      "aliases": [
+        "commutative property"
+      ],
+      "detail": "a + b = b + a and ab = ba."
+    },
+    {
+      "canonical": "Associative Law",
+      "tier": "plankton",
+      "aliases": [
+        "associative property"
+      ],
+      "detail": "(a + b) + c = a + (b + c)."
+    },
+    {
+      "canonical": "Distributive Law",
+      "tier": "plankton",
+      "aliases": [
+        "distributive property"
+      ],
+      "detail": "a(b + c) = ab + ac."
+    },
+    {
+      "canonical": "L'Hôpital's Rule",
+      "tier": "too_clever",
+      "aliases": [
+        "l'hopital's rule",
+        "lhopital"
+      ],
+      "detail": "Evaluates 0/0 and ∞/∞ limits by taking derivatives of numerator and denominator."
+    },
+    {
+      "canonical": "Cramer's Rule",
+      "tier": "too_clever",
+      "aliases": [
+        "cramer rule"
+      ],
+      "detail": "Solves Ax = b explicitly via ratios of determinants x_i = det(A_i) / det(A)."
+    },
+    {
+      "canonical": "Inclusion-Exclusion Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "pie",
+        "inclusion-exclusion"
+      ],
+      "detail": "Exact alternating sum for the size of a union of overlapping sets."
+    },
+    {
+      "canonical": "Well-Ordering Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "wop"
+      ],
+      "detail": "Every nonempty set of positive integers has a least element — powers infinite descent!"
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "extremal method"
+      ],
+      "detail": "Consider the maximal or minimal element of a finite configuration."
+    },
+    {
+      "canonical": "Cavalieri's Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "cavalieri principle"
+      ],
+      "detail": "Two solids with equal cross-sectional areas at every height have the same volume."
+    },
+    {
+      "canonical": "Rule of Sum",
+      "tier": "plankton",
+      "aliases": [
+        "addition principle"
+      ],
+      "detail": "Disjoint choices add: |A ∪ B| = |A| + |B|."
+    },
+    {
+      "canonical": "Rule of Product",
+      "tier": "plankton",
+      "aliases": [
+        "multiplication principle",
+        "fundamental counting principle"
+      ],
+      "detail": "Independent sequential choices multiply: |A × B| = |A| · |B|."
+    },
+    {
+      "canonical": "Law of Large Numbers",
+      "tier": "too_clever",
+      "aliases": [
+        "lln",
+        "weak law of large numbers",
+        "strong law of large numbers"
+      ],
+      "detail": "Sample mean converges to the true expected value as n → ∞."
+    },
+    {
+      "canonical": "Bayes' Rule",
+      "tier": "plankton",
+      "aliases": [
+        "bayes' theorem",
+        "bayes rule"
+      ],
+      "detail": "P(A|B) = P(B|A) P(A) / P(B)."
+    },
+    {
+      "canonical": "Law of Total Probability",
+      "tier": "schooler",
+      "aliases": [
+        "total probability"
+      ],
+      "detail": "P(A) = ∑ P(A | B_i) P(B_i) over a partition {B_i}."
+    },
+    {
+      "canonical": "Descartes' Rule of Signs",
+      "tier": "schooler",
+      "aliases": [
+        "rule of signs"
+      ],
+      "detail": "Sign changes in polynomial coefficients bound the number of positive real roots."
+    },
+    {
+      "canonical": "Simpson's Rule",
+      "tier": "schooler",
+      "aliases": [
+        "simpson's 1/3 rule"
+      ],
+      "detail": "Quadratic numerical integration exact for all cubics!"
+    },
+    {
+      "canonical": "Trapezoidal Rule",
+      "tier": "schooler",
+      "aliases": [
+        "trapezoid rule"
+      ],
+      "detail": "Piecewise-linear numerical approximation of definite integrals."
+    },
+    {
+      "canonical": "Benford's Law",
+      "tier": "schooler",
+      "aliases": [
+        "first-digit law"
+      ],
+      "detail": "Leading digit d appears with probability log_10(1 + 1/d) ≈ 30.1% for d = 1!"
+    },
+    {
+      "canonical": "Zipf's Law",
+      "tier": "schooler",
+      "aliases": [
+        "zipf distribution"
+      ],
+      "detail": "Rank-frequency power law f(r) ∝ 1/r in natural languages and city sizes."
+    },
+    {
+      "canonical": "Law of Tangents",
+      "tier": "rare",
+      "aliases": [
+        "tangent rule"
+      ],
+      "detail": "(a − b)/(a + b) = tan((A − B)/2) / tan((A + B)/2)."
+    },
+    {
+      "canonical": "Horner's Rule",
+      "tier": "schooler",
+      "aliases": [
+        "horner's method",
+        "ruffini's rule"
+      ],
+      "detail": "Nested evaluation a_0 + x(a_1 + x(a_2 + …)) minimizing multiplications."
+    },
+    {
+      "canonical": "Law of Quadratic Reciprocity",
+      "tier": "schooler",
+      "aliases": [
+        "quadratic reciprocity",
+        "gauss's golden theorem"
+      ],
+      "detail": "(p/q)(q/p) = (−1)^{(p−1)(q−1)/4} for distinct odd primes p, q!"
+    },
+    {
+      "canonical": "Sarrus's Rule",
+      "tier": "rare",
+      "aliases": [
+        "rule of sarrus"
+      ],
+      "detail": "Diagonal mnemonic for computing 3×3 determinants."
+    },
+    {
+      "canonical": "Reflection Principle",
+      "tier": "rare",
+      "aliases": [
+        "andre's reflection principle"
+      ],
+      "detail": "Counting lattice paths that touch a barrier by reflecting the prefix — proves the Catalan formula!"
+    },
+    {
+      "canonical": "Zero-One Law",
+      "tier": "deep_cut",
+      "aliases": [
+        "kolmogorov's zero-one law"
+      ],
+      "detail": "Tail events of independent random variables have probability either 0 or 1!"
+    },
+    {
+      "canonical": "Law of the Iterated Logarithm",
+      "tier": "krillion",
+      "aliases": [
+        "lil"
+      ],
+      "detail": "Exact envelope √(2n log log n) of random-walk fluctuations!"
+    },
+    {
+      "canonical": "Law of Excluded Middle",
+      "tier": "schooler",
+      "aliases": [
+        "tertium non datur",
+        "p or not p"
+      ],
+      "detail": "Every proposition P is either true or false (P ∨ ¬P)."
+    }
+  ]
+}

@@ -360,5 +360,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('odd_square'), '144').status).toBe('rejected');
     expect(matchAnswer(numPrompt('sum_of_cubes'), '2025').status).toBe('accepted');
     expect(matchAnswer(numPrompt('sum_of_cubes'), '2024').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('product_of_three_consecutive'), '720').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('product_of_three_consecutive'), '721').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('prime_1_mod_4'), '137').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('prime_1_mod_4'), '139').status).toBe('rejected');
   });
 });
