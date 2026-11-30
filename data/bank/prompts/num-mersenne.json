@@ -1,0 +1,86 @@
+{
+  "id": "num-mersenne",
+  "title": "Write down a Mersenne number (2^k − 1)",
+  "scopeNote": "Any positive integer of the form 2^k − 1. Larger powers and Mersenne primes score higher.",
+  "placeholder": "e.g. 7, 31, 127, 8191...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "numberRule": "mersenne_number",
+  "tierNotes": {
+    "plankton": "k ≤ 4 (1, 3, 7, 15)",
+    "too_clever": "5 ≤ k ≤ 7 (31, 63, 127)",
+    "schooler": "8 ≤ k ≤ 12 (255..4095)",
+    "rare": "13 ≤ k ≤ 19 (8191..524287)",
+    "deep_cut": "20 ≤ k ≤ 30",
+    "krillion": "k ≥ 31 (e.g. Mersenne prime 2^31 − 1 = 2147483647)"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2^1 − 1."
+    },
+    {
+      "canonical": "3",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2^2 − 1 (Mersenne prime)."
+    },
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2^3 − 1 (Mersenne prime)."
+    },
+    {
+      "canonical": "31",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2^5 − 1 (Mersenne prime)."
+    },
+    {
+      "canonical": "127",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2^7 − 1 (Mersenne prime)."
+    },
+    {
+      "canonical": "255",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2^8 − 1."
+    },
+    {
+      "canonical": "1023",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2^10 − 1."
+    },
+    {
+      "canonical": "8191",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2^13 − 1 (Mersenne prime)."
+    },
+    {
+      "canonical": "131071",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2^17 − 1 (Mersenne prime)."
+    },
+    {
+      "canonical": "1048575",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2^20 − 1."
+    },
+    {
+      "canonical": "2147483647",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "2^31 − 1 (Euler's Mersenne prime)."
+    }
+  ]
+}

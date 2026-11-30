@@ -763,4 +763,90 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${rep}${pairs.length >= 2 ? ' (taxicab number!)' : ''}.`);
     },
   },
+
+  mersenne_number: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Mersenne numbers 2^k − 1 start at 1 (1, 3, 7, 15, 31, …).');
+      const m = n + 1n;
+      if ((m & (m - 1n)) !== 0n) return no(`${n} is not of the form 2^k − 1.`);
+      let k = 0n, x = m;
+      while (x > 1n) { x >>= 1n; k++; }
+      const prime = isPrime(n);
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 7n ? 'too_clever' : k <= 12n ? 'schooler' : k <= 19n ? 'rare' : (prime && k >= 31n) ? 'krillion' : k <= 30n ? 'deep_cut' : 'krillion';
+      return yes(tier, `M_${k} = 2^${k} − 1 = ${n}${prime ? ' (Mersenne prime!)' : ''}.`);
+    },
+  },
+
+  sum_of_two_squares: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Smallest sum of two positive squares is 1² + 1² = 2.');
+      const f = factorize(n);
+      for (const [p, e] of f) {
+        if (p % 4 === 3 && e % 2 === 1) {
+          return no(`${n} has prime factor ${p} ≡ 3 (mod 4) to an odd power (${e}), so it is not a sum of two squares.`);
+        }
+      }
+      // Check it isn't ONLY 0^2 + k^2 (need two POSITIVE squares)
+      let found: [bigint, bigint] | null = null;
+      let count = 0;
+      const lim = isqrt(n / 2n);
+      if (lim <= 50000n) {
+        for (let a = 1n; a <= lim; a++) {
+          const rem = n - a * a;
+          const b = isqrt(rem);
+          if (b >= a && b * b === rem) {
+            if (!found) found = [a, b];
+            count++;
+          }
+        }
+        if (!found) return no(`${n} is a square with no representation as a² + b² for positive a, b.`);
+      } else {
+        // Large valid number: check it's not a pure square with no 1 mod 4 prime factor
+        const has1Mod4 = f.some(([p]) => p % 4 === 1);
+        const r = isqrt(n);
+        if (r * r === n && !has1Mod4) return no(`${n} = ${r}² cannot be written as a² + b² with positive a, b.`);
+      }
+      const tier: Tier = count >= 3 ? 'krillion'
+        : n <= 20n ? 'plankton' : n <= 65n ? 'too_clever' : n <= 500n ? 'schooler' : n <= 5000n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, found ? `${n} = ${found[0]}² + ${found[1]}²${count >= 2 ? ` (${count} ways)` : ''}.` : `${n} is a sum of two positive squares (by Fermat's two-square theorem).`);
+    },
+  },
+
+  deficient: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Deficient numbers are positive integers.');
+      const f = factorize(n);
+      let sigma = 1n;
+      for (const [p, e] of f) {
+        const bp = BigInt(p);
+        let term = 1n, pk = 1n;
+        for (let i = 0; i < e; i++) { pk *= bp; term += pk; }
+        sigma *= term;
+      }
+      if (sigma >= 2n * n) {
+        return no(`${n} has σ(${n}) = ${sigma} ≥ 2×${n} (${sigma === 2n * n ? 'perfect' : 'abundant'}).`);
+      }
+      const oddComp = n % 2n === 1n && !isPrime(n) && n > 1n;
+      const tier: Tier = n <= 10n ? 'plankton' : n <= 50n ? 'too_clever' : n <= 500n ? 'schooler' : n <= 5000n ? 'rare' : (oddComp && n > 100000n) ? 'krillion' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `σ(${n}) = ${sigma} < ${2n * n} (deficiency ${2n * n - sigma}).`);
+    },
+  },
+
+  pell: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive Pell numbers start at 1 (1, 2, 5, 12, 29, 70, …).');
+      let a = 0n, b = 1n, idx = 1;
+      while (b < n) {
+        const next = 2n * b + a;
+        a = b; b = next; idx++;
+      }
+      if (b !== n) return no(`${n} is not a Pell number (P_n = 2P_{n−1} + P_{n−2}).`);
+      const tier: Tier = idx <= 4 ? 'plankton' : idx <= 7 ? 'too_clever' : idx <= 11 ? 'schooler' : idx <= 16 ? 'rare' : idx <= 22 ? 'deep_cut' : 'krillion';
+      return yes(tier, `P_${idx} = ${n}.`);
+    },
+  },
 };
