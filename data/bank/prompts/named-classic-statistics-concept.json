@@ -58,7 +58,8 @@
       "aliases": [
         "sd",
         "stdev",
-        "sigma"
+        "sigma",
+        "std dev"
       ],
       "detail": "Square root of variance — measures typical spread in the original units (68-95-99.7 rule!)."
     },
@@ -170,7 +171,8 @@
       "aliases": [
         "ci",
         "95% confidence interval",
-        "margin of error"
+        "margin of error",
+        "conf interval"
       ],
       "detail": "Range of plausible parameter values (e.g. x̄ ± 1.96 σ/√n)!"
     },

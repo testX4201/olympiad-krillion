@@ -236,6 +236,14 @@ function matchPerson(prompt: Prompt, rawInput: string): MatchResult {
     return { status: 'accepted', entry: prompt.answers[idx], matchKind: 'typo' };
   }
   if (bestIdxs.size > 1) return { status: 'close', hint: 'Close — check your spelling!' };
+  // If the player typed only a surname (e.g. "Perelman" or "Tao"), nudge them instead of saying "Not a matching name"
+  if (!nIn.includes(' ') && nIn.length >= 3) {
+    const surnameHit = prompt.answers.some((a) => {
+      const toks = normalizeText(a.canonical.replace(/\([^)]*\)/g, ' ')).split(' ').filter(Boolean);
+      return toks.length >= 2 && toks[toks.length - 1] === nIn;
+    });
+    if (surnameHit) return { status: 'close', hint: 'Include their first name too!' };
+  }
   return { status: 'rejected', hint: 'Not a matching name — try again!' };
 }
 

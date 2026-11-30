@@ -21,7 +21,8 @@
       "canonical": "Zeller's Congruence",
       "tier": "too_clever",
       "aliases": [
-        "zeller formula"
+        "zeller formula",
+        "zeller"
       ],
       "detail": "Closed-form modular formula computing the day of the week for any Gregorian or Julian date!"
     },
@@ -39,7 +40,8 @@
       "canonical": "Clock Angle Problem",
       "tier": "plankton",
       "aliases": [
-        "angle between clock hands"
+        "angle between clock hands",
+        "clock angle"
       ],
       "detail": "Classic AMC formula |30H − 5.5M| degrees between hour and minute hands!"
     },

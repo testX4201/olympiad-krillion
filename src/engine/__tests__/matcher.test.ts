@@ -126,6 +126,11 @@ describe('person mode', () => {
   it('last-first order for two-token names', () => {
     expect(matchAnswer(prompt, 'Tao Terence').status).toBe('accepted');
   });
+  it('nudges bare surnames to include first name', () => {
+    const r = matchAnswer(prompt, 'Tao');
+    expect(r.status).toBe('close');
+    if (r.status === 'close') expect(r.hint).toMatch(/first name/i);
+  });
 });
 
 describe('host_year mode', () => {

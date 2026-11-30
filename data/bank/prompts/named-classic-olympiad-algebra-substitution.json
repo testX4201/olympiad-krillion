@@ -132,7 +132,8 @@
         "uvw method",
         "elementary symmetric substitution",
         "pqr/uvw method",
-        "pqr/uvw"
+        "pqr/uvw",
+        "uvw/pqr"
       ],
       "detail": "Rewriting 3-variable symmetric inequalities in p = a+b+c, q = ab+bc+ca, r = abc!"
     },
@@ -177,7 +178,8 @@
       "tier": "plankton",
       "aliases": [
         "polar substitution",
-        "x = r cos theta y = r sin theta"
+        "x = r cos theta y = r sin theta",
+        "polar coords"
       ],
       "detail": "x = r cos θ, y = r sin θ turning circular domains and x² + y² into clean r²!"
     },

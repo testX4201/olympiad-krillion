@@ -1,0 +1,53 @@
+[
+  {
+    "canonical": "Polar Coordinates",
+    "tier": "plankton",
+    "aliases": [
+      "polar coords",
+      "polar bash"
+    ],
+    "detail": "Representing points by (r, θ) — killer for curves, spirals, and concentric circles!"
+  },
+  {
+    "canonical": "Areal Coordinates",
+    "tier": "schooler",
+    "aliases": [
+      "normalized barycentric"
+    ],
+    "detail": "Signed triangle-area ratios (S_PBC / S_ABC) — geometric twin of barycentric coordinates!"
+  },
+  {
+    "canonical": "Projective / Homogeneous Coordinates",
+    "tier": "rare",
+    "aliases": [
+      "homogeneous coordinates"
+    ],
+    "detail": "3-tuples [x : y : z] putting points at infinity on equal footing with finite points!"
+  },
+  {
+    "canonical": "Spiral Similarity Bash (Complex)",
+    "tier": "too_clever",
+    "aliases": [
+      "spiral similarity complex"
+    ],
+    "detail": "Writing (z' − c)/(z − c) = w to crush rotated-similar-triangle problems in 2 lines!"
+  },
+  {
+    "canonical": "Moving Points (Animation Method)",
+    "tier": "schooler",
+    "aliases": [
+      "moving points",
+      "projective animation"
+    ],
+    "detail": "Checking a projective/rational identity at deg + 1 special positions to prove it identically!"
+  },
+  {
+    "canonical": "Gaussian Elimination / Determinant Bash",
+    "tier": "schooler",
+    "aliases": [
+      "determinant collinearity",
+      "cayley-menger determinant"
+    ],
+    "detail": "3×3 collinearity and 4×4 concyclicity determinants!"
+  }
+]

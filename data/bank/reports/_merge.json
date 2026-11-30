@@ -1734,7 +1734,7 @@
   "tiers_bad": []
  },
  "geo-bash-method": {
-  "added": 14,
+  "added": 19,
   "duplicates": [
    [
     "culture-selective.json",
@@ -1742,19 +1742,72 @@
     "Length Bash"
    ],
    [
+    "deepseek-sweep.json",
+    "Areal Coordinates",
+    "Barycentric Coordinates"
+   ],
+   [
     "playtest-aliases.json",
     "Cartesian Coordinates",
     "Coordinates"
    ]
   ],
-  "aliases_absorbed": 2,
-  "aliases_dropped": [],
+  "aliases_absorbed": 3,
+  "aliases_dropped": [
+   [
+    "deepseek-sweep.json",
+    "Projective / Homogeneous Coordinates",
+    "homogeneous coordinates",
+    "Homogeneous Coordinates"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Moving Points (Animation Method)",
+    "moving points",
+    "Moving Points"
+   ]
+  ],
   "invalid": [],
-  "warnings": [],
+  "warnings": [
+   [
+    "deepseek-sweep.json",
+    "Polar Coordinates",
+    "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Projective / Homogeneous Coordinates",
+    "no form of at most 32 characters"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Projective / Homogeneous Coordinates",
+    "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Spiral Similarity Bash (Complex)",
+    "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Moving Points (Animation Method)",
+    "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Gaussian Elimination / Determinant Bash",
+    "no source"
+   ]
+  ],
   "files": {
    "culture-selective.json": {
     "entries": 15,
     "added": 14
+   },
+   "deepseek-sweep.json": {
+    "entries": 6,
+    "added": 5
    },
    "playtest-aliases.json": {
     "entries": 1,
