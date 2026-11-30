@@ -1973,4 +1973,31 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `15^${k} = ${n}.`);
     },
   },
+
+  eighteen_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 180n) return no('Smallest positive integer with 18 positive divisors is 180 = 2² × 3² × 5.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 18) return no(`${n} has ${tau} positive divisors, not 18 (needs p¹⁷, p⁸q, p⁵q², or p²q²r).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 450n ? 'plankton' : n <= 2000n ? 'too_clever' : n <= 20000n ? 'schooler' : n <= 200000n ? 'rare' : n <= 5000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 18 positive divisors.`);
+    },
+  },
+
+  centered_decagonal: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Centered decagonal numbers 5k² + 5k + 1 start at 1 (1, 11, 31, 61, 101, 151, …).');
+      const d = 20n * n + 5n;
+      const r = isqrt(d);
+      if (r * r !== d || (r - 5n) % 10n !== 0n) return no(`${n} is not a centered decagonal number 5k² + 5k + 1.`);
+      const k = (r - 5n) / 10n;
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 30n ? 'schooler' : k <= 100n ? 'rare' : k <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 5×${k}² + 5×${k} + 1 (centered decagonal #${k + 1n}).`);
+    },
+  },
 };

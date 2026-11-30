@@ -1,0 +1,87 @@
+{
+  "id": "num-centered-decagonal",
+  "title": "Write down a centered decagonal number 5k² + 5k + 1",
+  "scopeNote": "1, 11, 31, 61, 101, 151, 211, 281, 361, 451, … — every single one ends in 1 (and the first seven after 1 are ALL prime!).",
+  "placeholder": "e.g. 1, 11, 31, 61, 101, 151, 211, 281...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "centered_decagonal",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 5 (1, 11, 31, 61, 101, 151)",
+    "too_clever": "6 ≤ k ≤ 12 (211..781)",
+    "schooler": "13 ≤ k ≤ 30",
+    "rare": "31 ≤ k ≤ 100",
+    "deep_cut": "101 ≤ k ≤ 500",
+    "krillion": "k > 500"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 0."
+    },
+    {
+      "canonical": "11",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 1 (prime!)."
+    },
+    {
+      "canonical": "31",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 2 (Mersenne prime!)."
+    },
+    {
+      "canonical": "61",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 3 (prime!)."
+    },
+    {
+      "canonical": "101",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 4 (palindromic prime!)."
+    },
+    {
+      "canonical": "151",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 5 (palindromic prime!)."
+    },
+    {
+      "canonical": "211",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "k = 6 (prime!)."
+    },
+    {
+      "canonical": "2101",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "k = 20."
+    },
+    {
+      "canonical": "50501",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "k = 100."
+    },
+    {
+      "canonical": "1252501",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "k = 500."
+    },
+    {
+      "canonical": "5005001",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "k = 1000."
+    }
+  ]
+}

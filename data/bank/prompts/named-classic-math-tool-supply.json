@@ -1,0 +1,286 @@
+{
+  "id": "named-classic-math-tool-supply",
+  "title": "Name a classic math tool, instrument, or exam-room supply",
+  "scopeNote": "Physical & digital tools used by students and mathematicians (e.g. Compass, Straightedge, Protractor, Graph Paper, Hagoromo Chalk, Slide Rule, Abacus, TI-84, GeoGebra, Desmos).",
+  "placeholder": "e.g. Compass, Straightedge, Protractor, Graph Paper, Abacus, Slide Rule, Desmos...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Compass",
+      "tier": "plankton",
+      "aliases": [
+        "dividers",
+        "geometry compass"
+      ],
+      "detail": "Half of Euclid's immortal compass-and-straightedge toolkit — essential in every IMO geometry exam!"
+    },
+    {
+      "canonical": "Straightedge",
+      "tier": "plankton",
+      "aliases": [
+        "ruler"
+      ],
+      "detail": "Unmarked edge for drawing straight lines between any two points."
+    },
+    {
+      "canonical": "Protractor",
+      "tier": "plankton",
+      "aliases": [
+        "angle measurer"
+      ],
+      "detail": "Semicircular tool for measuring angles (explicitly BANNED at the IMO — compass & straightedge only!)."
+    },
+    {
+      "canonical": "Set Square",
+      "tier": "plankton",
+      "aliases": [
+        "triangle ruler",
+        "30-60-90 triangle"
+      ],
+      "detail": "Right-angled plastic drafting triangle for fast perpendiculars and parallels."
+    },
+    {
+      "canonical": "Graph Paper",
+      "tier": "plankton",
+      "aliases": [
+        "grid paper",
+        "quad paper",
+        "coordinate paper"
+      ],
+      "detail": "Squared paper for neat diagrams, grids, and combinatorics experiments."
+    },
+    {
+      "canonical": "Hagoromo Chalk",
+      "tier": "too_clever",
+      "aliases": [
+        "hagoromo",
+        "hagoromo fulltouch",
+        "chalk"
+      ],
+      "detail": "The 'Rolls-Royce of chalk' hoarded by mathematicians worldwide when the Japanese factory announced retirement in 2015!"
+    },
+    {
+      "canonical": "Chalkboard",
+      "tier": "plankton",
+      "aliases": [
+        "blackboard",
+        "whiteboard"
+      ],
+      "detail": "Mathematicians' eternal canvas for proofs and seminar talks."
+    },
+    {
+      "canonical": "Graphing Calculator",
+      "tier": "plankton",
+      "aliases": [
+        "ti-84",
+        "ti-89",
+        "ti-nspire",
+        "casio",
+        "calculator",
+        "scientific calculator"
+      ],
+      "detail": "Allowed on AP/SAT, strictly BANNED on AMC/AIME/USAMO/IMO!"
+    },
+    {
+      "canonical": "Slide Rule",
+      "tier": "too_clever",
+      "aliases": [
+        "slipstick"
+      ],
+      "detail": "Logarithmic sliding scales that multiplied, divided, and powered Apollo 11 before pocket calculators!"
+    },
+    {
+      "canonical": "Abacus",
+      "tier": "plankton",
+      "aliases": [
+        "soroban",
+        "suanpan"
+      ],
+      "detail": "Ancient bead-frame calculator still outrunning electronic calculators in flash-anzan speed contests!"
+    },
+    {
+      "canonical": "Pencil",
+      "tier": "plankton",
+      "aliases": [
+        "mechanical pencil",
+        "2b pencil",
+        "pen",
+        "eraser",
+        "scratch paper"
+      ],
+      "detail": "Standard AMC/AIME/IMO exam weapon (plus a mountain of scratch paper!)."
+    },
+    {
+      "canonical": "GeoGebra",
+      "tier": "plankton",
+      "aliases": [
+        "geogebra geometry"
+      ],
+      "detail": "Interactive dynamic-geometry software used by olympiad students to test conjectures and spot hidden cyclic quads!"
+    },
+    {
+      "canonical": "Desmos",
+      "tier": "plankton",
+      "aliases": [
+        "desmos graphing calculator"
+      ],
+      "detail": "Beloved browser graphing calculator powering math classrooms and Desmos art contests!"
+    },
+    {
+      "canonical": "LaTeX",
+      "tier": "plankton",
+      "aliases": [
+        "overleaf",
+        "tex"
+      ],
+      "detail": "Donald Knuth's typesetting system that gives every math paper, AoPS post, and olympiad handout its iconic look!"
+    },
+    {
+      "canonical": "Asymptote",
+      "tier": "too_clever",
+      "aliases": [
+        "asy"
+      ],
+      "detail": "Vector graphics language used by Evan Chen and AoPS to draw crisp olympiad geometry diagrams!"
+    },
+    {
+      "canonical": "WolframAlpha",
+      "tier": "plankton",
+      "aliases": [
+        "mathematica",
+        "wolfram"
+      ],
+      "detail": "Instant symbolic integrator, OEIS companion, and sanity-checker for ugly algebra!"
+    },
+    {
+      "canonical": "Python / SymPy",
+      "tier": "plankton",
+      "aliases": [
+        "python",
+        "sympy",
+        "sagemath",
+        "matlab"
+      ],
+      "detail": "Script small cases n = 1..20 in 10 seconds to discover patterns and test conjectures!"
+    },
+    {
+      "canonical": "Spirograph",
+      "tier": "plankton",
+      "aliases": [
+        "hypotrochoid toy"
+      ],
+      "detail": "Plastic gear-drawing toy tracing hypotrochoids and epitrochoids!"
+    },
+    {
+      "canonical": "Origami Paper",
+      "tier": "plankton",
+      "aliases": [
+        "origami"
+      ],
+      "detail": "Paper-folding (Huzita-Hatori axioms) is STRICTLY more powerful than compass-and-straightedge — it can trisect angles and double the cube!"
+    },
+    {
+      "canonical": "Zometool",
+      "tier": "schooler",
+      "aliases": [
+        "polydron",
+        "polyhedra kit"
+      ],
+      "detail": "Snap-together 62-hole node kit building 3D polyhedra and 4D hypercube projections!"
+    },
+    {
+      "canonical": "Astrolabe",
+      "tier": "too_clever",
+      "aliases": [
+        "sextant"
+      ],
+      "detail": "Ancient stereographic-projection astronomical instrument mapping the celestial sphere onto a flat brass disk!"
+    },
+    {
+      "canonical": "Pantograph",
+      "tier": "schooler",
+      "aliases": [
+        "peaucellier linkage"
+      ],
+      "detail": "Parallelogram mechanical linkage that scales drawings by an exact homothety ratio!"
+    },
+    {
+      "canonical": "Planimeter",
+      "tier": "schooler",
+      "aliases": [
+        "polar planimeter"
+      ],
+      "detail": "Mechanical wheel instrument that computes the exact area of ANY irregular loop via Green's Theorem!"
+    },
+    {
+      "canonical": "Napier's Bones",
+      "tier": "schooler",
+      "aliases": [
+        "napier's rods"
+      ],
+      "detail": "John Napier's 1617 carved multiplication rods turning lattice multiplication into a tabletop tool!"
+    },
+    {
+      "canonical": "Pascaline",
+      "tier": "schooler",
+      "aliases": [
+        "leibniz wheel",
+        "curta calculator"
+      ],
+      "detail": "Blaise Pascal's 1642 mechanical gear-wheel adding machine!"
+    },
+    {
+      "canonical": "French Curve",
+      "tier": "too_clever",
+      "aliases": [
+        "spline"
+      ],
+      "detail": "Curved drafting template for drawing smooth non-circular arcs."
+    },
+    {
+      "canonical": "Galton Board",
+      "tier": "too_clever",
+      "aliases": [
+        "quincunx"
+      ],
+      "detail": "Desktop pegboard physically demonstrating the Central Limit Theorem!"
+    },
+    {
+      "canonical": "OEIS",
+      "tier": "plankton",
+      "aliases": [
+        "online encyclopedia of integer sequences"
+      ],
+      "detail": "Every combinatorics researcher's #1 browser tab: type 6 numbers, learn the closed form in 1 second!"
+    },
+    {
+      "canonical": "Lean 4",
+      "tier": "rare",
+      "aliases": [
+        "coq",
+        "isabelle",
+        "proof assistant"
+      ],
+      "detail": "Interactive theorem prover verifying Terence Tao's PFR theorem and olympiad proofs down to the axioms!"
+    },
+    {
+      "canonical": "Trammel of Archimedes",
+      "tier": "deep_cut",
+      "aliases": [
+        "ellipsograph"
+      ],
+      "detail": "Two-slider mechanical linkage tracing a mathematically perfect ellipse!"
+    },
+    {
+      "canonical": "Integraph",
+      "tier": "krillion",
+      "aliases": [
+        "harmonic analyzer",
+        "kelvin tide predictor"
+      ],
+      "detail": "19th-century mechanical analog computer tracing the exact antiderivative ∫ f(x) dx or summing Fourier harmonics!"
+    }
+  ]
+}

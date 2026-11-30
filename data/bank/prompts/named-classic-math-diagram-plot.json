@@ -1,0 +1,270 @@
+{
+  "id": "named-classic-math-diagram-plot",
+  "title": "Name a classic chart, plot, or mathematical diagram",
+  "scopeNote": "Core math & data visuals (e.g. Number Line, Cartesian Plane, Venn Diagram, Bar Chart, Histogram, Scatter Plot, Box Plot, Tree Diagram, Argand Diagram, Hasse Diagram).",
+  "placeholder": "e.g. Number Line, Venn Diagram, Histogram, Scatter Plot, Box Plot, Tree Diagram...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Number Line",
+      "tier": "plankton",
+      "aliases": [
+        "real line"
+      ],
+      "detail": "1D geometric line displaying every real number in order."
+    },
+    {
+      "canonical": "Cartesian Plane",
+      "tier": "plankton",
+      "aliases": [
+        "coordinate plane",
+        "xy plane"
+      ],
+      "detail": "2D orthogonal (x, y) grid uniting algebra and geometry!"
+    },
+    {
+      "canonical": "Venn Diagram",
+      "tier": "plankton",
+      "aliases": [
+        "venn"
+      ],
+      "detail": "Overlapping circles showing ALL 2^n possible intersections of sets!"
+    },
+    {
+      "canonical": "Euler Diagram",
+      "tier": "too_clever",
+      "aliases": [
+        "euler circles"
+      ],
+      "detail": "Set diagram showing only the nonempty regions (nested circles for subsets!)."
+    },
+    {
+      "canonical": "Bar Chart",
+      "tier": "plankton",
+      "aliases": [
+        "bar graph"
+      ],
+      "detail": "Rectangular bars comparing discrete category counts."
+    },
+    {
+      "canonical": "Histogram",
+      "tier": "plankton",
+      "aliases": [
+        "frequency histogram"
+      ],
+      "detail": "Adjacent binned bars displaying the shape of a continuous probability distribution!"
+    },
+    {
+      "canonical": "Pie Chart",
+      "tier": "plankton",
+      "aliases": [
+        "circle graph"
+      ],
+      "detail": "Circular sectors showing parts of a whole summing to 100%."
+    },
+    {
+      "canonical": "Line Graph",
+      "tier": "plankton",
+      "aliases": [
+        "time series plot",
+        "function graph"
+      ],
+      "detail": "Connected points showing change over time or y = f(x)."
+    },
+    {
+      "canonical": "Scatter Plot",
+      "tier": "plankton",
+      "aliases": [
+        "scatter diagram"
+      ],
+      "detail": "Plotted (x, y) data points revealing correlation, clusters, and outliers!"
+    },
+    {
+      "canonical": "Box Plot",
+      "tier": "plankton",
+      "aliases": [
+        "box-and-whisker plot",
+        "box and whisker"
+      ],
+      "detail": "John Tukey's compact five-number summary: min, Q1, median, Q3, max!"
+    },
+    {
+      "canonical": "Stem-and-Leaf Plot",
+      "tier": "plankton",
+      "aliases": [
+        "stemplot"
+      ],
+      "detail": "Histogram-like table that preserves every original numerical digit!"
+    },
+    {
+      "canonical": "Tree Diagram",
+      "tier": "plankton",
+      "aliases": [
+        "probability tree",
+        "decision tree"
+      ],
+      "detail": "Branching diagram multiplying conditional probabilities along root-to-leaf paths!"
+    },
+    {
+      "canonical": "Argand Diagram",
+      "tier": "too_clever",
+      "aliases": [
+        "complex plane"
+      ],
+      "detail": "Plots complex numbers z = a + bi with real horizontal axis and imaginary vertical axis!"
+    },
+    {
+      "canonical": "Unit Circle",
+      "tier": "plankton",
+      "aliases": [
+        "trig circle"
+      ],
+      "detail": "Radius-1 circle encoding (cos θ, sin θ) for every angle θ!"
+    },
+    {
+      "canonical": "Hasse Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "poset diagram"
+      ],
+      "detail": "Draws a partially ordered set with transitive edges stripped away (e.g. divisor lattice of 12!)."
+    },
+    {
+      "canonical": "Slope Field",
+      "tier": "too_clever",
+      "aliases": [
+        "direction field",
+        "vector field"
+      ],
+      "detail": "Tiny tangent arrows visualizing ALL solution curves of y' = f(x, y) without solving the ODE!"
+    },
+    {
+      "canonical": "Phase Portrait",
+      "tier": "schooler",
+      "aliases": [
+        "phase plane"
+      ],
+      "detail": "Trajectories of a dynamical system revealing saddles, spirals, centers, and limit cycles!"
+    },
+    {
+      "canonical": "Contour Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "level curves",
+        "topographic map"
+      ],
+      "detail": "Curves of constant height f(x, y) = c — perpendicular to the gradient ∇f everywhere!"
+    },
+    {
+      "canonical": "Heatmap",
+      "tier": "plankton",
+      "aliases": [
+        "color map"
+      ],
+      "detail": "2D matrix colored by magnitude."
+    },
+    {
+      "canonical": "Cayley Table",
+      "tier": "too_clever",
+      "aliases": [
+        "multiplication table",
+        "group table"
+      ],
+      "detail": "Square grid showing every product a * b in a finite group (always a Latin square!)!"
+    },
+    {
+      "canonical": "Cayley Graph",
+      "tier": "schooler",
+      "aliases": [
+        "group graph"
+      ],
+      "detail": "Colored directed graph showing how generators move elements around a group!"
+    },
+    {
+      "canonical": "Karnaugh Map",
+      "tier": "schooler",
+      "aliases": [
+        "k-map",
+        "truth table"
+      ],
+      "detail": "Gray-code grid simplifying Boolean logic expressions visually by circling powers-of-two blocks!"
+    },
+    {
+      "canonical": "Bifurcation Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "logistic map diagram",
+        "feigenbaum diagram"
+      ],
+      "detail": "Iconic period-doubling cascade into chaos for x_{n+1} = r x_n (1 − x_n)!"
+    },
+    {
+      "canonical": "Cobweb Plot",
+      "tier": "schooler",
+      "aliases": [
+        "verhulst diagram"
+      ],
+      "detail": "Bounces vertically to y = f(x) and horizontally to y = x to visualize iterated-function orbits!"
+    },
+    {
+      "canonical": "Commutative Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "arrow diagram"
+      ],
+      "detail": "Directed graph of objects and morphisms where every path with the same endpoints composes to the SAME map!"
+    },
+    {
+      "canonical": "Violin Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "density plot",
+        "dot plot"
+      ],
+      "detail": "Box plot combined with a mirrored kernel density curve showing multimodality!"
+    },
+    {
+      "canonical": "Q-Q Plot",
+      "tier": "schooler",
+      "aliases": [
+        "qq plot",
+        "quantile-quantile plot"
+      ],
+      "detail": "Plots sample quantiles against theoretical quantiles — straight line means your data is Normal!"
+    },
+    {
+      "canonical": "ROC Curve",
+      "tier": "schooler",
+      "aliases": [
+        "receiver operating characteristic"
+      ],
+      "detail": "True Positive Rate vs False Positive Rate across thresholds (AUC measures classifier skill!)."
+    },
+    {
+      "canonical": "Young Diagram",
+      "tier": "rare",
+      "aliases": [
+        "ferrers diagram"
+      ],
+      "detail": "Rows of boxes representing an integer partition — stars in Hook Length Formula and RSK!"
+    },
+    {
+      "canonical": "Dynkin Diagram",
+      "tier": "deep_cut",
+      "aliases": [
+        "coxeter-dynkin diagram"
+      ],
+      "detail": "Tiny node-and-edge graphs classifying ALL finite reflection groups and simple Lie algebras (A_n, B_n, C_n, D_n, E_6, E_7, E_8)!"
+    },
+    {
+      "canonical": "Penrose Diagram",
+      "tier": "krillion",
+      "aliases": [
+        "conformal diagram"
+      ],
+      "detail": "Conformal map compactifying ALL of infinite spacetime (including black hole horizons!) onto a finite diamond!"
+    }
+  ]
+}

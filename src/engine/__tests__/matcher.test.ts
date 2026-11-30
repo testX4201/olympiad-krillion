@@ -482,5 +482,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('power_of_fourteen'), '2745').status).toBe('rejected');
     expect(matchAnswer(numPrompt('power_of_fifteen'), '3375').status).toBe('accepted');
     expect(matchAnswer(numPrompt('power_of_fifteen'), '3376').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('eighteen_divisors'), '180').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('eighteen_divisors'), '181').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('centered_decagonal'), '151').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('centered_decagonal'), '152').status).toBe('rejected');
   });
 });
