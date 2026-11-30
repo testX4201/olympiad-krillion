@@ -303,6 +303,23 @@
         "prufer sequence"
       ],
       "detail": "Bijection between labeled trees on n vertices and sequences of length n − 2 (proving Cayley's n^{n-2} formula)!"
+    },
+    {
+      "canonical": "Kőnig's Line Coloring Theorem (χ'(G) = Δ(G))",
+      "tier": "rare",
+      "aliases": [
+        "konig's line coloring theorem",
+        "konig line coloring"
+      ],
+      "detail": "Every bipartite graph can be edge-colored with exactly Δ(G) colors!"
+    },
+    {
+      "canonical": "Dilworth's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "dilworth theorem"
+      ],
+      "detail": "In any finite poset, minimum chain-partition size equals maximum antichain size!"
     }
   ],
   "stripSuffixes": [

@@ -280,6 +280,31 @@
       "tier": "plankton",
       "aliases": [],
       "detail": "Constructing a new element differing on the nth diagonal entry to prove uncountability!"
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "extremal argument"
+      ],
+      "detail": "Choose an extreme object (minimum distance, maximum degree, smallest counterexample) to force a contradiction!"
+    },
+    {
+      "canonical": "Invariant Method",
+      "tier": "too_clever",
+      "aliases": [
+        "invariant"
+      ],
+      "detail": "Track a quantity unchanged under every allowed move to prove an end state is unreachable!"
+    },
+    {
+      "canonical": "Monovariant Argument (Semi-Invariant)",
+      "tier": "schooler",
+      "aliases": [
+        "monovariant",
+        "monovariant argument"
+      ],
+      "detail": "Track a quantity that strictly increases or decreases each step to prove termination!"
     }
   ],
   "stripSuffixes": [

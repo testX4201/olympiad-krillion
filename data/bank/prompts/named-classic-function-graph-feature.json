@@ -302,6 +302,12 @@
         "nowhere differentiable graph"
       ],
       "detail": "Continuous everywhere yet has NO tangent line at ANY single point!"
+    },
+    {
+      "canonical": "Vertical Tangent",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Point where the derivative blows up to ±∞ while the curve stays smooth (like x^{1/3} at x = 0)!"
     }
   ]
 }

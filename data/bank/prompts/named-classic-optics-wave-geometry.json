@@ -341,6 +341,62 @@
         "fresnel reflection"
       ],
       "detail": "Exact s- and p-polarized reflection/transmission amplitudes at an optical interface!"
+    },
+    {
+      "canonical": "Method of Images",
+      "tier": "schooler",
+      "aliases": [
+        "mirror image method"
+      ],
+      "detail": "Reflect light paths or charges across a mirror/plane to straighten bounced trajectories!"
+    },
+    {
+      "canonical": "Unfolding Method for Billiards",
+      "tier": "schooler",
+      "aliases": [
+        "billiard unfolding",
+        "unfolding billiards"
+      ],
+      "detail": "Reflect the table across its edges so a bouncing billiard ray becomes a straight line!"
+    },
+    {
+      "canonical": "Parabolic Mirror Focusing Property",
+      "tier": "plankton",
+      "aliases": [
+        "parabolic mirror property"
+      ],
+      "detail": "All rays parallel to the axis reflect straight through the focus!"
+    },
+    {
+      "canonical": "Elliptic Mirror Property (Focus-to-Focus)",
+      "tier": "too_clever",
+      "aliases": [
+        "elliptic mirror property"
+      ],
+      "detail": "Every ray leaving one focus of an ellipse reflects directly into the other focus!"
+    },
+    {
+      "canonical": "Hyperbolic Mirror Property",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Rays aimed at one focus reflect directly away from the other focus (Cassegrain telescopes)!"
+    },
+    {
+      "canonical": "Caustic Envelope (Coffee-Cup Nephroid)",
+      "tier": "rare",
+      "aliases": [
+        "caustic envelope",
+        "caustic"
+      ],
+      "detail": "Bright envelope curve tangent to a family of reflected rays — the nephroid inside a coffee mug!"
+    },
+    {
+      "canonical": "Reflection Principle (Heron / André)",
+      "tier": "too_clever",
+      "aliases": [
+        "reflection principle"
+      ],
+      "detail": "Shortest path touching a line reflects the destination across the line!"
     }
   ],
   "stripSuffixes": [

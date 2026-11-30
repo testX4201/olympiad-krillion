@@ -515,6 +515,29 @@
         "fundamental region"
       ],
       "detail": "Minimal region whose images under a symmetry group tile the space with no overlaps!"
+    },
+    {
+      "canonical": "Trihexagonal Tiling (Kagome Lattice)",
+      "tier": "schooler",
+      "aliases": [
+        "trihexagonal tiling",
+        "kagome"
+      ],
+      "detail": "Uniform Archimedean tiling (3.6.3.6) of alternating equilateral triangles and regular hexagons!"
+    },
+    {
+      "canonical": "Laves Tiling (Catalan Plane Tiling)",
+      "tier": "deep_cut",
+      "aliases": [
+        "laves tiling"
+      ],
+      "detail": "The 11 duals of the 11 Archimedean/uniform tilings of the Euclidean plane!"
+    },
+    {
+      "canonical": "Isohedral Tiling",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Monohedral tiling whose symmetry group acts transitively on all tiles!"
     }
   ],
   "stripSuffixes": [

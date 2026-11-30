@@ -226,6 +226,26 @@
         "6-prism"
       ],
       "detail": "8-face, 12-vertex, 18-edge prism with two hexagonal bases!"
+    },
+    {
+      "canonical": "Great Rhombicosidodecahedron (Truncated Icosidodecahedron)",
+      "tier": "rare",
+      "aliases": [
+        "great rhombicosidodecahedron"
+      ],
+      "detail": "Largest Archimedean solid: 62 faces (30 squares, 20 hexagons, 12 decagons) and 120 vertices!"
+    },
+    {
+      "canonical": "Pentakis Dodecahedron",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Catalan solid with 60 isosceles triangle faces (dual of the truncated icosahedron / soccer ball)!"
+    },
+    {
+      "canonical": "Deltoidal Hexecontahedron",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "60-kite Catalan solid (dual of the rhombicosidodecahedron)!"
     }
   ]
 }

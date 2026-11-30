@@ -291,6 +291,58 @@
         "?(x)"
       ],
       "detail": "Maps quadratic irrationals to rationals and rationals to dyadic rationals via continued fractions!"
+    },
+    {
+      "canonical": "Bessel Function (J_ν, Y_ν)",
+      "tier": "schooler",
+      "aliases": [
+        "bessel function",
+        "bessel functions"
+      ],
+      "detail": "Solutions of Bessel's ODE describing vibrating circular drumheads and cylindrical waves!"
+    },
+    {
+      "canonical": "Legendre Polynomial (P_n(x))",
+      "tier": "schooler",
+      "aliases": [
+        "legendre polynomial",
+        "legendre polynomials"
+      ],
+      "detail": "Orthogonal polynomials on [−1, 1] generating spherical harmonics and Gaussian quadrature!"
+    },
+    {
+      "canonical": "Chebyshev Polynomial (T_n, U_n)",
+      "tier": "too_clever",
+      "aliases": [
+        "chebyshev polynomial",
+        "chebyshev polynomials"
+      ],
+      "detail": "T_n(cos θ) = cos(nθ) — minimizes the maximum deviation from 0 on [−1, 1]!"
+    },
+    {
+      "canonical": "Elliptic Function (Weierstrass ℘ / Jacobi sn, cn, dn)",
+      "tier": "rare",
+      "aliases": [
+        "elliptic function",
+        "elliptic functions"
+      ],
+      "detail": "Doubly periodic meromorphic functions on ℂ — generalize trig functions to tori!"
+    },
+    {
+      "canonical": "Hypergeometric Function (₂F₁)",
+      "tier": "rare",
+      "aliases": [
+        "hypergeometric function"
+      ],
+      "detail": "Master series unifying logs, arctan, Bessel, Chebyshev, and Legendre functions!"
+    },
+    {
+      "canonical": "Airy Function (Ai(x), Bi(x))",
+      "tier": "deep_cut",
+      "aliases": [
+        "airy function"
+      ],
+      "detail": "Solutions of y'' − xy = 0 governing rainbow caustics and quantum tunneling!"
     }
   ],
   "stripSuffixes": [

@@ -281,6 +281,31 @@
         "demorgan's laws"
       ],
       "detail": "¬(A ∧ B) ≡ (¬A) ∨ (¬B) and ¬(A ∨ B) ≡ (¬A) ∧ (¬B)!"
+    },
+    {
+      "canonical": "Principle of Non-Contradiction (¬(P ∧ ¬P))",
+      "tier": "plankton",
+      "aliases": [
+        "principle of non-contradiction",
+        "law of non-contradiction"
+      ],
+      "detail": "A proposition and its negation cannot both be true simultaneously!"
+    },
+    {
+      "canonical": "Reductio ad Absurdum (Proof by Contradiction)",
+      "tier": "plankton",
+      "aliases": [
+        "reductio ad absurdum"
+      ],
+      "detail": "Assume ¬P, derive a contradiction ⊥, and conclude P!"
+    },
+    {
+      "canonical": "Affirming the Consequent (Formal Fallacy)",
+      "tier": "too_clever",
+      "aliases": [
+        "affirming the consequent"
+      ],
+      "detail": "Invalidly deducing P from (P → Q) and Q!"
     }
   ]
 }

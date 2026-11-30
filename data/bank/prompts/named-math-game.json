@@ -558,6 +558,15 @@
         "brussels sprouts game"
       ],
       "detail": "Conway & Paterson's topological cross-graph cousin of Sprouts — every game lasts exactly 5n − 2 moves!"
+    },
+    {
+      "canonical": "Conway's Soldiers",
+      "tier": "rare",
+      "aliases": [
+        "conway soldiers",
+        "conways soldiers"
+      ],
+      "detail": "Peg-jumping solitaire proved by Conway using powers of φ = (√5−1)/2 to be impossible to reach row 5!"
     }
   ],
   "stripSuffixes": [

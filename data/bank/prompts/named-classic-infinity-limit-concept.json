@@ -290,6 +290,57 @@
         "hardy-littlewood tauberian"
       ],
       "detail": "Converse to Abel summation: recovers ordinary convergence of ∑ a_n from its power-series limit plus a growth bound!"
+    },
+    {
+      "canonical": "Stolz–Cesàro Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "stolz cesaro theorem",
+        "stolz-cesaro theorem"
+      ],
+      "detail": "Discrete L'Hôpital's rule for sequence ratios!"
+    },
+    {
+      "canonical": "Cauchy Condensation Test",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "For decreasing a_n ≥ 0, Σ a_n converges iff Σ 2^k a_{2^k} converges!"
+    },
+    {
+      "canonical": "Dirichlet's Test (Series Convergence)",
+      "tier": "rare",
+      "aliases": [
+        "dirichlet's test",
+        "dirichlet test"
+      ],
+      "detail": "Bounded partial sums times monotone sequence tending to 0 converges!"
+    },
+    {
+      "canonical": "Abel's Test (Series Convergence)",
+      "tier": "rare",
+      "aliases": [
+        "abel's test",
+        "abel test"
+      ],
+      "detail": "Convergent series times bounded monotone sequence still converges!"
+    },
+    {
+      "canonical": "limsup and liminf (Limit Superior & Inferior)",
+      "tier": "too_clever",
+      "aliases": [
+        "limsup and liminf",
+        "limsup",
+        "liminf"
+      ],
+      "detail": "Largest and smallest subsequential limit points — exist in [−∞, +∞] for EVERY sequence!"
+    },
+    {
+      "canonical": "Extended Real Line ([−∞, +∞])",
+      "tier": "too_clever",
+      "aliases": [
+        "extended real line"
+      ],
+      "detail": "ℝ ∪ {−∞, +∞} — two-point compactification of the real numbers!"
     }
   ],
   "stripSuffixes": [

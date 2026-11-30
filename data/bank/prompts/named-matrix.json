@@ -426,6 +426,28 @@
         "gramian matrix"
       ],
       "detail": "Matrix of pairwise inner products G_{ij} = ⟨v_i, v_j⟩ — positive semidefinite, with det = squared parallelotope volume!"
+    },
+    {
+      "canonical": "Pascal Matrix",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Matrix of binomial coefficients whose determinant is always 1 and satisfies L U = S!"
+    },
+    {
+      "canonical": "Monge Matrix (Submodular Matrix)",
+      "tier": "deep_cut",
+      "aliases": [
+        "monge matrix"
+      ],
+      "detail": "Satisfies A[i,j] + A[k,l] ≤ A[i,l] + A[k,j] — enables O(n) row minima via SMAWK!"
+    },
+    {
+      "canonical": "Totally Unimodular Matrix",
+      "tier": "rare",
+      "aliases": [
+        "tu matrix"
+      ],
+      "detail": "Every square submatrix has determinant −1, 0, or +1 — guarantees integer LP vertices!"
     }
   ]
 }

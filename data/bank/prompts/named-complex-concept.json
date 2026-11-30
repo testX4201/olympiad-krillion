@@ -353,6 +353,45 @@
       "tier": "krillion",
       "aliases": [],
       "detail": "Near an essential singularity, a holomorphic function hits EVERY complex value (except at most one!) infinitely often!"
+    },
+    {
+      "canonical": "Gauss–Lucas Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "gauss lucas theorem",
+        "gauss-lucas theorem"
+      ],
+      "detail": "All roots of P'(z) lie inside the convex hull of the roots of P(z) in ℂ!"
+    },
+    {
+      "canonical": "Marden's Theorem (Steiner Inellipse)",
+      "tier": "deep_cut",
+      "aliases": [
+        "marden's theorem",
+        "marden theorem"
+      ],
+      "detail": "The roots of a cubic's derivative P'(z) are the exact foci of the Steiner inellipse of its root triangle!"
+    },
+    {
+      "canonical": "Poisson Integral Formula",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Reconstructs any harmonic function inside the unit disk from its boundary values!"
+    },
+    {
+      "canonical": "Jensen's Formula (Complex Analysis)",
+      "tier": "deep_cut",
+      "aliases": [
+        "jensen's formula",
+        "jensen formula"
+      ],
+      "detail": "Links the average of log|f| on a circle to the moduli of its zeros inside the disk!"
+    },
+    {
+      "canonical": "Schwarz Reflection Principle",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Holomorphic function real on the real axis extends analytically by f(z̄) = f(z)̄!"
     }
   ],
   "stripSuffixes": [

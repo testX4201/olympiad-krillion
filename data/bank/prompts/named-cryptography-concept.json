@@ -317,6 +317,31 @@
         "feistel cipher"
       ],
       "detail": "Reversible two-half symmetric block-cipher architecture powering DES — decryption uses the EXACT same circuit in reverse!"
+    },
+    {
+      "canonical": "ElGamal Cryptosystem",
+      "tier": "schooler",
+      "aliases": [
+        "elgamal"
+      ],
+      "detail": "Public-key encryption and signatures based on the discrete logarithm / Diffie-Hellman problem!"
+    },
+    {
+      "canonical": "Merkle–Hellman Knapsack Cryptosystem",
+      "tier": "deep_cut",
+      "aliases": [
+        "merkle hellman knapsack",
+        "merkle-hellman knapsack cryptosystem"
+      ],
+      "detail": "Early subset-sum public-key scheme famously broken in 1982 by Shamir using LLL lattice reduction!"
+    },
+    {
+      "canonical": "Blum Blum Shub (BBS PRNG)",
+      "tier": "deep_cut",
+      "aliases": [
+        "blum blum shub"
+      ],
+      "detail": "Cryptographically secure pseudorandom generator x_{n+1} = x_n² mod M based on quadratic residuosity!"
     }
   ]
 }

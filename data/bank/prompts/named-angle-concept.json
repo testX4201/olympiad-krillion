@@ -166,6 +166,28 @@
       "canonical": "Linear Pair",
       "tier": "plankton",
       "detail": "Two adjacent angles on a straight line summing to 180°."
+    },
+    {
+      "canonical": "Coterminal Angle",
+      "tier": "plankton",
+      "aliases": [
+        "coterminal angles"
+      ],
+      "detail": "Angles differing by an integer multiple of 360° (2π) sharing the same terminal ray!"
+    },
+    {
+      "canonical": "Alternate Exterior Angle",
+      "tier": "plankton",
+      "aliases": [
+        "alternate exterior angles"
+      ],
+      "detail": "Equal opposite outer angles formed when a transversal cuts two parallel lines!"
+    },
+    {
+      "canonical": "Subtended Angle",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Angle formed at a point by the rays to the endpoints of a segment or arc!"
     }
   ]
 }

@@ -304,6 +304,37 @@
         "totally bounded"
       ],
       "detail": "For every ε > 0, the set can be covered by FINITELY many ε-balls (complete + totally bounded ⇔ compact!)!"
+    },
+    {
+      "canonical": "Dini's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "dini theorem"
+      ],
+      "detail": "Monotone pointwise convergence of continuous functions to a continuous limit on a compact set is uniform!"
+    },
+    {
+      "canonical": "Weierstrass M-Test",
+      "tier": "schooler",
+      "aliases": [
+        "weierstrass m test"
+      ],
+      "detail": "Uniform and absolute convergence of Σ f_n when |f_n(x)| ≤ M_n and Σ M_n < ∞!"
+    },
+    {
+      "canonical": "Lebesgue Number Lemma",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Every open cover of a compact metric space has a δ > 0 so every set of diameter < δ lies in one cover element!"
+    },
+    {
+      "canonical": "Heine–Cantor Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "heine cantor theorem",
+        "heine-cantor theorem"
+      ],
+      "detail": "Every continuous function on a compact metric space is automatically uniformly continuous!"
     }
   ],
   "stripSuffixes": [

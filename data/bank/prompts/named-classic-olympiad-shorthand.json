@@ -308,6 +308,62 @@
         "sts"
       ],
       "detail": "We Want To Show / Suffices To Show (STS) — ubiquitous in MOP & AoPS proof writeups!"
+    },
+    {
+      "canonical": "WOP (Well-Ordering Principle)",
+      "tier": "plankton",
+      "aliases": [
+        "wop"
+      ],
+      "detail": "Every nonempty set of positive integers has a least element — infinite descent in 3 letters!"
+    },
+    {
+      "canonical": "PBC (Proof By Contradiction)",
+      "tier": "plankton",
+      "aliases": [
+        "pbc"
+      ],
+      "detail": "AoPS shorthand for 'Assume for the sake of contradiction...'!"
+    },
+    {
+      "canonical": "NTS (Need To Show)",
+      "tier": "plankton",
+      "aliases": [
+        "nts"
+      ],
+      "detail": "Classic olympiad scratch-paper & AoPS post marker stating the reduced goal!"
+    },
+    {
+      "canonical": "FTA (Fundamental Theorem of Arithmetic / Algebra)",
+      "tier": "plankton",
+      "aliases": [
+        "fta"
+      ],
+      "detail": "Context tells whether you mean unique prime factorization or complex polynomial roots!"
+    },
+    {
+      "canonical": "IVT (Intermediate Value Theorem)",
+      "tier": "plankton",
+      "aliases": [
+        "ivt"
+      ],
+      "detail": "Continuous function taking values of opposite sign must cross zero!"
+    },
+    {
+      "canonical": "RRT (Rational Root Theorem)",
+      "tier": "plankton",
+      "aliases": [
+        "rrt"
+      ],
+      "detail": "Every rational root p/q of a_n x^n + ... + a_0 has p | a_0 and q | a_n!"
+    },
+    {
+      "canonical": "EP (Extremal Principle)",
+      "tier": "schooler",
+      "aliases": [
+        "ep"
+      ],
+      "detail": "Take the largest, smallest, or closest configuration — half of IMO combo!"
     }
   ]
 }

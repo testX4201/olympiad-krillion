@@ -349,6 +349,41 @@
         "tetrahedron orthocenter analogue"
       ],
       "detail": "Common intersection of all 6 planes through an edge midpoint perpendicular to the opposite edge of ANY tetrahedron!"
+    },
+    {
+      "canonical": "Chord of Contact",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Chord joining the two points of tangency from an exterior point P to a conic!"
+    },
+    {
+      "canonical": "Conjugate Diameters",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Two diameters of an ellipse/hyperbola where each bisects all chords parallel to the other!"
+    },
+    {
+      "canonical": "Rectangular Hyperbola (Equilateral Hyperbola)",
+      "tier": "too_clever",
+      "aliases": [
+        "rectangular hyperbola"
+      ],
+      "detail": "Hyperbola with perpendicular asymptotes (eccentricity e = √2, like xy = c)!"
+    },
+    {
+      "canonical": "Semi-Latus Rectum (p = b²/a)",
+      "tier": "rare",
+      "aliases": [
+        "semi-latus rectum",
+        "semilatus rectum"
+      ],
+      "detail": "Half the focal chord parallel to the directrix — appears in polar form r = p/(1 + e cos θ)!"
+    },
+    {
+      "canonical": "Transverse Axis",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Line segment connecting the two vertices of a hyperbola (length 2a)!"
     }
   ]
 }

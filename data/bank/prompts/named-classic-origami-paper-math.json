@@ -315,6 +315,15 @@
         "origami constructible numbers"
       ],
       "detail": "Points constructible by paper folding solve quadratics AND cubics (regular 7-gon and 9-gon!)!"
+    },
+    {
+      "canonical": "Fujimoto Approximation (Binary Paper Division)",
+      "tier": "deep_cut",
+      "aliases": [
+        "fujimoto approximation",
+        "fujimoto method"
+      ],
+      "detail": "Iterative pinch-and-halve origami algorithm converging exponentially fast to 1/(2k+1)!"
     }
   ],
   "stripSuffixes": [

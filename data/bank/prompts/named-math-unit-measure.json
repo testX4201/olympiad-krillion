@@ -300,6 +300,47 @@
         "kg"
       ],
       "detail": "SI base unit of mass, redefined in 2019 via the exact Planck constant h!"
+    },
+    {
+      "canonical": "Neper (Np)",
+      "tier": "rare",
+      "aliases": [
+        "neper"
+      ],
+      "detail": "Natural-logarithm (base e) logarithmic ratio unit — 1 Np ≈ 8.686 dB!"
+    },
+    {
+      "canonical": "Bel (B)",
+      "tier": "too_clever",
+      "aliases": [
+        "bel"
+      ],
+      "detail": "Base-10 logarithmic power ratio unit equal to 10 decibels!"
+    },
+    {
+      "canonical": "Baud (Bd)",
+      "tier": "schooler",
+      "aliases": [
+        "baud"
+      ],
+      "detail": "Symbol rate unit: number of signal/symbol changes per second!"
+    },
+    {
+      "canonical": "Katal (kat)",
+      "tier": "deep_cut",
+      "aliases": [
+        "katal"
+      ],
+      "detail": "SI derived unit of catalytic activity equal to 1 mol/s!"
+    },
+    {
+      "canonical": "Diopter (D = m⁻¹)",
+      "tier": "schooler",
+      "aliases": [
+        "diopter",
+        "dioptre"
+      ],
+      "detail": "Optical power of a lens equal to the reciprocal of focal length in meters!"
     }
   ],
   "matchMode": "text"
