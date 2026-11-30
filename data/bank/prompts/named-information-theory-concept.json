@@ -161,6 +161,33 @@
       "canonical": "Data Processing Inequality",
       "tier": "krillion",
       "detail": "Post-processing cannot increase mutual information: I(X; Z) <= I(X; Y)."
+    },
+    {
+      "canonical": "Lempel-Ziv Coding",
+      "tier": "schooler",
+      "aliases": [
+        "lz77",
+        "lz78",
+        "lzw",
+        "lempel-ziv"
+      ],
+      "detail": "Universal lossless dictionary compression family behind gzip and PNG."
+    },
+    {
+      "canonical": "Convolutional Code",
+      "tier": "rare",
+      "aliases": [
+        "viterbi code"
+      ],
+      "detail": "Error-correcting code generating parity symbols via sliding polynomial convolutions."
+    },
+    {
+      "canonical": "BCH Code",
+      "tier": "rare",
+      "aliases": [
+        "bose-chaudhuri-hocquenghem code"
+      ],
+      "detail": "Cyclic error-correcting codes constructed over finite fields using minimal polynomials."
     }
   ]
 }

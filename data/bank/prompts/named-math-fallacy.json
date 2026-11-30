@@ -164,6 +164,34 @@
         "Look-elsewhere effect",
         "Jelly beans fallacy"
       ]
+    },
+    {
+      "canonical": "Correlation Implies Causation",
+      "tier": "plankton",
+      "aliases": [
+        "cum hoc ergo propter hoc",
+        "correlation is not causation"
+      ],
+      "detail": "Mistaking statistical association between two variables for a causal link."
+    },
+    {
+      "canonical": "Law of Small Numbers",
+      "tier": "too_clever",
+      "aliases": [
+        "hasty generalization",
+        "guy's strong law of small numbers"
+      ],
+      "detail": "Assuming a pattern observed for small n holds for all n (and Tversky-Kahneman's sample-size bias)."
+    },
+    {
+      "canonical": "Multiple Comparisons Problem",
+      "tier": "schooler",
+      "aliases": [
+        "p-hacking",
+        "look-elsewhere effect",
+        "bonferroni problem"
+      ],
+      "detail": "Testing many hypotheses inflates false-positive rates unless corrected."
     }
   ]
 }

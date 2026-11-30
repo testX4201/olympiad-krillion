@@ -85,7 +85,9 @@
       "tier": "schooler",
       "detail": "2003 proof of the Poincaré & Geometrization conjectures via Ricci flow with surgery.",
       "aliases": [
-        "Perelman's proof"
+        "Perelman's proof",
+        "perelman's proof of poincaré conjecture",
+        "ricci flow with surgery"
       ]
     },
     {
@@ -100,7 +102,10 @@
       "canonical": "Euler's Proof of Infinite Primes",
       "tier": "rare",
       "detail": "Divergence of sum 1/p via the Euler product of the harmonic series.",
-      "aliases": []
+      "aliases": [
+        "euler's proof of infinitude of primes",
+        "euler product proof"
+      ]
     },
     {
       "canonical": "Furstenberg's Proof of Infinite Primes",
@@ -109,7 +114,9 @@
       "aliases": [
         "Furstenberg's proof",
         "Furstenberg's topological proof of infinitely many primes",
-        "Furstenberg's topological proof"
+        "Furstenberg's topological proof",
+        "furstenberg's topological proof of infinite primes",
+        "furstenberg proof"
       ]
     },
     {
@@ -229,6 +236,33 @@
         "Kepler conjecture proof",
         "Hales's proof"
       ]
+    },
+    {
+      "canonical": "Gauss's Proof of FTA",
+      "tier": "schooler",
+      "aliases": [
+        "gauss's proof of fundamental theorem of algebra",
+        "gauss fundamental theorem of algebra"
+      ],
+      "detail": "Gauss's 1799 dissertation proving every nonconstant complex polynomial has a root."
+    },
+    {
+      "canonical": "Lindemann's Transcendence of π",
+      "tier": "rare",
+      "aliases": [
+        "lindemann's proof of pi's transcendence",
+        "lindemann-weierstrass proof"
+      ],
+      "detail": "1882 proof that π is transcendental, settling squaring the circle forever."
+    },
+    {
+      "canonical": "Appel-Haken Four Color Proof",
+      "tier": "too_clever",
+      "aliases": [
+        "appel-haken proof of four color theorem",
+        "four color computer proof"
+      ],
+      "detail": "1976 first major computer-assisted proof, checking 1,936 reducible configurations."
     }
   ]
 }

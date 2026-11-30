@@ -165,6 +165,15 @@
       "aliases": [
         "Mock Turtles"
       ]
+    },
+    {
+      "canonical": "Generalized Geography",
+      "tier": "rare",
+      "aliases": [
+        "geography",
+        "word chain game"
+      ],
+      "detail": "Directed-graph path game (PSPACE-complete in general, polynomial on bipartite graphs)."
     }
   ]
 }

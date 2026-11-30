@@ -145,6 +145,14 @@
       "canonical": "Adjacency Matrix",
       "tier": "too_clever",
       "detail": "n x n matrix recording edges between vertices of a graph."
+    },
+    {
+      "canonical": "Incidence Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "incidence table"
+      ],
+      "detail": "Binary grid recording which vertices/points lie on which edges/lines."
     }
   ]
 }
