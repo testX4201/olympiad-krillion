@@ -12,26 +12,35 @@
       "canonical": "Euclid",
       "tier": "plankton",
       "detail": "Author of Elements (~300 BCE), father of axiomatic geometry.",
-      "aliases": []
+      "aliases": [
+        "euclid of alexandria"
+      ]
     },
     {
       "canonical": "Archimedes",
       "tier": "plankton",
       "detail": "Greatest mathematician of antiquity: pi bounds, levers, buoyancy, method of exhaustion.",
-      "aliases": []
+      "aliases": [
+        "archimedes of syracuse"
+      ]
     },
     {
       "canonical": "Pythagoras",
       "tier": "plankton",
       "detail": "Ancient Greek philosopher-mathematician associated with the Pythagorean theorem.",
-      "aliases": []
+      "aliases": [
+        "pythagoras of samos"
+      ]
     },
     {
       "canonical": "Fibonacci",
       "tier": "plankton",
       "detail": "Leonardo of Pisa (1170-1250), author of Liber Abaci.",
       "aliases": [
-        "Leonardo of Pisa"
+        "Leonardo of Pisa",
+        "leonardo fibonacci",
+        "leonardo of pisa",
+        "leonardo pisano"
       ]
     },
     {
@@ -45,7 +54,9 @@
       "tier": "too_clever",
       "detail": "9th-century Baghdad scholar whose works gave us 'algebra' and 'algorithm'.",
       "aliases": [
-        "Khwarizmi"
+        "Khwarizmi",
+        "muhammad ibn musa al-khwarizmi",
+        "al khwarizmi"
       ]
     },
     {
@@ -60,7 +71,9 @@
       "canonical": "Diophantus",
       "tier": "too_clever",
       "detail": "Author of Arithmetica; father of Diophantine equations.",
-      "aliases": []
+      "aliases": [
+        "diophantus of alexandria"
+      ]
     },
     {
       "canonical": "Apollonius",
