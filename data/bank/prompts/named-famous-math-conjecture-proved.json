@@ -203,7 +203,8 @@
       "canonical": "Kadison-Singer Problem",
       "tier": "deep_cut",
       "aliases": [
-        "marcus-spielman-srivastava"
+        "marcus-spielman-srivastava",
+        "kadison-singer conjecture"
       ],
       "detail": "54-year-old problem solved via interlacing polynomials in 2013."
     },
@@ -246,6 +247,14 @@
         "gaitsgory geometric langlands"
       ],
       "detail": "Categorical geometric Langlands proved by Dennis Gaitsgory, Sam Raskin, and collaborators in 2024!"
+    },
+    {
+      "canonical": "Milnor Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "voevodsky's theorem"
+      ],
+      "detail": "Conjecture in algebraic K-theory proved by Vladimir Voevodsky (1996 — Fields Medal 2002!)."
     }
   ]
 }

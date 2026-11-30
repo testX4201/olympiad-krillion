@@ -183,7 +183,8 @@
       "canonical": "Sophie Germain Factorization",
       "tier": "schooler",
       "aliases": [
-        "a^4 + 4b^4"
+        "a^4 + 4b^4",
+        "sophie germain identity"
       ],
       "detail": "a⁴ + 4b⁴ = (a² + 2b² + 2ab)(a² + 2b² − 2ab) — instant AMC/AIME saver!"
     },
@@ -272,6 +273,15 @@
         "abel's transformation"
       ],
       "detail": "Discrete analog of integration by parts for olympiad sums and inequalities!"
+    },
+    {
+      "canonical": "Multiplying by 11",
+      "tier": "plankton",
+      "aliases": [
+        "11s trick",
+        "multiply by 11"
+      ],
+      "detail": "Insert the sum of digits in the middle: 35 × 11 = 3(3+5)5 = 385!"
     }
   ]
 }
