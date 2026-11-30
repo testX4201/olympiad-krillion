@@ -1,0 +1,227 @@
+{
+  "id": "named-prime-family",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a named family or type of prime number",
+  "scopeNote": "Named classes of primes (twin primes, Mersenne primes, Fermat primes, Sophie Germain, Gaussian primes, etc.).",
+  "placeholder": "e.g. Mersenne prime or Twin prime",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "primes",
+    "prime",
+    "numbers",
+    "number"
+  ],
+  "sourceLabel": "Number Theory",
+  "answers": [
+    {
+      "canonical": "Twin Primes",
+      "tier": "plankton",
+      "detail": "Primes differing by 2 (e.g. 11 and 13).",
+      "aliases": [
+        "Twin"
+      ]
+    },
+    {
+      "canonical": "Mersenne Prime",
+      "tier": "plankton",
+      "detail": "Prime of the form 2^p - 1.",
+      "aliases": [
+        "Mersenne"
+      ]
+    },
+    {
+      "canonical": "Fermat Prime",
+      "tier": "plankton",
+      "detail": "Prime of the form 2^(2^k) + 1 (3, 5, 17, 257, 65537).",
+      "aliases": [
+        "Fermat"
+      ]
+    },
+    {
+      "canonical": "Palindromic Prime",
+      "tier": "plankton",
+      "detail": "Prime reading the same forwards and backwards (131, 10301, ...).",
+      "aliases": [
+        "Palindromic"
+      ]
+    },
+    {
+      "canonical": "Sophie Germain Prime",
+      "tier": "too_clever",
+      "detail": "Prime p with 2p + 1 also prime.",
+      "aliases": [
+        "Sophie Germain"
+      ]
+    },
+    {
+      "canonical": "Safe Prime",
+      "tier": "too_clever",
+      "detail": "Prime of the form 2p + 1 where p is also prime.",
+      "aliases": [
+        "Safe"
+      ]
+    },
+    {
+      "canonical": "Gaussian Prime",
+      "tier": "too_clever",
+      "detail": "Irreducible element in Z[i] (primes 3 mod 4, 1+i, and factors of 1 mod 4).",
+      "aliases": [
+        "Gaussian"
+      ]
+    },
+    {
+      "canonical": "Cousin Primes",
+      "tier": "schooler",
+      "detail": "Primes differing by 4 (e.g. 7 and 11).",
+      "aliases": [
+        "Cousin"
+      ]
+    },
+    {
+      "canonical": "Sexy Primes",
+      "tier": "schooler",
+      "detail": "Primes differing by 6 (e.g. 5 and 11).",
+      "aliases": [
+        "Sexy"
+      ]
+    },
+    {
+      "canonical": "Emirp",
+      "tier": "schooler",
+      "detail": "Prime whose base-10 reversal is a different prime (13 and 31).",
+      "aliases": [
+        "Emirps"
+      ]
+    },
+    {
+      "canonical": "Factorial Prime",
+      "tier": "schooler",
+      "detail": "Prime of the form n! + 1 or n! - 1.",
+      "aliases": [
+        "Factorial"
+      ]
+    },
+    {
+      "canonical": "Primorial Prime",
+      "tier": "schooler",
+      "detail": "Prime of the form p# + 1 or p# - 1.",
+      "aliases": [
+        "Primorial"
+      ]
+    },
+    {
+      "canonical": "Eisenstein Prime",
+      "tier": "rare",
+      "detail": "Irreducible element in Z[omega].",
+      "aliases": [
+        "Eisenstein"
+      ]
+    },
+    {
+      "canonical": "Regular Prime",
+      "tier": "rare",
+      "detail": "Odd prime not dividing the class number of Q(zeta_p); Kummer's FLT proof.",
+      "aliases": [
+        "Regular"
+      ]
+    },
+    {
+      "canonical": "Irregular Prime",
+      "tier": "rare",
+      "detail": "Odd prime dividing the numerator of some Bernoulli number B_{2k} (smallest: 37).",
+      "aliases": [
+        "Irregular"
+      ]
+    },
+    {
+      "canonical": "Wieferich Prime",
+      "tier": "rare",
+      "detail": "Prime p with p^2 dividing 2^{p-1} - 1 (only 1093 and 3511 known).",
+      "aliases": [
+        "Wieferich"
+      ]
+    },
+    {
+      "canonical": "Wilson Prime",
+      "tier": "rare",
+      "detail": "Prime p with p^2 dividing (p-1)! + 1 (only 5, 13, 563 known).",
+      "aliases": [
+        "Wilson"
+      ]
+    },
+    {
+      "canonical": "Pierpont Prime",
+      "tier": "deep_cut",
+      "detail": "Prime of the form 2^u 3^v + 1 (governs origami polygon constructibility).",
+      "aliases": [
+        "Pierpont"
+      ]
+    },
+    {
+      "canonical": "Proth Prime",
+      "tier": "deep_cut",
+      "detail": "Prime of the form k * 2^n + 1 with odd k < 2^n.",
+      "aliases": [
+        "Proth"
+      ]
+    },
+    {
+      "canonical": "Cullen Prime",
+      "tier": "deep_cut",
+      "detail": "Prime of the form n * 2^n + 1.",
+      "aliases": [
+        "Cullen"
+      ]
+    },
+    {
+      "canonical": "Woodall Prime",
+      "tier": "deep_cut",
+      "detail": "Prime of the form n * 2^n - 1.",
+      "aliases": [
+        "Woodall"
+      ]
+    },
+    {
+      "canonical": "Ramanujan Prime",
+      "tier": "deep_cut",
+      "detail": "Smallest R_n such that pi(x) - pi(x/2) >= n for all x >= R_n.",
+      "aliases": [
+        "Ramanujan"
+      ]
+    },
+    {
+      "canonical": "Wall-Sun-Sun Prime",
+      "tier": "krillion",
+      "detail": "Hypothetical prime p with p^2 dividing F_{p - (p/5)} (none found yet).",
+      "aliases": [
+        "Fibonacci-Wieferich prime",
+        "Wall-Sun-Sun"
+      ]
+    },
+    {
+      "canonical": "Wagstaff Prime",
+      "tier": "krillion",
+      "detail": "Prime of the form (2^p + 1)/3.",
+      "aliases": [
+        "Wagstaff"
+      ]
+    },
+    {
+      "canonical": "Wolstenholme Prime",
+      "tier": "krillion",
+      "detail": "Prime p with p^4 dividing C(2p-1, p-1) - 1 (only 16843 and 2124679 known).",
+      "aliases": [
+        "Wolstenholme"
+      ]
+    },
+    {
+      "canonical": "Chen Prime",
+      "tier": "rare",
+      "detail": "Prime p such that p + 2 is either prime or a semiprime (Chen's theorem).",
+      "aliases": [
+        "Chen"
+      ]
+    }
+  ]
+}

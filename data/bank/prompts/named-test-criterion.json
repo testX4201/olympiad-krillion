@@ -1,0 +1,217 @@
+{
+  "id": "named-test-criterion",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named mathematical test or criterion",
+  "scopeNote": "Convergence tests, primality tests, irreducibility criteria, and divisibility/number-theory criteria.",
+  "placeholder": "e.g. Eisenstein's criterion or Ratio test",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "test",
+    "criterion"
+  ],
+  "sourceLabel": "Analysis, Algebra & Number Theory",
+  "answers": [
+    {
+      "canonical": "Ratio Test",
+      "tier": "plankton",
+      "detail": "d'Alembert's convergence test via lim |a_{n+1}/a_n|.",
+      "aliases": [
+        "d'Alembert's ratio test"
+      ]
+    },
+    {
+      "canonical": "Root Test",
+      "tier": "plankton",
+      "detail": "Cauchy's convergence test via limsup |a_n|^{1/n}.",
+      "aliases": [
+        "Cauchy root test"
+      ]
+    },
+    {
+      "canonical": "Comparison Test",
+      "tier": "plankton",
+      "detail": "Comparing a series term-by-term with a known convergent/divergent series.",
+      "aliases": [
+        "Direct comparison test",
+        "Limit comparison test"
+      ]
+    },
+    {
+      "canonical": "Integral Test",
+      "tier": "plankton",
+      "detail": "Comparing a monotone decreasing series with an improper integral."
+    },
+    {
+      "canonical": "Eisenstein's Criterion",
+      "tier": "too_clever",
+      "detail": "Sufficient condition for a polynomial over Z to be irreducible over Q.",
+      "aliases": [
+        "Eisenstein"
+      ]
+    },
+    {
+      "canonical": "Alternating Series Test",
+      "tier": "too_clever",
+      "detail": "Leibniz's test for alternating series with decreasing terms tending to 0.",
+      "aliases": [
+        "Leibniz test"
+      ]
+    },
+    {
+      "canonical": "Miller-Rabin Test",
+      "tier": "too_clever",
+      "detail": "Fast probabilistic primality test based on strong pseudoprimes.",
+      "aliases": [
+        "Miller-Rabin"
+      ]
+    },
+    {
+      "canonical": "Lucas-Lehmer Test",
+      "tier": "schooler",
+      "detail": "Deterministic primality test for Mersenne numbers 2^p - 1.",
+      "aliases": [
+        "Lucas-Lehmer"
+      ]
+    },
+    {
+      "canonical": "Fermat Primality Test",
+      "tier": "schooler",
+      "detail": "Checks a^{n-1} = 1 (mod n); fooled by Carmichael numbers.",
+      "aliases": [
+        "Fermat test"
+      ]
+    },
+    {
+      "canonical": "Euler's Criterion",
+      "tier": "schooler",
+      "detail": "a^{(p-1)/2} = (a/p) (mod p) for quadratic residues.",
+      "aliases": [
+        "Euler criterion"
+      ]
+    },
+    {
+      "canonical": "Wilson's Criterion",
+      "tier": "schooler",
+      "detail": "(p-1)! = -1 (mod p) iff p is prime.",
+      "aliases": [
+        "Wilson's theorem"
+      ]
+    },
+    {
+      "canonical": "Korselt's Criterion",
+      "tier": "schooler",
+      "detail": "Characterizes Carmichael numbers: squarefree n with (p-1)|(n-1) for all p|n.",
+      "aliases": [
+        "Korselt"
+      ]
+    },
+    {
+      "canonical": "AKS Primality Test",
+      "tier": "rare",
+      "detail": "Agrawal-Kayal-Saxena deterministic polynomial-time primality test.",
+      "aliases": [
+        "AKS"
+      ]
+    },
+    {
+      "canonical": "Dirichlet's Test",
+      "tier": "rare",
+      "detail": "Series sum a_n b_n converges if partial sums of a_n are bounded and b_n -> 0 monotonically.",
+      "aliases": [
+        "Dirichlet test"
+      ]
+    },
+    {
+      "canonical": "Abel's Test",
+      "tier": "rare",
+      "detail": "Convergence test for products of convergent series and bounded monotone sequences.",
+      "aliases": [
+        "Abel test"
+      ]
+    },
+    {
+      "canonical": "Cauchy Condensation Test",
+      "tier": "rare",
+      "detail": "sum a_n converges iff sum 2^n a_{2^n} converges for non-increasing a_n.",
+      "aliases": [
+        "Condensation test"
+      ]
+    },
+    {
+      "canonical": "Perron's Criterion",
+      "tier": "rare",
+      "detail": "Irreducibility criterion for integer polynomials with a dominant middle coefficient.",
+      "aliases": [
+        "Perron",
+        "Perron's irreducibility criterion"
+      ]
+    },
+    {
+      "canonical": "Cohn's Irreducibility Criterion",
+      "tier": "deep_cut",
+      "detail": "Base-10 digits of a prime form an irreducible polynomial over Z.",
+      "aliases": [
+        "Cohn criterion"
+      ]
+    },
+    {
+      "canonical": "Pépin's Test",
+      "tier": "deep_cut",
+      "detail": "Deterministic primality test for Fermat numbers F_n = 2^{2^n} + 1.",
+      "aliases": [
+        "Pepin's test"
+      ]
+    },
+    {
+      "canonical": "Solovay-Strassen Test",
+      "tier": "deep_cut",
+      "detail": "Probabilistic primality test using Euler's criterion and Jacobi symbols.",
+      "aliases": [
+        "Solovay-Strassen"
+      ]
+    },
+    {
+      "canonical": "Raabe's Test",
+      "tier": "deep_cut",
+      "detail": "Refinement of the ratio test when the ratio limit equals 1.",
+      "aliases": [
+        "Raabe-Duhamel test"
+      ]
+    },
+    {
+      "canonical": "Routh-Hurwitz Criterion",
+      "tier": "krillion",
+      "detail": "Tests whether all roots of a polynomial have strictly negative real parts.",
+      "aliases": [
+        "Routh-Hurwitz"
+      ]
+    },
+    {
+      "canonical": "Baillie-PSW Test",
+      "tier": "krillion",
+      "detail": "Combined Miller-Rabin base 2 and Lucas pseudoprime test with no known counterexamples.",
+      "aliases": [
+        "Baillie-PSW"
+      ]
+    },
+    {
+      "canonical": "Dumas's Criterion",
+      "tier": "krillion",
+      "detail": "Newton-polygon generalization of Eisenstein's irreducibility criterion.",
+      "aliases": [
+        "Eisenstein-Dumas criterion",
+        "Dumas criterion"
+      ]
+    },
+    {
+      "canonical": "Pocklington's Primality Test",
+      "tier": "rare",
+      "detail": "Primality test using a partial factorization of n - 1.",
+      "aliases": [
+        "Pocklington test",
+        "Pocklington-Lehmer test"
+      ]
+    }
+  ]
+}

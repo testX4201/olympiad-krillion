@@ -1,0 +1,220 @@
+{
+  "id": "famous-math-book",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a famous mathematics book (classic, textbook, or popular)",
+  "scopeNote": "Iconic math books across history, education, and popular math (Euclid's Elements, Proofs from THE BOOK, Flatland, etc.).",
+  "placeholder": "e.g. Euclid's Elements",
+  "matchMode": "text",
+  "sourceLabel": "Mathematical Literature",
+  "answers": [
+    {
+      "canonical": "Euclid's Elements",
+      "tier": "plankton",
+      "detail": "13-book foundation of geometry and number theory (~300 BCE).",
+      "aliases": [
+        "Elements"
+      ]
+    },
+    {
+      "canonical": "How to Solve It",
+      "tier": "plankton",
+      "detail": "George Pólya's 1945 classic on mathematical heuristics."
+    },
+    {
+      "canonical": "Flatland",
+      "tier": "plankton",
+      "detail": "Edwin A. Abbott's 1884 romance of many dimensions."
+    },
+    {
+      "canonical": "Principia Mathematica",
+      "tier": "plankton",
+      "detail": "Newton's 1687 masterwork (or Russell & Whitehead's logic treatise).",
+      "aliases": [
+        "Principia"
+      ]
+    },
+    {
+      "canonical": "Proofs from THE BOOK",
+      "tier": "too_clever",
+      "detail": "Aigner & Ziegler's collection of Paul Erdős's most elegant proofs."
+    },
+    {
+      "canonical": "Gödel, Escher, Bach",
+      "tier": "too_clever",
+      "detail": "Douglas Hofstadter's Pulitzer-winning exploration of self-reference.",
+      "aliases": [
+        "Godel Escher Bach",
+        "GEB"
+      ]
+    },
+    {
+      "canonical": "A Mathematician's Apology",
+      "tier": "too_clever",
+      "detail": "G. H. Hardy's 1940 essay on the beauty of pure mathematics."
+    },
+    {
+      "canonical": "Disquisitiones Arithmeticae",
+      "tier": "schooler",
+      "detail": "Gauss's 1801 treatise founding modern number theory."
+    },
+    {
+      "canonical": "Concrete Mathematics",
+      "tier": "schooler",
+      "detail": "Graham, Knuth, and Patashnik's foundation for discrete math."
+    },
+    {
+      "canonical": "Fermat's Enigma",
+      "tier": "schooler",
+      "detail": "Simon Singh's book on Andrew Wiles's proof of Fermat's Last Theorem.",
+      "aliases": [
+        "Fermat's Last Theorem"
+      ]
+    },
+    {
+      "canonical": "What Is Mathematics?",
+      "tier": "schooler",
+      "detail": "Courant and Robbins's classic survey of mathematics."
+    },
+    {
+      "canonical": "The Man Who Loved Only Numbers",
+      "tier": "schooler",
+      "detail": "Paul Hoffman's biography of Paul Erdős."
+    },
+    {
+      "canonical": "The Art of Computer Programming",
+      "tier": "schooler",
+      "detail": "Donald Knuth's monumental multi-volume series.",
+      "aliases": [
+        "TAOCP"
+      ]
+    },
+    {
+      "canonical": "Men of Mathematics",
+      "tier": "rare",
+      "detail": "E. T. Bell's influential 1937 collection of mathematician biographies."
+    },
+    {
+      "canonical": "Principles of Mathematical Analysis",
+      "tier": "rare",
+      "detail": "Walter Rudin's famous undergraduate analysis text ('Baby Rudin').",
+      "aliases": [
+        "Baby Rudin"
+      ]
+    },
+    {
+      "canonical": "Linear Algebra Done Right",
+      "tier": "rare",
+      "detail": "Sheldon Axler's determinant-free linear algebra classic."
+    },
+    {
+      "canonical": "An Introduction to the Theory of Numbers",
+      "tier": "rare",
+      "detail": "Hardy & Wright's classic number theory reference.",
+      "aliases": [
+        "Hardy and Wright"
+      ]
+    },
+    {
+      "canonical": "Generatingfunctionology",
+      "tier": "rare",
+      "detail": "Herbert Wilf's beloved book on generating functions."
+    },
+    {
+      "canonical": "The Princeton Companion to Mathematics",
+      "tier": "deep_cut",
+      "detail": "Timothy Gowers's 1,000-page encyclopedia of modern mathematics.",
+      "aliases": [
+        "Princeton Companion"
+      ]
+    },
+    {
+      "canonical": "Winning Ways for Your Mathematical Plays",
+      "tier": "deep_cut",
+      "detail": "Berlekamp, Conway, and Guy's bible of combinatorial game theory.",
+      "aliases": [
+        "Winning Ways"
+      ]
+    },
+    {
+      "canonical": "Visual Complex Analysis",
+      "tier": "deep_cut",
+      "detail": "Tristan Needham's geometric approach to complex analysis."
+    },
+    {
+      "canonical": "Éléments de géométrie algébrique",
+      "tier": "krillion",
+      "detail": "Grothendieck & Dieudonné's foundational treatise on schemes.",
+      "aliases": [
+        "EGA"
+      ]
+    },
+    {
+      "canonical": "Ars Conjectandi",
+      "tier": "krillion",
+      "detail": "Jacob Bernoulli's 1713 foundational treatise on probability and combinatorics."
+    },
+    {
+      "canonical": "Liber Abaci",
+      "tier": "krillion",
+      "detail": "Fibonacci's 1202 book introducing Hindu-Arabic numerals and the rabbit problem."
+    },
+    {
+      "canonical": "The Number Devil",
+      "tier": "plankton",
+      "detail": "Hans Magnus Enzensberger's illustrated mathematical adventure for young readers."
+    },
+    {
+      "canonical": "The Joy of X",
+      "tier": "schooler",
+      "detail": "Steven Strogatz's accessible tour of mathematics from arithmetic to calculus."
+    },
+    {
+      "canonical": "The Art and Craft of Problem Solving",
+      "tier": "schooler",
+      "detail": "Paul Zeitz's classic guide to olympiad-style problem solving."
+    },
+    {
+      "canonical": "The Cauchy-Schwarz Master Class",
+      "tier": "schooler",
+      "detail": "J. Michael Steele's beloved book on inequalities."
+    },
+    {
+      "canonical": "Problems from the Book",
+      "tier": "schooler",
+      "detail": "Titu Andreescu & Gabriel Dospinescu's advanced olympiad problem collection."
+    },
+    {
+      "canonical": "Geometry Revisited",
+      "tier": "schooler",
+      "detail": "H. S. M. Coxeter & S. L. Greitzer's classic Euclidean geometry book."
+    },
+    {
+      "canonical": "Combinatorial Problems and Exercises",
+      "tier": "rare",
+      "detail": "László Lovász's legendary combinatorics problem book."
+    },
+    {
+      "canonical": "Algebraic Geometry (Hartshorne)",
+      "tier": "deep_cut",
+      "detail": "Robin Hartshorne's standard graduate textbook on schemes and cohomology.",
+      "aliases": [
+        "Hartshorne"
+      ]
+    },
+    {
+      "canonical": "Introduction to Commutative Algebra",
+      "tier": "deep_cut",
+      "detail": "Atiyah & MacDonald's concise classic on commutative algebra.",
+      "aliases": [
+        "Atiyah-MacDonald",
+        "Atiyah-Macdonald"
+      ]
+    },
+    {
+      "canonical": "Categories for the Working Mathematician",
+      "tier": "deep_cut",
+      "detail": "Saunders Mac Lane's foundational textbook on category theory."
+    }
+  ]
+}

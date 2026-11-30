@@ -1,0 +1,191 @@
+{
+  "id": "famous-geometric-construction",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a classic compass-and-straightedge construction (or impossibility)",
+  "scopeNote": "Classic Euclidean constructions or the famous impossible Greek construction problems.",
+  "placeholder": "e.g. Angle bisector or Squaring the circle",
+  "matchMode": "text",
+  "sourceLabel": "Euclidean Geometry",
+  "answers": [
+    {
+      "canonical": "Perpendicular Bisector",
+      "tier": "plankton",
+      "detail": "Constructing the line bisecting a segment at 90 degrees."
+    },
+    {
+      "canonical": "Angle Bisector",
+      "tier": "plankton",
+      "detail": "Dividing an angle into two equal halves."
+    },
+    {
+      "canonical": "Equilateral Triangle",
+      "tier": "plankton",
+      "detail": "Euclid's Elements Book I, Proposition 1."
+    },
+    {
+      "canonical": "Regular Hexagon",
+      "tier": "plankton",
+      "detail": "Stepping the radius six times around a circle."
+    },
+    {
+      "canonical": "Squaring the Circle",
+      "tier": "too_clever",
+      "detail": "Impossible: pi is transcendental (Lindemann, 1882)."
+    },
+    {
+      "canonical": "Trisecting an Angle",
+      "tier": "too_clever",
+      "detail": "Impossible in general: cos(20 deg) has degree 3 (Wantzel, 1837).",
+      "aliases": [
+        "Angle trisection"
+      ]
+    },
+    {
+      "canonical": "Doubling the Cube",
+      "tier": "too_clever",
+      "detail": "Impossible: cbrt(2) has degree 3 (Delian problem).",
+      "aliases": [
+        "Delian problem"
+      ]
+    },
+    {
+      "canonical": "Regular Pentagon",
+      "tier": "schooler",
+      "detail": "Constructible via the golden ratio (sqrt(5))."
+    },
+    {
+      "canonical": "Regular 17-gon",
+      "tier": "schooler",
+      "detail": "Heptadecagon — constructed by Gauss at age 19 in 1796.",
+      "aliases": [
+        "Heptadecagon",
+        "17-gon"
+      ]
+    },
+    {
+      "canonical": "Circumcircle",
+      "tier": "schooler",
+      "detail": "Circle through all three vertices of a triangle."
+    },
+    {
+      "canonical": "Incircle",
+      "tier": "schooler",
+      "detail": "Circle tangent to all three sides of a triangle."
+    },
+    {
+      "canonical": "Tangent to a Circle",
+      "tier": "schooler",
+      "detail": "Constructing tangent lines from an external point via Thales's circle."
+    },
+    {
+      "canonical": "Golden Rectangle",
+      "tier": "rare",
+      "detail": "Rectangle with side ratio phi = (1 + sqrt(5))/2."
+    },
+    {
+      "canonical": "Geometric Mean",
+      "tier": "rare",
+      "detail": "Constructing sqrt(ab) via a semicircle and altitude."
+    },
+    {
+      "canonical": "Problem of Apollonius",
+      "tier": "rare",
+      "detail": "Constructing a circle tangent to three given circles/lines/points.",
+      "aliases": [
+        "Apollonius problem"
+      ]
+    },
+    {
+      "canonical": "Regular 257-gon",
+      "tier": "rare",
+      "detail": "Constructed explicitly by Richelot in 1832.",
+      "aliases": [
+        "257-gon"
+      ]
+    },
+    {
+      "canonical": "Regular 65537-gon",
+      "tier": "deep_cut",
+      "detail": "Constructed by Johann Gustav Hermes over 10 years (1894).",
+      "aliases": [
+        "65537-gon"
+      ]
+    },
+    {
+      "canonical": "Malfatti Circles",
+      "tier": "deep_cut",
+      "detail": "Three mutually tangent circles inscribed in a triangle (Steiner's construction)."
+    },
+    {
+      "canonical": "Mascheroni Construction",
+      "tier": "deep_cut",
+      "detail": "Any compass-and-straightedge construction can be done with compass alone.",
+      "aliases": [
+        "Mohr-Mascheroni"
+      ]
+    },
+    {
+      "canonical": "Poncelet-Steiner Construction",
+      "tier": "krillion",
+      "detail": "Straightedge alone suffices given one fixed circle and its center.",
+      "aliases": [
+        "Poncelet-Steiner"
+      ]
+    },
+    {
+      "canonical": "Neusis Construction",
+      "tier": "krillion",
+      "detail": "Marked-ruler sliding construction that can trisect angles and double cubes.",
+      "aliases": [
+        "Neusis"
+      ]
+    },
+    {
+      "canonical": "Carlyle Circle",
+      "tier": "krillion",
+      "detail": "Geometric construction of quadratic roots and regular polygons (5, 17, 257)."
+    },
+    {
+      "canonical": "Midpoint",
+      "tier": "plankton",
+      "detail": "Finding the exact midpoint of a segment using its perpendicular bisector.",
+      "aliases": [
+        "Midpoint of a segment"
+      ]
+    },
+    {
+      "canonical": "Copy an Angle",
+      "tier": "plankton",
+      "detail": "Transferring a given angle to a new vertex and ray.",
+      "aliases": [
+        "Angle copy",
+        "Copying an angle"
+      ]
+    },
+    {
+      "canonical": "Parallel Line",
+      "tier": "plankton",
+      "detail": "Constructing a line parallel to a given line through an external point."
+    },
+    {
+      "canonical": "Square",
+      "tier": "plankton",
+      "detail": "Constructing a regular quadrilateral from a side or circle."
+    },
+    {
+      "canonical": "Circumcenter",
+      "tier": "schooler",
+      "detail": "Intersection of the perpendicular bisectors of a triangle's sides."
+    },
+    {
+      "canonical": "Regular Heptagon",
+      "tier": "rare",
+      "detail": "Impossible with compass and straightedge (cos(2pi/7) has degree 3); possible with neusis.",
+      "aliases": [
+        "Heptagon",
+        "7-gon"
+      ]
+    }
+  ]
+}

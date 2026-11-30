@@ -1,0 +1,207 @@
+[
+  {
+    "canonical": "Kiepert Cubic",
+    "tier": "schooler",
+    "detail": "Pivotal isogonal cubic with pivot X(6) or Kiepert-associated cubic.",
+    "aliases": [
+      "Kiepert"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "First Brocard Cubic",
+    "tier": "schooler",
+    "detail": "K017 / K018 Brocard-associated cubic in Gibert's catalogue.",
+    "aliases": [
+      "K018",
+      "Brocard cubic"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Neuberg Cubic",
+    "tier": "plankton",
+    "detail": "K001. Pivotal isogonal cubic with pivot X(30).",
+    "aliases": [
+      "K001",
+      "K001 Neuberg cubic"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Thomson Cubic",
+    "tier": "plankton",
+    "detail": "K002. Pivotal isogonal cubic with pivot X(2).",
+    "aliases": [
+      "K002",
+      "K002 Thomson cubic"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "McCay Cubic",
+    "tier": "too_clever",
+    "detail": "K003. Pivotal isogonal cubic with pivot X(3).",
+    "aliases": [
+      "K003",
+      "K003 McCay cubic"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Darboux Cubic",
+    "tier": "too_clever",
+    "detail": "K004. Pivotal isogonal cubic with pivot X(20).",
+    "aliases": [
+      "K004",
+      "K004 Darboux cubic"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Napoleon-Feuerbach Cubic",
+    "tier": "schooler",
+    "detail": "K005. Pivotal isogonal cubic with pivot X(5).",
+    "aliases": [
+      "K005",
+      "K005 Napoleon-Feuerbach cubic"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Orthocubic",
+    "tier": "schooler",
+    "detail": "K006. Pivotal isogonal cubic with pivot X(4).",
+    "aliases": [
+      "K006",
+      "K006 orthocubic"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Lucas Cubic",
+    "tier": "schooler",
+    "detail": "K007. Pivotal isotomic cubic with pivot X(69).",
+    "aliases": [
+      "K007",
+      "K007 Lucas cubic"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Miquel Cubic",
+    "tier": "rare",
+    "detail": "Cubic locus related to Miquel points and circumconics.",
+    "aliases": [
+      "Miquel"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Simson Cubic",
+    "tier": "rare",
+    "detail": "K010. Pivotal isotomic cubic related to Simson lines.",
+    "aliases": [
+      "K010"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Jerabek Cubic",
+    "tier": "rare",
+    "detail": "K125. Cubic associated with the Jerabek hyperbola.",
+    "aliases": [
+      "K125",
+      "Jerabek"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Schoute Cubic",
+    "tier": "rare",
+    "detail": "K023. Pivotal isogonal cubic associated with the Schoute center.",
+    "aliases": [
+      "K023",
+      "Schoute"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Van Rees Focal Cubic",
+    "tier": "deep_cut",
+    "detail": "K014. Focal circular cubic through the vertices and circumcenter.",
+    "aliases": [
+      "K014",
+      "Van Rees cubic"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "MacBeath Cubic",
+    "tier": "deep_cut",
+    "detail": "K059. Cubic associated with the MacBeath inconic.",
+    "aliases": [
+      "K059",
+      "MacBeath"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Feuerbach Cubic",
+    "tier": "deep_cut",
+    "detail": "K013. Cubic passing through the Feuerbach point and incenter.",
+    "aliases": [
+      "K013"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Steiner Cubic",
+    "tier": "deep_cut",
+    "detail": "Cubic associated with the Steiner circumellipse.",
+    "aliases": [],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Apollonius Cubic",
+    "tier": "deep_cut",
+    "detail": "Pivotal cubic linked to the isodynamic points.",
+    "aliases": [],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Gergonne Cubic",
+    "tier": "deep_cut",
+    "detail": "Isotomic cubic with pivot at the Gergonne point X(7).",
+    "aliases": [],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Nagel Cubic",
+    "tier": "deep_cut",
+    "detail": "K027. Isotomic cubic with pivot at the Nagel point X(8).",
+    "aliases": [
+      "K027"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Poncelet Cubic",
+    "tier": "krillion",
+    "detail": "K035. Cubic related to Poncelet porism triangles.",
+    "aliases": [
+      "K035"
+    ],
+    "source": "CTC"
+  },
+  {
+    "canonical": "Kariya Cubic",
+    "tier": "krillion",
+    "detail": "K113. Cubic associated with Kariya's theorem and the incenter.",
+    "aliases": [
+      "K113",
+      "Kariya"
+    ],
+    "source": "CTC"
+  }
+]

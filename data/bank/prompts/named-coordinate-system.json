@@ -1,0 +1,190 @@
+{
+  "id": "named-coordinate-system",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a coordinate system used in mathematics",
+  "scopeNote": "Plane, 3D, triangle, or projective coordinate systems (Cartesian, polar, barycentric, trilinear, etc.).",
+  "placeholder": "e.g. Barycentric coordinates",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "coordinates",
+    "coordinate system",
+    "system"
+  ],
+  "sourceLabel": "Geometry & Analysis",
+  "answers": [
+    {
+      "canonical": "Cartesian Coordinates",
+      "tier": "plankton",
+      "detail": "Rectangular (x, y) or (x, y, z) coordinates.",
+      "aliases": [
+        "Cartesian",
+        "Rectangular coordinates"
+      ]
+    },
+    {
+      "canonical": "Polar Coordinates",
+      "tier": "plankton",
+      "detail": "(r, theta) distance and angle in the plane.",
+      "aliases": [
+        "Polar"
+      ]
+    },
+    {
+      "canonical": "Spherical Coordinates",
+      "tier": "plankton",
+      "detail": "(r, theta, phi) in 3D space.",
+      "aliases": [
+        "Spherical"
+      ]
+    },
+    {
+      "canonical": "Cylindrical Coordinates",
+      "tier": "plankton",
+      "detail": "(r, theta, z) in 3D space.",
+      "aliases": [
+        "Cylindrical"
+      ]
+    },
+    {
+      "canonical": "Barycentric Coordinates",
+      "tier": "too_clever",
+      "detail": "Triangle coordinates (x : y : z) by signed areas / masses.",
+      "aliases": [
+        "Barycentric",
+        "Bary"
+      ]
+    },
+    {
+      "canonical": "Trilinear Coordinates",
+      "tier": "too_clever",
+      "detail": "Triangle coordinates proportional to directed distances to the three sides.",
+      "aliases": [
+        "Trilinear"
+      ]
+    },
+    {
+      "canonical": "Homogeneous Coordinates",
+      "tier": "schooler",
+      "detail": "Projective coordinates [x : y : z] representing points at infinity.",
+      "aliases": [
+        "Projective coordinates",
+        "Homogeneous"
+      ]
+    },
+    {
+      "canonical": "Complex Coordinates",
+      "tier": "schooler",
+      "detail": "Representing points in the plane by z in C (complex bash).",
+      "aliases": [
+        "Complex plane",
+        "Argand plane"
+      ]
+    },
+    {
+      "canonical": "Affine Coordinates",
+      "tier": "schooler",
+      "detail": "Coordinates relative to an affine frame / skewed axes.",
+      "aliases": [
+        "Oblique coordinates"
+      ]
+    },
+    {
+      "canonical": "Log-Polar Coordinates",
+      "tier": "schooler",
+      "detail": "(ln r, theta), turning scaling and rotation into translations.",
+      "aliases": [
+        "Log-polar"
+      ]
+    },
+    {
+      "canonical": "Elliptic Coordinates",
+      "tier": "rare",
+      "detail": "Orthogonal 2D coordinates whose coordinate curves are confocal ellipses and hyperbolas.",
+      "aliases": [
+        "Elliptic"
+      ]
+    },
+    {
+      "canonical": "Parabolic Coordinates",
+      "tier": "rare",
+      "detail": "Orthogonal coordinates formed by confocal parabolas.",
+      "aliases": [
+        "Parabolic"
+      ]
+    },
+    {
+      "canonical": "Bipolar Coordinates",
+      "tier": "rare",
+      "detail": "2D orthogonal coordinates based on two foci and Apollonian circles.",
+      "aliases": [
+        "Bipolar"
+      ]
+    },
+    {
+      "canonical": "Areal Coordinates",
+      "tier": "rare",
+      "detail": "Normalized barycentric coordinates summing to 1.",
+      "aliases": [
+        "Areal"
+      ]
+    },
+    {
+      "canonical": "Plücker Coordinates",
+      "tier": "deep_cut",
+      "detail": "6 homogeneous coordinates parameterizing lines in 3D projective space.",
+      "aliases": [
+        "Plucker coordinates",
+        "Plucker"
+      ]
+    },
+    {
+      "canonical": "Toroidal Coordinates",
+      "tier": "deep_cut",
+      "detail": "3D orthogonal coordinates obtained by rotating bipolar coordinates.",
+      "aliases": [
+        "Toroidal"
+      ]
+    },
+    {
+      "canonical": "Riemann Normal Coordinates",
+      "tier": "deep_cut",
+      "detail": "Geodesic coordinates on a Riemannian manifold.",
+      "aliases": [
+        "Normal coordinates"
+      ]
+    },
+    {
+      "canonical": "Grassmann Coordinates",
+      "tier": "krillion",
+      "detail": "Generalization of Plücker coordinates to k-planes in n-space.",
+      "aliases": [
+        "Grassmann"
+      ]
+    },
+    {
+      "canonical": "Fermi Coordinates",
+      "tier": "krillion",
+      "detail": "Locally inertial coordinates along a geodesic.",
+      "aliases": [
+        "Fermi"
+      ]
+    },
+    {
+      "canonical": "Hopf Coordinates",
+      "tier": "krillion",
+      "detail": "Parameterization of the 3-sphere S^3 via the Hopf fibration.",
+      "aliases": [
+        "Hopf"
+      ]
+    },
+    {
+      "canonical": "Curvilinear Coordinates",
+      "tier": "schooler",
+      "detail": "General coordinate system whose coordinate lines may be curved.",
+      "aliases": [
+        "Curvilinear"
+      ]
+    }
+  ]
+}

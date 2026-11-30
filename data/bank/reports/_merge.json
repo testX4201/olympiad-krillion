@@ -1401,14 +1401,104 @@
   "tiers_bad": []
  },
  "triangle-line-circle": {
-  "added": 0,
+  "added": 13,
   "duplicates": [],
   "aliases_absorbed": 0,
   "aliases_dropped": [],
   "invalid": [],
   "warnings": [],
-  "files": {},
+  "files": {
+   "curated-lines-circles.json": {
+    "entries": 13,
+    "added": 13
+   }
+  },
   "tiers_changed": 2,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "triangle-cubic": {
+  "added": 12,
+  "duplicates": [
+   [
+    "curated-cubics.json",
+    "First Brocard Cubic",
+    "First Brocard Cubic"
+   ],
+   [
+    "curated-cubics.json",
+    "Neuberg Cubic",
+    "Neuberg Cubic"
+   ],
+   [
+    "curated-cubics.json",
+    "Thomson Cubic",
+    "Thomson Cubic"
+   ],
+   [
+    "curated-cubics.json",
+    "McCay Cubic",
+    "McCay Cubic"
+   ],
+   [
+    "curated-cubics.json",
+    "Darboux Cubic",
+    "Darboux Cubic"
+   ],
+   [
+    "curated-cubics.json",
+    "Napoleon-Feuerbach Cubic",
+    "Napoleon-Feuerbach Cubic"
+   ],
+   [
+    "curated-cubics.json",
+    "Orthocubic",
+    "Orthocubic"
+   ],
+   [
+    "curated-cubics.json",
+    "Lucas Cubic",
+    "Lucas Cubic"
+   ],
+   [
+    "curated-cubics.json",
+    "Simson Cubic",
+    "Simson Cubic"
+   ],
+   [
+    "curated-cubics.json",
+    "Feuerbach Cubic",
+    "Napoleon-Feuerbach Cubic"
+   ]
+  ],
+  "aliases_absorbed": 8,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "curated-cubics.json": {
+    "entries": 22,
+    "added": 12
+   }
+  },
+  "tiers_changed": 0,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "triangle-conic": {
+  "added": 9,
+  "duplicates": [],
+  "aliases_absorbed": 0,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "curated-conics.json": {
+    "entries": 9,
+    "added": 9
+   }
+  },
+  "tiers_changed": 0,
   "tiers_unknown": [],
   "tiers_bad": []
  },
