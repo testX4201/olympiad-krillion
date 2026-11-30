@@ -183,7 +183,8 @@
       "tier": "plankton",
       "aliases": [
         "balanced parentheses",
-        "dyck paths"
+        "dyck paths",
+        "catalan numbers"
       ],
       "detail": "C_n = ∑ C_i C_{n−1−i} valid bracketings of n pairs of parentheses!"
     },

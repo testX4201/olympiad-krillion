@@ -470,5 +470,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('cullen'), '162').status).toBe('rejected');
     expect(matchAnswer(numPrompt('woodall'), '383').status).toBe('accepted');
     expect(matchAnswer(numPrompt('woodall'), '384').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_sixteen'), '65536').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_sixteen'), '32768').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_plus_three'), '67').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_plus_three'), '68').status).toBe('rejected');
   });
 });

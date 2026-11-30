@@ -1901,4 +1901,27 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return no(`${n} is not a Woodall number k·2^k − 1.`);
     },
   },
+
+  power_of_sixteen: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 16 start at 16^0 = 1 (1, 16, 256, 4096, 65536, …).');
+      let x = n, k = 0n;
+      while ((x & 15n) === 0n) { x >>= 4n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 16.`);
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 6n ? 'too_clever' : k <= 9n ? 'schooler' : k <= 14n ? 'rare' : k <= 22n ? 'deep_cut' : 'krillion';
+      return yes(tier, `16^${k} = 2^${4n * k} = 0x1${'0'.repeat(Number(k))} = ${n}.`);
+    },
+  },
+
+  square_plus_three: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 4n) return no('Numbers of the form k² + 3 (k ≥ 1) start at 4 (4, 7, 12, 19, 28, 39, 52, …).');
+      const s = isqrt(n - 3n);
+      if (s * s !== n - 3n || s < 1n) return no(`${n} − 3 = ${n - 3n} is not a positive perfect square.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² + 3 (every odd prime factor is 3 or ≡ 1 mod 3!).`);
+    },
+  },
 };
