@@ -264,6 +264,87 @@
         "omega angle"
       ],
       "detail": "Unique angle ω in △ABC with cot ω = cot A + cot B + cot C (always ω ≤ 30°!)!"
+    },
+    {
+      "canonical": "Tangent-Chord Angle",
+      "tier": "schooler",
+      "aliases": [
+        "alternate segment angle",
+        "tangent chord angle"
+      ],
+      "detail": "Angle between a tangent and chord equals the inscribed angle in the alternate segment!"
+    },
+    {
+      "canonical": "Dihedral Angle",
+      "tier": "schooler",
+      "aliases": [
+        "angle between two planes"
+      ],
+      "detail": "Angle between two intersecting planes in 3D geometry."
+    },
+    {
+      "canonical": "Solid Angle",
+      "tier": "schooler",
+      "aliases": [
+        "steradian angle"
+      ],
+      "detail": "3D generalization of planar angle measured in steradians (full sphere = 4π sr)."
+    },
+    {
+      "canonical": "Angle of Elevation",
+      "tier": "too_clever",
+      "aliases": [
+        "elevation angle"
+      ],
+      "detail": "Angle upward from the horizontal to a line of sight."
+    },
+    {
+      "canonical": "Angle of Depression",
+      "tier": "too_clever",
+      "aliases": [
+        "depression angle"
+      ],
+      "detail": "Angle downward from the horizontal to a line of sight."
+    },
+    {
+      "canonical": "Coterminal Angles",
+      "tier": "schooler",
+      "aliases": [
+        "coterminal"
+      ],
+      "detail": "Angles differing by an integer multiple of 360° (2π)."
+    },
+    {
+      "canonical": "Reference Angle",
+      "tier": "schooler",
+      "aliases": [
+        "related acute angle"
+      ],
+      "detail": "Acute angle between a terminal ray and the x-axis."
+    },
+    {
+      "canonical": "Golden Angle",
+      "tier": "rare",
+      "aliases": [
+        "137.5 degrees"
+      ],
+      "detail": "360°/φ² ≈ 137.508° — governs spiral phyllotaxis in sunflowers!"
+    },
+    {
+      "canonical": "Horn Angle",
+      "tier": "krillion",
+      "aliases": [
+        "contingence angle"
+      ],
+      "detail": "Zero-measure curvilinear angle between a circle and its tangent line (debated since Euclid!)."
+    },
+    {
+      "canonical": "Trihedral Angle",
+      "tier": "krillion",
+      "aliases": [
+        "3d corner angle"
+      ],
+      "detail": "Region bounded by three rays from a common vertex in 3D space."
     }
   ]
 }

@@ -173,6 +173,116 @@
       "canonical": "Numerical Analysis",
       "tier": "too_clever",
       "detail": "Design and analysis of numerical algorithms for continuous mathematics."
+    },
+    {
+      "canonical": "Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "elementary arithmetic"
+      ],
+      "detail": "Addition, subtraction, multiplication, division, and properties of numbers."
+    },
+    {
+      "canonical": "Trigonometry",
+      "tier": "plankton",
+      "aliases": [
+        "trig"
+      ],
+      "detail": "Angles, triangles, and circular functions sin, cos, tan."
+    },
+    {
+      "canonical": "Discrete Mathematics",
+      "tier": "plankton",
+      "aliases": [
+        "discrete math"
+      ],
+      "detail": "Countable/finite math spanning logic, combinatorics, graphs, and algorithms."
+    },
+    {
+      "canonical": "Projective Geometry",
+      "tier": "too_clever",
+      "aliases": [
+        "non-euclidean geometry",
+        "hyperbolic geometry",
+        "spherical geometry"
+      ],
+      "detail": "Geometry with points at infinity where parallel lines meet — #1 modern IMO geo weapon!"
+    },
+    {
+      "canonical": "Differential Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "riemannian geometry"
+      ],
+      "detail": "Curvature of curves, surfaces, and manifolds — language of Einstein's General Relativity!"
+    },
+    {
+      "canonical": "Information Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "shannon theory"
+      ],
+      "detail": "Entropy, compression, and channel capacity (founded by Claude Shannon in 1948!)."
+    },
+    {
+      "canonical": "Optimization",
+      "tier": "plankton",
+      "aliases": [
+        "operations research",
+        "convex optimization"
+      ],
+      "detail": "Finding the best solution subject to constraints."
+    },
+    {
+      "canonical": "Dynamical Systems",
+      "tier": "too_clever",
+      "aliases": [
+        "chaos theory",
+        "ergodic theory"
+      ],
+      "detail": "Long-term behavior of iterated maps, orbits, and attractors."
+    },
+    {
+      "canonical": "Measure Theory",
+      "tier": "schooler",
+      "aliases": [
+        "lebesgue integration"
+      ],
+      "detail": "Rigorous notion of length, area, volume, and probability."
+    },
+    {
+      "canonical": "Functional Analysis",
+      "tier": "schooler",
+      "aliases": [
+        "hilbert spaces",
+        "banach spaces"
+      ],
+      "detail": "Infinite-dimensional vector spaces of functions — mathematical home of quantum mechanics!"
+    },
+    {
+      "canonical": "Representation Theory",
+      "tier": "rare",
+      "aliases": [
+        "character theory"
+      ],
+      "detail": "Studying abstract groups by realizing their elements as matrices!"
+    },
+    {
+      "canonical": "Knot Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "low-dimensional topology"
+      ],
+      "detail": "Classifying tangled 1D loops in 3D space via invariants like the Jones Polynomial!"
+    },
+    {
+      "canonical": "Arithmetic Geometry",
+      "tier": "krillion",
+      "aliases": [
+        "diophantine geometry",
+        "langlands program"
+      ],
+      "detail": "Applying algebraic geometry to solve Diophantine equations (Faltings's Theorem & Wiles's proof of FLT!)!"
     }
   ]
 }

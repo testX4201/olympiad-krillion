@@ -204,6 +204,107 @@
         "first chebyshev function"
       ],
       "detail": "θ(x) = ∑_{p ≤ x} ln p — central to elementary proofs of the Prime Number Theorem!"
+    },
+    {
+      "canonical": "p-adic Valuation",
+      "tier": "too_clever",
+      "aliases": [
+        "v_p(n)",
+        "vp(n)",
+        "p-adic order"
+      ],
+      "detail": "Highest exponent of prime p dividing n — central to Legendre's Formula and LTE!"
+    },
+    {
+      "canonical": "Greatest Common Divisor",
+      "tier": "plankton",
+      "aliases": [
+        "gcd",
+        "hcf"
+      ],
+      "detail": "Largest positive integer dividing both a and b."
+    },
+    {
+      "canonical": "Least Common Multiple",
+      "tier": "plankton",
+      "aliases": [
+        "lcm"
+      ],
+      "detail": "Smallest positive integer divisible by both a and b (gcd(a,b)·lcm(a,b) = ab!)."
+    },
+    {
+      "canonical": "Digit Sum",
+      "tier": "plankton",
+      "aliases": [
+        "sum of digits",
+        "s(n)",
+        "digital root"
+      ],
+      "detail": "Sum of base-b digits — satisfies s(n) ≡ n (mod b − 1) and Legendre's v_p(n!) = (n − s_p(n))/(p − 1)!"
+    },
+    {
+      "canonical": "Factorial",
+      "tier": "plankton",
+      "aliases": [
+        "n!",
+        "primorial"
+      ],
+      "detail": "n! = 1 × 2 × … × n (and primorial p_n# = product of first n primes!)."
+    },
+    {
+      "canonical": "Legendre Symbol",
+      "tier": "too_clever",
+      "aliases": [
+        "quadratic residue symbol",
+        "jacobi symbol",
+        "kronecker symbol"
+      ],
+      "detail": "(a/p) ∈ {−1, 0, 1} tells whether a is a square mod odd prime p!"
+    },
+    {
+      "canonical": "Multiplicative Order",
+      "tier": "too_clever",
+      "aliases": [
+        "ord_m(a)",
+        "order mod m"
+      ],
+      "detail": "Smallest positive k with a^k ≡ 1 (mod m) — #1 olympiad NT weapon!"
+    },
+    {
+      "canonical": "Omega Function",
+      "tier": "schooler",
+      "aliases": [
+        "distinct prime factors",
+        "big omega"
+      ],
+      "detail": "ω(n) counts DISTINCT prime factors; Ω(n) counts prime factors with multiplicity."
+    },
+    {
+      "canonical": "Dirichlet Character",
+      "tier": "rare",
+      "aliases": [
+        "chi(n)",
+        "dirichlet l-function"
+      ],
+      "detail": "Completely multiplicative periodic character mod q used to prove primes in arithmetic progressions!"
+    },
+    {
+      "canonical": "Collatz Map",
+      "tier": "plankton",
+      "aliases": [
+        "3n+1 function",
+        "hailstone function"
+      ],
+      "detail": "n/2 if even, 3n+1 if odd — still famously open whether every positive integer reaches 1!"
+    },
+    {
+      "canonical": "Sum of Two Squares Function",
+      "tier": "schooler",
+      "aliases": [
+        "r_2(n)",
+        "r_4(n)"
+      ],
+      "detail": "r_2(n) = 4(d_1(n) − d_3(n)) counts integer solutions to x² + y² = n!"
     }
   ]
 }

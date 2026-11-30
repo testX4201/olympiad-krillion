@@ -275,6 +275,109 @@
         "ordinal base omega"
       ],
       "detail": "Unique base-ω representation of every countable ordinal — powers Goodstein's Theorem!"
+    },
+    {
+      "canonical": "Quinary",
+      "tier": "too_clever",
+      "aliases": [
+        "base 5"
+      ],
+      "detail": "Base-5 counting system (one hand's fingers!)."
+    },
+    {
+      "canonical": "Egyptian Numerals",
+      "tier": "too_clever",
+      "aliases": [
+        "hieroglyphic numerals"
+      ],
+      "detail": "Ancient Egyptian powers-of-10 glyphs and unit-fraction arithmetic."
+    },
+    {
+      "canonical": "Greek Numerals",
+      "tier": "too_clever",
+      "aliases": [
+        "ionic numerals",
+        "attic numerals"
+      ],
+      "detail": "Alphabetic numeral system assigning 1–9, 10–90, 100–900 to Greek letters."
+    },
+    {
+      "canonical": "Chinese Rod Numerals",
+      "tier": "schooler",
+      "aliases": [
+        "counting rods",
+        "suzhou numerals"
+      ],
+      "detail": "Ancient Chinese decimal place-value rod system (even representing negative numbers in black vs red!)."
+    },
+    {
+      "canonical": "Gray Code",
+      "tier": "schooler",
+      "aliases": [
+        "reflected binary code"
+      ],
+      "detail": "Binary ordering where consecutive numbers differ in ONLY ONE bit — solves Tower of Hanoi & Chinese Rings!"
+    },
+    {
+      "canonical": "Base 64",
+      "tier": "too_clever",
+      "aliases": [
+        "base64"
+      ],
+      "detail": "64-character ASCII encoding used across the web and email."
+    },
+    {
+      "canonical": "Base 36",
+      "tier": "too_clever",
+      "aliases": [
+        "alphanumeric base"
+      ],
+      "detail": "Uses all 10 digits 0–9 and 26 letters A–Z."
+    },
+    {
+      "canonical": "Bijective Numeration",
+      "tier": "rare",
+      "aliases": [
+        "bijective base 26",
+        "excel column numbering"
+      ],
+      "detail": "Zero-free positional system (1..b) — used in spreadsheet columns A..Z, AA..ZZ!"
+    },
+    {
+      "canonical": "Cistercian Numerals",
+      "tier": "rare",
+      "aliases": [
+        "monk ciphers"
+      ],
+      "detail": "Medieval European single-glyph system compactly encoding any integer from 1 to 9,999!"
+    },
+    {
+      "canonical": "Quaternary",
+      "tier": "plankton",
+      "aliases": [
+        "base 4"
+      ],
+      "detail": "Base-4 system (2 bits per digit, or DNA's 4-letter alphabet!)."
+    },
+    {
+      "canonical": "Quipu",
+      "tier": "rare",
+      "aliases": [
+        "inca knots"
+      ],
+      "detail": "Incan knotted-cord decimal recording system."
+    },
+    {
+      "canonical": "Knuth's Up-Arrow Notation",
+      "tier": "krillion",
+      "detail": "Hyperoperation notation for enormous numbers (tetration, pentation).",
+      "aliases": []
+    },
+    {
+      "canonical": "Stern-Brocot Tree",
+      "tier": "krillion",
+      "detail": "Binary-path representation of every positive rational number in lowest terms.",
+      "aliases": []
     }
   ]
 }

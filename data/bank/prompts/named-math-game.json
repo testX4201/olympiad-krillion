@@ -183,6 +183,121 @@
         "dawson's chess"
       ],
       "detail": "Classic impartial octal game from Winning Ways with periodic nim-values of period 34!"
+    },
+    {
+      "canonical": "Poker",
+      "tier": "plankton",
+      "aliases": [
+        "texas hold'em"
+      ],
+      "detail": "Imperfect-information game that motivated von Neumann's minimax & Nash equilibrium."
+    },
+    {
+      "canonical": "Set",
+      "tier": "too_clever",
+      "aliases": [
+        "set game",
+        "set card game"
+      ],
+      "detail": "Card game of affine lines in F_3^4; cap-set problem asks the max cards with no Set (20!)."
+    },
+    {
+      "canonical": "Othello",
+      "tier": "too_clever",
+      "aliases": [
+        "reversi"
+      ],
+      "detail": "8×8 disk-flipping game weakly solved in 2023 as a draw with perfect play."
+    },
+    {
+      "canonical": "Backgammon",
+      "tier": "too_clever",
+      "aliases": [
+        "tables"
+      ],
+      "detail": "Ancient dice-and-doubling-cube race game studied for optimal stochastic equity."
+    },
+    {
+      "canonical": "Mastermind",
+      "tier": "schooler",
+      "aliases": [
+        "bulls and cows"
+      ],
+      "detail": "Knuth proved in 1977 that 5 guesses always suffice for standard 4-peg, 6-color Mastermind."
+    },
+    {
+      "canonical": "Spot It!",
+      "tier": "schooler",
+      "aliases": [
+        "dobble"
+      ],
+      "detail": "57-card matching game built directly from the finite projective plane PG(2, 7)!"
+    },
+    {
+      "canonical": "Bridge",
+      "tier": "schooler",
+      "aliases": [
+        "contract bridge"
+      ],
+      "detail": "Trick-taking partnership card game full of conditional probability & restricted choice."
+    },
+    {
+      "canonical": "Gomoku",
+      "tier": "schooler",
+      "aliases": [
+        "five in a row",
+        "renju"
+      ],
+      "detail": "15×15 five-in-a-row game solved as a first-player win by Victor Allis (1994)."
+    },
+    {
+      "canonical": "Shogi",
+      "tier": "schooler",
+      "aliases": [
+        "japanese chess"
+      ],
+      "detail": "Chess variant with piece drops creating massive branching factor."
+    },
+    {
+      "canonical": "Xiangqi",
+      "tier": "schooler",
+      "aliases": [
+        "chinese chess"
+      ],
+      "detail": "Classic Asian strategy game played on grid intersections."
+    },
+    {
+      "canonical": "Nine Men's Morris",
+      "tier": "rare",
+      "aliases": [
+        "mill",
+        "merels"
+      ],
+      "detail": "Solved in 1993 by Ralph Gasser as a draw with perfect play."
+    },
+    {
+      "canonical": "Hanabi",
+      "tier": "rare",
+      "aliases": [
+        "hanabi card game"
+      ],
+      "detail": "Cooperative hidden-card game famous for hat-puzzle / modular-sum encoding strategies!"
+    },
+    {
+      "canonical": "Quoridor",
+      "tier": "rare",
+      "aliases": [
+        "blockade"
+      ],
+      "detail": "Shortest-path vs wall-placement abstract board game."
+    },
+    {
+      "canonical": "TwixT",
+      "tier": "krillion",
+      "aliases": [
+        "twixt game"
+      ],
+      "detail": "Alex Randolph's knight's-move connection game on a 24×24 pegboard."
     }
   ]
 }

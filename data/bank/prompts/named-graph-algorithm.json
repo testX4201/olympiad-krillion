@@ -200,6 +200,81 @@
       "canonical": "Karger's Algorithm",
       "tier": "krillion",
       "detail": "Randomized edge-contraction algorithm for global minimum cut."
+    },
+    {
+      "canonical": "Union-Find",
+      "tier": "plankton",
+      "aliases": [
+        "dsu",
+        "disjoint set union"
+      ],
+      "detail": "Near-O(1) inverse-Ackermann connectivity queries with path compression & union by rank!"
+    },
+    {
+      "canonical": "PageRank",
+      "tier": "plankton",
+      "aliases": [
+        "google pagerank"
+      ],
+      "detail": "Random-walk stationary eigenvector ranking every node in the web graph!"
+    },
+    {
+      "canonical": "Lowest Common Ancestor",
+      "tier": "too_clever",
+      "aliases": [
+        "lca",
+        "binary lifting"
+      ],
+      "detail": "O(log n) tree ancestor queries using 2^k jump pointers!"
+    },
+    {
+      "canonical": "2-SAT",
+      "tier": "schooler",
+      "aliases": [
+        "2-satisfiability"
+      ],
+      "detail": "Linear-time boolean 2-CNF solver via implication-graph Strongly Connected Components!"
+    },
+    {
+      "canonical": "Heavy-Light Decomposition",
+      "tier": "rare",
+      "aliases": [
+        "hld"
+      ],
+      "detail": "Decomposes any tree into O(log n) heavy paths per root-to-leaf walk for fast path queries!"
+    },
+    {
+      "canonical": "Centroid Decomposition",
+      "tier": "rare",
+      "aliases": [
+        "tree centroid decomposition"
+      ],
+      "detail": "Divide-and-conquer on trees by repeatedly splitting at the centroid (max subtree ≤ n/2)!"
+    },
+    {
+      "canonical": "Bron-Kerbosch Algorithm",
+      "tier": "rare",
+      "aliases": [
+        "maximal cliques algorithm"
+      ],
+      "detail": "Backtracking algorithm listing all maximal cliques in an undirected graph."
+    },
+    {
+      "canonical": "Stoer-Wagner Algorithm",
+      "tier": "deep_cut",
+      "aliases": [
+        "global min-cut algorithm"
+      ],
+      "detail": "Deterministic O(V³) global minimum cut in undirected weighted graphs without fixing s and t!"
+    },
+    {
+      "canonical": "Chu-Liu / Edmonds' Algorithm",
+      "tier": "krillion",
+      "aliases": [
+        "minimum spanning arborescence",
+        "directed mst"
+      ],
+      "detail": "Finds a Minimum Spanning Arborescence (directed MST!) by contracting zero-weight directed cycles!"
     }
   ]
 }

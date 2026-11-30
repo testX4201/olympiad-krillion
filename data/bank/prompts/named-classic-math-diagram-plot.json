@@ -265,6 +265,40 @@
         "conformal diagram"
       ],
       "detail": "Conformal map compactifying ALL of infinite spacetime (including black hole horizons!) onto a finite diamond!"
+    },
+    {
+      "canonical": "Bell Curve",
+      "tier": "plankton",
+      "aliases": [
+        "normal curve",
+        "gaussian curve"
+      ],
+      "detail": "Symmetric bell-shaped density of the normal distribution."
+    },
+    {
+      "canonical": "Voronoi Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "voronoi tessellation",
+        "dirichlet tessellation"
+      ],
+      "detail": "Partitions the plane into regions closest to each seed point!"
+    },
+    {
+      "canonical": "Delaunay Triangulation",
+      "tier": "schooler",
+      "aliases": [
+        "delaunay"
+      ],
+      "detail": "Dual of the Voronoi diagram — maximizes the minimum triangle angle!"
+    },
+    {
+      "canonical": "Sankey Diagram",
+      "tier": "rare",
+      "aliases": [
+        "flow diagram"
+      ],
+      "detail": "Weighted flow arrows whose widths are proportional to quantity."
     }
   ]
 }

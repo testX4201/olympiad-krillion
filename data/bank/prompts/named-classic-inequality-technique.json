@@ -268,6 +268,116 @@
         "cirtoaje ev"
       ],
       "detail": "Vasile Cîrtoaje's theorem pinning down when extrema of symmetric inequalities occur with n − 1 equal variables!"
+    },
+    {
+      "canonical": "Triangle Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "triangle",
+        "|a+b| <= |a|+|b|"
+      ],
+      "detail": "|x + y| ≤ |x| + |y| (and side-length bounds in a triangle)."
+    },
+    {
+      "canonical": "QM-AM-GM-HM Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "power mean"
+      ],
+      "detail": "Quadratic ≥ Arithmetic ≥ Geometric ≥ Harmonic mean."
+    },
+    {
+      "canonical": "Sum of Squares (SOS)",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Rewriting a symmetric inequality as S_a(b-c)^2 + S_b(c-a)^2 + S_c(a-b)^2 ≥ 0."
+    },
+    {
+      "canonical": "Nesbitt's Inequality",
+      "tier": "rare",
+      "aliases": [
+        "nesbitt"
+      ],
+      "detail": "a/(b+c) + b/(c+a) + c/(a+b) ≥ 3/2 for positive reals."
+    },
+    {
+      "canonical": "Radon's Inequality",
+      "tier": "deep_cut",
+      "aliases": [
+        "radon"
+      ],
+      "detail": "Higher-power version of Titu's Lemma: Σ a_i^{p+1}/b_i^p ≥ (Σ a_i)^{p+1}/(Σ b_i)^p."
+    },
+    {
+      "canonical": "Aczél's Inequality",
+      "tier": "krillion",
+      "aliases": [
+        "aczel"
+      ],
+      "detail": "Lorentzian cousin of Cauchy-Schwarz for a_1^2 - Σ a_i^2 > 0."
+    },
+    {
+      "canonical": "Shapiro's Inequality",
+      "tier": "krillion",
+      "aliases": [
+        "shapiro"
+      ],
+      "detail": "Cyclic n-variable generalization of Nesbitt's inequality (holds for n ≤ 12 and odd n ≤ 23!)."
+    },
+    {
+      "canonical": "Completing the Square",
+      "tier": "plankton",
+      "aliases": [
+        "trivial inequality"
+      ],
+      "detail": "Every real square is ≥ 0 — rewriting a difference as a sum of squares!"
+    },
+    {
+      "canonical": "Chebyshev's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "chebyshev sum inequality"
+      ],
+      "detail": "Sorted sequences satisfy n ∑ a_i b_i ≥ (∑ a_i)(∑ b_i)."
+    },
+    {
+      "canonical": "Symmetric Substitution",
+      "tier": "schooler",
+      "aliases": [
+        "abc = 1 substitution",
+        "a = x/y"
+      ],
+      "detail": "When abc = 1, set a = x/y, b = y/z, c = z/x to destroy the constraint!"
+    },
+    {
+      "canonical": "Discriminant Method",
+      "tier": "too_clever",
+      "aliases": [
+        "quadratic discriminant"
+      ],
+      "detail": "View a quadratic in one variable and prove Δ ≤ 0!"
+    },
+    {
+      "canonical": "Telescoping Bound",
+      "tier": "too_clever",
+      "aliases": [
+        "telescoping"
+      ],
+      "detail": "Bound each term a_k by b_k − b_{k+1} so the entire sum collapses!"
+    },
+    {
+      "canonical": "Vasc's EV Theorem",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Vasile Cirtoaje's theorem reducing n-variable constrained extrema to at most 2 distinct variable values!"
+    },
+    {
+      "canonical": "Suranyi / Turkevici Inequality",
+      "tier": "krillion",
+      "aliases": [
+        "vasc's lcf theorem"
+      ],
+      "detail": "Deep symmetric polynomial inequality tools from Vasile Cirtoaje's Algebraic Inequalities!"
     }
   ]
 }

@@ -226,6 +226,79 @@
         "sum of cubes formula"
       ],
       "detail": "1^3 + 2^3 + ... + n^3 = (n(n + 1)/2)^2."
+    },
+    {
+      "canonical": "Euler's Three-Cube Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "sum of three cubes identity"
+      ],
+      "detail": "a³ + b³ + c³ − 3abc = (a+b+c)(a²+b²+c²−ab−bc−ca) — vanishes whenever a+b+c = 0!"
+    },
+    {
+      "canonical": "Multinomial Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "(x1+...+xk)^n"
+      ],
+      "detail": "Expands (x_1 + … + x_m)^n via multinomial coefficients."
+    },
+    {
+      "canonical": "Vandermonde's Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "vandermonde convolution"
+      ],
+      "detail": "∑ C(m, k) C(n, r − k) = C(m + n, r)."
+    },
+    {
+      "canonical": "Lagrange Interpolation Formula",
+      "tier": "schooler",
+      "aliases": [
+        "lagrange interpolation"
+      ],
+      "detail": "Explicitly reconstructs a degree-n polynomial from any n + 1 points!"
+    },
+    {
+      "canonical": "Cardano's Formula",
+      "tier": "schooler",
+      "aliases": [
+        "cubic formula"
+      ],
+      "detail": "Closed-form radical solution of the depressed cubic t³ + pt + q = 0."
+    },
+    {
+      "canonical": "Faulhaber's Formula",
+      "tier": "rare",
+      "aliases": [
+        "sum of kth powers"
+      ],
+      "detail": "Expresses 1^p + 2^p + … + n^p as a degree-(p+1) polynomial using Bernoulli numbers!"
+    },
+    {
+      "canonical": "Jacobi Triple Product",
+      "tier": "deep_cut",
+      "aliases": [
+        "jacobi triple product identity"
+      ],
+      "detail": "Master q-series identity unifying Euler's Pentagonal Number Theorem and theta functions!"
+    },
+    {
+      "canonical": "Rogers-Ramanujan Identities",
+      "tier": "krillion",
+      "aliases": [
+        "rogers-ramanujan"
+      ],
+      "detail": "Partitions with gap ≥ 2 equal partitions into parts ≡ ±1 (mod 5) — one of Ramanujan's crown jewels!"
+    },
+    {
+      "canonical": "Factor Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "remainder theorem",
+        "x - r divides p(x)"
+      ],
+      "detail": "(x − r) divides P(x) if and only if P(r) = 0!"
     }
   ]
 }

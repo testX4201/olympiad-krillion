@@ -274,6 +274,99 @@
         "projective duality"
       ],
       "detail": "Swap every point ↔ line and collinearity ↔ concurrency to transform a hard theorem into an already-known dual!"
+    },
+    {
+      "canonical": "Cyclic Quadrilaterals",
+      "tier": "too_clever",
+      "detail": "Spotting concyclic points via equal subtended angles or opposite angles summing to 180°.",
+      "aliases": [
+        "Cyclic quads"
+      ]
+    },
+    {
+      "canonical": "Coordinate Bashing",
+      "tier": "schooler",
+      "detail": "Cartesian (x, y) analytic geometry.",
+      "aliases": [
+        "Cartesian coordinates"
+      ]
+    },
+    {
+      "canonical": "Complex Bashing",
+      "tier": "schooler",
+      "detail": "Placing the circumcircle on the unit circle |z| = 1.",
+      "aliases": [
+        "Complex numbers"
+      ]
+    },
+    {
+      "canonical": "Trigonometric Bashing",
+      "tier": "schooler",
+      "detail": "Law of sines/cosines and trig Ceva.",
+      "aliases": [
+        "Trigonometry"
+      ]
+    },
+    {
+      "canonical": "Harmonic Bundles",
+      "tier": "rare",
+      "detail": "Cross-ratio -1 configurations (A, B; C, D) = -1.",
+      "aliases": [
+        "Harmonic conjugates"
+      ]
+    },
+    {
+      "canonical": "Symmedians",
+      "tier": "rare",
+      "detail": "Isogonal conjugates of medians, key in harmonic quads and tangents.",
+      "aliases": []
+    },
+    {
+      "canonical": "Moving Points",
+      "tier": "deep_cut",
+      "detail": "Projective degree-bounding: verify an identity at deg + 1 special positions to prove it everywhere!",
+      "aliases": [
+        "Animation method"
+      ]
+    },
+    {
+      "canonical": "Isogonal Conjugation",
+      "tier": "deep_cut",
+      "detail": "Reflecting cevians across angle bisectors (O <-> H, G <-> K).",
+      "aliases": []
+    },
+    {
+      "canonical": "Desargues's Involution Theorem",
+      "tier": "krillion",
+      "detail": "DIT: pencil of conics through 4 points induces an involution on any line.",
+      "aliases": [
+        "DIT"
+      ]
+    },
+    {
+      "canonical": "DDIT",
+      "tier": "krillion",
+      "detail": "Dual Desargues Involution Theorem for lines tangent to a conic.",
+      "aliases": []
+    },
+    {
+      "canonical": "Ceva and Menelaus",
+      "tier": "too_clever",
+      "aliases": [
+        "ceva",
+        "menelaus"
+      ],
+      "detail": "Classic collinearity and concurrency criteria via signed side ratios."
+    },
+    {
+      "canonical": "Coordinate Bash",
+      "tier": "too_clever",
+      "aliases": [
+        "coordinate geometry",
+        "cartesian bash",
+        "coords"
+      ],
+      "detail": "Placing points on the Cartesian plane and computing algebraically."
     }
   ]
 }

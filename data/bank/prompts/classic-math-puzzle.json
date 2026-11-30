@@ -232,6 +232,122 @@
       "aliases": [
         "Game of Life"
       ]
+    },
+    {
+      "canonical": "Twelve Coins Puzzle",
+      "tier": "schooler",
+      "aliases": [
+        "12 coins weighing",
+        "counterfeit coin puzzle"
+      ],
+      "detail": "Find the 1 fake coin (heavier or lighter) among 12 in just 3 balance weighings!"
+    },
+    {
+      "canonical": "Cheryl's Birthday",
+      "tier": "too_clever",
+      "aliases": [
+        "singapore math olympiad birthday"
+      ],
+      "detail": "Viral 2015 SASMO deduction puzzle ('July 16!')."
+    },
+    {
+      "canonical": "Knights and Knaves",
+      "tier": "too_clever",
+      "aliases": [
+        "truth-tellers and liars"
+      ],
+      "detail": "Raymond Smullyan's island of perpetual truth-tellers and perpetual liars."
+    },
+    {
+      "canonical": "Three Utilities Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "water gas electricity",
+        "k33 puzzle"
+      ],
+      "detail": "Connect 3 houses to 3 utilities without crossing lines — impossible because K_{3,3} is non-planar!"
+    },
+    {
+      "canonical": "Pentominoes",
+      "tier": "schooler",
+      "aliases": [
+        "polyominoes"
+      ],
+      "detail": "12 shapes of 5 unit squares — tile a 6×10 rectangle in 2,339 ways!"
+    },
+    {
+      "canonical": "Four Fours",
+      "tier": "too_clever",
+      "aliases": [
+        "4 fours"
+      ],
+      "detail": "Express every positive integer using exactly four 4s and standard math operations."
+    },
+    {
+      "canonical": "24 Game",
+      "tier": "plankton",
+      "aliases": [
+        "twenty-four game"
+      ],
+      "detail": "Combine four numbers with +, −, ×, ÷ to make 24 (try 3, 3, 8, 8!)."
+    },
+    {
+      "canonical": "Minesweeper",
+      "tier": "plankton",
+      "aliases": [
+        "minesweeper puzzle"
+      ],
+      "detail": "Grid logic game whose consistency problem is famously NP-complete!"
+    },
+    {
+      "canonical": "Nonogram",
+      "tier": "schooler",
+      "aliases": [
+        "picross",
+        "griddlers"
+      ],
+      "detail": "Fill grid cells from row/column run-length clues to reveal a pixel picture."
+    },
+    {
+      "canonical": "Kakuro",
+      "tier": "schooler",
+      "aliases": [
+        "cross sums"
+      ],
+      "detail": "Number crossword where each run of distinct digits 1–9 sums to a clue."
+    },
+    {
+      "canonical": "KenKen",
+      "tier": "schooler",
+      "aliases": [
+        "calcudoku"
+      ],
+      "detail": "Latin square with arithmetic cage clues."
+    },
+    {
+      "canonical": "Angel and Devil Problem",
+      "tier": "deep_cut",
+      "aliases": [
+        "conway's angel problem"
+      ],
+      "detail": "Can a power-k angel escape a devil who eats one square per turn? Solved in 2006 (yes for k ≥ 2)!"
+    },
+    {
+      "canonical": "Eternity Puzzle",
+      "tier": "krillion",
+      "aliases": [
+        "eternity ii"
+      ],
+      "detail": "209-piece polydrafter tiling puzzle with a £1,000,000 prize (solved in 2000!)."
+    },
+    {
+      "canonical": "Hat Guessing Puzzle",
+      "tier": "schooler",
+      "aliases": [
+        "prisoners and hats",
+        "hamming code hats"
+      ],
+      "detail": "Line of prisoners guessing their own hat color — parity or Hamming codes save almost everyone!"
     }
   ]
 }

@@ -353,6 +353,49 @@
         "ramsey"
       ],
       "detail": "Graph with no large clique and no large independent set, witnessing Ramsey lower bounds."
+    },
+    {
+      "canonical": "Composition",
+      "tier": "schooler",
+      "aliases": [
+        "ordered partition"
+      ],
+      "detail": "Ordered sum of positive integers adding to n (exactly 2^{n−1} total!)."
+    },
+    {
+      "canonical": "Binary String",
+      "tier": "plankton",
+      "aliases": [
+        "bitstring",
+        "0-1 sequence"
+      ],
+      "detail": "Sequence of 0s and 1s (2^n of length n)."
+    },
+    {
+      "canonical": "Chain and Antichain",
+      "tier": "schooler",
+      "aliases": [
+        "antichain",
+        "sperner family"
+      ],
+      "detail": "Totally ordered vs pairwise incomparable subsets of a poset!"
+    },
+    {
+      "canonical": "Hypergraph",
+      "tier": "schooler",
+      "aliases": [
+        "set system",
+        "uniform hypergraph"
+      ],
+      "detail": "Generalization of a graph where edges can contain any number of vertices!"
+    },
+    {
+      "canonical": "Triangulation",
+      "tier": "too_clever",
+      "aliases": [
+        "polygon triangulation"
+      ],
+      "detail": "Partitioning a convex (n+2)-gon into n triangles with non-crossing diagonals (C_n ways!)."
     }
   ]
 }
