@@ -554,5 +554,11 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('cube_minus_two'), '26').status).toBe('rejected');
     expect(matchAnswer(numPrompt('seventy_two_divisors'), '10080').status).toBe('accepted');
     expect(matchAnswer(numPrompt('seventy_two_divisors'), '10081').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('cube_plus_three'), '67').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('cube_plus_three'), '68').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('cube_minus_three'), '61').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('cube_minus_three'), '62').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('forty_two_divisors'), '2880').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('forty_two_divisors'), '2881').status).toBe('rejected');
   });
 });

@@ -124,7 +124,8 @@
       "aliases": [
         "winning and losing positions",
         "p-position",
-        "n-position"
+        "n-position",
+        "p/n positions"
       ],
       "detail": "Previous-player win (all moves go to N) vs Next-player win (at least one move reaches P)!"
     },
@@ -231,7 +232,8 @@
       "canonical": "Tweedledum-Tweedledee Principle",
       "tier": "schooler",
       "aliases": [
-        "sum of twin games"
+        "sum of twin games",
+        "tweedledum-tweedledee"
       ],
       "detail": "The disjunctive sum G + (−G) of two identical opposite games is ALWAYS a Second-Player win!"
     },
