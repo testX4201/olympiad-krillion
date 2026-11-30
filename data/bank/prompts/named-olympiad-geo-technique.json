@@ -225,6 +225,27 @@
       "aliases": [
         "Trigonometric Ceva"
       ]
+    },
+    {
+      "canonical": "Ceva and Menelaus",
+      "tier": "too_clever",
+      "aliases": [
+        "ceva's theorem",
+        "menelaus's theorem",
+        "ceva",
+        "menelaus"
+      ],
+      "detail": "Classic collinearity and concurrency criteria via signed side ratios."
+    },
+    {
+      "canonical": "Coordinate Bash",
+      "tier": "too_clever",
+      "aliases": [
+        "coordinate geometry",
+        "cartesian bash",
+        "coords"
+      ],
+      "detail": "Placing points on the Cartesian plane and computing algebraically."
     }
   ]
 }

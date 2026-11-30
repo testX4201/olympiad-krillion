@@ -190,6 +190,24 @@
       "canonical": "Matrix-Tree Theorem",
       "tier": "krillion",
       "detail": "Kirchhoff's determinant formula counting spanning trees of any graph."
+    },
+    {
+      "canonical": "Recurrence Relations",
+      "tier": "too_clever",
+      "aliases": [
+        "recurrence",
+        "recursion"
+      ],
+      "detail": "Counting a_n in terms of smaller terms a_{n-1}, a_{n-2}, etc."
+    },
+    {
+      "canonical": "Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "counting by symmetry",
+        "symmetry argument"
+      ],
+      "detail": "Exploiting equivalence under permutations or rotations to simplify counts."
     }
   ]
 }

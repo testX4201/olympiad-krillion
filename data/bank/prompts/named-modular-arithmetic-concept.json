@@ -74,7 +74,8 @@
       "detail": "Smallest positive k with a^k = 1 (mod n).",
       "aliases": [
         "Multiplicative order",
-        "Order"
+        "Order",
+        "order of an element"
       ]
     },
     {

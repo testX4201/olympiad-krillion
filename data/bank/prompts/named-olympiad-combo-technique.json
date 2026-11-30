@@ -179,6 +179,24 @@
       "aliases": [
         "Construction"
       ]
+    },
+    {
+      "canonical": "Complementary Counting",
+      "tier": "plankton",
+      "aliases": [
+        "complement counting",
+        "counting the complement"
+      ],
+      "detail": "Count total outcomes minus bad outcomes."
+    },
+    {
+      "canonical": "Infinite Descent",
+      "tier": "schooler",
+      "aliases": [
+        "fermat descent",
+        "method of infinite descent"
+      ],
+      "detail": "Assume a minimal counterexample and construct a strictly smaller one."
     }
   ]
 }

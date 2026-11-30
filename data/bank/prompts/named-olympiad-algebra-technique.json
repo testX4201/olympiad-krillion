@@ -192,6 +192,15 @@
       "aliases": [
         "Schur"
       ]
+    },
+    {
+      "canonical": "Jensen's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "jensen",
+        "convexity"
+      ],
+      "detail": "For convex f, average of f(x_i) ≥ f(average of x_i)."
     }
   ]
 }

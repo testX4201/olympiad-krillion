@@ -191,6 +191,41 @@
       "aliases": [
         "Simon's Favorite Factoring Trick"
       ]
+    },
+    {
+      "canonical": "Geometric Series Sum",
+      "tier": "plankton",
+      "aliases": [
+        "geometric series",
+        "sum of geometric progression"
+      ],
+      "detail": "1 + r + r^2 + ... + r^n = (r^{n+1} - 1)/(r - 1)."
+    },
+    {
+      "canonical": "Sum of First n Integers",
+      "tier": "plankton",
+      "aliases": [
+        "gauss sum",
+        "triangular sum"
+      ],
+      "detail": "1 + 2 + ... + n = n(n + 1)/2."
+    },
+    {
+      "canonical": "Sum of First n Squares",
+      "tier": "too_clever",
+      "aliases": [
+        "sum of squares formula"
+      ],
+      "detail": "1^2 + 2^2 + ... + n^2 = n(n + 1)(2n + 1)/6."
+    },
+    {
+      "canonical": "Sum of First n Cubes",
+      "tier": "too_clever",
+      "aliases": [
+        "nicomachus's theorem",
+        "sum of cubes formula"
+      ],
+      "detail": "1^3 + 2^3 + ... + n^3 = (n(n + 1)/2)^2."
     }
   ]
 }

@@ -211,6 +211,16 @@
       "aliases": [
         "GCD"
       ]
+    },
+    {
+      "canonical": "Order Modulo n",
+      "tier": "schooler",
+      "aliases": [
+        "multiplicative order",
+        "order of an element",
+        "ord_n"
+      ],
+      "detail": "Using ord_n(a) | k whenever a^k ≡ 1 (mod n)."
     }
   ]
 }
