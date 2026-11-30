@@ -183,6 +183,47 @@
       "tier": "krillion",
       "detail": "Amortized O(1) insert and decrease-key heap improving Dijkstra's bound.",
       "aliases": []
+    },
+    {
+      "canonical": "Binary Tree",
+      "tier": "plankton",
+      "aliases": [
+        "tree"
+      ],
+      "detail": "Hierarchical rooted tree where every node has at most two children."
+    },
+    {
+      "canonical": "Graph",
+      "tier": "plankton",
+      "aliases": [
+        "adjacency list",
+        "adjacency matrix"
+      ],
+      "detail": "Vertices and edges representing arbitrary pairwise relations."
+    },
+    {
+      "canonical": "Quadtree",
+      "tier": "too_clever",
+      "aliases": [
+        "octree"
+      ],
+      "detail": "Recursive 2D/3D spatial subdivision tree for collision detection and image compression."
+    },
+    {
+      "canonical": "Persistent Segment Tree",
+      "tier": "rare",
+      "aliases": [
+        "chairman tree"
+      ],
+      "detail": "Preserves EVERY historical version via path copying — solves static k-th smallest in a range!"
+    },
+    {
+      "canonical": "Van Emde Boas Tree",
+      "tier": "krillion",
+      "aliases": [
+        "veb tree"
+      ],
+      "detail": "O(log log U) predecessor/successor queries on integer universes {0, …, U−1}!"
     }
   ]
 }

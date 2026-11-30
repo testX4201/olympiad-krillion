@@ -285,6 +285,255 @@
         "3-multiplication trick"
       ],
       "detail": "Multiply two 2-part numbers using only THREE multiplications instead of four — breaks the O(n²) barrier!"
+    },
+    {
+      "canonical": "Difference of Squares",
+      "tier": "plankton",
+      "aliases": [
+        "a^2 - b^2"
+      ],
+      "detail": "Mental multiplication shortcut: 47 × 53 = 50² − 3² = 2491!"
+    },
+    {
+      "canonical": "Gauss's Pairing Trick",
+      "tier": "plankton",
+      "aliases": [
+        "gauss sum trick",
+        "pairing trick"
+      ],
+      "detail": "Adding 1 + 2 + … + 100 by pairing (1 + 100) + (2 + 99) + … = 50 × 101 = 5050!"
+    },
+    {
+      "canonical": "FOIL Method",
+      "tier": "plankton",
+      "aliases": [
+        "foil"
+      ],
+      "detail": "First, Outer, Inner, Last mnemonic for multiplying two binomials."
+    },
+    {
+      "canonical": "Telescoping Sum",
+      "tier": "too_clever",
+      "aliases": [
+        "telescoping",
+        "telescoping series",
+        "telescoping product"
+      ],
+      "detail": "Canceling consecutive terms in ∑ (f(k+1) − f(k)) = f(n+1) − f(1)."
+    },
+    {
+      "canonical": "Simon's Favorite Factoring Trick",
+      "tier": "too_clever",
+      "aliases": [
+        "sfft"
+      ],
+      "detail": "xy + ax + by = c ⇒ (x + b)(y + a) = c + ab — an AIME/AoPS staple!"
+    },
+    {
+      "canonical": "Completing the Square",
+      "tier": "plankton",
+      "aliases": [
+        "complete the square"
+      ],
+      "detail": "Turning x² + bx into (x + b/2)² − (b/2)²."
+    },
+    {
+      "canonical": "Rationalizing the Denominator",
+      "tier": "plankton",
+      "aliases": [
+        "conjugate multiplication",
+        "multiply by conjugate"
+      ],
+      "detail": "Multiplying by (√a − √b)/(√a − √b) to clear radicals from a denominator."
+    },
+    {
+      "canonical": "Partial Fraction Decomposition",
+      "tier": "too_clever",
+      "aliases": [
+        "partial fractions",
+        "heaviside cover-up",
+        "cover-up method"
+      ],
+      "detail": "Splitting a rational function into simpler fractions for telescoping sums or integration."
+    },
+    {
+      "canonical": "Shoelace Trick",
+      "tier": "too_clever",
+      "aliases": [
+        "shoelace formula"
+      ],
+      "detail": "Fast cross-product determinant area of any polygon from its vertex coordinates."
+    },
+    {
+      "canonical": "Chicken McNugget Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "frobenius coin trick",
+        "ab - a - b"
+      ],
+      "detail": "Largest integer not of the form ax + by (x, y ≥ 0, gcd = 1) is ab − a − b!"
+    },
+    {
+      "canonical": "Sophie Germain Factorization",
+      "tier": "schooler",
+      "aliases": [
+        "a^4 + 4b^4",
+        "sophie germain identity"
+      ],
+      "detail": "a⁴ + 4b⁴ = (a² + 2b² + 2ab)(a² + 2b² − 2ab) — instant AMC/AIME saver!"
+    },
+    {
+      "canonical": "Karatsuba Multiplication",
+      "tier": "rare",
+      "aliases": [
+        "karatsuba algorithm"
+      ],
+      "detail": "Multiplying two n-digit numbers with only 3 half-size multiplications instead of 4!"
+    },
+    {
+      "canonical": "7-11-13 Divisibility Trick",
+      "tier": "rare",
+      "aliases": [
+        "1001 trick",
+        "divisibility by 7 11 13"
+      ],
+      "detail": "Because 7 × 11 × 13 = 1001, alternating 3-digit blocks test divisibility by 7, 11, and 13 simultaneously!"
+    },
+    {
+      "canonical": "Feynman's Trick",
+      "tier": "rare",
+      "aliases": [
+        "differentiation under the integral sign",
+        "leibniz integral rule"
+      ],
+      "detail": "Introducing a parameter α and differentiating an integral with respect to α."
+    },
+    {
+      "canonical": "King's Property",
+      "tier": "rare",
+      "aliases": [
+        "king's rule",
+        "f(a+b-x) trick"
+      ],
+      "detail": "∫_a^b f(x) dx = ∫_a^b f(a + b − x) dx — JEE & Putnam integration classic!"
+    },
+    {
+      "canonical": "Weierstrass Substitution",
+      "tier": "deep_cut",
+      "aliases": [
+        "tangent half-angle substitution",
+        "t = tan(x/2)"
+      ],
+      "detail": "t = tan(x/2) converts any rational function of sin x and cos x into a rational function of t."
+    },
+    {
+      "canonical": "Ravi Substitution",
+      "tier": "deep_cut",
+      "aliases": [
+        "a = y+z b = z+x c = x+y"
+      ],
+      "detail": "Setting a = y + z, b = z + x, c = x + y automatically satisfies the triangle inequality!"
+    },
+    {
+      "canonical": "u-v-w Method",
+      "tier": "krillion",
+      "aliases": [
+        "uvw method"
+      ],
+      "detail": "Reduces 3-variable symmetric inequalities to checking extreme cases where two variables are equal or one is 0."
+    },
+    {
+      "canonical": "Summation by Parts",
+      "tier": "krillion",
+      "aliases": [
+        "abel summation",
+        "abel's transformation"
+      ],
+      "detail": "Discrete analog of integration by parts for olympiad sums and inequalities!"
+    },
+    {
+      "canonical": "Divisibility by 2",
+      "tier": "plankton",
+      "aliases": [
+        "even last digit"
+      ],
+      "detail": "Last digit is 0, 2, 4, 6, or 8."
+    },
+    {
+      "canonical": "Divisibility by 5",
+      "tier": "plankton",
+      "aliases": [
+        "ends in 0 or 5"
+      ],
+      "detail": "Last digit is 0 or 5."
+    },
+    {
+      "canonical": "Divisibility by 6",
+      "tier": "plankton",
+      "aliases": [
+        "rule of 6"
+      ],
+      "detail": "Divisible by both 2 and 3."
+    },
+    {
+      "canonical": "Divisibility by 10",
+      "tier": "plankton",
+      "aliases": [
+        "ends in 0",
+        "rule of 10"
+      ],
+      "detail": "Last digit is 0."
+    },
+    {
+      "canonical": "Divisibility by 12",
+      "tier": "plankton",
+      "aliases": [
+        "rule of 12"
+      ],
+      "detail": "Divisible by both 3 and 4."
+    },
+    {
+      "canonical": "Divisibility by 25",
+      "tier": "plankton",
+      "aliases": [
+        "ends in 00 25 50 75"
+      ],
+      "detail": "Last two digits are 00, 25, 50, or 75."
+    },
+    {
+      "canonical": "Gauss Pairing Trick",
+      "tier": "plankton",
+      "aliases": [
+        "pairing first and last",
+        "gauss pairing"
+      ],
+      "detail": "Pair 1 + 100, 2 + 99, … to sum arithmetic series instantly!"
+    },
+    {
+      "canonical": "Units Digit Cycle",
+      "tier": "too_clever",
+      "aliases": [
+        "last digit cycle",
+        "last digit mod 10"
+      ],
+      "detail": "Powers a^n repeat their last digit every 1, 2, or 4 steps!"
+    },
+    {
+      "canonical": "Euclidean Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "repeated subtraction gcd"
+      ],
+      "detail": "gcd(a, b) = gcd(b, a mod b)."
+    },
+    {
+      "canonical": "Divisibility by 37",
+      "tier": "rare",
+      "aliases": [
+        "rule of 37",
+        "999 trick"
+      ],
+      "detail": "37 × 27 = 999 ⇒ sum 3-digit blocks to test divisibility by 27 and 37!"
     }
   ]
 }

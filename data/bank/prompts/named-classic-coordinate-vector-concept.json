@@ -293,6 +293,145 @@
         "vector product"
       ],
       "detail": "3D vector u × v perpendicular to both u and v with magnitude equal to parallelogram area!"
+    },
+    {
+      "canonical": "Slope Formula",
+      "tier": "plankton",
+      "aliases": [
+        "gradient formula"
+      ],
+      "detail": "m = (y_2 − y_1) / (x_2 − x_1)."
+    },
+    {
+      "canonical": "Standard Form of a Line",
+      "tier": "plankton",
+      "aliases": [
+        "general line equation",
+        "standard line equation"
+      ],
+      "detail": "Ax + By + C = 0."
+    },
+    {
+      "canonical": "Ellipse Equation",
+      "tier": "plankton",
+      "aliases": [
+        "equation of an ellipse"
+      ],
+      "detail": "(x − h)²/a² + (y − k)²/b² = 1."
+    },
+    {
+      "canonical": "Parabola Equation",
+      "tier": "plankton",
+      "aliases": [
+        "vertex form",
+        "y = ax^2 + bx + c"
+      ],
+      "detail": "y = a(x − h)² + k or y² = 4px."
+    },
+    {
+      "canonical": "Hyperbola Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "equation of a hyperbola"
+      ],
+      "detail": "x²/a² − y²/b² = 1."
+    },
+    {
+      "canonical": "Sphere Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "equation of a sphere"
+      ],
+      "detail": "(x − h)² + (y − k)² + (z − l)² = r²."
+    },
+    {
+      "canonical": "Perpendicular Slopes",
+      "tier": "plankton",
+      "aliases": [
+        "negative reciprocal slopes",
+        "m1 m2 = -1"
+      ],
+      "detail": "Two non-vertical lines are perpendicular iff m_1 · m_2 = −1."
+    },
+    {
+      "canonical": "Dot Product Angle Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "cos theta = u.v/(|u||v|)"
+      ],
+      "detail": "u · v = |u||v| cos θ."
+    },
+    {
+      "canonical": "Tangent to a Circle",
+      "tier": "schooler",
+      "aliases": [
+        "xx0 + yy0 = r^2"
+      ],
+      "detail": "Tangent at (x_0, y_0) on x² + y² = r² is simply x x_0 + y y_0 = r²!"
+    },
+    {
+      "canonical": "Conic Discriminant",
+      "tier": "schooler",
+      "aliases": [
+        "b^2 - 4ac conic"
+      ],
+      "detail": "B² − 4AC < 0 ellipse, = 0 parabola, > 0 hyperbola."
+    },
+    {
+      "canonical": "Parametric Line Equation",
+      "tier": "schooler",
+      "aliases": [
+        "vector line equation"
+      ],
+      "detail": "r(t) = P + t v."
+    },
+    {
+      "canonical": "Collinearity Determinant",
+      "tier": "schooler",
+      "aliases": [
+        "triangle area determinant"
+      ],
+      "detail": "Three points are collinear iff det [[x_1,y_1,1],[x_2,y_2,1],[x_3,y_3,1]] = 0."
+    },
+    {
+      "canonical": "Radical Axis Equation",
+      "tier": "rare",
+      "aliases": [
+        "c1 - c2 = 0"
+      ],
+      "detail": "Subtracting two normalized circle equations C_1(x,y) − C_2(x,y) = 0 gives their radical axis!"
+    },
+    {
+      "canonical": "Polar Conic Equation",
+      "tier": "rare",
+      "aliases": [
+        "r = ed/(1 + e cos theta)"
+      ],
+      "detail": "r = ed / (1 + e cos θ) unifies ellipses, parabolas, and hyperbolas in polar coordinates!"
+    },
+    {
+      "canonical": "Point-to-Plane Distance",
+      "tier": "schooler",
+      "aliases": [
+        "distance from point to plane"
+      ],
+      "detail": "|Ax_0 + By_0 + Cz_0 + D| / √(A² + B² + C²)."
+    },
+    {
+      "canonical": "Barycentric Distance Formula",
+      "tier": "deep_cut",
+      "aliases": [
+        "conway barycentric distance"
+      ],
+      "detail": "|PQ|² = −(a² yz + b² zx + c² xy) for displacement vector (x, y, z) with x + y + z = 0!"
+    },
+    {
+      "canonical": "Complex Reflection Formula",
+      "tier": "krillion",
+      "aliases": [
+        "foot of altitude complex"
+      ],
+      "detail": "Foot of z onto chord ab on the unit circle is ½(a + b + z − ab z̄) — complex-bash gold!"
     }
   ]
 }

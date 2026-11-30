@@ -280,6 +280,169 @@
         "feuerbach"
       ],
       "detail": "Point of tangency between the incircle and the nine-point circle."
+    },
+    {
+      "canonical": "Cyclic Quadrilateral",
+      "tier": "plankton",
+      "aliases": [
+        "cyclic quad",
+        "concyclic points"
+      ],
+      "detail": "Four vertices on a circle — opposite angles sum to 180°."
+    },
+    {
+      "canonical": "Incenter",
+      "tier": "plankton",
+      "aliases": [
+        "incircle center"
+      ],
+      "detail": "Intersection of internal angle bisectors."
+    },
+    {
+      "canonical": "Circumcenter",
+      "tier": "plankton",
+      "aliases": [
+        "circumcircle center"
+      ],
+      "detail": "Intersection of perpendicular bisectors."
+    },
+    {
+      "canonical": "Orthocenter",
+      "tier": "plankton",
+      "aliases": [
+        "altitude intersection"
+      ],
+      "detail": "Intersection of the three altitudes."
+    },
+    {
+      "canonical": "Centroid",
+      "tier": "plankton",
+      "aliases": [
+        "center of mass"
+      ],
+      "detail": "Intersection of the three medians, dividing each 2:1."
+    },
+    {
+      "canonical": "Euler Line",
+      "tier": "too_clever",
+      "aliases": [
+        "ohg line"
+      ],
+      "detail": "Line through O, G, N, H with HG = 2 GO."
+    },
+    {
+      "canonical": "Ceva's Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "ceva",
+        "trig ceva"
+      ],
+      "detail": "Product of ratios = 1 iff three cevians concur."
+    },
+    {
+      "canonical": "Menelaus's Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "menelaus"
+      ],
+      "detail": "Signed product of ratios = −1 iff three sideline points are collinear."
+    },
+    {
+      "canonical": "Ptolemy's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "ptolemy"
+      ],
+      "detail": "AC · BD = AB · CD + BC · DA iff ABCD is cyclic."
+    },
+    {
+      "canonical": "Angle Bisector Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "internal angle bisector theorem"
+      ],
+      "detail": "BD / DC = AB / AC."
+    },
+    {
+      "canonical": "Homothety",
+      "tier": "too_clever",
+      "aliases": [
+        "dilation",
+        "central similarity"
+      ],
+      "detail": "Scaling from a fixed center — maps circles to tangent circles!"
+    },
+    {
+      "canonical": "Inversion",
+      "tier": "schooler",
+      "aliases": [
+        "circle inversion"
+      ],
+      "detail": "OP · OP' = R² swaps circles through O with straight lines."
+    },
+    {
+      "canonical": "Harmonic Bundle",
+      "tier": "schooler",
+      "aliases": [
+        "harmonic quadrilateral",
+        "cross-ratio"
+      ],
+      "detail": "Four collinear points (A, B; C, D) = −1 — preserved under every projection!"
+    },
+    {
+      "canonical": "Pole and Polar",
+      "tier": "schooler",
+      "aliases": [
+        "la hire's theorem",
+        "brokard's theorem"
+      ],
+      "detail": "Projective duality between points and lines with respect to a circle."
+    },
+    {
+      "canonical": "Pascal's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "pascal's hexagram"
+      ],
+      "detail": "Opposite sides of a hexagon inscribed in a conic meet in 3 collinear points!"
+    },
+    {
+      "canonical": "Desargues's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "desargues"
+      ],
+      "detail": "Two triangles are perspective from a point iff they are perspective from a line."
+    },
+    {
+      "canonical": "Directed Angles",
+      "tier": "schooler",
+      "aliases": [
+        "directed angle chasing"
+      ],
+      "detail": "Modulo 180° angles eliminating acute/obtuse configuration casework."
+    },
+    {
+      "canonical": "Orthocenter Reflection",
+      "tier": "too_clever",
+      "aliases": [
+        "reflection of orthocenter"
+      ],
+      "detail": "Reflections of H across sides and side midpoints all lie on the circumcircle (ABC)!"
+    },
+    {
+      "canonical": "Feuerbach's Theorem",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "The nine-point circle is tangent to the incircle and all three excircles!"
+    },
+    {
+      "canonical": "Poncelet's Porism",
+      "tier": "krillion",
+      "aliases": [
+        "poncelet closure theorem"
+      ],
+      "detail": "If one n-gon is simultaneously inscribed in conic C and circumscribed about conic D, infinitely many are!"
     }
   ]
 }
