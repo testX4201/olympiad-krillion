@@ -1530,4 +1530,53 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `4^${k} = 2^${2n * k} = ${n}.`);
     },
   },
+
+  cake_number: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Cake numbers (k³ + 5k + 6)/6 start at 1 (1, 2, 4, 8, 15, 26, 42, 64, …).');
+      const target = 6n * n;
+      let lo = 0n, hi = 1n;
+      while (hi * hi * hi + 5n * hi + 6n < target) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const val = mid * mid * mid + 5n * mid + 6n;
+        if (val === target) {
+          const tier: Tier = mid <= 5n ? 'plankton' : mid <= 10n ? 'too_clever' : mid <= 25n ? 'schooler' : mid <= 75n ? 'rare' : mid <= 300n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = (${mid}³ + 5×${mid} + 6)/6 (max 3D cake pieces from ${mid} plane cuts!).`);
+        }
+        if (val < target) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} is not a Cake number (k³ + 5k + 6)/6.`);
+    },
+  },
+
+  power_of_eight: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 8 start at 8^0 = 1 (1, 8, 64, 512, 4096, 32768, …).');
+      let x = n, k = 0n;
+      while ((x & 7n) === 0n) { x >>= 3n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 8.`);
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 7n ? 'too_clever' : k <= 11n ? 'schooler' : k <= 16n ? 'rare' : k <= 24n ? 'deep_cut' : 'krillion';
+      return yes(tier, `8^${k} = 2^${3n * k} = ${n}.`);
+    },
+  },
+
+  sum_of_three_powers_of_two: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 7n) return no('Sums of 3 distinct powers of 2 start at 4 + 2 + 1 = 7 (7, 11, 13, 14, 19, 21, …).');
+      const b = n.toString(2);
+      const exps: number[] = [];
+      for (let i = 0; i < b.length; i++) {
+        if (b[i] === '1') exps.push(b.length - 1 - i);
+      }
+      if (exps.length !== 3) return no(`${n} = ${b}₂ has ${exps.length} ones in binary, not 3.`);
+      const [a, m, c] = exps;
+      const tier: Tier = a <= 5 ? 'plankton' : a <= 9 ? 'too_clever' : a <= 15 ? 'schooler' : a <= 24 ? 'rare' : a <= 40 ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 2^${a} + 2^${m} + 2^${c} (${b}₂).`);
+    },
+  },
 };

@@ -418,5 +418,11 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('lazy_caterer'), '55').status).toBe('rejected');
     expect(matchAnswer(numPrompt('power_of_four'), '65536').status).toBe('accepted');
     expect(matchAnswer(numPrompt('power_of_four'), '32768').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('cake_number'), '93').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('cake_number'), '94').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_eight'), '32768').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_eight'), '16384').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sum_of_three_powers_of_two'), '42').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sum_of_three_powers_of_two'), '43').status).toBe('rejected');
   });
 });
