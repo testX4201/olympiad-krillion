@@ -283,6 +283,14 @@
         "ohms"
       ],
       "detail": "SI unit of electrical resistance (1 V/A)!"
+    },
+    {
+      "canonical": "Coulomb (C)",
+      "tier": "plankton",
+      "aliases": [
+        "coulomb"
+      ],
+      "detail": "SI unit of electric charge — 1 ampere-second (~6.24 × 10^18 elementary charges)!"
     }
   ],
   "matchMode": "text"

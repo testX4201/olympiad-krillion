@@ -221,7 +221,10 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bptrs\b/gi, 'pointers')
     .replace(/\bmin\b/gi, 'minimum')
     .replace(/\bmax\b/gi, 'maximum')
-    .replace(/\bcal\b/gi, 'calendar');
+    .replace(/\bcal\b/gi, 'calendar')
+    .replace(/\binfo\b/gi, 'information')
+    .replace(/\bsynth\b/gi, 'synthetic')
+    .replace(/\bgeo\b/gi, 'geometry');
   const altIn = normalizeText(expandedRaw);
   const altInProb = /\bprob\b/i.test(rawInput) ? normalizeText(expandedRaw.replace(/\bprobability\b/gi, 'problem')) : '';
   const colonPrefix = rawInput.includes(':') ? normalizeText(expandedRaw.split(':')[0]) : '';

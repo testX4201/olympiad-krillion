@@ -23,7 +23,9 @@
       "tier": "too_clever",
       "aliases": [
         "zeller formula",
-        "zeller"
+        "zeller",
+        "day of week formula",
+        "day-of-week formula"
       ],
       "detail": "Closed-form modular formula computing the day of the week for any Gregorian or Julian date!"
     },
@@ -297,6 +299,15 @@
         "crt"
       ],
       "detail": "Finding when lunar, solar, and weekday cycles realign via simultaneous congruences!"
+    },
+    {
+      "canonical": "Calendar Odd Days Method",
+      "tier": "too_clever",
+      "aliases": [
+        "calendar odd days",
+        "odd days"
+      ],
+      "detail": "Counting days mod 7 across centuries (100 yrs = 5, 200 = 3, 300 = 1, 400 = 0 odd days)!"
     }
   ],
   "stripSuffixes": [

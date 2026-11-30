@@ -263,6 +263,15 @@
         "euclidean division of polynomials"
       ],
       "detail": "For any A(x) and nonzero B(x), there exist unique Q(x), R(x) with A = BQ + R and deg R < deg B."
+    },
+    {
+      "canonical": "Multiplicity (of a Root)",
+      "tier": "plankton",
+      "aliases": [
+        "multiplicity",
+        "root multiplicity"
+      ],
+      "detail": "Highest k such that (x − r)^k divides P(x) — double roots are tangent to the x-axis!"
     }
   ],
   "stripSuffixes": [

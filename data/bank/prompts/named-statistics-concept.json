@@ -217,6 +217,15 @@
         "pearson r"
       ],
       "detail": "Dimensionless r ∈ [−1, 1] measuring linear association between two variables!"
+    },
+    {
+      "canonical": "Bayes' Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "bayes theorem",
+        "bayes rule"
+      ],
+      "detail": "P(A|B) = P(B|A) P(A) / P(B) — updating prior beliefs with observed evidence!"
     }
   ],
   "stripSuffixes": [

@@ -321,6 +321,15 @@
         "incenter (a:b:c)"
       ],
       "detail": "Incenter I has the cleanest barycentric coordinates of all: (a : b : c)!"
+    },
+    {
+      "canonical": "Ceva's Theorem in Barycentrics",
+      "tier": "too_clever",
+      "aliases": [
+        "ceva in barycentrics",
+        "barycentric ceva"
+      ],
+      "detail": "Cevian points (0:y:z), (x:0:z), (x:y:0) concur iff the product of ratios is 1!"
     }
   ],
   "stripSuffixes": [

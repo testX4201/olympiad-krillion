@@ -214,6 +214,14 @@
         "gallager code"
       ],
       "detail": "Sparse-graph error-correcting codes approaching Shannon capacity (used in 5G and Wi-Fi 6)!"
+    },
+    {
+      "canonical": "Syndrome Decoding",
+      "tier": "rare",
+      "aliases": [
+        "syndrome"
+      ],
+      "detail": "Linear-code decoding via parity-check syndrome H y^T = H e^T to locate the error pattern!"
     }
   ],
   "stripSuffixes": [

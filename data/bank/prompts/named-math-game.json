@@ -541,6 +541,15 @@
         "clobber game"
       ],
       "detail": "Partizan checkerboard capture game famous in combinatorial game theory!"
+    },
+    {
+      "canonical": "Euclid's Game",
+      "tier": "rare",
+      "aliases": [
+        "euclid game",
+        "euclids game"
+      ],
+      "detail": "2-player subtraction game on (a, b): first player wins iff max/min > φ (the golden ratio)!"
     }
   ],
   "stripSuffixes": [
