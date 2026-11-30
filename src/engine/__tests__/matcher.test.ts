@@ -514,5 +514,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('square_plus_six'), '43').status).toBe('rejected');
     expect(matchAnswer(numPrompt('twenty_five_divisors'), '1296').status).toBe('accepted');
     expect(matchAnswer(numPrompt('twenty_five_divisors'), '1297').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_minus_six'), '43').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_minus_six'), '44').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('thirty_divisors'), '720').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('thirty_divisors'), '721').status).toBe('rejected');
   });
 });

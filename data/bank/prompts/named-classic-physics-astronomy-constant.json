@@ -1,0 +1,289 @@
+{
+  "id": "named-classic-physics-astronomy-constant",
+  "title": "Name a famous named physical, chemical, or astronomical constant",
+  "scopeNote": "Iconic science constants (e.g. Speed of Light, Gravitational Constant, Planck's Constant, Avogadro's Number, Boltzmann Constant, Fine-Structure Constant, Absolute Zero, Light-Year, Parsec).",
+  "placeholder": "e.g. Speed of Light, Planck's Constant, Avogadro's Number, Boltzmann Constant, Gravitational Constant...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Speed of Light",
+      "tier": "plankton",
+      "aliases": [
+        "c",
+        "299792458 m/s"
+      ],
+      "detail": "c = 299,792,458 m/s exact — universal cosmic speed limit!"
+    },
+    {
+      "canonical": "Gravitational Constant",
+      "tier": "plankton",
+      "aliases": [
+        "big g",
+        "newton's gravitational constant"
+      ],
+      "detail": "G ≈ 6.674 × 10⁻¹¹ N·m²/kg² — sets the strength of gravity in F = GMm/r²!"
+    },
+    {
+      "canonical": "Standard Gravity",
+      "tier": "plankton",
+      "aliases": [
+        "little g",
+        "9.81 m/s^2",
+        "acceleration due to gravity"
+      ],
+      "detail": "g = 9.80665 m/s² — surface gravitational acceleration on Earth!"
+    },
+    {
+      "canonical": "Planck's Constant",
+      "tier": "plankton",
+      "aliases": [
+        "h",
+        "hbar",
+        "reduced planck constant",
+        "dirac constant"
+      ],
+      "detail": "h = 6.626 × 10⁻³⁴ J·s — fundamental quantum of action in E = hf!"
+    },
+    {
+      "canonical": "Avogadro's Number",
+      "tier": "plankton",
+      "aliases": [
+        "avogadro's constant",
+        "n_a",
+        "6.022e23"
+      ],
+      "detail": "N_A = 6.02214076 × 10²³ mol⁻¹ — exact number of particles in one mole!"
+    },
+    {
+      "canonical": "Boltzmann Constant",
+      "tier": "plankton",
+      "aliases": [
+        "k_b",
+        "boltzmann's constant"
+      ],
+      "detail": "k_B = 1.380649 × 10⁻²³ J/K — links temperature directly to kinetic energy & entropy S = k_B ln W!"
+    },
+    {
+      "canonical": "Elementary Charge",
+      "tier": "plankton",
+      "aliases": [
+        "charge of an electron",
+        "electron charge"
+      ],
+      "detail": "e = 1.602176634 × 10⁻¹⁹ C — indivisible electric charge of a proton/electron!"
+    },
+    {
+      "canonical": "Ideal Gas Constant",
+      "tier": "plankton",
+      "aliases": [
+        "gas constant",
+        "molar gas constant",
+        "r = 8.314"
+      ],
+      "detail": "R = N_A k_B ≈ 8.314 J/(mol·K) in PV = nRT!"
+    },
+    {
+      "canonical": "Coulomb's Constant",
+      "tier": "plankton",
+      "aliases": [
+        "k_e",
+        "electrostatic constant"
+      ],
+      "detail": "k_e = 1/(4πε_0) ≈ 8.988 × 10⁹ N·m²/C²!"
+    },
+    {
+      "canonical": "Absolute Zero",
+      "tier": "plankton",
+      "aliases": [
+        "0 kelvin",
+        "-273.15 c"
+      ],
+      "detail": "0 K = −273.15 °C — theoretical lowest possible temperature!"
+    },
+    {
+      "canonical": "Fine-Structure Constant",
+      "tier": "too_clever",
+      "aliases": [
+        "alpha",
+        "1/137"
+      ],
+      "detail": "α = e²/(4πε_0 ħc) ≈ 1/137.036 — dimensionless strength of electromagnetism that mesmerized Feynman!"
+    },
+    {
+      "canonical": "Stefan-Boltzmann Constant",
+      "tier": "too_clever",
+      "aliases": [
+        "sigma"
+      ],
+      "detail": "σ = 2π⁵ k_B⁴ / (15 h³ c²) ≈ 5.67 × 10⁻⁸ W/(m²·K⁴) for blackbody radiation!"
+    },
+    {
+      "canonical": "Rydberg Constant",
+      "tier": "too_clever",
+      "aliases": [
+        "r_infinity"
+      ],
+      "detail": "R_∞ ≈ 1.097 × 10⁷ m⁻¹ — pins down hydrogen's atomic spectral lines!"
+    },
+    {
+      "canonical": "Vacuum Permittivity",
+      "tier": "too_clever",
+      "aliases": [
+        "epsilon_0",
+        "electric constant"
+      ],
+      "detail": "ε_0 ≈ 8.854 × 10⁻¹² F/m — satisfies c = 1/√(ε_0 μ_0)!"
+    },
+    {
+      "canonical": "Vacuum Permeability",
+      "tier": "too_clever",
+      "aliases": [
+        "mu_0",
+        "magnetic constant"
+      ],
+      "detail": "μ_0 ≈ 4π × 10⁻⁷ N/A²!"
+    },
+    {
+      "canonical": "Faraday Constant",
+      "tier": "too_clever",
+      "aliases": [
+        "faraday's constant"
+      ],
+      "detail": "F = N_A e ≈ 96,485 C/mol — total electric charge of one mole of electrons!"
+    },
+    {
+      "canonical": "Electron Mass",
+      "tier": "plankton",
+      "aliases": [
+        "m_e",
+        "proton mass",
+        "m_p"
+      ],
+      "detail": "m_e ≈ 9.109 × 10⁻³¹ kg (about 1/1836 of a proton's mass!)."
+    },
+    {
+      "canonical": "Astronomical Unit",
+      "tier": "plankton",
+      "aliases": [
+        "au",
+        "earth-sun distance"
+      ],
+      "detail": "1 AU ≈ 149.6 million km — average distance from Earth to the Sun!"
+    },
+    {
+      "canonical": "Light-Year",
+      "tier": "plankton",
+      "aliases": [
+        "light year",
+        "ly"
+      ],
+      "detail": "Distance light travels in one Julian year: ≈ 9.461 × 10¹² km!"
+    },
+    {
+      "canonical": "Parsec",
+      "tier": "too_clever",
+      "aliases": [
+        "pc",
+        "3.26 light years"
+      ],
+      "detail": "Distance at which 1 AU subtends 1 arcsecond of parallax (≈ 3.26 light-years)!"
+    },
+    {
+      "canonical": "Hubble Constant",
+      "tier": "too_clever",
+      "aliases": [
+        "h_0",
+        "hubble parameter"
+      ],
+      "detail": "H_0 ≈ 70 km/s/Mpc — current expansion rate of the universe!"
+    },
+    {
+      "canonical": "Cosmological Constant",
+      "tier": "too_clever",
+      "aliases": [
+        "lambda",
+        "einstein's lambda"
+      ],
+      "detail": "Λ in Einstein's field equations — drives dark energy's accelerating cosmic expansion!"
+    },
+    {
+      "canonical": "Chandrasekhar Limit",
+      "tier": "schooler",
+      "aliases": [
+        "1.4 solar masses"
+      ],
+      "detail": "≈ 1.4 M_☉ — maximum mass of a stable white dwarf star before gravitational collapse!"
+    },
+    {
+      "canonical": "Planck Length",
+      "tier": "too_clever",
+      "aliases": [
+        "planck time",
+        "planck mass",
+        "planck scale"
+      ],
+      "detail": "ℓ_P = √(ħG/c³) ≈ 1.616 × 10⁻³⁵ m — scale where quantum mechanics & gravity collide!"
+    },
+    {
+      "canonical": "Bohr Radius",
+      "tier": "schooler",
+      "aliases": [
+        "a_0"
+      ],
+      "detail": "a_0 ≈ 5.29 × 10⁻¹¹ m — most probable distance from nucleus to electron in ground-state hydrogen!"
+    },
+    {
+      "canonical": "Bohr Magneton",
+      "tier": "schooler",
+      "aliases": [
+        "mu_b"
+      ],
+      "detail": "eħ/(2m_e) — natural unit of electron magnetic moment!"
+    },
+    {
+      "canonical": "Wien's Displacement Constant",
+      "tier": "schooler",
+      "aliases": [
+        "wien constant"
+      ],
+      "detail": "b ≈ 2.898 × 10⁻³ m·K — links a star's peak color wavelength to its temperature!"
+    },
+    {
+      "canonical": "Roche Limit",
+      "tier": "schooler",
+      "aliases": [
+        "roche radius"
+      ],
+      "detail": "Minimum orbit radius before tidal forces shred a moon into planetary rings (like Saturn's)!"
+    },
+    {
+      "canonical": "Josephson Constant",
+      "tier": "rare",
+      "aliases": [
+        "k_j",
+        "2e/h"
+      ],
+      "detail": "K_J = 2e/h — quantum voltage-to-frequency standard in superconductors!"
+    },
+    {
+      "canonical": "Von Klitzing Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "r_k",
+        "h/e^2"
+      ],
+      "detail": "R_K = h/e² ≈ 25,812.8 Ω — exact quantized resistance of the Quantum Hall Effect!"
+    },
+    {
+      "canonical": "Eddington Number",
+      "tier": "krillion",
+      "aliases": [
+        "136 * 2^256",
+        "protons in universe"
+      ],
+      "detail": "Arthur Eddington's famous estimate (~10⁸⁰) of the total number of protons in the observable universe!"
+    }
+  ]
+}

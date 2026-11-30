@@ -2177,4 +2177,29 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 25 positive divisors (and is a perfect 4th power!).`);
     },
   },
+
+  square_minus_six: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 3n) return no('Numbers of the form k² − 6 (k ≥ 3) start at 3 (3, 10, 19, 30, 43, 58, …).');
+      const s = isqrt(n + 6n);
+      if (s * s !== n + 6n || s < 3n) return no(`${n} + 6 = ${n + 6n} is not a perfect square ≥ 9.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² − 6.`);
+    },
+  },
+
+  thirty_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 720n) return no('Smallest positive integer with 30 positive divisors is 720 = 6! = 2⁴ × 3² × 5.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 30) return no(`${n} has ${tau} positive divisors, not 30.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 2000n ? 'plankton' : n <= 10000n ? 'too_clever' : n <= 100000n ? 'schooler' : n <= 2000000n ? 'rare' : n <= 50000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 30 positive divisors.`);
+    },
+  },
 };
