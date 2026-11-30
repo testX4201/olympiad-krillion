@@ -404,5 +404,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('sum_of_two_powers_of_three'), '85').status).toBe('rejected');
     expect(matchAnswer(numPrompt('diff_consecutive_cubes'), '169').status).toBe('accepted');
     expect(matchAnswer(numPrompt('diff_consecutive_cubes'), '170').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('seven_divisors'), '15625').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('seven_divisors'), '4096').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_six'), '46656').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_six'), '46655').status).toBe('rejected');
   });
 });

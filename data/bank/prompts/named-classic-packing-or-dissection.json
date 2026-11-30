@@ -1,0 +1,263 @@
+{
+  "id": "named-classic-packing-or-dissection",
+  "title": "Name a famous geometric packing, covering, or dissection problem",
+  "scopeNote": "Iconic geometry puzzles & theorems (e.g. Sphere Packing, Moving Sofa Problem, Art Gallery Problem, Pizza Theorem, Kakeya Needle, Happy Ending).",
+  "placeholder": "e.g. Sphere Packing, Moving Sofa Problem, Art Gallery Problem, Pizza Theorem...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Sphere Packing",
+      "tier": "plankton",
+      "aliases": [
+        "kepler conjecture",
+        "cannonball packing"
+      ],
+      "detail": "Densest packing of spheres in 3D is π/(3√2) ≈ 74.05% (Hales 1998; Viazovska cracked 8D & 24D!)."
+    },
+    {
+      "canonical": "Circle Packing",
+      "tier": "plankton",
+      "aliases": [
+        "penny packing",
+        "hexagonal circle packing"
+      ],
+      "detail": "Hexagonal lattice packs circles in 2D at density π/(2√3) ≈ 90.69%!"
+    },
+    {
+      "canonical": "Moving Sofa Problem",
+      "tier": "plankton",
+      "aliases": [
+        "sofa problem",
+        "gerver sofa"
+      ],
+      "detail": "Largest area rigid shape that can turn a unit-width 90° hallway corner (settled in 2024 by Jineon Baek!!)."
+    },
+    {
+      "canonical": "Art Gallery Problem",
+      "tier": "plankton",
+      "aliases": [
+        "chvatal's art gallery theorem",
+        "museum guard problem"
+      ],
+      "detail": "⌊n/3⌋ guards ALWAYS suffice to watch any n-vertex polygon — proved in 1 paragraph by 3-coloring a triangulation!"
+    },
+    {
+      "canonical": "Pizza Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "equal pizza slices"
+      ],
+      "detail": "4+ equally spaced cuts through ANY interior point of a disk give two diners EXACTLY equal area!"
+    },
+    {
+      "canonical": "Ham Sandwich Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "pancake theorem",
+        "stone-tukey theorem"
+      ],
+      "detail": "A single straight plane simultaneously bisects bread, ham, and cheese in ANY 3D arrangement!"
+    },
+    {
+      "canonical": "Tangram",
+      "tier": "plankton",
+      "aliases": [
+        "seven-piece dissection"
+      ],
+      "detail": "Classic 7-piece square dissection."
+    },
+    {
+      "canonical": "Squaring the Square",
+      "tier": "too_clever",
+      "aliases": [
+        "perfect squared square",
+        "mrs. perkins's quilt"
+      ],
+      "detail": "Tiling a square with all DIFFERENT integer-sized smaller squares (smallest order = 21!)."
+    },
+    {
+      "canonical": "Banach-Tarski Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "banach-tarski dissection"
+      ],
+      "detail": "Decomposing a 3D ball into 5 non-measurable pieces and reassembling TWO identical balls!"
+    },
+    {
+      "canonical": "Kissing Number Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "newton-gregory problem",
+        "thirteen spheres"
+      ],
+      "detail": "How many unit spheres can simultaneously touch one central sphere? 6 in 2D, 12 in 3D, 240 in 8D, 196560 in 24D!"
+    },
+    {
+      "canonical": "Honeycomb Conjecture",
+      "tier": "too_clever",
+      "aliases": [
+        "hexagonal honeycomb theorem"
+      ],
+      "detail": "Regular hexagons minimize total perimeter for partitioning the plane into equal-area regions (Hales 1999)."
+    },
+    {
+      "canonical": "Hilbert's Third Problem",
+      "tier": "schooler",
+      "aliases": [
+        "tetrahedron to cube dissection"
+      ],
+      "detail": "Can a regular tetrahedron be cut into finitely many polyhedra and reassembled into a cube? NO (Dehn 1900)!"
+    },
+    {
+      "canonical": "Wallace-Bolyai-Gerwien Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "equidecomposable polygons",
+        "polygon dissection theorem"
+      ],
+      "detail": "ANY two 2D polygons of equal area can be scissor-dissected into each other!"
+    },
+    {
+      "canonical": "Haberdasher's Puzzle",
+      "tier": "schooler",
+      "aliases": [
+        "dudeney's dissection",
+        "hinged triangle to square"
+      ],
+      "detail": "Henry Dudeney's famous 4-piece hinged dissection turning an equilateral triangle into a square!"
+    },
+    {
+      "canonical": "Kakeya Needle Problem",
+      "tier": "schooler",
+      "aliases": [
+        "besicovitch set",
+        "kakeya conjecture"
+      ],
+      "detail": "You can rotate a unit needle 360° inside a region of ARBITRARILY SMALL area!"
+    },
+    {
+      "canonical": "Happy Ending Problem",
+      "tier": "schooler",
+      "aliases": [
+        "erdos-szekeres convex polygon"
+      ],
+      "detail": "Any 5 points in general position contain a convex quadrilateral; 2^{n−2} + 1 conjectured for convex n-gons!"
+    },
+    {
+      "canonical": "Apollonian Gasket",
+      "tier": "schooler",
+      "aliases": [
+        "apollonian circle packing"
+      ],
+      "detail": "Fractal packing of mutually tangent circles with integer curvatures!"
+    },
+    {
+      "canonical": "Fair Cake-Cutting",
+      "tier": "plankton",
+      "aliases": [
+        "envy-free cake cutting",
+        "i cut you choose"
+      ],
+      "detail": "Protocol dividing a heterogeneous cake so every player gets an envy-free fair share!"
+    },
+    {
+      "canonical": "Tarski's Circle-Squaring Problem",
+      "tier": "rare",
+      "aliases": [
+        "circle squaring dissection"
+      ],
+      "detail": "Can a disk be cut into finitely many pieces and translated into a square of equal area? YES (Laczkovich 1990)!"
+    },
+    {
+      "canonical": "Thomson Problem",
+      "tier": "rare",
+      "aliases": [
+        "electrons on a sphere",
+        "tammes problem"
+      ],
+      "detail": "Minimum-energy arrangement of n repelling points on the surface of a sphere."
+    },
+    {
+      "canonical": "Moser's Worm Problem",
+      "tier": "rare",
+      "aliases": [
+        "universal cover for unit arcs"
+      ],
+      "detail": "Smallest 2D region that can cover EVERY curve of length 1 (still open!)."
+    },
+    {
+      "canonical": "Lebesgue's Universal Covering Problem",
+      "tier": "rare",
+      "aliases": [
+        "universal cover diameter 1"
+      ],
+      "detail": "Smallest convex shape covering EVERY planar set of diameter 1 (still open!)."
+    },
+    {
+      "canonical": "Kobon Triangle Problem",
+      "tier": "rare",
+      "aliases": [
+        "non-overlapping line triangles"
+      ],
+      "detail": "Maximum number of non-overlapping triangles formed by n straight lines in the plane!"
+    },
+    {
+      "canonical": "Heilbronn Triangle Problem",
+      "tier": "deep_cut",
+      "aliases": [
+        "smallest triangle in unit square"
+      ],
+      "detail": "Place n points in a unit square to MAXIMIZE the area of the smallest triangle they form!"
+    },
+    {
+      "canonical": "Borsuk's Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "borsuk partition problem"
+      ],
+      "detail": "Can every d-dimensional set of diameter 1 be split into d + 1 smaller-diameter pieces? FALSE in high dimensions (Kahn-Kalai)!"
+    },
+    {
+      "canonical": "Kelvin Problem",
+      "tier": "rare",
+      "aliases": [
+        "weaire-phelan foam"
+      ],
+      "detail": "Lowest-surface-area partition of 3D space into equal-volume bubbles!"
+    },
+    {
+      "canonical": "Squaring the Plane",
+      "tier": "schooler",
+      "aliases": [
+        "square packing in a square"
+      ],
+      "detail": "Packing unit squares into the smallest possible tilted larger square (astonishing non-axis-aligned optima for n = 17, 18!)!"
+    },
+    {
+      "canonical": "Sylvester's Four-Point Problem",
+      "tier": "rare",
+      "aliases": [
+        "convex hull of four random points"
+      ],
+      "detail": "Probability that 4 random points in a convex region form a convex quadrilateral!"
+    },
+    {
+      "canonical": "Rupert's Property",
+      "tier": "krillion",
+      "aliases": [
+        "prince rupert's cube"
+      ],
+      "detail": "A LARGER cube can pass straight through a hole cut inside a smaller unit cube!"
+    },
+    {
+      "canonical": "Renz / Noperthedron",
+      "tier": "krillion",
+      "aliases": [
+        "non-rupert polyhedron"
+      ],
+      "detail": "In 2025, mathematicians found the Noperthedron — the first convex polyhedron WITHOUT Rupert's property!"
+    }
+  ]
+}

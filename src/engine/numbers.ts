@@ -1419,4 +1419,39 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${k}³ − ${k - 1n}³ (centered hexagonal #${k}).`);
     },
   },
+
+  seven_divisors: {
+    arity: 1, max: 10n ** 24n,
+    judge: ([n]) => {
+      if (n < 64n) return no('Smallest positive integer with 7 positive divisors is 64 = 2⁶.');
+      const s = isqrt(n);
+      if (s * s !== n) return no(`${n} does not have 7 positive divisors (only prime sixth powers p⁶ do!).`);
+      let lo = 2n, hi = 2n;
+      while (hi * hi * hi < s) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const c = mid * mid * mid;
+        if (c === s) {
+          if (!isPrime(mid)) return no(`${n} = ${mid}⁶, but ${mid} is not prime (so it has > 7 divisors).`);
+          const tier: Tier = mid <= 3n ? 'plankton' : mid <= 7n ? 'too_clever' : mid <= 13n ? 'schooler' : mid <= 29n ? 'rare' : mid <= 79n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}⁶ has exactly 7 positive divisors (1, ${mid}, …, ${n}).`);
+        }
+        if (c < s) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} is not a prime sixth power p⁶, so it does not have 7 divisors.`);
+    },
+  },
+
+  power_of_six: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 6 start at 6^0 = 1 (1, 6, 36, 216, 1296, …).');
+      let x = n, k = 0n;
+      while (x % 6n === 0n) { x /= 6n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 6.`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 5n ? 'too_clever' : k <= 8n ? 'schooler' : k <= 12n ? 'rare' : k <= 18n ? 'deep_cut' : 'krillion';
+      return yes(tier, `6^${k} = ${n}.`);
+    },
+  },
 };
