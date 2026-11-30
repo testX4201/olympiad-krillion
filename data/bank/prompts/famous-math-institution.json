@@ -134,8 +134,7 @@
     {
       "canonical": "UCLA",
       "tier": "schooler",
-      "detail": "University of California, Los Angeles (home to Terence Tao).",
-      "aliases": []
+      "detail": "University of California, Los Angeles (home to Terence Tao)."
     },
     {
       "canonical": "Carnegie Mellon University",
@@ -148,8 +147,7 @@
     {
       "canonical": "IHÉS",
       "tier": "rare",
-      "detail": "Institut des Hautes Études Scientifiques near Paris (Grothendieck, Deligne).",
-      "aliases": []
+      "detail": "Institut des Hautes Études Scientifiques near Paris (Grothendieck, Deligne)."
     },
     {
       "canonical": "Clay Mathematics Institute",
@@ -173,7 +171,9 @@
       "detail": "Courant Institute of Mathematical Sciences at NYU.",
       "aliases": [
         "Courant Institute",
-        "NYU"
+        "NYU",
+        "courant",
+        "nyu courant"
       ]
     },
     {
@@ -203,8 +203,7 @@
     {
       "canonical": "Steklov Institute",
       "tier": "deep_cut",
-      "detail": "Steklov Institute of Mathematics in Moscow / St. Petersburg.",
-      "aliases": []
+      "detail": "Steklov Institute of Mathematics in Moscow / St. Petersburg."
     },
     {
       "canonical": "University of Göttingen",
@@ -217,8 +216,7 @@
     {
       "canonical": "Fields Institute",
       "tier": "deep_cut",
-      "detail": "Fields Institute for Research in Mathematical Sciences in Toronto.",
-      "aliases": []
+      "detail": "Fields Institute for Research in Mathematical Sciences in Toronto."
     },
     {
       "canonical": "Budapest Semesters in Mathematics",
@@ -231,8 +229,7 @@
     {
       "canonical": "Banach Center",
       "tier": "krillion",
-      "detail": "Stefan Banach International Mathematical Center in Warsaw.",
-      "aliases": []
+      "detail": "Stefan Banach International Mathematical Center in Warsaw."
     },
     {
       "canonical": "Tata Institute of Fundamental Research",
@@ -355,6 +352,11 @@
         "independent university of moscow"
       ],
       "detail": "Russia's iconic pure-math research institute (Moscow & St. Petersburg)!"
+    },
+    {
+      "canonical": "Courant Institute of Mathematical Sciences (NYU)",
+      "tier": "too_clever",
+      "detail": "NYU's powerhouse applied-math & PDE institute founded by Richard Courant!"
     }
   ]
 }

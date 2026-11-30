@@ -49,5 +49,23 @@
       "cayley-menger determinant"
     ],
     "detail": "3×3 collinearity and 4×4 concyclicity determinants!"
+  },
+  {
+    "canonical": "Trig Bashing",
+    "tier": "plankton",
+    "aliases": [
+      "trig bash",
+      "trigonometric bashing"
+    ],
+    "detail": "Law of Sines, Ceva trig form, and angle-chasing algebra to crush any geometry config!"
+  },
+  {
+    "canonical": "Coordinate Parameterization",
+    "tier": "too_clever",
+    "aliases": [
+      "parametric bash",
+      "rational parameterization"
+    ],
+    "detail": "Parametrizing unit-circle points as ((1−t²)/(1+t²), 2t/(1+t²)) to eliminate radicals!"
   }
 ]

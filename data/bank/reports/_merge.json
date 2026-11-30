@@ -1734,7 +1734,7 @@
   "tiers_bad": []
  },
  "geo-bash-method": {
-  "added": 19,
+  "added": 21,
   "duplicates": [
    [
     "culture-selective.json",
@@ -1765,6 +1765,12 @@
     "Moving Points (Animation Method)",
     "moving points",
     "Moving Points"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Trig Bashing",
+    "trig bash",
+    "Trig Bash"
    ]
   ],
   "invalid": [],
@@ -1798,6 +1804,16 @@
     "deepseek-sweep.json",
     "Gaussian Elimination / Determinant Bash",
     "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Trig Bashing",
+    "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Coordinate Parameterization",
+    "no source"
    ]
   ],
   "files": {
@@ -1806,8 +1822,8 @@
     "added": 14
    },
    "deepseek-sweep.json": {
-    "entries": 6,
-    "added": 5
+    "entries": 8,
+    "added": 7
    },
    "playtest-aliases.json": {
     "entries": 1,

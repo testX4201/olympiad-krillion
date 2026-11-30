@@ -205,6 +205,15 @@
         "rate distortion"
       ],
       "detail": "Shannon's exact trade-off between minimum bit rate and maximum allowed lossy distortion!"
+    },
+    {
+      "canonical": "LDPC Code (Low-Density Parity-Check)",
+      "tier": "schooler",
+      "aliases": [
+        "ldpc",
+        "gallager code"
+      ],
+      "detail": "Sparse-graph error-correcting codes approaching Shannon capacity (used in 5G and Wi-Fi 6)!"
     }
   ],
   "stripSuffixes": [

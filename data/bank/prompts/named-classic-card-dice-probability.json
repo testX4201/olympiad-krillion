@@ -137,7 +137,8 @@
         "seven shuffles",
         "bayer-diaconis",
         "riffle shuffle",
-        "bayer-diaconis shuffle"
+        "bayer-diaconis shuffle",
+        "bayer-diaconis theorem"
       ],
       "detail": "Bayer & Diaconis (1992) proved 7 riffle shuffles randomize a 52-card deck!"
     },

@@ -30,7 +30,13 @@
       "tier": "plankton",
       "aliases": [
         "dropped minus sign",
-        "flipping inequality sign"
+        "flipping inequality sign",
+        "ignoring equality case",
+        "missing equality case",
+        "forgetting equality case",
+        "omitting a case",
+        "missing a case",
+        "case omission"
       ],
       "detail": "Forgetting to flip an inequality when multiplying by a negative number."
     },
@@ -86,7 +92,9 @@
       "aliases": [
         "missing base case",
         "bad induction",
-        "faulty induction"
+        "faulty induction",
+        "missing base case in induction",
+        "no base case"
       ],
       "detail": "Induction step works, except the base case fails (like proving all horses are the same color!)."
     },
@@ -105,7 +113,10 @@
       "aliases": [
         "diagram dependence",
         "config issue",
-        "directed angles trap"
+        "directed angles trap",
+        "diagram assumption",
+        "proof by diagram",
+        "assuming from diagram"
       ],
       "detail": "Geometry proof that only works for acute triangles or when point P lies inside the segment!"
     },
@@ -116,7 +127,9 @@
         "fake wlog",
         "bad wlog",
         "asymmetric wlog",
-        "wlog abuse"
+        "wlog abuse",
+        "assuming wlog when it isn't",
+        "invalid wlog"
       ],
       "detail": "Writing 'WLOG a ≥ b ≥ c' in a cyclic-but-not-symmetric inequality!"
     },
@@ -139,15 +152,6 @@
         "boundary case"
       ],
       "detail": "Missing n = 1, x = 0, collinear points, or degenerate triangles."
-    },
-    {
-      "canonical": "Missing Equality Case",
-      "tier": "schooler",
-      "aliases": [
-        "forgetting equality case",
-        "no construction"
-      ],
-      "detail": "Proving bound ≤ k in an optimization problem without giving a construction achieving k!"
     },
     {
       "canonical": "Swapping Quantifiers",
@@ -266,7 +270,6 @@
       "canonical": "Proof by Picture",
       "tier": "krillion",
       "aliases": [
-        "proof by diagram",
         "all triangles are isosceles"
       ],
       "detail": "Relying on an inaccurate sketch (like the famous 'every triangle is isosceles' fallacy!)."
@@ -274,7 +277,6 @@
     {
       "canonical": "Assuming the Conclusion",
       "tier": "plankton",
-      "aliases": [],
       "detail": "Starting from the desired inequality and working backwards without checking reversibility!"
     },
     {
@@ -293,6 +295,24 @@
         "equality condition"
       ],
       "detail": "Proving f(x) ≥ k without exhibiting an actual x that achieves equality!"
+    },
+    {
+      "canonical": "Extraneous Roots from Squaring",
+      "tier": "plankton",
+      "detail": "Squaring an equation without checking whether both sides had the same sign!"
+    },
+    {
+      "canonical": "Diagram Assumption (Configuration Dependence)",
+      "tier": "plankton",
+      "detail": "Assuming a point lies inside a triangle or two rays intersect without proving it!"
+    },
+    {
+      "canonical": "Boundary / Degenerate Case",
+      "tier": "too_clever",
+      "aliases": [
+        "degenerate case"
+      ],
+      "detail": "Collinear points, tangent circles, or zero denominators silently breaking a general argument!"
     }
   ]
 }

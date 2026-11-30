@@ -304,6 +304,14 @@
         "hall marriage theorem"
       ],
       "detail": "A bipartite graph has a perfect matching iff every subset S has |N(S)| ≥ |S|!"
+    },
+    {
+      "canonical": "Graph Theory",
+      "tier": "plankton",
+      "aliases": [
+        "graphs"
+      ],
+      "detail": "Study of vertices, edges, paths, trees, matchings, and colorings!"
     }
   ],
   "stripSuffixes": [

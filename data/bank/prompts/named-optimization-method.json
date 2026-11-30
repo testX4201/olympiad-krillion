@@ -237,6 +237,14 @@
         "hungarian method"
       ],
       "detail": "O(n³) exact minimum-weight bipartite matching algorithm!"
+    },
+    {
+      "canonical": "Genetic Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "evolutionary algorithm"
+      ],
+      "detail": "Population-based metaheuristic using selection, crossover, and mutation!"
     }
   ],
   "stripSuffixes": [
