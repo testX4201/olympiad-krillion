@@ -359,6 +359,24 @@
         "bernoulli sequence"
       ],
       "detail": "Rational sequence governing sums of powers ∑ k^p and ζ(2n)!"
+    },
+    {
+      "canonical": "Stolz–Cesàro Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "stolz cesaro theorem",
+        "stolz-cesaro"
+      ],
+      "detail": "Discrete L'Hôpital's rule for sequence limits: lim a_n/b_n = lim (a_{n+1}−a_n)/(b_{n+1}−b_n)!"
+    },
+    {
+      "canonical": "Continued Fraction Convergent Recurrence",
+      "tier": "schooler",
+      "aliases": [
+        "continued fraction",
+        "continued fractions"
+      ],
+      "detail": "p_n = a_n p_{n-1} + p_{n-2} and q_n = a_n q_{n-1} + q_{n-2} generating best rational approximations!"
     }
   ],
   "stripSuffixes": [

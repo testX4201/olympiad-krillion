@@ -284,6 +284,34 @@
         "edge-matching puzzle"
       ],
       "detail": "256-piece $2,000,000 edge-matching tiling puzzle that remains UNSOLVED after nearly two decades!"
+    },
+    {
+      "canonical": "Heyawake",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Nikoli room-shading puzzle: no adjacent black cells, white cells connected, no straight white line crossing 3 rooms!"
+    },
+    {
+      "canonical": "Fillomino",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Divide the grid into polyominoes where every cell displays the area of its own polyomino!"
+    },
+    {
+      "canonical": "Kuromasu (Where Is Black Cells)",
+      "tier": "deep_cut",
+      "aliases": [
+        "kuromasu"
+      ],
+      "detail": "Each numbered white cell sees exactly that many white cells orthogonally in all four directions!"
+    },
+    {
+      "canonical": "Skyscrapers",
+      "tier": "too_clever",
+      "aliases": [
+        "skyscraper puzzle"
+      ],
+      "detail": "Latin-square puzzle with edge clues giving how many buildings of heights 1..n are visible from each side!"
     }
   ],
   "stripSuffixes": [

@@ -241,6 +241,14 @@
         "ermakov test"
       ],
       "detail": "Exponential-ratio test comparing e^x f(e^x) against f(x) for slowly decaying series!"
+    },
+    {
+      "canonical": "Cauchy Criterion for Series",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy convergence criterion"
+      ],
+      "detail": "Σ a_n converges iff for every ε > 0 there exists N with |Σ_{k=m}^n a_k| < ε for all n ≥ m ≥ N!"
     }
   ],
   "stripSuffixes": [

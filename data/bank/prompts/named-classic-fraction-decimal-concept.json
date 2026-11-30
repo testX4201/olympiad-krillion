@@ -273,6 +273,14 @@
         "base 10 expansion"
       ],
       "detail": "Representation of a real number in base 10 (terminating, repeating, or non-repeating!)."
+    },
+    {
+      "canonical": "Semiconvergent (Intermediate Fraction)",
+      "tier": "deep_cut",
+      "aliases": [
+        "semiconvergent"
+      ],
+      "detail": "Mediant fractions between consecutive continued-fraction convergents giving best one-sided rational approximations!"
     }
   ],
   "stripSuffixes": [

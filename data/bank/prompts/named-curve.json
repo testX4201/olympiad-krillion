@@ -252,6 +252,22 @@
         "viviani window"
       ],
       "detail": "Figure-eight space curve formed by intersecting a sphere with a tangent cylinder."
+    },
+    {
+      "canonical": "Conchoid of Nicomedes",
+      "tier": "deep_cut",
+      "aliases": [
+        "conchoid"
+      ],
+      "detail": "Ancient Greek curve invented by Nicomedes (~200 BC) to trisect angles and double the cube!"
+    },
+    {
+      "canonical": "Hippopede (Horse Fetter Curve)",
+      "tier": "krillion",
+      "aliases": [
+        "hippopede"
+      ],
+      "detail": "Intersection of a sphere and a tangent cylinder (studied by Eudoxus for planetary motion)!"
     }
   ]
 }

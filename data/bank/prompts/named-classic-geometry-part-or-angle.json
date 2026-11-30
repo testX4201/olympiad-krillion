@@ -422,6 +422,50 @@
         "canonical angles"
       ],
       "detail": "Exact canonical angles measuring the geometric separation between two higher-dimensional subspaces!"
+    },
+    {
+      "canonical": "Intercepted Arc",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Arc of a circle cut off between the sides of an inscribed or central angle!"
+    },
+    {
+      "canonical": "Subtended Arc",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Arc opposite a given chord or angle on a circle!"
+    },
+    {
+      "canonical": "Secant Segment",
+      "tier": "too_clever",
+      "aliases": [
+        "external secant segment"
+      ],
+      "detail": "Segment from an exterior point to the circle along a secant line (Power of a Point)!"
+    },
+    {
+      "canonical": "Common External Tangent",
+      "tier": "too_clever",
+      "aliases": [
+        "external common tangent"
+      ],
+      "detail": "Tangent line to two circles leaving both circles on the same side!"
+    },
+    {
+      "canonical": "Chord of Contact",
+      "tier": "schooler",
+      "aliases": [
+        "polar chord"
+      ],
+      "detail": "Segment joining the two tangency points from an exterior point P (the polar of P)!"
+    },
+    {
+      "canonical": "Radical Axis",
+      "tier": "schooler",
+      "aliases": [
+        "power line"
+      ],
+      "detail": "Locus of points having equal power with respect to two circles!"
     }
   ]
 }

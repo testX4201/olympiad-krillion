@@ -297,6 +297,57 @@
         "stage migration"
       ],
       "detail": "Moving one borderline item from group A to group B can raise the average of BOTH groups simultaneously!"
+    },
+    {
+      "canonical": "Hilbert's Hotel (Infinite Hotel Paradox)",
+      "tier": "plankton",
+      "aliases": [
+        "hilbert's hotel",
+        "hilberts hotel"
+      ],
+      "detail": "A completely full countably infinite hotel can still accommodate infinitely many new buses of guests!"
+    },
+    {
+      "canonical": "Two Envelopes Problem",
+      "tier": "schooler",
+      "aliases": [
+        "two envelopes paradox"
+      ],
+      "detail": "Naive expected-value calculation claims you should always switch envelopes — a subtle prior-distribution trap!"
+    },
+    {
+      "canonical": "Sleeping Beauty Problem",
+      "tier": "rare",
+      "aliases": [
+        "sleeping beauty paradox"
+      ],
+      "detail": "Famous self-locating probability split between 'halfer' (1/2) and 'thirder' (1/3) camps!"
+    },
+    {
+      "canonical": "St. Petersburg Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "saint petersburg paradox"
+      ],
+      "detail": "Coin-flip lottery with infinite expected payout Σ 2^k · 2^{-k} = ∞ yet nobody pays $100 to play!"
+    },
+    {
+      "canonical": "Boy or Girl Paradox (Two-Child Problem)",
+      "tier": "too_clever",
+      "aliases": [
+        "boy or girl paradox",
+        "two child paradox"
+      ],
+      "detail": "'At least one boy' gives P(both boys) = 1/3, while 'at least one boy born on Tuesday' shifts it to 13/27!"
+    },
+    {
+      "canonical": "Bertrand's Paradox (Random Chord)",
+      "tier": "schooler",
+      "aliases": [
+        "bertrand's paradox",
+        "bertrand paradox"
+      ],
+      "detail": "Three reasonable definitions of 'random chord of a circle' give probabilities 1/2, 1/3, and 1/4!"
     }
   ],
   "stripSuffixes": [

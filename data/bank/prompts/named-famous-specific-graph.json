@@ -354,6 +354,15 @@
         "moebius-kantor graph"
       ],
       "detail": "16-vertex 3-regular symmetric graph of the Möbius-Kantor configuration!"
+    },
+    {
+      "canonical": "Rook's Graph (K_m □ K_n)",
+      "tier": "schooler",
+      "aliases": [
+        "rook's graph",
+        "rooks graph"
+      ],
+      "detail": "Cartesian product of two cliques representing all legal chess rook moves on an m × n board!"
     }
   ],
   "stripSuffixes": [

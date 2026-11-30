@@ -371,6 +371,15 @@
         "reciprocal trig identities"
       ],
       "detail": "Defining cosecant, secant, and cotangent as reciprocals of sine, cosine, and tangent!"
+    },
+    {
+      "canonical": "Prosthaphaeresis Formulas (Sum-to-Product)",
+      "tier": "rare",
+      "aliases": [
+        "prosthaphaeresis formulas",
+        "prosthaphaeresis"
+      ],
+      "detail": "Pre-logarithm 16th-century astronomical trick turning products into sums via cos A cos B = ½(cos(A−B) + cos(A+B))!"
     }
   ]
 }

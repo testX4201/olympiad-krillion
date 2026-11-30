@@ -283,6 +283,38 @@
         "langlands program"
       ],
       "detail": "Applying algebraic geometry to solve Diophantine equations (Faltings's Theorem & Wiles's proof of FLT!)!"
+    },
+    {
+      "canonical": "Extremal Combinatorics",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Turán, Erdős–Ko–Rado, and Ramsey-type bounds on how large a discrete structure can be!"
+    },
+    {
+      "canonical": "Algebraic Combinatorics",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Symmetric functions, Young tableaux, matroids, and linear-algebra methods in counting!"
+    },
+    {
+      "canonical": "Geometric Group Theory",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Studying finitely generated groups via Cayley graphs, word metrics, and Gromov hyperbolicity!"
+    },
+    {
+      "canonical": "Discrete Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "combinatorial geometry"
+      ],
+      "detail": "Convex polytopes, Sylvester–Gallai, Szemerédi–Trotter, and Helly-type incidence theorems!"
+    },
+    {
+      "canonical": "Operator Theory",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Spectral theory of linear operators on Hilbert and Banach spaces!"
     }
   ]
 }

@@ -302,6 +302,51 @@
       "aliases": [
         "Riemann Zeta function"
       ]
+    },
+    {
+      "canonical": "Arcsecant (arcsec x)",
+      "tier": "schooler",
+      "aliases": [
+        "arcsecant",
+        "arcsec"
+      ],
+      "detail": "Inverse of the secant function for |x| ≥ 1!"
+    },
+    {
+      "canonical": "Arccosecant (arccsc x)",
+      "tier": "schooler",
+      "aliases": [
+        "arccosecant",
+        "arccsc"
+      ],
+      "detail": "Inverse of the cosecant function for |x| ≥ 1!"
+    },
+    {
+      "canonical": "Hyperbolic Secant (sech x)",
+      "tier": "schooler",
+      "aliases": [
+        "hyperbolic secant",
+        "sech"
+      ],
+      "detail": "sech(x) = 1 / cosh(x) = 2 / (e^x + e^{-x}) — bell-shaped soliton profile!"
+    },
+    {
+      "canonical": "Hyperbolic Cosecant (csch x)",
+      "tier": "rare",
+      "aliases": [
+        "hyperbolic cosecant",
+        "csch"
+      ],
+      "detail": "csch(x) = 1 / sinh(x) = 2 / (e^x − e^{-x})!"
+    },
+    {
+      "canonical": "Beta Function (B(x, y))",
+      "tier": "rare",
+      "aliases": [
+        "beta function",
+        "euler beta function"
+      ],
+      "detail": "B(x, y) = Γ(x)Γ(y)/Γ(x+y) = ∫₀¹ t^{x-1}(1−t)^{y-1} dt!"
     }
   ]
 }

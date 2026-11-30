@@ -296,6 +296,49 @@
         "quotient"
       ],
       "detail": "R(x) in P(x) = Q(x)D(x) + R(x) with deg R < deg D (for D = x − a, R = P(a)!)."
+    },
+    {
+      "canonical": "Gauss's Lemma (Content of Polynomials)",
+      "tier": "schooler",
+      "aliases": [
+        "gauss's lemma",
+        "gauss lemma"
+      ],
+      "detail": "A primitive polynomial irreducible over ℤ is also irreducible over ℚ!"
+    },
+    {
+      "canonical": "Eisenstein's Criterion",
+      "tier": "schooler",
+      "aliases": [
+        "eisenstein criterion"
+      ],
+      "detail": "Prime p dividing all non-leading coefficients (with p² ∤ a₀) forces irreducibility over ℚ!"
+    },
+    {
+      "canonical": "Newton's Identities (Newton's Sums)",
+      "tier": "schooler",
+      "aliases": [
+        "newton's identities",
+        "newtons identities"
+      ],
+      "detail": "Links power sums p_k = Σ r_i^k to elementary symmetric polynomials e_k!"
+    },
+    {
+      "canonical": "Descartes' Rule of Signs",
+      "tier": "too_clever",
+      "aliases": [
+        "descartes rule of signs"
+      ],
+      "detail": "Number of positive real roots is at most the number of sign changes in the coefficients (and same parity)!"
+    },
+    {
+      "canonical": "Sturm Sequence (Sturm's Theorem)",
+      "tier": "deep_cut",
+      "aliases": [
+        "sturm sequence",
+        "sturm's theorem"
+      ],
+      "detail": "Remainder sequence counting the EXACT number of distinct real roots in any interval (a, b]!"
     }
   ],
   "stripSuffixes": [

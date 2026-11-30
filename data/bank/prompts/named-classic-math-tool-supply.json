@@ -284,6 +284,40 @@
         "kelvin tide predictor"
       ],
       "detail": "19th-century mechanical analog computer tracing the exact antiderivative ∫ f(x) dx or summing Fourier harmonics!"
+    },
+    {
+      "canonical": "T-Square",
+      "tier": "too_clever",
+      "aliases": [
+        "t square"
+      ],
+      "detail": "Drafting straightedge with a perpendicular crosspiece for drawing parallel horizontal lines!"
+    },
+    {
+      "canonical": "Parallel Ruler",
+      "tier": "rare",
+      "aliases": [
+        "parallel rulers"
+      ],
+      "detail": "Hinged parallelogram straightedges used in navigation and drafting to translate lines parallel!"
+    },
+    {
+      "canonical": "Logarithm Table",
+      "tier": "too_clever",
+      "aliases": [
+        "log table",
+        "log tables"
+      ],
+      "detail": "Napier/Briggs printed tables that turned multiplication into addition for 350 years!"
+    },
+    {
+      "canonical": "Nomogram (Alignment Chart)",
+      "tier": "deep_cut",
+      "aliases": [
+        "nomogram",
+        "nomograph"
+      ],
+      "detail": "2D graphical calculator where laying a straightedge across two scales reads a third function value!"
     }
   ]
 }

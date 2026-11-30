@@ -262,6 +262,40 @@
         "polynomial abc conjecture"
       ],
       "detail": "The polynomial version of the ABC conjecture — gives a 3-line proof of Fermat's Last Theorem for polynomials!"
+    },
+    {
+      "canonical": "Reduction Modulo p Irreducibility Test",
+      "tier": "schooler",
+      "aliases": [
+        "reduction mod p"
+      ],
+      "detail": "If P(x) mod p is irreducible in 𝔽_p[x] (with p ∤ leading coeff), then P(x) is irreducible over ℚ!"
+    },
+    {
+      "canonical": "Reciprocal Polynomial Substitution (y = x + 1/x)",
+      "tier": "too_clever",
+      "aliases": [
+        "reciprocal polynomial substitution",
+        "palindromic polynomial"
+      ],
+      "detail": "Halves the degree of any symmetric/palindromic polynomial by dividing by x^n and setting y = x + 1/x!"
+    },
+    {
+      "canonical": "Sophie Germain Identity (a⁴ + 4b⁴)",
+      "tier": "plankton",
+      "aliases": [
+        "sophie germain identity"
+      ],
+      "detail": "a⁴ + 4b⁴ = (a² − 2ab + 2b²)(a² + 2ab + 2b²) — instant olympiad composite-number killer!"
+    },
+    {
+      "canonical": "Cyclotomic Polynomial Factorization (x^n − 1 = Π Φ_d(x))",
+      "tier": "schooler",
+      "aliases": [
+        "cyclotomic polynomial factorization",
+        "cyclotomic factorization"
+      ],
+      "detail": "Factors x^n − 1 into irreducible cyclotomic polynomials Φ_d(x) over ℚ!"
     }
   ],
   "stripSuffixes": [

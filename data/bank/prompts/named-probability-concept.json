@@ -337,6 +337,51 @@
         "law of total expectation"
       ],
       "detail": "Expected value of X given event or random variable Y — obeys the Tower Law E[E[X|Y]] = E[X]!"
+    },
+    {
+      "canonical": "Pólya's Urn",
+      "tier": "rare",
+      "aliases": [
+        "polya urn",
+        "polya's urn"
+      ],
+      "detail": "Draw a ball and return it with an extra copy — the limiting fraction of red balls is Beta-distributed!"
+    },
+    {
+      "canonical": "Wald's Equation (Wald's Identity)",
+      "tier": "rare",
+      "aliases": [
+        "wald's equation",
+        "walds equation"
+      ],
+      "detail": "E[X₁ + ... + X_N] = E[N] · E[X₁] for a stopping time N with finite expectation!"
+    },
+    {
+      "canonical": "McDiarmid's Inequality (Bounded Differences)",
+      "tier": "deep_cut",
+      "aliases": [
+        "mcdiarmid's inequality",
+        "mcdiarmid inequality"
+      ],
+      "detail": "Azuma-Hoeffding concentration bound for functions of independent random variables with bounded differences!"
+    },
+    {
+      "canonical": "Berry–Esseen Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "berry esseen theorem",
+        "berry-esseen"
+      ],
+      "detail": "Quantitative Central Limit Theorem bounding the CDF error by C ρ / (σ³ √n)!"
+    },
+    {
+      "canonical": "Galton–Watson Process",
+      "tier": "rare",
+      "aliases": [
+        "galton watson process",
+        "branching process"
+      ],
+      "detail": "Stochastic branching process where extinction probability is the smallest fixed point of f(s) = s!"
     }
   ],
   "stripSuffixes": [

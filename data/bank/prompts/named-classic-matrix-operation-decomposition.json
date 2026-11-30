@@ -273,6 +273,53 @@
         "kan decomposition"
       ],
       "detail": "Generalizes QR decomposition to semisimple Lie groups: G = K A N!"
+    },
+    {
+      "canonical": "Minimal Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "minpoly"
+      ],
+      "detail": "Monic polynomial of smallest degree annihilating A — divides the characteristic polynomial!"
+    },
+    {
+      "canonical": "Rayleigh Quotient",
+      "tier": "rare",
+      "aliases": [
+        "rayleigh-ritz"
+      ],
+      "detail": "(x^T A x)/(x^T x) — bounded between the smallest and largest eigenvalues of symmetric A!"
+    },
+    {
+      "canonical": "Spectral Radius (ρ(A))",
+      "tier": "rare",
+      "aliases": [
+        "spectral radius"
+      ],
+      "detail": "Largest absolute value among the eigenvalues of A — governs convergence of A^k → 0!"
+    },
+    {
+      "canonical": "Schur Complement",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "D − C A^{-1} B in block Gaussian elimination — yields block determinant det(A) det(D − C A^{-1} B)!"
+    },
+    {
+      "canonical": "Pfaffian",
+      "tier": "krillion",
+      "aliases": [
+        "pfaffian of a skew-symmetric matrix"
+      ],
+      "detail": "Square root of the determinant of a 2n × 2n skew-symmetric matrix — counts perfect matchings in planar graphs!"
+    },
+    {
+      "canonical": "Matrix Inertia (Sylvester's Law of Inertia)",
+      "tier": "deep_cut",
+      "aliases": [
+        "matrix inertia",
+        "sylvester inertia"
+      ],
+      "detail": "Triple (n_+, n_−, n_0) of positive, negative, and zero eigenvalues preserved under congruence!"
     }
   ]
 }

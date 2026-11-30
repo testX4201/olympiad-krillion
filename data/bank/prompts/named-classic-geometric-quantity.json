@@ -262,6 +262,63 @@
         "systolic length"
       ],
       "detail": "Length of the shortest non-contractible loop on a Riemannian manifold (Loewner's torus inequality!)!"
+    },
+    {
+      "canonical": "Sagitta",
+      "tier": "rare",
+      "aliases": [
+        "versine height"
+      ],
+      "detail": "Depth of a circular arc from the midpoint of its chord to the arc!"
+    },
+    {
+      "canonical": "Eccentricity (e)",
+      "tier": "too_clever",
+      "aliases": [
+        "eccentricity"
+      ],
+      "detail": "Conic shape parameter: 0 for circle, (0,1) for ellipse, 1 for parabola, >1 for hyperbola!"
+    },
+    {
+      "canonical": "Latus Rectum",
+      "tier": "rare",
+      "aliases": [
+        "semi-latus rectum"
+      ],
+      "detail": "Chord of a conic through a focus parallel to the directrix (length 2b²/a for an ellipse)!"
+    },
+    {
+      "canonical": "Semi-Major Axis",
+      "tier": "too_clever",
+      "aliases": [
+        "semimajor axis"
+      ],
+      "detail": "Half the longest diameter of an ellipse — governs orbital period in Kepler's third law!"
+    },
+    {
+      "canonical": "Semi-Minor Axis",
+      "tier": "too_clever",
+      "aliases": [
+        "semiminor axis"
+      ],
+      "detail": "Half the shortest diameter of an ellipse, perpendicular to the major axis!"
+    },
+    {
+      "canonical": "Spherical Excess (E = A + B + C − π)",
+      "tier": "rare",
+      "aliases": [
+        "spherical excess"
+      ],
+      "detail": "By Girard's theorem, the area of a spherical triangle on radius R is R² · E!"
+    },
+    {
+      "canonical": "Angle Defect (Descartes' Theorem)",
+      "tier": "deep_cut",
+      "aliases": [
+        "angle defect",
+        "angular defect"
+      ],
+      "detail": "2π minus the sum of face angles at a polyhedron vertex — sums to 4π over any convex polyhedron!"
     }
   ],
   "stripSuffixes": [

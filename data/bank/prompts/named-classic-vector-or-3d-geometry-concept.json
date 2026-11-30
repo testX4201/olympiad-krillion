@@ -300,6 +300,35 @@
         "parallelepiped volume"
       ],
       "detail": "Absolute value of the scalar triple product / 3×3 determinant of the three edge vectors!"
+    },
+    {
+      "canonical": "Spherical Triangle",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Three great-circle arcs on a sphere whose angle sum always exceeds 180°!"
+    },
+    {
+      "canonical": "Spherical Excess",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "A + B + C − π on a unit sphere — equals the exact area of the spherical triangle!"
+    },
+    {
+      "canonical": "Common Perpendicular (of Two Skew Lines)",
+      "tier": "schooler",
+      "aliases": [
+        "common perpendicular"
+      ],
+      "detail": "Unique segment meeting two skew lines in ℝ³ at right angles — achieves their minimum distance!"
+    },
+    {
+      "canonical": "Disphenoid (Isosceles Tetrahedron)",
+      "tier": "deep_cut",
+      "aliases": [
+        "disphenoid",
+        "isosceles tetrahedron"
+      ],
+      "detail": "Tetrahedron whose four faces are all congruent acute triangles!"
     }
   ]
 }

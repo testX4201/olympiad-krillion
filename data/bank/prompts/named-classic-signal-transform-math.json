@@ -264,6 +264,32 @@
         "candes-tao"
       ],
       "detail": "Candès-Romberg-Tao-Donoho breakthrough: reconstruct sparse signals EXACTLY far below the Nyquist rate via L¹ minimization!"
+    },
+    {
+      "canonical": "Abel Transform",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Projects a spherically/axially symmetric 3D distribution onto a 2D plane (used in astrophysics & plasma diagnostics)!"
+    },
+    {
+      "canonical": "Gabor Transform (Short-Time Fourier)",
+      "tier": "rare",
+      "aliases": [
+        "gabor transform"
+      ],
+      "detail": "Gaussian-windowed Fourier transform achieving the optimal Heisenberg time-frequency uncertainty bound!"
+    },
+    {
+      "canonical": "Wiener Filter",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Optimal linear MMSE filter for denoising a stationary signal from additive noise!"
+    },
+    {
+      "canonical": "Matched Filter",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Maximizes output signal-to-noise ratio for detecting a known template waveform in white noise!"
     }
   ],
   "stripSuffixes": [

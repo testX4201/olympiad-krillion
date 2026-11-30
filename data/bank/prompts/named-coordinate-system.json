@@ -223,6 +223,14 @@
       "tier": "rare",
       "aliases": [],
       "detail": "Confocal ellipses and hyperbolas extended along the z-axis!"
+    },
+    {
+      "canonical": "Prolate Spheroidal Coordinates",
+      "tier": "deep_cut",
+      "aliases": [
+        "prolate spheroidal"
+      ],
+      "detail": "3D orthogonal coordinates formed by rotating confocal ellipses/hyperbolas around their major axis!"
     }
   ]
 }

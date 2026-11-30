@@ -405,6 +405,38 @@
         "undirected graph"
       ],
       "detail": "Vertices connected by edges — the backbone of combinatorics!"
+    },
+    {
+      "canonical": "Noncrossing Partition",
+      "tier": "rare",
+      "aliases": [
+        "non-crossing partition"
+      ],
+      "detail": "Set partition of {1..n} on a circle with disjoint convex hulls — counted by the Catalan number C_n!"
+    },
+    {
+      "canonical": "Plane Partition",
+      "tier": "rare",
+      "aliases": [
+        "plane partitions"
+      ],
+      "detail": "2D grid of non-increasing integers (3D stacks of unit cubes in a corner) counted by MacMahon's formula!"
+    },
+    {
+      "canonical": "Langford Pairing",
+      "tier": "deep_cut",
+      "aliases": [
+        "langford sequence"
+      ],
+      "detail": "Permutation of {1,1,2,2,...,n,n} where the two k's are separated by k entries (exists iff n ≡ 0, 3 mod 4)!"
+    },
+    {
+      "canonical": "Kirkman Triple System",
+      "tier": "deep_cut",
+      "aliases": [
+        "kirkman schoolgirl problem"
+      ],
+      "detail": "Resolvable Steiner triple system S(2, 3, 6k+3) — classic 15 schoolgirls walking in 5 rows of 3 for 7 days!"
     }
   ]
 }

@@ -316,6 +316,33 @@
         "adjusted winner procedure"
       ],
       "detail": "Point-allocation 2-player fair-division protocol guaranteeing envy-freeness, equitability, and Pareto optimality!"
+    },
+    {
+      "canonical": "Balinski–Young Impossibility Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "balinski young theorem",
+        "balinski-young impossibility theorem"
+      ],
+      "detail": "No apportionment method can simultaneously satisfy quota and avoid the Alabama / population paradoxes!"
+    },
+    {
+      "canonical": "Dubins–Spanier Moving-Knife Procedure",
+      "tier": "deep_cut",
+      "aliases": [
+        "dubins spanier",
+        "dubins-spanier moving-knife procedure"
+      ],
+      "detail": "Continuous moving-knife protocol giving n players a proportional (≥ 1/n) cake division!"
+    },
+    {
+      "canonical": "Even–Paz Algorithm",
+      "tier": "deep_cut",
+      "aliases": [
+        "even paz algorithm",
+        "even-paz"
+      ],
+      "detail": "Divide-and-conquer proportional cake-cutting algorithm using only O(n log n) cuts!"
     }
   ],
   "stripSuffixes": [
