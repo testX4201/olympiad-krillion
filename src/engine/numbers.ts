@@ -2916,4 +2916,28 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 128 positive divisors.`);
     },
   },
+
+  pow3_minus_one: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Numbers of the form 3ᵏ − 1 (k ≥ 1) start at 2 (2, 8, 26, 80, 242, 728, …).');
+      let m = n + 1n, k = 0n;
+      while (m % 3n === 0n) { m /= 3n; k++; }
+      if (m !== 1n || k < 1n) return no(`${n} + 1 = ${n + 1n} is not a positive power of 3.`);
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 8n ? 'too_clever' : k <= 14n ? 'schooler' : k <= 22n ? 'rare' : k <= 38n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 3^${k} − 1.`);
+    },
+  },
+
+  pow3_plus_one: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 4n) return no('Numbers of the form 3ᵏ + 1 (k ≥ 1) start at 4 (4, 10, 28, 82, 244, 730, …).');
+      let m = n - 1n, k = 0n;
+      while (m % 3n === 0n) { m /= 3n; k++; }
+      if (m !== 1n || k < 1n) return no(`${n} − 1 = ${n - 1n} is not a positive power of 3.`);
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 8n ? 'too_clever' : k <= 14n ? 'schooler' : k <= 22n ? 'rare' : k <= 38n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 3^${k} + 1.`);
+    },
+  },
 };

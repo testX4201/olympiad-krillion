@@ -1,0 +1,310 @@
+{
+  "id": "named-classic-card-dice-probability",
+  "title": "Name a classic card, dice, or casino probability concept or problem",
+  "scopeNote": "Named poker hands, dice rolls, shuffling theorems, betting systems, or classic card/dice probability puzzles.",
+  "sourceLabel": "Curated probability & games bank",
+  "placeholder": "e.g. Royal Flush",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Royal Flush",
+      "tier": "plankton",
+      "aliases": [
+        "royal straight flush"
+      ],
+      "detail": "A-K-Q-J-10 of the same suit — 4 out of 2,598,960 poker hands (1 in 649,740)!"
+    },
+    {
+      "canonical": "Full House",
+      "tier": "plankton",
+      "aliases": [
+        "boat",
+        "full boat"
+      ],
+      "detail": "Three of a kind plus a pair — 3,744 of 2,598,960 5-card hands!"
+    },
+    {
+      "canonical": "Flush",
+      "tier": "plankton",
+      "aliases": [
+        "five of a suit"
+      ],
+      "detail": "Five cards of the same suit — classic AMC/AIME counting problem!"
+    },
+    {
+      "canonical": "Straight",
+      "tier": "plankton",
+      "aliases": [
+        "five in a row"
+      ],
+      "detail": "Five sequential ranks across mixed suits!"
+    },
+    {
+      "canonical": "Straight Flush",
+      "tier": "plankton",
+      "aliases": [
+        "straight flush hand"
+      ],
+      "detail": "Five consecutive cards in the same suit — 40 total hands (including royal flushes)!"
+    },
+    {
+      "canonical": "Four of a Kind",
+      "tier": "plankton",
+      "aliases": [
+        "quads"
+      ],
+      "detail": "All four suits of one rank plus a kicker — 624 possible 5-card hands!"
+    },
+    {
+      "canonical": "Snake Eyes",
+      "tier": "plankton",
+      "aliases": [
+        "double ones",
+        "two ones"
+      ],
+      "detail": "Rolling 1 + 1 on two standard dice — probability 1/36!"
+    },
+    {
+      "canonical": "Boxcars",
+      "tier": "too_clever",
+      "aliases": [
+        "double sixes",
+        "midnight"
+      ],
+      "detail": "Rolling 6 + 6 on two standard dice — probability 1/36!"
+    },
+    {
+      "canonical": "Expected Value",
+      "tier": "plankton",
+      "aliases": [
+        "ev",
+        "house edge",
+        "expected payoff"
+      ],
+      "detail": "Weighted average payoff ∑ p_i x_i deciding whether a bet is fair or favorable!"
+    },
+    {
+      "canonical": "Gambler's Ruin",
+      "tier": "plankton",
+      "aliases": [
+        "gamblers ruin"
+      ],
+      "detail": "Classic 1D random walk with absorbing barriers — fair game ruin probability is (N−k)/N!"
+    },
+    {
+      "canonical": "Martingale Betting System",
+      "tier": "too_clever",
+      "aliases": [
+        "martingale",
+        "doubling down strategy"
+      ],
+      "detail": "Double your bet after every loss — guaranteed +1 profit until you hit the table limit!"
+    },
+    {
+      "canonical": "Kelly Criterion",
+      "tier": "too_clever",
+      "aliases": [
+        "kelly bet",
+        "kelly formula"
+      ],
+      "detail": "Optimal fraction f* = (bp − q)/b of bankroll to bet to maximize long-run log-wealth!"
+    },
+    {
+      "canonical": "Sicherman Dice",
+      "tier": "schooler",
+      "aliases": [
+        "crazy dice"
+      ],
+      "detail": "Unique non-standard pair {1,2,2,3,3,4} & {1,3,4,5,6,8} with the EXACT same sum distribution as standard dice!"
+    },
+    {
+      "canonical": "Efron's Nontransitive Dice",
+      "tier": "schooler",
+      "aliases": [
+        "nontransitive dice",
+        "efron dice",
+        "intransitive dice"
+      ],
+      "detail": "Four dice A, B, C, D where A beats B, B beats C, C beats D, and D beats A with probability 2/3!"
+    },
+    {
+      "canonical": "Riffle Shuffle (7 Shuffles Theorem)",
+      "tier": "too_clever",
+      "aliases": [
+        "7 shuffles",
+        "seven shuffles",
+        "bayer-diaconis",
+        "riffle shuffle"
+      ],
+      "detail": "Bayer & Diaconis (1992) proved 7 riffle shuffles randomize a 52-card deck!"
+    },
+    {
+      "canonical": "Faro Shuffle",
+      "tier": "schooler",
+      "aliases": [
+        "perfect shuffle",
+        "out-shuffle",
+        "in-shuffle"
+      ],
+      "detail": "Exact 26-26 interleaving — 8 out-shuffles return a 52-card deck to its exact original order!"
+    },
+    {
+      "canonical": "Card Counting (Hi-Lo)",
+      "tier": "plankton",
+      "aliases": [
+        "card counting",
+        "hi-lo count",
+        "edward thorp"
+      ],
+      "detail": "Edward Thorp's 'Beat the Dealer' (1962) tracking high-card density in Blackjack!"
+    },
+    {
+      "canonical": "Problem of Points",
+      "tier": "too_clever",
+      "aliases": [
+        "division of the stakes",
+        "pascal-fermat problem"
+      ],
+      "detail": "1654 Pascal-Fermat correspondence dividing stakes of an interrupted game — birthplace of probability theory!"
+    },
+    {
+      "canonical": "De Méré's Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "chevalier de mere",
+        "de mere dice problem"
+      ],
+      "detail": "Why getting a 6 in 4 rolls (>50%) differs from getting double-6 in 24 rolls (<50%)!"
+    },
+    {
+      "canonical": "Craps",
+      "tier": "plankton",
+      "aliases": [
+        "craps odds",
+        "seven out"
+      ],
+      "detail": "Classic two-dice casino game — exact win probability 244/495 ≈ 49.29%!"
+    },
+    {
+      "canonical": "Blackjack",
+      "tier": "plankton",
+      "aliases": [
+        "twenty-one",
+        "21"
+      ],
+      "detail": "Casino card game where basic strategy & card counting can flip the house edge!"
+    },
+    {
+      "canonical": "Roulette",
+      "tier": "plankton",
+      "aliases": [
+        "european roulette",
+        "american roulette"
+      ],
+      "detail": "37-pocket (2.7% house edge) or 38-pocket (5.26% house edge) wheel!"
+    },
+    {
+      "canonical": "Yahtzee",
+      "tier": "plankton",
+      "aliases": [
+        "five of a kind dice"
+      ],
+      "detail": "Five-dice probability classic — rolling a Yahtzee in 1 roll has probability 6/6⁵ = 1/1296!"
+    },
+    {
+      "canonical": "Loaded Die",
+      "tier": "plankton",
+      "aliases": [
+        "biased die",
+        "unfair die"
+      ],
+      "detail": "No two loaded dice can make all sums 2..12 equally likely (generating function proof!)!"
+    },
+    {
+      "canonical": "Rencontres (Card Matching Problem)",
+      "tier": "schooler",
+      "aliases": [
+        "rencontres",
+        "card matching",
+        "hat-check cards"
+      ],
+      "detail": "Probability two shuffled decks match at least once converges to 1 − 1/e ≈ 63.2%!"
+    },
+    {
+      "canonical": "St. Petersburg Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "st petersburg game"
+      ],
+      "detail": "Coin-flip game paying 2^n dollars has infinite expected value!"
+    },
+    {
+      "canonical": "Penney's Game",
+      "tier": "schooler",
+      "aliases": [
+        "penney ante"
+      ],
+      "detail": "Nontransitive 3-coin-flip sequence game where Player 2 can ALWAYS pick a sequence beating Player 1!"
+    },
+    {
+      "canonical": "Monty Hall Problem",
+      "tier": "plankton",
+      "aliases": [
+        "monty hall"
+      ],
+      "detail": "Switching after a goat reveal doubles win probability to 2/3!"
+    },
+    {
+      "canonical": "Texas Hold'em",
+      "tier": "plankton",
+      "aliases": [
+        "holdem",
+        "pocket aces"
+      ],
+      "detail": "Two hole cards + five community cards — 1,326 starting hands!"
+    },
+    {
+      "canonical": "Pigeonhole Suit Problem",
+      "tier": "plankton",
+      "aliases": [
+        "5 cards same suit"
+      ],
+      "detail": "Drawing 5 cards guarantees at least 2 of the same suit; 13 guarantees 4 of one suit!"
+    },
+    {
+      "canonical": "Bridge Hand Probability",
+      "tier": "rare",
+      "aliases": [
+        "bridge",
+        "yarborough"
+      ],
+      "detail": "13-card hands — a Yarborough (no card above 9) occurs with probability 1 in 1,828!"
+    },
+    {
+      "canonical": "Two-Envelope Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "two envelopes"
+      ],
+      "detail": "Naive expected-value calculation falsely suggests always switching envelopes!"
+    },
+    {
+      "canonical": "Grime Dice",
+      "tier": "deep_cut",
+      "aliases": [
+        "james grime dice"
+      ],
+      "detail": "Five nontransitive dice whose winning cycle REVERSES when you roll two of each!"
+    },
+    {
+      "canonical": "Gilbreath's Principle",
+      "tier": "krillion",
+      "aliases": [
+        "gilbreath shuffle"
+      ],
+      "detail": "Single riffle shuffle of an alternating deck preserves paired-color blocks — cornerstone of mathematical card magic!"
+    }
+  ]
+}

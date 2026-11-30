@@ -614,6 +614,10 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('pow2_minus_five'), '12').status).toBe('rejected');
     expect(matchAnswer(numPrompt('one_hundred_twenty_eight_divisors'), '83160').status).toBe('accepted');
     expect(matchAnswer(numPrompt('one_hundred_twenty_eight_divisors'), '83161').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('pow3_minus_one'), '80').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('pow3_minus_one'), '81').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('pow3_plus_one'), '82').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('pow3_plus_one'), '83').status).toBe('rejected');
   });
 
   it('accepts leading "the" and possessive apostrophe-s variations in text mode', () => {

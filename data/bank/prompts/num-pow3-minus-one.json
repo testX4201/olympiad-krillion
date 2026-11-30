@@ -1,0 +1,139 @@
+{
+  "id": "num-pow3-minus-one",
+  "title": "Name a positive integer of the form 3^k − 1 (k ≥ 1)",
+  "scopeNote": "Any integer 3^k − 1 for k ≥ 1 (2, 8, 26, 80, 242, 728, 2186, …). Expressions like 3^10-1 accepted.",
+  "sourceLabel": "Computed BigInt rule",
+  "placeholder": "e.g. 80",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "pow3_minus_one",
+  "expressions": true,
+  "answers": [
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "detail": "3^1 − 1 = 2!"
+    },
+    {
+      "canonical": "8",
+      "tier": "plankton",
+      "detail": "3^2 − 1 = 8!"
+    },
+    {
+      "canonical": "26",
+      "tier": "plankton",
+      "detail": "3^3 − 1 = 26!"
+    },
+    {
+      "canonical": "80",
+      "tier": "plankton",
+      "detail": "3^4 − 1 = 80!"
+    },
+    {
+      "canonical": "242",
+      "tier": "too_clever",
+      "detail": "3^5 − 1 = 242!"
+    },
+    {
+      "canonical": "728",
+      "tier": "too_clever",
+      "detail": "3^6 − 1 = 728!"
+    },
+    {
+      "canonical": "2186",
+      "tier": "too_clever",
+      "detail": "3^7 − 1 = 2186!"
+    },
+    {
+      "canonical": "6560",
+      "tier": "too_clever",
+      "detail": "3^8 − 1 = 6560!"
+    },
+    {
+      "canonical": "19682",
+      "tier": "schooler",
+      "detail": "3^9 − 1 = 19682!"
+    },
+    {
+      "canonical": "59048",
+      "tier": "schooler",
+      "detail": "3^10 − 1 = 59048!"
+    },
+    {
+      "canonical": "177146",
+      "tier": "schooler",
+      "detail": "3^11 − 1 = 177146!"
+    },
+    {
+      "canonical": "531440",
+      "tier": "schooler",
+      "detail": "3^12 − 1 = 531440!"
+    },
+    {
+      "canonical": "1594322",
+      "tier": "schooler",
+      "detail": "3^13 − 1 = 1594322!"
+    },
+    {
+      "canonical": "4782968",
+      "tier": "schooler",
+      "detail": "3^14 − 1 = 4782968!"
+    },
+    {
+      "canonical": "14348906",
+      "tier": "rare",
+      "detail": "3^15 − 1 = 14348906!"
+    },
+    {
+      "canonical": "43046720",
+      "tier": "rare",
+      "detail": "3^16 − 1 = 43046720!"
+    },
+    {
+      "canonical": "129140162",
+      "tier": "rare",
+      "detail": "3^17 − 1 = 129140162!"
+    },
+    {
+      "canonical": "387420488",
+      "tier": "rare",
+      "detail": "3^18 − 1 = 387420488!"
+    },
+    {
+      "canonical": "1162261466",
+      "tier": "rare",
+      "detail": "3^19 − 1 = 1162261466!"
+    },
+    {
+      "canonical": "3486784400",
+      "tier": "rare",
+      "detail": "3^20 − 1 = 3486784400!"
+    },
+    {
+      "canonical": "10460353202",
+      "tier": "deep_cut",
+      "detail": "3^21 − 1 = 10460353202!"
+    },
+    {
+      "canonical": "31381059608",
+      "tier": "deep_cut",
+      "detail": "3^22 − 1 = 31381059608!"
+    },
+    {
+      "canonical": "94143178826",
+      "tier": "deep_cut",
+      "detail": "3^23 − 1 = 94143178826!"
+    },
+    {
+      "canonical": "282429536480",
+      "tier": "deep_cut",
+      "detail": "3^24 − 1 = 282429536480!"
+    },
+    {
+      "canonical": "847288609442",
+      "tier": "krillion",
+      "detail": "3^25 − 1 = 847288609442!"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "named-classic-origami-paper-math",
+  "title": "Name a classic origami, paper-folding, or crease-pattern math concept",
+  "scopeNote": "Axioms, theorems, folds, bases, impossible-construction solutions, or mathematical paper models.",
+  "sourceLabel": "Curated origami & geometry bank",
+  "placeholder": "e.g. Miura Fold",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Huzita-Hatori Axioms",
+      "tier": "too_clever",
+      "aliases": [
+        "huzita-justin axioms",
+        "origami axioms",
+        "seven origami axioms"
+      ],
+      "detail": "The 7 single-fold axioms defining all origami-constructible points — strictly stronger than compass & straightedge!"
+    },
+    {
+      "canonical": "Kawasaki's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "kawasaki-justin theorem",
+        "kawasaki theorem"
+      ],
+      "detail": "A single-vertex crease pattern folds flat iff the alternating angles sum to 180° each!"
+    },
+    {
+      "canonical": "Maekawa's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "maekawa-justin theorem",
+        "maekawa theorem"
+      ],
+      "detail": "At every flat-foldable interior vertex, |#Mountain − #Valley| = 2!"
+    },
+    {
+      "canonical": "Miura Fold",
+      "tier": "plankton",
+      "aliases": [
+        "miura-ori",
+        "miura ori"
+      ],
+      "detail": "Rigid-foldable parallelogram tessellation that opens in one pull — used on spacecraft solar arrays!"
+    },
+    {
+      "canonical": "Mountain Fold",
+      "tier": "plankton",
+      "aliases": [
+        "mountain crease"
+      ],
+      "detail": "Crease whose ridge points upward like a mountain peak!"
+    },
+    {
+      "canonical": "Valley Fold",
+      "tier": "plankton",
+      "aliases": [
+        "valley crease"
+      ],
+      "detail": "Crease that folds inward like a V-shaped valley!"
+    },
+    {
+      "canonical": "Crease Pattern",
+      "tier": "plankton",
+      "aliases": [
+        "cp"
+      ],
+      "detail": "Planar graph of all mountain and valley creases unfolded flat on the square!"
+    },
+    {
+      "canonical": "Flat-Foldability",
+      "tier": "too_clever",
+      "aliases": [
+        "flat foldability",
+        "flat folding"
+      ],
+      "detail": "Whether a crease pattern can be folded flat without self-intersection (NP-hard globally!)!"
+    },
+    {
+      "canonical": "Angle Trisection by Origami",
+      "tier": "too_clever",
+      "aliases": [
+        "origami angle trisection",
+        "abe's trisection"
+      ],
+      "detail": "Hisashi Abe's 1980 origami construction solving the classical Greek angle-trisection problem!"
+    },
+    {
+      "canonical": "Doubling the Cube by Origami",
+      "tier": "too_clever",
+      "aliases": [
+        "beloch fold",
+        "cube root of 2 origami",
+        "messer construction"
+      ],
+      "detail": "Folding ∛2 using Axiom 6 (common tangent to two parabolas)!"
+    },
+    {
+      "canonical": "Fold-and-Cut Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "fold and cut",
+        "erik demaine fold and cut"
+      ],
+      "detail": "ANY straight-line polygon can be cut from a single flat sheet of paper with ONE straight scissor cut!"
+    },
+    {
+      "canonical": "Hexaflexagon",
+      "tier": "plankton",
+      "aliases": [
+        "flexagon",
+        "trihexaflexagon",
+        "hexahexaflexagon"
+      ],
+      "detail": "Arthur Stone & Richard Feynman's folded paper hexagon revealing hidden faces when flexed!"
+    },
+    {
+      "canonical": "Paper Folding Sequence (Dragon Curve)",
+      "tier": "too_clever",
+      "aliases": [
+        "dragon curve",
+        "heighway dragon",
+        "paper folding sequence"
+      ],
+      "detail": "Folding a strip in half repeatedly and opening to 90° traces the fractal Heighway Dragon!"
+    },
+    {
+      "canonical": "A4 Paper Ratio (√2)",
+      "tier": "plankton",
+      "aliases": [
+        "iso 216",
+        "lichtenberg ratio",
+        "root 2 paper"
+      ],
+      "detail": "1 : √2 aspect ratio stays invariant every time you fold the sheet in half!"
+    },
+    {
+      "canonical": "Folding Paper 7 Times Myth",
+      "tier": "plankton",
+      "aliases": [
+        "britney gallivan",
+        "paper folding limit",
+        "fold 7 times"
+      ],
+      "detail": "High-schooler Britney Gallivan proved the exact thickness formula and folded toilet paper 12 times!"
+    },
+    {
+      "canonical": "Möbius Strip",
+      "tier": "plankton",
+      "aliases": [
+        "mobius strip",
+        "mobius band"
+      ],
+      "detail": "Half-twist paper loop with 1 side and 1 edge — cutting down the center yields a single longer loop!"
+    },
+    {
+      "canonical": "Origami Crane (Orizuru)",
+      "tier": "plankton",
+      "aliases": [
+        "paper crane",
+        "orizuru",
+        "crane"
+      ],
+      "detail": "Most famous traditional origami model — built from the Bird Base!"
+    },
+    {
+      "canonical": "Bird Base",
+      "tier": "plankton",
+      "aliases": [
+        "crane base"
+      ],
+      "detail": "Classic 4-flap origami base used for cranes and flapping birds!"
+    },
+    {
+      "canonical": "Waterbomb Base",
+      "tier": "plankton",
+      "aliases": [
+        "balloon base"
+      ],
+      "detail": "Triangular 4-flap base used for the inflatable paper waterbomb!"
+    },
+    {
+      "canonical": "Square Base",
+      "tier": "plankton",
+      "aliases": [
+        "preliminary fold",
+        "preliminary base"
+      ],
+      "detail": "Foundational folded square starting point for Bird and Frog bases!"
+    },
+    {
+      "canonical": "Modular Origami",
+      "tier": "plankton",
+      "aliases": [
+        "unit origami",
+        "sonobe unit",
+        "sonobe"
+      ],
+      "detail": "Interlocking multiple identical folded paper units (like Sonobe) into polyhedra!"
+    },
+    {
+      "canonical": "Rigid Origami",
+      "tier": "schooler",
+      "aliases": [
+        "rigid foldability"
+      ],
+      "detail": "Folding where every polygonal face stays completely flat and rigid like hinged metal plates!"
+    },
+    {
+      "canonical": "TreeMaker (Circle-River Packing)",
+      "tier": "schooler",
+      "aliases": [
+        "treemaker",
+        "robert lang",
+        "circle packing origami"
+      ],
+      "detail": "Robert Lang's algorithm turning any stick-figure tree into a full origami crease pattern via circle packing!"
+    },
+    {
+      "canonical": "Origami Tessellation",
+      "tier": "too_clever",
+      "aliases": [
+        "twist fold",
+        "tessellation fold"
+      ],
+      "detail": "Repeating geometric crease tiles folded from a single uncut sheet!"
+    },
+    {
+      "canonical": "Map Folding Problem",
+      "tier": "schooler",
+      "aliases": [
+        "stamp folding problem"
+      ],
+      "detail": "Open combinatorics problem: how many ways can an m × n grid of stamps be folded flat?"
+    },
+    {
+      "canonical": "Lill's Method",
+      "tier": "deep_cut",
+      "aliases": [
+        "beloch square",
+        "lill method"
+      ],
+      "detail": "Geometric turtle-path method solving real cubic equations — directly mirrored by Origami Axiom 6!"
+    },
+    {
+      "canonical": "Haga's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "haga theorem",
+        "origami thirds"
+      ],
+      "detail": "Folding one corner of a square to the midpoint of the opposite edge divides the side in exact ratios 1/3, 2/3, 1/6!"
+    },
+    {
+      "canonical": "Yoshizawa-Randlett System",
+      "tier": "rare",
+      "aliases": [
+        "origami diagram notation",
+        "dashed valley line"
+      ],
+      "detail": "Universal diagram language of dashed valley folds, dot-dash mountain folds, and arrows!"
+    },
+    {
+      "canonical": "Curved-Crease Origami",
+      "tier": "schooler",
+      "aliases": [
+        "curved folding",
+        "david huffman"
+      ],
+      "detail": "Folding along smooth curves to create developable 3D sculptures!"
+    },
+    {
+      "canonical": "Paper Airplane (Dart)",
+      "tier": "plankton",
+      "aliases": [
+        "paper plane",
+        "paper airplane"
+      ],
+      "detail": "Symmetric dihedral paper folds demonstrating aerodynamic lift and center of pressure!"
+    },
+    {
+      "canonical": "Alperin's Origami Field",
+      "tier": "krillion",
+      "aliases": [
+        "alperin field",
+        "origami constructible field"
+      ],
+      "detail": "Roger Alperin's exact algebraic characterization of the subfield of ℂ constructible by paper folding!"
+    }
+  ]
+}
