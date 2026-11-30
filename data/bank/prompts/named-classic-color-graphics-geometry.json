@@ -117,7 +117,8 @@
       "aliases": [
         "quaternion",
         "quaternions",
-        "slerp"
+        "slerp",
+        "quaternion rotation"
       ],
       "detail": "Unit 4D quaternions rotating 3D objects smoothly with zero gimbal lock!"
     },
@@ -153,7 +154,8 @@
       "aliases": [
         "lambertian shading",
         "diffuse shading",
-        "n dot l"
+        "n dot l",
+        "lambertian reflectance"
       ],
       "detail": "Matte brightness proportional to max(0, N · L) — cosine of the light angle!"
     },
@@ -162,7 +164,8 @@
       "tier": "too_clever",
       "aliases": [
         "blinn-phong",
-        "specular highlight"
+        "specular highlight",
+        "phong reflection model"
       ],
       "detail": "Ambient + diffuse + shiny specular reflection model with interpolated vertex normals!"
     },
@@ -181,7 +184,8 @@
       "aliases": [
         "bvh",
         "aabb",
-        "bounding box"
+        "bounding box",
+        "bounding volume hierarchy"
       ],
       "detail": "Tree of axis-aligned bounding boxes cutting ray-triangle intersection from O(N) to O(log N)!"
     },
@@ -256,7 +260,8 @@
       "aliases": [
         "cie xyz",
         "cie lab",
-        "oklab"
+        "oklab",
+        "cie xyz color space"
       ],
       "detail": "Horseshoe-shaped perceptual color space mapping human cone responses!"
     },
@@ -286,6 +291,15 @@
         "precomputed radiance transfer"
       ],
       "detail": "Orthonormal basis functions on the sphere compressing complex 360° sky illumination into ~9 coefficients!"
+    },
+    {
+      "canonical": "Ray-Triangle Intersection (Möller-Trumbore)",
+      "tier": "too_clever",
+      "aliases": [
+        "ray-triangle intersection",
+        "moller-trumbore"
+      ],
+      "detail": "Fast barycentric-coordinate test deciding where a 3D light ray pierces a mesh triangle!"
     }
   ]
 }

@@ -52,7 +52,8 @@
         "graeco-latin square",
         "orthogonal latin squares",
         "mols",
-        "36 officers problem"
+        "36 officers problem",
+        "euler's 36 officers square"
       ],
       "detail": "Two orthogonal Latin squares exist for EVERY order n ≠ 2, 6 (Bose-Shrikhande-Parker disproved Euler!)!"
     },
@@ -239,7 +240,8 @@
       "tier": "rare",
       "aliases": [
         "kirkman schoolgirl problem",
-        "sts(n)"
+        "sts(n)",
+        "kirkman's schoolgirl design"
       ],
       "detail": "3-element subsets covering every pair of n elements exactly once (exists iff n ≡ 1 or 3 mod 6)!"
     },
@@ -267,6 +269,14 @@
         "2d de bruijn array"
       ],
       "detail": "2D cyclic binary grid containing EVERY possible r × c submatrix exactly once!"
+    },
+    {
+      "canonical": "Most-Perfect Magic Square",
+      "tier": "rare",
+      "aliases": [
+        "most-perfect panmagic square"
+      ],
+      "detail": "4k×4k panmagic square where EVERY 2×2 sub-block sums to 2S/n and opposite pairs equal n²+1!"
     }
   ]
 }
