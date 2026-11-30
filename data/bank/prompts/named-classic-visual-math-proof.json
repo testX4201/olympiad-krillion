@@ -83,7 +83,8 @@
       "tier": "plankton",
       "aliases": [
         "mutilated chessboard",
-        "checkerboard coloring"
+        "checkerboard coloring",
+        "domino chessboard"
       ],
       "detail": "Removing two opposite corners leaves 32 white and 30 black squares — impossible to tile with dominoes!"
     },
@@ -92,7 +93,8 @@
       "tier": "plankton",
       "aliases": [
         "golden spiral",
-        "fibonacci squares"
+        "fibonacci squares",
+        "fibonacci squares tiling"
       ],
       "detail": "Quarter-circles inside 1×1, 1×1, 2×2, 3×3, 5×5, 8×8 squares showing F_1² + … + F_n² = F_n F_{n+1}!"
     },
@@ -101,7 +103,8 @@
       "tier": "too_clever",
       "aliases": [
         "sum of cubes visual",
-        "1^3 + 2^3 + ... = t_n^2"
+        "1^3 + 2^3 + ... = t_n^2",
+        "sum of cubes"
       ],
       "detail": "Tiling a T_n × T_n square with k copies of k × k squares proves ∑ k³ = (∑ k)²!"
     },
@@ -275,6 +278,41 @@
         "circle limit"
       ],
       "detail": "M.C. Escher's hyperbolic Poincaré disk tilings inspired by H.S.M. Coxeter!"
+    },
+    {
+      "canonical": "Binomial Square",
+      "tier": "plankton",
+      "aliases": [
+        "(a+b)^2 square",
+        "completing the square visual"
+      ],
+      "detail": "Partitioning an (a+b)×(a+b) square into a² + 2ab + b²!"
+    },
+    {
+      "canonical": "Difference of Squares Dissection",
+      "tier": "plankton",
+      "aliases": [
+        "difference of squares",
+        "a^2 - b^2 visual"
+      ],
+      "detail": "Cutting a b×b corner from an a×a square and sliding the strip forms an (a+b)×(a−b) rectangle!"
+    },
+    {
+      "canonical": "Geometric Series Triangle",
+      "tier": "too_clever",
+      "aliases": [
+        "1/4 + 1/16 + 1/64 = 1/3"
+      ],
+      "detail": "Subdividing an equilateral triangle into 4 smaller triangles visually proves 1/4 + 1/16 + 1/64 + … = 1/3!"
+    },
+    {
+      "canonical": "Napoleon's Theorem Diagram",
+      "tier": "too_clever",
+      "aliases": [
+        "napoleon's theorem",
+        "napoleon triangles"
+      ],
+      "detail": "Centers of equilateral triangles erected on the sides of ANY triangle ALWAYS form an equilateral triangle!"
     }
   ]
 }
