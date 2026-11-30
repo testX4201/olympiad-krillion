@@ -287,6 +287,16 @@
         "lp problem"
       ],
       "detail": "Optimize a linear objective subject to linear inequalities (Simplex method)!"
+    },
+    {
+      "canonical": "Minimum Enclosing Circle (Smallest-Circle Problem)",
+      "tier": "schooler",
+      "aliases": [
+        "minimum enclosing circle",
+        "smallest enclosing circle",
+        "welzl"
+      ],
+      "detail": "Find the smallest circle containing n points — solved in expected O(n) time by Welzl's randomized algorithm!"
     }
   ],
   "stripSuffixes": [

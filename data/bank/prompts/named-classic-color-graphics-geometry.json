@@ -320,6 +320,16 @@
         "blinn phong"
       ],
       "detail": "Halfway-vector specular shading optimization over Phong reflection used in OpenGL and Direct3D!"
+    },
+    {
+      "canonical": "Transformation Matrix (Model / View / Projection)",
+      "tier": "plankton",
+      "aliases": [
+        "transformation matrix",
+        "mvp matrix",
+        "4x4 matrix"
+      ],
+      "detail": "4×4 homogeneous matrices chaining translation, rotation, scaling, and perspective projection!"
     }
   ],
   "stripSuffixes": [

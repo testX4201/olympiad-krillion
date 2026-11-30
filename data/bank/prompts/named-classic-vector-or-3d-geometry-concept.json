@@ -291,6 +291,15 @@
         "plane"
       ],
       "detail": "Flat 2D surface ax + by + cz = d with normal vector (a, b, c)!"
+    },
+    {
+      "canonical": "Volume of a Parallelepiped (|a · (b × c)|)",
+      "tier": "plankton",
+      "aliases": [
+        "volume of parallelepiped",
+        "parallelepiped volume"
+      ],
+      "detail": "Absolute value of the scalar triple product / 3×3 determinant of the three edge vectors!"
     }
   ]
 }

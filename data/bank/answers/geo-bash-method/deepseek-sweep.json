@@ -76,5 +76,15 @@
       "area method"
     ],
     "detail": "Chou-Gao-Zhang's signed-area ratio method proving collinearity and concurrency algebraically!"
+  },
+  {
+    "canonical": "Inversion (Circle / Complex Inversion z ↦ 1/z̄)",
+    "tier": "plankton",
+    "aliases": [
+      "inversion",
+      "circle inversion",
+      "complex inversion"
+    ],
+    "detail": "Turns circles through the center into lines and tangencies into parallel lines!"
   }
 ]

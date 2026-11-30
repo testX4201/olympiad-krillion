@@ -39,7 +39,8 @@
         "Pythagoras's proof of irrationality of sqrt(2)",
         "Pythagorean proof of irrationality of sqrt(2)",
         "hippasus proof sqrt2 is irrational",
-        "hippasus proof"
+        "hippasus proof",
+        "hippasus sqrt2 irrational proof"
       ]
     },
     {
@@ -124,7 +125,8 @@
         "Furstenberg's topological proof",
         "furstenberg's topological proof of infinite primes",
         "furstenberg proof",
-        "furstenbergs topological proof of inf primes"
+        "furstenbergs topological proof of inf primes",
+        "furstenbergs topological proof of infinite primes"
       ]
     },
     {
@@ -150,7 +152,8 @@
       "detail": "1936 self-referential diagonalization proving undecidability of halting.",
       "aliases": [
         "Halting problem proof",
-        "turing's proof of the undecidability of the halting problem"
+        "turing's proof of the undecidability of the halting problem",
+        "turing halting problem proof"
       ]
     },
     {
@@ -211,7 +214,9 @@
       "tier": "too_clever",
       "detail": "Euler's 1735 infinite product of sin(x)/x proving sum 1/n^2 = pi^2/6.",
       "aliases": [
-        "Basel problem proof"
+        "Basel problem proof",
+        "eulers basel proof",
+        "euler's basel proof"
       ]
     },
     {
@@ -251,7 +256,8 @@
       "aliases": [
         "gauss's proof of fundamental theorem of algebra",
         "gauss fundamental theorem of algebra",
-        "gauss's first proof of the fundamental theorem of algebra"
+        "gauss's first proof of the fundamental theorem of algebra",
+        "gauss fundamental theorem of algebra proof"
       ],
       "detail": "Gauss's 1799 dissertation proving every nonconstant complex polynomial has a root."
     },
@@ -301,7 +307,9 @@
       "canonical": "Perelman's Proof of the Poincaré Conjecture",
       "tier": "plankton",
       "aliases": [
-        "poincare conjecture proof"
+        "poincare conjecture proof",
+        "perelmans poincare proof",
+        "perelman's poincare proof"
       ],
       "detail": "Ricci flow with surgery settling the only solved Clay Millennium Prize Problem (2003)!"
     },

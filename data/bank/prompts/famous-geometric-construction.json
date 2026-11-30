@@ -49,7 +49,8 @@
       "aliases": [
         "Angle trisection",
         "trisect an angle",
-        "trisect the angle"
+        "trisect the angle",
+        "trisect angle"
       ]
     },
     {
@@ -175,7 +176,9 @@
       "detail": "Transferring a given angle to a new vertex and ray.",
       "aliases": [
         "Angle copy",
-        "Copying an angle"
+        "Copying an angle",
+        "copy angle",
+        "copying an angle"
       ]
     },
     {
