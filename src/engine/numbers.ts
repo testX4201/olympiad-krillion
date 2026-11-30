@@ -1949,4 +1949,28 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 14 positive divisors.`);
     },
   },
+
+  power_of_fourteen: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 14 start at 14^0 = 1 (1, 14, 196, 2744, 38416, …).');
+      let x = n, k = 0n;
+      while (x % 14n === 0n) { x /= 14n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 14.`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 5n ? 'too_clever' : k <= 8n ? 'schooler' : k <= 12n ? 'rare' : k <= 20n ? 'deep_cut' : 'krillion';
+      return yes(tier, `14^${k} = ${n}.`);
+    },
+  },
+
+  power_of_fifteen: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 15 start at 15^0 = 1 (1, 15, 225, 3375, 50625, …).');
+      let x = n, k = 0n;
+      while (x % 15n === 0n) { x /= 15n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 15.`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 5n ? 'too_clever' : k <= 8n ? 'schooler' : k <= 12n ? 'rare' : k <= 20n ? 'deep_cut' : 'krillion';
+      return yes(tier, `15^${k} = ${n}.`);
+    },
+  },
 };

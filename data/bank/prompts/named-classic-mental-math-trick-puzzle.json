@@ -1,0 +1,290 @@
+{
+  "id": "named-classic-mental-math-trick-puzzle",
+  "title": "Name a classic mental-math trick, divisibility rule, or number puzzle",
+  "scopeNote": "Everyday arithmetic tricks & number puzzles (e.g. Casting Out Nines, Rule of 3, Rule of 11, Squaring Numbers Ending in 5, Multiplying by 11, Rule of 72, Doomsday Rule, 24 Game, Sudoku).",
+  "placeholder": "e.g. Casting Out Nines, Rule of 11, Rule of 72, Doomsday Rule, 24 Game, Sudoku...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Casting Out Nines",
+      "tier": "plankton",
+      "aliases": [
+        "mod 9 check",
+        "digital root check"
+      ],
+      "detail": "Check huge additions and multiplications by reducing every number modulo 9 (digit sum)!"
+    },
+    {
+      "canonical": "Divisibility Rule of 3",
+      "tier": "plankton",
+      "aliases": [
+        "rule of 3",
+        "divisibility by 3",
+        "digit sum rule"
+      ],
+      "detail": "A number is divisible by 3 iff the sum of its digits is divisible by 3 (since 10 ≡ 1 mod 3!)."
+    },
+    {
+      "canonical": "Divisibility Rule of 9",
+      "tier": "plankton",
+      "aliases": [
+        "rule of 9",
+        "divisibility by 9"
+      ],
+      "detail": "A number is divisible by 9 iff the sum of its digits is divisible by 9!"
+    },
+    {
+      "canonical": "Divisibility Rule of 11",
+      "tier": "plankton",
+      "aliases": [
+        "rule of 11",
+        "divisibility by 11",
+        "alternating digit sum"
+      ],
+      "detail": "Alternating sum of digits is divisible by 11 (since 10 ≡ −1 mod 11!)!"
+    },
+    {
+      "canonical": "Divisibility Rule of 2",
+      "tier": "plankton",
+      "aliases": [
+        "rule of 2",
+        "rule of 4",
+        "rule of 8",
+        "rule of 5",
+        "divisibility by 4",
+        "divisibility by 8"
+      ],
+      "detail": "Check the last 1, 2, or 3 digits for 2, 4, 8 (and last digit 0 or 5 for 5)!"
+    },
+    {
+      "canonical": "Divisibility Rule of 7",
+      "tier": "too_clever",
+      "aliases": [
+        "rule of 7",
+        "divisibility by 7",
+        "rule of 13"
+      ],
+      "detail": "Double the last digit and subtract from the rest — or take alternating 3-digit blocks (since 1001 = 7 × 11 × 13!)!"
+    },
+    {
+      "canonical": "Squaring Numbers Ending in 5",
+      "tier": "plankton",
+      "aliases": [
+        "squaring ending in 5",
+        "n5 squared"
+      ],
+      "detail": "(10n + 5)² = 100n(n + 1) + 25 — e.g. 65² = (6×7)25 = 4225 instantly!"
+    },
+    {
+      "canonical": "Multiplying by 11",
+      "tier": "plankton",
+      "aliases": [
+        "11 trick",
+        "multiply by 11"
+      ],
+      "detail": "Add adjacent digits of a number to multiply by 11 in one second (35 × 11 = 385)!"
+    },
+    {
+      "canonical": "Multiplying by 9",
+      "tier": "plankton",
+      "aliases": [
+        "9s finger trick",
+        "multiply by 9"
+      ],
+      "detail": "Multiply by 10 and subtract the number — or fold down the n-th finger!"
+    },
+    {
+      "canonical": "Difference of Squares Multiplication",
+      "tier": "plankton",
+      "aliases": [
+        "difference of squares trick",
+        "(a-b)(a+b)"
+      ],
+      "detail": "48 × 52 = 50² − 2² = 2496 — instant mental multiplication around a round midpoint!"
+    },
+    {
+      "canonical": "Rule of 72",
+      "tier": "plankton",
+      "aliases": [
+        "rule of 70",
+        "doubling time rule"
+      ],
+      "detail": "Years to double an investment at r% interest ≈ 72 / r (since 100 ln 2 ≈ 69.3, and 72 has 12 divisors!)!"
+    },
+    {
+      "canonical": "Doomsday Rule",
+      "tier": "schooler",
+      "aliases": [
+        "doomsday algorithm",
+        "day of the week algorithm"
+      ],
+      "detail": "John Conway's mental algorithm to compute the exact day of the week for ANY date in history in 2 seconds!"
+    },
+    {
+      "canonical": "Russian Peasant Multiplication",
+      "tier": "too_clever",
+      "aliases": [
+        "ancient egyptian multiplication",
+        "halve and double"
+      ],
+      "detail": "Halve one number and double the other — binary multiplication in disguise!"
+    },
+    {
+      "canonical": "Lattice Multiplication",
+      "tier": "plankton",
+      "aliases": [
+        "gelosia multiplication",
+        "chinese stick multiplication"
+      ],
+      "detail": "Diagonal grid method splitting multi-digit multiplication into single-digit cells."
+    },
+    {
+      "canonical": "Fermi Estimation",
+      "tier": "too_clever",
+      "aliases": [
+        "back of the envelope",
+        "order of magnitude estimation"
+      ],
+      "detail": "Enrico Fermi's art of nailing wild estimates (like piano tuners in Chicago!) to within a factor of 2!"
+    },
+    {
+      "canonical": "24 Game",
+      "tier": "plankton",
+      "aliases": [
+        "make 24",
+        "countdown numbers game"
+      ],
+      "detail": "Combine 4 numbers with +, −, ×, ÷ to make 24 (famous boss level: 3, 3, 8, 8 → 8/(3 − 8/3)!)!"
+    },
+    {
+      "canonical": "Sudoku",
+      "tier": "plankton",
+      "aliases": [
+        "number place",
+        "killer sudoku"
+      ],
+      "detail": "9 × 9 Latin-square logic puzzle — minimum clues for a unique solution is proven to be 17!"
+    },
+    {
+      "canonical": "KenKen",
+      "tier": "too_clever",
+      "aliases": [
+        "calcudoku",
+        "mathdoku"
+      ],
+      "detail": "Latin square combined with arithmetic target cages (+, −, ×, ÷)!"
+    },
+    {
+      "canonical": "Kakuro",
+      "tier": "too_clever",
+      "aliases": [
+        "cross sums"
+      ],
+      "detail": "Crossword puzzle with unique-digit sums from 1–9!"
+    },
+    {
+      "canonical": "FizzBuzz",
+      "tier": "plankton",
+      "aliases": [
+        "buzz"
+      ],
+      "detail": "Classic divisibility counting game replacing multiples of 3 with Fizz, 5 with Buzz, and 15 with FizzBuzz!"
+    },
+    {
+      "canonical": "Kaprekar's 6174 Routine",
+      "tier": "schooler",
+      "aliases": [
+        "6174 trick",
+        "kaprekar's routine"
+      ],
+      "detail": "Sort any 4-digit number descending minus ascending — ALWAYS reaches 6174 in at most 7 steps!"
+    },
+    {
+      "canonical": "1089 Trick",
+      "tier": "too_clever",
+      "aliases": [
+        "1089 magic"
+      ],
+      "detail": "Reverse a 3-digit number, subtract, reverse again, and add — ALWAYS equals 1089!"
+    },
+    {
+      "canonical": "Magic Square",
+      "tier": "plankton",
+      "aliases": [
+        "lo shu square"
+      ],
+      "detail": "n × n grid where every row, column, and diagonal sums to the exact same magic constant!"
+    },
+    {
+      "canonical": "Nim",
+      "tier": "plankton",
+      "aliases": [
+        "21 game",
+        "subtraction game"
+      ],
+      "detail": "Classic heap-removal mental math game solved completely by binary XOR!"
+    },
+    {
+      "canonical": "Repeated Squaring",
+      "tier": "schooler",
+      "aliases": [
+        "binary exponentiation",
+        "fast exponentiation"
+      ],
+      "detail": "Compute a^n mod m in O(log n) steps by squaring and multiplying according to binary digits of n!"
+    },
+    {
+      "canonical": "Synthetic Division",
+      "tier": "plankton",
+      "aliases": [
+        "horner's method",
+        "long division"
+      ],
+      "detail": "Lightning-fast polynomial division by (x − r) using only coefficients!"
+    },
+    {
+      "canonical": "Cross-Multiplication",
+      "tier": "plankton",
+      "aliases": [
+        "butterfly method"
+      ],
+      "detail": "a/b = c/d ⇔ ad = bc — instant fraction comparison and proportion solving!"
+    },
+    {
+      "canonical": "Trachtenberg System",
+      "tier": "rare",
+      "aliases": [
+        "vedic math",
+        "urdhva tiryagbhyam"
+      ],
+      "detail": "Rapid mental-arithmetic multiplication rules developed by Jakow Trachtenberg (and Vedic sutras)!"
+    },
+    {
+      "canonical": "Zeller's Congruence",
+      "tier": "rare",
+      "aliases": [
+        "zeller's formula"
+      ],
+      "detail": "Closed-form modular formula computing the day of the week for any Gregorian or Julian calendar date!"
+    },
+    {
+      "canonical": "Soroban / Abacus Flash Anzan",
+      "tier": "deep_cut",
+      "aliases": [
+        "flash anzan",
+        "mental abacus"
+      ],
+      "detail": "Visualizing a Japanese soroban abacus in your head to add fifteen 3-digit numbers flashed in 2 seconds!"
+    },
+    {
+      "canonical": "Karatsuba Trick",
+      "tier": "krillion",
+      "aliases": [
+        "3-multiplication trick"
+      ],
+      "detail": "Multiply two 2-part numbers using only THREE multiplications instead of four — breaks the O(n²) barrier!"
+    }
+  ]
+}
