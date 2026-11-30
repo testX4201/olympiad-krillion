@@ -490,5 +490,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('twenty_divisors'), '241').status).toBe('rejected');
     expect(matchAnswer(numPrompt('square_plus_four'), '125').status).toBe('accepted');
     expect(matchAnswer(numPrompt('square_plus_four'), '126').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_minus_four'), '45').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_minus_four'), '46').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('twenty_four_divisors'), '360').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('twenty_four_divisors'), '361').status).toBe('rejected');
   });
 });

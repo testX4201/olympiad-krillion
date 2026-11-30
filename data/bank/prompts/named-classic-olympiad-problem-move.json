@@ -1,0 +1,322 @@
+{
+  "id": "named-classic-olympiad-problem-move",
+  "title": "Name a classic algebraic, geo, or combo 'move' students reach for in an olympiad problem",
+  "scopeNote": "Go-to tactical moves (e.g. Factor It, Complete the Square, Substitute, Homogenize, Normalize, Telescope, Take Mod p, Color the Board, Chase Angles, Drop an Altitude, Invert).",
+  "placeholder": "e.g. Factor It, Complete the Square, Homogenize, Telescope, Color the Board, Chase Angles...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Factor It",
+      "tier": "plankton",
+      "aliases": [
+        "factor",
+        "factorize",
+        "factorization"
+      ],
+      "detail": "Move everything to one side and factor — solves half of all algebra & NT problems!"
+    },
+    {
+      "canonical": "Expand It",
+      "tier": "plankton",
+      "aliases": [
+        "expand",
+        "multiply out"
+      ],
+      "detail": "Sometimes brute-force expanding reveals massive cancellation!"
+    },
+    {
+      "canonical": "Complete the Square",
+      "tier": "plankton",
+      "aliases": [
+        "completing the square"
+      ],
+      "detail": "Rewrite as (x + a)² + c ≥ c to prove non-negativity or bound integer roots!"
+    },
+    {
+      "canonical": "Substitute / Change Variables",
+      "tier": "plankton",
+      "aliases": [
+        "substitute",
+        "substitution",
+        "change of variables",
+        "ravi substitution"
+      ],
+      "detail": "Replace ugly expressions (or triangle sides a = y+z, b = z+x, c = x+y!) with clean variables!"
+    },
+    {
+      "canonical": "Homogenize",
+      "tier": "too_clever",
+      "aliases": [
+        "homogenization"
+      ],
+      "detail": "Multiply terms by (a + b + c) or (abc)^{1/3} until every term in an inequality has the exact same degree!"
+    },
+    {
+      "canonical": "Normalize",
+      "tier": "too_clever",
+      "aliases": [
+        "normalization",
+        "wlog a+b+c=1",
+        "wlog abc=1"
+      ],
+      "detail": "Use homogeneity to scale variables so a + b + c = 1 (or abc = 1) for free!"
+    },
+    {
+      "canonical": "Telescope",
+      "tier": "plankton",
+      "aliases": [
+        "telescoping",
+        "telescoping sum",
+        "telescoping product"
+      ],
+      "detail": "Split terms as f(k) − f(k+1) so the entire middle collapses!"
+    },
+    {
+      "canonical": "Take Modulo p",
+      "tier": "plankton",
+      "aliases": [
+        "mod p",
+        "reduce mod n",
+        "check mod 4",
+        "check mod 3",
+        "check mod 8"
+      ],
+      "detail": "Check squares mod 4 (0 or 1!) or cubes mod 9 (0, ±1!) to kill Diophantine equations in 2 lines!"
+    },
+    {
+      "canonical": "Check Parity",
+      "tier": "plankton",
+      "aliases": [
+        "parity",
+        "mod 2",
+        "odd and even"
+      ],
+      "detail": "First instinct on EVERY combo and NT problem: look modulo 2!"
+    },
+    {
+      "canonical": "Color the Board",
+      "tier": "plankton",
+      "aliases": [
+        "chessboard coloring",
+        "coloring",
+        "stripe coloring"
+      ],
+      "detail": "Alternating black/white (or 3-color!) tiles instantly kills impossible domino/tromino tilings!"
+    },
+    {
+      "canonical": "Order the Variables",
+      "tier": "plankton",
+      "aliases": [
+        "wlog a >= b >= c",
+        "sort the variables"
+      ],
+      "detail": "For symmetric expressions, assume x_1 ≥ x_2 ≥ … ≥ x_n immediately!"
+    },
+    {
+      "canonical": "Pick an Extremal Element",
+      "tier": "too_clever",
+      "aliases": [
+        "take the maximum",
+        "take the minimum",
+        "extremal principle"
+      ],
+      "detail": "Grab the largest number, longest path, or smallest counterexample and squeeze a contradiction!"
+    },
+    {
+      "canonical": "Induct on n",
+      "tier": "plankton",
+      "aliases": [
+        "induction",
+        "strong induction"
+      ],
+      "detail": "Prove base case n = 1 and peel off one element to reduce n to n − 1!"
+    },
+    {
+      "canonical": "Assume Contradiction",
+      "tier": "plankton",
+      "aliases": [
+        "contradiction",
+        "bwoc"
+      ],
+      "detail": "Suppose the opposite holds and derive 1 = 0!"
+    },
+    {
+      "canonical": "Count Two Ways",
+      "tier": "plankton",
+      "aliases": [
+        "double counting",
+        "bijection"
+      ],
+      "detail": "Count the same set of pairs by rows and by columns to get an instant identity or bound!"
+    },
+    {
+      "canonical": "Chase Angles",
+      "tier": "plankton",
+      "aliases": [
+        "angle chase",
+        "angle chasing"
+      ],
+      "detail": "Hunt for cyclic quadrilaterals and equal inscribed angles until the diagram cracks open!"
+    },
+    {
+      "canonical": "Drop an Altitude",
+      "tier": "plankton",
+      "aliases": [
+        "draw altitude",
+        "drop perpendicular"
+      ],
+      "detail": "Creates right triangles and cyclic quads (diameters!) out of thin air!"
+    },
+    {
+      "canonical": "Draw the Circumcircle",
+      "tier": "plankton",
+      "aliases": [
+        "add circumcircle",
+        "find cyclic quad"
+      ],
+      "detail": "Spot four concyclic points to unlock inscribed angles and Power of a Point!"
+    },
+    {
+      "canonical": "Reflect Across a Line",
+      "tier": "plankton",
+      "aliases": [
+        "reflect",
+        "unfold",
+        "reflection"
+      ],
+      "detail": "Straightens broken shortest paths (Heron's reflection!) and mirrors orthocenter H onto the circumcircle!"
+    },
+    {
+      "canonical": "Rotate the Diagram",
+      "tier": "plankton",
+      "aliases": [
+        "rotate 60 degrees",
+        "rotate 90 degrees",
+        "rotation"
+      ],
+      "detail": "Standard move whenever an equilateral triangle or square sits on a triangle's sides!"
+    },
+    {
+      "canonical": "Invert the Diagram",
+      "tier": "too_clever",
+      "aliases": [
+        "invert",
+        "circle inversion",
+        "sqrt(bc) inversion"
+      ],
+      "detail": "When 3+ circles pass through one point, invert there to turn all of them into straight lines!"
+    },
+    {
+      "canonical": "Add a Phantom Point",
+      "tier": "too_clever",
+      "aliases": [
+        "phantom point"
+      ],
+      "detail": "Define X' by the property you WANT, then prove X' = X by uniqueness!"
+    },
+    {
+      "canonical": "Pair Up Terms",
+      "tier": "plankton",
+      "aliases": [
+        "pairing",
+        "involution",
+        "reverse and add"
+      ],
+      "detail": "Gauss's 1 + 100, 2 + 99 trick (and Wilson's Theorem inverse pairing!)!"
+    },
+    {
+      "canonical": "Clear Denominators",
+      "tier": "plankton",
+      "aliases": [
+        "cross multiply",
+        "multiply through"
+      ],
+      "detail": "Turn ugly rational equations into clean polynomials!"
+    },
+    {
+      "canonical": "Take Logs",
+      "tier": "plankton",
+      "aliases": [
+        "take logarithm",
+        "exponentiate"
+      ],
+      "detail": "Converts monstrous products and towers of exponents into clean sums!"
+    },
+    {
+      "canonical": "Square Both Sides",
+      "tier": "plankton",
+      "aliases": [
+        "isolate radical"
+      ],
+      "detail": "Eliminates square roots (just remember to check for extraneous roots afterward!)."
+    },
+    {
+      "canonical": "Bound It",
+      "tier": "plankton",
+      "aliases": [
+        "squeeze",
+        "sandwich",
+        "estimate"
+      ],
+      "detail": "Trap an integer strictly between n² and (n+1)² to prove it CANNOT be a perfect square!"
+    },
+    {
+      "canonical": "Plug In 0 and 1",
+      "tier": "plankton",
+      "aliases": [
+        "plug in x=0",
+        "test x=y",
+        "fe substitution"
+      ],
+      "detail": "First 10 seconds of EVERY functional equation: plug in x = 0, y = 0, x = y, x = −y!"
+    },
+    {
+      "canonical": "Lift the Exponent",
+      "tier": "schooler",
+      "aliases": [
+        "lte",
+        "take v_p"
+      ],
+      "detail": "Apply v_p(x^n − y^n) to turn exponential Diophantine divisibility into linear equations!"
+    },
+    {
+      "canonical": "Symmetrize / Average",
+      "tier": "schooler",
+      "aliases": [
+        "average over permutations",
+        "smoothing"
+      ],
+      "detail": "Replace two variables by their average (smoothing!) to push an inequality toward equality!"
+    },
+    {
+      "canonical": "Project onto a Line",
+      "tier": "rare",
+      "aliases": [
+        "projective transformation",
+        "send line to infinity"
+      ],
+      "detail": "Send a messy line to the line at infinity to make two intersections magically parallel!"
+    },
+    {
+      "canonical": "Vieta Jump",
+      "tier": "deep_cut",
+      "aliases": [
+        "vieta jumping",
+        "root flipping"
+      ],
+      "detail": "Fix one variable, treat the Diophantine equation as a quadratic in the other, and flip to the smaller root!"
+    },
+    {
+      "canonical": "Push to the Boundary",
+      "tier": "krillion",
+      "aliases": [
+        "uvv",
+        "uvw method",
+        "mixing variables"
+      ],
+      "detail": "Hold u = a+b+c and v = ab+bc+ca fixed while sliding w = abc to its extreme (two variables equal or one = 0)!"
+    }
+  ]
+}

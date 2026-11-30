@@ -1,0 +1,277 @@
+{
+  "id": "named-classic-formal-logic-concept",
+  "title": "Name a classic concept in formal logic, truth tables, or deductive reasoning",
+  "scopeNote": "Core logic terms (e.g. Converse, Inverse, Contrapositive, Tautology, Contradiction, Counterexample, Vacuous Truth, Necessary Condition, Sufficient Condition, Modus Ponens).",
+  "placeholder": "e.g. Converse, Inverse, Contrapositive, Tautology, Contradiction, Modus Ponens...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Proposition",
+      "tier": "plankton",
+      "aliases": [
+        "statement",
+        "predicate"
+      ],
+      "detail": "Declarative sentence that is unambiguously either True or False."
+    },
+    {
+      "canonical": "Truth Table",
+      "tier": "plankton",
+      "aliases": [
+        "truth value"
+      ],
+      "detail": "Complete table evaluating a logical formula across all 2^n True/False assignments!"
+    },
+    {
+      "canonical": "Negation",
+      "tier": "plankton",
+      "aliases": [
+        "not",
+        "logical not"
+      ],
+      "detail": "¬P flips True to False and False to True."
+    },
+    {
+      "canonical": "Conjunction",
+      "tier": "plankton",
+      "aliases": [
+        "logical and",
+        "and"
+      ],
+      "detail": "P ∧ Q is true iff BOTH P and Q are true."
+    },
+    {
+      "canonical": "Disjunction",
+      "tier": "plankton",
+      "aliases": [
+        "logical or",
+        "or",
+        "exclusive or",
+        "xor"
+      ],
+      "detail": "P ∨ Q is true iff at least one of P, Q is true."
+    },
+    {
+      "canonical": "Implication",
+      "tier": "plankton",
+      "aliases": [
+        "conditional",
+        "if-then",
+        "material implication"
+      ],
+      "detail": "P ⇒ Q is false ONLY when P is true and Q is false!"
+    },
+    {
+      "canonical": "Biconditional",
+      "tier": "plankton",
+      "aliases": [
+        "if and only if",
+        "iff"
+      ],
+      "detail": "P ⇔ Q is true iff P and Q have the EXACT same truth value!"
+    },
+    {
+      "canonical": "Converse",
+      "tier": "plankton",
+      "aliases": [
+        "q implies p"
+      ],
+      "detail": "Reversing P ⇒ Q to Q ⇒ P (NOT automatically equivalent to the original!)."
+    },
+    {
+      "canonical": "Inverse",
+      "tier": "plankton",
+      "aliases": [
+        "not p implies not q"
+      ],
+      "detail": "Negating both sides of P ⇒ Q to ¬P ⇒ ¬Q (logically equivalent to the converse!)."
+    },
+    {
+      "canonical": "Contrapositive",
+      "tier": "plankton",
+      "aliases": [
+        "not q implies not p"
+      ],
+      "detail": "¬Q ⇒ ¬P — ALWAYS logically equivalent to P ⇒ Q!"
+    },
+    {
+      "canonical": "Tautology",
+      "tier": "plankton",
+      "aliases": [
+        "always true",
+        "law of excluded middle"
+      ],
+      "detail": "Compound statement that evaluates to TRUE in EVERY row of its truth table (e.g. P ∨ ¬P)!"
+    },
+    {
+      "canonical": "Contradiction",
+      "tier": "plankton",
+      "aliases": [
+        "always false",
+        "absurdity"
+      ],
+      "detail": "Statement that evaluates to FALSE in EVERY row of its truth table (e.g. P ∧ ¬P)!"
+    },
+    {
+      "canonical": "Contingency",
+      "tier": "too_clever",
+      "aliases": [
+        "satisfiable"
+      ],
+      "detail": "Statement that is true in some truth-table rows and false in others."
+    },
+    {
+      "canonical": "Logical Equivalence",
+      "tier": "plankton",
+      "aliases": [
+        "equivalent statements"
+      ],
+      "detail": "Two formulas with identical columns in their truth tables."
+    },
+    {
+      "canonical": "Counterexample",
+      "tier": "plankton",
+      "aliases": [
+        "disproof by example"
+      ],
+      "detail": "A single concrete instance making P true and Q false — instantly destroys a universal claim!"
+    },
+    {
+      "canonical": "Vacuous Truth",
+      "tier": "too_clever",
+      "aliases": [
+        "vacuously true"
+      ],
+      "detail": "'Every element of the empty set is a purple dragon' is TRUE because no counterexample exists!"
+    },
+    {
+      "canonical": "Necessary Condition",
+      "tier": "plankton",
+      "aliases": [
+        "only if"
+      ],
+      "detail": "In P ⇒ Q, Q is NECESSARY for P (if Q fails, P cannot hold)."
+    },
+    {
+      "canonical": "Sufficient Condition",
+      "tier": "plankton",
+      "aliases": [
+        "if"
+      ],
+      "detail": "In P ⇒ Q, P is SUFFICIENT for Q (having P guarantees Q)."
+    },
+    {
+      "canonical": "Modus Ponens",
+      "tier": "too_clever",
+      "aliases": [
+        "detachment",
+        "affirming the antecedent"
+      ],
+      "detail": "From P and (P ⇒ Q), conclude Q — the #1 rule of deductive inference!"
+    },
+    {
+      "canonical": "Modus Tollens",
+      "tier": "too_clever",
+      "aliases": [
+        "denying the consequent"
+      ],
+      "detail": "From ¬Q and (P ⇒ Q), conclude ¬P!"
+    },
+    {
+      "canonical": "Syllogism",
+      "tier": "plankton",
+      "aliases": [
+        "hypothetical syllogism",
+        "disjunctive syllogism"
+      ],
+      "detail": "Chaining (P ⇒ Q) and (Q ⇒ R) to conclude (P ⇒ R)!"
+    },
+    {
+      "canonical": "Universal Quantifier",
+      "tier": "plankton",
+      "aliases": [
+        "for all"
+      ],
+      "detail": "∀x P(x) asserts P(x) holds for EVERY x in the domain."
+    },
+    {
+      "canonical": "Existential Quantifier",
+      "tier": "plankton",
+      "aliases": [
+        "there exists",
+        "unique existence"
+      ],
+      "detail": "∃x P(x) asserts at least one x satisfies P(x) (and ∃!x means EXACTLY ONE!)."
+    },
+    {
+      "canonical": "Conjunctive Normal Form",
+      "tier": "schooler",
+      "aliases": [
+        "cnf",
+        "disjunctive normal form",
+        "dnf"
+      ],
+      "detail": "Standardized AND-of-ORs (CNF) or OR-of-ANDs (DNF) — input format of SAT solvers!"
+    },
+    {
+      "canonical": "Soundness",
+      "tier": "schooler",
+      "aliases": [
+        "sound"
+      ],
+      "detail": "Every provable theorem in the formal system is actually TRUE!"
+    },
+    {
+      "canonical": "Completeness",
+      "tier": "schooler",
+      "aliases": [
+        "complete",
+        "godel completeness"
+      ],
+      "detail": "Every true statement in the system has a formal proof (holds for first-order logic, fails for arithmetic!)."
+    },
+    {
+      "canonical": "Consistency",
+      "tier": "too_clever",
+      "aliases": [
+        "consistent"
+      ],
+      "detail": "Impossible to prove both P and ¬P inside the axiom system!"
+    },
+    {
+      "canonical": "Decidability",
+      "tier": "schooler",
+      "aliases": [
+        "decidable",
+        "undecidable"
+      ],
+      "detail": "Whether an algorithm exists that always halts with the right Yes/No answer!"
+    },
+    {
+      "canonical": "Principle of Explosion",
+      "tier": "rare",
+      "aliases": [
+        "ex falso quodlibet"
+      ],
+      "detail": "From a single contradiction (P ∧ ¬P), classical logic can prove ANYTHING!"
+    },
+    {
+      "canonical": "Skolemization",
+      "tier": "deep_cut",
+      "aliases": [
+        "skolem normal form"
+      ],
+      "detail": "Eliminates existential quantifiers by introducing Skolem functions — core step of automated theorem proving!"
+    },
+    {
+      "canonical": "Curry-Howard Correspondence",
+      "tier": "krillion",
+      "aliases": [
+        "propositions as types"
+      ],
+      "detail": "Profound duality: logical propositions ARE computer types, and mathematical proofs ARE computer programs!"
+    }
+  ]
+}

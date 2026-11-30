@@ -2026,4 +2026,30 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${s}² + 4${note}.`);
     },
   },
+
+  square_minus_four: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 5n) return no('Numbers of the form k² − 4 (k ≥ 3) start at 5 (5, 12, 21, 32, 45, 60, …).');
+      const s = isqrt(n + 4n);
+      if (s * s !== n + 4n || s < 3n) return no(`${n} + 4 = ${n + 4n} is not a perfect square ≥ 9.`);
+      const note = s === 3n ? ' (the ONLY prime of the form k² − 4!)' : ` = (${s - 2n})(${s + 2n})`;
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² − 4${note}.`);
+    },
+  },
+
+  twenty_four_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 360n) return no('Smallest positive integer with 24 positive divisors is 360 = 2³ × 3² × 5 (degrees in a circle!).');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 24) return no(`${n} has ${tau} positive divisors, not 24.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 660n ? 'plankton' : n <= 2500n ? 'too_clever' : n <= 25000n ? 'schooler' : n <= 500000n ? 'rare' : n <= 10000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 24 positive divisors.`);
+    },
+  },
 };
