@@ -1,0 +1,254 @@
+{
+  "id": "named-imo-problem-archetype",
+  "title": "Name a classic IMO or olympiad problem archetype",
+  "scopeNote": "Recurring olympiad problem styles across Algebra, Combinatorics, Geometry, and Number Theory (e.g. Functional Equation, Cyclic Inequality, Grid Coloring).",
+  "placeholder": "e.g. Functional Equation, Cyclic Inequality, Grid Coloring...",
+  "pack": "imo_lore",
+  "dailySlot": "imo_history",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Functional Equation",
+      "tier": "plankton",
+      "aliases": [
+        "fe",
+        "functional equations"
+      ],
+      "detail": "Find all functions f satisfying an algebraic identity (classic IMO P1/P4 staple!)."
+    },
+    {
+      "canonical": "Cyclic Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "symmetric inequality",
+        "olympiad inequality"
+      ],
+      "detail": "Prove an inequality for positive reals with a, b, c (AM-GM, Cauchy, Schur, Jensen!)."
+    },
+    {
+      "canonical": "Diophantine Equation",
+      "tier": "plankton",
+      "aliases": [
+        "integer equation",
+        "exponential diophantine"
+      ],
+      "detail": "Find all integer solutions to an equation like a^b + b^a = c^2."
+    },
+    {
+      "canonical": "Grid Coloring",
+      "tier": "plankton",
+      "aliases": [
+        "chessboard coloring",
+        "board coloring"
+      ],
+      "detail": "Coloring squares of an m×n grid to prove impossibility or bound tilings."
+    },
+    {
+      "canonical": "Angle Chasing",
+      "tier": "plankton",
+      "aliases": [
+        "synthetic geometry",
+        "cyclic quadrilateral chase"
+      ],
+      "detail": "Proving concyclicity, collinearity, or tangency via inscribed angles and similarities."
+    },
+    {
+      "canonical": "Polynomial Divisibility",
+      "tier": "too_clever",
+      "aliases": [
+        "integer polynomial",
+        "polynomial nt"
+      ],
+      "detail": "Using a − b | P(a) − P(b) and prime divisors to pin down all integer polynomials."
+    },
+    {
+      "canonical": "Invariant Game",
+      "tier": "too_clever",
+      "aliases": [
+        "monovariant",
+        "process termination",
+        "invariant problem"
+      ],
+      "detail": "Board/chip process where an invariant or monovariant proves termination or impossibility."
+    },
+    {
+      "canonical": "Combinatorial Game",
+      "tier": "too_clever",
+      "aliases": [
+        "two-player game",
+        "winning strategy"
+      ],
+      "detail": "Alice and Bob take turns — prove who has a winning strategy (pairing, symmetry, strategy stealing!)."
+    },
+    {
+      "canonical": "Extremal Graph Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "graph theory",
+        "ramsey problem"
+      ],
+      "detail": "Bounding edges, cliques, or matchings in graphs (Turán, Mantel, Hall, Ramsey)."
+    },
+    {
+      "canonical": "Double Counting",
+      "tier": "too_clever",
+      "aliases": [
+        "incidence counting"
+      ],
+      "detail": "Counting pairs (x, y) in two ways and applying Cauchy-Schwarz to get a sharp bound."
+    },
+    {
+      "canonical": "Sequence Recurrence",
+      "tier": "too_clever",
+      "aliases": [
+        "sequence problem",
+        "integer sequence"
+      ],
+      "detail": "Proving periodicity, divisibility, or boundedness of a recursively defined sequence."
+    },
+    {
+      "canonical": "Vieta Jumping",
+      "tier": "schooler",
+      "aliases": [
+        "root flipping"
+      ],
+      "detail": "Descending to a minimal solution via quadratic roots — immortalized by IMO 1988 P6!"
+    },
+    {
+      "canonical": "Lifting the Exponent",
+      "tier": "schooler",
+      "aliases": [
+        "lte",
+        "p-adic valuation"
+      ],
+      "detail": "Tracking v_p(a^n − b^n) to crush exponential Diophantine equations."
+    },
+    {
+      "canonical": "Circle Inversion",
+      "tier": "schooler",
+      "aliases": [
+        "inversion geometry"
+      ],
+      "detail": "Transforming tangled circles into straight lines to solve hard G3/G6 problems."
+    },
+    {
+      "canonical": "Combinatorial Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "discrete geometry",
+        "point configuration"
+      ],
+      "detail": "Convex hulls, lines, and distances among n points in the plane (Sylvester-Gallai, Erdős-Szekeres)."
+    },
+    {
+      "canonical": "Barycentric Bash",
+      "tier": "schooler",
+      "aliases": [
+        "bary bash",
+        "coordinate bash"
+      ],
+      "detail": "Converting a triangle geometry problem into homogeneous coordinates."
+    },
+    {
+      "canonical": "Complex Bash",
+      "tier": "schooler",
+      "aliases": [
+        "unit circle bash"
+      ],
+      "detail": "Putting the circumcircle on the unit circle |z| = 1 and grinding with conjugates."
+    },
+    {
+      "canonical": "Probabilistic Method",
+      "tier": "rare",
+      "aliases": [
+        "expectation existence",
+        "linearity of expectation"
+      ],
+      "detail": "Proving a combinatorial configuration exists because E[X] > 0!"
+    },
+    {
+      "canonical": "Projective Geometry",
+      "tier": "rare",
+      "aliases": [
+        "harmonic bundle",
+        "pole and polar"
+      ],
+      "detail": "Using cross-ratios, Pascal/Brianchon, and Brokard's theorem on hard geometry."
+    },
+    {
+      "canonical": "Spiral Similarity",
+      "tier": "rare",
+      "aliases": [
+        "miquel point"
+      ],
+      "detail": "Pairing similar triangles via a center of rotation + dilation."
+    },
+    {
+      "canonical": "Algorithmic Construction",
+      "tier": "rare",
+      "aliases": [
+        "interactive problem",
+        "coin weighing"
+      ],
+      "detail": "Minimize the number of queries/weighings/moves to guarantee a target state."
+    },
+    {
+      "canonical": "Covering / Packing",
+      "tier": "rare",
+      "aliases": [
+        "tiling problem"
+      ],
+      "detail": "Can an m×n board be tiled by trominoes, dominoes, or L-tetrominoes?"
+    },
+    {
+      "canonical": "Quadratic Residues",
+      "tier": "schooler",
+      "aliases": [
+        "legendre symbol nt",
+        "quadratic reciprocity"
+      ],
+      "detail": "Ruling out integer solutions using primes p ≡ 3 (mod 4) and Legendre symbols."
+    },
+    {
+      "canonical": "Polynomial Method",
+      "tier": "deep_cut",
+      "aliases": [
+        "combinatorial nullstellensatz"
+      ],
+      "detail": "Alon's Combinatorial Nullstellensatz or Chevalley-Warning on C6/C7 problems."
+    },
+    {
+      "canonical": "Moving Points",
+      "tier": "deep_cut",
+      "aliases": [
+        "projective animation",
+        "degree counting geometry"
+      ],
+      "detail": "Varying a point along a circle/line and checking a degree-2 projective map at 3 special positions!"
+    },
+    {
+      "canonical": "Pell Equation Descent",
+      "tier": "deep_cut",
+      "aliases": [
+        "pell nt"
+      ],
+      "detail": "Generating infinitely many solutions or proving none via x² − Dy² = 1."
+    },
+    {
+      "canonical": "Zsigmondy Prime Bash",
+      "tier": "krillion",
+      "aliases": [
+        "primitive prime divisor"
+      ],
+      "detail": "Invoking Zsigmondy's theorem to find a brand-new prime factor of a^n − b^n."
+    },
+    {
+      "canonical": "Beatty / Sturmian Sequence",
+      "tier": "krillion",
+      "aliases": [
+        "floor sequence"
+      ],
+      "detail": "Floor-function partitioning ⌊nα⌋ and ⌊nβ⌋ with 1/α + 1/β = 1."
+    }
+  ]
+}

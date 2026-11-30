@@ -1023,4 +1023,22 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} is divisible by ${p1[0]} ≡ 1 (mod 4) — valid Pythagorean hypotenuse!`);
     },
   },
+
+  sum_of_two_powers_of_two: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 3n) return no('Sums of two distinct powers of 2 start at 2^1 + 2^0 = 3.');
+      const bin = n.toString(2);
+      const bits: number[] = [];
+      for (let i = 0; i < bin.length; i++) {
+        if (bin[i] === '1') bits.push(bin.length - 1 - i);
+      }
+      if (bits.length !== 2) {
+        return no(`${n} = ${bin}₂ has ${bits.length} one-bits in binary, not 2.`);
+      }
+      const [a, b] = bits;
+      const tier: Tier = a <= 4 ? 'plankton' : a <= 7 ? 'too_clever' : a <= 11 ? 'schooler' : a <= 16 ? 'rare' : a <= 24 ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 2^${a} + 2^${b} (${bin}₂).`);
+    },
+  },
 };

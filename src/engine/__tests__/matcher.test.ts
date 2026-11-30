@@ -354,5 +354,7 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('not_sum_of_three_squares'), '29').status).toBe('rejected');
     expect(matchAnswer(numPrompt('pythagorean_hypotenuse'), '65').status).toBe('accepted');
     expect(matchAnswer(numPrompt('pythagorean_hypotenuse'), '21').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sum_of_two_powers_of_two'), '1025').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sum_of_two_powers_of_two'), '7').status).toBe('rejected');
   });
 });
