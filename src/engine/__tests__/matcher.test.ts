@@ -615,4 +615,56 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('one_hundred_twenty_eight_divisors'), '83160').status).toBe('accepted');
     expect(matchAnswer(numPrompt('one_hundred_twenty_eight_divisors'), '83161').status).toBe('rejected');
   });
+
+  it('accepts leading "the" and possessive apostrophe-s variations in text mode', () => {
+    const p: Prompt = {
+      id: 't-poss',
+      title: 'Test',
+      scopeNote: '',
+      sourceLabel: '',
+      placeholder: '',
+      pack: 'theorems',
+      dailySlot: 'theory',
+      matchMode: 'text',
+      answers: [
+        { id: '1', canonical: "Euler's Theorem", tier: 'plankton', detail: '' },
+        { id: '2', canonical: 'Pigeonhole Principle', tier: 'plankton', detail: '' },
+      ],
+    };
+    expect(matchAnswer(p, 'Euler Theorem').status).toBe('accepted');
+    expect(matchAnswer(p, "The Euler's Theorem").status).toBe('accepted');
+    expect(matchAnswer(p, 'The Pigeonhole Principle').status).toBe('accepted');
+  });
+
+  it('uses prompt-accurate rejection hints for non-prime USAMO and non-killer IMO prompts', () => {
+    const usamoGeo: Prompt = {
+      id: 'usamo-triangle-hunter',
+      title: 'USAMO Triangle',
+      scopeNote: '',
+      sourceLabel: '',
+      placeholder: 'e.g. 2019 P2',
+      pack: 'problem_hunter',
+      dailySlot: 'problem_hunter_2',
+      matchMode: 'usamo_code',
+      answers: [{ id: '1', canonical: '2019 P2', tier: 'plankton', detail: '' }],
+    };
+    const r1 = matchAnswer(usamoGeo, '2020 P1', { usamo: { '2020 P1': { year: 2020, num: 1 } }, imo: {}, imosl: {} });
+    expect(r1.status).toBe('rejected');
+    if (r1.status === 'rejected') expect(r1.hint).not.toContain('prime');
+
+    const imoGeo: Prompt = {
+      id: 'imo-geometry-hunter',
+      title: 'IMO Geometry',
+      scopeNote: 'Any IMO geometry problem.',
+      sourceLabel: '',
+      placeholder: 'e.g. 2011 P6',
+      pack: 'problem_hunter',
+      dailySlot: 'problem_hunter_2',
+      matchMode: 'imo_code',
+      answers: [{ id: '1', canonical: '2011 P6', tier: 'plankton', detail: '' }],
+    };
+    const r2 = matchAnswer(imoGeo, '2020 P1', { imo: { '2020 P1': { year: 2020, num: 1, proposerCountry: 'POL', perfectSolves: 200 } }, imosl: {}, usamo: {} });
+    expect(r2.status).toBe('rejected');
+    if (r2.status === 'rejected') expect(r2.hint).not.toContain('< 15');
+  });
 });

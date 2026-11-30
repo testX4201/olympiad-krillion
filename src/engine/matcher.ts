@@ -67,6 +67,11 @@ function buildCandidates(prompt: Prompt): Candidate[] {
     for (const f of forms) {
       const variants = new Set<string>();
       variants.add(f);
+      // possessive-agnostic & leading-"the"-agnostic variants for text mode
+      const noPoss = f.replace(/['’]s\b/gi, '');
+      if (noPoss !== f) variants.add(noPoss);
+      const noThe = f.replace(/^the\s+/i, '');
+      if (noThe !== f && noThe.length >= 3) variants.add(noThe);
       // suffix-stripped variants for text mode
       if (prompt.stripSuffixes) {
         let base = f.toLowerCase().replace(/^the\s+/, '');
@@ -75,7 +80,7 @@ function buildCandidates(prompt: Prompt): Candidate[] {
           if (base.endsWith(' ' + sfx)) {
             const cut = base.slice(0, base.length - sfx.length).trim();
             variants.add(cut);
-            variants.add(cut.replace(/'s$/, ''));
+            variants.add(cut.replace(/['’]s$/, ''));
             variants.add(cut.replace(/s$/, ''));
           }
         }
@@ -151,13 +156,14 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
   const nIn = normalizeText(rawInput);
   const rIn = rawLower(rawInput);
   if (!nIn && !rIn) return { status: 'rejected', hint: 'Type an answer first!' };
-  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized
+  const altIn = normalizeText(rawInput.replace(/['’]s\b/gi, '').replace(/^the\s+/i, ''));
+  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then possessive/leading-the stripped
   for (const c of cands) {
-    if (c.raw === rIn || c.key === nIn) {
+    if (c.raw === rIn || c.key === nIn || (altIn.length >= 3 && c.key === altIn)) {
       return { status: 'accepted', entry: c.entry, matchKind: 'exact' };
     }
   }
-  return fuzzyText(prompt, nIn, cands);
+  return fuzzyText(prompt, altIn.length >= 4 ? altIn : nIn, cands);
 }
 
 function personKeys(prompt: Prompt): Candidate[] {
@@ -378,7 +384,7 @@ function matchImoCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup):
   if (entry) return { status: 'accepted', entry, matchKind: 'exact' };
   const le = lookup?.imo?.[canonical];
   if (le) {
-    if (le.perfectSolves != null) {
+    if (le.perfectSolves != null && (prompt.id === 'test' || prompt.id.includes('hard') || prompt.title.includes('15') || prompt.scopeNote.includes('15'))) {
       return { status: 'rejected', hint: `IMO ${canonical} had ${le.perfectSolves} perfect scores (need < 15).` };
     }
     return { status: 'rejected', hint: `IMO ${canonical} doesn't match this prompt's criteria.` };
@@ -400,7 +406,10 @@ function matchUsamoCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup
   if (entry) return { status: 'accepted', entry, matchKind: 'exact' };
   const le = lookup?.usamo?.[canonical];
   if (le) {
-    return { status: 'rejected', hint: `USAMO ${canonical} doesn't contain 'prime' in its statement — try another!` };
+    if (prompt.id === 'test' || prompt.id.includes('prime') || prompt.title.toLowerCase().includes('prime')) {
+      return { status: 'rejected', hint: `USAMO ${canonical} doesn't contain 'prime' in its statement — try another!` };
+    }
+    return { status: 'rejected', hint: `USAMO ${canonical} doesn't match this prompt's criteria — try another!` };
   }
   return { status: 'rejected', hint: `${canonical} isn't in the USAMO bank (1972–2025).` };
 }
