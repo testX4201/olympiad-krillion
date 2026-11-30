@@ -175,6 +175,43 @@
       "canonical": "Subgradient Method",
       "tier": "rare",
       "detail": "First-order optimization for nondifferentiable convex functions."
+    },
+    {
+      "canonical": "Karush-Kuhn-Tucker Conditions",
+      "tier": "schooler",
+      "aliases": [
+        "kkt conditions",
+        "kkt"
+      ],
+      "detail": "First-order necessary conditions for constrained nonlinear optimization."
+    },
+    {
+      "canonical": "Conjugate Gradient Method",
+      "tier": "rare",
+      "aliases": [
+        "conjugate gradient",
+        "cg method"
+      ],
+      "detail": "Iterative solver for symmetric positive-definite linear systems and quadratics."
+    },
+    {
+      "canonical": "BFGS Method",
+      "tier": "rare",
+      "aliases": [
+        "bfgs",
+        "l-bfgs",
+        "quasi-newton"
+      ],
+      "detail": "Broyden-Fletcher-Goldfarb-Shanno quasi-Newton optimization algorithm."
+    },
+    {
+      "canonical": "Bellman Optimality Equation",
+      "tier": "schooler",
+      "aliases": [
+        "bellman equation",
+        "principle of optimality"
+      ],
+      "detail": "Recursive characterization of optimal value functions in dynamic programming."
     }
   ]
 }

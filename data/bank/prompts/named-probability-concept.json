@@ -169,6 +169,14 @@
       "canonical": "Kolmogorov Extension Theorem",
       "tier": "deep_cut",
       "detail": "Guarantees existence of a stochastic process from consistent finite-dimensional distributions."
+    },
+    {
+      "canonical": "Poisson Process",
+      "tier": "schooler",
+      "aliases": [
+        "homogeneous poisson process"
+      ],
+      "detail": "Continuous-time counting process with independent exponentially distributed inter-arrival times."
     }
   ]
 }

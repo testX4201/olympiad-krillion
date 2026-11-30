@@ -172,6 +172,22 @@
       "aliases": [
         "Strict partial order"
       ]
+    },
+    {
+      "canonical": "Reflexive Relation",
+      "tier": "plankton",
+      "aliases": [
+        "reflexivity"
+      ],
+      "detail": "Relation where every element is related to itself (aRa)."
+    },
+    {
+      "canonical": "Transitive Relation",
+      "tier": "plankton",
+      "aliases": [
+        "transitivity"
+      ],
+      "detail": "Relation where aRb and bRc imply aRc."
     }
   ]
 }

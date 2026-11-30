@@ -184,6 +184,15 @@
       "tier": "krillion",
       "detail": "-ln(sum sqrt(p_i q_i)) measuring overlap of two distributions.",
       "aliases": []
+    },
+    {
+      "canonical": "Kullback-Leibler Divergence",
+      "tier": "schooler",
+      "aliases": [
+        "kl divergence",
+        "relative entropy"
+      ],
+      "detail": "Information-theoretic measure D_KL(P || Q) = ∑ P(x) log(P(x)/Q(x))."
     }
   ]
 }
