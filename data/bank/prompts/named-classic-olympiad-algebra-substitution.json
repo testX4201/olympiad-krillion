@@ -42,7 +42,9 @@
         "a = x/y b = y/z c = z/x",
         "cyclic ratio substitution",
         "x/y y/z z/x",
-        "ratio substitution a=x/y"
+        "ratio substitution a=x/y",
+        "a=x/y ratio substitution",
+        "ratio substitution"
       ],
       "detail": "When abc = 1, set a = x/y, b = y/z, c = z/x to eliminate the constraint completely!"
     },
@@ -53,7 +55,8 @@
         "weierstrass substitution",
         "t = tan(x/2)",
         "universal trig substitution",
-        "tangent half-angle"
+        "tangent half-angle",
+        "trig substitution"
       ],
       "detail": "t = tan(x/2) turns sin x = 2t/(1+t²), cos x = (1−t²)/(1+t²) into pure rational functions!"
     },

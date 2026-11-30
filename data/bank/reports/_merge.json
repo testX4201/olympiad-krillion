@@ -692,7 +692,7 @@
   "tiers_bad": []
  },
  "cauchy-fe": {
-  "added": 6,
+  "added": 9,
   "duplicates": [
    [
     "culture-selective.json",
@@ -716,17 +716,55 @@
    ]
   ],
   "aliases_absorbed": 6,
-  "aliases_dropped": [],
+  "aliases_dropped": [
+   [
+    "deepseek-sweep.json",
+    "Bounded on a Nonempty Open Interval",
+    "bounded on an open interval",
+    "Bounded on an interval"
+   ]
+  ],
   "invalid": [],
-  "warnings": [],
+  "warnings": [
+   [
+    "deepseek-sweep.json",
+    "Bounded on a Nonempty Open Interval",
+    "no form of at most 32 characters"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Bounded on a Nonempty Open Interval",
+    "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Bounded Above on a Nonempty Open Interval",
+    "no form of at most 32 characters"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Bounded Above on a Nonempty Open Interval",
+    "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Bounded Below on a Nonempty Open Interval",
+    "no form of at most 32 characters"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Bounded Below on a Nonempty Open Interval",
+    "no source"
+   ]
+  ],
   "files": {
    "culture-selective.json": {
     "entries": 8,
     "added": 6
    },
    "deepseek-sweep.json": {
-    "entries": 1,
-    "added": 0
+    "entries": 4,
+    "added": 3
    },
    "playtest-aliases.json": {
     "entries": 1,

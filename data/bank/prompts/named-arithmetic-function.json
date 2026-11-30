@@ -32,7 +32,9 @@
         "Number of divisors",
         "divisor function",
         "divisor count tau",
-        "tau function"
+        "tau function",
+        "divisor count function tau",
+        "divisor count function"
       ]
     },
     {
@@ -43,7 +45,9 @@
         "sigma(n)",
         "Divisor sum",
         "sum of divisors sigma",
-        "sigma function"
+        "sigma function",
+        "sum of divisors function sigma",
+        "sum of divisors function"
       ]
     },
     {
@@ -62,7 +66,8 @@
         "pi(x)",
         "Prime counting",
         "prime counting pi",
-        "prime counting function"
+        "prime counting function",
+        "prime counting function pi"
       ]
     },
     {
@@ -73,7 +78,8 @@
         "mu(n)",
         "Mobius",
         "mobius mu",
-        "moebius mu"
+        "moebius mu",
+        "mobius mu function"
       ]
     },
     {
@@ -113,7 +119,8 @@
       "detail": "lambda(n): smallest m with a^m = 1 (mod n) for all gcd(a, n) = 1.",
       "aliases": [
         "lambda(n)",
-        "carmichael lambda"
+        "carmichael lambda",
+        "carmichael lambda function"
       ]
     },
     {
@@ -131,7 +138,9 @@
       "detail": "rad(n): product of distinct prime factors of n.",
       "aliases": [
         "rad(n)",
-        "Radical function"
+        "Radical function",
+        "radical function rad",
+        "radical function"
       ]
     },
     {
@@ -139,7 +148,8 @@
       "tier": "rare",
       "detail": "lambda(n) = (-1)^{Omega(n)}.",
       "aliases": [
-        "liouville lambda"
+        "liouville lambda",
+        "liouville lambda function"
       ]
     },
     {

@@ -13,7 +13,8 @@
       "aliases": [
         "small cases",
         "test n=1 2 3",
-        "check small values"
+        "check small values",
+        "make a table"
       ],
       "detail": "Compute n = 1, 2, 3, 4 by hand to spot the pattern before proving anything!"
     },
@@ -129,7 +130,8 @@
         "pick the max or min",
         "take the largest",
         "consider extreme cases",
-        "extreme cases"
+        "extreme cases",
+        "check extreme cases"
       ],
       "detail": "Focus on the maximum, minimum, leftmost, or closest object."
     },

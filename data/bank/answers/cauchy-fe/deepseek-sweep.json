@@ -7,5 +7,32 @@
       "locally integrable"
     ],
     "detail": "Any Lebesgue-integrable (even locally) additive function is automatically linear f(x) = cx!"
+  },
+  {
+    "canonical": "Bounded on a Nonempty Open Interval",
+    "tier": "schooler",
+    "aliases": [
+      "bounded on an open interval",
+      "bounded on nonempty open interval"
+    ],
+    "detail": "Darboux (1875): even one-sided boundedness on any nonempty open interval forces f(x) = cx!"
+  },
+  {
+    "canonical": "Bounded Above on a Nonempty Open Interval",
+    "tier": "schooler",
+    "aliases": [
+      "bounded above on an open interval",
+      "bounded above on nonempty open interval"
+    ],
+    "detail": "Darboux (1875): even one-sided boundedness on any nonempty open interval forces f(x) = cx!"
+  },
+  {
+    "canonical": "Bounded Below on a Nonempty Open Interval",
+    "tier": "schooler",
+    "aliases": [
+      "bounded below on an open interval",
+      "bounded below on nonempty open interval"
+    ],
+    "detail": "Darboux (1875): even one-sided boundedness on any nonempty open interval forces f(x) = cx!"
   }
 ]

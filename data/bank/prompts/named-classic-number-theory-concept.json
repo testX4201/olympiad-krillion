@@ -80,7 +80,9 @@
       "tier": "too_clever",
       "aliases": [
         "euler's theorem",
-        "totient theorem"
+        "totient theorem",
+        "euler phi function",
+        "euler phi"
       ],
       "detail": "a^{φ(n)} ≡ 1 (mod n) whenever gcd(a, n) = 1."
     },
@@ -164,7 +166,8 @@
       "tier": "schooler",
       "aliases": [
         "lte",
-        "lte lemma"
+        "lte lemma",
+        "lte lifting the exponent"
       ],
       "detail": "Exact formula for v_p(a^n − b^n) and v_p(a^n + b^n)."
     },

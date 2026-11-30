@@ -87,7 +87,8 @@
       "tier": "too_clever",
       "detail": "|x|: distance from 0 on the real line.",
       "aliases": [
-        "Absolute Value function"
+        "Absolute Value function",
+        "abs"
       ]
     },
     {
@@ -95,7 +96,8 @@
       "tier": "too_clever",
       "detail": "sqrt(x): inverse of x^2 on [0, infinity).",
       "aliases": [
-        "Square Root function"
+        "Square Root function",
+        "sqrt"
       ]
     },
     {
@@ -112,7 +114,8 @@
       "tier": "too_clever",
       "detail": "ceil(x): least integer >= x.",
       "aliases": [
-        "Ceiling function"
+        "Ceiling function",
+        "ceil"
       ]
     },
     {

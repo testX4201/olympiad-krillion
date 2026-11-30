@@ -63,7 +63,10 @@
     {
       "canonical": "Double Counting",
       "tier": "too_clever",
-      "detail": "Counting a bipartite incidence relation from both sides."
+      "detail": "Counting a bipartite incidence relation from both sides.",
+      "aliases": [
+        "double count"
+      ]
     },
     {
       "canonical": "Greedy Algorithm",
@@ -91,7 +94,9 @@
       "tier": "schooler",
       "detail": "Erdős's method: show a random object has positive probability or expectation >= k.",
       "aliases": [
-        "Linearity of expectation"
+        "Linearity of expectation",
+        "probability method",
+        "prob method"
       ]
     },
     {
@@ -276,7 +281,8 @@
       "tier": "too_clever",
       "aliases": [
         "assigning weights",
-        "conway's soldiers weights"
+        "conway's soldiers weights",
+        "weight function"
       ],
       "detail": "Assign golden-ratio or powers-of-two weights to grid cells (like Conway's Soldiers!) to bound reachability!"
     },

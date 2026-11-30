@@ -226,7 +226,11 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bsynth\b/gi, 'synthetic')
     .replace(/\bgeo\b/gi, 'geometry')
     .replace(/\bisos\b/gi, 'isosceles')
-    .replace(/\bquad\b/gi, 'quadrilateral');
+    .replace(/\bquad\b/gi, 'quadrilateral')
+    .replace(/\bprinc\b/gi, 'principle')
+    .replace(/\balg\b/gi, 'algorithm')
+    .replace(/\bsub\b/gi, 'substitution')
+    .replace(/\bvol\b/gi, 'volume');
   const altIn = normalizeText(expandedRaw);
   const altInProb = /\bprob\b/i.test(rawInput) ? normalizeText(expandedRaw.replace(/\bprobability\b/gi, 'problem')) : '';
   const colonPrefix = rawInput.includes(':') ? normalizeText(expandedRaw.split(':')[0]) : '';
