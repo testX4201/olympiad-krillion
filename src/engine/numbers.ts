@@ -2126,4 +2126,30 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `25^${k} = 5^${2n * k} = ${n}.`);
     },
   },
+
+  power_of_thirty_two: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 32 start at 32^0 = 1 (1, 32, 1024, 32768, 1048576, …).');
+      let x = n, k = 0n;
+      while ((x & 31n) === 0n) { x >>= 5n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 32 (must be 2^{5k}).`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 5n ? 'too_clever' : k <= 8n ? 'schooler' : k <= 12n ? 'rare' : k <= 18n ? 'deep_cut' : 'krillion';
+      return yes(tier, `32^${k} = 2^${5n * k} = ${n}.`);
+    },
+  },
+
+  fifteen_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 144n) return no('Smallest positive integer with 15 positive divisors is 144 = 2⁴ × 3² = 12² (a gross!).');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 15) return no(`${n} has ${tau} positive divisors, not 15 (needs p¹⁴ or p⁴q² — always a perfect square!).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 784n ? 'plankton' : n <= 5000n ? 'too_clever' : n <= 50000n ? 'schooler' : n <= 500000n ? 'rare' : n <= 10000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 15 positive divisors (and is a perfect square!).`);
+    },
+  },
 };

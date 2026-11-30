@@ -1,0 +1,299 @@
+{
+  "id": "named-classic-math-art-music-nature",
+  "title": "Name a famous connection between mathematics and art, music, architecture, or nature",
+  "scopeNote": "Iconic math-in-the-world patterns (e.g. Fibonacci Sunflowers, Honeycomb Hexagons, Snowflake Symmetry, Perspective Drawing, Catenary Arch, Alhambra Tilings, Turing Patterns, Pythagorean Tuning).",
+  "placeholder": "e.g. Fibonacci Sunflowers, Honeycomb Hexagons, Snowflake Symmetry, Catenary Arch, Turing Patterns...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Fibonacci Sunflowers",
+      "tier": "plankton",
+      "aliases": [
+        "phyllotaxis",
+        "fibonacci spirals",
+        "pinecone spirals",
+        "golden angle"
+      ],
+      "detail": "Sunflower seeds pack along 21/34/55 Fibonacci spirals spaced by the golden angle 137.5°!"
+    },
+    {
+      "canonical": "Honeycomb Hexagons",
+      "tier": "plankton",
+      "aliases": [
+        "honeycomb",
+        "bee hexagons"
+      ],
+      "detail": "Bees build hexagonal wax cells — proven by Thomas Hales (1999) to minimize perimeter per unit area!"
+    },
+    {
+      "canonical": "Snowflake Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "six-fold snowflake",
+        "dihedral snow"
+      ],
+      "detail": "Water crystal lattices give every snowflake approximate 6-fold dihedral D_6 symmetry!"
+    },
+    {
+      "canonical": "Golden Spiral / Nautilus",
+      "tier": "plankton",
+      "aliases": [
+        "nautilus shell",
+        "logarithmic spiral",
+        "golden rectangle"
+      ],
+      "detail": "Self-similar logarithmic spirals appear in shells, hurricanes, and spiral galaxies!"
+    },
+    {
+      "canonical": "Perspective Drawing",
+      "tier": "plankton",
+      "aliases": [
+        "vanishing point",
+        "renaissance perspective"
+      ],
+      "detail": "Brunelleschi & Alberti's vanishing-point art literally birthed Projective Geometry!"
+    },
+    {
+      "canonical": "Escher's Impossible Stairs",
+      "tier": "plankton",
+      "aliases": [
+        "escher tessellations",
+        "penrose stairs",
+        "m.c. escher"
+      ],
+      "detail": "Escher's hyperbolic Circle Limit prints and impossible-loop staircases brought non-Euclidean geometry to art!"
+    },
+    {
+      "canonical": "Catenary Arch",
+      "tier": "too_clever",
+      "aliases": [
+        "gateway arch",
+        "st louis arch",
+        "hanging chain"
+      ],
+      "detail": "An inverted hanging chain y = a cosh(x/a) carries pure compression — the exact shape of the St. Louis Gateway Arch!"
+    },
+    {
+      "canonical": "Parabolic Suspension Cable",
+      "tier": "plankton",
+      "aliases": [
+        "suspension bridge parabola",
+        "golden gate parabola"
+      ],
+      "detail": "A bridge cable supporting a uniform horizontal roadway hangs in an EXACT parabola!"
+    },
+    {
+      "canonical": "Geodesic Dome",
+      "tier": "plankton",
+      "aliases": [
+        "spaceship earth",
+        "epcot sphere"
+      ],
+      "detail": "Triangulated icosahedral domes achieve maximum enclosed volume with minimum structural weight!"
+    },
+    {
+      "canonical": "Alhambra Tilings",
+      "tier": "too_clever",
+      "aliases": [
+        "alhambra wallpaper groups",
+        "islamic tilings"
+      ],
+      "detail": "14th-century Spanish palace famous for featuring repeating Moorish tilings from the 17 wallpaper symmetry groups!"
+    },
+    {
+      "canonical": "Pythagorean Tuning",
+      "tier": "too_clever",
+      "aliases": [
+        "musical fifths",
+        "3:2 ratio",
+        "harmonic overtone series"
+      ],
+      "detail": "Pythagoras discovered that pleasing octaves (2:1) and fifths (3:2) come from simple integer string ratios!"
+    },
+    {
+      "canonical": "Twelve-Tone Equal Temperament",
+      "tier": "too_clever",
+      "aliases": [
+        "equal temperament",
+        "2^(1/12)",
+        "piano tuning"
+      ],
+      "detail": "Modern pianos space every semitone by 2^{1/12} so every key sounds equally in tune!"
+    },
+    {
+      "canonical": "Polyrhythms / Euclidean Rhythms",
+      "tier": "schooler",
+      "aliases": [
+        "euclidean rhythms",
+        "music polyrhythms"
+      ],
+      "detail": "Godfried Toussaint showed that Euclid's GCD algorithm generates traditional rhythms from Cuba, West Africa, and Brazil!"
+    },
+    {
+      "canonical": "Romanesco Broccoli",
+      "tier": "plankton",
+      "aliases": [
+        "fractal broccoli",
+        "fractal fern",
+        "coastline fractal"
+      ],
+      "detail": "Edible self-similar fractal with logarithmic Fibonacci buds!"
+    },
+    {
+      "canonical": "Turing Patterns",
+      "tier": "too_clever",
+      "aliases": [
+        "zebra stripes",
+        "leopard spots",
+        "reaction-diffusion"
+      ],
+      "detail": "Alan Turing's 1952 reaction-diffusion PDEs explain how animal stripes, spots, and sand ripples self-organize!"
+    },
+    {
+      "canonical": "Voronoi Giraffe Spots",
+      "tier": "too_clever",
+      "aliases": [
+        "dragonfly wings",
+        "soap bubble foam",
+        "voronoi nature"
+      ],
+      "detail": "Giraffe coats, mud cracks, and dragonfly wings naturally form Voronoi tessellations!"
+    },
+    {
+      "canonical": "Mandelbrot Fractal Art",
+      "tier": "plankton",
+      "aliases": [
+        "fractal art",
+        "julia set art"
+      ],
+      "detail": "Infinitely intricate computer art emerging from z ↦ z² + c!"
+    },
+    {
+      "canonical": "Parthenon Proportions",
+      "tier": "plankton",
+      "aliases": [
+        "classical architecture ratios",
+        "vitruvian man"
+      ],
+      "detail": "Classical Greek temples and Renaissance proportions rooted in simple geometric ratios!"
+    },
+    {
+      "canonical": "Gothic Rose Windows",
+      "tier": "plankton",
+      "aliases": [
+        "cathedral geometry",
+        "stained glass symmetry"
+      ],
+      "detail": "Compass-and-straightedge circle tracery with 12-fold and 16-fold radial symmetry!"
+    },
+    {
+      "canonical": "Origami Tessellations",
+      "tier": "too_clever",
+      "aliases": [
+        "miura fold",
+        "origami math"
+      ],
+      "detail": "Kawasaki & Maekawa theorems guide flat-foldable art AND folding space-telescope mirrors!"
+    },
+    {
+      "canonical": "Buckyball / Fullerene",
+      "tier": "too_clever",
+      "aliases": [
+        "c60",
+        "soccer ball polyhedron"
+      ],
+      "detail": "60 carbon atoms bonded in a truncated icosahedron (12 pentagons + 20 hexagons — Euler's V − E + F = 2 in chemistry!)!"
+    },
+    {
+      "canonical": "Sagrada Família Magic Square",
+      "tier": "schooler",
+      "aliases": [
+        "gaudi magic square",
+        "durer magic square"
+      ],
+      "detail": "Gaudí's Passion Facade features a 4 × 4 magic square summing to 33 (and Dürer's 1514 Melencolia I engraving hides 1514 in its bottom row!)!"
+    },
+    {
+      "canonical": "Islamic Girih Tiles",
+      "tier": "schooler",
+      "aliases": [
+        "girih tiles",
+        "medieval quasicrystals"
+      ],
+      "detail": "15th-century Persian shrines used 5-tile girih sets achieving near-Penrose aperiodic symmetry 500 years before Penrose!"
+    },
+    {
+      "canonical": "Anamorphic Art",
+      "tier": "schooler",
+      "aliases": [
+        "cylindrical mirror art",
+        "perspective illusion"
+      ],
+      "detail": "Distorted paintings (like Holbein's skull in The Ambassadors) that snap into perfect proportion from one vantage point!"
+    },
+    {
+      "canonical": "Hyperbolic Coral Reefs",
+      "tier": "schooler",
+      "aliases": [
+        "kelp ruffles",
+        "hyperbolic geometry nature"
+      ],
+      "detail": "Sea slugs, lettuce leaves, and coral ruffle into hyperbolic planes to maximize surface area for nutrients!"
+    },
+    {
+      "canonical": "String Art Envelopes",
+      "tier": "plankton",
+      "aliases": [
+        "parabolic curve stitching"
+      ],
+      "detail": "Straight lines stitched between evenly spaced pins sculpt smooth Bézier curves!"
+    },
+    {
+      "canonical": "Bach's Musical Canons",
+      "tier": "schooler",
+      "aliases": [
+        "crab canon",
+        "mobius canon",
+        "musical symmetry"
+      ],
+      "detail": "J. S. Bach's Crab Canon plays forward and backward simultaneously — a literal musical Möbius strip!"
+    },
+    {
+      "canonical": "Minimal Surface Soap Bubbles",
+      "tier": "plankton",
+      "aliases": [
+        "soap bubble angles",
+        "120 degree bubbles"
+      ],
+      "detail": "Three soap films ALWAYS meet at 120° and four at the tetrahedral angle 109.47° (Plateau's Laws!)!"
+    },
+    {
+      "canonical": "Lissajous Harmonics",
+      "tier": "rare",
+      "aliases": [
+        "harmonograph"
+      ],
+      "detail": "Two perpendicular musical frequencies trace hypnotic closed Lissajous knots iff their frequency ratio is rational!"
+    },
+    {
+      "canonical": "Sangaku Temple Tablets",
+      "tier": "deep_cut",
+      "aliases": [
+        "sangaku",
+        "japanese temple geometry"
+      ],
+      "detail": "Edo-period wooden geometry puzzles hung in Japanese shrines — circle-packing art meets deep Euclidean geometry!"
+    },
+    {
+      "canonical": "Quasicrystals in Nature",
+      "tier": "krillion",
+      "aliases": [
+        "icosahedral quasicrystal",
+        "shechtman quasicrystal"
+      ],
+      "detail": "Dan Shechtman's Nobel-winning 5-fold non-periodic alloy crystals — 3D Penrose tilings made of real atoms!"
+    }
+  ]
+}
