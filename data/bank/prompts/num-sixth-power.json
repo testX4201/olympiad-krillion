@@ -1,0 +1,93 @@
+{
+  "id": "num-sixth-power",
+  "title": "Write down a positive integer that is BOTH a square and a cube (k⁶)",
+  "scopeNote": "Any exact sixth power k⁶ (1, 64, 729, 4096, 15625, 46656, …). Larger k earns higher tiers.",
+  "placeholder": "e.g. 64, 729, 4096, 15625, 1000000...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "sixth_power",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "1⁶, 2⁶, 3⁶ (1, 64, 729)",
+    "too_clever": "4⁶, 5⁶, 6⁶ (4096, 15625, 46656)",
+    "schooler": "7⁶..10⁶ (e.g. 1000000)",
+    "rare": "11⁶..25⁶",
+    "deep_cut": "26⁶..80⁶",
+    "krillion": "81⁶ or larger"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1⁶ = 1² = 1³."
+    },
+    {
+      "canonical": "64",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁶ = 8² = 4³."
+    },
+    {
+      "canonical": "729",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3⁶ = 27² = 9³."
+    },
+    {
+      "canonical": "4096",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "4⁶ = 64² = 16³ = 2¹²."
+    },
+    {
+      "canonical": "15625",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5⁶ = 125² = 25³."
+    },
+    {
+      "canonical": "46656",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "6⁶ = 216² = 36³."
+    },
+    {
+      "canonical": "117649",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "7⁶ = 343² = 49³."
+    },
+    {
+      "canonical": "1000000",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "10⁶ = 1000² = 100³."
+    },
+    {
+      "canonical": "1771561",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "11⁶."
+    },
+    {
+      "canonical": "64000000",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "20⁶."
+    },
+    {
+      "canonical": "1000000000000",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "100⁶ = 10¹²."
+    },
+    {
+      "canonical": "15625000000",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "50⁶."
+    }
+  ]
+}

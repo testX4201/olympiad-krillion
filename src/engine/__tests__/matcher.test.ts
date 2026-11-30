@@ -372,5 +372,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('fourth_power'), '14642').status).toBe('rejected');
     expect(matchAnswer(numPrompt('square_pyramidal'), '4900').status).toBe('accepted');
     expect(matchAnswer(numPrompt('square_pyramidal'), '4901').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sixth_power'), '15625').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sixth_power'), '15626').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('cube_plus_one'), '1729').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('cube_plus_one'), '1728').status).toBe('rejected');
   });
 });

@@ -1,0 +1,320 @@
+{
+  "id": "named-classic-math-prefix",
+  "title": "Name a Greek, Latin, or SI prefix used in mathematics",
+  "scopeNote": "Number, geometry, and metric prefixes (e.g. Tri-, Penta-, Hexa-, Icosa-, Kilo-, Mega-, Iso-, Ortho-).",
+  "placeholder": "e.g. Tri, Penta, Hexa, Kilo, Iso...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Mono",
+      "tier": "plankton",
+      "aliases": [
+        "mono-",
+        "uni",
+        "uni-"
+      ],
+      "detail": "One (monomial, monotonic, uniform)."
+    },
+    {
+      "canonical": "Bi",
+      "tier": "plankton",
+      "aliases": [
+        "bi-",
+        "di",
+        "di-"
+      ],
+      "detail": "Two (binomial, bijection, dihedral, diagonal)."
+    },
+    {
+      "canonical": "Tri",
+      "tier": "plankton",
+      "aliases": [
+        "tri-"
+      ],
+      "detail": "Three (triangle, trinomial, trisector)."
+    },
+    {
+      "canonical": "Quad",
+      "tier": "plankton",
+      "aliases": [
+        "quad-",
+        "quadri",
+        "tetra",
+        "tetra-"
+      ],
+      "detail": "Four (quadrilateral, quadratic, tetrahedron)."
+    },
+    {
+      "canonical": "Penta",
+      "tier": "plankton",
+      "aliases": [
+        "penta-",
+        "quint",
+        "quint-"
+      ],
+      "detail": "Five (pentagon, pentagonal number, quintic)."
+    },
+    {
+      "canonical": "Hexa",
+      "tier": "plankton",
+      "aliases": [
+        "hexa-",
+        "sex",
+        "sext-"
+      ],
+      "detail": "Six (hexagon, hexahedron, sextic)."
+    },
+    {
+      "canonical": "Hepta",
+      "tier": "too_clever",
+      "aliases": [
+        "hepta-",
+        "sept",
+        "sept-"
+      ],
+      "detail": "Seven (heptagon, heptagonal triangle)."
+    },
+    {
+      "canonical": "Octa",
+      "tier": "plankton",
+      "aliases": [
+        "octa-",
+        "oct",
+        "oct-"
+      ],
+      "detail": "Eight (octagon, octahedron, octal)."
+    },
+    {
+      "canonical": "Nona",
+      "tier": "too_clever",
+      "aliases": [
+        "nona-",
+        "ennea",
+        "ennea-"
+      ],
+      "detail": "Nine (nonagon, enneagon)."
+    },
+    {
+      "canonical": "Deca",
+      "tier": "plankton",
+      "aliases": [
+        "deca-",
+        "deci",
+        "deci-"
+      ],
+      "detail": "Ten (decagon, decimal, decahedron)."
+    },
+    {
+      "canonical": "Dodeca",
+      "tier": "too_clever",
+      "aliases": [
+        "dodeca-"
+      ],
+      "detail": "Twelve (dodecagon, dodecahedron)."
+    },
+    {
+      "canonical": "Icosa",
+      "tier": "schooler",
+      "aliases": [
+        "icosa-"
+      ],
+      "detail": "Twenty (icosahedron, icosagon)."
+    },
+    {
+      "canonical": "Kilo",
+      "tier": "plankton",
+      "aliases": [
+        "kilo-"
+      ],
+      "detail": "10³ = 1,000."
+    },
+    {
+      "canonical": "Mega",
+      "tier": "plankton",
+      "aliases": [
+        "mega-"
+      ],
+      "detail": "10⁶ = 1,000,000."
+    },
+    {
+      "canonical": "Giga",
+      "tier": "plankton",
+      "aliases": [
+        "giga-"
+      ],
+      "detail": "10⁹ = 1,000,000,000."
+    },
+    {
+      "canonical": "Tera",
+      "tier": "too_clever",
+      "aliases": [
+        "tera-"
+      ],
+      "detail": "10¹²."
+    },
+    {
+      "canonical": "Centi",
+      "tier": "plankton",
+      "aliases": [
+        "centi-",
+        "hecto",
+        "hecto-"
+      ],
+      "detail": "10⁻² / 10² (century, percent, hectare)."
+    },
+    {
+      "canonical": "Milli",
+      "tier": "plankton",
+      "aliases": [
+        "milli-"
+      ],
+      "detail": "10⁻³."
+    },
+    {
+      "canonical": "Micro",
+      "tier": "plankton",
+      "aliases": [
+        "micro-"
+      ],
+      "detail": "10⁻⁶."
+    },
+    {
+      "canonical": "Nano",
+      "tier": "plankton",
+      "aliases": [
+        "nano-"
+      ],
+      "detail": "10⁻⁹."
+    },
+    {
+      "canonical": "Pico",
+      "tier": "too_clever",
+      "aliases": [
+        "pico-"
+      ],
+      "detail": "10⁻¹²."
+    },
+    {
+      "canonical": "Peta",
+      "tier": "schooler",
+      "aliases": [
+        "peta-"
+      ],
+      "detail": "10¹⁵."
+    },
+    {
+      "canonical": "Exa",
+      "tier": "schooler",
+      "aliases": [
+        "exa-"
+      ],
+      "detail": "10¹⁸."
+    },
+    {
+      "canonical": "Femto",
+      "tier": "schooler",
+      "aliases": [
+        "femto-"
+      ],
+      "detail": "10⁻¹⁵."
+    },
+    {
+      "canonical": "Poly",
+      "tier": "plankton",
+      "aliases": [
+        "poly-"
+      ],
+      "detail": "Many (polygon, polynomial, polyhedron)."
+    },
+    {
+      "canonical": "Semi",
+      "tier": "plankton",
+      "aliases": [
+        "semi-",
+        "hemi",
+        "hemi-"
+      ],
+      "detail": "Half (semicircle, semiperimeter, hemisphere)."
+    },
+    {
+      "canonical": "Iso",
+      "tier": "too_clever",
+      "aliases": [
+        "iso-"
+      ],
+      "detail": "Equal (isosceles, isometry, isomorphism, isogonal)."
+    },
+    {
+      "canonical": "Ortho",
+      "tier": "too_clever",
+      "aliases": [
+        "ortho-"
+      ],
+      "detail": "Right / perpendicular (orthocenter, orthogonal, orthonormal)."
+    },
+    {
+      "canonical": "Equi",
+      "tier": "plankton",
+      "aliases": [
+        "equi-"
+      ],
+      "detail": "Equal (equilateral, equiangular, equidistant)."
+    },
+    {
+      "canonical": "Homo",
+      "tier": "schooler",
+      "aliases": [
+        "homo-"
+      ],
+      "detail": "Same (homogeneous, homothety, homomorphism)."
+    },
+    {
+      "canonical": "Hendeca",
+      "tier": "rare",
+      "aliases": [
+        "hendeca-",
+        "undeca",
+        "undeca-"
+      ],
+      "detail": "Eleven (hendecagon)."
+    },
+    {
+      "canonical": "Zetta",
+      "tier": "rare",
+      "aliases": [
+        "zetta-",
+        "yotta",
+        "yotta-"
+      ],
+      "detail": "10²¹ (and yotta = 10²⁴)."
+    },
+    {
+      "canonical": "Myria",
+      "tier": "deep_cut",
+      "aliases": [
+        "myria-"
+      ],
+      "detail": "10,000 (myriagon — 10,000-sided polygon!)."
+    },
+    {
+      "canonical": "Quetta",
+      "tier": "krillion",
+      "aliases": [
+        "quetta-",
+        "ronna",
+        "ronna-"
+      ],
+      "detail": "10³⁰ — newest largest SI prefix adopted in 2022 (with ronna = 10²⁷)!"
+    },
+    {
+      "canonical": "Chilia",
+      "tier": "krillion",
+      "aliases": [
+        "chilia-"
+      ],
+      "detail": "Greek 1,000 (chiliagon — Descartes's famous 1,000-sided polygon thought experiment!)."
+    }
+  ]
+}

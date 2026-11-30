@@ -1,0 +1,283 @@
+{
+  "id": "named-classic-math-diagram-or-plot",
+  "title": "Name a classic chart, plot, or diagram used in math",
+  "scopeNote": "From Bar Charts and Venn Diagrams to Argand Diagrams, Hasse Diagrams, Voronoi Diagrams, and Ferrers Diagrams.",
+  "placeholder": "e.g. Venn Diagram, Histogram, Scatter Plot, Voronoi Diagram...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Venn Diagram",
+      "tier": "plankton",
+      "aliases": [
+        "euler diagram"
+      ],
+      "detail": "Overlapping circles showing logical set intersections and unions."
+    },
+    {
+      "canonical": "Histogram",
+      "tier": "plankton",
+      "aliases": [
+        "frequency histogram"
+      ],
+      "detail": "Adjacent bars displaying the distribution of continuous data across bins."
+    },
+    {
+      "canonical": "Scatter Plot",
+      "tier": "plankton",
+      "aliases": [
+        "scatterplot",
+        "scatter graph"
+      ],
+      "detail": "Points (x_i, y_i) revealing correlation between two variables."
+    },
+    {
+      "canonical": "Bar Chart",
+      "tier": "plankton",
+      "aliases": [
+        "bar graph"
+      ],
+      "detail": "Rectangular bars comparing categorical quantities."
+    },
+    {
+      "canonical": "Pie Chart",
+      "tier": "plankton",
+      "aliases": [
+        "circle graph"
+      ],
+      "detail": "Circular wedges showing parts of a whole."
+    },
+    {
+      "canonical": "Line Graph",
+      "tier": "plankton",
+      "aliases": [
+        "line chart"
+      ],
+      "detail": "Data points joined by segments to show trends over time."
+    },
+    {
+      "canonical": "Box Plot",
+      "tier": "plankton",
+      "aliases": [
+        "box-and-whisker plot",
+        "boxplot"
+      ],
+      "detail": "Displays median, quartiles, and outliers at a glance."
+    },
+    {
+      "canonical": "Tree Diagram",
+      "tier": "plankton",
+      "aliases": [
+        "probability tree"
+      ],
+      "detail": "Branching diagram enumerating sequential outcomes and probabilities."
+    },
+    {
+      "canonical": "Number Line",
+      "tier": "plankton",
+      "aliases": [
+        "real line"
+      ],
+      "detail": "1D geometric representation of real numbers."
+    },
+    {
+      "canonical": "Cartesian Plane",
+      "tier": "plankton",
+      "aliases": [
+        "coordinate plane",
+        "xy plane"
+      ],
+      "detail": "2D orthogonal x-y coordinate grid."
+    },
+    {
+      "canonical": "Stem-and-Leaf Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "stemplot"
+      ],
+      "detail": "Splits digits into stems and leaves to preserve exact data values while showing shape."
+    },
+    {
+      "canonical": "Dot Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "line plot"
+      ],
+      "detail": "Stacked dots above a number line showing small-sample frequencies."
+    },
+    {
+      "canonical": "Truth Table",
+      "tier": "too_clever",
+      "aliases": [
+        "logic table"
+      ],
+      "detail": "Enumerates true/false outputs of a Boolean expression for every input."
+    },
+    {
+      "canonical": "Bell Curve",
+      "tier": "plankton",
+      "aliases": [
+        "normal curve",
+        "gaussian curve"
+      ],
+      "detail": "Symmetric bell-shaped density of the normal distribution."
+    },
+    {
+      "canonical": "Argand Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "complex plane"
+      ],
+      "detail": "2D plane plotting z = x + yi with real axis horizontal and imaginary axis vertical."
+    },
+    {
+      "canonical": "Slope Field",
+      "tier": "schooler",
+      "aliases": [
+        "direction field"
+      ],
+      "detail": "Short tangent segments showing solutions to a first-order ODE y' = f(x, y)."
+    },
+    {
+      "canonical": "Contour Plot",
+      "tier": "schooler",
+      "aliases": [
+        "level curves",
+        "topographic map"
+      ],
+      "detail": "2D curves where a 2-variable function f(x, y) takes constant values."
+    },
+    {
+      "canonical": "Heatmap",
+      "tier": "too_clever",
+      "aliases": [
+        "heat map"
+      ],
+      "detail": "Color-coded matrix visualizing 2D intensities."
+    },
+    {
+      "canonical": "Voronoi Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "voronoi tessellation",
+        "dirichlet tessellation"
+      ],
+      "detail": "Partitions the plane into regions closest to each seed point!"
+    },
+    {
+      "canonical": "Delaunay Triangulation",
+      "tier": "schooler",
+      "aliases": [
+        "delaunay"
+      ],
+      "detail": "Dual of the Voronoi diagram — maximizes the minimum triangle angle!"
+    },
+    {
+      "canonical": "Hasse Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "poset diagram"
+      ],
+      "detail": "Clean upward-drawn graph of the covering relations of a partially ordered set."
+    },
+    {
+      "canonical": "Cayley Table",
+      "tier": "schooler",
+      "aliases": [
+        "group multiplication table"
+      ],
+      "detail": "Square grid displaying all products in a finite group (always a Latin square!)."
+    },
+    {
+      "canonical": "Ferrers Diagram",
+      "tier": "rare",
+      "aliases": [
+        "young diagram",
+        "young tableau"
+      ],
+      "detail": "Rows of dots/boxes representing integer partitions — transposing proves conjugate partition identities!"
+    },
+    {
+      "canonical": "Phase Portrait",
+      "tier": "rare",
+      "aliases": [
+        "phase plane"
+      ],
+      "detail": "Trajectories of a dynamical system revealing equilibria, saddles, and limit cycles."
+    },
+    {
+      "canonical": "Q-Q Plot",
+      "tier": "rare",
+      "aliases": [
+        "quantile-quantile plot"
+      ],
+      "detail": "Compares sample quantiles against a theoretical distribution."
+    },
+    {
+      "canonical": "Violin Plot",
+      "tier": "schooler",
+      "aliases": [
+        "violin chart"
+      ],
+      "detail": "Combines a box plot with a mirrored kernel density curve."
+    },
+    {
+      "canonical": "ROC Curve",
+      "tier": "schooler",
+      "aliases": [
+        "receiver operating characteristic"
+      ],
+      "detail": "True positive rate vs false positive rate across classification thresholds."
+    },
+    {
+      "canonical": "Karnaugh Map",
+      "tier": "rare",
+      "aliases": [
+        "k-map"
+      ],
+      "detail": "Gray-code grid for simplifying Boolean expressions by eye."
+    },
+    {
+      "canonical": "Cobweb Plot",
+      "tier": "deep_cut",
+      "aliases": [
+        "verhulst diagram"
+      ],
+      "detail": "Staircase/spiral diagram iterating x_{n+1} = f(x_n) against y = x!"
+    },
+    {
+      "canonical": "Bifurcation Diagram",
+      "tier": "deep_cut",
+      "aliases": [
+        "feigenbaum diagram",
+        "logistic map diagram"
+      ],
+      "detail": "Shows period-doubling cascade into chaos as a parameter varies."
+    },
+    {
+      "canonical": "Commutative Diagram",
+      "tier": "deep_cut",
+      "aliases": [
+        "arrow diagram"
+      ],
+      "detail": "Directed graph of morphisms where all paths between two objects compose to the same map."
+    },
+    {
+      "canonical": "Dynkin Diagram",
+      "tier": "krillion",
+      "aliases": [
+        "coxeter-dynkin diagram"
+      ],
+      "detail": "Small graphs classifying all simple Lie algebras and reflection groups!"
+    },
+    {
+      "canonical": "Sankey Diagram",
+      "tier": "rare",
+      "aliases": [
+        "flow diagram"
+      ],
+      "detail": "Weighted flow arrows whose widths are proportional to quantity."
+    }
+  ]
+}

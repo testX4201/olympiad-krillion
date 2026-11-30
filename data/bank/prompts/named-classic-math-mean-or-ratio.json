@@ -1,0 +1,275 @@
+{
+  "id": "named-classic-math-mean-or-ratio",
+  "title": "Name a classic mean, average, or named ratio in mathematics",
+  "scopeNote": "Classical means and ratios from Arithmetic/Geometric Mean and Golden Ratio to Cross-Ratio, Eccentricity, and AGM.",
+  "placeholder": "e.g. Arithmetic Mean, Geometric Mean, Golden Ratio, Cross-Ratio...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Arithmetic Mean",
+      "tier": "plankton",
+      "aliases": [
+        "average",
+        "am"
+      ],
+      "detail": "(x_1 + … + x_n) / n."
+    },
+    {
+      "canonical": "Geometric Mean",
+      "tier": "plankton",
+      "aliases": [
+        "gm"
+      ],
+      "detail": "(x_1 · … · x_n)^{1/n}."
+    },
+    {
+      "canonical": "Harmonic Mean",
+      "tier": "too_clever",
+      "aliases": [
+        "hm"
+      ],
+      "detail": "n / (1/x_1 + … + 1/x_n) — gives average speed over equal distances!"
+    },
+    {
+      "canonical": "Quadratic Mean",
+      "tier": "too_clever",
+      "aliases": [
+        "root mean square",
+        "rms",
+        "qm"
+      ],
+      "detail": "√((x_1² + … + x_n²)/n)."
+    },
+    {
+      "canonical": "Weighted Mean",
+      "tier": "plankton",
+      "aliases": [
+        "weighted average"
+      ],
+      "detail": "∑ w_i x_i / ∑ w_i."
+    },
+    {
+      "canonical": "Power Mean",
+      "tier": "schooler",
+      "aliases": [
+        "generalized mean",
+        "holder mean"
+      ],
+      "detail": "M_p(x) = ((∑ x_i^p)/n)^{1/p} — unifies HM, GM, AM, and QM!"
+    },
+    {
+      "canonical": "Golden Ratio",
+      "tier": "plankton",
+      "aliases": [
+        "phi",
+        "divine proportion",
+        "golden section"
+      ],
+      "detail": "φ = (1 + √5)/2 ≈ 1.6180339… — satisfies φ² = φ + 1!"
+    },
+    {
+      "canonical": "Silver Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "delta_s",
+        "1 + sqrt(2)"
+      ],
+      "detail": "1 + √2 ≈ 2.4142… — ratio of regular octagon diagonal to side."
+    },
+    {
+      "canonical": "Pi",
+      "tier": "plankton",
+      "aliases": [
+        "circumference to diameter ratio"
+      ],
+      "detail": "π ≈ 3.14159… — ratio of a circle's circumference to its diameter."
+    },
+    {
+      "canonical": "Slope",
+      "tier": "plankton",
+      "aliases": [
+        "gradient",
+        "rise over run"
+      ],
+      "detail": "Δy / Δx — rate of vertical change per unit horizontal change."
+    },
+    {
+      "canonical": "Common Ratio",
+      "tier": "plankton",
+      "aliases": [
+        "geometric ratio"
+      ],
+      "detail": "Constant multiplier r = a_{n+1} / a_n in a geometric progression."
+    },
+    {
+      "canonical": "Scale Factor",
+      "tier": "plankton",
+      "aliases": [
+        "similarity ratio",
+        "ratio of similitude"
+      ],
+      "detail": "Linear ratio k between two similar figures (areas scale by k², volumes by k³!)."
+    },
+    {
+      "canonical": "Aspect Ratio",
+      "tier": "plankton",
+      "aliases": [
+        "width to height ratio"
+      ],
+      "detail": "Width divided by height (e.g. √2 for ISO A4 paper!)."
+    },
+    {
+      "canonical": "Eccentricity",
+      "tier": "too_clever",
+      "aliases": [
+        "conic eccentricity"
+      ],
+      "detail": "e = PF / Pd — circle (0), ellipse (0<e<1), parabola (1), hyperbola (e>1)."
+    },
+    {
+      "canonical": "Cross-Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "anharmonic ratio",
+        "cross ratio"
+      ],
+      "detail": "(A, B; C, D) = (AC·BD)/(AD·BC) — fundamental invariant of projective geometry!"
+    },
+    {
+      "canonical": "Odds Ratio",
+      "tier": "too_clever",
+      "aliases": [
+        "odds"
+      ],
+      "detail": "p / (1 − p) or ratio of two odds in probability and statistics."
+    },
+    {
+      "canonical": "Likelihood Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "bayes factor"
+      ],
+      "detail": "Ratio of data likelihoods under two competing hypotheses."
+    },
+    {
+      "canonical": "Trigonometric Ratio",
+      "tier": "plankton",
+      "aliases": [
+        "sine cosine tangent",
+        "sohcahtoa"
+      ],
+      "detail": "Side-length ratios sin θ, cos θ, tan θ in a right triangle."
+    },
+    {
+      "canonical": "Median",
+      "tier": "plankton",
+      "aliases": [
+        "middle value"
+      ],
+      "detail": "50th percentile — robust measure of center minimizing L_1 distance!"
+    },
+    {
+      "canonical": "Mode",
+      "tier": "plankton",
+      "aliases": [
+        "most frequent value"
+      ],
+      "detail": "Most frequently occurring value in a dataset."
+    },
+    {
+      "canonical": "Midrange",
+      "tier": "schooler",
+      "aliases": [
+        "(min+max)/2"
+      ],
+      "detail": "(min + max)/2 — minimizes maximum L_∞ deviation."
+    },
+    {
+      "canonical": "Trimmed Mean",
+      "tier": "schooler",
+      "aliases": [
+        "truncated mean",
+        "olympic average"
+      ],
+      "detail": "Average after dropping the highest and lowest scores."
+    },
+    {
+      "canonical": "Arithmetic-Geometric Mean",
+      "tier": "rare",
+      "aliases": [
+        "agm",
+        "gauss agm"
+      ],
+      "detail": "Common limit of iterating a_{n+1} = (a_n+b_n)/2 and b_{n+1} = √(a_n b_n) — computes π to billions of digits!"
+    },
+    {
+      "canonical": "Logarithmic Mean",
+      "tier": "rare",
+      "aliases": [
+        "(b-a)/(ln b - ln a)"
+      ],
+      "detail": "(b − a) / (ln b − ln a) — lies strictly between GM and AM!"
+    },
+    {
+      "canonical": "Heronian Mean",
+      "tier": "rare",
+      "aliases": [
+        "heron mean"
+      ],
+      "detail": "(a + √(ab) + b)/3 — appears in the volume of a frustum!"
+    },
+    {
+      "canonical": "Plastic Ratio",
+      "tier": "rare",
+      "aliases": [
+        "plastic number",
+        "plastic constant"
+      ],
+      "detail": "Unique real root ρ ≈ 1.3247 of x³ = x + 1."
+    },
+    {
+      "canonical": "Metallic Mean",
+      "tier": "rare",
+      "aliases": [
+        "bronze ratio",
+        "metallic ratio"
+      ],
+      "detail": "Positive root (n + √(n² + 4))/2 of x² − nx − 1 = 0."
+    },
+    {
+      "canonical": "Harmonic Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "harmonic division",
+        "cross-ratio -1"
+      ],
+      "detail": "Cross-ratio equal to −1, where C and D divide AB internally and externally in the same ratio."
+    },
+    {
+      "canonical": "Lehmer Mean",
+      "tier": "deep_cut",
+      "aliases": [
+        "contraharmonic mean"
+      ],
+      "detail": "∑ x_i^p / ∑ x_i^{p−1} (p = 2 is the contraharmonic mean!)."
+    },
+    {
+      "canonical": "Stolarsky Mean",
+      "tier": "krillion",
+      "aliases": [
+        "identric mean"
+      ],
+      "detail": "Mean-value-theorem generalization unifying logarithmic, identric, and power means!"
+    },
+    {
+      "canonical": "Supergolden Ratio",
+      "tier": "krillion",
+      "aliases": [
+        "narayana constant"
+      ],
+      "detail": "Real root ψ ≈ 1.46557 of x³ = x² + 1 (growth rate of Narayana's cows sequence!)."
+    }
+  ]
+}

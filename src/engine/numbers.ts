@@ -1162,4 +1162,47 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return no(`${n} is not a square pyramidal number k(k+1)(2k+1)/6.`);
     },
   },
+
+  sixth_power: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive sixth powers (both a square and a cube!) start at 1⁶ = 1.');
+      const s = isqrt(n);
+      if (s * s !== n) return no(`${n} is not a perfect square, so it cannot be a sixth power k⁶.`);
+      let lo = 1n, hi = 1n;
+      while (hi * hi * hi < s) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const c = mid * mid * mid;
+        if (c === s) {
+          const tier: Tier = mid <= 3n ? 'plankton' : mid <= 6n ? 'too_clever' : mid <= 10n ? 'schooler' : mid <= 25n ? 'rare' : mid <= 80n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${mid}⁶ = ${s}² = ${mid * mid}³ = ${n}.`);
+        }
+        if (c < s) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} = ${s}², but ${s} is not a perfect cube.`);
+    },
+  },
+
+  cube_plus_one: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Numbers of the form k³ + 1 (k ≥ 1) start at 2 (2, 9, 28, 65, 126, …).');
+      const m = n - 1n;
+      let lo = 1n, hi = 1n;
+      while (hi * hi * hi < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const c = mid * mid * mid;
+        if (c === m) {
+          const tier: Tier = mid <= 4n ? 'plankton' : mid <= 9n ? 'too_clever' : mid <= 20n ? 'schooler' : mid <= 50n ? 'rare' : mid <= 150n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}³ + 1 = (${mid + 1n})(${mid * mid - mid + 1n}).`);
+        }
+        if (c < m) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} − 1 = ${m} is not a perfect cube.`);
+    },
+  },
 };
