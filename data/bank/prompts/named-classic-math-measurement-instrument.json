@@ -1,0 +1,278 @@
+{
+  "id": "named-classic-math-measurement-instrument",
+  "title": "Name a classic historical or modern instrument used to measure, calculate, or draw in math",
+  "scopeNote": "Iconic math & astronomy instruments (e.g. Abacus, Slide Rule, Astrolabe, Sextant, Planimeter, Pantograph, Napier's Bones, Pascaline, Difference Engine, Antikythera Mechanism, Theodolite).",
+  "placeholder": "e.g. Abacus, Slide Rule, Astrolabe, Sextant, Planimeter, Napier's Bones, Difference Engine...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Abacus",
+      "tier": "plankton",
+      "aliases": [
+        "soroban",
+        "suanpan",
+        "counting frame"
+      ],
+      "detail": "Ancient bead calculator still faster than electronic calculators in expert hands!"
+    },
+    {
+      "canonical": "Slide Rule",
+      "tier": "plankton",
+      "aliases": [
+        "slipstick",
+        "logarithmic ruler"
+      ],
+      "detail": "Turns multiplication into physical addition of logarithmic scales — sent Apollo astronauts to the Moon!"
+    },
+    {
+      "canonical": "Compass",
+      "tier": "plankton",
+      "aliases": [
+        "dividers",
+        "drawing compass"
+      ],
+      "detail": "Euclid's circle-drawing and distance-transferring tool!"
+    },
+    {
+      "canonical": "Straightedge",
+      "tier": "plankton",
+      "aliases": [
+        "unmarked ruler"
+      ],
+      "detail": "Euclid's unmarked line-drawing tool."
+    },
+    {
+      "canonical": "Protractor",
+      "tier": "plankton",
+      "aliases": [
+        "angle measurer"
+      ],
+      "detail": "Semicircular 180° angle-measuring instrument."
+    },
+    {
+      "canonical": "Ruler",
+      "tier": "plankton",
+      "aliases": [
+        "scale",
+        "tape measure",
+        "yardstick"
+      ],
+      "detail": "Marked straightedge for measuring lengths."
+    },
+    {
+      "canonical": "Set Square",
+      "tier": "plankton",
+      "aliases": [
+        "drafting triangle",
+        "t-square"
+      ],
+      "detail": "30-60-90 or 45-45-90 triangle for crisp perpendiculars and parallels!"
+    },
+    {
+      "canonical": "Astrolabe",
+      "tier": "plankton",
+      "aliases": [
+        "planispheric astrolabe"
+      ],
+      "detail": "Medieval stereographic-projection star computer used for centuries across the Islamic Golden Age & Europe!"
+    },
+    {
+      "canonical": "Sextant",
+      "tier": "plankton",
+      "aliases": [
+        "octant"
+      ],
+      "detail": "60°-arc mirror instrument measuring star altitudes for ocean navigation!"
+    },
+    {
+      "canonical": "Sundial",
+      "tier": "plankton",
+      "aliases": [
+        "gnomon"
+      ],
+      "detail": "Shadow-casting trigonometric clock using Earth's rotation!"
+    },
+    {
+      "canonical": "Calipers",
+      "tier": "plankton",
+      "aliases": [
+        "vernier calipers",
+        "vernier scale"
+      ],
+      "detail": "Precision jaws using Pierre Vernier's secondary scale to read 0.01 mm!"
+    },
+    {
+      "canonical": "Micrometer",
+      "tier": "too_clever",
+      "aliases": [
+        "screw gauge"
+      ],
+      "detail": "Precision screw-thread instrument measuring thousandths of a millimeter!"
+    },
+    {
+      "canonical": "Plumb Line",
+      "tier": "plankton",
+      "aliases": [
+        "plumb bob",
+        "spirit level"
+      ],
+      "detail": "Weighted string defining exact vertical direction by gravity since ancient Egypt!"
+    },
+    {
+      "canonical": "Theodolite",
+      "tier": "too_clever",
+      "aliases": [
+        "surveyor's transit",
+        "total station"
+      ],
+      "detail": "Precision optical telescope measuring horizontal & vertical angles for triangulation!"
+    },
+    {
+      "canonical": "Trundle Wheel",
+      "tier": "too_clever",
+      "aliases": [
+        "measuring wheel",
+        "surveyor's wheel",
+        "odometer"
+      ],
+      "detail": "1-meter circumference wheel clicking once per revolution to measure curved roads!"
+    },
+    {
+      "canonical": "Clinometer",
+      "tier": "too_clever",
+      "aliases": [
+        "inclinometer"
+      ],
+      "detail": "Measures angle of elevation to compute tree or building heights via tangent!"
+    },
+    {
+      "canonical": "Napier's Bones",
+      "tier": "too_clever",
+      "aliases": [
+        "napier's rods"
+      ],
+      "detail": "John Napier's 1617 ivory multiplication rods based on lattice multiplication!"
+    },
+    {
+      "canonical": "Pascaline",
+      "tier": "too_clever",
+      "aliases": [
+        "pascal's calculator",
+        "arithmetic machine"
+      ],
+      "detail": "19-year-old Blaise Pascal's 1642 geared mechanical adding machine!"
+    },
+    {
+      "canonical": "Difference Engine",
+      "tier": "plankton",
+      "aliases": [
+        "babbage difference engine"
+      ],
+      "detail": "Charles Babbage's mechanical polynomial table calculator using finite differences!"
+    },
+    {
+      "canonical": "Analytical Engine",
+      "tier": "plankton",
+      "aliases": [
+        "babbage analytical engine"
+      ],
+      "detail": "Babbage & Ada Lovelace's 1837 design for the first general-purpose programmable computer!"
+    },
+    {
+      "canonical": "Antikythera Mechanism",
+      "tier": "too_clever",
+      "aliases": [
+        "greek gear computer"
+      ],
+      "detail": "2nd-century BCE bronze differential-gear computer predicting eclipses and Olympic cycles!"
+    },
+    {
+      "canonical": "Graphing Calculator",
+      "tier": "plankton",
+      "aliases": [
+        "ti-84",
+        "scientific calculator"
+      ],
+      "detail": "Modern handheld plotting & numerical calculation staple!"
+    },
+    {
+      "canonical": "Planimeter",
+      "tier": "schooler",
+      "aliases": [
+        "amsler polar planimeter"
+      ],
+      "detail": "Trace any closed shape's boundary to read off its EXACT area — Green's Theorem built out of brass!"
+    },
+    {
+      "canonical": "Pantograph",
+      "tier": "schooler",
+      "aliases": [
+        "scaling linkage"
+      ],
+      "detail": "4-bar parallelogram linkage that physically performs exact homothety (scaling drawings up or down)!"
+    },
+    {
+      "canonical": "Ellipsograph",
+      "tier": "schooler",
+      "aliases": [
+        "trammel of archimedes",
+        "do-nothing grinder"
+      ],
+      "detail": "Two sliders in perpendicular tracks tracing an EXACT ellipse!"
+    },
+    {
+      "canonical": "Spirograph",
+      "tier": "plankton",
+      "aliases": [
+        "geometric lathe"
+      ],
+      "detail": "Meshed toothed rings drawing crisp epitrochoids and hypotrochoids!"
+    },
+    {
+      "canonical": "Curvimeter",
+      "tier": "rare",
+      "aliases": [
+        "opisometer",
+        "map measurer"
+      ],
+      "detail": "Tiny rolling wheel measuring arc length along winding map roads and rivers!"
+    },
+    {
+      "canonical": "Proportional Compass",
+      "tier": "rare",
+      "aliases": [
+        "galileo's sector",
+        "sector"
+      ],
+      "detail": "Galileo's hinged brass rule using similar triangles to compute square roots and compound interest!"
+    },
+    {
+      "canonical": "Leibniz Wheel",
+      "tier": "schooler",
+      "aliases": [
+        "stepped reckoner",
+        "curta calculator"
+      ],
+      "detail": "Leibniz's stepped-drum mechanical multiplier — powered pocket Curta calculators into the 1970s!"
+    },
+    {
+      "canonical": "Kelvin Harmonic Analyzer",
+      "tier": "deep_cut",
+      "aliases": [
+        "tide-predicting machine",
+        "integrator"
+      ],
+      "detail": "Lord Kelvin's brass pulley-and-wheel mechanical Fourier synthesizer predicting ocean tides!"
+    },
+    {
+      "canonical": "Integraph",
+      "tier": "krillion",
+      "aliases": [
+        "abdank-abakanowicz integraph"
+      ],
+      "detail": "19th-century rolling-knife linkage that traces the EXACT antiderivative curve F(x) = ∫ f(t) dt as you trace f(x)!"
+    }
+  ]
+}
