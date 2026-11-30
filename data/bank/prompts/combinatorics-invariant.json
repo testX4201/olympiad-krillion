@@ -311,5 +311,8 @@
       ],
       "detail": "Quantity that strictly increases or decreases on every step, proving termination!"
     }
+  ],
+  "stripSuffixes": [
+    "number"
   ]
 }

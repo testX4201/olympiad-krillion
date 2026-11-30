@@ -266,5 +266,10 @@
       ],
       "detail": "Reads off ∫_0^∞ x^{s−1} f(x) dx directly from the alternating Taylor coefficients of f!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "rule",
+    "trick"
   ]
 }

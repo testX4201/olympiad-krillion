@@ -297,5 +297,9 @@
       ],
       "detail": "Non-abelian gauge field equations underlying the Standard Model of particle physics!"
     }
+  ],
+  "stripSuffixes": [
+    "equation",
+    "identity"
   ]
 }

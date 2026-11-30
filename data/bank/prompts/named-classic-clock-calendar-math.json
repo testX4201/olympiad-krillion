@@ -289,5 +289,9 @@
       ],
       "detail": "Finding when lunar, solar, and weekday cycles realign via simultaneous congruences!"
     }
+  ],
+  "stripSuffixes": [
+    "algorithm",
+    "puzzle"
   ]
 }

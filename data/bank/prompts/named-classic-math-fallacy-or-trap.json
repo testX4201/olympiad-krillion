@@ -365,5 +365,10 @@
       ],
       "detail": "Dividing both sides of x(x − 1) = 0 by x silently loses the root x = 0!"
     }
+  ],
+  "stripSuffixes": [
+    "paradox",
+    "trap",
+    "fallacy"
   ]
 }

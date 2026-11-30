@@ -279,5 +279,9 @@
       ],
       "detail": "Iteratively finds the UNIQUE minimax polynomial minimizing max |f(x) − P(x)| on [a, b]!"
     }
+  ],
+  "stripSuffixes": [
+    "method",
+    "rule"
   ]
 }

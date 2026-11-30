@@ -324,5 +324,8 @@
       ],
       "detail": "Exploit symmetry to order variables (e.g. a ≥ b ≥ c) or fix a coordinate!"
     }
+  ],
+  "stripSuffixes": [
+    "problem"
   ]
 }

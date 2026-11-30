@@ -279,5 +279,9 @@
       ],
       "detail": "Any cubic passing through 8 of the 9 intersection points of two cubics MUST pass through the 9th!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "criterion"
   ]
 }

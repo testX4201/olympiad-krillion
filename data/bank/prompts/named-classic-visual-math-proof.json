@@ -389,5 +389,9 @@
       ],
       "detail": "Repeatedly slicing off the largest square from an a × b rectangle leaves squares of side gcd(a, b)!"
     }
+  ],
+  "stripSuffixes": [
+    "proof",
+    "square"
   ]
 }

@@ -304,5 +304,10 @@
       ],
       "detail": "Widest-path tournament ranking resolving rock-paper-scissors cycles!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "method",
+    "system"
   ]
 }

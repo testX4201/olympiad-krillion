@@ -274,5 +274,8 @@
       ],
       "detail": "Representation of a real number in base 10 (terminating, repeating, or non-repeating!)."
     }
+  ],
+  "stripSuffixes": [
+    "sequence"
   ]
 }

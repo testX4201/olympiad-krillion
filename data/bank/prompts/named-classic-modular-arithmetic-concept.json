@@ -278,5 +278,10 @@
       ],
       "detail": "Counts integers in 1..n coprime to n!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "system"
   ]
 }

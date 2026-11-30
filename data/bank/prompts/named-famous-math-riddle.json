@@ -311,5 +311,10 @@
       ],
       "detail": "Raymond Smullyan / George Boolos's iconic 3-question puzzle with True, False, and Random answering da/ja!"
     }
+  ],
+  "stripSuffixes": [
+    "problem",
+    "puzzle",
+    "riddle"
   ]
 }

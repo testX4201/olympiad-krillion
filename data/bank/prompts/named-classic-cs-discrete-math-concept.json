@@ -305,5 +305,9 @@
       ],
       "detail": "A bipartite graph has a perfect matching iff every subset S has |N(S)| ≥ |S|!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "algorithm"
   ]
 }

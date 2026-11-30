@@ -215,6 +215,36 @@
         "generalized condensation test"
       ],
       "detail": "Generalizes Cauchy's Condensation Test from 2^k to ANY increasing subsequence u(k) with bounded gap ratios!"
+    },
+    {
+      "canonical": "nth-Term Divergence Test",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "If a_n does NOT tend to 0, then ∑ a_n automatically diverges!"
+    },
+    {
+      "canonical": "d'Alembert Ratio Test",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Compute L = lim |a_{n+1}/a_n|: converges if L < 1, diverges if L > 1!"
+    },
+    {
+      "canonical": "Alternating Series Test (Leibniz)",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Decreasing terms a_n → 0 with alternating signs always converge!"
+    },
+    {
+      "canonical": "Ermakov's Test",
+      "tier": "krillion",
+      "aliases": [
+        "ermakov test"
+      ],
+      "detail": "Exponential-ratio test comparing e^x f(e^x) against f(x) for slowly decaying series!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "test"
   ]
 }

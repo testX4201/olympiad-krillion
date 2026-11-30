@@ -263,5 +263,8 @@
       ],
       "detail": "Length of the shortest non-contractible loop on a Riemannian manifold (Loewner's torus inequality!)!"
     }
+  ],
+  "stripSuffixes": [
+    "number"
   ]
 }

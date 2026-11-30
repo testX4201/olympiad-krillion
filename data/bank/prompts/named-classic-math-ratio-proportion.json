@@ -288,5 +288,9 @@
       ],
       "detail": "Real algebraic integer > 1 whose conjugates ALL lie strictly inside the unit circle — its powers approach integers exponentially fast!"
     }
+  ],
+  "stripSuffixes": [
+    "constant",
+    "number"
   ]
 }

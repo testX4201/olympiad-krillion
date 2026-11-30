@@ -433,5 +433,10 @@
       ],
       "detail": "Foot of z onto chord ab on the unit circle is ½(a + b + z − ab z̄) — complex-bash gold!"
     }
+  ],
+  "stripSuffixes": [
+    "formula",
+    "equation",
+    "distance"
   ]
 }

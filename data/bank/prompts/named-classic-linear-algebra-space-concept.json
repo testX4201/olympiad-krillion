@@ -295,5 +295,9 @@
       ],
       "detail": "Factoring any matrix M = UΣVᵀ into orthogonal rotations and non-negative scaling!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "space"
   ]
 }

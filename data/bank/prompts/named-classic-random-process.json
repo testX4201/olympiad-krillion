@@ -277,5 +277,8 @@
       ],
       "detail": "Pegboard dropping balls left/right 50/50 — physically builds the Binomial → Normal bell curve!"
     }
+  ],
+  "stripSuffixes": [
+    "model"
   ]
 }

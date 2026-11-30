@@ -299,5 +299,10 @@
       ],
       "detail": "Polynomials over F_p whose degree sum < number of variables have #roots divisible by p!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "function"
   ]
 }

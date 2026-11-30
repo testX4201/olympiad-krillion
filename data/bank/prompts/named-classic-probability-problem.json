@@ -262,5 +262,9 @@
       "detail": "Cycle-following strategy raises 100 prisoners' survival probability from 2⁻¹⁰⁰ to > 31%!"
     }
   ],
-  "matchMode": "text"
+  "matchMode": "text",
+  "stripSuffixes": [
+    "paradox",
+    "problem"
+  ]
 }

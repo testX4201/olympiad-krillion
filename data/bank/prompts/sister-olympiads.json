@@ -201,6 +201,56 @@
         "ilo"
       ],
       "detail": "Stanford-hosted international high-school olympiad in formal logic!"
+    },
+    {
+      "canonical": "International Mathematical Modeling Challenge (IMMC)",
+      "tier": "schooler",
+      "aliases": [
+        "immc"
+      ],
+      "detail": "Global team contest modeling real-world problems with mathematics!"
+    },
+    {
+      "canonical": "International Olympiad in Artificial Intelligence (IOAI)",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Newest international science olympiad (launched 2024 in Bulgaria) for machine learning & AI!"
+    },
+    {
+      "canonical": "International Nuclear Science Olympiad (INSO)",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "IAEA-backed international olympiad launched in 2024!"
+    },
+    {
+      "canonical": "International Geography Olympiad (iGeo)",
+      "tier": "too_clever",
+      "aliases": [
+        "geography olympiad"
+      ],
+      "detail": "IGU's annual international geography olympiad for 16–19 year olds!"
+    },
+    {
+      "canonical": "International Philosophy Olympiad (IPO)",
+      "tier": "schooler",
+      "aliases": [
+        "philosophy olympiad"
+      ],
+      "detail": "UNESCO-supported international essay olympiad running since 1993!"
+    },
+    {
+      "canonical": "International Economics Olympiad (IEO)",
+      "tier": "too_clever",
+      "aliases": [
+        "economics olympiad"
+      ],
+      "detail": "Annual olympiad testing economics, financial literacy, and business case analysis!"
+    },
+    {
+      "canonical": "International Junior Science Olympiad (IJSO)",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Premier international physics/chemistry/biology olympiad for students under 16!"
     }
   ]
 }

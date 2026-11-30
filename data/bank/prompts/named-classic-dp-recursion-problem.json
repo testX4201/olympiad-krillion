@@ -283,5 +283,9 @@
       ],
       "detail": "Minimize worst-case drops with k eggs and n floors via DP or binomial sums!"
     }
+  ],
+  "stripSuffixes": [
+    "algorithm",
+    "problem"
   ]
 }

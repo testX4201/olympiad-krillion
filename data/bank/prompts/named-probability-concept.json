@@ -338,5 +338,11 @@
       ],
       "detail": "Expected value of X given event or random variable Y — obeys the Tower Law E[E[X|Y]] = E[X]!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "inequality",
+    "distribution"
   ]
 }

@@ -216,5 +216,8 @@
       ],
       "detail": "Dimensionless r ∈ [−1, 1] measuring linear association between two variables!"
     }
+  ],
+  "stripSuffixes": [
+    "test"
   ]
 }

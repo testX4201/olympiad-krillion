@@ -333,5 +333,11 @@
       ],
       "detail": "1931 Gödel-numbering diagonalization proving no consistent strong system can prove all arithmetic truths!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "conjecture",
+    "problem",
+    "proof"
   ]
 }

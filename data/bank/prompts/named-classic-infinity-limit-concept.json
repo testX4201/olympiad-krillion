@@ -291,5 +291,8 @@
       ],
       "detail": "Converse to Abel summation: recovers ordinary convergence of ∑ a_n from its power-series limit plus a growth bound!"
     }
+  ],
+  "stripSuffixes": [
+    "series"
   ]
 }

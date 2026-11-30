@@ -281,5 +281,8 @@
       ],
       "detail": "Benoit Mandelbrot's landmark 1982 book introducing fractals to the world!"
     }
+  ],
+  "stripSuffixes": [
+    "numbers"
   ]
 }

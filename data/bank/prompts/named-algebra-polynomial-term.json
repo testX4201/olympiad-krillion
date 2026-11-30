@@ -264,5 +264,10 @@
       ],
       "detail": "For any A(x) and nonzero B(x), there exist unique Q(x), R(x) with A = BQ + R and deg R < deg B."
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "criterion",
+    "polynomial"
   ]
 }

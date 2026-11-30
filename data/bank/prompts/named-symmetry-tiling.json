@@ -491,5 +491,8 @@
       ],
       "detail": "Maximal 6-fold rotational + reflectional symmetry group of the regular triangular/hexagonal tiling!"
     }
+  ],
+  "stripSuffixes": [
+    "group"
   ]
 }

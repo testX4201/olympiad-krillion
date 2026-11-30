@@ -217,6 +217,12 @@
       "tier": "too_clever",
       "aliases": [],
       "detail": "Linear coordinate axes meeting at a non-90° angle — handy for parallelograms!"
+    },
+    {
+      "canonical": "Elliptic Cylindrical Coordinates",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Confocal ellipses and hyperbolas extended along the z-axis!"
     }
   ]
 }

@@ -218,5 +218,11 @@
       ],
       "detail": "Bijection between labeled trees on n vertices and length-(n−2) sequences proving Cayley's n^{n−2}!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "principle",
+    "rule"
   ]
 }

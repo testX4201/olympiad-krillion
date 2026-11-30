@@ -288,5 +288,8 @@
       ],
       "detail": "Optimize a linear objective subject to linear inequalities (Simplex method)!"
     }
+  ],
+  "stripSuffixes": [
+    "problem"
   ]
 }

@@ -178,5 +178,10 @@
       ],
       "detail": "Behavioral game-theory classic where fairness overrides subgame-perfect rationality!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "paradox",
+    "strategy"
   ]
 }

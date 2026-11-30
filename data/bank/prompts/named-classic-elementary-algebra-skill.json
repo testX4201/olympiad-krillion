@@ -302,5 +302,8 @@
       ],
       "detail": "Solving x² = k via x = ±√k (don't forget the ±)!"
     }
+  ],
+  "stripSuffixes": [
+    "method"
   ]
 }

@@ -193,6 +193,22 @@
         "relative entropy"
       ],
       "detail": "Information-theoretic measure D_KL(P || Q) = ∑ P(x) log(P(x)/Q(x))."
+    },
+    {
+      "canonical": "Haversine Distance (Great-Circle)",
+      "tier": "too_clever",
+      "aliases": [
+        "haversine"
+      ],
+      "detail": "Shortest surface distance between two latitude/longitude points on a sphere!"
+    },
+    {
+      "canonical": "Damerau-Levenshtein Distance",
+      "tier": "too_clever",
+      "aliases": [
+        "optimal string alignment"
+      ],
+      "detail": "Edit distance counting insertions, deletions, substitutions, AND adjacent transpositions (used in Krillion's own matcher!)!"
     }
   ]
 }

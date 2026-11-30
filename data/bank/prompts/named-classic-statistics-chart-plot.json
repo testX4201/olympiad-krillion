@@ -417,5 +417,9 @@
       ],
       "detail": "Dual of the Voronoi diagram — maximizes the minimum triangle angle!"
     }
+  ],
+  "stripSuffixes": [
+    "curve",
+    "graph"
   ]
 }

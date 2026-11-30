@@ -535,5 +535,10 @@
       ],
       "detail": "37 × 27 = 999 ⇒ sum 3-digit blocks to test divisibility by 27 and 37!"
     }
+  ],
+  "stripSuffixes": [
+    "method",
+    "trick",
+    "square"
   ]
 }

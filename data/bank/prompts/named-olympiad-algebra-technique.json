@@ -432,5 +432,11 @@
       ],
       "detail": "Deep symmetric polynomial inequality tools from Vasile Cirtoaje's Algebraic Inequalities!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "inequality",
+    "method",
+    "trick"
   ]
 }

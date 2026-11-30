@@ -268,5 +268,8 @@
       ],
       "detail": "2020 breakthrough: entangled quantum provers can verify ANY recursively enumerable problem — even the Halting Problem (disproving Connes' Embedding Conjecture!)!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem"
   ]
 }

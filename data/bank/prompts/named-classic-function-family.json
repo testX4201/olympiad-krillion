@@ -291,5 +291,8 @@
       ],
       "detail": "Maps quadratic irrationals to rationals and rationals to dyadic rationals via continued fractions!"
     }
+  ],
+  "stripSuffixes": [
+    "function"
   ]
 }

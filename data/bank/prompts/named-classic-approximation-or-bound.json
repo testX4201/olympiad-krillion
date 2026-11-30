@@ -284,5 +284,11 @@
       ],
       "detail": "Local polynomial approximation f(a) + f'(a)(x−a) + f''(a)(x−a)²/2! + …!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "inequality",
+    "method",
+    "rule"
   ]
 }

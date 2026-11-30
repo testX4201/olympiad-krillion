@@ -208,5 +208,12 @@
       ],
       "detail": "Gauss's Golden Theorem linking Legendre symbols (p/q) and (q/p)!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "algorithm",
+    "system",
+    "function"
   ]
 }

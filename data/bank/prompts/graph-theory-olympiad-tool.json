@@ -286,5 +286,11 @@
       ],
       "detail": "There are exactly n^{n−2} labeled trees on n vertices!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "formula",
+    "graph"
   ]
 }

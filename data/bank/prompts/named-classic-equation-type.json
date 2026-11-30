@@ -276,5 +276,8 @@
       ],
       "detail": "y' = q_0(x) + q_1(x) y + q_2(x) y² — converts to a second-order linear ODE!"
     }
+  ],
+  "stripSuffixes": [
+    "equation"
   ]
 }

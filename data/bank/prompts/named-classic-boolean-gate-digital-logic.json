@@ -282,5 +282,8 @@
       ],
       "detail": "Unique XOR-of-ANDs polynomial over F_2 representing every Boolean function!"
     }
+  ],
+  "stripSuffixes": [
+    "law"
   ]
 }

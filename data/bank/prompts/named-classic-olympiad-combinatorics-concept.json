@@ -278,5 +278,10 @@
       ],
       "detail": "Assigning colors to vertices/edges with no monochromatic conflicts!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "principle"
   ]
 }

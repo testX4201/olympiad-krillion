@@ -360,5 +360,9 @@
       ],
       "detail": "Rational sequence governing sums of powers ∑ k^p and ζ(2n)!"
     }
+  ],
+  "stripSuffixes": [
+    "sequence",
+    "series"
   ]
 }

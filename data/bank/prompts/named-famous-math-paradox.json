@@ -281,5 +281,8 @@
       ],
       "detail": "Self-referential sentence 'If this sentence is true, then X' proves ANY claim without negation!"
     }
+  ],
+  "stripSuffixes": [
+    "paradox"
   ]
 }

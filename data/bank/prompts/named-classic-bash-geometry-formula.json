@@ -322,5 +322,10 @@
       ],
       "detail": "Incenter I has the cleanest barycentric coordinates of all: (a : b : c)!"
     }
+  ],
+  "stripSuffixes": [
+    "formula",
+    "equation",
+    "criterion"
   ]
 }

@@ -305,5 +305,8 @@
       ],
       "detail": "For every ε > 0, the set can be covered by FINITELY many ε-balls (complete + totally bounded ⇔ compact!)!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem"
   ]
 }

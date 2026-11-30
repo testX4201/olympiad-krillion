@@ -205,5 +205,9 @@
       ],
       "detail": "Tree P_n with two endpoints of degree 1 and all internal vertices of degree 2!"
     }
+  ],
+  "stripSuffixes": [
+    "graph",
+    "polynomial"
   ]
 }

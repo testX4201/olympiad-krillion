@@ -261,5 +261,10 @@
       ],
       "detail": "The polynomial version of the ABC conjecture — gives a 3-line proof of Fermat's Last Theorem for polynomials!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "criterion",
+    "polynomial"
   ]
 }

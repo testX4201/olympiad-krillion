@@ -265,5 +265,10 @@
       ],
       "detail": "Every finitely generated projective module over a polynomial ring k[x₁,…,xₙ] is free!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "conjecture",
+    "problem"
   ]
 }

@@ -285,5 +285,9 @@
       ],
       "detail": "Near-O(1) amortized α(n) connected-component tracking with path compression & union by rank!"
     }
+  ],
+  "stripSuffixes": [
+    "algorithm",
+    "trick"
   ]
 }

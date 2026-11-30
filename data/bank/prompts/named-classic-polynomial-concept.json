@@ -297,5 +297,8 @@
       ],
       "detail": "R(x) in P(x) = Q(x)D(x) + R(x) with deg R < deg D (for D = x − a, R = P(a)!)."
     }
+  ],
+  "stripSuffixes": [
+    "polynomial"
   ]
 }

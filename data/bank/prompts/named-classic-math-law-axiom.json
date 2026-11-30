@@ -264,5 +264,9 @@
       ],
       "detail": "Alternative to the Axiom of Choice asserting EVERY infinite two-player game has a winning strategy!"
     }
+  ],
+  "stripSuffixes": [
+    "law",
+    "property"
   ]
 }

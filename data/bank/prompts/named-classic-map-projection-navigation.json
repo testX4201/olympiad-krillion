@@ -285,5 +285,8 @@
       ],
       "detail": "Charles Sanders Peirce's 1879 conformal world map tiling the entire plane periodically via Jacobi elliptic functions!"
     }
+  ],
+  "stripSuffixes": [
+    "projection"
   ]
 }

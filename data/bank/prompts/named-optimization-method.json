@@ -238,5 +238,9 @@
       ],
       "detail": "O(n³) exact minimum-weight bipartite matching algorithm!"
     }
+  ],
+  "stripSuffixes": [
+    "algorithm",
+    "method"
   ]
 }

@@ -517,5 +517,9 @@
       ],
       "detail": "Matching the leading degrees of both sides of a polynomial equation to pin down deg P!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "equation"
   ]
 }

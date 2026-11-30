@@ -266,5 +266,10 @@
       ],
       "detail": "Expressing 3-variable symmetric inequalities via elementary symmetric sums p, q, r!"
     }
+  ],
+  "stripSuffixes": [
+    "inequality",
+    "equation",
+    "function"
   ]
 }

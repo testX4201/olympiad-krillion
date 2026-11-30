@@ -278,5 +278,9 @@
       ],
       "detail": "4k×4k panmagic square where EVERY 2×2 sub-block sums to 2S/n and opposite pairs equal n²+1!"
     }
+  ],
+  "stripSuffixes": [
+    "matrix",
+    "square"
   ]
 }

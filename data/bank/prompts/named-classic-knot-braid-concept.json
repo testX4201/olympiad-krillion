@@ -286,5 +286,11 @@
       ],
       "detail": "Finite-type knot invariants unified by Maxim Kontsevich's universal integral!"
     }
+  ],
+  "stripSuffixes": [
+    "number",
+    "polynomial",
+    "knot",
+    "link"
   ]
 }

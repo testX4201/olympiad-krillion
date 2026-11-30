@@ -338,5 +338,8 @@
       "aliases": [],
       "detail": "Two vertex parts of sizes m and n with all mn edges between them!"
     }
+  ],
+  "stripSuffixes": [
+    "graph"
   ]
 }

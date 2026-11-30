@@ -289,5 +289,8 @@
       ],
       "detail": "Transferring unit-circle heights with dry spaghetti strands traces out y = sin x (or breaking spaghetti randomly gives P(triangle) = 1/4!)!"
     }
+  ],
+  "stripSuffixes": [
+    "model"
   ]
 }

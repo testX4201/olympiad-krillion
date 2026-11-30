@@ -202,5 +202,9 @@
       ],
       "detail": "Oldest unsolved problem in math (2,000+ years): does ANY odd perfect number exist?!"
     }
+  ],
+  "stripSuffixes": [
+    "conjecture",
+    "problem"
   ]
 }

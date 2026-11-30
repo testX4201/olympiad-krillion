@@ -285,5 +285,9 @@
       ],
       "detail": "Arthur Eddington's famous estimate (~10⁸⁰) of the total number of protons in the observable universe!"
     }
+  ],
+  "stripSuffixes": [
+    "constant",
+    "number"
   ]
 }

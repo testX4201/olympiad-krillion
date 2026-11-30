@@ -272,5 +272,8 @@
       ],
       "detail": "Ordinals with XOR addition and nim-multiplication — form an algebraically closed field of characteristic 2!"
     }
+  ],
+  "stripSuffixes": [
+    "numbers"
   ]
 }

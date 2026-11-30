@@ -257,5 +257,8 @@
       ],
       "detail": "((P → Q) → P) → P — valid in classical logic, unprovable in intuitionistic logic!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem"
   ]
 }

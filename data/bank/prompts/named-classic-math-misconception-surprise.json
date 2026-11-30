@@ -298,5 +298,10 @@
       ],
       "detail": "Moving one borderline item from group A to group B can raise the average of BOTH groups simultaneously!"
     }
+  ],
+  "stripSuffixes": [
+    "paradox",
+    "trap",
+    "fallacy"
   ]
 }

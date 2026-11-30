@@ -341,5 +341,11 @@
       ],
       "detail": "Split the counting space cleanly into disjoint exhaustive cases!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "principle",
+    "method"
   ]
 }

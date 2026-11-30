@@ -302,5 +302,8 @@
       ],
       "detail": "Effective speeds v + c downstream and v − c upstream!"
     }
+  ],
+  "stripSuffixes": [
+    "problem"
   ]
 }

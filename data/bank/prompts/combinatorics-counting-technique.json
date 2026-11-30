@@ -271,5 +271,10 @@
       ],
       "detail": "Pairwise cancellation reducing a sum to its boundary terms."
     }
+  ],
+  "stripSuffixes": [
+    "lemma",
+    "principle",
+    "method"
   ]
 }

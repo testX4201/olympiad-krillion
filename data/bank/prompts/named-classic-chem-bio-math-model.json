@@ -281,5 +281,10 @@
       ],
       "detail": "Coupled nonlinear ODEs producing oscillating predator-prey population cycles!"
     }
+  ],
+  "stripSuffixes": [
+    "law",
+    "equation",
+    "model"
   ]
 }

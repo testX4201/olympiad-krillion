@@ -354,5 +354,10 @@
       "aliases": [],
       "detail": "Near an essential singularity, a holomorphic function hits EVERY complex value (except at most one!) infinitely often!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "formula",
+    "principle"
   ]
 }

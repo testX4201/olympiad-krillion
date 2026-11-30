@@ -289,5 +289,8 @@
       ],
       "detail": "Largest k such that K_k is a graph minor of G (Hadwiger's Conjecture: χ(G) ≤ h(G) generalizes the Four Color Theorem!)!"
     }
+  ],
+  "stripSuffixes": [
+    "number"
   ]
 }

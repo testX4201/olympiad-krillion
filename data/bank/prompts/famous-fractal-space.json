@@ -233,5 +233,8 @@
       "detail": "3D spherical-coordinate analog of the Mandelbrot set.",
       "aliases": []
     }
+  ],
+  "stripSuffixes": [
+    "curve"
   ]
 }

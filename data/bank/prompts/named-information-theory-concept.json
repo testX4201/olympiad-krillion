@@ -206,5 +206,8 @@
       ],
       "detail": "Shannon's exact trade-off between minimum bit rate and maximum allowed lossy distortion!"
     }
+  ],
+  "stripSuffixes": [
+    "inequality"
   ]
 }

@@ -301,5 +301,8 @@
       ],
       "detail": "Fast barycentric-coordinate test deciding where a 3D light ray pierces a mesh triangle!"
     }
+  ],
+  "stripSuffixes": [
+    "model"
   ]
 }

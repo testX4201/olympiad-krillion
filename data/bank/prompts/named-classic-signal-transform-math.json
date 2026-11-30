@@ -265,5 +265,10 @@
       ],
       "detail": "Candès-Romberg-Tao-Donoho breakthrough: reconstruct sparse signals EXACTLY far below the Nyquist rate via L¹ minimization!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "function",
+    "transform"
   ]
 }

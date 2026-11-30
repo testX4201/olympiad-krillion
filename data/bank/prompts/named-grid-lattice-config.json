@@ -154,5 +154,10 @@
       ],
       "detail": "Binary grid recording which vertices/points lie on which edges/lines."
     }
+  ],
+  "stripSuffixes": [
+    "system",
+    "matrix",
+    "square"
   ]
 }

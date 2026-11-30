@@ -274,5 +274,9 @@
       ],
       "detail": "Six nonlinear 2nd-order ODEs whose movable singularities are ONLY poles — the nonlinear special functions of modern physics!"
     }
+  ],
+  "stripSuffixes": [
+    "method",
+    "equation"
   ]
 }

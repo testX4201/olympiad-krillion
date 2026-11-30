@@ -274,5 +274,10 @@
       "aliases": [],
       "detail": "Packing congruent spheres at maximum density (π/(3√2) in 3D, E₈ in 8D, Leech lattice in 24D)!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "conjecture",
+    "problem"
   ]
 }

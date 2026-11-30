@@ -288,5 +288,8 @@
       ],
       "detail": "Computable giant output by Ralph Loader's 512-character C program diagonalizing over the Calculus of Constructions!"
     }
+  ],
+  "stripSuffixes": [
+    "number"
   ]
 }

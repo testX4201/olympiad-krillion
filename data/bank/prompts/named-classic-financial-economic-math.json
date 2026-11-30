@@ -288,5 +288,8 @@
       ],
       "detail": "Changes drift of Brownian motion into a risk-neutral martingale measure — mathematical backbone of quantitative finance!"
     }
+  ],
+  "stripSuffixes": [
+    "theorem"
   ]
 }

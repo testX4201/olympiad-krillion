@@ -273,5 +273,9 @@
       ],
       "detail": "V = πr²h."
     }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "formula"
   ]
 }

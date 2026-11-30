@@ -235,5 +235,8 @@
         "PSL(2,Z)"
       ]
     }
+  ],
+  "stripSuffixes": [
+    "group"
   ]
 }

@@ -323,5 +323,10 @@
       ],
       "detail": "Every integer > 1 factors uniquely into primes up to order."
     }
+  ],
+  "stripSuffixes": [
+    "principle",
+    "rule",
+    "law"
   ]
 }
