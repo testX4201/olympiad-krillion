@@ -278,6 +278,24 @@
         "schur function"
       ],
       "detail": "Orthonormal basis of symmetric polynomials indexed by Young tableaux — characters of irreducible GL_n representations!"
+    },
+    {
+      "canonical": "Factor",
+      "tier": "plankton",
+      "aliases": [
+        "linear factor",
+        "divisor"
+      ],
+      "detail": "Polynomial D(x) dividing P(x) with zero remainder (x − r is a factor iff P(r) = 0!)."
+    },
+    {
+      "canonical": "Remainder",
+      "tier": "plankton",
+      "aliases": [
+        "polynomial remainder",
+        "quotient"
+      ],
+      "detail": "R(x) in P(x) = Q(x)D(x) + R(x) with deg R < deg D (for D = x − a, R = P(a)!)."
     }
   ]
 }
