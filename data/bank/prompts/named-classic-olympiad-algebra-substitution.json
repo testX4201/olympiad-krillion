@@ -131,7 +131,8 @@
         "pqr method",
         "uvw method",
         "elementary symmetric substitution",
-        "pqr/uvw method"
+        "pqr/uvw method",
+        "pqr/uvw"
       ],
       "detail": "Rewriting 3-variable symmetric inequalities in p = a+b+c, q = ab+bc+ca, r = abc!"
     },
@@ -295,6 +296,15 @@
         "tschinhaus transformation"
       ],
       "detail": "Shifting x = t − b/(3a) kills the quadratic term of any cubic!"
+    },
+    {
+      "canonical": "a = x/y, b = y/z, c = z/x (abc = 1 Substitution)",
+      "tier": "plankton",
+      "aliases": [
+        "a = x/y",
+        "abc = 1 substitution"
+      ],
+      "detail": "Turns any abc = 1 constraint into a homogeneous inequality in x, y, z!"
     }
   ]
 }

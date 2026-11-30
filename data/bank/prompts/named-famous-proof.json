@@ -302,6 +302,25 @@
         "fundamental theorem of algebra proof"
       ],
       "detail": "Gauss's 1799 doctoral dissertation proving every nonconstant complex polynomial has a root!"
+    },
+    {
+      "canonical": "Euclid's Proof of the Pythagorean Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "euclids proof of pythagoras",
+        "windmill proof",
+        "bride's chair proof"
+      ],
+      "detail": "Euclid Book I, Prop. 47 — the iconic 'windmill' area-shearing proof!"
+    },
+    {
+      "canonical": "Abel-Ruffini Proof (Unsolvability of the Quintic)",
+      "tier": "too_clever",
+      "aliases": [
+        "abel-ruffini proof",
+        "unsolvability of the quintic"
+      ],
+      "detail": "No general radical formula exists for degree ≥ 5 polynomials because S₅ is not solvable!"
     }
   ]
 }

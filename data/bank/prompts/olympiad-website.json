@@ -492,6 +492,33 @@
         "mathlinks.ro"
       ],
       "detail": "The iconic European/international mirror of the AoPS olympiad community forums!"
+    },
+    {
+      "canonical": "AoPS Wiki",
+      "tier": "plankton",
+      "aliases": [
+        "aops wiki",
+        "artofproblemsolving wiki"
+      ],
+      "detail": "Community-edited encyclopedia of olympiad theorems, AMC/AIME/IMO problems, and solutions!"
+    },
+    {
+      "canonical": "AoPS Forums",
+      "tier": "plankton",
+      "aliases": [
+        "aops forums",
+        "artofproblemsolving",
+        "aops community"
+      ],
+      "detail": "The global forum where olympiad students post solutions, mock contests, and blogs!"
+    },
+    {
+      "canonical": "IMO Official Site (imo-official.org)",
+      "tier": "plankton",
+      "aliases": [
+        "imo official site"
+      ],
+      "detail": "Official database of every IMO contestant, country ranking, and problem since 1959!"
     }
   ]
 }

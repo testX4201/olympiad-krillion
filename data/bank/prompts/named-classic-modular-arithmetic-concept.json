@@ -267,6 +267,16 @@
         "carmichael lambda"
       ],
       "detail": "Smallest exponent m such that a^m ≡ 1 (mod n) for all gcd(a, n) = 1!"
+    },
+    {
+      "canonical": "Euler's Totient Function",
+      "tier": "plankton",
+      "aliases": [
+        "eulers totient",
+        "euler totient",
+        "phi(n)"
+      ],
+      "detail": "Counts integers in 1..n coprime to n!"
     }
   ]
 }

@@ -293,6 +293,14 @@
         "sum and product"
       ],
       "detail": "Classic 1969 epistemic logic puzzle uniquely pinning down (4, 13)!"
+    },
+    {
+      "canonical": "Monty Hall Problem",
+      "tier": "plankton",
+      "aliases": [
+        "monty hall"
+      ],
+      "detail": "Switching doors doubles your win probability from 1/3 to 2/3!"
     }
   ]
 }

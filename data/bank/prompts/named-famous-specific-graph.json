@@ -331,6 +331,12 @@
       "tier": "too_clever",
       "aliases": [],
       "detail": "Cycle C_n joined to a central universal hub vertex!"
+    },
+    {
+      "canonical": "Complete Bipartite Graph K_{m,n}",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Two vertex parts of sizes m and n with all mn edges between them!"
     }
   ]
 }

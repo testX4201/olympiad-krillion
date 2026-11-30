@@ -31,7 +31,8 @@
       "tier": "plankton",
       "aliases": [
         "gauss staircase",
-        "1 + 2 + ... + n visual"
+        "1 + 2 + ... + n visual",
+        "triangular numbers proof"
       ],
       "detail": "Two inverted staircases interlock into an n × (n + 1) rectangle!"
     },
@@ -357,6 +358,16 @@
         "area of a circle visual proof"
       ],
       "detail": "Slicing a circle into thin wedges and interleaving them into a πr × r rectangle!"
+    },
+    {
+      "canonical": "Sum of Odd Numbers = n²",
+      "tier": "plankton",
+      "aliases": [
+        "sum of odd numbers = n^2",
+        "1+3+5+...+(2n-1)=n^2",
+        "odd numbers square"
+      ],
+      "detail": "Nesting L-shaped gnomons of sizes 1, 3, 5, …, 2n−1 builds an n × n square!"
     }
   ]
 }

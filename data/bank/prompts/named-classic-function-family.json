@@ -66,7 +66,8 @@
         "logarithm",
         "natural log",
         "ln",
-        "logarithmic"
+        "logarithmic",
+        "log"
       ],
       "detail": "Inverse of exponentiation — turns multiplication into addition!"
     },
@@ -78,7 +79,8 @@
         "cosine",
         "tangent",
         "trig function",
-        "trigonometric"
+        "trigonometric",
+        "trig"
       ],
       "detail": "Periodic circular functions sin, cos, tan."
     },
@@ -192,7 +194,8 @@
       "canonical": "Gamma Function",
       "tier": "schooler",
       "aliases": [
-        "euler gamma function"
+        "euler gamma function",
+        "gamma"
       ],
       "detail": "Γ(n) = (n − 1)! — smooth extension of factorial to all complex numbers (with Γ(1/2) = √π!)."
     },

@@ -335,6 +335,25 @@
         "squaring both sides trap"
       ],
       "detail": "Squaring an equation can introduce ghost roots where the original RHS was negative!"
+    },
+    {
+      "canonical": "Anomalous Cancellation (16/64 = 1/4)",
+      "tier": "plankton",
+      "aliases": [
+        "16/64=1/4 by cancelling 6s",
+        "cancelling digits fallacy",
+        "16/64 = 1/4"
+      ],
+      "detail": "Illegally canceling the 6s in 16/64 miraculously gives the right answer 1/4!"
+    },
+    {
+      "canonical": "1 = −1 via √((−1)(−1)) = i²",
+      "tier": "plankton",
+      "aliases": [
+        "1=-1 using sqrt(-1*-1)",
+        "sqrt(-1)*sqrt(-1) fallacy"
+      ],
+      "detail": "√(ab) = √a √b fails when BOTH a and b are negative!"
     }
   ]
 }
