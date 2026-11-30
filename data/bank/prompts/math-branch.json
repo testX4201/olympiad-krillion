@@ -163,6 +163,16 @@
       "canonical": "Noncommutative Geometry",
       "tier": "krillion",
       "detail": "Alain Connes's framework extending geometry to noncommutative algebras."
+    },
+    {
+      "canonical": "Analysis",
+      "tier": "plankton",
+      "detail": "Study of limits, continuity, differentiation, integration, and infinite series."
+    },
+    {
+      "canonical": "Numerical Analysis",
+      "tier": "too_clever",
+      "detail": "Design and analysis of numerical algorithms for continuous mathematics."
     }
   ]
 }

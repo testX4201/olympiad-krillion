@@ -858,6 +858,150 @@ add_prompt(dict(
     placeholder="e.g. Lisa Sauermann", matchMode="person",
     sourceLabel="IMO Official Mirror (1959\u20132025)", answers=fm_answers))
 
+# ---------------------------------------------------------------- country-specific IMO gold medalists & recent golds
+def country_gold_prompt(pid, title, scope, placeholder, codes):
+    ans = []
+    for _pid, p in sorted(people.items(), key=lambda kv: (-kv[1]["g"], -kv[1]["years"][-1])):
+        if p["g"] < 1:
+            continue
+        if p.get("cc") not in codes:
+            continue
+        det = medal_summary(p)
+        if p["g"] >= 3 or p["name"] in LEGENDS: tier = "plankton"
+        elif p["g"] == 2: tier = "too_clever"
+        elif p["years"][-1] >= 2016: tier = "schooler"
+        elif p["years"][-1] >= 2002: tier = "rare"
+        elif p["years"][-1] >= 1985: tier = "deep_cut"
+        else: tier = "krillion"
+        ans.append(dict(canonical=p["name"], tier=tier, detail=det, aliases=person_aliases(p["name"])))
+    if ans:
+        ensure_tier_spread_people(ans)
+    add_prompt(dict(
+        id=pid, pack="imo_lore", dailySlot="imo_people",
+        title=title, scopeNote=scope, placeholder=placeholder, matchMode="person",
+        sourceLabel="IMO Official Mirror (1959\u20132025)", answers=ans))
+
+def ensure_tier_spread_people(ans):
+    present = {a["tier"] for a in ans}
+    if "krillion" not in present and ans:
+        ans[-1]["tier"] = "krillion"
+    if "deep_cut" not in present and len(ans) >= 2:
+        ans[-2]["tier"] = "deep_cut"
+    if "plankton" not in present and ans:
+        ans[0]["tier"] = "plankton"
+    if "too_clever" not in present and len(ans) >= 2:
+        ans[1]["tier"] = "too_clever"
+
+country_gold_prompt("imo-us-gold",
+    "Name a USA IMO Gold Medalist",
+    "Contestants who won at least one IMO Gold Medal representing the United States (1974\u20132025).",
+    "e.g. Reid Barton or Po-Shen Loh", {"USA"})
+country_gold_prompt("imo-china-gold",
+    "Name a China IMO Gold Medalist",
+    "Contestants who won at least one IMO Gold Medal representing China (1985\u20132025).",
+    "e.g. Wei Dongyi or Luo Wei", {"CHN"})
+country_gold_prompt("imo-uk-gold",
+    "Name a UK IMO Gold Medalist",
+    "Contestants who won at least one IMO Gold Medal representing the United Kingdom (1967\u20132025).",
+    "e.g. Timothy Gowers or Richard Borcherds", {"UNK"})
+country_gold_prompt("imo-australia-gold",
+    "Name an Australia IMO Gold Medalist",
+    "Contestants who won at least one IMO Gold Medal representing Australia (1981\u20132025).",
+    "e.g. Terence Tao or Akshay Venkatesh", {"AUS"})
+country_gold_prompt("imo-canada-gold",
+    "Name a Canada IMO Gold Medalist",
+    "Contestants who won at least one IMO Gold Medal representing Canada (1981\u20132025).",
+    "e.g. Alex Song or Jacob Tsimerman", {"CAN"})
+country_gold_prompt("imo-russia-gold",
+    "Name a Russia or USSR IMO Gold Medalist",
+    "Contestants who won at least one IMO Gold Medal representing Russia or the USSR (1959\u20132025).",
+    "e.g. Grigori Perelman or Stanislav Smirnov", {"RUS", "USS"})
+
+# Recent IMO Gold Medalists (2020-2025)
+rec_g = []
+for _pid, p in sorted(people.items(), key=lambda kv: (-kv[1]["g"], -kv[1]["years"][-1])):
+    if p["g"] < 1 or max(p["years"]) < 2020:
+        continue
+    det = medal_summary(p)
+    if p["g"] >= 3 or p["name"] in LEGENDS: tier = "plankton"
+    elif p["g"] == 2: tier = "too_clever"
+    elif p["years"][-1] >= 2024: tier = "schooler"
+    elif p["years"][-1] >= 2022: tier = "rare"
+    elif p["years"][-1] == 2021: tier = "deep_cut"
+    else: tier = "krillion"
+    rec_g.append(dict(canonical=p["name"], tier=tier, detail=det, aliases=person_aliases(p["name"])))
+ensure_tier_spread_people(rec_g)
+add_prompt(dict(
+    id="imo-recent-gold", pack="imo_lore", dailySlot="imo_people",
+    title="Name an IMO Gold Medalist from 2020\u20132025",
+    scopeNote="Contestants who won an IMO Gold Medal and competed in 2020\u20132025.",
+    placeholder="e.g. Luke Robitaille or Wang Chunji", matchMode="person",
+    sourceLabel="IMO Official Mirror (2020\u20132025)", answers=rec_g))
+
+# Countries that hosted the IMO 2+ times
+mh = []
+for cname, yrs in sorted(hctry.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+    if len(yrs) < 2:
+        continue
+    cnt = len(yrs)
+    aliases = list(COUNTRY_ALIASES.get(cname, []))
+    det = f"Hosted {cnt} times: {', '.join(map(str, sorted(yrs)))}"
+    if cnt >= 5: tier = "plankton"
+    elif cnt >= 4: tier = "too_clever"
+    elif cnt == 3: tier = "schooler"
+    elif max(yrs) >= 2010: tier = "rare"
+    elif max(yrs) >= 1995: tier = "deep_cut"
+    else: tier = "krillion"
+    mh.append(dict(canonical=cname, tier=tier, detail=det, aliases=aliases))
+if mh and not any(a["tier"] == "krillion" for a in mh):
+    mh[-1]["tier"] = "krillion"
+add_prompt(dict(
+    id="imo-multi-host", pack="imo_lore", dailySlot="imo_history",
+    title="Name a country that has hosted the IMO 2 or more times",
+    scopeNote="Repeat IMO host countries (1959\u20132025).",
+    placeholder="e.g. Romania or United Kingdom", matchMode="text",
+    sourceLabel="IMO Official Mirror (1959\u20132025)", answers=mh))
+
+# Team top 5 & top 10
+def team_top_k(pid, k, title, scope, placeholder):
+    tk = {}
+    for ys_, recs in ctry.items():
+        y = int(ys_)
+        for r in recs:
+            rk = r.get("rank")
+            if rk is not None and 1 <= rk <= k:
+                e = tk.setdefault(r["country"], {"years": [], "code": r["code"]})
+                e["years"].append(y)
+    sorted_k = sorted(tk.items(), key=lambda kv: -len(kv[1]["years"]))
+    ans = []
+    nk = len(sorted_k)
+    for i, (cname, e) in enumerate(sorted_k):
+        yrs = sorted(e["years"])
+        cnt = len(yrs)
+        aliases = list(COUNTRY_ALIASES.get(cname, [])) + [e["code"]]
+        yrstr = ", ".join(map(str, yrs)) if cnt <= 8 else f"{yrs[0]}\u2013{yrs[-1]} ({cnt} times)"
+        det = f"{cnt} top-{k} finish{'es' if cnt != 1 else ''}: {yrstr}"
+        if cnt >= 25: tier = "plankton"
+        elif cnt >= 12: tier = "too_clever"
+        elif cnt >= 5: tier = "schooler"
+        elif cnt >= 2: tier = "rare"
+        elif i < nk - 3: tier = "deep_cut"
+        else: tier = "krillion"
+        ans.append(dict(canonical=cname, tier=tier, detail=det, aliases=aliases))
+    add_prompt(dict(
+        id=pid, pack="imo_lore", dailySlot="imo_history",
+        title=title, scopeNote=scope, placeholder=placeholder, matchMode="text",
+        sourceLabel="IMO Official Mirror (1959\u20132025)", answers=ans))
+
+team_top_k("imo-team-top5", 5,
+    "Name a country that has finished in the top 5 overall at an IMO",
+    "Countries with at least one top-5 unofficial team ranking at the IMO (1959\u20132025).",
+    "e.g. Vietnam or Poland")
+team_top_k("imo-team-top10", 10,
+    "Name a country that has finished in the top 10 overall at an IMO",
+    "Countries with at least one top-10 unofficial team ranking at the IMO (1959\u20132025).",
+    "e.g. Australia or Thailand")
+
 # ---------------------------------------------------------------- IMOSL cross-match with IMO
 imo_norms = {}
 for (y, num), r in imo_rows.items():
