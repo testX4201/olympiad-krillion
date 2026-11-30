@@ -1,0 +1,297 @@
+{
+  "id": "named-classic-calculus-computed-quantity",
+  "title": "Name a classic physical or geometric quantity computed by derivatives or integrals",
+  "scopeNote": "Calculus quantities (e.g. Velocity, Acceleration, Jerk, Displacement, Area Under a Curve, Volume of Revolution, Arc Length, Center of Mass, Work, Flux, Gradient, Divergence, Curl, Curvature).",
+  "placeholder": "e.g. Velocity, Acceleration, Displacement, Area Under a Curve, Volume of Revolution, Arc Length, Work...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Velocity",
+      "tier": "plankton",
+      "aliases": [
+        "instantaneous velocity",
+        "speed",
+        "ds/dt"
+      ],
+      "detail": "First derivative v(t) = ds/dt of position with respect to time!"
+    },
+    {
+      "canonical": "Acceleration",
+      "tier": "plankton",
+      "aliases": [
+        "dv/dt",
+        "d^2s/dt^2"
+      ],
+      "detail": "Second derivative a(t) = dv/dt = s''(t) of position!"
+    },
+    {
+      "canonical": "Jerk",
+      "tier": "too_clever",
+      "aliases": [
+        "da/dt",
+        "snap crackle pop"
+      ],
+      "detail": "Third derivative of position j(t) = da/dt (followed by Snap, Crackle, and Pop!)!"
+    },
+    {
+      "canonical": "Displacement",
+      "tier": "plankton",
+      "aliases": [
+        "net change",
+        "change in position"
+      ],
+      "detail": "Signed integral ∫_a^b v(t) dt (Net Change Theorem!)."
+    },
+    {
+      "canonical": "Total Distance Traveled",
+      "tier": "plankton",
+      "aliases": [
+        "total distance",
+        "integral of speed"
+      ],
+      "detail": "∫_a^b |v(t)| dt — integrates SPEED, not signed velocity!"
+    },
+    {
+      "canonical": "Area Under a Curve",
+      "tier": "plankton",
+      "aliases": [
+        "area between curves",
+        "definite integral area"
+      ],
+      "detail": "∫_a^b f(x) dx (or ∫_a^b (top − bottom) dx)!"
+    },
+    {
+      "canonical": "Volume of Revolution",
+      "tier": "plankton",
+      "aliases": [
+        "disk volume",
+        "washer volume",
+        "shell volume",
+        "solid of revolution"
+      ],
+      "detail": "π ∫ R(x)² dx or 2π ∫ x f(x) dx — spinning a 2D curve into a 3D solid!"
+    },
+    {
+      "canonical": "Arc Length",
+      "tier": "plankton",
+      "aliases": [
+        "curve length"
+      ],
+      "detail": "∫_a^b √(1 + (f'(x))²) dx — exact length of a smooth curved path!"
+    },
+    {
+      "canonical": "Surface Area of Revolution",
+      "tier": "too_clever",
+      "aliases": [
+        "surface area integral"
+      ],
+      "detail": "2π ∫ y √(1 + (y')²) dx!"
+    },
+    {
+      "canonical": "Average Value of a Function",
+      "tier": "plankton",
+      "aliases": [
+        "mean value of a function",
+        "average value"
+      ],
+      "detail": "(1/(b − a)) ∫_a^b f(x) dx!"
+    },
+    {
+      "canonical": "Center of Mass",
+      "tier": "plankton",
+      "aliases": [
+        "centroid",
+        "center of gravity",
+        "balance point"
+      ],
+      "detail": "x̄ = (∫ x dm) / (∫ dm) — exact balancing point of a lamina or solid!"
+    },
+    {
+      "canonical": "Moment of Inertia",
+      "tier": "too_clever",
+      "aliases": [
+        "rotational inertia"
+      ],
+      "detail": "I = ∫ r² dm — rotational analog of mass!"
+    },
+    {
+      "canonical": "Work",
+      "tier": "plankton",
+      "aliases": [
+        "work done",
+        "integral of force"
+      ],
+      "detail": "W = ∫ F(x) dx (e.g. stretching a spring or pumping water out of a tank!)!"
+    },
+    {
+      "canonical": "Impulse",
+      "tier": "too_clever",
+      "aliases": [
+        "change in momentum"
+      ],
+      "detail": "J = ∫ F(t) dt = Δp!"
+    },
+    {
+      "canonical": "Power",
+      "tier": "plankton",
+      "aliases": [
+        "dw/dt",
+        "rate of work"
+      ],
+      "detail": "P = dW/dt = F · v — instantaneous rate of energy transfer!"
+    },
+    {
+      "canonical": "Instantaneous Rate of Change",
+      "tier": "plankton",
+      "aliases": [
+        "slope of tangent",
+        "derivative"
+      ],
+      "detail": "f'(a) = lim_{h→0} (f(a+h) − f(a))/h!"
+    },
+    {
+      "canonical": "Linear Approximation",
+      "tier": "plankton",
+      "aliases": [
+        "differential",
+        "tangent line approximation"
+      ],
+      "detail": "f(a + Δx) ≈ f(a) + f'(a) Δx!"
+    },
+    {
+      "canonical": "Related Rates",
+      "tier": "plankton",
+      "aliases": [
+        "implicit time derivative"
+      ],
+      "detail": "Chain rule linking dV/dt, dr/dt, and dh/dt for inflating balloons or sliding ladders!"
+    },
+    {
+      "canonical": "Gradient",
+      "tier": "too_clever",
+      "aliases": [
+        "nabla f",
+        "steepest ascent"
+      ],
+      "detail": "∇f = (∂f/∂x, ∂f/∂y, ∂f/∂z) — points directly uphill in the direction of fastest increase!"
+    },
+    {
+      "canonical": "Divergence",
+      "tier": "too_clever",
+      "aliases": [
+        "div f",
+        "nabla dot f"
+      ],
+      "detail": "∇ · F — net outward source/sink density of a vector field!"
+    },
+    {
+      "canonical": "Curl",
+      "tier": "too_clever",
+      "aliases": [
+        "curl f",
+        "nabla cross f"
+      ],
+      "detail": "∇ × F — local swirling rotation of a 3D vector field!"
+    },
+    {
+      "canonical": "Flux",
+      "tier": "too_clever",
+      "aliases": [
+        "surface flux",
+        "electric flux"
+      ],
+      "detail": "∬_S F · dS — total flow of a field piercing across a surface!"
+    },
+    {
+      "canonical": "Circulation",
+      "tier": "schooler",
+      "aliases": [
+        "line integral",
+        "closed loop integral"
+      ],
+      "detail": "∮_C F · dr — total tangential push around a closed loop (Green's & Stokes's Theorems!)!"
+    },
+    {
+      "canonical": "Curvature",
+      "tier": "too_clever",
+      "aliases": [
+        "kappa",
+        "radius of curvature"
+      ],
+      "detail": "κ = |f''(x)| / (1 + (f'(x))²)^{3/2} — how sharply a curve bends!"
+    },
+    {
+      "canonical": "Hydrostatic Force",
+      "tier": "schooler",
+      "aliases": [
+        "fluid force",
+        "water pressure integral"
+      ],
+      "detail": "F = ∫ ρ g h(y) w(y) dy — total water force pushing on a submerged dam!"
+    },
+    {
+      "canonical": "Marginal Cost",
+      "tier": "plankton",
+      "aliases": [
+        "marginal revenue",
+        "marginal profit"
+      ],
+      "detail": "C'(q) — derivative of total cost with respect to production quantity!"
+    },
+    {
+      "canonical": "Probability from PDF",
+      "tier": "plankton",
+      "aliases": [
+        "cdf",
+        "cumulative distribution"
+      ],
+      "detail": "P(a ≤ X ≤ b) = ∫_a^b f(x) dx — area under a probability density curve!"
+    },
+    {
+      "canonical": "Electric Charge from Current",
+      "tier": "plankton",
+      "aliases": [
+        "integral of current",
+        "q = integral i dt"
+      ],
+      "detail": "Q = ∫ I(t) dt (and I = dQ/dt)!"
+    },
+    {
+      "canonical": "Fourier Coefficients",
+      "tier": "schooler",
+      "aliases": [
+        "fourier transform",
+        "harmonic amplitude"
+      ],
+      "detail": "a_n = (1/π) ∫ f(x) cos(nx) dx — extracts pure frequency components of any signal!"
+    },
+    {
+      "canonical": "Action Functional",
+      "tier": "rare",
+      "aliases": [
+        "lagrangian action",
+        "principle of least action"
+      ],
+      "detail": "S = ∫ L(q, q̇, t) dt — nature chooses trajectories making this integral stationary (Euler-Lagrange)!"
+    },
+    {
+      "canonical": "Torsion of a Space Curve",
+      "tier": "deep_cut",
+      "aliases": [
+        "frenet-serret torsion"
+      ],
+      "detail": "Measures how fast a 3D curve twists out of its osculating plane!"
+    },
+    {
+      "canonical": "Gaussian Curvature",
+      "tier": "krillion",
+      "aliases": [
+        "gauss-bonnet curvature",
+        "k = k1 k2"
+      ],
+      "detail": "Product K = κ_1 κ_2 of principal curvatures — Gauss's Theorema Egregium proves it is purely INTRINSIC (why pizza folds!)!"
+    }
+  ]
+}

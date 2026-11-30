@@ -309,6 +309,14 @@
         "gallager code"
       ],
       "detail": "Sparse bipartite-graph error-correcting code approaching the Shannon capacity limit (used in Wi-Fi & 5G!)!"
+    },
+    {
+      "canonical": "Feistel Network",
+      "tier": "schooler",
+      "aliases": [
+        "feistel cipher"
+      ],
+      "detail": "Reversible two-half symmetric block-cipher architecture powering DES — decryption uses the EXACT same circuit in reverse!"
     }
   ]
 }

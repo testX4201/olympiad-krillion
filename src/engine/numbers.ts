@@ -2240,4 +2240,29 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `64^${k} = 2^${6n * k} = ${n} (a square, cube, AND 6th power!).`);
     },
   },
+
+  square_minus_seven: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Numbers of the form k² − 7 (k ≥ 3) start at 2 (2, 9, 18, 29, 42, 57, …).');
+      const s = isqrt(n + 7n);
+      if (s * s !== n + 7n || s < 3n) return no(`${n} + 7 = ${n + 7n} is not a perfect square ≥ 9.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² − 7.`);
+    },
+  },
+
+  twenty_one_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 576n) return no('Smallest positive integer with 21 positive divisors is 576 = 2⁶ × 3² = 24².');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 21) return no(`${n} has ${tau} positive divisors, not 21 (needs p²⁰ or p⁶q² — always a perfect square!).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 3136n ? 'plankton' : n <= 20000n ? 'too_clever' : n <= 200000n ? 'schooler' : n <= 2000000n ? 'rare' : n <= 50000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 21 positive divisors (and is a perfect square!).`);
+    },
+  },
 };
