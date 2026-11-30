@@ -1,0 +1,273 @@
+{
+  "id": "australian-uk-commonwealth-olympiad",
+  "title": "Name an Australian, UK, or Commonwealth math competition or camp",
+  "scopeNote": "Competitions and training camps from Australia (AMT/AMOC), UK (UKMT), Canada (CMS/Waterloo), India, Singapore, NZ, etc.",
+  "placeholder": "e.g. AIMO, AMO, BMO1, UKMT, COMC, INMO...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "competition",
+    "contest",
+    "olympiad",
+    "camp"
+  ],
+  "answers": [
+    {
+      "canonical": "Australian Mathematics Competition",
+      "tier": "plankton",
+      "aliases": [
+        "amc",
+        "australian amc",
+        "amt amc"
+      ],
+      "detail": "Iconic annual 30-question Australian Maths Trust competition taken across Oceania."
+    },
+    {
+      "canonical": "AIMO",
+      "tier": "plankton",
+      "aliases": [
+        "australian intermediate mathematics olympiad"
+      ],
+      "detail": "4-hour AMT problem-solving exam bridging AMC to the AMOC olympiad pathway."
+    },
+    {
+      "canonical": "Australian Mathematical Olympiad",
+      "tier": "plankton",
+      "aliases": [
+        "amo",
+        "amo summer",
+        "amo winter",
+        "amo finals"
+      ],
+      "detail": "Australia's flagship national proof olympiad run by AMOC/AMT."
+    },
+    {
+      "canonical": "BMO1",
+      "tier": "plankton",
+      "aliases": [
+        "british mathematical olympiad round 1",
+        "bmo",
+        "bmo 1"
+      ],
+      "detail": "UKMT's 6-problem, 3.5-hour British Mathematical Olympiad Round 1."
+    },
+    {
+      "canonical": "UKMT Senior Mathematical Challenge",
+      "tier": "plankton",
+      "aliases": [
+        "smc",
+        "ukmt",
+        "senior maths challenge"
+      ],
+      "detail": "UK Mathematics Trust's flagship multiple-choice challenge qualifying for BMO1."
+    },
+    {
+      "canonical": "BMO2",
+      "tier": "too_clever",
+      "aliases": [
+        "british mathematical olympiad round 2",
+        "bmo 2"
+      ],
+      "detail": "Invitational 4-problem UK follow-up round selecting students for UK IMO training."
+    },
+    {
+      "canonical": "AMOC Senior Contest",
+      "tier": "too_clever",
+      "aliases": [
+        "asc",
+        "amoc senior",
+        "amoc"
+      ],
+      "detail": "Invitational 5-problem Australian proof exam selecting students for AMO & School of Excellence."
+    },
+    {
+      "canonical": "AMOC School of Excellence",
+      "tier": "too_clever",
+      "aliases": [
+        "school of excellence",
+        "autumn school",
+        "spring school"
+      ],
+      "detail": "Australia's residential math olympiad training camps run by AMOC."
+    },
+    {
+      "canonical": "COMC",
+      "tier": "too_clever",
+      "aliases": [
+        "canadian open mathematics challenge"
+      ],
+      "detail": "Canada's premier national competition qualifying students for the CMO."
+    },
+    {
+      "canonical": "Canadian Mathematical Olympiad",
+      "tier": "too_clever",
+      "aliases": [
+        "cmo"
+      ],
+      "detail": "Canada's 5-problem national proof olympiad."
+    },
+    {
+      "canonical": "Euclid Contest",
+      "tier": "schooler",
+      "aliases": [
+        "euclid",
+        "waterloo euclid"
+      ],
+      "detail": "University of Waterloo's famous Grade 12 competition taken across Canada and worldwide."
+    },
+    {
+      "canonical": "INMO",
+      "tier": "schooler",
+      "aliases": [
+        "indian national mathematical olympiad"
+      ],
+      "detail": "India's 6-problem national olympiad selecting students for IMOTC."
+    },
+    {
+      "canonical": "RMO",
+      "tier": "schooler",
+      "aliases": [
+        "regional mathematical olympiad",
+        "ioqm"
+      ],
+      "detail": "India's Regional Mathematical Olympiad (preceded by IOQM)."
+    },
+    {
+      "canonical": "Hamilton Olympiad",
+      "tier": "schooler",
+      "aliases": [
+        "cayley olympiad",
+        "maclaurin olympiad"
+      ],
+      "detail": "UKMT Intermediate Olympiad papers for Years 9–11 (Cayley, Hamilton, Maclaurin)."
+    },
+    {
+      "canonical": "AMOC Selection School",
+      "tier": "schooler",
+      "aliases": [
+        "selection school",
+        "australian tst"
+      ],
+      "detail": "Final Australian selection school / TSTs choosing the IMO and EGMO teams."
+    },
+    {
+      "canonical": "SMO",
+      "tier": "schooler",
+      "aliases": [
+        "singapore mathematical olympiad"
+      ],
+      "detail": "Singapore's annual Junior, Senior, and Open olympiad series."
+    },
+    {
+      "canonical": "UNSW School Mathematics Competition",
+      "tier": "rare",
+      "aliases": [
+        "unsw maths competition",
+        "unsw comp"
+      ],
+      "detail": "Historic NSW proof-based competition run by UNSW since 1962."
+    },
+    {
+      "canonical": "Australian Training Tournament",
+      "tier": "rare",
+      "aliases": [
+        "att"
+      ],
+      "detail": "AMT/AMOC invitational tournament feeding into AMO invitations."
+    },
+    {
+      "canonical": "NZMO",
+      "tier": "rare",
+      "aliases": [
+        "new zealand mathematical olympiad"
+      ],
+      "detail": "New Zealand's two-round national mathematical olympiad."
+    },
+    {
+      "canonical": "IMOTC",
+      "tier": "rare",
+      "aliases": [
+        "imo training camp india"
+      ],
+      "detail": "India's month-long IMO Training Camp at HBCSE Mumbai."
+    },
+    {
+      "canonical": "Pink Kangaroo",
+      "tier": "rare",
+      "aliases": [
+        "grey kangaroo",
+        "ukmt kangaroo"
+      ],
+      "detail": "UKMT follow-on rounds for Intermediate and Senior Mathematical Challenges."
+    },
+    {
+      "canonical": "Oxford Initial Training Camp",
+      "tier": "deep_cut",
+      "aliases": [
+        "queens college oxford camp",
+        "ukmt oxford camp"
+      ],
+      "detail": "UKMT's September residential olympiad camp at The Queen's College, Oxford."
+    },
+    {
+      "canonical": "Hungary New Year Camp",
+      "tier": "deep_cut",
+      "aliases": [
+        "ukmt hungary camp"
+      ],
+      "detail": "Annual joint UKMT–Hungarian residential training camp over New Year's."
+    },
+    {
+      "canonical": "Trinity Pre-IMO Camp",
+      "tier": "deep_cut",
+      "aliases": [
+        "trinity college camp",
+        "unks and aussies"
+      ],
+      "detail": "Joint UK–Australia pre-IMO training camp famously held at Trinity College, Cambridge."
+    },
+    {
+      "canonical": "SAMO",
+      "tier": "deep_cut",
+      "aliases": [
+        "south african mathematics olympiad"
+      ],
+      "detail": "South Africa's national three-round mathematics olympiad."
+    },
+    {
+      "canonical": "UK IMO Register",
+      "tier": "krillion",
+      "aliases": [
+        "imo-register",
+        "joseph myers register"
+      ],
+      "detail": "Joseph Myers's encyclopedic archive of UK IMO history, reports, and statistics."
+    },
+    {
+      "canonical": "Maths Challenge for Young Australians",
+      "tier": "krillion",
+      "aliases": [
+        "mcya",
+        "gauss euler noether polya"
+      ],
+      "detail": "AMT's enrichment stages (Euler, Gauss, Noether, Polya) feeding into the AMOC pathway."
+    },
+    {
+      "canonical": "CMOQR",
+      "tier": "krillion",
+      "aliases": [
+        "cmo qualifying repêchage"
+      ],
+      "detail": "Canada's week-long proof 'Qualifying Repêchage' giving COMC near-misses a second shot at CMO."
+    },
+    {
+      "canonical": "UKMT Summer School",
+      "tier": "schooler",
+      "aliases": [
+        "ukmt national summer school"
+      ],
+      "detail": "UKMT's annual summer schools for top Junior and Intermediate Mathematical Challenge scorers."
+    }
+  ]
+}

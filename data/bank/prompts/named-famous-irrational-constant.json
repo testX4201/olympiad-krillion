@@ -1,0 +1,257 @@
+{
+  "id": "named-famous-irrational-constant",
+  "title": "Name a famous mathematical constant",
+  "scopeNote": "Named mathematical constants from geometry, analysis, number theory, and chaos.",
+  "placeholder": "e.g. Pi, Euler's number e, Golden Ratio, Apéry's constant...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "constant",
+    "number",
+    "ratio"
+  ],
+  "answers": [
+    {
+      "canonical": "Pi",
+      "tier": "plankton",
+      "aliases": [
+        "π",
+        "archimedes constant",
+        "3.14159"
+      ],
+      "detail": "Ratio of a circle's circumference to its diameter (≈ 3.14159265)."
+    },
+    {
+      "canonical": "Euler's Number (e)",
+      "tier": "plankton",
+      "aliases": [
+        "e",
+        "euler's number",
+        "napier's constant"
+      ],
+      "detail": "Base of the natural logarithm: lim (1 + 1/n)^n ≈ 2.718281828."
+    },
+    {
+      "canonical": "Golden Ratio",
+      "tier": "plankton",
+      "aliases": [
+        "phi",
+        "φ",
+        "golden mean"
+      ],
+      "detail": "(1 + √5)/2 ≈ 1.6180339887 — positive root of x^2 = x + 1."
+    },
+    {
+      "canonical": "Square Root of 2",
+      "tier": "plankton",
+      "aliases": [
+        "sqrt(2)",
+        "pythagoras constant",
+        "root 2"
+      ],
+      "detail": "Diagonal of the unit square (≈ 1.41421356); first known irrational."
+    },
+    {
+      "canonical": "Imaginary Unit (i)",
+      "tier": "plankton",
+      "aliases": [
+        "i",
+        "imaginary unit"
+      ],
+      "detail": "Defined by i^2 = -1; generator of the complex numbers."
+    },
+    {
+      "canonical": "Tau",
+      "tier": "too_clever",
+      "aliases": [
+        "τ",
+        "2pi"
+      ],
+      "detail": "2π ≈ 6.2831853 — one full turn in radians."
+    },
+    {
+      "canonical": "Euler-Mascheroni Constant",
+      "tier": "too_clever",
+      "aliases": [
+        "gamma",
+        "γ",
+        "euler gamma"
+      ],
+      "detail": "lim (H_n - ln n) ≈ 0.57721566 — still unknown whether it's irrational!"
+    },
+    {
+      "canonical": "Silver Ratio",
+      "tier": "too_clever",
+      "aliases": [
+        "1 + sqrt(2)",
+        "silver mean"
+      ],
+      "detail": "1 + √2 ≈ 2.41421356 — positive root of x^2 = 2x + 1."
+    },
+    {
+      "canonical": "Square Root of 3",
+      "tier": "too_clever",
+      "aliases": [
+        "sqrt(3)",
+        "theodorus constant",
+        "root 3"
+      ],
+      "detail": "Height of an equilateral triangle of side 2 (≈ 1.73205)."
+    },
+    {
+      "canonical": "Apéry's Constant",
+      "tier": "schooler",
+      "aliases": [
+        "apery",
+        "zeta(3)"
+      ],
+      "detail": "ζ(3) = Σ 1/n^3 ≈ 1.2020569 — proved irrational by Roger Apéry in 1978."
+    },
+    {
+      "canonical": "Catalan's Constant",
+      "tier": "schooler",
+      "aliases": [
+        "catalan constant"
+      ],
+      "detail": "G = 1 - 1/3^2 + 1/5^2 - 1/7^2 + ... ≈ 0.91596559."
+    },
+    {
+      "canonical": "Feigenbaum Constants",
+      "tier": "schooler",
+      "aliases": [
+        "feigenbaum",
+        "feigenbaum delta"
+      ],
+      "detail": "Universal period-doubling bifurcation constants δ ≈ 4.6692 and α ≈ 2.5029."
+    },
+    {
+      "canonical": "Plastic Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "plastic number",
+        "plastic constant"
+      ],
+      "detail": "Unique real root of x^3 = x + 1 (≈ 1.32471795)."
+    },
+    {
+      "canonical": "Champernowne Constant",
+      "tier": "schooler",
+      "aliases": [
+        "champernowne"
+      ],
+      "detail": "0.123456789101112... — proved normal in base 10."
+    },
+    {
+      "canonical": "Liouville's Constant",
+      "tier": "schooler",
+      "aliases": [
+        "liouville"
+      ],
+      "detail": "Σ 10^{-n!} ≈ 0.110001000... — first explicitly constructed transcendental number."
+    },
+    {
+      "canonical": "Gelfond's Constant",
+      "tier": "rare",
+      "aliases": [
+        "e^pi",
+        "gelfond"
+      ],
+      "detail": "e^π ≈ 23.14069 — proved transcendental via the Gelfond-Schneider theorem."
+    },
+    {
+      "canonical": "Gelfond-Schneider Constant",
+      "tier": "rare",
+      "aliases": [
+        "2^sqrt(2)",
+        "hilbert number"
+      ],
+      "detail": "2^{√2} ≈ 2.665144 — resolved Hilbert's 7th problem."
+    },
+    {
+      "canonical": "Khinchin's Constant",
+      "tier": "rare",
+      "aliases": [
+        "khinchin"
+      ],
+      "detail": "Universal geometric mean (≈ 2.685452) of continued-fraction terms for almost all reals."
+    },
+    {
+      "canonical": "Conway's Constant",
+      "tier": "rare",
+      "aliases": [
+        "conway"
+      ],
+      "detail": "Growth rate λ ≈ 1.303577 of the look-and-say sequence (root of a degree-71 polynomial!)."
+    },
+    {
+      "canonical": "Omega Constant",
+      "tier": "rare",
+      "aliases": [
+        "omega",
+        "lambert w(1)"
+      ],
+      "detail": "Unique real root of Ω e^Ω = 1 (≈ 0.567143)."
+    },
+    {
+      "canonical": "Brun's Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "brun",
+        "b2"
+      ],
+      "detail": "Sum of reciprocals of twin primes: B_2 ≈ 1.90216058."
+    },
+    {
+      "canonical": "Meissel-Mertens Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "meissel-mertens",
+        "mertens constant"
+      ],
+      "detail": "Limit of Σ_{p≤x} 1/p - ln(ln x) ≈ 0.2614972."
+    },
+    {
+      "canonical": "Twin Prime Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "hardy-littlewood constant"
+      ],
+      "detail": "Π_{p≥3} (1 - 1/(p-1)^2) ≈ 0.6601618."
+    },
+    {
+      "canonical": "Glaisher-Kinkelin Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "glaisher-kinkelin",
+        "glaisher"
+      ],
+      "detail": "A ≈ 1.282427 appearing in the asymptotics of hyperfactorials."
+    },
+    {
+      "canonical": "Mills' Constant",
+      "tier": "krillion",
+      "aliases": [
+        "mills"
+      ],
+      "detail": "Smallest θ ≈ 1.30637788 such that floor(θ^{3^n}) is prime for every n ≥ 1."
+    },
+    {
+      "canonical": "Ramanujan-Soldner Constant",
+      "tier": "krillion",
+      "aliases": [
+        "soldner"
+      ],
+      "detail": "Unique positive zero μ ≈ 1.451369 of the logarithmic integral li(x)."
+    },
+    {
+      "canonical": "Chaitin's Constant",
+      "tier": "krillion",
+      "aliases": [
+        "halting probability",
+        "chaitin omega"
+      ],
+      "detail": "Algorithmically random halting probability of a prefix-free universal Turing machine."
+    }
+  ]
+}

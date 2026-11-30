@@ -141,8 +141,11 @@
     0.492857,
     0.5
    ],
-   "status": "running",
-   "pushed": 1796039464.490554
+   "status": "done",
+   "pushed": 1796039464.490554,
+   "kaggle": "COMPLETE",
+   "wall_s": 2999,
+   "gpu_s": 2930.5
   },
   {
    "type": "stills",
@@ -232,6 +235,7 @@
   "03:51:02 v2 done: frames 770-1154, 13.5 s/frame, complete=True",
   "03:51:04 pushed sa (olympus-stills-a)",
   "04:01:16 v3 done: frames 1155-1540, 11.6 s/frame, complete=True",
-  "04:01:18 pushed sb (olympus-stills-b)"
+  "04:01:18 pushed sb (olympus-stills-b)",
+  "04:41:03 sa done"
  ]
 }
