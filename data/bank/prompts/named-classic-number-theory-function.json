@@ -1,0 +1,286 @@
+{
+  "id": "named-classic-number-theory-function",
+  "title": "Name a classic arithmetic or number-theoretic function",
+  "scopeNote": "Core NT functions (e.g. Euler's Totient φ(n), Divisor Count τ(n), Sum of Divisors σ(n), Möbius μ(n), p-adic Valuation v_p(n), Floor, Prime-Counting π(x)).",
+  "placeholder": "e.g. Euler's Totient, Divisor Count, Sum of Divisors, Möbius Function, Floor...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Euler's Totient Function",
+      "tier": "plankton",
+      "aliases": [
+        "euler's totient",
+        "totient function",
+        "phi(n)",
+        "phi function"
+      ],
+      "detail": "φ(n) counts integers in 1..n coprime to n — powers Euler's Theorem and RSA!"
+    },
+    {
+      "canonical": "Divisor Count Function",
+      "tier": "plankton",
+      "aliases": [
+        "divisor count",
+        "tau(n)",
+        "d(n)",
+        "number of divisors"
+      ],
+      "detail": "τ(n) = ∏(e_i + 1) counts positive divisors of n!"
+    },
+    {
+      "canonical": "Sum of Divisors Function",
+      "tier": "plankton",
+      "aliases": [
+        "sum of divisors",
+        "sigma(n)",
+        "sigma function"
+      ],
+      "detail": "σ(n) sums all positive divisors of n (perfect iff σ(n) = 2n!)!"
+    },
+    {
+      "canonical": "Möbius Function",
+      "tier": "too_clever",
+      "aliases": [
+        "mobius function",
+        "mu(n)"
+      ],
+      "detail": "μ(n) = (−1)^k if squarefree with k primes, 0 otherwise — powers Möbius Inversion!"
+    },
+    {
+      "canonical": "Prime-Counting Function",
+      "tier": "plankton",
+      "aliases": [
+        "pi(x)",
+        "prime counting function"
+      ],
+      "detail": "π(x) counts primes ≤ x — asymptotic to x / ln x by the Prime Number Theorem!"
+    },
+    {
+      "canonical": "p-adic Valuation",
+      "tier": "too_clever",
+      "aliases": [
+        "v_p(n)",
+        "vp(n)",
+        "p-adic order"
+      ],
+      "detail": "Highest exponent of prime p dividing n — central to Legendre's Formula and LTE!"
+    },
+    {
+      "canonical": "Floor Function",
+      "tier": "plankton",
+      "aliases": [
+        "floor",
+        "greatest integer function"
+      ],
+      "detail": "⌊x⌋ — largest integer ≤ x."
+    },
+    {
+      "canonical": "Ceiling Function",
+      "tier": "plankton",
+      "aliases": [
+        "ceiling",
+        "ceil"
+      ],
+      "detail": "⌈x⌉ — smallest integer ≥ x."
+    },
+    {
+      "canonical": "Fractional Part",
+      "tier": "plankton",
+      "aliases": [
+        "{x}",
+        "fractional part function"
+      ],
+      "detail": "{x} = x − ⌊x⌋ ∈ [0, 1)."
+    },
+    {
+      "canonical": "Greatest Common Divisor",
+      "tier": "plankton",
+      "aliases": [
+        "gcd",
+        "hcf"
+      ],
+      "detail": "Largest positive integer dividing both a and b."
+    },
+    {
+      "canonical": "Least Common Multiple",
+      "tier": "plankton",
+      "aliases": [
+        "lcm"
+      ],
+      "detail": "Smallest positive integer divisible by both a and b (gcd(a,b)·lcm(a,b) = ab!)."
+    },
+    {
+      "canonical": "Digit Sum",
+      "tier": "plankton",
+      "aliases": [
+        "sum of digits",
+        "s(n)",
+        "digital root"
+      ],
+      "detail": "Sum of base-b digits — satisfies s(n) ≡ n (mod b − 1) and Legendre's v_p(n!) = (n − s_p(n))/(p − 1)!"
+    },
+    {
+      "canonical": "Factorial",
+      "tier": "plankton",
+      "aliases": [
+        "n!",
+        "primorial"
+      ],
+      "detail": "n! = 1 × 2 × … × n (and primorial p_n# = product of first n primes!)."
+    },
+    {
+      "canonical": "Partition Function",
+      "tier": "too_clever",
+      "aliases": [
+        "p(n)",
+        "integer partition function"
+      ],
+      "detail": "p(n) counts ways to write n as a sum of positive integers — satisfies Ramanujan's mod 5, 7, 11 congruences!"
+    },
+    {
+      "canonical": "Legendre Symbol",
+      "tier": "too_clever",
+      "aliases": [
+        "quadratic residue symbol",
+        "jacobi symbol",
+        "kronecker symbol"
+      ],
+      "detail": "(a/p) ∈ {−1, 0, 1} tells whether a is a square mod odd prime p!"
+    },
+    {
+      "canonical": "Multiplicative Order",
+      "tier": "too_clever",
+      "aliases": [
+        "ord_m(a)",
+        "order mod m"
+      ],
+      "detail": "Smallest positive k with a^k ≡ 1 (mod m) — #1 olympiad NT weapon!"
+    },
+    {
+      "canonical": "Omega Function",
+      "tier": "schooler",
+      "aliases": [
+        "omega(n)",
+        "distinct prime factors",
+        "big omega"
+      ],
+      "detail": "ω(n) counts DISTINCT prime factors; Ω(n) counts prime factors with multiplicity."
+    },
+    {
+      "canonical": "Radical Function",
+      "tier": "too_clever",
+      "aliases": [
+        "rad(n)",
+        "squarefree kernel"
+      ],
+      "detail": "rad(n) = product of distinct prime factors of n — stars in the ABC Conjecture!"
+    },
+    {
+      "canonical": "Carmichael Function",
+      "tier": "schooler",
+      "aliases": [
+        "carmichael lambda",
+        "reduced totient"
+      ],
+      "detail": "λ(n) — smallest universal exponent m with a^m ≡ 1 (mod n) for all coprime a!"
+    },
+    {
+      "canonical": "Liouville Function",
+      "tier": "schooler",
+      "aliases": [
+        "liouville lambda"
+      ],
+      "detail": "λ(n) = (−1)^{Ω(n)} — completely multiplicative parity of prime factor count!"
+    },
+    {
+      "canonical": "Von Mangoldt Function",
+      "tier": "schooler",
+      "aliases": [
+        "mangoldt function"
+      ],
+      "detail": "Λ(n) = ln p if n = p^k, else 0 — satisfies ∑_{d|n} Λ(d) = ln n!"
+    },
+    {
+      "canonical": "Chebyshev Function",
+      "tier": "schooler",
+      "aliases": [
+        "chebyshev theta",
+        "chebyshev psi"
+      ],
+      "detail": "ϑ(x) = ∑_{p≤x} ln p and ψ(x) = ∑_{n≤x} Λ(n) — key to proving the Prime Number Theorem!"
+    },
+    {
+      "canonical": "Riemann Zeta Function",
+      "tier": "plankton",
+      "aliases": [
+        "zeta(s)",
+        "euler product"
+      ],
+      "detail": "ζ(s) = ∑ 1/n^s = ∏ (1 − p^{−s})^{−1} — bridges complex analysis and the primes!"
+    },
+    {
+      "canonical": "Dirichlet Character",
+      "tier": "rare",
+      "aliases": [
+        "chi(n)",
+        "dirichlet l-function"
+      ],
+      "detail": "Completely multiplicative periodic character mod q used to prove primes in arithmetic progressions!"
+    },
+    {
+      "canonical": "Dedekind Psi Function",
+      "tier": "rare",
+      "aliases": [
+        "dedekind psi"
+      ],
+      "detail": "ψ(n) = n ∏_{p|n} (1 + 1/p) — positive-sign twin of Euler's totient!"
+    },
+    {
+      "canonical": "Jordan's Totient Function",
+      "tier": "rare",
+      "aliases": [
+        "jordan totient",
+        "j_k(n)"
+      ],
+      "detail": "J_k(n) counts k-tuples (a_1, …, a_k) in {1..n}^k whose gcd with n is 1!"
+    },
+    {
+      "canonical": "Collatz Map",
+      "tier": "plankton",
+      "aliases": [
+        "3n+1 function",
+        "hailstone function"
+      ],
+      "detail": "n/2 if even, 3n+1 if odd — still famously open whether every positive integer reaches 1!"
+    },
+    {
+      "canonical": "Sum of Two Squares Function",
+      "tier": "schooler",
+      "aliases": [
+        "r_2(n)",
+        "r_4(n)"
+      ],
+      "detail": "r_2(n) = 4(d_1(n) − d_3(n)) counts integer solutions to x² + y² = n!"
+    },
+    {
+      "canonical": "Mertens Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "m(x)",
+        "sum of mobius"
+      ],
+      "detail": "M(x) = ∑_{n≤x} μ(n) — Riemann Hypothesis is equivalent to M(x) = O(x^{1/2 + ε})!"
+    },
+    {
+      "canonical": "Ramanujan Tau Function",
+      "tier": "krillion",
+      "aliases": [
+        "ramanujan tau",
+        "discriminant modular form"
+      ],
+      "detail": "Coefficients of q ∏(1 − q^n)^{24} — multiplicative, obeys |τ(p)| ≤ 2 p^{11/2} (Deligne 1974)!"
+    }
+  ]
+}

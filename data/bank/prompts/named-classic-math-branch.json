@@ -1,0 +1,317 @@
+{
+  "id": "named-classic-math-branch",
+  "title": "Name a major branch or subfield of mathematics",
+  "scopeNote": "From Arithmetic, Algebra, Geometry, and Calculus to Number Theory, Combinatorics, Graph Theory, Topology, Cryptography, and Category Theory.",
+  "placeholder": "e.g. Algebra, Geometry, Number Theory, Combinatorics, Calculus, Topology...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "elementary arithmetic"
+      ],
+      "detail": "Addition, subtraction, multiplication, division, and properties of numbers."
+    },
+    {
+      "canonical": "Algebra",
+      "tier": "plankton",
+      "aliases": [
+        "elementary algebra"
+      ],
+      "detail": "Symbols, equations, polynomials, and algebraic manipulation (from al-Khwarizmi's 'al-jabr'!)."
+    },
+    {
+      "canonical": "Geometry",
+      "tier": "plankton",
+      "aliases": [
+        "euclidean geometry",
+        "synthetic geometry"
+      ],
+      "detail": "Shapes, lengths, angles, circles, and spatial reasoning."
+    },
+    {
+      "canonical": "Trigonometry",
+      "tier": "plankton",
+      "aliases": [
+        "trig"
+      ],
+      "detail": "Angles, triangles, and circular functions sin, cos, tan."
+    },
+    {
+      "canonical": "Calculus",
+      "tier": "plankton",
+      "aliases": [
+        "differential calculus",
+        "integral calculus",
+        "multivariable calculus"
+      ],
+      "detail": "Rates of change, limits, derivatives, and integrals (Newton & Leibniz!)."
+    },
+    {
+      "canonical": "Number Theory",
+      "tier": "plankton",
+      "aliases": [
+        "nt",
+        "arithmetic theory",
+        "analytic number theory",
+        "algebraic number theory"
+      ],
+      "detail": "Gauss's 'Queen of Mathematics' — primes, divisibility, congruences, and Diophantine equations!"
+    },
+    {
+      "canonical": "Combinatorics",
+      "tier": "plankton",
+      "aliases": [
+        "combo",
+        "enumerative combinatorics",
+        "extremal combinatorics"
+      ],
+      "detail": "Counting, arrangements, invariants, and discrete structures!"
+    },
+    {
+      "canonical": "Probability",
+      "tier": "plankton",
+      "aliases": [
+        "probability theory"
+      ],
+      "detail": "Mathematical study of randomness, expectation, and chance."
+    },
+    {
+      "canonical": "Statistics",
+      "tier": "plankton",
+      "aliases": [
+        "mathematical statistics",
+        "data science"
+      ],
+      "detail": "Inference, estimation, hypothesis testing, and learning from data."
+    },
+    {
+      "canonical": "Linear Algebra",
+      "tier": "plankton",
+      "aliases": [
+        "matrix algebra"
+      ],
+      "detail": "Vector spaces, matrices, determinants, and eigenvalues — backbone of modern science & AI!"
+    },
+    {
+      "canonical": "Graph Theory",
+      "tier": "plankton",
+      "aliases": [
+        "networks"
+      ],
+      "detail": "Vertices, edges, trees, colorings, and flows (born from Euler's Königsberg bridges!)."
+    },
+    {
+      "canonical": "Game Theory",
+      "tier": "plankton",
+      "aliases": [
+        "combinatorial game theory"
+      ],
+      "detail": "Strategic decision-making, Nim, Nash equilibria, and optimal play."
+    },
+    {
+      "canonical": "Logic",
+      "tier": "plankton",
+      "aliases": [
+        "mathematical logic",
+        "formal logic"
+      ],
+      "detail": "Proof systems, computability, Gödel's incompleteness, and foundations of math."
+    },
+    {
+      "canonical": "Set Theory",
+      "tier": "plankton",
+      "aliases": [
+        "axiomatic set theory"
+      ],
+      "detail": "Sets, infinities, cardinals, ordinals, and ZFC."
+    },
+    {
+      "canonical": "Discrete Mathematics",
+      "tier": "plankton",
+      "aliases": [
+        "discrete math"
+      ],
+      "detail": "Countable/finite math spanning logic, combinatorics, graphs, and algorithms."
+    },
+    {
+      "canonical": "Abstract Algebra",
+      "tier": "too_clever",
+      "aliases": [
+        "modern algebra",
+        "group theory",
+        "ring theory",
+        "galois theory"
+      ],
+      "detail": "Groups, rings, fields, and symmetry structures."
+    },
+    {
+      "canonical": "Real Analysis",
+      "tier": "too_clever",
+      "aliases": [
+        "mathematical analysis",
+        "analysis"
+      ],
+      "detail": "Rigorous ε-δ foundations of limits, continuity, sequences, and integration."
+    },
+    {
+      "canonical": "Complex Analysis",
+      "tier": "too_clever",
+      "aliases": [
+        "complex variables"
+      ],
+      "detail": "Holomorphic functions, Cauchy's Integral Theorem, and residues!"
+    },
+    {
+      "canonical": "Differential Equations",
+      "tier": "plankton",
+      "aliases": [
+        "odes",
+        "pdes"
+      ],
+      "detail": "Equations governing motion, waves, heat, finance, and population dynamics."
+    },
+    {
+      "canonical": "Topology",
+      "tier": "too_clever",
+      "aliases": [
+        "point-set topology",
+        "algebraic topology",
+        "rubber-sheet geometry"
+      ],
+      "detail": "Properties preserved under continuous stretching and bending (why a coffee mug = a donut!)!"
+    },
+    {
+      "canonical": "Projective Geometry",
+      "tier": "too_clever",
+      "aliases": [
+        "non-euclidean geometry",
+        "hyperbolic geometry",
+        "spherical geometry"
+      ],
+      "detail": "Geometry with points at infinity where parallel lines meet — #1 modern IMO geo weapon!"
+    },
+    {
+      "canonical": "Differential Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "riemannian geometry"
+      ],
+      "detail": "Curvature of curves, surfaces, and manifolds — language of Einstein's General Relativity!"
+    },
+    {
+      "canonical": "Algebraic Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "schemes",
+        "varieties"
+      ],
+      "detail": "Geometric shapes defined as zero sets of polynomials!"
+    },
+    {
+      "canonical": "Cryptography",
+      "tier": "plankton",
+      "aliases": [
+        "coding theory"
+      ],
+      "detail": "Secure communication, RSA, elliptic curves, and error-correcting codes."
+    },
+    {
+      "canonical": "Information Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "shannon theory"
+      ],
+      "detail": "Entropy, compression, and channel capacity (founded by Claude Shannon in 1948!)."
+    },
+    {
+      "canonical": "Optimization",
+      "tier": "plankton",
+      "aliases": [
+        "operations research",
+        "convex optimization"
+      ],
+      "detail": "Finding the best solution subject to constraints."
+    },
+    {
+      "canonical": "Numerical Analysis",
+      "tier": "too_clever",
+      "aliases": [
+        "scientific computing"
+      ],
+      "detail": "Fast, stable algorithms for computing approximate numerical solutions."
+    },
+    {
+      "canonical": "Dynamical Systems",
+      "tier": "too_clever",
+      "aliases": [
+        "chaos theory",
+        "ergodic theory"
+      ],
+      "detail": "Long-term behavior of iterated maps, orbits, and attractors."
+    },
+    {
+      "canonical": "Measure Theory",
+      "tier": "schooler",
+      "aliases": [
+        "lebesgue integration"
+      ],
+      "detail": "Rigorous notion of length, area, volume, and probability."
+    },
+    {
+      "canonical": "Functional Analysis",
+      "tier": "schooler",
+      "aliases": [
+        "hilbert spaces",
+        "banach spaces"
+      ],
+      "detail": "Infinite-dimensional vector spaces of functions — mathematical home of quantum mechanics!"
+    },
+    {
+      "canonical": "Representation Theory",
+      "tier": "rare",
+      "aliases": [
+        "character theory"
+      ],
+      "detail": "Studying abstract groups by realizing their elements as matrices!"
+    },
+    {
+      "canonical": "Category Theory",
+      "tier": "rare",
+      "aliases": [
+        "abstract nonsense",
+        "functors"
+      ],
+      "detail": "The 'mathematics of mathematics' — objects, morphisms, functors, and natural transformations!"
+    },
+    {
+      "canonical": "Knot Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "low-dimensional topology"
+      ],
+      "detail": "Classifying tangled 1D loops in 3D space via invariants like the Jones Polynomial!"
+    },
+    {
+      "canonical": "Homological Algebra",
+      "tier": "deep_cut",
+      "aliases": [
+        "exact sequences",
+        "cohomology"
+      ],
+      "detail": "Chain complexes, exact sequences, and derived functors measuring algebraic obstructions!"
+    },
+    {
+      "canonical": "Arithmetic Geometry",
+      "tier": "krillion",
+      "aliases": [
+        "diophantine geometry",
+        "langlands program"
+      ],
+      "detail": "Applying algebraic geometry to solve Diophantine equations (Faltings's Theorem & Wiles's proof of FLT!)!"
+    }
+  ]
+}

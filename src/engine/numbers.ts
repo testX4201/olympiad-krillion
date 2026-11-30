@@ -1788,4 +1788,29 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 12 positive divisors.`);
     },
   },
+
+  dodecagonal: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Dodecagonal (12-gonal) numbers 5k² − 4k start at 1 (1, 12, 33, 64, 105, 156, …).');
+      const d = 5n * n + 4n;
+      const r = isqrt(d);
+      if (r * r !== d || (r + 2n) % 5n !== 0n) return no(`${n} is not a dodecagonal number 5k² − 4k.`);
+      const k = (r + 2n) / 5n;
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 30n ? 'schooler' : k <= 100n ? 'rare' : k <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 5×${k}² − 4×${k} (dodecagonal #${k}).`);
+    },
+  },
+
+  square_plus_two: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 3n) return no('Numbers of the form k² + 2 (k ≥ 1) start at 3 (3, 6, 11, 18, 27, 38, 51, …).');
+      const s = isqrt(n - 2n);
+      if (s * s !== n - 2n || s < 1n) return no(`${n} − 2 = ${n - 2n} is not a positive perfect square.`);
+      const note = s === 5n ? ' (= 3³, the ONLY cube of the form k² + 2!)' : '';
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² + 2${note}.`);
+    },
+  },
 };

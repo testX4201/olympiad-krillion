@@ -454,5 +454,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('power_of_eleven'), '14642').status).toBe('rejected');
     expect(matchAnswer(numPrompt('twelve_divisors'), '60').status).toBe('accepted');
     expect(matchAnswer(numPrompt('twelve_divisors'), '64').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('dodecagonal'), '156').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('dodecagonal'), '157').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_plus_two'), '27').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_plus_two'), '28').status).toBe('rejected');
   });
 });
