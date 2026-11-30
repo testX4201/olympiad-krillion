@@ -36,7 +36,8 @@
         "forgetting equality case",
         "omitting a case",
         "missing a case",
-        "case omission"
+        "case omission",
+        "forgot equality case"
       ],
       "detail": "Forgetting to flip an inequality when multiplying by a negative number."
     },
@@ -73,7 +74,10 @@
       "tier": "too_clever",
       "aliases": [
         "begging the question",
-        "assuming what you want to prove"
+        "assuming what you want to prove",
+        "assuming what to prove",
+        "assuming what ur trying to prove",
+        "assuming what you are trying to prove"
       ],
       "detail": "Using the conclusion (or an equivalent form of it) to prove itself."
     },
@@ -130,7 +134,9 @@
         "wlog abuse",
         "assuming wlog when it isn't",
         "invalid wlog",
-        "wlog misuse"
+        "wlog misuse",
+        "wlog not justified",
+        "unjustified wlog"
       ],
       "detail": "Writing 'WLOG a ≥ b ≥ c' in a cyclic-but-not-symmetric inequality!"
     },
@@ -138,7 +144,9 @@
       "canonical": "Extraneous Root",
       "tier": "too_clever",
       "aliases": [
-        "extraneous solution"
+        "extraneous solution",
+        "squaring both sides",
+        "squaring gives extraneous roots"
       ],
       "detail": "Forgetting to plug solutions back in after squaring both sides of an equation."
     },
@@ -150,7 +158,8 @@
         "missing boundary case",
         "forgetting n=1",
         "ignoring cases",
-        "boundary case"
+        "boundary case",
+        "forgot edge cases"
       ],
       "detail": "Missing n = 1, x = 0, collinear points, or degenerate triangles."
     },
@@ -195,7 +204,9 @@
       "tier": "schooler",
       "aliases": [
         "affirming the consequent",
-        "proving the converse"
+        "proving the converse",
+        "assuming the converse",
+        "assuming the converse is true"
       ],
       "detail": "Proving 'if solution then x = 2' without checking whether x = 2 actually works (or vice versa)!"
     },

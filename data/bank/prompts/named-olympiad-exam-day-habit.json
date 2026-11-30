@@ -275,6 +275,43 @@
         "post-exam depression check"
       ],
       "detail": "Re-reading your proof 5 times after finishing early to make 100% sure there isn't a hidden gap!"
+    },
+    {
+      "canonical": "Bring Extra Pencils & Erasers",
+      "tier": "plankton",
+      "aliases": [
+        "extra pencils",
+        "spare pencils"
+      ],
+      "detail": "Rule #1 of exam day: never rely on a single mechanical pencil lead!"
+    },
+    {
+      "canonical": "Label Your Diagram Cleanly",
+      "tier": "plankton",
+      "aliases": [
+        "label diagram",
+        "label the diagram"
+      ],
+      "detail": "Mark equal angles, right angles, and cyclic quads clearly so you don't misread your own sketch!"
+    },
+    {
+      "canonical": "Write Down All Givens",
+      "tier": "plankton",
+      "aliases": [
+        "write down givens",
+        "list givens"
+      ],
+      "detail": "Re-copying every condition catches hidden hypotheses like 'positive integers' or 'distinct'!"
+    },
+    {
+      "canonical": "Sanity-Check Your Final Answer",
+      "tier": "plankton",
+      "aliases": [
+        "check your answer",
+        "check ur answer",
+        "double check answer"
+      ],
+      "detail": "Verify units digits, sign, bounds, and small cases before boxing the final number!"
     }
   ]
 }

@@ -13,7 +13,10 @@
       "aliases": [
         "skip hard problems",
         "triage",
-        "move on when stuck"
+        "move on when stuck",
+        "skip and come back",
+        "skip n come back",
+        "skp n come back"
       ],
       "detail": "Never sink 20 minutes into AMC #14 when #16–#20 are sitting there waiting!"
     },
@@ -22,7 +25,9 @@
       "tier": "plankton",
       "aliases": [
         "scan the paper",
-        "read all 3 problems"
+        "read all 3 problems",
+        "read all problems first",
+        "read all probs first"
       ],
       "detail": "On a 4.5-hour olympiad, read P1, P2, P3 first so your subconscious chews on P2/P3 while you write up P1!"
     },
@@ -32,7 +37,10 @@
       "aliases": [
         "small cases",
         "test n=1 2 3",
-        "try small cases"
+        "try small cases",
+        "test simple numbers",
+        "test simple nums",
+        "plug in small numbers"
       ],
       "detail": "Compute n = 1, 2, 3, 4 by hand to spot the pattern before trying a general proof!"
     },
@@ -64,7 +72,9 @@
         "test the choices",
         "eliminate choices",
         "process of elimination",
-        "plug in choices"
+        "plug in choices",
+        "eliminate answer choices",
+        "eliminate ans choices"
       ],
       "detail": "AMC multiple-choice superpower: plug in (C) or eliminate impossible parity/magnitude options!"
     },
@@ -363,6 +373,15 @@
         "extreme cases"
       ],
       "detail": "Push variables to 0, 1, or ∞ to immediately spot the right bound or counterexample!"
+    },
+    {
+      "canonical": "Skip Hard Problems and Come Back",
+      "tier": "plankton",
+      "aliases": [
+        "skip and come back",
+        "skip n come back"
+      ],
+      "detail": "Never burn 40 minutes on one AMC/AIME problem while easy points sit untouched!"
     }
   ]
 }
