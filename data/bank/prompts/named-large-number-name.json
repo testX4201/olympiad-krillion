@@ -139,6 +139,14 @@
       "canonical": "BIG FOOT",
       "tier": "krillion",
       "detail": "Googology number using first-order oodle theory (later found ill-defined, famously sparking Rayo refinements)."
+    },
+    {
+      "canonical": "Megiston",
+      "tier": "deep_cut",
+      "aliases": [
+        "steinhaus megiston"
+      ],
+      "detail": "Steinhaus-Moser polygon notation: 10 inside a circle!"
     }
   ]
 }

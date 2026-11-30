@@ -1,101 +1,201 @@
 {
   "id": "named-classic-counting-formula",
-  "title": "Name a classic counting formula, coefficient, or number triangle",
-  "scopeNote": "Core enumerative combinatorics tools from Factorials and Pascal's Triangle to Stirling Numbers, Burnside's Lemma, and Cayley's Formula.",
-  "placeholder": "e.g. Binomial Coefficient, Catalan Numbers, Stars and Bars...",
+  "title": "Name a classic counting, combinatorics, or probability formula",
+  "scopeNote": "Core AMC/AIME/olympiad counting & probability formulas (e.g. Binomial Theorem, Stars and Bars, Inclusion-Exclusion, Bayes' Theorem, Cayley's Formula).",
+  "placeholder": "e.g. Stars and Bars, Binomial Theorem, Bayes' Theorem, Derangements...",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",
   "answers": [
     {
-      "canonical": "Factorial",
+      "canonical": "Binomial Theorem",
       "tier": "plankton",
       "aliases": [
-        "n!",
-        "permutations"
+        "binomial expansion"
       ],
-      "detail": "n! counts permutations of n distinct objects."
-    },
-    {
-      "canonical": "Binomial Coefficient",
-      "tier": "plankton",
-      "aliases": [
-        "n choose k",
-        "combinations"
-      ],
-      "detail": "C(n, k) = n! / (k!(n − k)!) counts k-subsets of an n-set."
-    },
-    {
-      "canonical": "Pascal's Triangle",
-      "tier": "plankton",
-      "aliases": [
-        "yang hui's triangle",
-        "binomial triangle"
-      ],
-      "detail": "Triangular array of binomial coefficients built by C(n, k) = C(n−1, k−1) + C(n−1, k)."
+      "detail": "(x + y)^n = ∑ C(n, k) x^k y^{n−k}."
     },
     {
       "canonical": "Stars and Bars",
       "tier": "plankton",
       "aliases": [
         "balls and urns",
-        "hockey stick counting"
+        "sticks and stones"
       ],
-      "detail": "Number of nonnegative integer solutions to x_1 + … + x_k = n is C(n + k − 1, k − 1)."
+      "detail": "C(n + k − 1, k − 1) nonnegative integer solutions to x_1 + … + x_k = n."
     },
     {
-      "canonical": "Inclusion-Exclusion Principle",
+      "canonical": "Inclusion-Exclusion Formula",
       "tier": "plankton",
       "aliases": [
         "pie",
         "principle of inclusion-exclusion",
         "inclusion-exclusion"
       ],
-      "detail": "Alternating-sum formula for the size of a union of overlapping sets."
+      "detail": "|⋃ A_i| = ∑ |A_i| − ∑ |A_i ∩ A_j| + …"
     },
     {
-      "canonical": "Catalan Numbers",
+      "canonical": "Bayes' Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "bayes rule",
+        "bayes formula"
+      ],
+      "detail": "P(A|B) = P(B|A) P(A) / P(B)."
+    },
+    {
+      "canonical": "Permutations Formula",
+      "tier": "plankton",
+      "aliases": [
+        "p(n,k)",
+        "n!/(n-k)!"
+      ],
+      "detail": "P(n, k) = n! / (n − k)! ordered arrangements."
+    },
+    {
+      "canonical": "Combinations Formula",
+      "tier": "plankton",
+      "aliases": [
+        "n choose k",
+        "c(n,k)",
+        "binomial coefficient formula"
+      ],
+      "detail": "C(n, k) = n! / (k! (n − k)!)."
+    },
+    {
+      "canonical": "Conditional Probability",
+      "tier": "plankton",
+      "aliases": [
+        "p(a|b)"
+      ],
+      "detail": "P(A|B) = P(A ∩ B) / P(B)."
+    },
+    {
+      "canonical": "Expected Value",
+      "tier": "plankton",
+      "aliases": [
+        "expectation formula",
+        "linearity of expectation"
+      ],
+      "detail": "E[X] = ∑ x P(X = x), and E[X + Y] = E[X] + E[Y] ALWAYS!"
+    },
+    {
+      "canonical": "Variance Formula",
+      "tier": "plankton",
+      "aliases": [
+        "var(x) = e[x^2] - e[x]^2"
+      ],
+      "detail": "Var(X) = E[X²] − (E[X])²."
+    },
+    {
+      "canonical": "Law of Total Probability",
       "tier": "too_clever",
       "aliases": [
-        "catalan formula",
-        "c_n"
+        "total probability formula"
       ],
-      "detail": "C_n = C(2n, n)/(n + 1) — counts balanced parentheses, binary trees, Dyck paths, and polygon triangulations!"
+      "detail": "P(A) = ∑ P(A | B_i) P(B_i) across a partition B_i."
     },
     {
-      "canonical": "Derangements",
+      "canonical": "Derangements Formula",
       "tier": "too_clever",
       "aliases": [
         "subfactorial",
-        "!n",
-        "hat-check problem"
+        "derangements",
+        "!n"
       ],
-      "detail": "D_n = n! ∑ (−1)^k/k! ≈ n!/e counts permutations with no fixed points."
+      "detail": "!n = n! ∑_{k=0}^n (−1)^k / k! ≈ n! / e."
     },
     {
-      "canonical": "Multinomial Coefficient",
+      "canonical": "Catalan Number Formula",
       "tier": "too_clever",
       "aliases": [
-        "multinomial theorem"
+        "catalan formula",
+        "c_n = c(2n,n)/(n+1)"
       ],
-      "detail": "n! / (k_1! k_2! … k_m!) counts rearrangements of a multiset."
+      "detail": "C_n = C(2n, n) / (n + 1)."
     },
     {
-      "canonical": "Fibonacci Numbers",
+      "canonical": "Hockey-Stick Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "christmas stocking identity",
+        "zhu shijie identity"
+      ],
+      "detail": "∑_{i=r}^n C(i, r) = C(n + 1, r + 1)."
+    },
+    {
+      "canonical": "Vandermonde's Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "chu-vandermonde identity",
+        "vandermonde convolution"
+      ],
+      "detail": "∑ C(m, k) C(n, r − k) = C(m + n, r)."
+    },
+    {
+      "canonical": "Multinomial Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "multinomial coefficient"
+      ],
+      "detail": "Generalizes the binomial theorem to (x_1 + … + x_m)^n."
+    },
+    {
+      "canonical": "Handshaking Lemma",
       "tier": "plankton",
       "aliases": [
-        "fibonacci"
+        "sum of degrees = 2e"
       ],
-      "detail": "F_{n+1} counts domino tilings of a 2×n board and compositions into 1s and 2s."
+      "detail": "∑ deg(v) = 2|E| — every graph has an even number of odd-degree vertices!"
     },
     {
-      "canonical": "Burnside's Lemma",
+      "canonical": "Euler's Polyhedron Formula",
+      "tier": "plankton",
+      "aliases": [
+        "v - e + f = 2",
+        "euler's formula"
+      ],
+      "detail": "V − E + F = 2 for every connected planar graph and convex polyhedron."
+    },
+    {
+      "canonical": "Pick's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "lattice polygon area"
+      ],
+      "detail": "Area = I + B/2 − 1 for any simple lattice polygon!"
+    },
+    {
+      "canonical": "Pascal's Identity",
+      "tier": "plankton",
+      "aliases": [
+        "pascal's rule"
+      ],
+      "detail": "C(n, k) = C(n − 1, k − 1) + C(n − 1, k)."
+    },
+    {
+      "canonical": "Binomial Distribution",
+      "tier": "plankton",
+      "aliases": [
+        "binomial probability formula"
+      ],
+      "detail": "P(X = k) = C(n, k) p^k (1 − p)^{n − k}."
+    },
+    {
+      "canonical": "Geometric Distribution",
+      "tier": "too_clever",
+      "aliases": [
+        "expected waiting time 1/p"
+      ],
+      "detail": "First success on trial k has probability (1 − p)^{k−1} p and mean 1/p."
+    },
+    {
+      "canonical": "Stirling's Approximation",
       "tier": "schooler",
       "aliases": [
-        "cauchy-frobenius lemma",
-        "orbit-counting theorem"
+        "stirling's formula"
       ],
-      "detail": "Number of orbits under a group action equals the average number of fixed points."
+      "detail": "n! ~ √(2πn) (n/e)^n."
     },
     {
       "canonical": "Cayley's Formula",
@@ -104,87 +204,33 @@
         "cayley's tree formula",
         "n^(n-2)"
       ],
-      "detail": "There are exactly n^{n−2} labeled trees on n vertices (proved via Prüfer codes!)."
+      "detail": "Exactly n^{n−2} labeled trees on n vertices (proved via Prüfer codes!)."
     },
     {
-      "canonical": "Stirling Numbers of the Second Kind",
+      "canonical": "Burnside's Lemma",
       "tier": "schooler",
       "aliases": [
-        "stirling numbers",
-        "s(n,k)",
-        "stirling second kind"
+        "cauchy-frobenius lemma",
+        "orbit-counting theorem"
       ],
-      "detail": "S(n, k) counts partitions of an n-element set into k nonempty unlabeled subsets."
-    },
-    {
-      "canonical": "Stirling Numbers of the First Kind",
-      "tier": "schooler",
-      "aliases": [
-        "stirling first kind",
-        "cycle numbers"
-      ],
-      "detail": "c(n, k) counts permutations of n elements with exactly k disjoint cycles."
-    },
-    {
-      "canonical": "Bell Numbers",
-      "tier": "schooler",
-      "aliases": [
-        "bell triangle"
-      ],
-      "detail": "B_n = ∑ S(n, k) counts all partitions of an n-element set (1, 1, 2, 5, 15, 52, …)."
-    },
-    {
-      "canonical": "Partition Function",
-      "tier": "schooler",
-      "aliases": [
-        "integer partitions",
-        "p(n)"
-      ],
-      "detail": "p(n) counts ways to write n as an unordered sum of positive integers."
-    },
-    {
-      "canonical": "Double Factorial",
-      "tier": "schooler",
-      "aliases": [
-        "semifactorial",
-        "n!!"
-      ],
-      "detail": "n!! = n(n − 2)(n − 4)…; (2n − 1)!! counts perfect matchings of K_{2n}!"
-    },
-    {
-      "canonical": "Falling Factorial",
-      "tier": "schooler",
-      "aliases": [
-        "falling power",
-        "p(n,k)"
-      ],
-      "detail": "n(n − 1)…(n − k + 1) counts injective functions from a k-set to an n-set."
-    },
-    {
-      "canonical": "Prüfer Code",
-      "tier": "schooler",
-      "aliases": [
-        "prufer sequence",
-        "prufer code"
-      ],
-      "detail": "Bijection between labeled trees on {1, …, n} and sequences in {1, …, n}^{n−2}."
+      "detail": "Number of distinct colorings under group G equals the average number of fixed points!"
     },
     {
       "canonical": "Pólya Enumeration Theorem",
       "tier": "rare",
       "aliases": [
         "polya counting",
-        "polya enumeration"
+        "cycle index theorem"
       ],
-      "detail": "Cycle-index generalization of Burnside's lemma for weighted necklace/graph colorings."
+      "detail": "Weighted generating-function upgrade of Burnside's lemma."
     },
     {
       "canonical": "Hook Length Formula",
       "tier": "rare",
       "aliases": [
-        "frame-robinson-thrall"
+        "frame-robinson-thrall formula"
       ],
-      "detail": "Counts standard Young tableaux of shape λ as n! / ∏ hook(x)."
+      "detail": "Number of standard Young tableaux of shape λ equals n! / ∏ h(□)!"
     },
     {
       "canonical": "Kirchhoff's Matrix-Tree Theorem",
@@ -192,82 +238,39 @@
       "aliases": [
         "matrix-tree theorem"
       ],
-      "detail": "Number of spanning trees of any graph equals any cofactor of its Laplacian matrix!"
+      "detail": "Number of spanning trees of a graph equals any cofactor of its Laplacian matrix!"
     },
     {
-      "canonical": "Eulerian Numbers",
-      "tier": "rare",
+      "canonical": "Lucas's Theorem",
+      "tier": "schooler",
       "aliases": [
-        "eulerian triangle"
+        "lucas theorem"
       ],
-      "detail": "A(n, k) counts permutations of {1, …, n} with exactly k ascents."
+      "detail": "C(n, k) ≡ ∏ C(n_i, k_i) (mod p) in base p!"
     },
     {
-      "canonical": "Motzkin Numbers",
-      "tier": "rare",
+      "canonical": "Kummer's Theorem",
+      "tier": "schooler",
       "aliases": [
-        "motzkin paths"
+        "kummer carries theorem"
       ],
-      "detail": "Counts non-intersecting chords among n points on a circle (1, 1, 2, 4, 9, 21, 51, …)."
-    },
-    {
-      "canonical": "Gaussian Binomial Coefficient",
-      "tier": "deep_cut",
-      "aliases": [
-        "q-binomial coefficient",
-        "q-binomial"
-      ],
-      "detail": "Counts k-dimensional subspaces of F_q^n!"
-    },
-    {
-      "canonical": "Schröder Numbers",
-      "tier": "deep_cut",
-      "aliases": [
-        "schroder numbers",
-        "super-catalan"
-      ],
-      "detail": "Counts lattice paths from (0,0) to (n,n) with E, N, NE steps staying below y = x."
-    },
-    {
-      "canonical": "Delannoy Numbers",
-      "tier": "deep_cut",
-      "aliases": [
-        "delannoy array"
-      ],
-      "detail": "Counts lattice paths from (0,0) to (m,n) using E, N, and NE steps."
-    },
-    {
-      "canonical": "Narayana Numbers",
-      "tier": "deep_cut",
-      "aliases": [
-        "narayana triangle"
-      ],
-      "detail": "Refines Catalan numbers by counting Dyck paths of length 2n with exactly k peaks."
-    },
-    {
-      "canonical": "Lah Numbers",
-      "tier": "krillion",
-      "aliases": [
-        "lah triangle"
-      ],
-      "detail": "Counts partitions of an n-set into k nonempty linearly ordered lists (bridge between rising & falling factorials)."
-    },
-    {
-      "canonical": "Fuss-Catalan Numbers",
-      "tier": "krillion",
-      "aliases": [
-        "raney numbers"
-      ],
-      "detail": "C(pn + 1, n)/(pn + 1) — counts p-ary trees and dissections into (p+1)-gons!"
+      "detail": "v_p(C(n, k)) equals the number of carries when adding k and n − k in base p!"
     },
     {
       "canonical": "Lindström-Gessel-Viennot Lemma",
+      "tier": "deep_cut",
+      "aliases": [
+        "lgv lemma"
+      ],
+      "detail": "Determinant of path counts enumerates non-intersecting lattice path tuples!"
+    },
+    {
+      "canonical": "BEST Theorem",
       "tier": "krillion",
       "aliases": [
-        "lgv lemma",
-        "gessel-viennot"
+        "eulerian circuits formula"
       ],
-      "detail": "Determinant formula counting families of vertex-disjoint lattice paths!"
+      "detail": "Counts Eulerian circuits in a directed graph via spanning arborescences × ∏ (deg(v) − 1)!"
     }
   ]
 }

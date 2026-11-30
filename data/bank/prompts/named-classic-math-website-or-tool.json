@@ -296,6 +296,62 @@
         "python3"
       ],
       "detail": "Go-to programming language for math exploration, brute-force checks, and Project Euler."
+    },
+    {
+      "canonical": "TikZ",
+      "tier": "schooler",
+      "detail": "LaTeX package for programmatic diagrams.",
+      "aliases": [
+        "PGF/TikZ"
+      ]
+    },
+    {
+      "canonical": "Magma",
+      "tier": "rare",
+      "detail": "Computational algebra system for algebra, number theory, and geometry.",
+      "aliases": []
+    },
+    {
+      "canonical": "Julia",
+      "tier": "deep_cut",
+      "detail": "High-performance numerical and scientific programming language.",
+      "aliases": []
+    },
+    {
+      "canonical": "Maxima",
+      "tier": "deep_cut",
+      "detail": "Open-source computer algebra system descended from Macsyma.",
+      "aliases": []
+    },
+    {
+      "canonical": "Agda",
+      "tier": "deep_cut",
+      "detail": "Dependently typed functional language and proof assistant.",
+      "aliases": []
+    },
+    {
+      "canonical": "Cinderella",
+      "tier": "krillion",
+      "detail": "Dynamic geometry software supporting hyperbolic and elliptic planes.",
+      "aliases": []
+    },
+    {
+      "canonical": "Macaulay2",
+      "tier": "krillion",
+      "detail": "Software system for algebraic geometry and commutative algebra.",
+      "aliases": []
+    },
+    {
+      "canonical": "FLINT",
+      "tier": "krillion",
+      "detail": "Fast Library for Number Theory in C.",
+      "aliases": []
+    },
+    {
+      "canonical": "Metamath",
+      "tier": "deep_cut",
+      "detail": "Minimalist formal proof verifier and database of formalized proofs.",
+      "aliases": []
     }
   ]
 }

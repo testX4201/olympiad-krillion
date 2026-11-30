@@ -222,6 +222,14 @@
         "Blossom algorithm",
         "Edmonds blossom"
       ]
+    },
+    {
+      "canonical": "LU Decomposition",
+      "tier": "schooler",
+      "aliases": [
+        "lu factorization"
+      ],
+      "detail": "Factors a matrix into lower- and upper-triangular matrices for fast linear solving."
     }
   ]
 }

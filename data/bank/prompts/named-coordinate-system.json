@@ -202,6 +202,15 @@
         "equatorial coordinates"
       ],
       "detail": "Astronomical spherical coordinate system on the celestial sphere."
+    },
+    {
+      "canonical": "Tangential Coordinates",
+      "tier": "deep_cut",
+      "aliases": [
+        "line coordinates",
+        "plucker coordinates"
+      ],
+      "detail": "Projective dual coordinates describing lines instead of points."
     }
   ]
 }

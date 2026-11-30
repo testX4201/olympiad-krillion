@@ -195,6 +195,15 @@
       "aliases": [
         "Smarandache function"
       ]
+    },
+    {
+      "canonical": "Chebyshev Theta Function",
+      "tier": "rare",
+      "aliases": [
+        "theta function",
+        "first chebyshev function"
+      ],
+      "detail": "θ(x) = ∑_{p ≤ x} ln p — central to elementary proofs of the Prime Number Theorem!"
     }
   ]
 }
