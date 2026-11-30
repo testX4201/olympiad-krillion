@@ -150,7 +150,8 @@
       "aliases": [
         "np-complete",
         "np-hard",
-        "cook-levin theorem"
+        "cook-levin theorem",
+        "np-completeness"
       ],
       "detail": "Millennium Prize Problem: can every easily verifiable problem also be easily solved?"
     },
@@ -159,7 +160,8 @@
       "tier": "too_clever",
       "aliases": [
         "public-key cryptography",
-        "diffie-hellman"
+        "diffie-hellman",
+        "rsa"
       ],
       "detail": "Public-key cryptosystem built directly on Euler's totient theorem and integer factorization!"
     },
@@ -284,6 +286,15 @@
         "probabilistically checkable proofs"
       ],
       "detail": "Every NP proof can be rewritten so checking just O(1) random bits catches any false proof!"
+    },
+    {
+      "canonical": "Graph Coloring",
+      "tier": "plankton",
+      "aliases": [
+        "chromatic number",
+        "3-coloring"
+      ],
+      "detail": "Assigning colors to vertices so adjacent vertices differ — 3-coloring is a classic NP-complete problem!"
     }
   ]
 }
