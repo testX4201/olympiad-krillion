@@ -354,6 +354,15 @@
         "skip and return"
       ],
       "detail": "Golden contest rule: never burn 40 minutes on one stubborner problem while easy points sit untouched!"
+    },
+    {
+      "canonical": "Test Extreme & Boundary Cases",
+      "tier": "plankton",
+      "aliases": [
+        "test extreme cases",
+        "extreme cases"
+      ],
+      "detail": "Push variables to 0, 1, or ∞ to immediately spot the right bound or counterexample!"
     }
   ]
 }

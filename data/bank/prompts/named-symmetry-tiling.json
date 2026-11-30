@@ -490,6 +490,23 @@
         "p6m"
       ],
       "detail": "Maximal 6-fold rotational + reflectional symmetry group of the regular triangular/hexagonal tiling!"
+    },
+    {
+      "canonical": "Monohedral Tiling",
+      "tier": "schooler",
+      "aliases": [
+        "monohedral"
+      ],
+      "detail": "Tiling of the plane using congruent copies of a single prototile shape!"
+    },
+    {
+      "canonical": "Rep-Tile (Self-Replicating Tile)",
+      "tier": "schooler",
+      "aliases": [
+        "rep-tile",
+        "reptile"
+      ],
+      "detail": "Polygon that can be dissected into smaller congruent copies of itself (like the L-tromino or Sphinx)!"
     }
   ],
   "stripSuffixes": [

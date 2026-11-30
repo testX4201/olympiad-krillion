@@ -192,6 +192,31 @@
         "bonferroni problem"
       ],
       "detail": "Testing many hypotheses inflates false-positive rates unless corrected."
+    },
+    {
+      "canonical": "Hot Hand Fallacy",
+      "tier": "plankton",
+      "aliases": [
+        "hot hand"
+      ],
+      "detail": "Believing random streaks in independent trials indicate a 'hot' player!"
+    },
+    {
+      "canonical": "Conjunction Fallacy (Linda Problem)",
+      "tier": "plankton",
+      "aliases": [
+        "conjunction fallacy",
+        "linda problem"
+      ],
+      "detail": "Rating P(A ∩ B) > P(A), violating basic probability monotonicity!"
+    },
+    {
+      "canonical": "Law of Averages (Gambler's Fallacy)",
+      "tier": "plankton",
+      "aliases": [
+        "law of averages"
+      ],
+      "detail": "Mistakenly believing past tails make the next fair coin flip 'due' to be heads!"
     }
   ],
   "stripSuffixes": [

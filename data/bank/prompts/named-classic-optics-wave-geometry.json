@@ -313,6 +313,24 @@
         "newton rings"
       ],
       "detail": "Concentric thin-film interference rings whose radii grow as √k!"
+    },
+    {
+      "canonical": "Thin-Film Interference (Soap Bubbles)",
+      "tier": "plankton",
+      "aliases": [
+        "thin film interference",
+        "soap bubble colors"
+      ],
+      "detail": "Path-length interference between top and bottom film reflections creating rainbow oil slicks!"
+    },
+    {
+      "canonical": "Bragg's Law (2d sin θ = nλ)",
+      "tier": "too_clever",
+      "aliases": [
+        "bragg law",
+        "bragg diffraction"
+      ],
+      "detail": "X-ray crystal diffraction condition that revealed the double-helix structure of DNA!"
     }
   ],
   "stripSuffixes": [
