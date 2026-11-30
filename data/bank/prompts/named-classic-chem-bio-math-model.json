@@ -51,7 +51,8 @@
       "aliases": [
         "r0",
         "r_0",
-        "herd immunity threshold"
+        "herd immunity threshold",
+        "basic reproduction number r0"
       ],
       "detail": "R_0 = average secondary infections per case — epidemic explodes iff R_0 > 1 (herd immunity at 1 − 1/R_0)!"
     },
@@ -93,7 +94,8 @@
       "canonical": "Gibbs Free Energy",
       "tier": "plankton",
       "aliases": [
-        "delta g = delta h - t delta s"
+        "delta g = delta h - t delta s",
+        "gibbs free energy equation"
       ],
       "detail": "ΔG = ΔH − TΔS — reaction runs spontaneously iff ΔG < 0!"
     },
@@ -120,7 +122,8 @@
       "aliases": [
         "enzyme kinetics",
         "v_max [s]/(k_m + [s])",
-        "michaelis-menten"
+        "michaelis-menten",
+        "michaelis-menten equation"
       ],
       "detail": "Hyperbolic saturation curve v = V_max [S] / (K_m + [S]) for enzyme-catalyzed reactions!"
     },
@@ -280,6 +283,15 @@
         "lotka-volterra"
       ],
       "detail": "Coupled nonlinear ODEs producing oscillating predator-prey population cycles!"
+    },
+    {
+      "canonical": "Hill Equation (Cooperativity)",
+      "tier": "rare",
+      "aliases": [
+        "hill equation",
+        "hill-langmuir"
+      ],
+      "detail": "Sigmoidal ligand-binding curve modeling hemoglobin's cooperative oxygen uptake!"
     }
   ],
   "stripSuffixes": [

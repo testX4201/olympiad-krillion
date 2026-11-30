@@ -303,6 +303,14 @@
         "beatpath ranking"
       ],
       "detail": "Widest-path tournament ranking resolving rock-paper-scissors cycles!"
+    },
+    {
+      "canonical": "Rating Percentage Index (RPI)",
+      "tier": "too_clever",
+      "aliases": [
+        "rpi"
+      ],
+      "detail": "Classic NCAA college-sports strength-of-schedule formula weighting WP (25%), OWP (50%), and OOWP (25%)!"
     }
   ],
   "stripSuffixes": [

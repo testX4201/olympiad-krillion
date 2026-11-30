@@ -277,6 +277,15 @@
         "vertex coloring"
       ],
       "detail": "Assigning colors to vertices/edges with no monochromatic conflicts!"
+    },
+    {
+      "canonical": "Coloring Argument",
+      "tier": "plankton",
+      "aliases": [
+        "chessboard coloring",
+        "coloring invariant"
+      ],
+      "detail": "Coloring vertices/squares to prove impossibility (mutilated chessboard & domino tilings!)!"
     }
   ],
   "stripSuffixes": [

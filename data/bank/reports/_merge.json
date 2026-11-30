@@ -696,12 +696,17 @@
     "Riemann integrable on an interval"
    ],
    [
+    "deepseek-sweep.json",
+    "Lebesgue Integrable on an Interval",
+    "Riemann integrable on an interval"
+   ],
+   [
     "playtest-aliases.json",
     "Bounded on an Interval",
     "Bounded on an interval"
    ]
   ],
-  "aliases_absorbed": 5,
+  "aliases_absorbed": 6,
   "aliases_dropped": [],
   "invalid": [],
   "warnings": [],
@@ -709,6 +714,10 @@
    "culture-selective.json": {
     "entries": 8,
     "added": 6
+   },
+   "deepseek-sweep.json": {
+    "entries": 1,
+    "added": 0
    },
    "playtest-aliases.json": {
     "entries": 1,
@@ -1058,7 +1067,7 @@
   "tiers_bad": []
  },
  "geo-config-lemma": {
-  "added": 194,
+  "added": 195,
   "duplicates": [
    [
     "aops-geoslang.json",
@@ -1104,6 +1113,12 @@
     "Ptolemy configuration",
     "ptolemy",
     "Ptolemy's Theorem"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Pole and Polar (La Hire's Theorem)",
+    "la hire",
+    "La Hire's theorem"
    ]
   ],
   "invalid": [],
@@ -1137,6 +1152,11 @@
     "classics.json",
     "Radical Axis Theorem",
     "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Pole and Polar (La Hire's Theorem)",
+    "no source"
    ]
   ],
   "files": {
@@ -1151,6 +1171,10 @@
    "culture-configurations.json": {
     "entries": 184,
     "added": 179
+   },
+   "deepseek-sweep.json": {
+    "entries": 1,
+    "added": 1
    }
   },
   "tiers_changed": 6,
@@ -1158,7 +1182,7 @@
   "tiers_bad": []
  },
  "proof-technique": {
-  "added": 170,
+  "added": 171,
   "duplicates": [
    [
     "culture-techniques.json",
@@ -1234,14 +1258,36 @@
     "Continuity deformation",
     "continuity method",
     "Continuity / IVT Argument"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Monovariants (Semi-Invariants)",
+    "monovariant",
+    "Monovariant"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Monovariants (Semi-Invariants)",
+    "semi-invariant",
+    "Monovariant"
    ]
   ],
   "invalid": [],
-  "warnings": [],
+  "warnings": [
+   [
+    "deepseek-sweep.json",
+    "Monovariants (Semi-Invariants)",
+    "no source"
+   ]
+  ],
   "files": {
    "culture-techniques.json": {
     "entries": 178,
     "added": 166
+   },
+   "deepseek-sweep.json": {
+    "entries": 1,
+    "added": 1
    },
    "extra.json": {
     "entries": 4,

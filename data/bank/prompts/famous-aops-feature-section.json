@@ -147,7 +147,8 @@
       "tier": "schooler",
       "aliases": [
         "intro to nt",
-        "intro nt"
+        "intro nt",
+        "intro to number theory"
       ],
       "detail": "Mathew Crawford's classic AoPS introductory number theory textbook."
     },
@@ -157,7 +158,8 @@
       "aliases": [
         "intro to c&p",
         "intro cp",
-        "counting and probability"
+        "counting and probability",
+        "intro to counting & probability"
       ],
       "detail": "David Patrick's classic AoPS combinatorics textbook."
     },
@@ -166,7 +168,8 @@
       "tier": "rare",
       "aliases": [
         "intro to geo",
-        "intro geo"
+        "intro geo",
+        "intro to geometry"
       ],
       "detail": "Richard Rusczyk's AoPS geometry textbook."
     },
@@ -242,7 +245,6 @@
     {
       "canonical": "MathCounts Trainer",
       "tier": "krillion",
-      "aliases": [],
       "detail": "AoPS's timed adaptive practice tool specifically built for MATHCOUNTS rounds."
     },
     {
@@ -286,6 +288,24 @@
         "prealgebra"
       ],
       "detail": "Rusczyk-Patrick-Boppana foundational AoPS textbook and Beast Academy bridge!"
+    },
+    {
+      "canonical": "Introduction to Counting & Probability (AoPS)",
+      "tier": "plankton",
+      "aliases": [
+        "introduction to counting and probability"
+      ],
+      "detail": "David Patrick's iconic AoPS textbook introducing combinatorics and probability!"
+    },
+    {
+      "canonical": "Introduction to Number Theory (AoPS)",
+      "tier": "plankton",
+      "detail": "Mathew Crawford's classic AoPS number theory textbook!"
+    },
+    {
+      "canonical": "Introduction to Geometry (AoPS)",
+      "tier": "plankton",
+      "detail": "Richard Rusczyk's flagship AoPS Euclidean geometry textbook!"
     }
   ]
 }

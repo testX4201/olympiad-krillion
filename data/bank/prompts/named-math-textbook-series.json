@@ -134,7 +134,8 @@
       "tier": "schooler",
       "aliases": [
         "cup",
-        "cambridge mathematical library"
+        "cambridge mathematical library",
+        "cambridge up"
       ],
       "detail": "Publisher of Hardy's 'A Mathematician's Apology', Bollobás, and IMO Compendium classics."
     },
@@ -142,7 +143,8 @@
       "canonical": "Oxford University Press",
       "tier": "schooler",
       "aliases": [
-        "oup"
+        "oup",
+        "oxford up"
       ],
       "detail": "Publisher of Hardy & Wright's 'An Introduction to the Theory of Numbers'."
     },
@@ -253,6 +255,16 @@
         "ams chelsea"
       ],
       "detail": "Legendary reprint house for classic pure-math treatises, now part of AMS."
+    },
+    {
+      "canonical": "Cambridge University Press (LMS / Mathematical Textbooks)",
+      "tier": "plankton",
+      "detail": "Home of Hardy & Wright, Bollobás, and the London Mathematical Society Student Texts!"
+    },
+    {
+      "canonical": "Oxford University Press (Oxford Mathematical Monographs)",
+      "tier": "plankton",
+      "detail": "Publisher of Hardy & Wright's Number Theory and classic Oxford Graduate Texts!"
     }
   ]
 }

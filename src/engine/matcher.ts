@@ -166,7 +166,10 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\blem\b/gi, 'lemma')
     .replace(/\bconj\b/gi, 'conjecture')
     .replace(/\beqn\b/gi, 'equation')
-    .replace(/\balgo\b/gi, 'algorithm');
+    .replace(/\balgo\b/gi, 'algorithm')
+    .replace(/\bcoords\b/gi, 'coordinates')
+    .replace(/\bcoord\b/gi, 'coordinate')
+    .replace(/\bintro\b/gi, 'introduction');
   const altIn = normalizeText(expandedRaw);
   // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the normalized
   for (const c of cands) {
