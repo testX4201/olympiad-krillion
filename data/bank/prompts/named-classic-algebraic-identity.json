@@ -1,0 +1,258 @@
+{
+  "id": "named-classic-algebraic-identity",
+  "title": "Name a classic algebraic identity or factorization formula",
+  "scopeNote": "Go-to factorizations & identities (e.g. Difference of Squares, Sum of Cubes, Sophie Germain Identity, Simon's Favorite Factoring Trick, Brahmagupta-Fibonacci).",
+  "placeholder": "e.g. Difference of Squares, Sum of Cubes, Sophie Germain Identity, Vieta's Formulas...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Difference of Squares",
+      "tier": "plankton",
+      "aliases": [
+        "a^2 - b^2"
+      ],
+      "detail": "a² − b² = (a − b)(a + b)."
+    },
+    {
+      "canonical": "Perfect Square Trinomial",
+      "tier": "plankton",
+      "aliases": [
+        "(a+b)^2",
+        "square of a sum"
+      ],
+      "detail": "(a ± b)² = a² ± 2ab + b²."
+    },
+    {
+      "canonical": "Difference of Cubes",
+      "tier": "plankton",
+      "aliases": [
+        "a^3 - b^3"
+      ],
+      "detail": "a³ − b³ = (a − b)(a² + ab + b²)."
+    },
+    {
+      "canonical": "Sum of Cubes",
+      "tier": "plankton",
+      "aliases": [
+        "a^3 + b^3"
+      ],
+      "detail": "a³ + b³ = (a + b)(a² − ab + b²)."
+    },
+    {
+      "canonical": "Binomial Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "(a+b)^n"
+      ],
+      "detail": "(a + b)^n = ∑ C(n, k) a^{n−k} b^k."
+    },
+    {
+      "canonical": "Geometric Series Formula",
+      "tier": "plankton",
+      "aliases": [
+        "a^n - b^n",
+        "sum of geometric series"
+      ],
+      "detail": "1 + r + r² + … + r^{n−1} = (r^n − 1)/(r − 1)."
+    },
+    {
+      "canonical": "Sum of First n Integers",
+      "tier": "plankton",
+      "aliases": [
+        "gauss sum",
+        "n(n+1)/2"
+      ],
+      "detail": "1 + 2 + … + n = n(n+1)/2."
+    },
+    {
+      "canonical": "Sum of First n Squares",
+      "tier": "plankton",
+      "aliases": [
+        "n(n+1)(2n+1)/6"
+      ],
+      "detail": "1² + 2² + … + n² = n(n+1)(2n+1)/6."
+    },
+    {
+      "canonical": "Sum of First n Cubes",
+      "tier": "plankton",
+      "aliases": [
+        "nicomachus's theorem",
+        "(n(n+1)/2)^2"
+      ],
+      "detail": "1³ + 2³ + … + n³ = (1 + 2 + … + n)²!"
+    },
+    {
+      "canonical": "Quadratic Formula",
+      "tier": "plankton",
+      "aliases": [
+        "discriminant formula"
+      ],
+      "detail": "x = (−b ± √(b² − 4ac)) / (2a)."
+    },
+    {
+      "canonical": "Vieta's Formulas",
+      "tier": "plankton",
+      "aliases": [
+        "vieta"
+      ],
+      "detail": "Links elementary symmetric sums of polynomial roots directly to its coefficients!"
+    },
+    {
+      "canonical": "Simon's Favorite Factoring Trick",
+      "tier": "too_clever",
+      "aliases": [
+        "sfft",
+        "xy + ax + by + ab"
+      ],
+      "detail": "xy + ax + by + ab = (x + b)(y + a) — crushes AMC/AIME Diophantine equations!"
+    },
+    {
+      "canonical": "Sophie Germain Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "a^4 + 4b^4"
+      ],
+      "detail": "a⁴ + 4b⁴ = (a² + 2b² + 2ab)(a² + 2b² − 2ab) — #1 olympiad number theory factoring gem!"
+    },
+    {
+      "canonical": "Euler's Three-Cube Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "a^3 + b^3 + c^3 - 3abc",
+        "sum of three cubes identity"
+      ],
+      "detail": "a³ + b³ + c³ − 3abc = (a+b+c)(a²+b²+c²−ab−bc−ca) — vanishes whenever a+b+c = 0!"
+    },
+    {
+      "canonical": "Brahmagupta-Fibonacci Identity",
+      "tier": "schooler",
+      "aliases": [
+        "two-square identity"
+      ],
+      "detail": "(a² + b²)(c² + d²) = (ac − bd)² + (ad + bc)² — products of sums of two squares are sums of two squares!"
+    },
+    {
+      "canonical": "Lagrange's Identity",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy-schwarz identity"
+      ],
+      "detail": "(∑ a_i²)(∑ b_i²) − (∑ a_i b_i)² = ∑_{i<j} (a_i b_j − a_j b_i)²!"
+    },
+    {
+      "canonical": "Newton's Sums",
+      "tier": "schooler",
+      "aliases": [
+        "newton-girard identities"
+      ],
+      "detail": "Computes power sums p_k = ∑ r_i^k recursively from elementary symmetric polynomials!"
+    },
+    {
+      "canonical": "Multinomial Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "(x1+...+xk)^n"
+      ],
+      "detail": "Expands (x_1 + … + x_m)^n via multinomial coefficients."
+    },
+    {
+      "canonical": "Partial Fraction Decomposition",
+      "tier": "too_clever",
+      "aliases": [
+        "partial fractions"
+      ],
+      "detail": "Splits rational functions into simple fractions for effortless telescoping and integration!"
+    },
+    {
+      "canonical": "Abel Summation",
+      "tier": "schooler",
+      "aliases": [
+        "summation by parts"
+      ],
+      "detail": "Discrete analogue of integration by parts: ∑ a_k b_k = A_n b_n − ∑ A_k (b_{k+1} − b_k)."
+    },
+    {
+      "canonical": "Polarization Identity",
+      "tier": "schooler",
+      "aliases": [
+        "4ab = (a+b)^2 - (a-b)^2"
+      ],
+      "detail": "4ab = (a + b)² − (a − b)² — recovers products and inner products purely from squares!"
+    },
+    {
+      "canonical": "Parallelogram Law",
+      "tier": "too_clever",
+      "aliases": [
+        "(a+b)^2 + (a-b)^2 = 2(a^2+b^2)"
+      ],
+      "detail": "(a + b)² + (a − b)² = 2(a² + b²)."
+    },
+    {
+      "canonical": "Vandermonde's Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "vandermonde convolution"
+      ],
+      "detail": "∑ C(m, k) C(n, r − k) = C(m + n, r)."
+    },
+    {
+      "canonical": "Euler's Four-Square Identity",
+      "tier": "rare",
+      "aliases": [
+        "four-square identity"
+      ],
+      "detail": "Product of two sums of 4 squares is a sum of 4 squares (norm multiplicativity of quaternions!)."
+    },
+    {
+      "canonical": "Lagrange Interpolation Formula",
+      "tier": "schooler",
+      "aliases": [
+        "lagrange interpolation"
+      ],
+      "detail": "Explicitly reconstructs a degree-n polynomial from any n + 1 points!"
+    },
+    {
+      "canonical": "Cardano's Formula",
+      "tier": "schooler",
+      "aliases": [
+        "cubic formula"
+      ],
+      "detail": "Closed-form radical solution of the depressed cubic t³ + pt + q = 0."
+    },
+    {
+      "canonical": "Faulhaber's Formula",
+      "tier": "rare",
+      "aliases": [
+        "sum of kth powers"
+      ],
+      "detail": "Expresses 1^p + 2^p + … + n^p as a degree-(p+1) polynomial using Bernoulli numbers!"
+    },
+    {
+      "canonical": "Degen's Eight-Square Identity",
+      "tier": "deep_cut",
+      "aliases": [
+        "eight-square identity",
+        "octonion norm identity"
+      ],
+      "detail": "Product of two sums of 8 squares is a sum of 8 squares — the last possible by Hurwitz's Theorem!"
+    },
+    {
+      "canonical": "Jacobi Triple Product",
+      "tier": "deep_cut",
+      "aliases": [
+        "jacobi triple product identity"
+      ],
+      "detail": "Master q-series identity unifying Euler's Pentagonal Number Theorem and theta functions!"
+    },
+    {
+      "canonical": "Rogers-Ramanujan Identities",
+      "tier": "krillion",
+      "aliases": [
+        "rogers-ramanujan"
+      ],
+      "detail": "Partitions with gap ≥ 2 equal partitions into parts ≡ ±1 (mod 5) — one of Ramanujan's crown jewels!"
+    }
+  ]
+}

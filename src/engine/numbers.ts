@@ -1505,4 +1505,29 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${k}! − 1${n <= 10n ** 12n && isPrime(n) ? ' (factorial prime!)' : ''}.`);
     },
   },
+
+  lazy_caterer: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Lazy Caterer numbers k(k+1)/2 + 1 start at 1 (1, 2, 4, 7, 11, 16, 22, …).');
+      const d = 8n * (n - 1n) + 1n;
+      const r = isqrt(d);
+      if (r * r !== d || (r - 1n) % 2n !== 0n) return no(`${n} is not a Lazy Caterer number k(k+1)/2 + 1.`);
+      const k = (r - 1n) / 2n;
+      const tier: Tier = k <= 6n ? 'plankton' : k <= 15n ? 'too_clever' : k <= 40n ? 'schooler' : k <= 150n ? 'rare' : k <= 1000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${k}×${k + 1n}/2 + 1 (max pizza slices from ${k} straight cuts!).`);
+    },
+  },
+
+  power_of_four: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 4 start at 4^0 = 1 (1, 4, 16, 64, 256, 1024, …).');
+      let x = n, k = 0n;
+      while ((x & 3n) === 0n) { x >>= 2n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 4.`);
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 9n ? 'too_clever' : k <= 14n ? 'schooler' : k <= 20n ? 'rare' : k <= 30n ? 'deep_cut' : 'krillion';
+      return yes(tier, `4^${k} = 2^${2n * k} = ${n}.`);
+    },
+  },
 };

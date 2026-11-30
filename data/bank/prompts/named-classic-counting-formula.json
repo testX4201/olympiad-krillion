@@ -1,169 +1,56 @@
 {
   "id": "named-classic-counting-formula",
-  "title": "Name a classic counting, combinatorics, or probability formula",
-  "scopeNote": "Core AMC/AIME/olympiad counting & probability formulas (e.g. Binomial Theorem, Stars and Bars, Inclusion-Exclusion, Bayes' Theorem, Cayley's Formula).",
-  "placeholder": "e.g. Stars and Bars, Binomial Theorem, Bayes' Theorem, Derangements...",
-  "pack": "theorems",
+  "title": "Name a classic combinatorics formula or counting identity",
+  "scopeNote": "Core counting formulas from Factorial, Binomial Coefficient, and Stars and Bars to Catalan, Derangements, Cayley's Tree Formula, and Burnside's Lemma.",
+  "placeholder": "e.g. Binomial Coefficient, Stars and Bars, Inclusion-Exclusion, Catalan Formula...",
+  "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",
   "answers": [
     {
-      "canonical": "Binomial Theorem",
+      "canonical": "Factorial",
       "tier": "plankton",
       "aliases": [
-        "binomial expansion"
+        "n!"
       ],
-      "detail": "(x + y)^n = ∑ C(n, k) x^k y^{n−k}."
+      "detail": "n! = 1 × 2 × … × n counts permutations of n distinct items."
+    },
+    {
+      "canonical": "Binomial Coefficient",
+      "tier": "plankton",
+      "aliases": [
+        "n choose k",
+        "c(n, k)",
+        "combinations formula"
+      ],
+      "detail": "C(n, k) = n! / (k!(n − k)!) counts k-element subsets of an n-element set."
+    },
+    {
+      "canonical": "Permutations Formula",
+      "tier": "plankton",
+      "aliases": [
+        "p(n, k)",
+        "falling factorial"
+      ],
+      "detail": "P(n, k) = n! / (n − k)! counts ordered k-tuples without repetition."
     },
     {
       "canonical": "Stars and Bars",
       "tier": "plankton",
       "aliases": [
         "balls and urns",
-        "sticks and stones"
+        "combinations with repetition"
       ],
-      "detail": "C(n + k − 1, k − 1) nonnegative integer solutions to x_1 + … + x_k = n."
+      "detail": "C(n + k − 1, k − 1) nonnegative integer solutions to x_1 + … + x_k = n!"
     },
     {
-      "canonical": "Inclusion-Exclusion Formula",
+      "canonical": "Inclusion-Exclusion Principle",
       "tier": "plankton",
       "aliases": [
         "pie",
-        "principle of inclusion-exclusion",
         "inclusion-exclusion"
       ],
-      "detail": "|⋃ A_i| = ∑ |A_i| − ∑ |A_i ∩ A_j| + …"
-    },
-    {
-      "canonical": "Bayes' Theorem",
-      "tier": "plankton",
-      "aliases": [
-        "bayes rule",
-        "bayes formula"
-      ],
-      "detail": "P(A|B) = P(B|A) P(A) / P(B)."
-    },
-    {
-      "canonical": "Permutations Formula",
-      "tier": "plankton",
-      "aliases": [
-        "p(n,k)",
-        "n!/(n-k)!"
-      ],
-      "detail": "P(n, k) = n! / (n − k)! ordered arrangements."
-    },
-    {
-      "canonical": "Combinations Formula",
-      "tier": "plankton",
-      "aliases": [
-        "n choose k",
-        "c(n,k)",
-        "binomial coefficient formula"
-      ],
-      "detail": "C(n, k) = n! / (k! (n − k)!)."
-    },
-    {
-      "canonical": "Conditional Probability",
-      "tier": "plankton",
-      "aliases": [
-        "p(a|b)"
-      ],
-      "detail": "P(A|B) = P(A ∩ B) / P(B)."
-    },
-    {
-      "canonical": "Expected Value",
-      "tier": "plankton",
-      "aliases": [
-        "expectation formula",
-        "linearity of expectation"
-      ],
-      "detail": "E[X] = ∑ x P(X = x), and E[X + Y] = E[X] + E[Y] ALWAYS!"
-    },
-    {
-      "canonical": "Variance Formula",
-      "tier": "plankton",
-      "aliases": [
-        "var(x) = e[x^2] - e[x]^2"
-      ],
-      "detail": "Var(X) = E[X²] − (E[X])²."
-    },
-    {
-      "canonical": "Law of Total Probability",
-      "tier": "too_clever",
-      "aliases": [
-        "total probability formula"
-      ],
-      "detail": "P(A) = ∑ P(A | B_i) P(B_i) across a partition B_i."
-    },
-    {
-      "canonical": "Derangements Formula",
-      "tier": "too_clever",
-      "aliases": [
-        "subfactorial",
-        "derangements",
-        "!n"
-      ],
-      "detail": "!n = n! ∑_{k=0}^n (−1)^k / k! ≈ n! / e."
-    },
-    {
-      "canonical": "Catalan Number Formula",
-      "tier": "too_clever",
-      "aliases": [
-        "catalan formula",
-        "c_n = c(2n,n)/(n+1)"
-      ],
-      "detail": "C_n = C(2n, n) / (n + 1)."
-    },
-    {
-      "canonical": "Hockey-Stick Identity",
-      "tier": "too_clever",
-      "aliases": [
-        "christmas stocking identity",
-        "zhu shijie identity"
-      ],
-      "detail": "∑_{i=r}^n C(i, r) = C(n + 1, r + 1)."
-    },
-    {
-      "canonical": "Vandermonde's Identity",
-      "tier": "too_clever",
-      "aliases": [
-        "chu-vandermonde identity",
-        "vandermonde convolution"
-      ],
-      "detail": "∑ C(m, k) C(n, r − k) = C(m + n, r)."
-    },
-    {
-      "canonical": "Multinomial Theorem",
-      "tier": "too_clever",
-      "aliases": [
-        "multinomial coefficient"
-      ],
-      "detail": "Generalizes the binomial theorem to (x_1 + … + x_m)^n."
-    },
-    {
-      "canonical": "Handshaking Lemma",
-      "tier": "plankton",
-      "aliases": [
-        "sum of degrees = 2e"
-      ],
-      "detail": "∑ deg(v) = 2|E| — every graph has an even number of odd-degree vertices!"
-    },
-    {
-      "canonical": "Euler's Polyhedron Formula",
-      "tier": "plankton",
-      "aliases": [
-        "v - e + f = 2",
-        "euler's formula"
-      ],
-      "detail": "V − E + F = 2 for every connected planar graph and convex polyhedron."
-    },
-    {
-      "canonical": "Pick's Theorem",
-      "tier": "too_clever",
-      "aliases": [
-        "lattice polygon area"
-      ],
-      "detail": "Area = I + B/2 − 1 for any simple lattice polygon!"
+      "detail": "|⋃ A_i| = ∑ |A_i| − ∑ |A_i ∩ A_j| + ∑ |A_i ∩ A_j ∩ A_k| − …"
     },
     {
       "canonical": "Pascal's Identity",
@@ -174,63 +61,156 @@
       "detail": "C(n, k) = C(n − 1, k − 1) + C(n − 1, k)."
     },
     {
-      "canonical": "Binomial Distribution",
-      "tier": "plankton",
-      "aliases": [
-        "binomial probability formula"
-      ],
-      "detail": "P(X = k) = C(n, k) p^k (1 − p)^{n − k}."
-    },
-    {
-      "canonical": "Geometric Distribution",
+      "canonical": "Hockey-Stick Identity",
       "tier": "too_clever",
       "aliases": [
-        "expected waiting time 1/p"
+        "christmas stocking identity"
       ],
-      "detail": "First success on trial k has probability (1 − p)^{k−1} p and mean 1/p."
+      "detail": "∑_{i=r}^n C(i, r) = C(n + 1, r + 1)!"
     },
     {
-      "canonical": "Stirling's Approximation",
-      "tier": "schooler",
+      "canonical": "Vandermonde's Identity",
+      "tier": "too_clever",
       "aliases": [
-        "stirling's formula"
+        "vandermonde"
       ],
-      "detail": "n! ~ √(2πn) (n/e)^n."
+      "detail": "∑ C(m, k) C(n, r − k) = C(m + n, r)."
     },
     {
-      "canonical": "Cayley's Formula",
+      "canonical": "Sum of Binomial Coefficients",
+      "tier": "plankton",
+      "aliases": [
+        "2^n",
+        "power set size"
+      ],
+      "detail": "∑_{k=0}^n C(n, k) = 2^n."
+    },
+    {
+      "canonical": "Alternating Binomial Sum",
+      "tier": "too_clever",
+      "aliases": [
+        "even subsets equal odd subsets"
+      ],
+      "detail": "∑ (−1)^k C(n, k) = 0 for every n ≥ 1!"
+    },
+    {
+      "canonical": "Multinomial Coefficient",
+      "tier": "plankton",
+      "aliases": [
+        "n! / (k1! k2! ...)"
+      ],
+      "detail": "Counts permutations of a multiset with repeated items."
+    },
+    {
+      "canonical": "Catalan Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "catalan numbers",
+        "1/(n+1) c(2n,n)"
+      ],
+      "detail": "C_n = C(2n, n) / (n + 1) counts Dyck paths, triangulations, and binary trees!"
+    },
+    {
+      "canonical": "Derangement Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "subfactorial",
+        "!n"
+      ],
+      "detail": "D_n = n! ∑_{k=0}^n (−1)^k / k! = round(n! / e)!"
+    },
+    {
+      "canonical": "Handshaking Lemma",
+      "tier": "plankton",
+      "aliases": [
+        "handshake lemma",
+        "sum of degrees = 2e"
+      ],
+      "detail": "∑ deg(v) = 2|E| — implies every graph has an even number of odd-degree vertices!"
+    },
+    {
+      "canonical": "Cayley's Tree Formula",
       "tier": "schooler",
       "aliases": [
-        "cayley's tree formula",
+        "cayley's formula",
         "n^(n-2)"
       ],
-      "detail": "Exactly n^{n−2} labeled trees on n vertices (proved via Prüfer codes!)."
+      "detail": "There are n^{n−2} labeled trees on n vertices (proved via Prüfer codes!)."
     },
     {
       "canonical": "Burnside's Lemma",
       "tier": "schooler",
       "aliases": [
         "cauchy-frobenius lemma",
-        "orbit-counting theorem"
+        "orbit counting theorem"
       ],
-      "detail": "Number of distinct colorings under group G equals the average number of fixed points!"
+      "detail": "Number of distinct colorings under symmetry group G equals the average number of fixed points!"
     },
     {
       "canonical": "Pólya Enumeration Theorem",
-      "tier": "rare",
+      "tier": "schooler",
       "aliases": [
         "polya counting",
-        "cycle index theorem"
+        "cycle index"
       ],
-      "detail": "Weighted generating-function upgrade of Burnside's lemma."
+      "detail": "Generating-function upgrade of Burnside's Lemma tracking exact color counts!"
+    },
+    {
+      "canonical": "Euler's Totient Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "phi(n) formula"
+      ],
+      "detail": "φ(n) = n ∏_{p|n} (1 − 1/p) via inclusion-exclusion!"
+    },
+    {
+      "canonical": "Möbius Inversion Formula",
+      "tier": "schooler",
+      "aliases": [
+        "mobius inversion"
+      ],
+      "detail": "Inverts divisor sums g(n) = ∑_{d|n} f(d) into f(n) = ∑_{d|n} μ(d) g(n/d)!"
+    },
+    {
+      "canonical": "Lucas's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "binomial mod p"
+      ],
+      "detail": "C(n, k) ≡ ∏ C(n_i, k_i) (mod p) in base p!"
+    },
+    {
+      "canonical": "Stirling Numbers Formula",
+      "tier": "schooler",
+      "aliases": [
+        "stirling numbers of the second kind",
+        "surjection formula"
+      ],
+      "detail": "Counts partitions of an n-element set into k nonempty subsets via PIE!"
+    },
+    {
+      "canonical": "Pick's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "lattice polygon area"
+      ],
+      "detail": "Area = I + B/2 − 1 for any simple lattice polygon!"
+    },
+    {
+      "canonical": "Euler's Formula for Planar Graphs",
+      "tier": "plankton",
+      "aliases": [
+        "v - e + f = 2"
+      ],
+      "detail": "V − E + F = 2 for every connected planar graph."
     },
     {
       "canonical": "Hook Length Formula",
       "tier": "rare",
       "aliases": [
-        "frame-robinson-thrall formula"
+        "frame-robinson-thrall"
       ],
-      "detail": "Number of standard Young tableaux of shape λ equals n! / ∏ h(□)!"
+      "detail": "Counts standard Young tableaux of shape λ as n! divided by the product of all hook lengths!"
     },
     {
       "canonical": "Kirchhoff's Matrix-Tree Theorem",
@@ -238,48 +218,48 @@
       "aliases": [
         "matrix-tree theorem"
       ],
-      "detail": "Number of spanning trees of a graph equals any cofactor of its Laplacian matrix!"
+      "detail": "Number of spanning trees of ANY graph equals any cofactor of its Laplacian matrix!"
     },
     {
-      "canonical": "Lucas's Theorem",
-      "tier": "schooler",
+      "canonical": "Pentagonal Number Theorem",
+      "tier": "rare",
       "aliases": [
-        "lucas theorem"
+        "euler pentagonal theorem"
       ],
-      "detail": "C(n, k) ≡ ∏ C(n_i, k_i) (mod p) in base p!"
-    },
-    {
-      "canonical": "Kummer's Theorem",
-      "tier": "schooler",
-      "aliases": [
-        "kummer carries theorem"
-      ],
-      "detail": "v_p(C(n, k)) equals the number of carries when adding k and n − k in base p!"
+      "detail": "∏ (1 − x^k) = ∑ (−1)^m x^{m(3m−1)/2} — gives the fastest recurrence for partition numbers p(n)!"
     },
     {
       "canonical": "Lindström-Gessel-Viennot Lemma",
       "tier": "deep_cut",
       "aliases": [
-        "lgv lemma"
+        "lgv lemma",
+        "non-intersecting lattice paths"
       ],
-      "detail": "Determinant of path counts enumerates non-intersecting lattice path tuples!"
+      "detail": "Counts tuples of vertex-disjoint directed paths in a DAG as a single determinant!"
     },
     {
       "canonical": "BEST Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "de bruijn-van aardenne-ehrenfest-smith-tutte"
+      ],
+      "detail": "Exact formula counting Eulerian circuits in a directed graph via spanning arborescences!"
+    },
+    {
+      "canonical": "Kasteleyn's Formula",
       "tier": "krillion",
       "aliases": [
-        "eulerian circuits formula"
+        "pfaffian domino tiling"
       ],
-      "detail": "Counts Eulerian circuits in a directed graph via spanning arborescences × ∏ (deg(v) − 1)!"
+      "detail": "Exact Pfaffian/determinant formula counting domino tilings of ANY planar graph (including the 8×8 chessboard: 12,988,816!)!"
     },
     {
       "canonical": "Pigeonhole Principle",
       "tier": "plankton",
       "aliases": [
-        "dirichlet box principle",
-        "php"
+        "dirichlet box principle"
       ],
-      "detail": "Placing n + 1 pigeons into n holes forces at least one hole to hold ≥ 2 pigeons!"
+      "detail": "n + 1 pigeons in n holes force at least 2 pigeons into the same hole."
     }
   ]
 }

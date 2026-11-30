@@ -414,5 +414,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('factorial_plus_one'), '5040').status).toBe('rejected');
     expect(matchAnswer(numPrompt('factorial_minus_one'), '5039').status).toBe('accepted');
     expect(matchAnswer(numPrompt('factorial_minus_one'), '5038').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('lazy_caterer'), '56').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('lazy_caterer'), '55').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_four'), '65536').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_four'), '32768').status).toBe('rejected');
   });
 });

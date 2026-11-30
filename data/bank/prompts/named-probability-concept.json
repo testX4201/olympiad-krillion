@@ -327,6 +327,16 @@
         "p-value"
       ],
       "detail": "Range of plausible parameter values inferred from a sample."
+    },
+    {
+      "canonical": "Conditional Expectation",
+      "tier": "schooler",
+      "aliases": [
+        "e[x|y]",
+        "tower property",
+        "law of total expectation"
+      ],
+      "detail": "Expected value of X given event or random variable Y — obeys the Tower Law E[E[X|Y]] = E[X]!"
     }
   ]
 }
