@@ -190,6 +190,50 @@
         "gale shapley"
       ],
       "detail": "Deferred-acceptance algorithm always producing a stable matching (2012 Economics Nobel!)!"
+    },
+    {
+      "canonical": "Bouton's Theorem (Nim-Sum XOR Solution)",
+      "tier": "too_clever",
+      "aliases": [
+        "bouton's theorem",
+        "bouton theorem"
+      ],
+      "detail": "Charles Bouton (1901): a Nim position is losing iff the bitwise XOR of all heap sizes equals 0!"
+    },
+    {
+      "canonical": "Strategy-Stealing Argument",
+      "tier": "too_clever",
+      "aliases": [
+        "strategy stealing"
+      ],
+      "detail": "Non-constructive proof that the first player has a winning strategy in Hex and Chomp!"
+    },
+    {
+      "canonical": "Tweedledum–Tweedledee Strategy (Mirror / Symmetry Strategy)",
+      "tier": "schooler",
+      "aliases": [
+        "tweedledum-tweedledee strategy",
+        "mirror strategy",
+        "symmetry strategy"
+      ],
+      "detail": "Copy your opponent's move symmetrically across a center or axis to guarantee you always have a reply!"
+    },
+    {
+      "canonical": "Wythoff's Game (Golden-Ratio Nim)",
+      "tier": "schooler",
+      "aliases": [
+        "wythoff's game",
+        "wythoff game"
+      ],
+      "detail": "Two-pile queen-move Nim whose losing P-positions are (⌊nφ⌋, ⌊nφ²⌋)!"
+    },
+    {
+      "canonical": "Pairing Strategy (Domino / Bijection Pairing)",
+      "tier": "plankton",
+      "aliases": [
+        "pairing strategy"
+      ],
+      "detail": "Partition the board into disjoint pairs and always respond in your opponent's pair!"
     }
   ],
   "stripSuffixes": [

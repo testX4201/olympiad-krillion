@@ -292,6 +292,48 @@
         "berry-esseen"
       ],
       "detail": "Quantitative O(1/√n) error bound on the Central Limit Theorem's normal approximation!"
+    },
+    {
+      "canonical": "Method of Stationary Phase",
+      "tier": "rare",
+      "aliases": [
+        "stationary phase"
+      ],
+      "detail": "Asymptotic approximation of highly oscillatory integrals dominated by points where φ'(x) = 0!"
+    },
+    {
+      "canonical": "Saddle-Point Approximation (Method of Steepest Descent)",
+      "tier": "rare",
+      "aliases": [
+        "saddle-point approximation",
+        "steepest descent"
+      ],
+      "detail": "Complex-contour generalization of Laplace's method for asymptotic integrals!"
+    },
+    {
+      "canonical": "Watson's Lemma",
+      "tier": "deep_cut",
+      "aliases": [
+        "watson lemma"
+      ],
+      "detail": "Reads off the full asymptotic expansion of a Laplace integral ∫₀^∞ f(t) e^{-λt} dt from f's Taylor series at 0!"
+    },
+    {
+      "canonical": "Hoeffding's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "hoeffding inequality"
+      ],
+      "detail": "Exponential tail bound P(S_n − E[S_n] ≥ t) ≤ exp(−2t² / Σ(b_i − a_i)²) for bounded independent variables!"
+    },
+    {
+      "canonical": "Hurwitz's Theorem (Diophantine Approximation)",
+      "tier": "schooler",
+      "aliases": [
+        "hurwitz's theorem",
+        "hurwitz theorem"
+      ],
+      "detail": "Every irrational α has infinitely many rationals p/q with |α − p/q| < 1/(√5 q²), tight for φ!"
     }
   ],
   "stripSuffixes": [

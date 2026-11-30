@@ -556,7 +556,8 @@
       "tier": "too_clever",
       "aliases": [
         "even-odd decomposition",
-        "even odd decomposition"
+        "even odd decomposition",
+        "odd-even decomposition"
       ],
       "detail": "Split any function uniquely into (f(x)+f(−x))/2 + (f(x)−f(−x))/2!"
     },
@@ -567,6 +568,32 @@
         "vieta jumping"
       ],
       "detail": "Treat a Diophantine equation as a quadratic in one variable and jump to the other Vieta root!"
+    },
+    {
+      "canonical": "Pexider's Equation (f(x+y) = g(x) + h(y))",
+      "tier": "schooler",
+      "aliases": [
+        "pexider's equation",
+        "pexider equation"
+      ],
+      "detail": "Three-function generalization of Cauchy's FE reducing directly to f(x) = cx + a + b!"
+    },
+    {
+      "canonical": "Newton's Identities (Power Sums ↔ Coefficients)",
+      "tier": "schooler",
+      "aliases": [
+        "newton's identities",
+        "newtons identities"
+      ],
+      "detail": "Links Σ r_i^k to elementary symmetric polynomials e_k!"
+    },
+    {
+      "canonical": "Lagrange Interpolation at Roots",
+      "tier": "too_clever",
+      "aliases": [
+        "lagrange interpolation"
+      ],
+      "detail": "Reconstructs any degree-(n−1) polynomial uniquely from its values at n points!"
     }
   ],
   "stripSuffixes": [

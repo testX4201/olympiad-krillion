@@ -319,6 +319,22 @@
         "angular defect"
       ],
       "detail": "2π minus the sum of face angles at a polyhedron vertex — sums to 4π over any convex polyhedron!"
+    },
+    {
+      "canonical": "Midradius (Midsphere Radius)",
+      "tier": "rare",
+      "aliases": [
+        "midradius"
+      ],
+      "detail": "Radius of the sphere tangent to every edge of a regular or Archimedean polyhedron!"
+    },
+    {
+      "canonical": "Geodesic Curvature (κ_g)",
+      "tier": "rare",
+      "aliases": [
+        "geodesic curvature"
+      ],
+      "detail": "Intrinsic curvature of a curve within a surface — vanishes identically along geodesics!"
     }
   ],
   "stripSuffixes": [

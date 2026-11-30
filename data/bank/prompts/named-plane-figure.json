@@ -187,6 +187,35 @@
         "sector of a circle"
       ],
       "detail": "Pizza-slice region bounded by two radii and an arc of area (1/2) r² θ!"
+    },
+    {
+      "canonical": "Hippocrates' Lune (Lune of Hippocrates)",
+      "tier": "schooler",
+      "aliases": [
+        "hippocrates' lune",
+        "lune of hippocrates"
+      ],
+      "detail": "Crescent bounded by two circular arcs whose exact area equals a rational triangle — first curved area ever squared!"
+    },
+    {
+      "canonical": "Antiparallelogram (Crossed Parallelogram)",
+      "tier": "rare",
+      "aliases": [
+        "antiparallelogram"
+      ],
+      "detail": "Self-intersecting cyclic quadrilateral with two pairs of equal opposite sides!"
+    },
+    {
+      "canonical": "Orthodiagonal Quadrilateral",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Quadrilateral with perpendicular diagonals — characterized by a² + c² = b² + d²!"
+    },
+    {
+      "canonical": "Equidiagonal Quadrilateral",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Quadrilateral whose two diagonals have equal length (its Varignon parallelogram is a rhombus)!"
     }
   ]
 }

@@ -297,6 +297,60 @@
         "welzl"
       ],
       "detail": "Find the smallest circle containing n points — solved in expected O(n) time by Welzl's randomized algorithm!"
+    },
+    {
+      "canonical": "Tautochrone Problem (Isochrone Curve)",
+      "tier": "too_clever",
+      "aliases": [
+        "tautochrone problem",
+        "tautochrone"
+      ],
+      "detail": "Curve where a frictionless bead reaches the bottom in the exact same time from ANY starting height — the cycloid!"
+    },
+    {
+      "canonical": "Heron's Problem (Shortest Reflected Path)",
+      "tier": "plankton",
+      "aliases": [
+        "heron's problem",
+        "heron problem"
+      ],
+      "detail": "Shortest path from A to B touching a line — solved by reflecting B across the line!"
+    },
+    {
+      "canonical": "Alhazen's Problem (Billiard on a Circular Mirror)",
+      "tier": "rare",
+      "aliases": [
+        "alhazen's problem",
+        "alhazen problem"
+      ],
+      "detail": "Find the reflection point on a circular mirror between two given points — unconstructible by compass & straightedge!"
+    },
+    {
+      "canonical": "Fermat–Weber Problem (Geometric Median)",
+      "tier": "schooler",
+      "aliases": [
+        "fermat-weber problem",
+        "fermat weber problem",
+        "geometric median"
+      ],
+      "detail": "Find the point minimizing the sum of Euclidean distances Σ ‖x − p_i‖ to n points (generalizes the Fermat point)!"
+    },
+    {
+      "canonical": "Isodiametric Problem (Bieberbach's Inequality)",
+      "tier": "rare",
+      "aliases": [
+        "isodiametric problem",
+        "isodiametric inequality"
+      ],
+      "detail": "Among all bodies of diameter d, the ball of diameter d maximizes volume!"
+    },
+    {
+      "canonical": "Art Gallery Problem (Chvátal's Theorem)",
+      "tier": "too_clever",
+      "aliases": [
+        "art gallery problem"
+      ],
+      "detail": "⌊n/3⌋ guards are always sufficient and sometimes necessary to watch every point of an n-vertex polygon!"
     }
   ],
   "stripSuffixes": [

@@ -160,7 +160,8 @@
       "aliases": [
         "limsup",
         "liminf",
-        "limit inferior"
+        "limit inferior",
+        "limit superior and limit inferior"
       ],
       "detail": "Largest (and smallest) subsequential limit — ALWAYS exists even when the ordinary limit doesn't!"
     },
@@ -341,6 +342,23 @@
         "extended real line"
       ],
       "detail": "ℝ ∪ {−∞, +∞} — two-point compactification of the real numbers!"
+    },
+    {
+      "canonical": "Bolzano–Weierstrass Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "bolzano-weierstrass theorem",
+        "bolzano weierstrass"
+      ],
+      "detail": "Every bounded sequence in ℝ^n has a convergent subsequence!"
+    },
+    {
+      "canonical": "Alternating Series Test (Leibniz Criterion)",
+      "tier": "plankton",
+      "aliases": [
+        "alternating series test"
+      ],
+      "detail": "Σ (−1)^n a_n converges whenever a_n decreases monotonically to 0!"
     }
   ],
   "stripSuffixes": [

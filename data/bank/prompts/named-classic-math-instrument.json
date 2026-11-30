@@ -289,6 +289,33 @@
       "tier": "rare",
       "aliases": [],
       "detail": "Rotating sighting rule on an astrolabe, sextant, or plane table for measuring angles!"
+    },
+    {
+      "canonical": "Cross-Staff",
+      "tier": "rare",
+      "aliases": [
+        "cross staff",
+        "jacob's staff"
+      ],
+      "detail": "Sliding-transom celestial angle-measuring rod!"
+    },
+    {
+      "canonical": "Backstaff (Davis Quadrant)",
+      "tier": "deep_cut",
+      "aliases": [
+        "backstaff",
+        "davis quadrant"
+      ],
+      "detail": "Navigational shadow-casting quadrant letting sailors measure solar altitude without staring into the sun!"
+    },
+    {
+      "canonical": "Reduction Compass (Proportional Divider)",
+      "tier": "rare",
+      "aliases": [
+        "reduction compass",
+        "proportional divider"
+      ],
+      "detail": "Double-ended hinged divider scaling lengths in a fixed geometric ratio!"
     }
   ]
 }

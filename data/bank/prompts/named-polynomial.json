@@ -357,6 +357,15 @@
         "gegenbauer"
       ],
       "detail": "Orthogonal polynomials generalizing both Legendre and Chebyshev polynomials!"
+    },
+    {
+      "canonical": "Morgan–Voyce Polynomials",
+      "tier": "deep_cut",
+      "aliases": [
+        "morgan-voyce polynomials",
+        "morgan voyce"
+      ],
+      "detail": "Fibonacci-linked ladder-network polynomials B_n(x), b_n(x) satisfying B_n(1) = F_{2n+2}!"
     }
   ]
 }

@@ -312,6 +312,40 @@
         "double check answer"
       ],
       "detail": "Verify units digits, sign, bounds, and small cases before boxing the final number!"
+    },
+    {
+      "canonical": "Two-Pass Strategy (Easy First, Hard Second)",
+      "tier": "plankton",
+      "aliases": [
+        "two-pass strategy",
+        "two pass strategy"
+      ],
+      "detail": "Sweep all quick solves on Pass 1, then invest deep focus on hard problems on Pass 2!"
+    },
+    {
+      "canonical": "Halfway Time Check",
+      "tier": "plankton",
+      "aliases": [
+        "time check"
+      ],
+      "detail": "Check the clock at the midpoint so you never run out of time to write up your best proof!"
+    },
+    {
+      "canonical": "Box Your Final Answer",
+      "tier": "plankton",
+      "aliases": [
+        "box final answer"
+      ],
+      "detail": "Clearly box your final answer and double-check that you answered what the problem actually asked!"
+    },
+    {
+      "canonical": "Lucky Pen / Favorite Mechanical Pencil",
+      "tier": "too_clever",
+      "aliases": [
+        "lucky pen",
+        "lucky pencil"
+      ],
+      "detail": "Every veteran olympiad student has a trusted writing instrument they never leave home without!"
     }
   ]
 }

@@ -399,6 +399,67 @@
         "viterbi algorithm"
       ],
       "detail": "Dynamic programming for the most probable hidden state sequence in a Hidden Markov Model!"
+    },
+    {
+      "canonical": "KKT Conditions (Karush–Kuhn–Tucker)",
+      "tier": "schooler",
+      "aliases": [
+        "kkt conditions",
+        "kkt"
+      ],
+      "detail": "First-order necessary (and convex-sufficient) optimality conditions for inequality-constrained optimization!"
+    },
+    {
+      "canonical": "Lagrangian Duality (Strong / Weak Duality)",
+      "tier": "schooler",
+      "aliases": [
+        "lagrangian duality"
+      ],
+      "detail": "Converts constrained primal optimization into an unconstrained concave dual problem (powers SVMs)!"
+    },
+    {
+      "canonical": "Evidence Lower Bound (ELBO)",
+      "tier": "schooler",
+      "aliases": [
+        "elbo",
+        "evidence lower bound"
+      ],
+      "detail": "Tractable lower bound on log p(x) maximized by Variational Autoencoders and variational inference!"
+    },
+    {
+      "canonical": "Metropolis–Hastings Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "metropolis-hastings",
+        "metropolis hastings"
+      ],
+      "detail": "Accept/reject MCMC sampler drawing from any unnormalized target density!"
+    },
+    {
+      "canonical": "Thompson Sampling",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Bayesian multi-armed bandit algorithm selecting each arm according to its posterior probability of being optimal!"
+    },
+    {
+      "canonical": "Spectral Clustering",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Clusters non-convex manifolds using the bottom eigenvectors of the graph Laplacian!"
+    },
+    {
+      "canonical": "Graph Laplacian (L = D − A)",
+      "tier": "too_clever",
+      "aliases": [
+        "graph laplacian"
+      ],
+      "detail": "Positive semidefinite matrix whose eigenvalues govern connectivity, cuts, and GNN diffusion!"
+    },
+    {
+      "canonical": "Representer Theorem",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Proves every regularized RKHS minimizer is a finite linear combination of kernel evaluations at the training points!"
     }
   ]
 }

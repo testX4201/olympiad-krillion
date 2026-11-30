@@ -369,6 +369,56 @@
         "limit comparison test"
       ],
       "detail": "Bound a positive series above by a convergent series (or below by a divergent one)!"
+    },
+    {
+      "canonical": "Stolz–Cesàro Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "stolz-cesaro theorem",
+        "stolz cesaro"
+      ],
+      "detail": "Discrete L'Hôpital's rule for sequence limits!"
+    },
+    {
+      "canonical": "Cauchy Condensation Test",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Decreasing positive Σ a_n converges iff Σ 2^k a_{2^k} converges!"
+    },
+    {
+      "canonical": "Dirichlet's Test for Convergence",
+      "tier": "rare",
+      "aliases": [
+        "dirichlet's test",
+        "dirichlet test"
+      ],
+      "detail": "Bounded partial sums times monotone null sequence converges!"
+    },
+    {
+      "canonical": "Abel's Theorem for Power Series",
+      "tier": "rare",
+      "aliases": [
+        "abel's theorem",
+        "abel limit theorem"
+      ],
+      "detail": "If Σ a_n converges, then lim_{x→1⁻} Σ a_n x^n = Σ a_n!"
+    },
+    {
+      "canonical": "Weierstrass M-Test",
+      "tier": "schooler",
+      "aliases": [
+        "weierstrass m test"
+      ],
+      "detail": "|f_n(x)| ≤ M_n with Σ M_n < ∞ guarantees uniform convergence!"
+    },
+    {
+      "canonical": "Fermat's Theorem on Interior Extrema (Stationary Points)",
+      "tier": "plankton",
+      "aliases": [
+        "fermat's theorem on interior extrema",
+        "fermat interior extrema"
+      ],
+      "detail": "At any differentiable interior local max or min, f'(x) = 0!"
     }
   ]
 }

@@ -284,6 +284,76 @@
         "fizmatlit"
       ],
       "detail": "Legendary Soviet scientific publisher behind Sharygin, Prasolov, Yaglom, and Arnol'd!"
+    },
+    {
+      "canonical": "Anneli Lax New Mathematical Library (MAA)",
+      "tier": "too_clever",
+      "aliases": [
+        "anneli lax new mathematical library",
+        "new mathematical library",
+        "nml"
+      ],
+      "detail": "Classic MAA green-spine series: Coxeter's 'Geometry Revisited', Niven, Honsberger, and IMO Compendium classics!"
+    },
+    {
+      "canonical": "Problem Books in Mathematics (Springer)",
+      "tier": "too_clever",
+      "aliases": [
+        "problem books in mathematics"
+      ],
+      "detail": "Springer's iconic yellow-jacket olympiad series including Engel's 'Problem-Solving Strategies'!"
+    },
+    {
+      "canonical": "Mathematical Olympiad Series (World Scientific)",
+      "tier": "schooler",
+      "aliases": [
+        "mathematical olympiad series"
+      ],
+      "detail": "World Scientific's blue-cover Chinese/international olympiad series!"
+    },
+    {
+      "canonical": "MCCME (Moscow Center for Continuous Mathematical Education)",
+      "tier": "schooler",
+      "aliases": [
+        "mccme",
+        "mcnmo"
+      ],
+      "detail": "Moscow's legendary publisher of Russian olympiad books, Kvant, and Prasolov's texts!"
+    },
+    {
+      "canonical": "Hindustan Book Agency (TRIM Series)",
+      "tier": "rare",
+      "aliases": [
+        "hindustan book agency",
+        "trim"
+      ],
+      "detail": "India's premier math publisher (Texts and Readings in Mathematics — Terence Tao's 'Analysis I & II')!"
+    },
+    {
+      "canonical": "AMS Chelsea Publishing",
+      "tier": "schooler",
+      "aliases": [
+        "ams chelsea",
+        "chelsea publishing"
+      ],
+      "detail": "Keeps timeless mathematical classics in print forever!"
+    },
+    {
+      "canonical": "Universitext (Springer)",
+      "tier": "too_clever",
+      "aliases": [
+        "universitext"
+      ],
+      "detail": "Springer's clean accessible undergraduate & early-graduate math series!"
+    },
+    {
+      "canonical": "Student Mathematical Library (AMS)",
+      "tier": "schooler",
+      "aliases": [
+        "student mathematical library",
+        "stml"
+      ],
+      "detail": "AMS series written specifically for talented high-school & undergrad readers!"
     }
   ]
 }

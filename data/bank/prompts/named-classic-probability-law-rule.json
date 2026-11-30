@@ -111,7 +111,9 @@
       "tier": "plankton",
       "aliases": [
         "var(x) = e[x^2] - e[x]^2",
-        "variance of sum"
+        "variance of sum",
+        "variance identity var(x)=e[x^2]-(e[x])^2",
+        "variance identity"
       ],
       "detail": "Var(X) = E[X²] − (E[X])² (and Var(X + Y) = Var(X) + Var(Y) for independent variables!)."
     },
@@ -206,7 +208,9 @@
       "aliases": [
         "pie probability",
         "bonferroni inequalities",
-        "inclusion-exclusion"
+        "inclusion-exclusion",
+        "inclusion-exclusion principle for probability",
+        "inclusion–exclusion principle for probability"
       ],
       "detail": "Exact probability of a union by alternating sums of intersections!"
     },

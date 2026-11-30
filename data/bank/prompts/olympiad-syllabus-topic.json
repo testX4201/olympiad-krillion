@@ -369,6 +369,48 @@
         "sticks and stones"
       ],
       "detail": "Counts non-negative integer solutions to x₁ + ... + x_k = n as C(n+k−1, k−1)!"
+    },
+    {
+      "canonical": "Lifting the Exponent Lemma (LTE)",
+      "tier": "plankton",
+      "aliases": [
+        "lifting the exponent",
+        "lte"
+      ],
+      "detail": "Exact formula for v_p(x^n − y^n) = v_p(x − y) + v_p(n) for odd prime p | (x − y)!"
+    },
+    {
+      "canonical": "Möbius Inversion",
+      "tier": "schooler",
+      "aliases": [
+        "mobius inversion"
+      ],
+      "detail": "Recovers f(n) from g(n) = Σ_{d|n} f(d) via f(n) = Σ_{d|n} μ(d) g(n/d)!"
+    },
+    {
+      "canonical": "Infinite Descent",
+      "tier": "plankton",
+      "aliases": [
+        "fermat descent"
+      ],
+      "detail": "Assume a minimal positive integer solution and build an even smaller one!"
+    },
+    {
+      "canonical": "Isogonal Conjugates",
+      "tier": "too_clever",
+      "aliases": [
+        "isogonal conjugate"
+      ],
+      "detail": "Reflect three concurrent cevians across the angle bisectors — they still concur (e.g. O and H, G and K)!"
+    },
+    {
+      "canonical": "Schur's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "schur inequality",
+        "schurs inequality"
+      ],
+      "detail": "a^r(a−b)(a−c) + b^r(b−c)(b−a) + c^r(c−a)(c−b) ≥ 0 — unlocks 3-variable symmetric inequalities!"
     }
   ]
 }

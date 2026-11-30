@@ -282,6 +282,56 @@
         "two eggs 100 floors"
       ],
       "detail": "Minimize worst-case drops with k eggs and n floors via DP or binomial sums!"
+    },
+    {
+      "canonical": "Longest Palindromic Subsequence (LPS)",
+      "tier": "plankton",
+      "aliases": [
+        "longest palindromic subsequence",
+        "lps"
+      ],
+      "detail": "Interval DP (or LCS with reversed string) in O(n²)!"
+    },
+    {
+      "canonical": "Weighted Interval Scheduling",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Select maximum-weight non-overlapping intervals in O(n log n) via binary search + 1D DP!"
+    },
+    {
+      "canonical": "Held–Karp Algorithm (Bitmask DP TSP)",
+      "tier": "schooler",
+      "aliases": [
+        "held-karp tsp",
+        "held karp tsp",
+        "held-karp"
+      ],
+      "detail": "Exact Traveling Salesman Problem in O(n² 2^n) via subset bitmask DP!"
+    },
+    {
+      "canonical": "Derangement Recurrence (D_n = (n−1)(D_{n-1} + D_{n-2}))",
+      "tier": "too_clever",
+      "aliases": [
+        "derangement recurrence",
+        "derangements"
+      ],
+      "detail": "Counts permutations with no fixed points — D_n ≈ n!/e!"
+    },
+    {
+      "canonical": "Catalan Polygon Triangulation",
+      "tier": "too_clever",
+      "aliases": [
+        "polygon triangulation"
+      ],
+      "detail": "Number of ways to triangulate a convex (n+2)-gon is the Catalan recurrence C_n = Σ C_i C_{n-1-i}!"
+    },
+    {
+      "canonical": "Stirling Numbers of the Second Kind Recurrence",
+      "tier": "schooler",
+      "aliases": [
+        "stirling numbers of the second kind"
+      ],
+      "detail": "S(n, k) = k · S(n−1, k) + S(n−1, k−1)!"
     }
   ],
   "stripSuffixes": [

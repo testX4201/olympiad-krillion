@@ -276,6 +276,21 @@
         "bean machine"
       ],
       "detail": "Pegboard dropping balls left/right 50/50 — physically builds the Binomial → Normal bell curve!"
+    },
+    {
+      "canonical": "Renewal Process",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Counting process generalizing Poisson processes to arbitrary i.i.d. positive interarrival times!"
+    },
+    {
+      "canonical": "Wright–Fisher Model (Genetic Drift)",
+      "tier": "rare",
+      "aliases": [
+        "wright-fisher model",
+        "wright fisher model"
+      ],
+      "detail": "Discrete-time binomial Markov chain modeling allele-frequency drift to fixation or extinction!"
     }
   ],
   "stripSuffixes": [

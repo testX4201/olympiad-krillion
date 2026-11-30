@@ -323,6 +323,98 @@
         "deu"
       ],
       "detail": "Germany's official IMO country code — top-10 powerhouse and host of IMO 1989 & 2009!"
+    },
+    {
+      "canonical": "BIH (Bosnia and Herzegovina)",
+      "tier": "schooler",
+      "aliases": [
+        "bih",
+        "bosnia"
+      ],
+      "detail": "Regular IMO & BMO competitor with multiple gold medalists!"
+    },
+    {
+      "canonical": "MKD (North Macedonia)",
+      "tier": "schooler",
+      "aliases": [
+        "mkd",
+        "macedonia",
+        "north macedonia"
+      ],
+      "detail": "Active IMO & Balkan Mathematical Olympiad team!"
+    },
+    {
+      "canonical": "MNE (Montenegro)",
+      "tier": "rare",
+      "aliases": [
+        "mne",
+        "montenegro"
+      ],
+      "detail": "Competes annually at IMO and BMO!"
+    },
+    {
+      "canonical": "MDA (Moldova)",
+      "tier": "schooler",
+      "aliases": [
+        "mda",
+        "moldova"
+      ],
+      "detail": "Strong Eastern European IMO & BMO team with multiple IMO golds!"
+    },
+    {
+      "canonical": "KGZ (Kyrgyzstan)",
+      "tier": "rare",
+      "aliases": [
+        "kgz",
+        "kyrgyzstan"
+      ],
+      "detail": "Central Asian IMO & Silk Road Olympiad team!"
+    },
+    {
+      "canonical": "TJK (Tajikistan)",
+      "tier": "rare",
+      "aliases": [
+        "tjk",
+        "tajikistan"
+      ],
+      "detail": "Regular Central Asian IMO competitor!"
+    },
+    {
+      "canonical": "TKM (Turkmenistan)",
+      "tier": "rare",
+      "aliases": [
+        "tkm",
+        "turkmenistan"
+      ],
+      "detail": "Regular Central Asian IMO competitor!"
+    },
+    {
+      "canonical": "UZB (Uzbekistan)",
+      "tier": "schooler",
+      "aliases": [
+        "uzb",
+        "uzbekistan"
+      ],
+      "detail": "Strong Central Asian IMO team with multiple medalists!"
+    },
+    {
+      "canonical": "MAC (Macau)",
+      "tier": "schooler",
+      "aliases": [
+        "mac",
+        "macau",
+        "macao"
+      ],
+      "detail": "Competes annually at IMO and APMO!"
+    },
+    {
+      "canonical": "SRI (Sri Lanka)",
+      "tier": "schooler",
+      "aliases": [
+        "sri",
+        "sri lanka"
+      ],
+      "detail": "Long-standing South Asian IMO team since 1995!"
     }
   ],
   "matchMode": "text"
