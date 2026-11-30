@@ -1,0 +1,280 @@
+{
+  "id": "named-classic-equation-type",
+  "title": "Name a classic type of mathematical equation",
+  "scopeNote": "From Linear, Quadratic, Cubic, and Diophantine Equations to Functional Equations, Pell's Equation, Recurrence Relations, and PDEs.",
+  "placeholder": "e.g. Linear Equation, Quadratic Equation, Diophantine Equation, Functional Equation...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Linear Equation",
+      "tier": "plankton",
+      "aliases": [
+        "linear",
+        "ax + b = 0"
+      ],
+      "detail": "Degree-1 equation ax + b = 0."
+    },
+    {
+      "canonical": "Quadratic Equation",
+      "tier": "plankton",
+      "aliases": [
+        "quadratic",
+        "ax^2 + bx + c = 0"
+      ],
+      "detail": "Degree-2 polynomial equation solved by the quadratic formula."
+    },
+    {
+      "canonical": "Cubic Equation",
+      "tier": "plankton",
+      "aliases": [
+        "cubic"
+      ],
+      "detail": "Degree-3 polynomial equation solved by Cardano's formula."
+    },
+    {
+      "canonical": "Quartic Equation",
+      "tier": "plankton",
+      "aliases": [
+        "quartic",
+        "biquadratic equation"
+      ],
+      "detail": "Degree-4 polynomial equation solved by Ferrari's method."
+    },
+    {
+      "canonical": "Quintic Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "quintic"
+      ],
+      "detail": "Degree-5 polynomial equation — unsolvable in general by radicals (Abel-Ruffini / Galois)!"
+    },
+    {
+      "canonical": "Polynomial Equation",
+      "tier": "plankton",
+      "aliases": [
+        "algebraic equation"
+      ],
+      "detail": "P(x) = 0 for a polynomial P."
+    },
+    {
+      "canonical": "Rational Equation",
+      "tier": "plankton",
+      "aliases": [
+        "fractional equation"
+      ],
+      "detail": "Equation involving ratios of polynomials."
+    },
+    {
+      "canonical": "Radical Equation",
+      "tier": "plankton",
+      "aliases": [
+        "square root equation"
+      ],
+      "detail": "Equation with the unknown inside a root — always check for extraneous roots!"
+    },
+    {
+      "canonical": "Exponential Equation",
+      "tier": "plankton",
+      "aliases": [
+        "a^x = b"
+      ],
+      "detail": "Unknown appears in the exponent."
+    },
+    {
+      "canonical": "Logarithmic Equation",
+      "tier": "plankton",
+      "aliases": [
+        "log equation"
+      ],
+      "detail": "Equation involving logarithms of the unknown."
+    },
+    {
+      "canonical": "Trigonometric Equation",
+      "tier": "plankton",
+      "aliases": [
+        "trig equation"
+      ],
+      "detail": "Equation involving sin, cos, tan."
+    },
+    {
+      "canonical": "Absolute Value Equation",
+      "tier": "plankton",
+      "aliases": [
+        "|x - a| = b"
+      ],
+      "detail": "Solved by splitting into sign cases or geometric distance on the number line."
+    },
+    {
+      "canonical": "System of Equations",
+      "tier": "plankton",
+      "aliases": [
+        "simultaneous equations",
+        "linear system"
+      ],
+      "detail": "Multiple equations solved simultaneously for several unknowns."
+    },
+    {
+      "canonical": "Diophantine Equation",
+      "tier": "plankton",
+      "aliases": [
+        "integer equation",
+        "linear diophantine equation"
+      ],
+      "detail": "Polynomial equation seeking INTEGER solutions (named after Diophantus of Alexandria)!"
+    },
+    {
+      "canonical": "Functional Equation",
+      "tier": "plankton",
+      "aliases": [
+        "fe"
+      ],
+      "detail": "Equation whose unknown is an entire FUNCTION f(x) rather than a number!"
+    },
+    {
+      "canonical": "Recurrence Relation",
+      "tier": "plankton",
+      "aliases": [
+        "difference equation"
+      ],
+      "detail": "Defines each term a_n of a sequence from earlier terms."
+    },
+    {
+      "canonical": "Differential Equation",
+      "tier": "plankton",
+      "aliases": [
+        "ode",
+        "ordinary differential equation"
+      ],
+      "detail": "Relates an unknown function to its derivatives."
+    },
+    {
+      "canonical": "Partial Differential Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "pde"
+      ],
+      "detail": "Relates a multivariable function to its partial derivatives (Heat, Wave, Laplace, Navier-Stokes!)."
+    },
+    {
+      "canonical": "Pell's Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "x^2 - d y^2 = 1",
+        "pell equation"
+      ],
+      "detail": "x² − D y² = 1 — classic olympiad Diophantine with infinitely many solutions via continued fractions!"
+    },
+    {
+      "canonical": "Congruence Equation",
+      "tier": "plankton",
+      "aliases": [
+        "modular equation",
+        "linear congruence"
+      ],
+      "detail": "ax ≡ b (mod m)."
+    },
+    {
+      "canonical": "Parametric Equation",
+      "tier": "plankton",
+      "aliases": [
+        "parametric curve"
+      ],
+      "detail": "Expresses coordinates (x(t), y(t)) as functions of a parameter t."
+    },
+    {
+      "canonical": "Polar Equation",
+      "tier": "plankton",
+      "aliases": [
+        "r = f(theta)"
+      ],
+      "detail": "Relates radius r and angle θ in polar coordinates."
+    },
+    {
+      "canonical": "Matrix Equation",
+      "tier": "plankton",
+      "aliases": [
+        "ax = b"
+      ],
+      "detail": "Linear system written compactly as Ax = b."
+    },
+    {
+      "canonical": "Characteristic Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "eigenvalue equation",
+        "det(a - lambda i) = 0"
+      ],
+      "detail": "Determines eigenvalues of a matrix or closed-form roots of a linear recurrence!"
+    },
+    {
+      "canonical": "Pythagorean Equation",
+      "tier": "plankton",
+      "aliases": [
+        "a^2 + b^2 = c^2"
+      ],
+      "detail": "a² + b² = c² — infinitely many primitive integer triples (m²−n², 2mn, m²+n²)!"
+    },
+    {
+      "canonical": "Wave Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "heat equation",
+        "laplace's equation"
+      ],
+      "detail": "Fundamental PDEs governing vibrating strings, diffusion, and harmonic functions."
+    },
+    {
+      "canonical": "Navier-Stokes Equations",
+      "tier": "too_clever",
+      "aliases": [
+        "fluid dynamics equations"
+      ],
+      "detail": "Millennium Prize PDEs governing viscous fluid flow."
+    },
+    {
+      "canonical": "Transcendental Equation",
+      "tier": "schooler",
+      "aliases": [
+        "x = cos x",
+        "non-algebraic equation"
+      ],
+      "detail": "Mixes algebraic and transcendental functions (like x = cos x or x e^x = c)!"
+    },
+    {
+      "canonical": "Integral Equation",
+      "tier": "schooler",
+      "aliases": [
+        "fredholm equation",
+        "volterra equation"
+      ],
+      "detail": "Unknown function appears inside an integral sign."
+    },
+    {
+      "canonical": "Elliptic Curve Equation",
+      "tier": "rare",
+      "aliases": [
+        "weierstrass equation",
+        "y^2 = x^3 + ax + b"
+      ],
+      "detail": "y² = x³ + ax + b — central to modern cryptography and Wiles's proof of Fermat's Last Theorem!"
+    },
+    {
+      "canonical": "Thue Equation",
+      "tier": "deep_cut",
+      "aliases": [
+        "f(x, y) = m"
+      ],
+      "detail": "Irreducible homogeneous degree-≥3 Diophantine F(x, y) = m — always has only FINITELY many integer solutions!"
+    },
+    {
+      "canonical": "Riccati Equation",
+      "tier": "krillion",
+      "aliases": [
+        "quadratic first-order ode"
+      ],
+      "detail": "y' = q_0(x) + q_1(x) y + q_2(x) y² — converts to a second-order linear ODE!"
+    }
+  ]
+}

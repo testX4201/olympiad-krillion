@@ -1,0 +1,256 @@
+{
+  "id": "named-classic-quadrilateral-type",
+  "title": "Name a classic type of quadrilateral in geometry",
+  "scopeNote": "From Square, Rectangle, Rhombus, Kite, and Trapezoid to Cyclic, Tangential, Bicentric, Harmonic, and Complete Quadrilateral.",
+  "placeholder": "e.g. Square, Rectangle, Rhombus, Kite, Cyclic Quadrilateral, Harmonic Quadrilateral...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Square",
+      "tier": "plankton",
+      "aliases": [
+        "regular quadrilateral"
+      ],
+      "detail": "4 equal sides and 4 right angles."
+    },
+    {
+      "canonical": "Rectangle",
+      "tier": "plankton",
+      "aliases": [
+        "oblong"
+      ],
+      "detail": "4 right angles (always cyclic!)."
+    },
+    {
+      "canonical": "Rhombus",
+      "tier": "plankton",
+      "aliases": [
+        "diamond"
+      ],
+      "detail": "4 equal sides — diagonals bisect each other perpendicularly!"
+    },
+    {
+      "canonical": "Parallelogram",
+      "tier": "plankton",
+      "aliases": [
+        "rhomboid"
+      ],
+      "detail": "Two pairs of parallel opposite sides (diagonals bisect each other!)."
+    },
+    {
+      "canonical": "Trapezoid",
+      "tier": "plankton",
+      "aliases": [
+        "trapezium"
+      ],
+      "detail": "At least one pair of parallel sides."
+    },
+    {
+      "canonical": "Isosceles Trapezoid",
+      "tier": "plankton",
+      "aliases": [
+        "isosceles trapezium"
+      ],
+      "detail": "Symmetric trapezoid with equal legs — ALWAYS cyclic!"
+    },
+    {
+      "canonical": "Right Trapezoid",
+      "tier": "plankton",
+      "aliases": [
+        "right trapezium"
+      ],
+      "detail": "Trapezoid with two adjacent 90° angles."
+    },
+    {
+      "canonical": "Kite",
+      "tier": "plankton",
+      "aliases": [
+        "deltoid"
+      ],
+      "detail": "Two pairs of equal adjacent sides — ALWAYS orthodiagonal and tangential!"
+    },
+    {
+      "canonical": "Dart",
+      "tier": "plankton",
+      "aliases": [
+        "arrowhead",
+        "concave kite"
+      ],
+      "detail": "Non-convex kite with one reflex interior angle (> 180°)."
+    },
+    {
+      "canonical": "Cyclic Quadrilateral",
+      "tier": "plankton",
+      "aliases": [
+        "inscribed quadrilateral"
+      ],
+      "detail": "All 4 vertices lie on a single circle (opposite angles sum to 180°; obeys Ptolemy's Theorem!)."
+    },
+    {
+      "canonical": "Tangential Quadrilateral",
+      "tier": "too_clever",
+      "aliases": [
+        "circumscribed quadrilateral",
+        "inscriptible quadrilateral"
+      ],
+      "detail": "All 4 sides are tangent to a single incircle (a + c = b + d by Pitot's Theorem!)."
+    },
+    {
+      "canonical": "Bicentric Quadrilateral",
+      "tier": "schooler",
+      "aliases": [
+        "cyclic tangential quadrilateral"
+      ],
+      "detail": "Has BOTH an incircle and a circumcircle — obeys Fuss's Theorem!"
+    },
+    {
+      "canonical": "Orthodiagonal Quadrilateral",
+      "tier": "too_clever",
+      "aliases": [
+        "perpendicular diagonals quadrilateral"
+      ],
+      "detail": "Diagonals meet at 90° iff a² + c² = b² + d²!"
+    },
+    {
+      "canonical": "Harmonic Quadrilateral",
+      "tier": "schooler",
+      "aliases": [
+        "harmonic quad"
+      ],
+      "detail": "Cyclic quad with AB · CD = BC · DA — #1 projective olympiad geometry configuration!"
+    },
+    {
+      "canonical": "Convex Quadrilateral",
+      "tier": "plankton",
+      "aliases": [
+        "convex quad"
+      ],
+      "detail": "All 4 interior angles are strictly less than 180°."
+    },
+    {
+      "canonical": "Concave Quadrilateral",
+      "tier": "plankton",
+      "aliases": [
+        "non-convex quadrilateral"
+      ],
+      "detail": "One interior angle exceeds 180°."
+    },
+    {
+      "canonical": "Crossed Quadrilateral",
+      "tier": "too_clever",
+      "aliases": [
+        "self-intersecting quadrilateral",
+        "bowtie quadrilateral",
+        "antiparallelogram"
+      ],
+      "detail": "Two non-adjacent edges cross each other like a bowtie!"
+    },
+    {
+      "canonical": "Complete Quadrilateral",
+      "tier": "schooler",
+      "aliases": [
+        "four-line configuration"
+      ],
+      "detail": "4 lines in general position forming 6 vertices and 4 triangles — their circumcircles concur at the Miquel point!"
+    },
+    {
+      "canonical": "Varignon Parallelogram",
+      "tier": "too_clever",
+      "aliases": [
+        "midpoint quadrilateral"
+      ],
+      "detail": "Midpoints of the 4 sides of ANY quadrilateral (even skew 3D ones!) ALWAYS form a parallelogram!"
+    },
+    {
+      "canonical": "Equidiagonal Quadrilateral",
+      "tier": "schooler",
+      "aliases": [
+        "equal diagonals quadrilateral"
+      ],
+      "detail": "Quadrilateral whose two diagonals have equal length (its Varignon parallelogram is a rhombus!)."
+    },
+    {
+      "canonical": "Golden Rectangle",
+      "tier": "plankton",
+      "aliases": [
+        "phi rectangle"
+      ],
+      "detail": "Side ratio φ : 1 — removing a square leaves a smaller golden rectangle!"
+    },
+    {
+      "canonical": "Silver Rectangle",
+      "tier": "too_clever",
+      "aliases": [
+        "a4 rectangle",
+        "sqrt(2) rectangle"
+      ],
+      "detail": "Side ratio √2 : 1 — folding in half preserves the EXACT aspect ratio (ISO A4 paper!)!"
+    },
+    {
+      "canonical": "Ex-Tangential Quadrilateral",
+      "tier": "rare",
+      "aliases": [
+        "extangential quad"
+      ],
+      "detail": "Extensions of all 4 sides are tangent to a single external excircle (a + b = c + d)!"
+    },
+    {
+      "canonical": "Saccheri Quadrilateral",
+      "tier": "rare",
+      "aliases": [
+        "khayyam-saccheri quadrilateral"
+      ],
+      "detail": "Two equal legs perpendicular to the base — summit angles are 90° in Euclidean, <90° in hyperbolic, >90° in spherical geometry!"
+    },
+    {
+      "canonical": "Lambert Quadrilateral",
+      "tier": "rare",
+      "aliases": [
+        "ibn al-haytham quadrilateral"
+      ],
+      "detail": "Quadrilateral with three 90° angles — the 4th angle tests Euclid's Parallel Postulate!"
+    },
+    {
+      "canonical": "Brahmagupta Quadrilateral",
+      "tier": "rare",
+      "aliases": [
+        "cyclic integer quadrilateral"
+      ],
+      "detail": "Cyclic quad whose sides, diagonals, AND area are all positive integers!"
+    },
+    {
+      "canonical": "Right Kite",
+      "tier": "too_clever",
+      "aliases": [
+        "cyclic kite"
+      ],
+      "detail": "Kite with two opposite right angles — automatically bicentric!"
+    },
+    {
+      "canonical": "Orthodiagonal Cyclic Quadrilateral",
+      "tier": "schooler",
+      "aliases": [
+        "brahmagupta orthodiagonal quad"
+      ],
+      "detail": "Perpendicular from diagonal intersection to any side bisects the opposite side (Brahmagupta's Theorem!)!"
+    },
+    {
+      "canonical": "Midsquare Quadrilateral",
+      "tier": "deep_cut",
+      "aliases": [
+        "equidiagonal orthodiagonal quad"
+      ],
+      "detail": "Both equidiagonal AND orthodiagonal — its Varignon parallelogram is a SQUARE!"
+    },
+    {
+      "canonical": "Watt's Antiparallelogram",
+      "tier": "krillion",
+      "aliases": [
+        "crossed isosceles trapezoid"
+      ],
+      "detail": "Self-intersecting linkage with equal opposite sides used in James Watt's steam-engine straight-line mechanism!"
+    }
+  ]
+}

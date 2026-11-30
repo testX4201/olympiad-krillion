@@ -1604,4 +1604,33 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `R_${k} = (10^${k} − 1)/9 (${k} ones${repPrime ? ' — repunit PRIME!' : ''}).`);
     },
   },
+
+  nine_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 36n) return no('Smallest positive integer with 9 positive divisors is 36 = 2² × 3².');
+      const s = isqrt(n);
+      if (s * s !== n) return no(`${n} is not a perfect square, so it has an even number of divisors (not 9).`);
+      const f = factorize(s);
+      let tau = 1;
+      for (const [, e] of f) tau *= (2 * e + 1);
+      if (tau !== 9) return no(`${n} has ${tau} positive divisors, not 9 (needs p⁸ or p²q²).`);
+      const desc = f.map(([p, e]) => `${p}^${2 * e}`).join(' × ');
+      const tier: Tier = n <= 256n ? 'plankton' : n <= 1225n ? 'too_clever' : n <= 10000n ? 'schooler' : n <= 250000n ? 'rare' : n <= 5000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} = ${s}² has exactly 9 positive divisors.`);
+    },
+  },
+
+  centered_triangular: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Centered triangular numbers (3k² + 3k + 2)/2 start at 1 (1, 4, 10, 19, 31, 46, …).');
+      const d = 24n * n - 15n;
+      const r = isqrt(d);
+      if (r * r !== d || (r - 3n) % 6n !== 0n) return no(`${n} is not a centered triangular number (3k² + 3k + 2)/2.`);
+      const k = (r - 3n) / 6n;
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 30n ? 'schooler' : k <= 100n ? 'rare' : k <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = (3×${k}² + 3×${k} + 2)/2 (centered triangular #${k + 1n}).`);
+    },
+  },
 };

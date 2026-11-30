@@ -1,0 +1,81 @@
+{
+  "id": "num-nine-divisors",
+  "title": "Write down a positive integer with exactly 9 positive divisors (p⁸ or p²q²)",
+  "scopeNote": "Squares with τ(n) = 9: 36, 100, 196, 225, 256 = 2⁸, 441, 484, 676, 1089, …",
+  "placeholder": "e.g. 36, 100, 196, 225, 256, 441...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "nine_divisors",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "n ≤ 256 (36, 100, 196, 225, 256)",
+    "too_clever": "257..1225 (441, 484, 676, 1089, 1225)",
+    "schooler": "1226..10000",
+    "rare": "10001..250000",
+    "deep_cut": "250001..5000000",
+    "krillion": "n > 5000000"
+  },
+  "answers": [
+    {
+      "canonical": "36",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 3² = 6²."
+    },
+    {
+      "canonical": "100",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 5² = 10²."
+    },
+    {
+      "canonical": "196",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 7² = 14²."
+    },
+    {
+      "canonical": "225",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3² × 5² = 15²."
+    },
+    {
+      "canonical": "256",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁸ = 16²."
+    },
+    {
+      "canonical": "441",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "3² × 7² = 21²."
+    },
+    {
+      "canonical": "6561",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "3⁸ = 81²."
+    },
+    {
+      "canonical": "11236",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2² × 53² = 106²."
+    },
+    {
+      "canonical": "390625",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "5⁸."
+    },
+    {
+      "canonical": "5764801",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "7⁸."
+    }
+  ]
+}

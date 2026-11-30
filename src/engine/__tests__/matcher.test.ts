@@ -428,5 +428,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('power_of_nine'), '19683').status).toBe('rejected');
     expect(matchAnswer(numPrompt('repunit'), '111111').status).toBe('accepted');
     expect(matchAnswer(numPrompt('repunit'), '111112').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('nine_divisors'), '256').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('nine_divisors'), '144').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('centered_triangular'), '64').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('centered_triangular'), '65').status).toBe('rejected');
   });
 });
