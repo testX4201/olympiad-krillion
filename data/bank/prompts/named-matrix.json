@@ -213,6 +213,15 @@
       "aliases": [
         "Redheffer"
       ]
+    },
+    {
+      "canonical": "Positive Definite Matrix",
+      "tier": "schooler",
+      "detail": "Symmetric/Hermitian matrix with x^T A x > 0 for all nonzero x.",
+      "aliases": [
+        "Positive definite",
+        "PSD matrix"
+      ]
     }
   ]
 }

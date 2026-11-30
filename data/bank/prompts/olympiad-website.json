@@ -64,7 +64,9 @@
       "detail": "web.evanchen.cc — handouts, Napkin, OTIS, and olympiad advice.",
       "aliases": [
         "evanchen.cc",
-        "web.evanchen.cc"
+        "web.evanchen.cc",
+        "Evan Chen's site",
+        "Evan Chen"
       ]
     },
     {
@@ -169,6 +171,36 @@
       "detail": "AoPS MATHCOUNTS training tool.",
       "aliases": [
         "MATHCOUNTS Trainer"
+      ]
+    },
+    {
+      "canonical": "Khan Academy",
+      "tier": "plankton",
+      "detail": "Free online math lessons and practice exercises."
+    },
+    {
+      "canonical": "MAA AMC",
+      "tier": "schooler",
+      "detail": "Mathematical Association of America competition portal.",
+      "aliases": [
+        "MAA"
+      ]
+    },
+    {
+      "canonical": "Yufei Zhao's Website",
+      "tier": "rare",
+      "detail": "MIT professor's classic olympiad geometry and combinatorics handouts.",
+      "aliases": [
+        "Yufei Zhao's site",
+        "yufeizhao.com"
+      ]
+    },
+    {
+      "canonical": "Imomath",
+      "tier": "rare",
+      "detail": "Olympiad training site by Dušan Djukić and Serbian IMO team.",
+      "aliases": [
+        "imomath.com"
       ]
     }
   ]

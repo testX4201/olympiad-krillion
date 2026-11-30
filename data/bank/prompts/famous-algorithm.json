@@ -120,7 +120,8 @@
       "tier": "rare",
       "detail": "Dantzig's algorithm for linear programming.",
       "aliases": [
-        "Simplex"
+        "Simplex",
+        "Simplex method"
       ]
     },
     {
@@ -195,6 +196,31 @@
       "aliases": [
         "LLL",
         "Lenstra-Lenstra-Lovasz"
+      ]
+    },
+    {
+      "canonical": "Ford-Fulkerson Algorithm",
+      "tier": "schooler",
+      "detail": "Computes maximum flow in a flow network via augmenting paths.",
+      "aliases": [
+        "Ford-Fulkerson"
+      ]
+    },
+    {
+      "canonical": "Hopcroft-Karp Algorithm",
+      "tier": "rare",
+      "detail": "O(E sqrt(V)) maximum cardinality bipartite matching.",
+      "aliases": [
+        "Hopcroft-Karp"
+      ]
+    },
+    {
+      "canonical": "Edmonds' Blossom Algorithm",
+      "tier": "deep_cut",
+      "detail": "Polynomial-time maximum matching in general graphs.",
+      "aliases": [
+        "Blossom algorithm",
+        "Edmonds blossom"
       ]
     }
   ]

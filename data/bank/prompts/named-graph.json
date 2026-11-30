@@ -190,6 +190,22 @@
       "aliases": [
         "Higman-Sims"
       ]
+    },
+    {
+      "canonical": "Paley Graph",
+      "tier": "rare",
+      "detail": "Cayley graph of quadratic residues mod q = 1 (mod 4).",
+      "aliases": [
+        "Paley"
+      ]
+    },
+    {
+      "canonical": "Shrikhande Graph",
+      "tier": "deep_cut",
+      "detail": "16-vertex 6-regular strongly regular graph cospectral with the 4x4 rook graph.",
+      "aliases": [
+        "Shrikhande"
+      ]
     }
   ]
 }

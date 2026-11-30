@@ -187,6 +187,19 @@
       "aliases": [
         "Chu-Vandermonde"
       ]
+    },
+    {
+      "canonical": "Binomial Theorem",
+      "tier": "plankton",
+      "detail": "(x + y)^n = sum C(n, k) x^k y^{n-k}."
+    },
+    {
+      "canonical": "Angle Sum Formula",
+      "tier": "plankton",
+      "detail": "sin(a+b) = sin a cos b + cos a sin b.",
+      "aliases": [
+        "Angle addition formula"
+      ]
     }
   ]
 }

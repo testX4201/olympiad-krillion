@@ -169,6 +169,14 @@
       "canonical": "Untouchable Number",
       "tier": "krillion",
       "detail": "Cannot be expressed as the sum of proper divisors of any integer (2, 5, 52, ...)."
+    },
+    {
+      "canonical": "Sociable Number",
+      "tier": "deep_cut",
+      "detail": "Generalization of amicable numbers to aliquot cycles of length >= 3.",
+      "aliases": [
+        "Sociable numbers"
+      ]
     }
   ]
 }

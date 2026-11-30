@@ -155,6 +155,11 @@
       "canonical": "FLINT",
       "tier": "krillion",
       "detail": "Fast Library for Number Theory in C."
+    },
+    {
+      "canonical": "Metamath",
+      "tier": "deep_cut",
+      "detail": "Minimalist formal proof verifier and database of formalized proofs."
     }
   ]
 }

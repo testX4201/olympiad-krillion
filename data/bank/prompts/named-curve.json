@@ -151,6 +151,14 @@
       "aliases": [
         "Lame curve"
       ]
+    },
+    {
+      "canonical": "Cayley's Sextic",
+      "tier": "krillion",
+      "detail": "Sinusoidal spiral r = 4a cos^3(theta/3).",
+      "aliases": [
+        "Cayley sextic"
+      ]
     }
   ]
 }

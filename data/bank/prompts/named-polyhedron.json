@@ -155,6 +155,21 @@
       "aliases": [
         "Jessen icosahedron"
       ]
+    },
+    {
+      "canonical": "Great Icosahedron",
+      "tier": "deep_cut",
+      "detail": "Kepler-Poinsot star polyhedron with 20 intersecting triangle faces."
+    },
+    {
+      "canonical": "Disdyakis Triacontahedron",
+      "tier": "deep_cut",
+      "detail": "Catalan solid with 120 scalene triangle faces."
+    },
+    {
+      "canonical": "Pentagonal Hexecontahedron",
+      "tier": "krillion",
+      "detail": "Catalan dual of the snub dodecahedron (60 pentagonal faces)."
     }
   ]
 }

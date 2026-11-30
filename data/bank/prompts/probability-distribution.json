@@ -208,6 +208,22 @@
       "aliases": [
         "Arcsine"
       ]
+    },
+    {
+      "canonical": "Wishart Distribution",
+      "tier": "deep_cut",
+      "detail": "Multivariate generalization of chi-squared for sample covariance matrices.",
+      "aliases": [
+        "Wishart"
+      ]
+    },
+    {
+      "canonical": "Yule-Simon Distribution",
+      "tier": "krillion",
+      "detail": "Discrete power-law distribution from preferential attachment.",
+      "aliases": [
+        "Yule-Simon"
+      ]
     }
   ]
 }

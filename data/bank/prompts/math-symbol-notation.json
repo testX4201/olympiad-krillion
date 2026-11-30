@@ -199,6 +199,38 @@
         "Pochhammer",
         "Falling factorial"
       ]
+    },
+    {
+      "canonical": "Contour Integral",
+      "tier": "schooler",
+      "detail": "Closed-loop integral symbol ∮ in complex analysis and vector calculus.",
+      "aliases": [
+        "Closed integral"
+      ]
+    },
+    {
+      "canonical": "Weierstrass p",
+      "tier": "deep_cut",
+      "detail": "℘, denoting the Weierstrass elliptic function.",
+      "aliases": [
+        "Weierstrass p-function"
+      ]
+    },
+    {
+      "canonical": "Christoffel Symbol",
+      "tier": "deep_cut",
+      "detail": "Gamma^k_{ij}, connection coefficients in differential geometry.",
+      "aliases": [
+        "Christoffel symbols"
+      ]
+    },
+    {
+      "canonical": "Hodge Star",
+      "tier": "krillion",
+      "detail": "Linear operator * mapping k-forms to (n-k)-forms.",
+      "aliases": [
+        "Hodge star operator"
+      ]
     }
   ]
 }

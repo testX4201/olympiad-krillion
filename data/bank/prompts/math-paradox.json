@@ -115,7 +115,8 @@
       "tier": "rare",
       "detail": "Naive expected-value calculation seems to say you should always switch envelopes.",
       "aliases": [
-        "Two envelopes"
+        "Two envelopes",
+        "Two envelopes problem"
       ]
     },
     {
@@ -185,6 +186,14 @@
       "detail": "Dice A, B, C where A beats B, B beats C, and C beats A more than half the time.",
       "aliases": [
         "Efron's dice"
+      ]
+    },
+    {
+      "canonical": "Prisoner's Dilemma",
+      "tier": "plankton",
+      "detail": "Two rational players defect even though mutual cooperation is better for both.",
+      "aliases": [
+        "Prisoners dilemma"
       ]
     }
   ]

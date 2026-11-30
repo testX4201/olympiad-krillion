@@ -224,6 +224,48 @@
         "Godfrey Harold Hardy",
         "Hardy"
       ]
+    },
+    {
+      "canonical": "Kurt Gödel",
+      "tier": "schooler",
+      "detail": "Incompleteness theorems and foundations of logic.",
+      "aliases": [
+        "Kurt Godel",
+        "Godel"
+      ]
+    },
+    {
+      "canonical": "Alan Turing",
+      "tier": "plankton",
+      "detail": "Turing machines, computability, and Bletchley Park.",
+      "aliases": [
+        "Turing"
+      ]
+    },
+    {
+      "canonical": "John von Neumann",
+      "tier": "schooler",
+      "detail": "Game theory, operator algebras, quantum mechanics, and computing.",
+      "aliases": [
+        "von Neumann"
+      ]
+    },
+    {
+      "canonical": "Henri Poincaré",
+      "tier": "schooler",
+      "detail": "Poincaré conjecture, algebraic topology, and chaos theory.",
+      "aliases": [
+        "Henri Poincare",
+        "Poincare"
+      ]
+    },
+    {
+      "canonical": "Georg Cantor",
+      "tier": "schooler",
+      "detail": "Founder of set theory, uncountability, and transfinite numbers.",
+      "aliases": [
+        "Cantor"
+      ]
     }
   ]
 }

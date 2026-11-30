@@ -201,6 +201,39 @@
         "Graeco-Latin square",
         "MOLS"
       ]
+    },
+    {
+      "canonical": "Pascal's Triangle",
+      "tier": "plankton",
+      "detail": "Triangular array of binomial coefficients C(n, k).",
+      "aliases": [
+        "Pascals triangle"
+      ]
+    },
+    {
+      "canonical": "Hadamard Matrix",
+      "tier": "rare",
+      "detail": "+1/-1 matrix with mutually orthogonal rows.",
+      "aliases": [
+        "Hadamard matrices"
+      ]
+    },
+    {
+      "canonical": "Finite Projective Plane",
+      "tier": "rare",
+      "detail": "Incidence geometry like the Fano plane of order q.",
+      "aliases": [
+        "Finite projective planes",
+        "Fano plane"
+      ]
+    },
+    {
+      "canonical": "Partition Lattice",
+      "tier": "deep_cut",
+      "detail": "Lattice of set partitions ordered by refinement.",
+      "aliases": [
+        "Partition lattices"
+      ]
     }
   ]
 }

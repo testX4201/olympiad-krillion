@@ -149,6 +149,26 @@
       "canonical": "Kunihiko Kodaira",
       "tier": "krillion",
       "detail": "1954 Fields Medalist; harmonic integrals and complex manifolds."
+    },
+    {
+      "canonical": "Klaus Roth",
+      "tier": "deep_cut",
+      "detail": "1958 Fields Medalist; Roth's theorem on Diophantine approximation."
+    },
+    {
+      "canonical": "Heisuke Hironaka",
+      "tier": "deep_cut",
+      "detail": "1970 Fields Medalist; resolution of singularities in characteristic 0."
+    },
+    {
+      "canonical": "Laurent Lafforgue",
+      "tier": "rare",
+      "detail": "2002 Fields Medalist (and 2x IMO Silver); Langlands correspondence for function fields."
+    },
+    {
+      "canonical": "Maxim Kontsevich",
+      "tier": "rare",
+      "detail": "1998 Fields Medalist; deformation quantization and Witten's conjecture."
     }
   ]
 }

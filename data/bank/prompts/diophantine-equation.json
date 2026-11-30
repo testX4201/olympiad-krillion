@@ -182,6 +182,38 @@
       "aliases": [
         "Bachet"
       ]
+    },
+    {
+      "canonical": "Nagell-Ljunggren Equation",
+      "tier": "deep_cut",
+      "detail": "(x^n - 1)/(x - 1) = y^q for n >= 3, q >= 2.",
+      "aliases": [
+        "Nagell-Ljunggren"
+      ]
+    },
+    {
+      "canonical": "Hurwitz Equation",
+      "tier": "deep_cut",
+      "detail": "x_1^2 + ... + x_n^2 = a x_1 ... x_n, generalizing Markov's equation.",
+      "aliases": [
+        "Hurwitz"
+      ]
+    },
+    {
+      "canonical": "Goormaghtigh Equation",
+      "tier": "krillion",
+      "detail": "(x^m - 1)/(x - 1) = (y^n - 1)/(y - 1) (only known solutions: 31 and 8191).",
+      "aliases": [
+        "Goormaghtigh"
+      ]
+    },
+    {
+      "canonical": "Erdős-Moser Equation",
+      "tier": "krillion",
+      "detail": "1^k + 2^k + ... + (m-1)^k = m^k (only known solution: 1 + 2 = 3).",
+      "aliases": [
+        "Erdos-Moser"
+      ]
     }
   ]
 }

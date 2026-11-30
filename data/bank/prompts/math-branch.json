@@ -143,6 +143,26 @@
       "canonical": "Descriptive Set Theory",
       "tier": "krillion",
       "detail": "Study of definable subsets of Polish spaces (Borel, analytic sets)."
+    },
+    {
+      "canonical": "Model Theory",
+      "tier": "rare",
+      "detail": "Study of mathematical structures using first-order logic."
+    },
+    {
+      "canonical": "Homological Algebra",
+      "tier": "deep_cut",
+      "detail": "Chain complexes, homology, cohomology, and derived functors."
+    },
+    {
+      "canonical": "p-adic Analysis",
+      "tier": "deep_cut",
+      "detail": "Analysis over the p-adic numbers Q_p."
+    },
+    {
+      "canonical": "Noncommutative Geometry",
+      "tier": "krillion",
+      "detail": "Alain Connes's framework extending geometry to noncommutative algebras."
     }
   ]
 }

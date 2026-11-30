@@ -1,15 +1,9 @@
 {
  "geo-theorem": {
-  "added": 346,
+  "added": 350,
   "duplicates": [],
   "aliases_absorbed": 0,
   "aliases_dropped": [
-   [
-    "theorems-wikipedia.json",
-    "Japanese Theorem for Cyclic Quadrilaterals",
-    "Japanese Theorem",
-    "Japanese Theorem for Cyclic Polygons"
-   ],
    [
     "theorems-wikipedia.json",
     "Pythagorean Trigonometric Identity",
@@ -51,6 +45,11 @@
    ],
    [
     "theorems-wikipedia.json",
+    "Behnke-Stein Theorem on Stein Manifolds",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
     "Castelnuovo's Contraction Theorem",
     "no form of at most 32 characters"
    ],
@@ -61,7 +60,27 @@
    ],
    [
     "theorems-wikipedia.json",
+    "Density Theorem for Kleinian Groups",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Fundamental Theorem of Riemannian Geometry",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Gromov's Systolic Inequality for Essential Manifolds",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
     "Japanese Theorem for Cyclic Quadrilaterals",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Legendre's Theorem on Spherical Triangles",
     "no form of at most 32 characters"
    ],
    [
@@ -81,14 +100,19 @@
    ],
    [
     "theorems-wikipedia.json",
+    "Riemann-Roch Theorem for Smooth Manifolds",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
     "Weinstein's Neighbourhood Theorem",
     "no form of at most 32 characters"
    ]
   ],
   "files": {
    "theorems-mathworld.json": {
-    "entries": 125,
-    "added": 125
+    "entries": 129,
+    "added": 129
    },
    "theorems-wikipedia.json": {
     "entries": 221,
@@ -109,42 +133,6 @@
     "Abel-Ruffini Theorem",
     "Abel's impossibility theorem",
     "Abel's Impossibility Theorem"
-   ],
-   [
-    "theorems-wikipedia.json",
-    "Artin's Theorem on Induced Characters",
-    "Artin's Theorem",
-    "Artin's Theorem on Sums of Squares"
-   ],
-   [
-    "theorems-wikipedia.json",
-    "Fundamental Theorem of Algebraic K-Theory",
-    "Fundamental Theorem",
-    "Fundamental Theorem of Galois Theory"
-   ],
-   [
-    "theorems-wikipedia.json",
-    "Fundamental Theorem of Ideal Theory in Number Fields",
-    "Fundamental Theorem",
-    "Fundamental Theorem of Galois Theory"
-   ],
-   [
-    "theorems-wikipedia.json",
-    "Fundamental Theorem on Homomorphisms",
-    "Fundamental Theorem",
-    "Fundamental Theorem of Galois Theory"
-   ],
-   [
-    "theorems-wikipedia.json",
-    "Lefschetz Theorem on (1,1)-Classes",
-    "Lefschetz Theorem",
-    "Lefschetz Theorem"
-   ],
-   [
-    "theorems-wikipedia.json",
-    "Riemann-Roch Theorem for Surfaces",
-    "Riemann-Roch Theorem",
-    "Riemann-Roch Theorem"
    ]
   ],
   "invalid": [],
@@ -176,7 +164,37 @@
    ],
    [
     "theorems-wikipedia.json",
+    "Brauer's Theorem on Induced Characters",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Chebotarev Theorem on Roots of Unity",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Choi's Theorem on Completely Positive Maps",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Clifford's Theorem on Special Divisors",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
     "Crystallographic Restriction Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Decomposition Theorem of Beilinson, Bernstein and Deligne",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Dimension Theorem for Vector Spaces",
     "no form of at most 32 characters"
    ],
    [
@@ -187,6 +205,11 @@
    [
     "theorems-wikipedia.json",
     "Fulton-Hansen Connectedness Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Fundamental Theorem of Galois Theory",
     "no form of at most 32 characters"
    ],
    [
@@ -216,6 +239,11 @@
    ],
    [
     "theorems-wikipedia.json",
+    "Gromov's Theorem on Groups of Polynomial Growth",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
     "Grothendieck's Connectedness Theorem",
     "no form of at most 32 characters"
    ],
@@ -241,6 +269,11 @@
    ],
    [
     "theorems-wikipedia.json",
+    "Kaplansky's Theorem on Projective Modules",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
     "Kawamata-Viehweg Vanishing Theorem",
     "no form of at most 32 characters"
    ],
@@ -256,12 +289,27 @@
    ],
    [
     "theorems-wikipedia.json",
+    "Main Theorem of Elimination Theory",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
     "Nagata's Compactification Theorem",
     "no form of at most 32 characters"
    ],
    [
     "theorems-wikipedia.json",
+    "Noether's Theorem on Rationality for Surfaces",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
     "Perron's Irreducibility Criterion",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Plancherel Theorem for Spherical Functions",
     "no form of at most 32 characters"
    ],
    [
@@ -281,7 +329,32 @@
    ],
    [
     "theorems-wikipedia.json",
+    "Serre's Theorem on a Semisimple Lie Algebra",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Shafarevich's Theorem on Solvable Galois Groups",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
     "Simplicial Complex Recognition Problem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Stallings Theorem About Ends of Groups",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Stone's Representation Theorem for Boolean Algebras",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Structure Theorem for Finitely Generated Modules Over a Principal Ideal Domain",
     "no form of at most 32 characters"
    ],
    [
@@ -292,6 +365,11 @@
    [
     "theorems-wikipedia.json",
     "Weil's Conjecture on Tamagawa Numbers",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Weyl's Theorem on Complete Reducibility",
     "no form of at most 32 characters"
    ]
   ],
@@ -313,20 +391,7 @@
   "added": 234,
   "duplicates": [],
   "aliases_absorbed": 0,
-  "aliases_dropped": [
-   [
-    "theorems-wikipedia.json",
-    "Tutte's Theorem on Hamiltonian Cycles",
-    "Tutte's Theorem",
-    "Tutte's Theorem"
-   ],
-   [
-    "theorems-wikipedia.json",
-    "Tutte's Theorem on Perfect Matchings",
-    "Tutte's Theorem",
-    "Tutte's Theorem"
-   ]
-  ],
+  "aliases_dropped": [],
   "invalid": [],
   "warnings": [
    [
@@ -386,6 +451,11 @@
    ],
    [
     "theorems-wikipedia.json",
+    "Fixed-Point Lemma for Normal Functions",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
     "Hall-Type Theorems for Hypergraphs",
     "no form of at most 32 characters"
    ],
@@ -429,18 +499,6 @@
     "Gelfond-Schneider Theorem",
     "Gelfond's theorem",
     "Gelfond's Theorem"
-   ],
-   [
-    "theorems-wikipedia.json",
-    "Roth's Theorem on Arithmetic Progressions",
-    "Roth's Theorem",
-    "Roth's Theorem"
-   ],
-   [
-    "theorems-wikipedia.json",
-    "Siegel's Theorem on Integral Points",
-    "Siegel's Theorem",
-    "Siegel's Theorem"
    ]
   ],
   "invalid": [],
@@ -512,12 +570,32 @@
    ],
    [
     "theorems-wikipedia.json",
+    "Eichler-Shimura Congruence Relation",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
     "Euler's Continued Fraction Formula",
     "no form of at most 32 characters"
    ],
    [
     "theorems-wikipedia.json",
     "Formulas for Generating Pythagorean Triples",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Fundamental Lemma of Sieve Theory",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Hasse's Theorem on Elliptic Curves",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Kaplansky's Theorem on Quadratic Forms",
     "no form of at most 32 characters"
    ],
    [
@@ -1224,26 +1302,7 @@
   "added": 190,
   "duplicates": [],
   "aliases_absorbed": 0,
-  "aliases_dropped": [
-   [
-    "theorems-wikipedia.json",
-    "Popoviciu's Inequality on Variances",
-    "Popoviciu's Inequality",
-    "Popoviciu's Inequality"
-   ],
-   [
-    "theorems-wikipedia.json",
-    "Wirtinger's Inequality for Functions",
-    "Wirtinger's Inequality",
-    "Wirtinger Inequality"
-   ],
-   [
-    "theorems-wikipedia.json",
-    "Young's Inequality for Integral Operators",
-    "Young's Inequality",
-    "Young's Inequality"
-   ]
-  ],
+  "aliases_dropped": [],
   "invalid": [],
   "warnings": [
    [
@@ -1284,6 +1343,16 @@
    [
     "theorems-wikipedia.json",
     "Gaussian Isoperimetric Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Gromov's Inequality for Complex Projective Space",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Minkowski's First Inequality for Convex Bodies",
     "no form of at most 32 characters"
    ],
    [

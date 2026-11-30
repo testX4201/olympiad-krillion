@@ -83,7 +83,8 @@
       "tier": "schooler",
       "detail": "Subfactorial !n: 1, 0, 1, 2, 9, 44, ...",
       "aliases": [
-        "Subfactorials"
+        "Subfactorials",
+        "Derangement numbers"
       ]
     },
     {
@@ -202,6 +203,28 @@
       "detail": "Q(n) = Q(n - Q(n-1)) + Q(n - Q(n-2)).",
       "aliases": [
         "Hofstadter Q"
+      ]
+    },
+    {
+      "canonical": "Powers of 2",
+      "tier": "plankton",
+      "detail": "1, 2, 4, 8, 16, 32, 64, ..."
+    },
+    {
+      "canonical": "Van Eck's Sequence",
+      "tier": "rare",
+      "detail": "0, 0, 1, 0, 2, 0, 2, 2, 1, 6, ... (distance to previous occurrence).",
+      "aliases": [
+        "Van Eck",
+        "Van Eck sequence"
+      ]
+    },
+    {
+      "canonical": "Kolakoski Sequence",
+      "tier": "deep_cut",
+      "detail": "Self-describing run-length sequence over {1, 2}: 1, 2, 2, 1, 1, 2, 1, ...",
+      "aliases": [
+        "Kolakoski"
       ]
     }
   ]

@@ -177,6 +177,24 @@
       "canonical": "Mrs. Perkins's Quilt",
       "tier": "krillion",
       "detail": "Dissecting an n x n square into the minimum number of smaller integer squares."
+    },
+    {
+      "canonical": "Monty Hall Problem",
+      "tier": "plankton",
+      "detail": "Three-door probability puzzle where switching doubles win probability.",
+      "aliases": [
+        "Monty Hall"
+      ]
+    },
+    {
+      "canonical": "Bulgarian Solitaire",
+      "tier": "deep_cut",
+      "detail": "Card-pile redistribution always converging to triangular partitions."
+    },
+    {
+      "canonical": "Sylver Coinage",
+      "tier": "krillion",
+      "detail": "Conway's Frobenius-coin-problem impartial game."
     }
   ]
 }

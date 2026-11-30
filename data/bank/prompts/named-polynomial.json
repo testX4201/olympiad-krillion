@@ -175,6 +175,55 @@
       "aliases": [
         "Bessel"
       ]
+    },
+    {
+      "canonical": "Fibonacci Polynomials",
+      "tier": "schooler",
+      "detail": "F_n(x) = x F_{n-1}(x) + F_{n-2}(x), evaluating to Fibonacci numbers at x=1.",
+      "aliases": [
+        "Fibonacci"
+      ]
+    },
+    {
+      "canonical": "Lucas Polynomials",
+      "tier": "schooler",
+      "detail": "L_n(x) = x L_{n-1}(x) + L_{n-2}(x).",
+      "aliases": [
+        "Lucas"
+      ]
+    },
+    {
+      "canonical": "Eulerian Polynomials",
+      "tier": "rare",
+      "detail": "Generating polynomials for permutations by number of descents.",
+      "aliases": [
+        "Eulerian"
+      ]
+    },
+    {
+      "canonical": "Narayana Polynomials",
+      "tier": "rare",
+      "detail": "Sum of Narayana numbers N(n,k) x^k.",
+      "aliases": [
+        "Narayana"
+      ]
+    },
+    {
+      "canonical": "Touchard Polynomials",
+      "tier": "deep_cut",
+      "detail": "Bell polynomials T_n(x) = sum S(n,k) x^k.",
+      "aliases": [
+        "Touchard",
+        "Bell polynomials"
+      ]
+    },
+    {
+      "canonical": "Krawtchouk Polynomials",
+      "tier": "krillion",
+      "detail": "Discrete orthogonal polynomials tied to the binomial distribution.",
+      "aliases": [
+        "Krawtchouk"
+      ]
     }
   ]
 }

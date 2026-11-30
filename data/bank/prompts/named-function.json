@@ -16,7 +16,8 @@
       "tier": "plankton",
       "detail": "sin(x), fundamental trigonometric function.",
       "aliases": [
-        "sin"
+        "sin",
+        "sine function"
       ]
     },
     {
@@ -24,7 +25,8 @@
       "tier": "plankton",
       "detail": "cos(x).",
       "aliases": [
-        "cos"
+        "cos",
+        "cosine function"
       ]
     },
     {
@@ -207,6 +209,30 @@
       "aliases": [
         "Takagi function",
         "Blancmange"
+      ]
+    },
+    {
+      "canonical": "Airy Function",
+      "tier": "rare",
+      "detail": "Ai(x) and Bi(x), solutions to y'' - xy = 0.",
+      "aliases": [
+        "Airy"
+      ]
+    },
+    {
+      "canonical": "von Mangoldt Function",
+      "tier": "deep_cut",
+      "detail": "Lambda(n) = ln(p) if n = p^k else 0.",
+      "aliases": [
+        "von Mangoldt"
+      ]
+    },
+    {
+      "canonical": "Dedekind Eta Function",
+      "tier": "krillion",
+      "detail": "Modular form eta(tau) = q^{1/24} prod (1 - q^n).",
+      "aliases": [
+        "Dedekind eta"
       ]
     }
   ]
