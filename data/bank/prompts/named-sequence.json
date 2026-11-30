@@ -19,7 +19,8 @@
       "detail": "1, 1, 2, 3, 5, 8, 13, 21, ...",
       "aliases": [
         "Fibonacci",
-        "Fibonacci numbers"
+        "Fibonacci numbers",
+        "a000045"
       ]
     },
     {
@@ -27,7 +28,8 @@
       "tier": "plankton",
       "detail": "2, 3, 5, 7, 11, 13, 17, ...",
       "aliases": [
-        "Primes"
+        "Primes",
+        "a000040"
       ]
     },
     {
@@ -35,7 +37,8 @@
       "tier": "plankton",
       "detail": "n(n+1)/2: 1, 3, 6, 10, 15, ...",
       "aliases": [
-        "Triangular"
+        "Triangular",
+        "a000217"
       ]
     },
     {
@@ -43,7 +46,9 @@
       "tier": "plankton",
       "detail": "n!: 1, 1, 2, 6, 24, 120, ...",
       "aliases": [
-        "Factorials"
+        "Factorials",
+        "factorial",
+        "a000142"
       ]
     },
     {
@@ -51,7 +56,8 @@
       "tier": "too_clever",
       "detail": "C_n = C(2n,n)/(n+1): 1, 1, 2, 5, 14, 42, ...",
       "aliases": [
-        "Catalan"
+        "Catalan",
+        "a000108"
       ]
     },
     {
@@ -59,7 +65,8 @@
       "tier": "too_clever",
       "detail": "2, 1, 3, 4, 7, 11, 18, ...",
       "aliases": [
-        "Lucas"
+        "Lucas",
+        "a000032"
       ]
     },
     {
@@ -67,7 +74,8 @@
       "tier": "schooler",
       "detail": "Number of partitions of an n-element set: 1, 1, 2, 5, 15, 52, ...",
       "aliases": [
-        "Bell"
+        "Bell",
+        "a000110"
       ]
     },
     {
@@ -75,7 +83,10 @@
       "tier": "schooler",
       "detail": "p(n): 1, 1, 2, 3, 5, 7, 11, 15, ...",
       "aliases": [
-        "Integer partitions"
+        "Integer partitions",
+        "partitions",
+        "p(n)",
+        "a000041"
       ]
     },
     {
@@ -84,7 +95,8 @@
       "detail": "Subfactorial !n: 1, 0, 1, 2, 9, 44, ...",
       "aliases": [
         "Subfactorials",
-        "Derangement numbers"
+        "Derangement numbers",
+        "a000166"
       ]
     },
     {
@@ -92,7 +104,8 @@
       "tier": "schooler",
       "detail": "P_n = 2P_{n-1} + P_{n-2}: 0, 1, 2, 5, 12, 29, ...",
       "aliases": [
-        "Pell"
+        "Pell",
+        "a000129"
       ]
     },
     {
@@ -109,7 +122,8 @@
       "tier": "rare",
       "detail": "1, 1, 2, 4, 9, 21, 51, 127, ...",
       "aliases": [
-        "Motzkin"
+        "Motzkin",
+        "a001006"
       ]
     },
     {
@@ -118,7 +132,8 @@
       "detail": "0, 1, 3, 6, 2, 7, 13, 20, 12, ...",
       "aliases": [
         "Recaman",
-        "Recaman sequence"
+        "Recaman sequence",
+        "a005132"
       ]
     },
     {
@@ -126,7 +141,10 @@
       "tier": "rare",
       "detail": "1, 11, 21, 1211, 111221, ...",
       "aliases": [
-        "Conway's look-and-say"
+        "Conway's look-and-say",
+        "look and say",
+        "conway sequence",
+        "a005150"
       ]
     },
     {
@@ -135,7 +153,8 @@
       "detail": "Binary parity of popcount(n): 0, 1, 1, 0, 1, 0, 0, 1, ...",
       "aliases": [
         "Thue-Morse",
-        "Prouhet-Thue-Morse"
+        "Prouhet-Thue-Morse",
+        "a010060"
       ]
     },
     {
@@ -143,7 +162,8 @@
       "tier": "rare",
       "detail": "P(n) = P(n-2) + P(n-3): 1, 1, 1, 2, 2, 3, 4, 5, ...",
       "aliases": [
-        "Padovan"
+        "Padovan",
+        "perrin sequence"
       ]
     },
     {
@@ -151,7 +171,9 @@
       "tier": "deep_cut",
       "detail": "a_{n+1} = a_n^2 - a_n + 1: 2, 3, 7, 43, 1807, ...",
       "aliases": [
-        "Sylvester sequence"
+        "Sylvester sequence",
+        "sylvester",
+        "a000058"
       ]
     },
     {
@@ -176,7 +198,8 @@
       "detail": "1, 2, 6, 22, 90, 394, ... (lattice paths with diagonal steps).",
       "aliases": [
         "Schroder numbers",
-        "Super-Catalan"
+        "Super-Catalan",
+        "schroder"
       ]
     },
     {
@@ -185,7 +208,9 @@
       "detail": "1, 2, 4, 8, 16, 31, 57, ... (regions of a circle divided by chords).",
       "aliases": [
         "Moser's circle",
-        "Cake numbers"
+        "Cake numbers",
+        "moser circle",
+        "a000127"
       ]
     },
     {
@@ -202,7 +227,8 @@
       "tier": "krillion",
       "detail": "Q(n) = Q(n - Q(n-1)) + Q(n - Q(n-2)).",
       "aliases": [
-        "Hofstadter Q"
+        "Hofstadter Q",
+        "a005185"
       ]
     },
     {
@@ -216,7 +242,8 @@
       "detail": "0, 0, 1, 0, 2, 0, 2, 2, 1, 6, ... (distance to previous occurrence).",
       "aliases": [
         "Van Eck",
-        "Van Eck sequence"
+        "Van Eck sequence",
+        "a181391"
       ]
     },
     {
@@ -224,7 +251,8 @@
       "tier": "deep_cut",
       "detail": "Self-describing run-length sequence over {1, 2}: 1, 2, 2, 1, 1, 2, 1, ...",
       "aliases": [
-        "Kolakoski"
+        "Kolakoski",
+        "a000002"
       ]
     },
     {
@@ -232,7 +260,8 @@
       "tier": "plankton",
       "detail": "1, 4, 9, 16, 25, 36, ... (n^2).",
       "aliases": [
-        "Perfect squares"
+        "Perfect squares",
+        "squares"
       ]
     },
     {
@@ -243,6 +272,56 @@
         "Up/down numbers",
         "Alternating permutations"
       ]
+    },
+    {
+      "canonical": "Powers of Two",
+      "tier": "plankton",
+      "aliases": [
+        "2^n"
+      ],
+      "detail": "1, 2, 4, 8, 16, 32, 64, ..."
+    },
+    {
+      "canonical": "Tribonacci Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "tribonacci",
+        "a000073"
+      ],
+      "detail": "0, 0, 1, 1, 2, 4, 7, 13, 24, 44, ..."
+    },
+    {
+      "canonical": "Mersenne Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "mersenne"
+      ],
+      "detail": "2^n - 1: 1, 3, 7, 15, 31, 63, 127, ..."
+    },
+    {
+      "canonical": "Fermat Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "fermat"
+      ],
+      "detail": "2^{2^n} + 1: 3, 5, 17, 257, 65537, ..."
+    },
+    {
+      "canonical": "Lazy Caterer's Sequence",
+      "tier": "rare",
+      "aliases": [
+        "central polygonal",
+        "a000124"
+      ],
+      "detail": "Max pieces from n straight cuts of a pancake: n(n+1)/2 + 1."
+    },
+    {
+      "canonical": "Stern's Diatomic Sequence",
+      "tier": "krillion",
+      "aliases": [
+        "a002487"
+      ],
+      "detail": "0, 1, 1, 2, 1, 3, 2, 3, 1, 4, ... — adjacent ratios enumerate all positive rationals!"
     }
   ]
 }

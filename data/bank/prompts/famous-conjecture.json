@@ -18,7 +18,8 @@
       "tier": "plankton",
       "detail": "All non-trivial zeros of zeta(s) have real part 1/2.",
       "aliases": [
-        "RH"
+        "RH",
+        "riemann"
       ]
     },
     {
@@ -26,7 +27,8 @@
       "tier": "plankton",
       "detail": "Every even integer > 2 is the sum of two primes.",
       "aliases": [
-        "Goldbach"
+        "Goldbach",
+        "goldbachs"
       ]
     },
     {
@@ -44,7 +46,8 @@
       "tier": "plankton",
       "detail": "There are infinitely many primes p with p+2 also prime.",
       "aliases": [
-        "Twin Primes"
+        "Twin Primes",
+        "twin prime"
       ]
     },
     {
@@ -53,7 +56,8 @@
       "detail": "Does every problem verifiable in poly-time also have a poly-time solver?",
       "aliases": [
         "P = NP",
-        "P vs NP problem"
+        "P vs NP problem",
+        "p versus np"
       ]
     },
     {
@@ -61,7 +65,9 @@
       "tier": "too_clever",
       "detail": "Bounds c in terms of rad(abc) for coprime a + b = c.",
       "aliases": [
-        "Oesterlé-Masser"
+        "Oesterlé-Masser",
+        "abc",
+        "oesterle-masser"
       ]
     },
     {
@@ -70,7 +76,8 @@
       "detail": "Relates rank of an elliptic curve to its L-function at s=1.",
       "aliases": [
         "BSD",
-        "BSD conjecture"
+        "BSD conjecture",
+        "birch-swinnerton-dyer"
       ]
     },
     {
@@ -94,7 +101,8 @@
       "tier": "schooler",
       "detail": "Millennium problem in quantum gauge theory.",
       "aliases": [
-        "Yang-Mills"
+        "Yang-Mills",
+        "mass gap"
       ]
     },
     {
@@ -216,8 +224,78 @@
       "tier": "rare",
       "detail": "Frankl's conjecture: some element lies in at least half of a union-closed family.",
       "aliases": [
-        "Frankl's conjecture"
+        "Frankl's conjecture",
+        "frankl conjecture",
+        "union closed"
       ]
+    },
+    {
+      "canonical": "Fermat's Last Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "fermat",
+        "flt"
+      ],
+      "detail": "Conjectured in 1637, proved by Andrew Wiles in 1994: x^n + y^n = z^n has no positive integer solutions for n ≥ 3."
+    },
+    {
+      "canonical": "Poincaré Conjecture",
+      "tier": "too_clever",
+      "aliases": [
+        "poincare"
+      ],
+      "detail": "Only solved Millennium Problem (Perelman, 2003): every simply connected closed 3-manifold is S^3."
+    },
+    {
+      "canonical": "Four Color Conjecture",
+      "tier": "too_clever",
+      "aliases": [
+        "four color theorem",
+        "4 color"
+      ],
+      "detail": "Proved by Appel and Haken (1976): every planar map is 4-colorable."
+    },
+    {
+      "canonical": "Kepler Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "kepler"
+      ],
+      "detail": "Proved by Thomas Hales: densest sphere packing in 3D has density π/(3√2)."
+    },
+    {
+      "canonical": "Catalan's Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "mihailescu theorem",
+        "catalan"
+      ],
+      "detail": "Proved by Mihăilescu (2002): 8 and 9 are the only consecutive perfect powers."
+    },
+    {
+      "canonical": "Sensitivity Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "sensitivity",
+        "hao huang"
+      ],
+      "detail": "Spectacularly proved in 2 pages by Hao Huang (2019) via hypercube eigenvalues."
+    },
+    {
+      "canonical": "Artin's Conjecture on Primitive Roots",
+      "tier": "krillion",
+      "aliases": [
+        "artin primitive root"
+      ],
+      "detail": "Any non-square integer a ≠ -1 is a primitive root modulo infinitely many primes."
+    },
+    {
+      "canonical": "Bunkbed Conjecture",
+      "tier": "krillion",
+      "aliases": [
+        "bunkbed"
+      ],
+      "detail": "Long-believed percolation conjecture dramatically disproved in 2024!"
     }
   ]
 }

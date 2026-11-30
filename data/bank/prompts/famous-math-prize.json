@@ -102,7 +102,8 @@
       "tier": "rare",
       "detail": "IMU prize in theoretical computer science (successor to Nevanlinna Prize).",
       "aliases": [
-        "Nevanlinna Prize"
+        "Nevanlinna Prize",
+        "IMU Abacus Medal"
       ]
     },
     {
@@ -176,6 +177,59 @@
       "detail": "Frederic Esser Nemmers Prize in Mathematics at Northwestern.",
       "aliases": [
         "Nemmers Prize in Mathematics"
+      ]
+    },
+    {
+      "canonical": "Turing Award",
+      "tier": "plankton",
+      "detail": "ACM's top prize in computer science & theoretical CS.",
+      "aliases": []
+    },
+    {
+      "canonical": "IMO Gold Medal",
+      "tier": "too_clever",
+      "detail": "Top ~1/12 of International Mathematical Olympiad contestants.",
+      "aliases": []
+    },
+    {
+      "canonical": "Putnam Fellow",
+      "tier": "too_clever",
+      "detail": "Top 5 (plus ties) individual scorers on the William Lowell Putnam exam.",
+      "aliases": []
+    },
+    {
+      "canonical": "Bôcher Prize",
+      "tier": "rare",
+      "detail": "AMS Bôcher Memorial Prize for outstanding research in analysis.",
+      "aliases": []
+    },
+    {
+      "canonical": "Erdős Prize",
+      "tier": "deep_cut",
+      "detail": "Paul Erdős Award (WFNMC) / Erdős Prize in Mathematics (Israel Mathematical Union).",
+      "aliases": []
+    },
+    {
+      "canonical": "Gödel Prize",
+      "tier": "deep_cut",
+      "detail": "EATCS/SIGACT prize for outstanding papers in theoretical computer science.",
+      "aliases": [
+        "Godel Prize"
+      ]
+    },
+    {
+      "canonical": "Brouwer Medal",
+      "tier": "krillion",
+      "detail": "Triennial Dutch Mathematical Society medal (highest Dutch math honor).",
+      "aliases": []
+    },
+    {
+      "canonical": "Henri Poincaré Prize",
+      "tier": "rare",
+      "detail": "IAMP triennial prize in mathematical physics.",
+      "aliases": [
+        "Poincare Prize",
+        "Poincaré Prize"
       ]
     }
   ]

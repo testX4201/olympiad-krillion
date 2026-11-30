@@ -34,7 +34,11 @@
     {
       "canonical": "Cycloid",
       "tier": "too_clever",
-      "detail": "Curve traced by a point on a rolling circle; brachistochrone."
+      "detail": "Curve traced by a point on a rolling circle; brachistochrone.",
+      "aliases": [
+        "brachistochrone",
+        "tautochrone"
+      ]
     },
     {
       "canonical": "Cardioid",
@@ -44,38 +48,53 @@
     {
       "canonical": "Catenary",
       "tier": "schooler",
-      "detail": "y = a cosh(x/a), the shape of a hanging chain."
+      "detail": "y = a cosh(x/a), the shape of a hanging chain.",
+      "aliases": [
+        "cosh",
+        "hanging chain"
+      ]
     },
     {
       "canonical": "Lemniscate of Bernoulli",
       "tier": "schooler",
       "detail": "Figure-eight curve (x^2 + y^2)^2 = a^2(x^2 - y^2).",
       "aliases": [
-        "Lemniscate"
+        "Lemniscate",
+        "figure eight"
       ]
     },
     {
       "canonical": "Astroid",
       "tier": "schooler",
-      "detail": "4-cusped hypocycloid x^(2/3) + y^(2/3) = a^(2/3)."
+      "detail": "4-cusped hypocycloid x^(2/3) + y^(2/3) = a^(2/3).",
+      "aliases": [
+        "four-cusped hypocycloid"
+      ]
     },
     {
       "canonical": "Logarithmic Spiral",
       "tier": "schooler",
       "detail": "Self-similar spiral r = a e^(b theta).",
       "aliases": [
-        "Equiangular spiral"
+        "Equiangular spiral",
+        "golden spiral"
       ]
     },
     {
       "canonical": "Archimedean Spiral",
       "tier": "schooler",
-      "detail": "r = a + b theta, constant spacing between turns."
+      "detail": "r = a + b theta, constant spacing between turns.",
+      "aliases": [
+        "archimedes spiral"
+      ]
     },
     {
       "canonical": "Epicycloid",
       "tier": "rare",
-      "detail": "Curve traced by a circle rolling outside another circle."
+      "detail": "Curve traced by a circle rolling outside another circle.",
+      "aliases": [
+        "spirograph"
+      ]
     },
     {
       "canonical": "Hypocycloid",
@@ -96,7 +115,8 @@
       "tier": "rare",
       "detail": "3-cusped hypocycloid (Steiner curve).",
       "aliases": [
-        "Steiner deltoid"
+        "Steiner deltoid",
+        "tricuspoid"
       ]
     },
     {
@@ -107,12 +127,18 @@
     {
       "canonical": "Witch of Agnesi",
       "tier": "deep_cut",
-      "detail": "y = 8a^3 / (x^2 + 4a^2)."
+      "detail": "y = 8a^3 / (x^2 + 4a^2).",
+      "aliases": [
+        "agnesi"
+      ]
     },
     {
       "canonical": "Folium of Descartes",
       "tier": "deep_cut",
-      "detail": "x^3 + y^3 = 3axy."
+      "detail": "x^3 + y^3 = 3axy.",
+      "aliases": [
+        "folium"
+      ]
     },
     {
       "canonical": "Cissoid of Diocles",
@@ -125,7 +151,10 @@
     {
       "canonical": "Tractrix",
       "tier": "deep_cut",
-      "detail": "Pursuit curve whose tangent segment to an asymptote has constant length."
+      "detail": "Pursuit curve whose tangent segment to an asymptote has constant length.",
+      "aliases": [
+        "pursuit curve"
+      ]
     },
     {
       "canonical": "Clothoid",
@@ -141,7 +170,8 @@
       "tier": "krillion",
       "detail": "Locus where the product of distances to two foci is constant.",
       "aliases": [
-        "Oval of Cassini"
+        "Oval of Cassini",
+        "cassini ovals"
       ]
     },
     {
@@ -159,6 +189,63 @@
       "aliases": [
         "Cayley sextic"
       ]
+    },
+    {
+      "canonical": "Rose Curve",
+      "tier": "schooler",
+      "aliases": [
+        "rhodonea"
+      ],
+      "detail": "Petal curve r = cos(kθ) with k or 2k petals."
+    },
+    {
+      "canonical": "Helix",
+      "tier": "schooler",
+      "aliases": [
+        "circular helix"
+      ],
+      "detail": "3D corkscrew curve (cos t, sin t, ct) of constant curvature and torsion."
+    },
+    {
+      "canonical": "Bézier Curve",
+      "tier": "schooler",
+      "aliases": [
+        "bezier"
+      ],
+      "detail": "Parametric Bernstein-polynomial curve powering vector fonts and computer graphics."
+    },
+    {
+      "canonical": "Lissajous Curve",
+      "tier": "rare",
+      "aliases": [
+        "lissajous",
+        "bowditch curve"
+      ],
+      "detail": "Harmonic oscillation curve (A sin(at + δ), B sin(bt))."
+    },
+    {
+      "canonical": "Strophoid",
+      "tier": "krillion",
+      "aliases": [
+        "right strophoid"
+      ],
+      "detail": "Classic nodal cubic curve arising from reflections in right triangles."
+    },
+    {
+      "canonical": "Trefoil Knot",
+      "tier": "krillion",
+      "aliases": [
+        "trefoil"
+      ],
+      "detail": "Simplest nontrivial 3D knot (3 crossings)."
+    },
+    {
+      "canonical": "Viviani's Curve",
+      "tier": "krillion",
+      "aliases": [
+        "viviani window"
+      ],
+      "detail": "Figure-eight space curve formed by intersecting a sphere with a tangent cylinder."
     }
   ]
 }

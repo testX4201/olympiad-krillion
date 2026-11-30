@@ -144,6 +144,70 @@
       "canonical": "Feuerbach Triangle",
       "tier": "krillion",
       "detail": "Formed by the tangency points of the nine-point circle with the three excircles."
+    },
+    {
+      "canonical": "30-60-90 Triangle",
+      "tier": "too_clever",
+      "detail": "Half of an equilateral triangle with side ratios 1 : sqrt(3) : 2.",
+      "aliases": []
+    },
+    {
+      "canonical": "45-45-90 Triangle",
+      "tier": "too_clever",
+      "detail": "Isosceles right triangle with side ratios 1 : 1 : sqrt(2).",
+      "aliases": [
+        "Isosceles right triangle"
+      ]
+    },
+    {
+      "canonical": "Pythagorean Triangle",
+      "tier": "too_clever",
+      "detail": "Right triangle with integer side lengths (e.g. 3-4-5, 5-12-13).",
+      "aliases": [
+        "3-4-5 triangle"
+      ]
+    },
+    {
+      "canonical": "Golden Triangle",
+      "tier": "schooler",
+      "detail": "Isosceles 72°-72°-36° triangle with leg-to-base ratio phi.",
+      "aliases": []
+    },
+    {
+      "canonical": "Heronian Triangle",
+      "tier": "schooler",
+      "detail": "Triangle with integer side lengths AND integer area (e.g. 13-14-15).",
+      "aliases": []
+    },
+    {
+      "canonical": "Kepler Triangle",
+      "tier": "deep_cut",
+      "detail": "Right triangle whose sides are in geometric progression 1 : sqrt(phi) : phi.",
+      "aliases": []
+    },
+    {
+      "canonical": "Reuleaux Triangle",
+      "tier": "deep_cut",
+      "detail": "Constant-width curved triangle formed by three circular arcs.",
+      "aliases": []
+    },
+    {
+      "canonical": "Euler Triangle",
+      "tier": "deep_cut",
+      "detail": "Triangle formed by the midpoints of AH, BH, CH (congruent to the medial triangle).",
+      "aliases": []
+    },
+    {
+      "canonical": "Golden Gnomon",
+      "tier": "krillion",
+      "detail": "Obtuse 36°-36°-108° isosceles triangle with base-to-leg ratio phi.",
+      "aliases": []
+    },
+    {
+      "canonical": "Automedian Triangle",
+      "tier": "krillion",
+      "detail": "Triangle whose medians are proportional to its sides (2b^2 = a^2 + c^2).",
+      "aliases": []
     }
   ]
 }

@@ -11,12 +11,20 @@
     {
       "canonical": "Sphere",
       "tier": "plankton",
-      "detail": "Set of points at fixed distance from a center in R^3."
+      "detail": "Set of points at fixed distance from a center in R^3.",
+      "aliases": [
+        "2-sphere",
+        "s^2"
+      ]
     },
     {
       "canonical": "Cube",
       "tier": "plankton",
-      "detail": "Regular hexahedron with 6 square faces."
+      "detail": "Regular hexahedron with 6 square faces.",
+      "aliases": [
+        "hexahedron",
+        "box"
+      ]
     },
     {
       "canonical": "Cylinder",
@@ -26,12 +34,19 @@
     {
       "canonical": "Cone",
       "tier": "plankton",
-      "detail": "Surface joining a circular base to a single apex."
+      "detail": "Surface joining a circular base to a single apex.",
+      "aliases": [
+        "double cone"
+      ]
     },
     {
       "canonical": "Torus",
       "tier": "plankton",
-      "detail": "Donut-shaped surface of revolution S^1 x S^1."
+      "detail": "Donut-shaped surface of revolution S^1 x S^1.",
+      "aliases": [
+        "donut",
+        "doughnut"
+      ]
     },
     {
       "canonical": "Pyramid",
@@ -49,18 +64,25 @@
       "detail": "Non-orientable surface with one side and one boundary.",
       "aliases": [
         "Mobius strip",
-        "Mobius band"
+        "Mobius band",
+        "möbius band"
       ]
     },
     {
       "canonical": "Klein Bottle",
       "tier": "too_clever",
-      "detail": "Closed non-orientable surface with no inside or outside."
+      "detail": "Closed non-orientable surface with no inside or outside.",
+      "aliases": [
+        "klein"
+      ]
     },
     {
       "canonical": "Ellipsoid",
       "tier": "schooler",
-      "detail": "3D analog of an ellipse: x^2/a^2 + y^2/b^2 + z^2/c^2 = 1."
+      "detail": "3D analog of an ellipse: x^2/a^2 + y^2/b^2 + z^2/c^2 = 1.",
+      "aliases": [
+        "spheroid"
+      ]
     },
     {
       "canonical": "Paraboloid",
@@ -68,13 +90,20 @@
       "detail": "Elliptic or hyperbolic quadric surface (satellite dish / saddle).",
       "aliases": [
         "Hyperbolic paraboloid",
-        "Elliptic paraboloid"
+        "Elliptic paraboloid",
+        "saddle",
+        "saddle surface",
+        "pringle"
       ]
     },
     {
       "canonical": "Hyperboloid",
       "tier": "schooler",
-      "detail": "Ruled quadric surface of one or two sheets."
+      "detail": "Ruled quadric surface of one or two sheets.",
+      "aliases": [
+        "hyperboloid of one sheet",
+        "hyperboloid of two sheets"
+      ]
     },
     {
       "canonical": "Hemisphere",
@@ -94,20 +123,27 @@
     {
       "canonical": "Helicoid",
       "tier": "rare",
-      "detail": "Minimal ruled surface shaped like a spiral staircase / screw."
+      "detail": "Minimal ruled surface shaped like a spiral staircase / screw.",
+      "aliases": [
+        "spiral ramp"
+      ]
     },
     {
       "canonical": "Gabriel's Horn",
       "tier": "rare",
       "detail": "Torricelli's trumpet: finite volume pi but infinite surface area.",
       "aliases": [
-        "Torricelli's trumpet"
+        "Torricelli's trumpet",
+        "torricelli trumpet"
       ]
     },
     {
       "canonical": "Pseudosphere",
       "tier": "rare",
-      "detail": "Surface of constant negative Gaussian curvature (tractroid)."
+      "detail": "Surface of constant negative Gaussian curvature (tractroid).",
+      "aliases": [
+        "tractricoid"
+      ]
     },
     {
       "canonical": "Real Projective Plane",
@@ -115,7 +151,10 @@
       "detail": "RP^2: non-orientable surface formed by identifying antipodal points on S^2.",
       "aliases": [
         "RP^2",
-        "Boy's surface"
+        "Boy's surface",
+        "rp2",
+        "projective plane",
+        "boy surface"
       ]
     },
     {
@@ -134,20 +173,83 @@
     {
       "canonical": "Enneper Surface",
       "tier": "krillion",
-      "detail": "Self-intersecting algebraic minimal surface discovered in 1864."
+      "detail": "Self-intersecting algebraic minimal surface discovered in 1864.",
+      "aliases": [
+        "enneper"
+      ]
     },
     {
       "canonical": "Costa's Minimal Surface",
       "tier": "krillion",
-      "detail": "First complete embedded minimal surface of finite topology with genus 1 (1982)."
+      "detail": "First complete embedded minimal surface of finite topology with genus 1 (1982).",
+      "aliases": [
+        "costa surface"
+      ]
     },
     {
       "canonical": "Roman Surface",
       "tier": "krillion",
       "detail": "Steiner's self-intersecting quartic immersion of RP^2 in R^3.",
       "aliases": [
-        "Steiner's Roman surface"
+        "Steiner's Roman surface",
+        "steiner surface"
       ]
+    },
+    {
+      "canonical": "Double Torus",
+      "tier": "schooler",
+      "aliases": [
+        "genus 2 surface",
+        "two-holed torus"
+      ],
+      "detail": "Orientable closed surface of genus 2."
+    },
+    {
+      "canonical": "Gyroid",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Triply periodic minimal surface discovered by Alan Schoen in 1970 — found in butterfly wings!"
+    },
+    {
+      "canonical": "Steinmetz Solid",
+      "tier": "deep_cut",
+      "aliases": [
+        "bicylinder",
+        "tricylinder"
+      ],
+      "detail": "Intersection of two or three perpendicular equal-radius cylinders."
+    },
+    {
+      "canonical": "Reuleaux Tetrahedron",
+      "tier": "deep_cut",
+      "aliases": [
+        "meissner body"
+      ],
+      "detail": "Intersection of four balls centered at a regular tetrahedron's vertices."
+    },
+    {
+      "canonical": "Dupin Cyclide",
+      "tier": "krillion",
+      "aliases": [
+        "cyclide"
+      ],
+      "detail": "Image of a torus under 3D spherical inversion."
+    },
+    {
+      "canonical": "Dini's Surface",
+      "tier": "krillion",
+      "aliases": [
+        "dini surface"
+      ],
+      "detail": "Twisted pseudosphere of constant negative Gaussian curvature."
+    },
+    {
+      "canonical": "Schwarz P Surface",
+      "tier": "krillion",
+      "aliases": [
+        "schwarz minimal surface"
+      ],
+      "detail": "Triply periodic minimal surface dividing 3D space into two congruent labyrinths."
     }
   ]
 }

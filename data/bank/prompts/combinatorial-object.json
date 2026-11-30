@@ -41,7 +41,9 @@
       "tier": "plankton",
       "detail": "Rooted tree where each node has at most two children.",
       "aliases": [
-        "Binary trees"
+        "Binary trees",
+        "rooted tree",
+        "tree"
       ]
     },
     {
@@ -57,7 +59,9 @@
       "tier": "too_clever",
       "detail": "Lattice path from (0,0) to (2n,0) never dipping below y=0; counted by C_n.",
       "aliases": [
-        "Dyck paths"
+        "Dyck paths",
+        "catalan path",
+        "lattice path"
       ]
     },
     {
@@ -73,7 +77,8 @@
       "tier": "schooler",
       "detail": "Grid whose rows, columns, and diagonals share the same sum.",
       "aliases": [
-        "Magic squares"
+        "Magic squares",
+        "lo shu"
       ]
     },
     {
@@ -81,7 +86,8 @@
       "tier": "schooler",
       "detail": "Subgraph that is a tree containing every vertex.",
       "aliases": [
-        "Spanning trees"
+        "Spanning trees",
+        "minimum spanning tree"
       ]
     },
     {
@@ -115,7 +121,8 @@
       "detail": "Bijection between labeled trees on n vertices and sequences of length n-2.",
       "aliases": [
         "Prufer code",
-        "Prufer sequence"
+        "Prufer sequence",
+        "prufer"
       ]
     },
     {
@@ -139,7 +146,8 @@
       "tier": "rare",
       "detail": "Partially ordered set.",
       "aliases": [
-        "Partially ordered set"
+        "Partially ordered set",
+        "hasse diagram"
       ]
     },
     {
@@ -147,7 +155,8 @@
       "tier": "rare",
       "detail": "Abstract structure generalizing linear independence and forest edges.",
       "aliases": [
-        "Matroids"
+        "Matroids",
+        "graphic matroid"
       ]
     },
     {
@@ -173,7 +182,8 @@
       "tier": "deep_cut",
       "detail": "Cyclic sequence containing every length-n word over an alphabet exactly once.",
       "aliases": [
-        "De Bruijn"
+        "De Bruijn",
+        "de bruijn graph"
       ]
     },
     {
@@ -215,7 +225,8 @@
       "tier": "rare",
       "detail": "+1/-1 matrix with mutually orthogonal rows.",
       "aliases": [
-        "Hadamard matrices"
+        "Hadamard matrices",
+        "hadamard"
       ]
     },
     {
@@ -224,7 +235,8 @@
       "detail": "Incidence geometry like the Fano plane of order q.",
       "aliases": [
         "Finite projective planes",
-        "Fano plane"
+        "Fano plane",
+        "projective plane"
       ]
     },
     {
@@ -234,6 +246,114 @@
       "aliases": [
         "Partition lattices"
       ]
+    },
+    {
+      "canonical": "Complete Graph",
+      "tier": "plankton",
+      "aliases": [
+        "k_n",
+        "clique"
+      ],
+      "detail": "Graph K_n in which every pair of distinct vertices is joined by an edge."
+    },
+    {
+      "canonical": "Bipartite Graph",
+      "tier": "plankton",
+      "aliases": [
+        "complete bipartite graph"
+      ],
+      "detail": "Graph whose vertices split into two independent sets."
+    },
+    {
+      "canonical": "Planar Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "planar"
+      ],
+      "detail": "Graph that can be drawn in the plane without crossing edges."
+    },
+    {
+      "canonical": "Hypercube",
+      "tier": "too_clever",
+      "aliases": [
+        "cube graph",
+        "q_n"
+      ],
+      "detail": "Graph Q_n of binary n-tuples adjacent when differing in one bit."
+    },
+    {
+      "canonical": "Tournament",
+      "tier": "schooler",
+      "aliases": [
+        "tournament graph"
+      ],
+      "detail": "Directed graph obtained by orienting every edge of a complete graph."
+    },
+    {
+      "canonical": "Polyomino",
+      "tier": "schooler",
+      "aliases": [
+        "tetromino",
+        "pentomino",
+        "domino"
+      ],
+      "detail": "Edge-connected union of unit squares on the grid."
+    },
+    {
+      "canonical": "Permutation Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "doubly stochastic matrix"
+      ],
+      "detail": "0-1 matrix with a single 1 in each row and column."
+    },
+    {
+      "canonical": "Gray Code",
+      "tier": "rare",
+      "aliases": [
+        "reflected binary code"
+      ],
+      "detail": "Ordering of binary n-tuples where consecutive words differ in exactly one bit."
+    },
+    {
+      "canonical": "Simplicial Complex",
+      "tier": "deep_cut",
+      "aliases": [
+        "abstract simplicial complex"
+      ],
+      "detail": "Family of finite sets closed under taking subsets."
+    },
+    {
+      "canonical": "Petersen Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "petersen"
+      ],
+      "detail": "Iconic 10-vertex, 15-edge 3-regular graph — the universal counterexample in graph theory."
+    },
+    {
+      "canonical": "Costas Array",
+      "tier": "krillion",
+      "aliases": [
+        "costas"
+      ],
+      "detail": "Permutation matrix whose pairwise displacement vectors are all distinct."
+    },
+    {
+      "canonical": "Parking Function",
+      "tier": "krillion",
+      "aliases": [
+        "parking functions"
+      ],
+      "detail": "Preference sequence allowing n cars to park in n spots; there are (n+1)^{n-1} of them."
+    },
+    {
+      "canonical": "Ramsey Graph",
+      "tier": "rare",
+      "aliases": [
+        "ramsey"
+      ],
+      "detail": "Graph with no large clique and no large independent set, witnessing Ramsey lower bounds."
     }
   ]
 }

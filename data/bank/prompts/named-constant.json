@@ -17,7 +17,9 @@
       "tier": "plankton",
       "detail": "Ratio of a circle's circumference to its diameter (~3.14159).",
       "aliases": [
-        "π"
+        "π",
+        "archimedes constant",
+        "3.14159"
       ]
     },
     {
@@ -46,7 +48,8 @@
       "aliases": [
         "sqrt(2)",
         "sqrt 2",
-        "Pythagoras constant"
+        "Pythagoras constant",
+        "root 2"
       ]
     },
     {
@@ -74,7 +77,8 @@
         "gamma",
         "γ",
         "Euler's constant",
-        "Euler-Mascheroni"
+        "Euler-Mascheroni",
+        "euler gamma"
       ]
     },
     {
@@ -91,7 +95,8 @@
       "detail": "zeta(3) = sum 1/n^3 (~1.20205), proved irrational by Apéry.",
       "aliases": [
         "Apery's constant",
-        "zeta(3)"
+        "zeta(3)",
+        "apery"
       ]
     },
     {
@@ -108,7 +113,9 @@
       "tier": "schooler",
       "detail": "1 + sqrt(2) (~2.41421).",
       "aliases": [
-        "delta_S"
+        "delta_S",
+        "1 + sqrt(2)",
+        "silver mean"
       ]
     },
     {
@@ -133,7 +140,8 @@
       "tier": "rare",
       "detail": "Geometric mean of continued fraction terms (~2.68545).",
       "aliases": [
-        "Khinchin constant"
+        "Khinchin constant",
+        "khinchin"
       ]
     },
     {
@@ -141,7 +149,8 @@
       "tier": "rare",
       "detail": "Growth rate of the look-and-say sequence (~1.30357).",
       "aliases": [
-        "Conway constant"
+        "Conway constant",
+        "conway"
       ]
     },
     {
@@ -149,7 +158,8 @@
       "tier": "deep_cut",
       "detail": "A ~ 1.28242, arising in Barnes G-function and zeta'(-1).",
       "aliases": [
-        "Glaisher-Kinkelin"
+        "Glaisher-Kinkelin",
+        "glaisher"
       ]
     },
     {
@@ -157,7 +167,8 @@
       "tier": "deep_cut",
       "detail": "Smallest A such that floor(A^(3^n)) is always prime (~1.30637).",
       "aliases": [
-        "Mills constant"
+        "Mills constant",
+        "mills"
       ]
     },
     {
@@ -165,7 +176,8 @@
       "tier": "deep_cut",
       "detail": "M = lim (sum_{p<=x} 1/p - ln ln x) (~0.26149).",
       "aliases": [
-        "Meissel-Mertens"
+        "Meissel-Mertens",
+        "mertens constant"
       ]
     },
     {
@@ -173,7 +185,9 @@
       "tier": "deep_cut",
       "detail": "Sum of reciprocals of twin primes (~1.90216).",
       "aliases": [
-        "Brun constant"
+        "Brun constant",
+        "brun",
+        "b2"
       ]
     },
     {
@@ -181,7 +195,8 @@
       "tier": "krillion",
       "detail": "Unique positive zero of the logarithmic integral li(x) (~1.45136).",
       "aliases": [
-        "Soldner's constant"
+        "Soldner's constant",
+        "soldner"
       ]
     },
     {
@@ -200,6 +215,79 @@
         "2^sqrt(2)",
         "Hilbert number"
       ]
+    },
+    {
+      "canonical": "Euler's Number (e)",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Base of the natural logarithm: lim (1 + 1/n)^n ≈ 2.718281828."
+    },
+    {
+      "canonical": "Imaginary Unit (i)",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Defined by i^2 = -1; generator of the complex numbers."
+    },
+    {
+      "canonical": "Square Root of 3",
+      "tier": "too_clever",
+      "aliases": [
+        "sqrt(3)",
+        "theodorus constant",
+        "root 3"
+      ],
+      "detail": "Height of an equilateral triangle of side 2 (≈ 1.73205)."
+    },
+    {
+      "canonical": "Feigenbaum Constants",
+      "tier": "schooler",
+      "aliases": [
+        "feigenbaum"
+      ],
+      "detail": "Universal period-doubling bifurcation constants δ ≈ 4.6692 and α ≈ 2.5029."
+    },
+    {
+      "canonical": "Liouville's Constant",
+      "tier": "schooler",
+      "aliases": [
+        "liouville"
+      ],
+      "detail": "Σ 10^{-n!} ≈ 0.110001000... — first explicitly constructed transcendental number."
+    },
+    {
+      "canonical": "Gelfond's Constant",
+      "tier": "rare",
+      "aliases": [
+        "e^pi",
+        "gelfond"
+      ],
+      "detail": "e^π ≈ 23.14069 — proved transcendental via the Gelfond-Schneider theorem."
+    },
+    {
+      "canonical": "Omega Constant",
+      "tier": "rare",
+      "aliases": [
+        "omega",
+        "lambert w(1)"
+      ],
+      "detail": "Unique real root of Ω e^Ω = 1 (≈ 0.567143)."
+    },
+    {
+      "canonical": "Twin Prime Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "hardy-littlewood constant"
+      ],
+      "detail": "Π_{p≥3} (1 - 1/(p-1)^2) ≈ 0.6601618."
+    },
+    {
+      "canonical": "Chaitin's Constant",
+      "tier": "krillion",
+      "aliases": [
+        "halting probability",
+        "chaitin omega"
+      ],
+      "detail": "Algorithmically random halting probability of a prefix-free universal Turing machine."
     }
   ]
 }

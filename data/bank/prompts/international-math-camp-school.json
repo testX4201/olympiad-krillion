@@ -17,7 +17,8 @@
       "tier": "plankton",
       "aliases": [
         "mosp",
-        "mathematical olympiad program"
+        "mathematical olympiad program",
+        "Math Olympiad Program"
       ],
       "detail": "USA's 3-week IMO training camp."
     },
@@ -35,7 +36,8 @@
       "tier": "plankton",
       "aliases": [
         "ross",
-        "ross asia"
+        "ross asia",
+        "Ross Program"
       ],
       "detail": "6-week intensive number-theory summer camp founded by Arnold Ross in 1957."
     },
@@ -100,7 +102,8 @@
       "tier": "schooler",
       "aliases": [
         "amoc selection school",
-        "school of excellence"
+        "school of excellence",
+        "AMOC"
       ],
       "detail": "Australia's residential math olympiad camps run by AMT/AMOC."
     },
@@ -134,7 +137,8 @@
       "tier": "schooler",
       "aliases": [
         "sirius sochi",
-        "all-russian camp"
+        "all-russian camp",
+        "Sirius Math Camp"
       ],
       "detail": "Russia's Sochi educational center hosting national olympiad training camps."
     },
@@ -238,6 +242,70 @@
         "mit spur"
       ],
       "detail": "MIT Summer Program in Undergraduate Research for math majors."
+    },
+    {
+      "canonical": "MathPath",
+      "tier": "schooler",
+      "detail": "Summer camp for mathematically talented middle school students.",
+      "aliases": []
+    },
+    {
+      "canonical": "SPARC",
+      "tier": "schooler",
+      "detail": "Summer Program for Applied Rationality and Cognition.",
+      "aliases": []
+    },
+    {
+      "canonical": "CTY",
+      "tier": "schooler",
+      "detail": "Johns Hopkins Center for Talented Youth.",
+      "aliases": []
+    },
+    {
+      "canonical": "Euler Circle",
+      "tier": "rare",
+      "detail": "Palo Alto advanced math classes founded by Simon Rubinstein-Salzedo.",
+      "aliases": []
+    },
+    {
+      "canonical": "UKMT National Mathematics Summer School",
+      "tier": "rare",
+      "detail": "UK Mathematics Trust summer olympiad training school.",
+      "aliases": [
+        "UKMT Summer School"
+      ]
+    },
+    {
+      "canonical": "CMO Winter Camp",
+      "tier": "deep_cut",
+      "detail": "Chinese Mathematical Olympiad national team training camp / TST.",
+      "aliases": []
+    },
+    {
+      "canonical": "Budapest Semesters in Mathematics",
+      "tier": "deep_cut",
+      "detail": "BSM: celebrated undergraduate math study-abroad program in Hungary.",
+      "aliases": [
+        "BSM"
+      ]
+    },
+    {
+      "canonical": "MathZoom",
+      "tier": "krillion",
+      "detail": "Areteem Institute's summer olympiad training camp.",
+      "aliases": []
+    },
+    {
+      "canonical": "Epsilon Camp",
+      "tier": "krillion",
+      "detail": "Intensive summer math camp for young prodigies aged 7–11.",
+      "aliases": []
+    },
+    {
+      "canonical": "MOP Red/Blue/Green/Black",
+      "tier": "krillion",
+      "detail": "Historical color-coded group tracks at US MOP.",
+      "aliases": []
     }
   ]
 }

@@ -66,13 +66,17 @@
         "evanchen.cc",
         "web.evanchen.cc",
         "Evan Chen's site",
-        "Evan Chen"
+        "Evan Chen",
+        "OTIS"
       ]
     },
     {
       "canonical": "MathOverflow",
       "tier": "schooler",
-      "detail": "Q&A site for research mathematicians."
+      "detail": "Q&A site for research mathematicians.",
+      "aliases": [
+        "MO"
+      ]
     },
     {
       "canonical": "Math StackExchange",
@@ -80,7 +84,8 @@
       "detail": "Q&A site for mathematics at all levels.",
       "aliases": [
         "MathSE",
-        "MSE"
+        "MSE",
+        "Math.SE"
       ]
     },
     {
@@ -202,6 +207,82 @@
       "aliases": [
         "imomath.com"
       ]
+    },
+    {
+      "canonical": "Desmos",
+      "tier": "plankton",
+      "detail": "Interactive online graphing calculator.",
+      "aliases": []
+    },
+    {
+      "canonical": "WolframAlpha",
+      "tier": "plankton",
+      "detail": "Computational knowledge engine by Wolfram Research.",
+      "aliases": [
+        "Wolfram Alpha"
+      ]
+    },
+    {
+      "canonical": "GeoGebra",
+      "tier": "plankton",
+      "detail": "Interactive geometry, algebra, and olympiad diagram tool.",
+      "aliases": []
+    },
+    {
+      "canonical": "arXiv",
+      "tier": "too_clever",
+      "detail": "Open-access preprint repository for mathematics, physics, and CS.",
+      "aliases": []
+    },
+    {
+      "canonical": "Overleaf",
+      "tier": "schooler",
+      "detail": "Collaborative cloud LaTeX editor.",
+      "aliases": []
+    },
+    {
+      "canonical": "Quanta Magazine",
+      "tier": "schooler",
+      "detail": "Simons Foundation science and math journalism site.",
+      "aliases": []
+    },
+    {
+      "canonical": "Polymath Project",
+      "tier": "rare",
+      "detail": "Tim Gowers's massively collaborative online math research platform.",
+      "aliases": [
+        "Polymath"
+      ]
+    },
+    {
+      "canonical": "MathGenealogy",
+      "tier": "deep_cut",
+      "detail": "Mathematics Genealogy Project tracking PhD advisor-student trees.",
+      "aliases": [
+        "Mathematics Genealogy Project"
+      ]
+    },
+    {
+      "canonical": "Erdős Problems",
+      "tier": "krillion",
+      "detail": "Thomas Bloom's curated tracker of Paul Erdős's open and solved problems.",
+      "aliases": [
+        "erdosproblems.com"
+      ]
+    },
+    {
+      "canonical": "Zulip Lean",
+      "tier": "krillion",
+      "detail": "Leanprover Zulip chat coordinating mathlib formalization.",
+      "aliases": [
+        "Lean Zulip"
+      ]
+    },
+    {
+      "canonical": "MathSciNet",
+      "tier": "krillion",
+      "detail": "AMS bibliographic database of mathematical reviews.",
+      "aliases": []
     }
   ]
 }

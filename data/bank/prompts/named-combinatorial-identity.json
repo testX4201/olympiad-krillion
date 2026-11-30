@@ -17,20 +17,29 @@
     {
       "canonical": "Binomial Theorem",
       "tier": "plankton",
-      "detail": "(x + y)^n = sum C(n, k) x^k y^{n-k}."
+      "detail": "(x + y)^n = sum C(n, k) x^k y^{n-k}.",
+      "aliases": [
+        "binomial expansion"
+      ]
     },
     {
       "canonical": "Pascal's Identity",
       "tier": "plankton",
       "detail": "C(n, k) = C(n-1, k-1) + C(n-1, k).",
       "aliases": [
-        "Pascal's rule"
+        "Pascal's rule",
+        "pascals identity",
+        "pascal rule"
       ]
     },
     {
       "canonical": "Stars and Bars",
       "tier": "plankton",
-      "detail": "Number of nonnegative integer solutions to x_1 + ... + x_k = n is C(n+k-1, k-1)."
+      "detail": "Number of nonnegative integer solutions to x_1 + ... + x_k = n is C(n+k-1, k-1).",
+      "aliases": [
+        "sticks and stones",
+        "balls and urns"
+      ]
     },
     {
       "canonical": "Inclusion-Exclusion",
@@ -63,12 +72,19 @@
     {
       "canonical": "Multinomial Theorem",
       "tier": "too_clever",
-      "detail": "Expansion of (x_1 + ... + x_m)^n via multinomial coefficients."
+      "detail": "Expansion of (x_1 + ... + x_m)^n via multinomial coefficients.",
+      "aliases": [
+        "multinomial"
+      ]
     },
     {
       "canonical": "Derangement Formula",
       "tier": "schooler",
-      "detail": "D_n = n! sum_{k=0}^n (-1)^k / k!."
+      "detail": "D_n = n! sum_{k=0}^n (-1)^k / k!.",
+      "aliases": [
+        "derangements",
+        "subfactorial"
+      ]
     },
     {
       "canonical": "Catalan Formula",
@@ -94,22 +110,38 @@
     {
       "canonical": "Burnside's Lemma",
       "tier": "schooler",
-      "detail": "Number of orbits equals average number of fixed points over the group."
+      "detail": "Number of orbits equals average number of fixed points over the group.",
+      "aliases": [
+        "burnside",
+        "cauchy-frobenius"
+      ]
     },
     {
       "canonical": "Lucas's Theorem",
       "tier": "rare",
-      "detail": "C(m, n) mod p equals the product of C(m_i, n_i) over base-p digits."
+      "detail": "C(m, n) mod p equals the product of C(m_i, n_i) over base-p digits.",
+      "aliases": [
+        "lucas theorem"
+      ]
     },
     {
       "canonical": "Cayley's Formula",
       "tier": "rare",
-      "detail": "There are n^{n-2} labeled trees on n vertices."
+      "detail": "There are n^{n-2} labeled trees on n vertices.",
+      "aliases": [
+        "cayley tree formula",
+        "prufer bijection",
+        "prufer code",
+        "prüfer code"
+      ]
     },
     {
       "canonical": "Kummer's Theorem",
       "tier": "rare",
-      "detail": "v_p(C(m+n, m)) equals the number of base-p carries when adding m and n."
+      "detail": "v_p(C(m+n, m)) equals the number of base-p carries when adding m and n.",
+      "aliases": [
+        "kummer"
+      ]
     },
     {
       "canonical": "Möbius Inversion",
@@ -122,7 +154,10 @@
     {
       "canonical": "Hook Length Formula",
       "tier": "deep_cut",
-      "detail": "Counts standard Young tableaux of shape lambda via n! / prod h(box)."
+      "detail": "Counts standard Young tableaux of shape lambda via n! / prod h(box).",
+      "aliases": [
+        "hook length"
+      ]
     },
     {
       "canonical": "Dixon's Identity",
@@ -171,6 +206,140 @@
         "Dobinski's formula",
         "Bell recurrence"
       ]
+    },
+    {
+      "canonical": "Inclusion-Exclusion Principle",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "|⋃ A_i| = Σ |A_i| - Σ |A_i ∩ A_j| + ..."
+    },
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "php",
+        "dirichlet box"
+      ],
+      "detail": "More pigeons than holes forces a collision."
+    },
+    {
+      "canonical": "Catalan Numbers Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "catalan numbers"
+      ],
+      "detail": "C_n = C(2n, n) / (n + 1) counts Dyck paths, triangulations, and balanced parentheses."
+    },
+    {
+      "canonical": "Double Counting",
+      "tier": "schooler",
+      "aliases": [
+        "counting in two ways"
+      ],
+      "detail": "Counting the same incidence set by rows and by columns."
+    },
+    {
+      "canonical": "Reflection Principle",
+      "tier": "schooler",
+      "aliases": [
+        "andre reflection principle"
+      ],
+      "detail": "Reflecting lattice paths across a barrier line to count Catalan/ballot paths."
+    },
+    {
+      "canonical": "Roots of Unity Filter",
+      "tier": "rare",
+      "aliases": [
+        "rouf",
+        "multisection"
+      ],
+      "detail": "Averaging f(ω^j) over k-th roots of unity to extract every k-th coefficient."
+    },
+    {
+      "canonical": "Pólya Enumeration Theorem",
+      "tier": "rare",
+      "aliases": [
+        "polya enumeration",
+        "cycle index"
+      ],
+      "detail": "Refinement of Burnside's Lemma tracking color weights via cycle index polynomials."
+    },
+    {
+      "canonical": "Matrix-Tree Theorem",
+      "tier": "rare",
+      "aliases": [
+        "kirchhoff theorem",
+        "kirchhoff matrix tree"
+      ],
+      "detail": "Number of spanning trees equals any cofactor of the graph Laplacian."
+    },
+    {
+      "canonical": "Dilworth's Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "dilworth"
+      ],
+      "detail": "Minimum chain decomposition size equals maximum antichain size in a poset."
+    },
+    {
+      "canonical": "Sperner's Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "sperner"
+      ],
+      "detail": "Maximum antichain in the Boolean lattice 2^{[n]} has size C(n, floor(n/2))."
+    },
+    {
+      "canonical": "Erdős-Ko-Rado Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "ekr",
+        "erdos-ko-rado"
+      ],
+      "detail": "Maximum intersecting family of k-subsets of [n] (n ≥ 2k) has size C(n-1, k-1)."
+    },
+    {
+      "canonical": "Lindström-Gessel-Viennot Lemma",
+      "tier": "deep_cut",
+      "aliases": [
+        "lgv",
+        "gessel-viennot"
+      ],
+      "detail": "Determinant of path counts enumerates tuples of vertex-disjoint lattice paths."
+    },
+    {
+      "canonical": "Raney's Lemma",
+      "tier": "krillion",
+      "aliases": [
+        "cycle lemma"
+      ],
+      "detail": "Exactly one cyclic shift of a sequence summing to +1 has all positive partial sums."
+    },
+    {
+      "canonical": "Dyson's Crank / Dyson's Rank",
+      "tier": "krillion",
+      "aliases": [
+        "dyson rank",
+        "crank"
+      ],
+      "detail": "Combinatorial statistics explaining Ramanujan's partition congruences mod 5, 7, 11."
+    },
+    {
+      "canonical": "Robinson-Schensted Correspondence",
+      "tier": "krillion",
+      "aliases": [
+        "rsk",
+        "robinson-schensted"
+      ],
+      "detail": "Bijection between permutations and pairs of same-shape standard Young tableaux."
+    },
+    {
+      "canonical": "Twelvefold Way",
+      "tier": "rare",
+      "aliases": [
+        "12-fold way"
+      ],
+      "detail": "Gian-Carlo Rota's 12-case classification of counting functions between labeled/unlabeled sets."
     }
   ]
 }

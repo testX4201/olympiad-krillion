@@ -18,7 +18,8 @@
       "aliases": [
         "Gaussian",
         "Gaussian distribution",
-        "Normal"
+        "Normal",
+        "bell curve"
       ]
     },
     {
@@ -34,7 +35,8 @@
       "tier": "plankton",
       "detail": "Equal probability across a finite set or interval.",
       "aliases": [
-        "Uniform"
+        "Uniform",
+        "discrete uniform"
       ]
     },
     {
@@ -82,7 +84,8 @@
       "tier": "schooler",
       "detail": "Number of trials until the r-th success.",
       "aliases": [
-        "Negative binomial"
+        "Negative binomial",
+        "pascal distribution"
       ]
     },
     {
@@ -108,7 +111,8 @@
       "tier": "rare",
       "detail": "Continuous generalization of the waiting time for k Poisson events.",
       "aliases": [
-        "Gamma"
+        "Gamma",
+        "erlang distribution"
       ]
     },
     {
@@ -133,7 +137,8 @@
       "tier": "rare",
       "detail": "Distribution of e^X where X is normal.",
       "aliases": [
-        "Lognormal"
+        "Lognormal",
+        "log normal"
       ]
     },
     {
@@ -141,7 +146,8 @@
       "tier": "rare",
       "detail": "Power-law distribution behind the 80-20 rule.",
       "aliases": [
-        "Pareto"
+        "Pareto",
+        "power law"
       ]
     },
     {
@@ -166,7 +172,8 @@
       "detail": "Discrete power-law distribution for word frequencies.",
       "aliases": [
         "Zipf",
-        "Zipf's law"
+        "Zipf's law",
+        "zeta distribution"
       ]
     },
     {
@@ -182,7 +189,8 @@
       "tier": "deep_cut",
       "detail": "Double exponential distribution e^{-|x-mu|/b}/(2b).",
       "aliases": [
-        "Laplace"
+        "Laplace",
+        "double exponential"
       ]
     },
     {
@@ -190,7 +198,8 @@
       "tier": "krillion",
       "detail": "Extreme value distribution for the maximum of many samples.",
       "aliases": [
-        "Gumbel"
+        "Gumbel",
+        "extreme value"
       ]
     },
     {
@@ -224,6 +233,48 @@
       "aliases": [
         "Yule-Simon"
       ]
+    },
+    {
+      "canonical": "F-Distribution",
+      "tier": "rare",
+      "aliases": [
+        "fisher-snedecor",
+        "f distribution"
+      ],
+      "detail": "Ratio of two scaled independent chi-squared variables."
+    },
+    {
+      "canonical": "Rayleigh Distribution",
+      "tier": "deep_cut",
+      "aliases": [
+        "rayleigh"
+      ],
+      "detail": "Norm sqrt(X^2 + Y^2) of a 2D isotropic Gaussian vector."
+    },
+    {
+      "canonical": "Rademacher Distribution",
+      "tier": "deep_cut",
+      "aliases": [
+        "rademacher"
+      ],
+      "detail": "Takes +1 and -1 with probability 1/2 each."
+    },
+    {
+      "canonical": "Benford's Law",
+      "tier": "deep_cut",
+      "aliases": [
+        "benford"
+      ],
+      "detail": "Leading digit d occurs with probability log_10(1 + 1/d)."
+    },
+    {
+      "canonical": "Irwin-Hall Distribution",
+      "tier": "krillion",
+      "aliases": [
+        "irwin-hall",
+        "uniform sum"
+      ],
+      "detail": "Sum of n independent Uniform(0, 1) random variables."
     }
   ]
 }

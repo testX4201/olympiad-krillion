@@ -17,13 +17,18 @@
       "detail": "K_n: every pair of vertices is adjacent.",
       "aliases": [
         "K_n",
-        "Clique"
+        "Clique",
+        "kn"
       ]
     },
     {
       "canonical": "Tree",
       "tier": "plankton",
-      "detail": "Connected acyclic graph."
+      "detail": "Connected acyclic graph.",
+      "aliases": [
+        "binary tree",
+        "forest"
+      ]
     },
     {
       "canonical": "Bipartite Graph",
@@ -39,7 +44,8 @@
       "detail": "C_n: a single closed loop of n vertices.",
       "aliases": [
         "C_n",
-        "Cycle"
+        "Cycle",
+        "cn"
       ]
     },
     {
@@ -66,7 +72,8 @@
       "detail": "Q_n: vertices are n-bit strings differing in 1 bit.",
       "aliases": [
         "Hypercube",
-        "Q_n"
+        "Q_n",
+        "cube graph"
       ]
     },
     {
@@ -74,7 +81,9 @@
       "tier": "schooler",
       "detail": "P_n: a single chain of n vertices.",
       "aliases": [
-        "P_n"
+        "P_n",
+        "pn",
+        "path"
       ]
     },
     {
@@ -82,7 +91,9 @@
       "tier": "schooler",
       "detail": "K_{1,n}: one center connected to n leaves.",
       "aliases": [
-        "Star"
+        "Star",
+        "s_n",
+        "k_1,n"
       ]
     },
     {
@@ -90,7 +101,8 @@
       "tier": "schooler",
       "detail": "W_n: a cycle with a universal hub vertex.",
       "aliases": [
-        "Wheel"
+        "Wheel",
+        "w_n"
       ]
     },
     {
@@ -103,7 +115,8 @@
       "tier": "rare",
       "detail": "Complete multipartite graph maximizing edges with no K_{r+1}.",
       "aliases": [
-        "Turan graph"
+        "Turan graph",
+        "t(n,r)"
       ]
     },
     {
@@ -117,14 +130,18 @@
     {
       "canonical": "Moser Spindle",
       "tier": "rare",
-      "detail": "7-vertex unit-distance graph with chromatic number 4."
+      "detail": "7-vertex unit-distance graph with chromatic number 4.",
+      "aliases": [
+        "moser"
+      ]
     },
     {
       "canonical": "Kneser Graph",
       "tier": "rare",
       "detail": "KG(n,k): vertices are k-subsets, edges for disjoint pairs.",
       "aliases": [
-        "Kneser"
+        "Kneser",
+        "kg(n,k)"
       ]
     },
     {
@@ -180,7 +197,8 @@
       "tier": "krillion",
       "detail": "11-vertex triangle-free graph with chromatic number 4.",
       "aliases": [
-        "Grotzsch graph"
+        "Grotzsch graph",
+        "grotzsch"
       ]
     },
     {
@@ -212,8 +230,85 @@
       "tier": "too_clever",
       "detail": "P_m x P_n: 2D lattice graph of an m x n grid.",
       "aliases": [
-        "Lattice graph"
+        "Lattice graph",
+        "mesh graph"
       ]
+    },
+    {
+      "canonical": "Utility Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "k33",
+        "three utilities"
+      ],
+      "detail": "K_{3,3} — one of Kuratowski's two forbidden non-planar minors (alongside K_5)."
+    },
+    {
+      "canonical": "Ladder Graph",
+      "tier": "schooler",
+      "aliases": [
+        "prism graph"
+      ],
+      "detail": "Cartesian product P_n □ K_2 (or C_n □ K_2 for prism graphs)."
+    },
+    {
+      "canonical": "Platonic Graphs",
+      "tier": "schooler",
+      "aliases": [
+        "dodecahedral graph",
+        "icosahedral graph",
+        "octahedral graph"
+      ],
+      "detail": "Vertex-edge skeletons of the five Platonic solids."
+    },
+    {
+      "canonical": "Cayley Graph",
+      "tier": "schooler",
+      "aliases": [
+        "cayley"
+      ],
+      "detail": "Graph encoding a group G with respect to a generating set S."
+    },
+    {
+      "canonical": "Friendship Graph",
+      "tier": "schooler",
+      "aliases": [
+        "windmill graph",
+        "dutch windmill"
+      ],
+      "detail": "n triangles sharing a single common vertex (Friendship Theorem!)."
+    },
+    {
+      "canonical": "Caterpillar Tree",
+      "tier": "rare",
+      "aliases": [
+        "caterpillar"
+      ],
+      "detail": "Tree where every vertex is within distance 1 of a central spine path."
+    },
+    {
+      "canonical": "Circulant Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "circulant"
+      ],
+      "detail": "Cayley graph of a cyclic group Z/nZ."
+    },
+    {
+      "canonical": "Johnson Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "johnson"
+      ],
+      "detail": "k-subsets of [n] adjacent when they intersect in k-1 elements."
+    },
+    {
+      "canonical": "Pappus Graph",
+      "tier": "krillion",
+      "aliases": [
+        "pappus"
+      ],
+      "detail": "18-vertex 3-regular bipartite Levi graph of the Pappus configuration."
     }
   ]
 }

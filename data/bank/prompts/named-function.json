@@ -81,7 +81,8 @@
       "tier": "schooler",
       "detail": "Extends factorial: Gamma(n) = (n-1)!.",
       "aliases": [
-        "Gamma"
+        "Gamma",
+        "euler gamma function"
       ]
     },
     {
@@ -124,7 +125,8 @@
       "detail": "Inverse of f(w) = w e^w.",
       "aliases": [
         "Lambert W",
-        "Product log"
+        "Product log",
+        "product logarithm"
       ]
     },
     {
@@ -140,7 +142,8 @@
       "tier": "rare",
       "detail": "1 on rationals, 0 on irrationals; nowhere continuous.",
       "aliases": [
-        "Dirichlet"
+        "Dirichlet",
+        "dirichlet indicator"
       ]
     },
     {
@@ -166,7 +169,8 @@
       "detail": "Popcorn function: continuous at irrationals, discontinuous at rationals.",
       "aliases": [
         "Popcorn function",
-        "Thomae"
+        "Thomae",
+        "raindrop function"
       ]
     },
     {
@@ -174,7 +178,8 @@
       "tier": "deep_cut",
       "detail": "erf(x) = (2/sqrt(pi)) int_0^x e^{-t^2} dt.",
       "aliases": [
-        "erf"
+        "erf",
+        "gauss error function"
       ]
     },
     {
@@ -208,7 +213,8 @@
       "detail": "Takagi curve: continuous nowhere-differentiable fractal sum of sawtooths.",
       "aliases": [
         "Takagi function",
-        "Blancmange"
+        "Blancmange",
+        "takagi"
       ]
     },
     {
@@ -234,6 +240,163 @@
       "aliases": [
         "Dedekind eta"
       ]
+    },
+    {
+      "canonical": "Dirac Delta Function",
+      "tier": "plankton",
+      "aliases": [
+        "dirac delta",
+        "delta function"
+      ],
+      "detail": "Generalized unit-impulse distribution with total integral 1 concentrated at 0."
+    },
+    {
+      "canonical": "Sigmoid Function",
+      "tier": "plankton",
+      "aliases": [
+        "logistic function",
+        "sigmoid"
+      ],
+      "detail": "σ(x) = 1 / (1 + e^{-x}) — smooth S-curve mapping R to (0, 1)."
+    },
+    {
+      "canonical": "Beta Function",
+      "tier": "too_clever",
+      "aliases": [
+        "euler beta function",
+        "beta"
+      ],
+      "detail": "B(x, y) = ∫_0^1 t^{x-1}(1-t)^{y-1} dt = Γ(x)Γ(y)/Γ(x+y)."
+    },
+    {
+      "canonical": "Heaviside Step Function",
+      "tier": "too_clever",
+      "aliases": [
+        "heaviside",
+        "unit step function"
+      ],
+      "detail": "0 for x < 0 and 1 for x ≥ 0; antiderivative of the Dirac delta."
+    },
+    {
+      "canonical": "Sinc Function",
+      "tier": "too_clever",
+      "aliases": [
+        "sinc",
+        "sin(x)/x"
+      ],
+      "detail": "sinc(x) = sin(x)/x — Fourier transform of the rectangular pulse."
+    },
+    {
+      "canonical": "ReLU",
+      "tier": "schooler",
+      "aliases": [
+        "rectified linear unit",
+        "softmax"
+      ],
+      "detail": "max(0, x) — piecewise-linear activation function ubiquitous in neural networks."
+    },
+    {
+      "canonical": "Polylogarithm",
+      "tier": "rare",
+      "aliases": [
+        "dilogarithm",
+        "li_s(z)"
+      ],
+      "detail": "Li_s(z) = Σ z^k / k^s generalizing -ln(1-z) and ζ(s)."
+    },
+    {
+      "canonical": "Digamma Function",
+      "tier": "rare",
+      "aliases": [
+        "digamma",
+        "psi function"
+      ],
+      "detail": "Logarithmic derivative Γ'(z)/Γ(z) interpolating harmonic numbers."
+    },
+    {
+      "canonical": "Hypergeometric Function",
+      "tier": "rare",
+      "aliases": [
+        "hypergeometric",
+        "2f1"
+      ],
+      "detail": "Power series unifying almost all elementary and special functions."
+    },
+    {
+      "canonical": "Elliptic Integral",
+      "tier": "rare",
+      "aliases": [
+        "jacobi elliptic",
+        "weierstrass p"
+      ],
+      "detail": "Integrals arising from arc length of an ellipse and the nonlinear pendulum."
+    },
+    {
+      "canonical": "Minkowski Question-Mark Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "minkowski ?(x)"
+      ],
+      "detail": "Maps quadratic irrationals to rationals and rationals to dyadic rationals."
+    },
+    {
+      "canonical": "Conway Base-13 Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "conway base 13"
+      ],
+      "detail": "Pathological function taking EVERY real value on every nonempty open interval!"
+    },
+    {
+      "canonical": "Logarithmic Integral",
+      "tier": "deep_cut",
+      "aliases": [
+        "li(x)"
+      ],
+      "detail": "li(x) = ∫_0^x dt / ln t — the prime-counting approximation in the Prime Number Theorem."
+    },
+    {
+      "canonical": "Barnes G-Function",
+      "tier": "krillion",
+      "aliases": [
+        "barnes g",
+        "superfactorial"
+      ],
+      "detail": "Smooth extension of superfactorials: G(n+2) = 0! 1! ... n!."
+    },
+    {
+      "canonical": "Meijer G-Function",
+      "tier": "krillion",
+      "aliases": [
+        "meijer g"
+      ],
+      "detail": "Ultra-general contour integral subsuming nearly all named special functions."
+    },
+    {
+      "canonical": "Busy Beaver Function",
+      "tier": "krillion",
+      "aliases": [
+        "bb(n)",
+        "rado sigma"
+      ],
+      "detail": "Uncomputable function growing faster than every computable function."
+    },
+    {
+      "canonical": "Weierstrass Elliptic Function",
+      "tier": "rare",
+      "aliases": [
+        "weierstrass elliptic"
+      ],
+      "detail": "Doubly periodic meromorphic function ℘(z) parameterizing elliptic curves."
+    },
+    {
+      "canonical": "Dirichlet Eta Function",
+      "tier": "rare",
+      "aliases": [
+        "dirichlet eta",
+        "alternating zeta"
+      ],
+      "detail": "η(s) = Σ (-1)^{n-1}/n^s = (1 - 2^{1-s}) ζ(s)."
     }
   ]
 }
