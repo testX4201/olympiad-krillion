@@ -474,5 +474,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('power_of_sixteen'), '32768').status).toBe('rejected');
     expect(matchAnswer(numPrompt('square_plus_three'), '67').status).toBe('accepted');
     expect(matchAnswer(numPrompt('square_plus_three'), '68').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_minus_three'), '61').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_minus_three'), '62').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('fourteen_divisors'), '8192').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('fourteen_divisors'), '8190').status).toBe('rejected');
   });
 });

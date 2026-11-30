@@ -1,0 +1,268 @@
+{
+  "id": "named-classic-compass-straightedge-construction",
+  "title": "Name a classic compass-and-straightedge construction in Euclidean geometry",
+  "scopeNote": "Constructible figures & steps (e.g. Perpendicular Bisector, Angle Bisector, Equilateral Triangle, Parallel Line, Regular Pentagon, Regular 17-gon, Geometric Mean).",
+  "placeholder": "e.g. Perpendicular Bisector, Angle Bisector, Equilateral Triangle, Regular Pentagon...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Perpendicular Bisector",
+      "tier": "plankton",
+      "aliases": [
+        "bisect a segment",
+        "midpoint construction"
+      ],
+      "detail": "Two equal-radius circles centered at A and B meet on the perpendicular bisector!"
+    },
+    {
+      "canonical": "Angle Bisector",
+      "tier": "plankton",
+      "aliases": [
+        "bisect an angle"
+      ],
+      "detail": "Mark equal lengths on both rays, then strike two equal arcs to bisect ANY angle!"
+    },
+    {
+      "canonical": "Equilateral Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "60 degree angle",
+        "euclid proposition 1"
+      ],
+      "detail": "Euclid's Elements Book I, Proposition 1 — two circles of radius AB!"
+    },
+    {
+      "canonical": "Perpendicular Through a Point",
+      "tier": "plankton",
+      "aliases": [
+        "drop a perpendicular",
+        "90 degree angle",
+        "right angle"
+      ],
+      "detail": "Drop an altitude to a line or erect a perpendicular at a point on a line."
+    },
+    {
+      "canonical": "Parallel Line",
+      "tier": "plankton",
+      "aliases": [
+        "construct parallel line"
+      ],
+      "detail": "Copy a corresponding or alternate interior angle to draw a parallel through P!"
+    },
+    {
+      "canonical": "Copy a Segment",
+      "tier": "plankton",
+      "aliases": [
+        "transfer a length"
+      ],
+      "detail": "Even a collapsible Euclidean compass can transfer any segment length (Euclid I.2)!"
+    },
+    {
+      "canonical": "Copy an Angle",
+      "tier": "plankton",
+      "aliases": [
+        "construct equal angle"
+      ],
+      "detail": "Replicate any angle via SSS congruent isosceles triangles."
+    },
+    {
+      "canonical": "Square",
+      "tier": "plankton",
+      "aliases": [
+        "regular quadrilateral",
+        "inscribed square"
+      ],
+      "detail": "Two perpendicular diameters of a circle give an inscribed square immediately!"
+    },
+    {
+      "canonical": "Regular Hexagon",
+      "tier": "plankton",
+      "aliases": [
+        "inscribed hexagon"
+      ],
+      "detail": "Walk the compass radius 6 times around the circle — simplest regular polygon!"
+    },
+    {
+      "canonical": "Regular Pentagon",
+      "tier": "too_clever",
+      "aliases": [
+        "inscribed pentagon",
+        "regular decagon"
+      ],
+      "detail": "Constructs √5 and the golden ratio φ to divide a circle into 5 equal arcs!"
+    },
+    {
+      "canonical": "Regular Octagon",
+      "tier": "plankton",
+      "aliases": [
+        "inscribed octagon",
+        "regular 12-gon"
+      ],
+      "detail": "Bisect the central angles of a square (or hexagon for 12-gon!)."
+    },
+    {
+      "canonical": "Regular 15-gon",
+      "tier": "schooler",
+      "aliases": [
+        "pentadecagon"
+      ],
+      "detail": "Euclid IV.16: subtract a 60° (triangle/hexagon) arc from a 72° (pentagon) arc to get 12° = 1/30 of a circle!"
+    },
+    {
+      "canonical": "Regular 17-gon",
+      "tier": "too_clever",
+      "aliases": [
+        "heptadecagon",
+        "gauss 17-gon"
+      ],
+      "detail": "19-year-old Gauss's 1796 breakthrough — first new constructible regular polygon in 2,000 years!"
+    },
+    {
+      "canonical": "Circumcircle",
+      "tier": "plankton",
+      "aliases": [
+        "circumcenter",
+        "circle through three points"
+      ],
+      "detail": "Intersect two perpendicular bisectors of △ABC to find O!"
+    },
+    {
+      "canonical": "Incircle",
+      "tier": "plankton",
+      "aliases": [
+        "incenter"
+      ],
+      "detail": "Intersect two angle bisectors of △ABC, then drop a perpendicular to a side!"
+    },
+    {
+      "canonical": "Tangent to a Circle",
+      "tier": "plankton",
+      "aliases": [
+        "tangent from external point"
+      ],
+      "detail": "Draw the Thales circle with diameter OP — its intersections with ω are the exact tangency points!"
+    },
+    {
+      "canonical": "Common Tangent to Two Circles",
+      "tier": "too_clever",
+      "aliases": [
+        "external common tangent",
+        "internal common tangent"
+      ],
+      "detail": "Shrink both circles by r_2 (or expand by r_2) to reduce to a tangent from a point!"
+    },
+    {
+      "canonical": "Geometric Mean",
+      "tier": "too_clever",
+      "aliases": [
+        "square root construction",
+        "sqrt(ab)"
+      ],
+      "detail": "Place lengths a and b end-to-end as a semicircle diameter — the altitude at their junction has length √(ab)!"
+    },
+    {
+      "canonical": "Divide Segment into n Equal Parts",
+      "tier": "plankton",
+      "aliases": [
+        "n-sect a segment",
+        "thales division"
+      ],
+      "detail": "Mark n equal ticks on an auxiliary ray and draw parallels back to AB!"
+    },
+    {
+      "canonical": "Multiply or Divide Lengths",
+      "tier": "too_clever",
+      "aliases": [
+        "construct ab",
+        "construct a/b",
+        "fourth proportional"
+      ],
+      "detail": "Use parallel lines and similar triangles against a unit segment 1!"
+    },
+    {
+      "canonical": "Golden Ratio Segment",
+      "tier": "too_clever",
+      "aliases": [
+        "golden section",
+        "extreme and mean ratio"
+      ],
+      "detail": "Build a 1–2–√5 right triangle to cut a segment in exact ratio φ : 1!"
+    },
+    {
+      "canonical": "Center of a Given Circle",
+      "tier": "plankton",
+      "aliases": [
+        "find center of circle"
+      ],
+      "detail": "Intersect the perpendicular bisectors of ANY two non-parallel chords!"
+    },
+    {
+      "canonical": "Spiral of Theodorus",
+      "tier": "too_clever",
+      "aliases": [
+        "square root spiral"
+      ],
+      "detail": "Chain unit-leg right triangles to construct √2, √3, √4, √5, … in sequence!"
+    },
+    {
+      "canonical": "Radical Axis of Two Circles",
+      "tier": "schooler",
+      "aliases": [
+        "radical axis construction"
+      ],
+      "detail": "Draw an auxiliary circle cutting both ω_1 and ω_2, intersect the two common chords, and drop a perpendicular to O_1 O_2!"
+    },
+    {
+      "canonical": "Inversion of a Point",
+      "tier": "schooler",
+      "aliases": [
+        "invert a point"
+      ],
+      "detail": "Draw tangents from P to ω and connect the tangency points — their chord hits OP at P'!"
+    },
+    {
+      "canonical": "Nine-Point Circle",
+      "tier": "schooler",
+      "aliases": [
+        "feuerbach circle construction"
+      ],
+      "detail": "Circumcircle of the three side midpoints of △ABC!"
+    },
+    {
+      "canonical": "Fermat Point",
+      "tier": "schooler",
+      "aliases": [
+        "fermat-torricelli construction"
+      ],
+      "detail": "Erect outward equilateral triangles on all three sides and join each outer vertex to the opposite triangle vertex!"
+    },
+    {
+      "canonical": "Circle of Apollonius",
+      "tier": "rare",
+      "aliases": [
+        "apollonius circle construction"
+      ],
+      "detail": "Diameter connects the internal and external m : n division points of AB!"
+    },
+    {
+      "canonical": "Regular 257-gon",
+      "tier": "deep_cut",
+      "aliases": [
+        "257-gon",
+        "richelot construction"
+      ],
+      "detail": "Constructible because 257 = 2^8 + 1 is a Fermat prime (explicitly constructed by Richelot in 1832)!"
+    },
+    {
+      "canonical": "Regular 65537-gon",
+      "tier": "krillion",
+      "aliases": [
+        "65537-gon",
+        "hermes construction"
+      ],
+      "detail": "Johann Gustav Hermes spent 10 years writing out the explicit compass-and-straightedge construction (kept in a trunk at Göttingen!)!"
+    }
+  ]
+}

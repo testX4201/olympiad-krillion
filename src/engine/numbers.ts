@@ -1924,4 +1924,29 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${s}² + 3 (every odd prime factor is 3 or ≡ 1 mod 3!).`);
     },
   },
+
+  square_minus_three: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Numbers of the form k² − 3 (k ≥ 2) start at 1 (1, 6, 13, 22, 33, 46, 61, …).');
+      const s = isqrt(n + 3n);
+      if (s * s !== n + 3n || s < 2n) return no(`${n} + 3 = ${n + 3n} is not a perfect square ≥ 4.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² − 3 (every odd prime factor is 3 or ≡ ±1 mod 12!).`);
+    },
+  },
+
+  fourteen_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 192n) return no('Smallest positive integer with 14 positive divisors is 192 = 2⁶ × 3.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 14) return no(`${n} has ${tau} positive divisors, not 14 (needs p¹³ or p⁶q).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 832n ? 'plankton' : n <= 5000n ? 'too_clever' : n <= 50000n ? 'schooler' : n <= 500000n ? 'rare' : n <= 5000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 14 positive divisors.`);
+    },
+  },
 };
