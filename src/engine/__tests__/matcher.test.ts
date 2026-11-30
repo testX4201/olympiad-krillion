@@ -518,5 +518,11 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('square_minus_six'), '44').status).toBe('rejected');
     expect(matchAnswer(numPrompt('thirty_divisors'), '720').status).toBe('accepted');
     expect(matchAnswer(numPrompt('thirty_divisors'), '721').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_plus_seven'), '32768').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_plus_seven'), '32769').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('twenty_seven_divisors'), '900').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('twenty_seven_divisors'), '901').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_sixty_four'), '4096').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_sixty_four'), '2048').status).toBe('rejected');
   });
 });

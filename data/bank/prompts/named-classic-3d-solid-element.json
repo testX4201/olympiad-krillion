@@ -1,0 +1,284 @@
+{
+  "id": "named-classic-3d-solid-element",
+  "title": "Name a classic part, element, or measurement of a 3D solid (polyhedron, cone, or sphere)",
+  "scopeNote": "3D geometry anatomy (e.g. Face, Edge, Vertex, Apex, Slant Height, Cross-Section, Net, Space Diagonal, Dihedral Angle, Great Circle, Frustum, Circumsphere, Insphere, Dual Polyhedron).",
+  "placeholder": "e.g. Face, Edge, Vertex, Slant Height, Cross-Section, Net, Space Diagonal, Dihedral Angle, Frustum...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Face",
+      "tier": "plankton",
+      "aliases": [
+        "lateral face",
+        "polygonal face"
+      ],
+      "detail": "Flat 2D polygonal surface bounding a 3D polyhedron."
+    },
+    {
+      "canonical": "Edge",
+      "tier": "plankton",
+      "aliases": [
+        "lateral edge"
+      ],
+      "detail": "Line segment where two faces of a polyhedron meet."
+    },
+    {
+      "canonical": "Vertex",
+      "tier": "plankton",
+      "aliases": [
+        "corner",
+        "vertices"
+      ],
+      "detail": "Point where three or more edges of a polyhedron meet."
+    },
+    {
+      "canonical": "Base",
+      "tier": "plankton",
+      "aliases": [
+        "bottom face"
+      ],
+      "detail": "Primary bottom (or top) face of a prism, cylinder, pyramid, or cone."
+    },
+    {
+      "canonical": "Apex",
+      "tier": "plankton",
+      "aliases": [
+        "peak",
+        "tip of a cone"
+      ],
+      "detail": "Top vertex of a pyramid or cone opposite the base!"
+    },
+    {
+      "canonical": "Height",
+      "tier": "plankton",
+      "aliases": [
+        "altitude"
+      ],
+      "detail": "Perpendicular distance from the apex (or top base) straight down to the base plane."
+    },
+    {
+      "canonical": "Slant Height",
+      "tier": "plankton",
+      "aliases": [
+        "lateral slant height"
+      ],
+      "detail": "Distance along the tilted surface of a cone or regular pyramid from apex to base edge (l = √(r² + h²))!"
+    },
+    {
+      "canonical": "Cross-Section",
+      "tier": "plankton",
+      "aliases": [
+        "plane slice",
+        "slice"
+      ],
+      "detail": "2D shape formed by slicing a 3D solid with a flat plane (e.g. slicing a cube diagonally gives a regular hexagon!)!"
+    },
+    {
+      "canonical": "Net",
+      "tier": "plankton",
+      "aliases": [
+        "unfolded net",
+        "polyhedron net"
+      ],
+      "detail": "Flat 2D pattern that folds along edges to build a 3D solid (a cube has exactly 11 distinct nets!)!"
+    },
+    {
+      "canonical": "Surface Area",
+      "tier": "plankton",
+      "aliases": [
+        "lateral surface area",
+        "total surface area"
+      ],
+      "detail": "Total 2D area covering the outside of a 3D solid."
+    },
+    {
+      "canonical": "Volume",
+      "tier": "plankton",
+      "aliases": [
+        "capacity"
+      ],
+      "detail": "Amount of 3D space enclosed inside a solid."
+    },
+    {
+      "canonical": "Space Diagonal",
+      "tier": "plankton",
+      "aliases": [
+        "body diagonal",
+        "internal diagonal"
+      ],
+      "detail": "Segment cutting straight through the interior of a polyhedron (√(a² + b² + c²) in a box!)!"
+    },
+    {
+      "canonical": "Face Diagonal",
+      "tier": "plankton",
+      "aliases": [
+        "surface diagonal"
+      ],
+      "detail": "Diagonal lying flat on a single polygonal face (a√2 on a cube!)."
+    },
+    {
+      "canonical": "Dihedral Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "angle between faces"
+      ],
+      "detail": "Angle between two intersecting faces of a polyhedron (arccos(1/3) ≈ 70.53° in a regular tetrahedron!)!"
+    },
+    {
+      "canonical": "Solid Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "steradian",
+        "4 pi steradians"
+      ],
+      "detail": "3D analog of a 2D angle measured in steradians (a full sphere subtends 4π steradians!)!"
+    },
+    {
+      "canonical": "Great Circle",
+      "tier": "plankton",
+      "aliases": [
+        "equator",
+        "geodesic on a sphere"
+      ],
+      "detail": "Largest circle on a sphere (plane passes through the sphere's center — shortest airline path!)!"
+    },
+    {
+      "canonical": "Small Circle",
+      "tier": "too_clever",
+      "aliases": [
+        "latitude circle"
+      ],
+      "detail": "Any circle cut on a sphere by a plane NOT passing through the sphere's center."
+    },
+    {
+      "canonical": "Hemisphere",
+      "tier": "plankton",
+      "aliases": [
+        "half sphere"
+      ],
+      "detail": "Exact half of a sphere (volume 2/3 πr³, total surface area 3πr²!)."
+    },
+    {
+      "canonical": "Spherical Cap",
+      "tier": "too_clever",
+      "aliases": [
+        "spherical dome",
+        "spherical zone"
+      ],
+      "detail": "Slice cut off the top of a sphere (curved area = 2πrh — Archimedes's Hat-Box Theorem!)!"
+    },
+    {
+      "canonical": "Spherical Lune",
+      "tier": "schooler",
+      "aliases": [
+        "spherical wedge",
+        "orange slice"
+      ],
+      "detail": "Region on a sphere bounded by two great semicircles (area = 2θr²)!"
+    },
+    {
+      "canonical": "Spherical Triangle",
+      "tier": "too_clever",
+      "aliases": [
+        "girard's theorem",
+        "spherical excess"
+      ],
+      "detail": "Triangle of great-circle arcs on a sphere — its angle sum ALWAYS EXCEEDS 180° by Area/r²!"
+    },
+    {
+      "canonical": "Frustum",
+      "tier": "too_clever",
+      "aliases": [
+        "truncated cone",
+        "truncated pyramid"
+      ],
+      "detail": "Solid left after slicing off the top of a cone or pyramid parallel to its base: V = (h/3)(B_1 + B_2 + √(B_1 B_2))!"
+    },
+    {
+      "canonical": "Circumsphere",
+      "tier": "too_clever",
+      "aliases": [
+        "circumscribed sphere"
+      ],
+      "detail": "Unique sphere passing through all vertices of a tetrahedron or regular polyhedron!"
+    },
+    {
+      "canonical": "Insphere",
+      "tier": "too_clever",
+      "aliases": [
+        "inscribed sphere"
+      ],
+      "detail": "Largest sphere fitting inside a polyhedron tangent to EVERY face (V = rS/3!)!"
+    },
+    {
+      "canonical": "Midsphere",
+      "tier": "schooler",
+      "aliases": [
+        "intersphere"
+      ],
+      "detail": "Sphere tangent to EVERY EDGE of a regular or Archimedean polyhedron!"
+    },
+    {
+      "canonical": "Dual Polyhedron",
+      "tier": "too_clever",
+      "aliases": [
+        "dual solid"
+      ],
+      "detail": "Connect face centers to swap vertices ↔ faces (Cube ↔ Octahedron, Dodecahedron ↔ Icosahedron, Tetrahedron ↔ itself!)!"
+    },
+    {
+      "canonical": "Axis of Revolution",
+      "tier": "plankton",
+      "aliases": [
+        "axis of symmetry",
+        "generatrix",
+        "generator"
+      ],
+      "detail": "Line around which a 2D region spins to sweep out a cylinder, cone, sphere, or torus!"
+    },
+    {
+      "canonical": "Euler Characteristic",
+      "tier": "plankton",
+      "aliases": [
+        "v - e + f = 2",
+        "euler's polyhedron formula"
+      ],
+      "detail": "V − E + F = 2 for EVERY convex polyhedron (and 2 − 2g for genus-g surfaces!)!"
+    },
+    {
+      "canonical": "Vertex Figure",
+      "tier": "schooler",
+      "aliases": [
+        "vertex configuration"
+      ],
+      "detail": "Cross-section obtained by slicing off one corner of a polyhedron!"
+    },
+    {
+      "canonical": "Schläfli Symbol",
+      "tier": "rare",
+      "aliases": [
+        "schlafli symbol",
+        "{p, q}"
+      ],
+      "detail": "{p, q} denoting p-gon faces with q meeting at every vertex ({4, 3} = Cube, {3, 5} = Icosahedron!)!"
+    },
+    {
+      "canonical": "Dehn Invariant",
+      "tier": "deep_cut",
+      "aliases": [
+        "hilbert's third problem"
+      ],
+      "detail": "Max Dehn's tensor invariant proving a regular tetrahedron CANNOT be scissor-dissected into a cube!"
+    },
+    {
+      "canonical": "Petrie Polygon",
+      "tier": "krillion",
+      "aliases": [
+        "skew equatorial polygon"
+      ],
+      "detail": "Zig-zag skew polygon of edges on a regular polyhedron where every two consecutive edges (but no three!) share a face!"
+    }
+  ]
+}

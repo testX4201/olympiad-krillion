@@ -1,0 +1,81 @@
+{
+  "id": "num-power-of-sixty-four",
+  "title": "Write down a positive power of 64 (64^k = 2^{6k})",
+  "scopeNote": "1, 64, 4096, 262144, 16777216, 1073741824, … — every single one is a square, a cube, AND a 6th power!",
+  "placeholder": "e.g. 64, 4096, 262144, 16777216, 1073741824...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "power_of_sixty_four",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "64^0..64^3 (1, 64, 4096, 262144)",
+    "too_clever": "64^4..64^5 (16777216, 1073741824)",
+    "schooler": "64^6..64^8",
+    "rare": "64^9..64^12",
+    "deep_cut": "64^13..64^16",
+    "krillion": "64^17 or larger"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "64^0."
+    },
+    {
+      "canonical": "64",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "64^1 = 8² = 4³ = 2⁶ (squares on a chessboard!)."
+    },
+    {
+      "canonical": "4096",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "64^2 = 16³ = 2¹²."
+    },
+    {
+      "canonical": "262144",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "64^3 = 2¹⁸."
+    },
+    {
+      "canonical": "16777216",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "64^4 = 2²⁴ (24-bit RGB colors!)."
+    },
+    {
+      "canonical": "1073741824",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "64^5 = 2³⁰ (1 GiB!)."
+    },
+    {
+      "canonical": "68719476736",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "64^6 = 2³⁶."
+    },
+    {
+      "canonical": "18014398509481984",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "64^9 = 2⁵⁴."
+    },
+    {
+      "canonical": "302231454903657293676544",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "64^13 = 2⁷⁸."
+    },
+    {
+      "canonical": "5070602400912917605986812821504",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "64^17 = 2¹⁰²."
+    }
+  ]
+}

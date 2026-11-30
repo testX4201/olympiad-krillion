@@ -208,6 +208,70 @@
         "hypatia of alexandria"
       ],
       "detail": "Renowned Alexandrian mathematician, astronomer, and commentator on Diophantus and Apollonius."
+    },
+    {
+      "canonical": "Hipparchus",
+      "tier": "too_clever",
+      "aliases": [
+        "hipparchus of nicaea"
+      ],
+      "detail": "Father of Trigonometry — compiled the first chord table!"
+    },
+    {
+      "canonical": "Zeno of Elea",
+      "tier": "plankton",
+      "aliases": [
+        "zeno"
+      ],
+      "detail": "Achilles & the Tortoise paradoxes that challenged infinity and continuity for 2,000 years!"
+    },
+    {
+      "canonical": "Pingala",
+      "tier": "schooler",
+      "aliases": [
+        "acharya pingala"
+      ],
+      "detail": "Ancient Sanskrit prosody scholar who used binary patterns and Meru Prastara (Pascal's Triangle)!"
+    },
+    {
+      "canonical": "Yang Hui",
+      "tier": "too_clever",
+      "aliases": [
+        "jia xian"
+      ],
+      "detail": "13th-century Chinese mathematician behind Yang Hui's Triangle (Pascal's Triangle) and magic squares!"
+    },
+    {
+      "canonical": "Ibn al-Haytham",
+      "tier": "schooler",
+      "aliases": [
+        "alhazen"
+      ],
+      "detail": "11th-century polymath: Alhazen's billiard problem, Wilson's theorem precursor, and exact sum of 4th powers!"
+    },
+    {
+      "canonical": "Nicole Oresme",
+      "tier": "rare",
+      "aliases": [
+        "oresme"
+      ],
+      "detail": "14th-century French bishop who invented coordinate graphs AND proved the Harmonic Series diverges!"
+    },
+    {
+      "canonical": "Archytas",
+      "tier": "deep_cut",
+      "aliases": [
+        "archytas of tarentum"
+      ],
+      "detail": "4th-century BCE genius who doubled the cube by intersecting a 3D torus, cylinder, and cone!"
+    },
+    {
+      "canonical": "Al-Karaji",
+      "tier": "krillion",
+      "aliases": [
+        "al-karkhi"
+      ],
+      "detail": "10th-century Baghdad algebraist who proved ∑ k³ = (∑ k)² using one of the earliest recorded mathematical inductions!"
     }
   ]
 }

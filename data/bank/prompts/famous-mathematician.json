@@ -272,6 +272,135 @@
         "wiles"
       ],
       "detail": "Proved Fermat's Last Theorem (1994) via modularity of semistable elliptic curves."
+    },
+    {
+      "canonical": "Blaise Pascal",
+      "tier": "plankton",
+      "aliases": [
+        "pascal"
+      ],
+      "detail": "Pascal's triangle, Pascal's hexagrammum mysticum, and co-founder of probability theory."
+    },
+    {
+      "canonical": "René Descartes",
+      "tier": "plankton",
+      "aliases": [
+        "descartes"
+      ],
+      "detail": "Cartesian coordinates unifying algebra and geometry."
+    },
+    {
+      "canonical": "Gottfried Wilhelm Leibniz",
+      "tier": "plankton",
+      "aliases": [
+        "leibniz"
+      ],
+      "detail": "Co-inventor of calculus (∫ and dy/dx notation) and pioneer of binary arithmetic."
+    },
+    {
+      "canonical": "Fibonacci",
+      "tier": "plankton",
+      "aliases": [
+        "leonardo of pisa",
+        "leonardo bonacci"
+      ],
+      "detail": "Popularized Hindu-Arabic numerals in Europe via Liber Abaci (1202) and the Fibonacci sequence."
+    },
+    {
+      "canonical": "Al-Khwarizmi",
+      "tier": "too_clever",
+      "aliases": [
+        "muhammad ibn musa al-khwarizmi"
+      ],
+      "detail": "Father of algebra (al-jabr) and namesake of the word 'algorithm'."
+    },
+    {
+      "canonical": "Joseph Fourier",
+      "tier": "schooler",
+      "aliases": [
+        "fourier"
+      ],
+      "detail": "Fourier series and harmonic analysis."
+    },
+    {
+      "canonical": "Pierre-Simon Laplace",
+      "tier": "schooler",
+      "aliases": [
+        "laplace"
+      ],
+      "detail": "Laplace transform, celestial mechanics, and Bayesian probability."
+    },
+    {
+      "canonical": "George Pólya",
+      "tier": "schooler",
+      "aliases": [
+        "polya"
+      ],
+      "detail": "Author of 'How to Solve It', Pólya enumeration, and random walks."
+    },
+    {
+      "canonical": "Brahmagupta",
+      "tier": "rare",
+      "aliases": [
+        "brahmagupta"
+      ],
+      "detail": "7th-century Indian master — zero arithmetic, cyclic quadrilateral area, and Pell's equation."
+    },
+    {
+      "canonical": "John Conway",
+      "tier": "schooler",
+      "aliases": [
+        "conway"
+      ],
+      "detail": "Game of Life, surreal numbers, monstrous moonshine, and Doomsday rule."
+    },
+    {
+      "canonical": "Richard Dedekind",
+      "tier": "rare",
+      "aliases": [
+        "dedekind"
+      ],
+      "detail": "Dedekind cuts constructing the real numbers and ideal theory."
+    },
+    {
+      "canonical": "Karl Weierstrass",
+      "tier": "rare",
+      "aliases": [
+        "weierstrass"
+      ],
+      "detail": "Father of modern analysis — uniform convergence and nowhere-differentiable continuous function."
+    },
+    {
+      "canonical": "Andrey Kolmogorov",
+      "tier": "rare",
+      "aliases": [
+        "kolmogorov"
+      ],
+      "detail": "Axiomatic probability theory, Kolmogorov complexity, and turbulence."
+    },
+    {
+      "canonical": "Carl Gustav Jacob Jacobi",
+      "tier": "deep_cut",
+      "aliases": [
+        "jacobi"
+      ],
+      "detail": "Elliptic functions, Jacobians, and the Jacobi triple product."
+    },
+    {
+      "canonical": "Liu Hui",
+      "tier": "deep_cut",
+      "aliases": [
+        "liu hui"
+      ],
+      "detail": "3rd-century Chinese mathematician who computed π to 5 digits and proved the Gougu theorem."
+    },
+    {
+      "canonical": "Édouard Lucas",
+      "tier": "krillion",
+      "aliases": [
+        "lucas"
+      ],
+      "detail": "Lucas's theorem mod p, Lucas-Lehmer Mersenne prime test, and inventor of Tower of Hanoi!"
     }
   ]
 }

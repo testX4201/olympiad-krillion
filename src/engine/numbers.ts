@@ -2202,4 +2202,42 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 30 positive divisors.`);
     },
   },
+
+  square_plus_seven: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 8n) return no('Numbers of the form k² + 7 (k ≥ 1) start at 8 (8, 11, 16, 23, 32, 43, 56, …).');
+      const s = isqrt(n - 7n);
+      if (s * s !== n - 7n || s < 1n) return no(`${n} − 7 = ${n - 7n} is not a positive perfect square.`);
+      const rn = (n === 8n || n === 16n || n === 32n || n === 128n || n === 32768n) ? ' (one of the ONLY FIVE Ramanujan-Nagell powers of 2!)' : '';
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² + 7${rn}.`);
+    },
+  },
+
+  twenty_seven_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 900n) return no('Smallest positive integer with 27 positive divisors is 900 = 2² × 3² × 5² = 30².');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 27) return no(`${n} has ${tau} positive divisors, not 27 (needs p²⁶, p⁸q², or p²q²r² — always a perfect square!).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 4356n ? 'plankton' : n <= 25000n ? 'too_clever' : n <= 250000n ? 'schooler' : n <= 5000000n ? 'rare' : n <= 100000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 27 positive divisors (and is a perfect square!).`);
+    },
+  },
+
+  power_of_sixty_four: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 64 start at 64^0 = 1 (1, 64, 4096, 262144, 16777216, …).');
+      let x = n, k = 0n;
+      while ((x & 63n) === 0n) { x >>= 6n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 64 (must be 2^{6k}).`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 5n ? 'too_clever' : k <= 8n ? 'schooler' : k <= 12n ? 'rare' : k <= 16n ? 'deep_cut' : 'krillion';
+      return yes(tier, `64^${k} = 2^${6n * k} = ${n} (a square, cube, AND 6th power!).`);
+    },
+  },
 };

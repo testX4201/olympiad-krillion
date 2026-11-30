@@ -1,0 +1,81 @@
+{
+  "id": "num-twenty-seven-divisors",
+  "title": "Write down a positive integer with exactly 27 positive divisors (p²⁶, p⁸q², or p²q²r²)",
+  "scopeNote": "Every integer with 27 divisors is a PERFECT SQUARE! 900 (= 30²), 1764 (= 42²), 2304 (= 48²), 4356 (= 66²), 67108864 (= 2²⁶), …",
+  "placeholder": "e.g. 900, 1764, 2304, 4356, 6400, 67108864...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "twenty_seven_divisors",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "n ≤ 4356 (900, 1764, 2304, 4356)",
+    "too_clever": "4357..25000 (6400, 11025, 12544, …)",
+    "schooler": "25001..250000",
+    "rare": "250001..5000000",
+    "deep_cut": "5000001..100000000 (includes 67108864 = 2²⁶!)",
+    "krillion": "n > 100000000"
+  },
+  "answers": [
+    {
+      "canonical": "900",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 3² × 5² = 30² (smallest integer with 27 divisors!)."
+    },
+    {
+      "canonical": "1764",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 3² × 7² = 42²."
+    },
+    {
+      "canonical": "2304",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁸ × 3² = 48²."
+    },
+    {
+      "canonical": "4356",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 3² × 11² = 66²."
+    },
+    {
+      "canonical": "6400",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2⁸ × 5² = 80²."
+    },
+    {
+      "canonical": "11025",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "3² × 5² × 7² = 105²."
+    },
+    {
+      "canonical": "30976",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2⁸ × 11² = 176²."
+    },
+    {
+      "canonical": "442225",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "5² × 7² × 19² = 665²."
+    },
+    {
+      "canonical": "67108864",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2²⁶ (smallest prime 26th power!)."
+    },
+    {
+      "canonical": "2541865828329",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "3²⁶."
+    }
+  ]
+}
