@@ -211,6 +211,12 @@
         "plucker coordinates"
       ],
       "detail": "Projective dual coordinates describing lines instead of points."
+    },
+    {
+      "canonical": "Skew Coordinates",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Linear coordinate axes meeting at a non-90° angle — handy for parallelograms!"
     }
   ]
 }

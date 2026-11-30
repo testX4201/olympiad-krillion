@@ -185,6 +185,22 @@
       "aliases": [
         "International Classical Olympiad"
       ]
+    },
+    {
+      "canonical": "International Nuclear Science Olympiad",
+      "tier": "rare",
+      "aliases": [
+        "inso"
+      ],
+      "detail": "IAEA-backed international olympiad launched in 2024."
+    },
+    {
+      "canonical": "International Logic Olympiad",
+      "tier": "rare",
+      "aliases": [
+        "ilo"
+      ],
+      "detail": "Stanford-hosted international high-school olympiad in formal logic!"
     }
   ]
 }

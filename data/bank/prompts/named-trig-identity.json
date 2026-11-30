@@ -2,7 +2,7 @@
   "id": "named-trig-identity",
   "pack": "theorems",
   "dailySlot": "theory",
-  "title": "Name a trigonometric identity, law, or formula",
+  "title": "Name a classic trigonometric function, law, identity, or concept",
   "scopeNote": "Classic trig laws & identities (Pythagorean identity, Law of Sines, Law of Cosines, double angle, De Moivre's formula, etc.).",
   "placeholder": "e.g. Law of Sines or Double angle formula",
   "matchMode": "text",
@@ -190,6 +190,177 @@
         "sin^2 x = (1 - cos 2x)/2"
       ],
       "detail": "sin²x = (1 − cos 2x)/2 and cos²x = (1 + cos 2x)/2."
+    },
+    {
+      "canonical": "Sine",
+      "tier": "plankton",
+      "aliases": [
+        "sin"
+      ],
+      "detail": "Opposite / Hypotenuse (y-coordinate on the unit circle)."
+    },
+    {
+      "canonical": "Cosine",
+      "tier": "plankton",
+      "aliases": [
+        "cos"
+      ],
+      "detail": "Adjacent / Hypotenuse (x-coordinate on the unit circle)."
+    },
+    {
+      "canonical": "Tangent",
+      "tier": "plankton",
+      "aliases": [
+        "tan"
+      ],
+      "detail": "sin θ / cos θ = Opposite / Adjacent (slope of the terminal ray)."
+    },
+    {
+      "canonical": "Cosecant",
+      "tier": "plankton",
+      "aliases": [
+        "csc",
+        "cosec"
+      ],
+      "detail": "1 / sin θ."
+    },
+    {
+      "canonical": "Secant",
+      "tier": "plankton",
+      "aliases": [
+        "sec"
+      ],
+      "detail": "1 / cos θ."
+    },
+    {
+      "canonical": "Cotangent",
+      "tier": "plankton",
+      "aliases": [
+        "cot"
+      ],
+      "detail": "cos θ / sin θ = 1 / tan θ."
+    },
+    {
+      "canonical": "Unit Circle",
+      "tier": "plankton",
+      "aliases": [
+        "trigonometric circle"
+      ],
+      "detail": "x² + y² = 1 with point (cos θ, sin θ)."
+    },
+    {
+      "canonical": "Radian",
+      "tier": "plankton",
+      "aliases": [
+        "radians"
+      ],
+      "detail": "Natural angle unit where a full circle is 2π radians."
+    },
+    {
+      "canonical": "Arcsine",
+      "tier": "plankton",
+      "aliases": [
+        "inverse sine",
+        "arcsin"
+      ],
+      "detail": "Principal inverse of sin on [−π/2, π/2]."
+    },
+    {
+      "canonical": "Arccosine",
+      "tier": "plankton",
+      "aliases": [
+        "inverse cosine",
+        "arccos"
+      ],
+      "detail": "Principal inverse of cos on [0, π]."
+    },
+    {
+      "canonical": "Arctangent",
+      "tier": "plankton",
+      "aliases": [
+        "inverse tangent",
+        "arctan"
+      ],
+      "detail": "Principal inverse of tan on (−π/2, π/2) — stars in Machin's formula for π!"
+    },
+    {
+      "canonical": "De Moivre's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "cis theta"
+      ],
+      "detail": "(cos θ + i sin θ)^n = cos(nθ) + i sin(nθ)."
+    },
+    {
+      "canonical": "Trig Ceva",
+      "tier": "schooler",
+      "aliases": [
+        "trigonometric ceva"
+      ],
+      "detail": "∏ (sin ∠PAB / sin ∠PAC) = 1 iff AP, BP, CP concur — #1 trig-bash theorem!"
+    },
+    {
+      "canonical": "Amplitude",
+      "tier": "plankton",
+      "aliases": [
+        "period",
+        "phase shift",
+        "frequency"
+      ],
+      "detail": "Peak height A of the wave A sin(ωx + φ)."
+    },
+    {
+      "canonical": "Reference Angle",
+      "tier": "plankton",
+      "aliases": [
+        "coterminal angle",
+        "sohcahtoa"
+      ],
+      "detail": "Acute angle formed with the x-axis."
+    },
+    {
+      "canonical": "Hyperbolic Functions",
+      "tier": "schooler",
+      "aliases": [
+        "sinh",
+        "cosh",
+        "tanh"
+      ],
+      "detail": "cosh² x − sinh² x = 1 — hyperbola analogue of sine and cosine."
+    },
+    {
+      "canonical": "Small-Angle Approximation",
+      "tier": "too_clever",
+      "aliases": [
+        "sin x ~ x"
+      ],
+      "detail": "sin θ ≈ θ and cos θ ≈ 1 − θ²/2 as θ → 0."
+    },
+    {
+      "canonical": "Harmonic Addition",
+      "tier": "schooler",
+      "aliases": [
+        "r cos(x - phi)",
+        "auxiliary angle"
+      ],
+      "detail": "a cos θ + b sin θ = √(a² + b²) cos(θ − φ)."
+    },
+    {
+      "canonical": "Niven's Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "rational values of sine"
+      ],
+      "detail": "The ONLY rational values of sin(rπ) for rational r are 0, ±1/2, and ±1!"
+    },
+    {
+      "canonical": "Versine",
+      "tier": "krillion",
+      "aliases": [
+        "haversine",
+        "exsecant"
+      ],
+      "detail": "versin θ = 1 − cos θ (and haversine = (1 − cos θ)/2, classic spherical navigation formula!)."
     }
   ]
 }
