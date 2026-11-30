@@ -2606,4 +2606,46 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 50 positive divisors.`);
     },
   },
+
+  fourth_power_plus_one: {
+    arity: 1, max: 10n ** 32n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Numbers of the form k⁴ + 1 (k ≥ 1) start at 2 (2, 17, 82, 257, 626, 1297, …).');
+      const m = n - 1n;
+      const s = isqrt(m);
+      if (s * s !== m) return no(`${n} − 1 = ${m} is not a 4th power.`);
+      const r = isqrt(s);
+      if (r * r !== s || r < 1n) return no(`${n} − 1 = ${m} is not a positive 4th power.`);
+      const tier: Tier = r <= 5n ? 'plankton' : r <= 12n ? 'too_clever' : r <= 30n ? 'schooler' : r <= 100n ? 'rare' : r <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${r}⁴ + 1.`);
+    },
+  },
+
+  fourth_power_minus_one: {
+    arity: 1, max: 10n ** 32n,
+    judge: ([n]) => {
+      if (n < 15n) return no('Numbers of the form k⁴ − 1 (k ≥ 2) start at 15 (15, 80, 255, 624, 1295, …).');
+      const m = n + 1n;
+      const s = isqrt(m);
+      if (s * s !== m) return no(`${n} + 1 = ${m} is not a 4th power ≥ 16.`);
+      const r = isqrt(s);
+      if (r * r !== s || r < 2n) return no(`${n} + 1 = ${m} is not a 4th power ≥ 16.`);
+      const tier: Tier = r <= 5n ? 'plankton' : r <= 12n ? 'too_clever' : r <= 30n ? 'schooler' : r <= 100n ? 'rare' : r <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${r}⁴ − 1 = (${r - 1n})(${r + 1n})(${r * r + 1n}).`);
+    },
+  },
+
+  fifty_four_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 7200n) return no('Smallest positive integer with 54 positive divisors is 7200 = 2⁵ × 3² × 5² (exact seconds in 2 hours!).');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 54) return no(`${n} has ${tau} positive divisors, not 54.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 30000n ? 'plankton' : n <= 150000n ? 'too_clever' : n <= 1500000n ? 'schooler' : n <= 20000000n ? 'rare' : n <= 500000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 54 positive divisors.`);
+    },
+  },
 };

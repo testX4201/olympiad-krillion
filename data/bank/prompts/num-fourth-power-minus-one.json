@@ -1,0 +1,81 @@
+{
+  "id": "num-fourth-power-minus-one",
+  "title": "Write down a number of the form k⁴ − 1 (k ≥ 2)",
+  "scopeNote": "15, 80, 255, 624, 1295, 2400 (= 7⁴−1, divisible by 240!), 4095, 6560, 9999, … — always factors as (k−1)(k+1)(k²+1)!",
+  "placeholder": "e.g. 15, 80, 255, 624, 1295, 2400, 9999...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "fourth_power_minus_one",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 5 (15, 80, 255, 624)",
+    "too_clever": "6 ≤ k ≤ 12 (1295, 2400, 4095, 6560, 9999, …)",
+    "schooler": "13 ≤ k ≤ 30",
+    "rare": "31 ≤ k ≤ 100",
+    "deep_cut": "101 ≤ k ≤ 500",
+    "krillion": "k > 500"
+  },
+  "answers": [
+    {
+      "canonical": "15",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁴ − 1."
+    },
+    {
+      "canonical": "80",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3⁴ − 1."
+    },
+    {
+      "canonical": "255",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4⁴ − 1 = 2⁸ − 1."
+    },
+    {
+      "canonical": "624",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5⁴ − 1."
+    },
+    {
+      "canonical": "2400",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "7⁴ − 1 = 10 × 240!"
+    },
+    {
+      "canonical": "9999",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "10⁴ − 1."
+    },
+    {
+      "canonical": "159999",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "20⁴ − 1."
+    },
+    {
+      "canonical": "6249999",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "50⁴ − 1."
+    },
+    {
+      "canonical": "1599999999",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "200⁴ − 1."
+    },
+    {
+      "canonical": "999999999999",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1000⁴ − 1."
+    }
+  ]
+}

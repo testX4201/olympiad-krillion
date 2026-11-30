@@ -1,0 +1,81 @@
+{
+  "id": "num-fifty-four-divisors",
+  "title": "Write down a positive integer with exactly 54 positive divisors",
+  "scopeNote": "Smallest is 7200 = 2⁵ × 3² × 5² (exact seconds in 2 hours!)! Others: 11520, 14112, 16128, 24300, …",
+  "placeholder": "e.g. 7200, 11520, 14112, 16128, 24300...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "fifty_four_divisors",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "n ≤ 30000 (7200 = 2 hours in seconds!, 11520, 14112, 16128, 24300)",
+    "too_clever": "30001..150000",
+    "schooler": "150001..1500000",
+    "rare": "1500001..20000000",
+    "deep_cut": "20000001..500000000",
+    "krillion": "n > 500000000"
+  },
+  "answers": [
+    {
+      "canonical": "7200",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ × 3² × 5² (exact seconds in 2 hours — smallest integer with 54 divisors!)."
+    },
+    {
+      "canonical": "11520",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁸ × 3² × 5 (9×3×2 = 54 divisors!)."
+    },
+    {
+      "canonical": "14112",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ × 3² × 7²."
+    },
+    {
+      "canonical": "24300",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 3⁵ × 5²."
+    },
+    {
+      "canonical": "16128",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁸ × 3² × 7."
+    },
+    {
+      "canonical": "62208",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2⁸ × 3⁵ (9 × 6 = 54 divisors!)."
+    },
+    {
+      "canonical": "1179648",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2¹⁷ × 3² (18 × 3 = 54 divisors!)."
+    },
+    {
+      "canonical": "3276800",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2¹⁷ × 5² (18 × 3 = 54 divisors!)."
+    },
+    {
+      "canonical": "201326592",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2²⁶ × 3 (27 × 2 = 54 divisors!)."
+    },
+    {
+      "canonical": "738197504",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "2²⁶ × 11 (27 × 2 = 54 divisors!)."
+    }
+  ]
+}
