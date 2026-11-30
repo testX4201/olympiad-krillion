@@ -223,8 +223,11 @@
     0.992857,
     1.0
    ],
-   "status": "running",
-   "pushed": 1796040078.746599
+   "status": "done",
+   "pushed": 1796040078.746599,
+   "kaggle": "COMPLETE",
+   "wall_s": 14583,
+   "gpu_s": 2015.6
   }
  ],
  "log": [
@@ -236,6 +239,8 @@
   "03:51:04 pushed sa (olympus-stills-a)",
   "04:01:16 v3 done: frames 1155-1540, 11.6 s/frame, complete=True",
   "04:01:18 pushed sb (olympus-stills-b)",
-  "04:41:03 sa done"
+  "04:41:03 sa done",
+  "08:04:22 sb done",
+  "08:04:22 queue finished: v0=done, v1=done, v2=done, v3=done, sa=done, sb=done"
  ]
 }
