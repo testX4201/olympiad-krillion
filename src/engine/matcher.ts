@@ -216,18 +216,37 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bdbl\b/gi, 'double')
     .replace(/\bchar\b/gi, 'characteristic')
     .replace(/\bmech\b/gi, 'mechanism')
-    .replace(/\bgen\b/gi, 'generating');
+    .replace(/\bgen\b/gi, 'generating')
+    .replace(/\bbin\b/gi, 'binary')
+    .replace(/\bptrs\b/gi, 'pointers')
+    .replace(/\bmin\b/gi, 'minimum')
+    .replace(/\bmax\b/gi, 'maximum');
   const altIn = normalizeText(expandedRaw);
   const altInProb = /\bprob\b/i.test(rawInput) ? normalizeText(expandedRaw.replace(/\bprobability\b/gi, 'problem')) : '';
-  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the normalized
+  const colonPrefix = rawInput.includes(':') ? normalizeText(expandedRaw.split(':')[0]) : '';
+  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the/colon-prefix normalized
   for (const c of cands) {
-    if (c.raw === rIn || c.key === nIn || (altIn.length >= 3 && c.key === altIn) || (altInProb.length >= 3 && c.key === altInProb)) {
+    if (
+      c.raw === rIn ||
+      c.key === nIn ||
+      (altIn.length >= 3 && c.key === altIn) ||
+      (altInProb.length >= 3 && c.key === altInProb) ||
+      (colonPrefix.length >= 5 && c.key === colonPrefix)
+    ) {
       return { status: 'accepted', entry: c.entry, matchKind: 'exact' };
     }
   }
   const r1 = fuzzyText(prompt, altIn.length >= 4 ? altIn : nIn, cands);
-  if (r1.status === 'accepted' || !altInProb) return r1;
-  return fuzzyText(prompt, altInProb, cands);
+  if (r1.status === 'accepted') return r1;
+  if (altInProb) {
+    const r2 = fuzzyText(prompt, altInProb, cands);
+    if (r2.status === 'accepted') return r2;
+  }
+  if (colonPrefix.length >= 5) {
+    const r3 = fuzzyText(prompt, colonPrefix, cands);
+    if (r3.status === 'accepted') return r3;
+  }
+  return r1;
 }
 
 function personKeys(prompt: Prompt): Candidate[] {

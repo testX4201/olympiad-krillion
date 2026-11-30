@@ -662,6 +662,27 @@ describe('number mode', () => {
     expect(parseProbCode('usamo2014p3')).toEqual({ year: 2014, num: 3 });
   });
 
+  it('expands olympiad shorthands including dual prob (probability vs problem) and colon prefixes', () => {
+    const p: Prompt = {
+      id: 't-short',
+      title: 'Test',
+      scopeNote: '',
+      sourceLabel: '',
+      placeholder: '',
+      pack: 'theorems',
+      dailySlot: 'theory',
+      matchMode: 'text',
+      answers: [
+        { id: '1', canonical: 'Law of Total Probability', tier: 'plankton', detail: '' },
+        { id: '2', canonical: 'Isoperimetric Problem', tier: 'plankton', detail: '' },
+        { id: '3', canonical: 'Difference of Squares', tier: 'plankton', detail: '' },
+      ],
+    };
+    expect(matchAnswer(p, 'law of total prob').status).toBe('accepted');
+    expect(matchAnswer(p, 'isoperimetric prob').status).toBe('accepted');
+    expect(matchAnswer(p, 'difference of squares: a^2-b^2=(a-b)(a+b)').status).toBe('accepted');
+  });
+
   it('uses prompt-accurate rejection hints for non-prime USAMO and non-killer IMO prompts', () => {
     const usamoGeo: Prompt = {
       id: 'usamo-triangle-hunter',

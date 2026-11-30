@@ -171,6 +171,22 @@
       "tier": "plankton",
       "aliases": [],
       "detail": "6-sided regular polygon made of 6 equilateral triangles — nature's honeycomb tiler!"
+    },
+    {
+      "canonical": "Isosceles Trapezoid",
+      "tier": "plankton",
+      "aliases": [
+        "isosceles trapezium"
+      ],
+      "detail": "Cyclic trapezoid with congruent legs and equal base angles!"
+    },
+    {
+      "canonical": "Circular Sector",
+      "tier": "plankton",
+      "aliases": [
+        "sector of a circle"
+      ],
+      "detail": "Pizza-slice region bounded by two radii and an arc of area (1/2) r² θ!"
     }
   ]
 }

@@ -59,7 +59,8 @@
         "barcodes",
         "error correction",
         "reed-solomon qr",
-        "error-correcting codes"
+        "error-correcting codes",
+        "qr codes (reed-solomon)"
       ],
       "detail": "Finite-field Reed-Solomon polynomials let QR codes scan cleanly even when 30% smudged or torn!"
     },
@@ -105,7 +106,8 @@
         "medical imaging",
         "radon transform",
         "ct scanning",
-        "mri (fourier)"
+        "mri (fourier)",
+        "mri reconstruction (fourier)"
       ],
       "detail": "Reconstructs 3D cross-sections of the human body using inverse Radon and Fourier transforms!"
     },

@@ -414,6 +414,15 @@
         "chebyshev psi function"
       ],
       "detail": "Logarithmic prime-counting functions central to elementary & analytic proofs of the PNT!"
+    },
+    {
+      "canonical": "Absolute Value Function |x|",
+      "tier": "plankton",
+      "aliases": [
+        "absolute value function",
+        "abs"
+      ],
+      "detail": "Distance from zero — continuous everywhere, non-differentiable at x = 0!"
     }
   ]
 }

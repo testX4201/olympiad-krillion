@@ -47,6 +47,17 @@ describe('getDailyDive', () => {
     const dive = getDailyDive(prompts, '2026-11-30');
     expect(dive.some(p => p.dailySlot === 'culture')).toBe(true);
   });
+  it('rotates slot 2 evenly across theory, theorems, and numbers packs', () => {
+    const counts: Record<string, number> = {};
+    for (let d = 1; d <= 30; d++) {
+      const dive = getDailyDive(prompts, `2026-12-${String(d).padStart(2, '0')}`);
+      const pk = dive[1].pack;
+      counts[pk] = (counts[pk] ?? 0) + 1;
+    }
+    expect(counts['theory']).toBe(10);
+    expect(counts['theorems']).toBe(10);
+    expect(counts['numbers']).toBe(10);
+  });
 });
 
 describe('getFeaturedClassicDive', () => {

@@ -221,7 +221,8 @@
       "tier": "rare",
       "aliases": [
         "selfridge-conway",
-        "3-player envy-free"
+        "3-player envy-free",
+        "selfridge conway protocol"
       ],
       "detail": "Classic discrete envy-free cake-cutting protocol for 3 players (at most 5 cuts)!"
     },
@@ -300,9 +301,20 @@
       "tier": "schooler",
       "aliases": [
         "sen's paradox",
-        "impossibility of a paretian liberal"
+        "impossibility of a paretian liberal",
+        "sen's liberal paradox",
+        "sens liberal paradox"
       ],
       "detail": "Amartya Sen's theorem that minimal individual liberty conflicts with Pareto efficiency!"
+    },
+    {
+      "canonical": "Adjusted Winner Procedure (Brams-Taylor)",
+      "tier": "schooler",
+      "aliases": [
+        "adjusted winner",
+        "adjusted winner procedure"
+      ],
+      "detail": "Point-allocation 2-player fair-division protocol guaranteeing envy-freeness, equitability, and Pareto optimality!"
     }
   ],
   "stripSuffixes": [

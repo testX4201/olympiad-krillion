@@ -297,5 +297,8 @@
       "aliases": [],
       "detail": "Most famous olympiad Heronian triangle — splits into 5-12-13 and 9-12-15 right triangles with area 84!"
     }
+  ],
+  "stripSuffixes": [
+    "triangle"
   ]
 }

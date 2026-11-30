@@ -297,7 +297,8 @@
       "tier": "plankton",
       "aliases": [
         "row reduction",
-        "gauss-jordan elimination"
+        "gauss-jordan elimination",
+        "jordan"
       ],
       "detail": "Elementary row operations solving linear systems Ax = b."
     },
