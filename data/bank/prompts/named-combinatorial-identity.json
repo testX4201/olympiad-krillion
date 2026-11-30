@@ -370,7 +370,8 @@
         "2^n",
         "power set size",
         "sum of binomial coefficients = 2^n",
-        "sum of row = 2^n"
+        "sum of row = 2^n",
+        "sum of binomial coefficients equals 2^n"
       ],
       "detail": "∑_{k=0}^n C(n, k) = 2^n."
     },

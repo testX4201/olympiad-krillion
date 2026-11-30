@@ -345,6 +345,25 @@
         "cone volume"
       ],
       "detail": "Exactly one-third of the enclosing cylinder of the same base and height!"
+    },
+    {
+      "canonical": "Circumference of a Circle (2πr)",
+      "tier": "plankton",
+      "aliases": [
+        "circumference of a circle",
+        "circumference of circle"
+      ],
+      "detail": "C = 2πr = πd — the defining ratio of π!"
+    },
+    {
+      "canonical": "Volume of a Rectangular Prism (lwh)",
+      "tier": "plankton",
+      "aliases": [
+        "volume of a rectangular prism",
+        "volume of rectangular prism",
+        "volume of cuboid"
+      ],
+      "detail": "Length × width × height — the fundamental 3D volume unit!"
     }
   ],
   "stripSuffixes": [

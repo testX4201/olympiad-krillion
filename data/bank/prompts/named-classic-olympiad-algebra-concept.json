@@ -267,6 +267,38 @@
         "pqr"
       ],
       "detail": "Expressing 3-variable symmetric inequalities via elementary symmetric sums p, q, r!"
+    },
+    {
+      "canonical": "Completing the Square",
+      "tier": "plankton",
+      "aliases": [
+        "complete the square"
+      ],
+      "detail": "Rewriting ax² + bx + c = a(x + b/2a)² + const — proves the quadratic formula and SOS bounds!"
+    },
+    {
+      "canonical": "Difference of Squares (a² − b²)",
+      "tier": "plankton",
+      "aliases": [
+        "difference of squares"
+      ],
+      "detail": "a² − b² = (a − b)(a + b) — the #1 olympiad factoring identity!"
+    },
+    {
+      "canonical": "Binomial Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "binomial expansion"
+      ],
+      "detail": "(x + y)^n = Σ C(n, k) x^{n-k} y^k!"
+    },
+    {
+      "canonical": "Triangle Inequality (|a + b| ≤ |a| + |b|)",
+      "tier": "plankton",
+      "aliases": [
+        "triangle inequality"
+      ],
+      "detail": "The algebraic and metric bound underlying every distance and norm proof!"
     }
   ],
   "stripSuffixes": [

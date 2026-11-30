@@ -36,7 +36,9 @@
         "divisor count function tau",
         "divisor count function",
         "tau(n) divisor count",
-        "tau divisor count"
+        "tau divisor count",
+        "divisor-counting function",
+        "divisor counting function"
       ]
     },
     {
@@ -307,7 +309,8 @@
       "tier": "schooler",
       "aliases": [
         "distinct prime factors",
-        "big omega"
+        "big omega",
+        "total number of prime factors function"
       ],
       "detail": "ω(n) counts DISTINCT prime factors; Ω(n) counts prime factors with multiplicity."
     },

@@ -192,6 +192,40 @@
       "tier": "rare",
       "aliases": [],
       "detail": "One of the four non-convex Kepler-Poinsot regular star polyhedra."
+    },
+    {
+      "canonical": "Triangular Prism",
+      "tier": "plankton",
+      "aliases": [
+        "3-prism"
+      ],
+      "detail": "5-face, 6-vertex, 9-edge prism with two congruent triangular bases!"
+    },
+    {
+      "canonical": "Rectangular Prism (Cuboid)",
+      "tier": "plankton",
+      "aliases": [
+        "rectangular prism",
+        "cuboid",
+        "box"
+      ],
+      "detail": "6-face orthogonal prism with 8 vertices and 12 edges!"
+    },
+    {
+      "canonical": "Square Pyramid",
+      "tier": "plankton",
+      "aliases": [
+        "great pyramid"
+      ],
+      "detail": "5-face Johnson solid J₁ with a square base and 4 triangular lateral faces!"
+    },
+    {
+      "canonical": "Hexagonal Prism",
+      "tier": "plankton",
+      "aliases": [
+        "6-prism"
+      ],
+      "detail": "8-face, 12-vertex, 18-edge prism with two hexagonal bases!"
     }
   ]
 }

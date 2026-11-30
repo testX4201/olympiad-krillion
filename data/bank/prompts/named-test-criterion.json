@@ -225,6 +225,24 @@
         "weierstrass m test"
       ],
       "detail": "If |f_n(x)| ≤ M_n and Σ M_n < ∞, then Σ f_n(x) converges uniformly and absolutely!"
+    },
+    {
+      "canonical": "nth-Term Test (Divergence Test)",
+      "tier": "plankton",
+      "aliases": [
+        "nth term test",
+        "divergence test"
+      ],
+      "detail": "If lim a_n ≠ 0, then Σ a_n diverges immediately!"
+    },
+    {
+      "canonical": "p-Series Test",
+      "tier": "plankton",
+      "aliases": [
+        "p series test",
+        "p-series"
+      ],
+      "detail": "Σ 1/n^p converges if and only if p > 1!"
     }
   ]
 }

@@ -248,6 +248,7 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
   const altIn = normalizeText(expandedRaw);
   const altInProb = /\bprob\b/i.test(rawInput) ? normalizeText(expandedRaw.replace(/\bprobability\b/gi, 'problem')) : '';
   const colonPrefix = rawInput.includes(':') ? normalizeText(expandedRaw.split(':')[0]) : '';
+  const eqPrefix = rawInput.includes('=') ? normalizeText(expandedRaw.split('=')[0]) : '';
   const parenStripped = /\([^)]*\)/.test(expandedRaw) ? normalizeText(expandedRaw.replace(/\s*\([^)]*\)\s*/g, ' ')) : '';
   let suffixStripped = '';
   if (prompt.stripSuffixes?.length) {
@@ -259,7 +260,7 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     }
     if (s !== altIn && s.length >= 3) suffixStripped = s;
   }
-  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the/colon-prefix/paren-stripped/suffix-stripped normalized
+  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the/colon-prefix/eq-prefix/paren-stripped/suffix-stripped normalized
   for (const c of cands) {
     if (
       c.raw === rIn ||
@@ -267,6 +268,7 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
       (altIn.length >= 3 && c.key === altIn) ||
       (altInProb.length >= 3 && c.key === altInProb) ||
       (colonPrefix.length >= 5 && c.key === colonPrefix) ||
+      (eqPrefix.length >= 6 && c.key === eqPrefix) ||
       (parenStripped.length >= 4 && c.key === parenStripped) ||
       (suffixStripped.length >= 3 && c.key === suffixStripped)
     ) {

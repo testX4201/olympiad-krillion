@@ -318,6 +318,23 @@
         "stats"
       ],
       "detail": "From German 'Statistik' / Latin 'status' — literally the science of data about the state!"
+    },
+    {
+      "canonical": "Digit (Latin digitus: finger / toe)",
+      "tier": "plankton",
+      "aliases": [
+        "digit"
+      ],
+      "detail": "From Latin 'digitus' (finger) — why base 10 has 10 digits!"
+    },
+    {
+      "canonical": "Percent (Latin per centum: per hundred)",
+      "tier": "plankton",
+      "aliases": [
+        "percent",
+        "percentage"
+      ],
+      "detail": "Literally 'per hundred' — the % symbol evolved from Italian 'per cento' ligature 'pc°'!"
     }
   ]
 }

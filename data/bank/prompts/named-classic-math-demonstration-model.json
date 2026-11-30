@@ -288,6 +288,15 @@
         "breaking spaghetti triangle"
       ],
       "detail": "Transferring unit-circle heights with dry spaghetti strands traces out y = sin x (or breaking spaghetti randomly gives P(triangle) = 1/4!)!"
+    },
+    {
+      "canonical": "Tangram (7-Piece Dissection Puzzle)",
+      "tier": "plankton",
+      "aliases": [
+        "tangram",
+        "tangrams"
+      ],
+      "detail": "Ancient Chinese 7-tans square dissection forming 13 convex polygons and thousands of silhouettes!"
     }
   ],
   "stripSuffixes": [
