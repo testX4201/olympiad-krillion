@@ -588,6 +588,25 @@
         "π"
       ],
       "detail": "Ratio of a circle's circumference to its diameter — ≈ 3.1415926535…!"
+    },
+    {
+      "canonical": "Laplacian (∇² / Δ)",
+      "tier": "too_clever",
+      "aliases": [
+        "laplacian",
+        "del squared"
+      ],
+      "detail": "Divergence of the gradient Δf = ∇²f = ∑ ∂²f/∂x_i²!"
+    },
+    {
+      "canonical": "Therefore (∴)",
+      "tier": "plankton",
+      "aliases": [
+        "therefore",
+        "three dots therefore",
+        "because"
+      ],
+      "detail": "Three-dot proof shorthand ∴ ('therefore') and ∵ ('because')!"
     }
   ]
 }

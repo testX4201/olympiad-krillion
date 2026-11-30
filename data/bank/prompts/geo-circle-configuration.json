@@ -258,6 +258,14 @@
         "bankoff triplet circle"
       ],
       "detail": "Third Archimedean circle in the arbelos, discovered by dentist-geometer Leon Bankoff in 1974!"
+    },
+    {
+      "canonical": "Malfatti Circles",
+      "tier": "schooler",
+      "aliases": [
+        "malfatti's problem"
+      ],
+      "detail": "Three mutually tangent circles inside a triangle, each tangent to two sides!"
     }
   ]
 }

@@ -287,6 +287,14 @@
         "poncelet points"
       ],
       "detail": "1-parameter family of circles ALL sharing the exact same radical axis!"
+    },
+    {
+      "canonical": "Director Circle",
+      "tier": "schooler",
+      "aliases": [
+        "orthoptic circle"
+      ],
+      "detail": "Locus of points from which two tangents to a conic or circle meet at 90°!"
     }
   ]
 }

@@ -264,6 +264,22 @@
         "aops vol 1"
       ],
       "detail": "Lehoczky & Rusczyk's classic AMC/AIME competition math bible."
+    },
+    {
+      "canonical": "Innumeracy",
+      "tier": "too_clever",
+      "aliases": [
+        "innumeracy by john allen paulos"
+      ],
+      "detail": "John Allen Paulos's bestselling classic on mathematical illiteracy and probability intuition!"
+    },
+    {
+      "canonical": "The Fractal Geometry of Nature",
+      "tier": "too_clever",
+      "aliases": [
+        "fractal geometry of nature"
+      ],
+      "detail": "Benoit Mandelbrot's landmark 1982 book introducing fractals to the world!"
     }
   ]
 }

@@ -315,6 +315,40 @@
         "apollonius circle construction"
       ],
       "detail": "Diameter connects the internal and external m : n division points of AB!"
+    },
+    {
+      "canonical": "Dropping a Perpendicular",
+      "tier": "plankton",
+      "aliases": [
+        "perpendicular from a point"
+      ],
+      "detail": "Euclid Book I Prop. 12: compass-and-straightedge perpendicular from an external point to a line!"
+    },
+    {
+      "canonical": "Parallel Line Through a Point",
+      "tier": "plankton",
+      "aliases": [
+        "parallel through a point",
+        "construct parallel line"
+      ],
+      "detail": "Euclid Book I Prop. 31: copying an alternate interior angle to draw a parallel line!"
+    },
+    {
+      "canonical": "Bisecting a Segment",
+      "tier": "plankton",
+      "aliases": [
+        "segment bisector",
+        "midpoint construction"
+      ],
+      "detail": "Intersecting two equal arcs centered at A and B to find the exact midpoint!"
+    },
+    {
+      "canonical": "Constructing an Equilateral Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "equilateral triangle construction"
+      ],
+      "detail": "Euclid's Elements Book I, Proposition 1 — the very first construction in history!"
     }
   ]
 }

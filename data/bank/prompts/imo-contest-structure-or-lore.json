@@ -275,6 +275,14 @@
         "deadlocked coordination"
       ],
       "detail": "When a Leader and Coordinator cannot agree on a student's score, the entire Jury votes to settle it!"
+    },
+    {
+      "canonical": "IMO Longlist",
+      "tier": "too_clever",
+      "aliases": [
+        "longlist"
+      ],
+      "detail": "The full set of ~150+ country proposals submitted before the Problem Selection Committee trims it to the Shortlist!"
     }
   ]
 }

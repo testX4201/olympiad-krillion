@@ -200,6 +200,15 @@
       "aliases": [
         "Angle addition formula"
       ]
+    },
+    {
+      "canonical": "Sum of Cubes Formula",
+      "tier": "plankton",
+      "aliases": [
+        "a^3 + b^3",
+        "nicomachus cubes"
+      ],
+      "detail": "a³ + b³ = (a + b)(a² − ab + b²) and 1³ + … + n³ = (n(n+1)/2)²!"
     }
   ]
 }

@@ -274,6 +274,15 @@
         "normal approximation"
       ],
       "detail": "Approximates sums of independent random variables by a Normal distribution."
+    },
+    {
+      "canonical": "Taylor Series Approximation",
+      "tier": "plankton",
+      "aliases": [
+        "taylor series",
+        "maclaurin series"
+      ],
+      "detail": "Local polynomial approximation f(a) + f'(a)(x−a) + f''(a)(x−a)²/2! + …!"
     }
   ]
 }

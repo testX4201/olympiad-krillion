@@ -261,6 +261,41 @@
         "incenter = -(uv+vw+wu)"
       ],
       "detail": "Set a = u², b = v², c = w² on the unit circle: arc midpoints are −vw, −wu, −uv and I = −(uv + vw + wu)!"
+    },
+    {
+      "canonical": "Orthocenter Formula (Unit Circle)",
+      "tier": "plankton",
+      "aliases": [
+        "orthocenter formula"
+      ],
+      "detail": "When ΔABC lies on the unit circle, the orthocenter is simply h = a + b + c!"
+    },
+    {
+      "canonical": "Circumcenter Formula",
+      "tier": "plankton",
+      "aliases": [
+        "circumcenter complex formula",
+        "circumcenter barycentric"
+      ],
+      "detail": "O = 0 on the unit circle, or (a²S_A : b²S_B : c²S_C) in barycentric coordinates!"
+    },
+    {
+      "canonical": "Complex Rotation Formula",
+      "tier": "plankton",
+      "aliases": [
+        "rotation by i",
+        "complex rotation"
+      ],
+      "detail": "Rotating z around center c by angle θ: c + (z − c) e^{iθ} (multiply by i for 90°!)!"
+    },
+    {
+      "canonical": "Euler Line Formula",
+      "tier": "plankton",
+      "aliases": [
+        "og = 1/3 oh",
+        "h = 3g - 2o"
+      ],
+      "detail": "H − O = 3(G − O) — instant vector/complex relation tying O, G, and H!"
     }
   ]
 }

@@ -193,6 +193,23 @@
         "maa math horizons"
       ],
       "detail": "MAA's accessible undergraduate and high-school mathematics magazine."
+    },
+    {
+      "canonical": "American Mathematical Monthly",
+      "tier": "too_clever",
+      "aliases": [
+        "the monthly",
+        "amm"
+      ],
+      "detail": "MAA's iconic problem-solving journal since 1894 (home of the famous Monthly Problems section!)!"
+    },
+    {
+      "canonical": "Flatland",
+      "tier": "plankton",
+      "aliases": [
+        "flatland a romance of many dimensions"
+      ],
+      "detail": "Edwin Abbott's 1884 satirical novella about A. Square discovering the 3rd dimension!"
     }
   ]
 }
