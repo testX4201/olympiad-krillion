@@ -206,6 +206,48 @@
       "aliases": [
         "Godel completeness theorem"
       ]
+    },
+    {
+      "canonical": "Principle of Explosion",
+      "tier": "schooler",
+      "aliases": [
+        "ex falso quodlibet",
+        "explosion"
+      ],
+      "detail": "From a contradiction (P and not P), any statement follows."
+    },
+    {
+      "canonical": "Universal Instantiation",
+      "tier": "rare",
+      "aliases": [
+        "universal elimination"
+      ],
+      "detail": "From ∀x P(x), infer P(c) for any specific term c."
+    },
+    {
+      "canonical": "Existential Generalization",
+      "tier": "rare",
+      "aliases": [
+        "existential introduction"
+      ],
+      "detail": "From P(c), infer ∃x P(x)."
+    },
+    {
+      "canonical": "Reductio ad Absurdum",
+      "tier": "plankton",
+      "aliases": [
+        "proof by contradiction",
+        "reductio"
+      ],
+      "detail": "Assuming ¬P and deriving a contradiction proves P."
+    },
+    {
+      "canonical": "Deduction Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "conditional proof"
+      ],
+      "detail": "If A ⊢ B then ⊢ A → B."
     }
   ]
 }

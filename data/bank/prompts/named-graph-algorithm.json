@@ -54,12 +54,18 @@
     {
       "canonical": "Bellman-Ford",
       "tier": "too_clever",
-      "detail": "Single-source shortest paths handling negative edge weights and cycle detection."
+      "detail": "Single-source shortest paths handling negative edge weights and cycle detection.",
+      "aliases": [
+        "bellman-ford algorithm"
+      ]
     },
     {
       "canonical": "Floyd-Warshall",
       "tier": "too_clever",
-      "detail": "O(V^3) dynamic programming for all-pairs shortest paths."
+      "detail": "O(V^3) dynamic programming for all-pairs shortest paths.",
+      "aliases": [
+        "floyd-warshall algorithm"
+      ]
     },
     {
       "canonical": "Topological Sort",
@@ -80,12 +86,18 @@
     {
       "canonical": "Ford-Fulkerson",
       "tier": "schooler",
-      "detail": "Augmenting-path method for maximum network flow."
+      "detail": "Augmenting-path method for maximum network flow.",
+      "aliases": [
+        "ford-fulkerson algorithm"
+      ]
     },
     {
       "canonical": "Edmonds-Karp",
       "tier": "schooler",
-      "detail": "BFS-based Ford-Fulkerson running in O(VE^2)."
+      "detail": "BFS-based Ford-Fulkerson running in O(VE^2).",
+      "aliases": [
+        "edmonds-karp algorithm"
+      ]
     },
     {
       "canonical": "Kahn's Algorithm",
@@ -127,7 +139,10 @@
     {
       "canonical": "Hopcroft-Karp",
       "tier": "rare",
-      "detail": "O(E sqrt(V)) maximum cardinality bipartite matching."
+      "detail": "O(E sqrt(V)) maximum cardinality bipartite matching.",
+      "aliases": [
+        "hopcroft-karp algorithm"
+      ]
     },
     {
       "canonical": "Hierholzer's Algorithm",

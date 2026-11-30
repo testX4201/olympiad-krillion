@@ -175,6 +175,15 @@
       "canonical": "Tutte Polynomial",
       "tier": "deep_cut",
       "detail": "Two-variable graph polynomial generalizing chromatic and flow polynomials."
+    },
+    {
+      "canonical": "Line Graph",
+      "tier": "rare",
+      "aliases": [
+        "edge graph",
+        "l(g)"
+      ],
+      "detail": "Graph whose vertices represent edges of G, adjacent when sharing an endpoint."
     }
   ]
 }
