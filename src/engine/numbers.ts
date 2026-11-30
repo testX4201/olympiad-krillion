@@ -2940,4 +2940,28 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = 3^${k} + 1.`);
     },
   },
+
+  pow5_plus_one: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 6n) return no('Numbers of the form 5ᵏ + 1 (k ≥ 1) start at 6 (6, 26, 126, 626, 3126, …).');
+      let m = n - 1n, k = 0n;
+      while (m % 5n === 0n) { m /= 5n; k++; }
+      if (m !== 1n || k < 1n) return no(`${n} − 1 = ${n - 1n} is not a positive power of 5.`);
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 7n ? 'too_clever' : k <= 11n ? 'schooler' : k <= 17n ? 'rare' : k <= 28n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 5^${k} + 1.`);
+    },
+  },
+
+  pow5_minus_one: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 4n) return no('Numbers of the form 5ᵏ − 1 (k ≥ 1) start at 4 (4, 24, 124, 624, 3124, …).');
+      let m = n + 1n, k = 0n;
+      while (m % 5n === 0n) { m /= 5n; k++; }
+      if (m !== 1n || k < 1n) return no(`${n} + 1 = ${n + 1n} is not a positive power of 5.`);
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 7n ? 'too_clever' : k <= 11n ? 'schooler' : k <= 17n ? 'rare' : k <= 28n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 5^${k} − 1.`);
+    },
+  },
 };

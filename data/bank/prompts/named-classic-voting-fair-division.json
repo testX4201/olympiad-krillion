@@ -1,0 +1,287 @@
+{
+  "id": "named-classic-voting-fair-division",
+  "title": "Name a classic voting theory, fair division, or social choice concept",
+  "scopeNote": "Voting systems, paradoxes, impossibility theorems, apportionment methods, or cake-cutting / fair division protocols.",
+  "sourceLabel": "Curated social choice & fair division bank",
+  "placeholder": "e.g. Arrow's Impossibility Theorem",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Arrow's Impossibility Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "arrow's theorem",
+        "arrows impossibility"
+      ],
+      "detail": "No ranked voting system for ≥ 3 candidates satisfies unanimity, IIA, and non-dictatorship!"
+    },
+    {
+      "canonical": "Condorcet Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "voting paradox",
+        "condorcet cycle"
+      ],
+      "detail": "Transitive individual preferences can produce a cyclic collective majority A > B > C > A!"
+    },
+    {
+      "canonical": "Condorcet Winner",
+      "tier": "plankton",
+      "aliases": [
+        "condorcet criterion",
+        "condorcet method"
+      ],
+      "detail": "Candidate who beats every other candidate in a one-on-one head-to-head runoff!"
+    },
+    {
+      "canonical": "Borda Count",
+      "tier": "plankton",
+      "aliases": [
+        "borda"
+      ],
+      "detail": "Point-based ranked voting awarding n−1, n−2, …, 0 points by rank!"
+    },
+    {
+      "canonical": "Ranked-Choice Voting (IRV)",
+      "tier": "plankton",
+      "aliases": [
+        "instant runoff voting",
+        "irv",
+        "ranked choice voting",
+        "alternative vote"
+      ],
+      "detail": "Iteratively eliminate the last-place candidate and transfer their ballots until someone hits >50%!"
+    },
+    {
+      "canonical": "Plurality Voting (First-Past-the-Post)",
+      "tier": "plankton",
+      "aliases": [
+        "plurality",
+        "first past the post",
+        "fptp"
+      ],
+      "detail": "Each voter picks one candidate; the most votes wins — vulnerable to the spoiler effect!"
+    },
+    {
+      "canonical": "Approval Voting",
+      "tier": "plankton",
+      "aliases": [
+        "approval"
+      ],
+      "detail": "Voters approve any subset of candidates; highest approval count wins!"
+    },
+    {
+      "canonical": "Majority Rule",
+      "tier": "plankton",
+      "aliases": [
+        "simple majority",
+        "may's theorem"
+      ],
+      "detail": "Unique anonymous, neutral, positively responsive 2-candidate rule (May's Theorem)!"
+    },
+    {
+      "canonical": "Gerrymandering",
+      "tier": "plankton",
+      "aliases": [
+        "packing and cracking",
+        "efficiency gap"
+      ],
+      "detail": "Manipulating district boundaries to skew seat share far from vote share!"
+    },
+    {
+      "canonical": "Spoiler Effect",
+      "tier": "plankton",
+      "aliases": [
+        "vote splitting"
+      ],
+      "detail": "Adding a losing candidate flips the winner between two other candidates!"
+    },
+    {
+      "canonical": "Independence of Irrelevant Alternatives (IIA)",
+      "tier": "too_clever",
+      "aliases": [
+        "iia",
+        "independence of irrelevant alternatives"
+      ],
+      "detail": "Whether X beats Y shouldn't change when a third candidate Z enters or leaves!"
+    },
+    {
+      "canonical": "Gibbard-Satterthwaite Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "gibbard-satterthwaite",
+        "strategyproofness"
+      ],
+      "detail": "Every non-dictatorial voting rule with ≥ 3 outcomes is vulnerable to tactical voting!"
+    },
+    {
+      "canonical": "Tactical Voting",
+      "tier": "plankton",
+      "aliases": [
+        "strategic voting"
+      ],
+      "detail": "Misrepresenting your true preference to secure a better election outcome!"
+    },
+    {
+      "canonical": "Median Voter Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "median voter",
+        "single-peaked preferences"
+      ],
+      "detail": "Under single-peaked 1D preferences, the median voter's ideal point is always a Condorcet winner!"
+    },
+    {
+      "canonical": "Alabama Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "apportionment paradox"
+      ],
+      "detail": "Increasing total House seats under Hamilton's method can paradoxically CAUSE a state to lose a seat!"
+    },
+    {
+      "canonical": "Huntington-Hill Method",
+      "tier": "schooler",
+      "aliases": [
+        "equal proportions method"
+      ],
+      "detail": "Geometric-mean priority divisor method used to apportion the US House of Representatives since 1941!"
+    },
+    {
+      "canonical": "D'Hondt Method (Jefferson Method)",
+      "tier": "too_clever",
+      "aliases": [
+        "d'hondt",
+        "jefferson method",
+        "highest averages"
+      ],
+      "detail": "Proportional seat allocation dividing vote totals by 1, 2, 3, …!"
+    },
+    {
+      "canonical": "Sainte-Laguë Method (Webster Method)",
+      "tier": "schooler",
+      "aliases": [
+        "sainte-lague",
+        "webster method"
+      ],
+      "detail": "Odd-divisor (1, 3, 5, …) proportional seat allocation minimizing bias toward large parties!"
+    },
+    {
+      "canonical": "Hamilton Method (Largest Remainder)",
+      "tier": "too_clever",
+      "aliases": [
+        "hamilton method",
+        "largest remainder method"
+      ],
+      "detail": "Give each state its floor quota, then assign remaining seats by largest fractional remainders!"
+    },
+    {
+      "canonical": "Cake-Cutting Problem",
+      "tier": "plankton",
+      "aliases": [
+        "fair division",
+        "cake cutting"
+      ],
+      "detail": "Dividing a heterogeneous resource fairly among n players with different valuations!"
+    },
+    {
+      "canonical": "I Cut, You Choose",
+      "tier": "plankton",
+      "aliases": [
+        "divide and choose",
+        "cut and choose"
+      ],
+      "detail": "Ancient 2-player proportional & envy-free cake-cutting protocol!"
+    },
+    {
+      "canonical": "Envy-Free Division",
+      "tier": "too_clever",
+      "aliases": [
+        "envy-freeness",
+        "envy free"
+      ],
+      "detail": "Every player values their own piece at least as highly as every other player's piece!"
+    },
+    {
+      "canonical": "Proportional Division",
+      "tier": "too_clever",
+      "aliases": [
+        "proportionality",
+        "dubins-spanier"
+      ],
+      "detail": "Each of n players receives a piece worth at least 1/n of the whole in their own eyes!"
+    },
+    {
+      "canonical": "Selfridge-Conway Procedure",
+      "tier": "rare",
+      "aliases": [
+        "selfridge-conway",
+        "3-player envy-free"
+      ],
+      "detail": "Classic discrete envy-free cake-cutting protocol for 3 players (at most 5 cuts)!"
+    },
+    {
+      "canonical": "Sperner's Lemma Rental Harmony",
+      "tier": "rare",
+      "aliases": [
+        "rental harmony",
+        "su's rental harmony"
+      ],
+      "detail": "Francis Su's Sperner-lemma algorithm dividing rent & rooms envy-freely among n roommates!"
+    },
+    {
+      "canonical": "Shapley-Shubik Power Index",
+      "tier": "schooler",
+      "aliases": [
+        "shapley-shubik",
+        "pivotal voter"
+      ],
+      "detail": "Fraction of all n! voter orderings in which a voter's ballot pushes a coalition over the quota!"
+    },
+    {
+      "canonical": "Banzhaf Power Index",
+      "tier": "schooler",
+      "aliases": [
+        "banzhaf",
+        "penrose-banzhaf"
+      ],
+      "detail": "Fraction of winning coalitions where a voter is critical (leaving turns a win into a loss)!"
+    },
+    {
+      "canonical": "Single Transferable Vote (STV)",
+      "tier": "too_clever",
+      "aliases": [
+        "stv",
+        "droop quota"
+      ],
+      "detail": "Multi-winner proportional ranked-choice system transferring surplus votes above the Droop quota!"
+    },
+    {
+      "canonical": "Schulze Method",
+      "tier": "rare",
+      "aliases": [
+        "beatpath method"
+      ],
+      "detail": "Widest-path graph algorithm finding a Condorcet-consistent winner (used by Wikipedia & Debian)!"
+    },
+    {
+      "canonical": "Balinski-Young Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "balinski-young"
+      ],
+      "detail": "No apportionment method can simultaneously satisfy quota and avoid all population paradoxes!"
+    },
+    {
+      "canonical": "Aziz-Mackenzie Protocol",
+      "tier": "krillion",
+      "aliases": [
+        "aziz-mackenzie",
+        "bounded envy-free cake cutting"
+      ],
+      "detail": "2016 breakthrough giving the first bounded discrete envy-free cake-cutting algorithm for ANY n players!"
+    }
+  ]
+}
