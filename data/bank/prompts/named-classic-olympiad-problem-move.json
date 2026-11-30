@@ -81,7 +81,8 @@
         "reduce mod n",
         "check mod 4",
         "check mod 3",
-        "check mod 8"
+        "check mod 8",
+        "take mod p"
       ],
       "detail": "Check squares mod 4 (0 or 1!) or cubes mod 9 (0, ±1!) to kill Diophantine equations in 2 lines!"
     },
@@ -147,7 +148,8 @@
       "tier": "plankton",
       "aliases": [
         "double counting",
-        "bijection"
+        "bijection",
+        "double count"
       ],
       "detail": "Count the same set of pairs by rows and by columns to get an instant identity or bound!"
     },
