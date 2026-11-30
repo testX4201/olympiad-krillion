@@ -143,7 +143,8 @@
       "canonical": "Difference of Squares Trick",
       "tier": "plankton",
       "aliases": [
-        "(a+b)(a-b) mental math"
+        "(a+b)(a-b) mental math",
+        "difference of squares"
       ],
       "detail": "Multiply 47 × 53 as 50² − 3² = 2491 in one second!"
     },
@@ -151,7 +152,8 @@
       "canonical": "Multiplying by 11",
       "tier": "plankton",
       "aliases": [
-        "11 multiplication trick"
+        "11 multiplication trick",
+        "multiply by 11"
       ],
       "detail": "Add adjacent digits (e.g. 34 × 11 = 374)."
     },
@@ -160,7 +162,8 @@
       "tier": "plankton",
       "aliases": [
         "gauss sum trick",
-        "pairing first and last"
+        "pairing first and last",
+        "gauss pairing"
       ],
       "detail": "Pair 1 + 100, 2 + 99, … to sum arithmetic series instantly!"
     },

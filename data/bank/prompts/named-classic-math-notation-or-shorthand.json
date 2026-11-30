@@ -189,7 +189,8 @@
       "aliases": [
         "asymptotic notation",
         "little-o",
-        "big-theta"
+        "big-theta",
+        "big-o"
       ],
       "detail": "Describes upper-bound growth rate f(n) = O(g(n))."
     },
@@ -277,6 +278,15 @@
         "chained arrow notation"
       ],
       "detail": "a → b → c → d — vastly outgrows Knuth up-arrows!"
+    },
+    {
+      "canonical": "Integral",
+      "tier": "plankton",
+      "aliases": [
+        "integral sign",
+        "∫"
+      ],
+      "detail": "Leibniz's elongated S denoting integration ∫ f(x) dx."
     }
   ]
 }
