@@ -31,7 +31,8 @@
       "tier": "plankton",
       "aliases": [
         "sum of squares formula",
-        "n(n+1)(2n+1)/6"
+        "n(n+1)(2n+1)/6",
+        "sum of squares"
       ],
       "detail": "1² + 2² + … + n² = n(n + 1)(2n + 1)/6!"
     },
@@ -40,7 +41,8 @@
       "tier": "plankton",
       "aliases": [
         "nicomachus's theorem",
-        "sum of cubes formula"
+        "sum of cubes formula",
+        "sum of cubes"
       ],
       "detail": "1³ + 2³ + … + n³ = (1 + 2 + … + n)² = [n(n+1)/2]²!"
     },

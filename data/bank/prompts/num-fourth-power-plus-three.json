@@ -1,0 +1,81 @@
+{
+  "id": "num-fourth-power-plus-three",
+  "title": "Write down a number of the form k⁴ + 3 (k ≥ 1)",
+  "scopeNote": "4, 19, 84, 259, 628, 1299, 2404, 4099, 6564, 10003, …",
+  "placeholder": "e.g. 4, 19, 84, 259, 628, 1299, 10003...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "fourth_power_plus_three",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 5 (4, 19, 84, 259, 628)",
+    "too_clever": "6 ≤ k ≤ 12",
+    "schooler": "13 ≤ k ≤ 30",
+    "rare": "31 ≤ k ≤ 100",
+    "deep_cut": "101 ≤ k ≤ 500",
+    "krillion": "k > 500"
+  },
+  "answers": [
+    {
+      "canonical": "4",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1⁴ + 3 = 2²."
+    },
+    {
+      "canonical": "19",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁴ + 3 (prime!)."
+    },
+    {
+      "canonical": "84",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3⁴ + 3."
+    },
+    {
+      "canonical": "259",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4⁴ + 3 = 7 × 37."
+    },
+    {
+      "canonical": "628",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5⁴ + 3."
+    },
+    {
+      "canonical": "10003",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "10⁴ + 3."
+    },
+    {
+      "canonical": "160003",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "20⁴ + 3."
+    },
+    {
+      "canonical": "6250003",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "50⁴ + 3."
+    },
+    {
+      "canonical": "1600000003",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "200⁴ + 3."
+    },
+    {
+      "canonical": "1000000000003",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1000⁴ + 3."
+    }
+  ]
+}

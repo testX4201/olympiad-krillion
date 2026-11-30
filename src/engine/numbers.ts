@@ -2690,4 +2690,46 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 64 positive divisors.`);
     },
   },
+
+  fourth_power_plus_three: {
+    arity: 1, max: 10n ** 32n,
+    judge: ([n]) => {
+      if (n < 4n) return no('Numbers of the form k⁴ + 3 (k ≥ 1) start at 4 (4, 19, 84, 259, 628, …).');
+      const m = n - 3n;
+      const s = isqrt(m);
+      if (s * s !== m) return no(`${n} − 3 = ${m} is not a 4th power.`);
+      const r = isqrt(s);
+      if (r * r !== s || r < 1n) return no(`${n} − 3 = ${m} is not a positive 4th power.`);
+      const tier: Tier = r <= 5n ? 'plankton' : r <= 12n ? 'too_clever' : r <= 30n ? 'schooler' : r <= 100n ? 'rare' : r <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${r}⁴ + 3.`);
+    },
+  },
+
+  fourth_power_minus_three: {
+    arity: 1, max: 10n ** 32n,
+    judge: ([n]) => {
+      if (n < 13n) return no('Numbers of the form k⁴ − 3 (k ≥ 2) start at 13 (13, 78, 253, 622, 1293, …).');
+      const m = n + 3n;
+      const s = isqrt(m);
+      if (s * s !== m) return no(`${n} + 3 = ${m} is not a 4th power ≥ 16.`);
+      const r = isqrt(s);
+      if (r * r !== s || r < 2n) return no(`${n} + 3 = ${m} is not a 4th power ≥ 16.`);
+      const tier: Tier = r <= 5n ? 'plankton' : r <= 12n ? 'too_clever' : r <= 30n ? 'schooler' : r <= 100n ? 'rare' : r <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${r}⁴ − 3.`);
+    },
+  },
+
+  eighty_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 15120n) return no('Smallest positive integer with 80 positive divisors is 15120 = 2⁴ × 3³ × 5 × 7.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 80) return no(`${n} has ${tau} positive divisors, not 80.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 40000n ? 'plankton' : n <= 200000n ? 'too_clever' : n <= 2000000n ? 'schooler' : n <= 25000000n ? 'rare' : n <= 500000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 80 positive divisors.`);
+    },
+  },
 };

@@ -81,7 +81,8 @@
         "nyquist rate",
         "sampling theorem",
         "nyquist frequency",
-        "nyquist-shannon"
+        "nyquist-shannon",
+        "nyquist-shannon sampling"
       ],
       "detail": "You can reconstruct a band-limited signal PERFECTLY if you sample at ≥ 2× its highest frequency!"
     },
