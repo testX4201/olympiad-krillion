@@ -240,6 +240,22 @@
         "right-truncatable prime"
       ],
       "detail": "Prime that stays prime as you strip digits from the left or right (largest right-truncatable in base 10 is 73939133)!"
+    },
+    {
+      "canonical": "Pythagorean Prime (p ≡ 1 mod 4)",
+      "tier": "too_clever",
+      "aliases": [
+        "pythagorean prime"
+      ],
+      "detail": "Odd prime expressible as a sum of two squares a² + b² (5, 13, 17, 29, 37, …)!"
+    },
+    {
+      "canonical": "Brazilian Prime ((b^k − 1)/(b − 1) in some base b)",
+      "tier": "deep_cut",
+      "aliases": [
+        "brazilian prime"
+      ],
+      "detail": "Prime that is a repunit 11…1 (≥ 3 digits) in some base b ≥ 2 (starts 7, 13, 31, 43, 73, …)!"
     }
   ]
 }

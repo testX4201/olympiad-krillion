@@ -368,6 +368,23 @@
       "canonical": "Birthday Paradox",
       "tier": "plankton",
       "detail": "Just 23 people give a >50% chance that two share a birthday!"
+    },
+    {
+      "canonical": "Monkey and the Coconuts",
+      "tier": "schooler",
+      "aliases": [
+        "monkey and coconuts",
+        "the monkey and the coconuts"
+      ],
+      "detail": "Ben Ames Williams / Martin Gardner classic solved effortlessly with −4 'blue coconuts' modulo 5⁵!"
+    },
+    {
+      "canonical": "Kirkman's Schoolgirl Problem",
+      "tier": "rare",
+      "aliases": [
+        "kirkman schoolgirl problem"
+      ],
+      "detail": "15 schoolgirls walking in 5 rows of 3 for 7 days so every pair walks together exactly once!"
     }
   ]
 }

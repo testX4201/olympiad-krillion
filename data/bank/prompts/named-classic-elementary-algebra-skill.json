@@ -314,6 +314,41 @@
         "expanding parentheses"
       ],
       "detail": "Expanding a(b + c) = ab + ac!"
+    },
+    {
+      "canonical": "Zero Product Property (ab = 0 ⇒ a = 0 or b = 0)",
+      "tier": "plankton",
+      "aliases": [
+        "zero product property"
+      ],
+      "detail": "Why factoring a polynomial equal to zero immediately yields all its roots!"
+    },
+    {
+      "canonical": "Checking for Extraneous Solutions",
+      "tier": "plankton",
+      "aliases": [
+        "extraneous solutions",
+        "check extraneous roots"
+      ],
+      "detail": "Always plug roots back into radical, rational, and logarithmic equations after squaring or clearing denominators!"
+    },
+    {
+      "canonical": "Vieta's Formulas",
+      "tier": "plankton",
+      "aliases": [
+        "vietas formulas",
+        "vieta"
+      ],
+      "detail": "Sum of roots = −b/a and product of roots = c/a without ever using the quadratic formula!"
+    },
+    {
+      "canonical": "Sum and Difference of Cubes",
+      "tier": "plankton",
+      "aliases": [
+        "sum of cubes",
+        "difference of cubes"
+      ],
+      "detail": "a³ ± b³ = (a ± b)(a² ∓ ab + b²)!"
     }
   ],
   "stripSuffixes": [

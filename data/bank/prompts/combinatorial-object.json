@@ -437,6 +437,29 @@
         "kirkman schoolgirl problem"
       ],
       "detail": "Resolvable Steiner triple system S(2, 3, 6k+3) — classic 15 schoolgirls walking in 5 rows of 3 for 7 days!"
+    },
+    {
+      "canonical": "Motzkin Path",
+      "tier": "schooler",
+      "aliases": [
+        "motzkin paths"
+      ],
+      "detail": "Lattice path from (0,0) to (n,0) staying ≥ 0 using up (1,1), flat (1,0), and down (1,−1) steps!"
+    },
+    {
+      "canonical": "Alternating Permutation (Zigzag Permutation)",
+      "tier": "schooler",
+      "aliases": [
+        "alternating permutation",
+        "zigzag permutation"
+      ],
+      "detail": "Permutation with a₁ < a₂ > a₃ < a₄ > … counted by the Euler zigzag numbers (EGF sec x + tan x)!"
+    },
+    {
+      "canonical": "Stirling Permutation",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Permutation of {1,1,2,2,…,n,n} where every number between the two copies of k is > k!"
     }
   ]
 }

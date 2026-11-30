@@ -324,6 +324,15 @@
         "fujimoto method"
       ],
       "detail": "Iterative pinch-and-halve origami algorithm converging exponentially fast to 1/(2k+1)!"
+    },
+    {
+      "canonical": "Mountain–Valley Assignment",
+      "tier": "too_clever",
+      "aliases": [
+        "mountain-valley assignment",
+        "mv assignment"
+      ],
+      "detail": "Labeling every crease mountain or valley — deciding flat-foldability is NP-complete (Bern & Hayes)!"
     }
   ],
   "stripSuffixes": [

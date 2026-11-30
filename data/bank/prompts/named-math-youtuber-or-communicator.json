@@ -321,6 +321,42 @@
         "tokieda"
       ],
       "detail": "Stanford mathematician famous for mind-blowing tabletop math-physics toys on Numberphile!"
+    },
+    {
+      "canonical": "Ben Orlin (Math with Bad Drawings)",
+      "tier": "too_clever",
+      "aliases": [
+        "ben orlin",
+        "math with bad drawings"
+      ],
+      "detail": "Beloved math teacher, cartoonist, and author of 'Math with Bad Drawings' & 'Change Is the Only Constant'!"
+    },
+    {
+      "canonical": "James Tanton (Exploding Dots / Global Math Project)",
+      "tier": "too_clever",
+      "aliases": [
+        "james tanton",
+        "exploding dots"
+      ],
+      "detail": "MAA Mathematician-at-Large famous for Exploding Dots and joyous school/olympiad problem solving!"
+    },
+    {
+      "canonical": "Tanya Khovanova",
+      "tier": "schooler",
+      "aliases": [
+        "khovanova"
+      ],
+      "detail": "MIT PRIMES head mentor, former IMO medalist, and prolific math-puzzle blogger!"
+    },
+    {
+      "canonical": "Alexander Bogomolny (Cut-the-Knot)",
+      "tier": "schooler",
+      "aliases": [
+        "alexander bogomolny",
+        "cut the knot",
+        "cut-the-knot"
+      ],
+      "detail": "Creator of Cut-the-Knot.org, housing over 100 proofs of the Pythagorean theorem and thousands of geometry gems!"
     }
   ]
 }

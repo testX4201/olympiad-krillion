@@ -257,6 +257,14 @@
         "l-tromino tiling"
       ],
       "detail": "Golomb's induction gem: any 2^n × 2^n chessboard with one square removed can be tiled by L-trominoes!"
+    },
+    {
+      "canonical": "Peg Solitaire",
+      "tier": "plankton",
+      "aliases": [
+        "hi-q"
+      ],
+      "detail": "33-hole cross board jump-capture puzzle analyzed via Conway's pagoda-function invariant!"
     }
   ],
   "matchMode": "text",

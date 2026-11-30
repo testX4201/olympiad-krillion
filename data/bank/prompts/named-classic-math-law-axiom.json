@@ -263,6 +263,15 @@
         "ad"
       ],
       "detail": "Alternative to the Axiom of Choice asserting EVERY infinite two-player game has a winning strategy!"
+    },
+    {
+      "canonical": "Principle of Mathematical Induction",
+      "tier": "plankton",
+      "aliases": [
+        "mathematical induction",
+        "induction"
+      ],
+      "detail": "Peano's fifth axiom: P(0) and (P(n) ⇒ P(n+1)) implies ∀n P(n)!"
     }
   ],
   "stripSuffixes": [

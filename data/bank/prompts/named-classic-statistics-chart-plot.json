@@ -460,6 +460,38 @@
       "tier": "schooler",
       "aliases": [],
       "detail": "Plots cumulative income/wealth share against population share — twice the area to the diagonal is the Gini coefficient!"
+    },
+    {
+      "canonical": "P–P Plot (Probability–Probability Plot)",
+      "tier": "schooler",
+      "aliases": [
+        "p-p plot",
+        "pp plot"
+      ],
+      "detail": "Plots two empirical/theoretical CDFs against each other on [0, 1]² to check distributional fit!"
+    },
+    {
+      "canonical": "Forest Plot (Blobbogram)",
+      "tier": "schooler",
+      "aliases": [
+        "forest plot"
+      ],
+      "detail": "Meta-analysis chart displaying point estimates and confidence intervals across multiple studies!"
+    },
+    {
+      "canonical": "Funnel Plot",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Scatter plot of study effect size vs precision/sample size to detect publication bias!"
+    },
+    {
+      "canonical": "Andrews Plot (Fourier Curve Plot)",
+      "tier": "deep_cut",
+      "aliases": [
+        "andrews plot",
+        "andrews curve"
+      ],
+      "detail": "Maps each high-dimensional observation to a Fourier curve on [−π, π] preserving Euclidean L² distances!"
     }
   ],
   "stripSuffixes": [

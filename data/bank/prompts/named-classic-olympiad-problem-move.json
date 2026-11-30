@@ -378,6 +378,42 @@
         "spiral similarity"
       ],
       "detail": "Rotation + homothety sending segment AB to CD — unlocks half of IMO geometry!"
+    },
+    {
+      "canonical": "Tangent Line Method (Jensen / Local Linear Bound)",
+      "tier": "schooler",
+      "aliases": [
+        "tangent line method",
+        "tangent line trick"
+      ],
+      "detail": "Bound f(x) ≥ f(a) + f'(a)(x − a) to crush symmetric olympiad inequalities when Jensen fails!"
+    },
+    {
+      "canonical": "p, q, r Method (Elementary Symmetric Substitution)",
+      "tier": "schooler",
+      "aliases": [
+        "p,q,r method",
+        "pqr method",
+        "pqr"
+      ],
+      "detail": "Express a 3-variable symmetric inequality in p = a+b+c, q = ab+bc+ca, r = abc and apply Schur!"
+    },
+    {
+      "canonical": "Radical Axis / Radical Center",
+      "tier": "too_clever",
+      "aliases": [
+        "radical axis",
+        "radical center"
+      ],
+      "detail": "Prove three chords/lines concur by spotting them as the pairwise radical axes of three circles!"
+    },
+    {
+      "canonical": "Miquel Point (Spiral Similarity Center)",
+      "tier": "too_clever",
+      "aliases": [
+        "miquel point"
+      ],
+      "detail": "Common intersection of four circumcircles of a complete quadrilateral — center of spiral similarity!"
     }
   ]
 }

@@ -204,6 +204,36 @@
         "linear graph"
       ],
       "detail": "Tree P_n with two endpoints of degree 1 and all internal vertices of degree 2!"
+    },
+    {
+      "canonical": "Interval Graph",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Intersection graph of intervals on the real line — chordal, perfect, and linear-time colorable!"
+    },
+    {
+      "canonical": "Split Graph",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Graph whose vertices partition into a clique and an independent set!"
+    },
+    {
+      "canonical": "Threshold Graph",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Constructed from a single vertex by repeatedly adding an isolated vertex or a dominating vertex!"
+    },
+    {
+      "canonical": "Permutation Graph",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Edges represent inversions of a permutation — always comparability and co-comparability!"
+    },
+    {
+      "canonical": "Comparability Graph",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Undirected graph admitting a transitive orientation (comparability relation of a poset)!"
     }
   ],
   "stripSuffixes": [

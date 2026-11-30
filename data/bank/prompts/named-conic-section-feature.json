@@ -384,6 +384,14 @@
       "tier": "too_clever",
       "aliases": [],
       "detail": "Line segment connecting the two vertices of a hyperbola (length 2a)!"
+    },
+    {
+      "canonical": "Conjugate Axis (of a Hyperbola)",
+      "tier": "too_clever",
+      "aliases": [
+        "conjugate axis"
+      ],
+      "detail": "Segment of length 2b perpendicular to the transverse axis through the center of a hyperbola!"
     }
   ]
 }

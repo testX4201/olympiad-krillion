@@ -275,6 +275,23 @@
         "quadratic first-order ode"
       ],
       "detail": "y' = q_0(x) + q_1(x) y + q_2(x) y² — converts to a second-order linear ODE!"
+    },
+    {
+      "canonical": "Markov Equation (x² + y² + z² = 3xyz)",
+      "tier": "schooler",
+      "aliases": [
+        "markov equation",
+        "markoff equation"
+      ],
+      "detail": "Iconic Vieta-jumping Diophantine equation generating the infinite binary tree of Markov triples!"
+    },
+    {
+      "canonical": "Exponential Diophantine Equation (Catalan / Pillai)",
+      "tier": "too_clever",
+      "aliases": [
+        "exponential diophantine equation"
+      ],
+      "detail": "Integer equation with unknowns in exponents — solved via LTE, Zsigmondy, and Mihăilescu's theorem!"
     }
   ],
   "stripSuffixes": [

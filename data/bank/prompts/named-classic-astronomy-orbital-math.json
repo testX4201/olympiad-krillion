@@ -277,6 +277,40 @@
         "kolmogorov-arnold-moser theorem"
       ],
       "detail": "Explains why most quasi-periodic planetary orbits survive small mutual gravitational perturbations instead of going chaotic!"
+    },
+    {
+      "canonical": "Argument of Periapsis (ω)",
+      "tier": "schooler",
+      "aliases": [
+        "argument of periapsis",
+        "argument of perigee"
+      ],
+      "detail": "Keplerian orbital angle from the ascending node to the point of closest approach!"
+    },
+    {
+      "canonical": "Longitude of Ascending Node (Ω)",
+      "tier": "schooler",
+      "aliases": [
+        "longitude of ascending node"
+      ],
+      "detail": "Keplerian angle orienting where an orbit crosses the reference plane going north!"
+    },
+    {
+      "canonical": "Specific Orbital Energy (ε = −μ / (2a))",
+      "tier": "too_clever",
+      "aliases": [
+        "specific orbital energy"
+      ],
+      "detail": "v²/2 − μ/r = −μ/(2a) — depends solely on the semi-major axis a!"
+    },
+    {
+      "canonical": "Jacobi Integral (Tisserand Constant)",
+      "tier": "deep_cut",
+      "aliases": [
+        "jacobi integral",
+        "jacobi constant"
+      ],
+      "detail": "The only conserved quantity in the circular restricted three-body problem!"
     }
   ],
   "stripSuffixes": [

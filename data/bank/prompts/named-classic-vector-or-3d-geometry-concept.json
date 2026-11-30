@@ -329,6 +329,22 @@
         "isosceles tetrahedron"
       ],
       "detail": "Tetrahedron whose four faces are all congruent acute triangles!"
+    },
+    {
+      "canonical": "Direction Cosines (cos α, cos β, cos γ)",
+      "tier": "too_clever",
+      "aliases": [
+        "direction cosines"
+      ],
+      "detail": "Components of a unit vector satisfying cos²α + cos²β + cos²γ = 1!"
+    },
+    {
+      "canonical": "Shortest Distance Between Skew Lines",
+      "tier": "schooler",
+      "aliases": [
+        "distance between skew lines"
+      ],
+      "detail": "|(p₂ − p₁) · (d₁ × d₂)| / ‖d₁ × d₂‖!"
     }
   ]
 }

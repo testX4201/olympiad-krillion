@@ -292,6 +292,31 @@
         "k = k1 k2"
       ],
       "detail": "Product K = κ_1 κ_2 of principal curvatures — Gauss's Theorema Egregium proves it is purely INTRINSIC (why pizza folds!)!"
+    },
+    {
+      "canonical": "Jounce (Snap, 4th Derivative of Position)",
+      "tier": "schooler",
+      "aliases": [
+        "jounce",
+        "snap"
+      ],
+      "detail": "Rate of change of jerk: d⁴x/dt⁴!"
+    },
+    {
+      "canonical": "Angular Velocity (ω = dθ/dt)",
+      "tier": "plankton",
+      "aliases": [
+        "angular velocity"
+      ],
+      "detail": "Rate of rotation in radians per second!"
+    },
+    {
+      "canonical": "Angular Acceleration (α = d²θ/dt²)",
+      "tier": "plankton",
+      "aliases": [
+        "angular acceleration"
+      ],
+      "detail": "Rate of change of angular velocity!"
     }
   ],
   "stripSuffixes": [

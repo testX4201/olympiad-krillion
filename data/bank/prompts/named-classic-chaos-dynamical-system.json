@@ -281,6 +281,33 @@
         "yakov sinai"
       ],
       "detail": "Billiard table with a circular obstacle proving deterministic mixing and hyperbolicity!"
+    },
+    {
+      "canonical": "Bunimovich Stadium (Chaotic Billiard)",
+      "tier": "schooler",
+      "aliases": [
+        "bunimovich stadium",
+        "stadium billiard"
+      ],
+      "detail": "Rectangle capped by two semicircles — proven ergodic and chaotic despite having zero dispersing boundaries!"
+    },
+    {
+      "canonical": "Chirikov Standard Map (Kicked Rotor)",
+      "tier": "rare",
+      "aliases": [
+        "chirikov standard map",
+        "standard map"
+      ],
+      "detail": "Area-preserving 2D twist map exhibiting KAM tori breakdown and Hamiltonian chaos!"
+    },
+    {
+      "canonical": "Kaplan–Yorke Dimension (Lyapunov Dimension)",
+      "tier": "deep_cut",
+      "aliases": [
+        "kaplan-yorke dimension",
+        "lyapunov dimension"
+      ],
+      "detail": "Estimates the fractal dimension of a strange attractor directly from its Lyapunov exponent spectrum!"
     }
   ],
   "stripSuffixes": [

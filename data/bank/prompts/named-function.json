@@ -433,6 +433,46 @@
         "sgn"
       ],
       "detail": "Returns −1, 0, or +1 according to the sign of x!"
+    },
+    {
+      "canonical": "Liouville Function (λ(n) = (−1)^{Ω(n)})",
+      "tier": "rare",
+      "aliases": [
+        "liouville function"
+      ],
+      "detail": "Completely multiplicative ±1 parity of total prime factors!"
+    },
+    {
+      "canonical": "Carmichael Function (λ(n))",
+      "tier": "schooler",
+      "aliases": [
+        "carmichael function"
+      ],
+      "detail": "Exponent of the multiplicative group (ℤ/nℤ)*!"
+    },
+    {
+      "canonical": "Mertens Function (M(n) = Σ μ(k))",
+      "tier": "rare",
+      "aliases": [
+        "mertens function"
+      ],
+      "detail": "Summatory function of the Möbius function — M(x) = O(x^{1/2 + ε}) is equivalent to the Riemann Hypothesis!"
+    },
+    {
+      "canonical": "Jordan Totient Function (J_k(n))",
+      "tier": "deep_cut",
+      "aliases": [
+        "jordan totient function"
+      ],
+      "detail": "Counts k-tuples in {1..n}^k whose gcd with n is 1 — generalizes Euler's φ(n) = J₁(n)!"
+    },
+    {
+      "canonical": "Dedekind Psi Function (ψ(n))",
+      "tier": "deep_cut",
+      "aliases": [
+        "dedekind psi function"
+      ],
+      "detail": "Multiplicative function n Π_{p|n} (1 + 1/p) — index of the congruence subgroup Γ₀(n) in SL₂(ℤ)!"
     }
   ]
 }
