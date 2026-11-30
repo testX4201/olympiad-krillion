@@ -115,4 +115,18 @@ describe('end-to-end matches on real data', () => {
       expect(r?.status, `${p.id}: ${first.canonical}`).toBe('accepted');
     }
   });
+
+  it('every non-problem-hunter placeholder example is accepted by matchAnswer', () => {
+    const skip = new Set(['num-pythagorean-triple', 'num-twin-primes', 'imo-special-prize']);
+    for (const p of prompts) {
+      if (p.pack === 'problem_hunter' || skip.has(p.id)) continue;
+      const m = (p.placeholder || '').match(/^e\.g\.\s*(.+?)(?:\.{3}|…)?$/i);
+      if (!m) continue;
+      const parts = m[1].split(/,\s*or\s+|,\s*|\s+or\s+/i).map(s => s.trim()).filter(Boolean);
+      for (const ex of parts) {
+        const r = matchAnswer(p, ex, lookup);
+        expect(r.status, `${p.id} placeholder example "${ex}"`).toBe('accepted');
+      }
+    }
+  });
 });
