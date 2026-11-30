@@ -43,20 +43,16 @@ def clean_spaces(s):
 
 
 def drop_theorem_name(sent, title_core):
-    """Remove the naming part: 'X's theorem (also called ...) is a theorem in geometry which states that' -> states-that clause."""
-    # pattern: ... states that S
-    m = re.search(r"\bstates that\b\s*", sent, re.I)
-    if m and m.start() < 90:
-        rest = sent[m.end():]
-        if len(rest) > 24:
-            return rest
-    # pattern: ... is a theorem/result/... which/that VERB ... -> keep after is-a bit if meaningful
-    m = re.search(IS_A_THM, sent, )
-    if m and m.end() < 110:
-        rest = sent[m.end():].lstrip(" ,;-")
-        rest = re.sub(r"^(that|which)\s+", "", rest)
-        if len(rest) > 30:
-            return rest
+    """Remove the naming preamble when the result stays grammatical; otherwise keep it.
+    'X's theorem (also called ...) states that S' -> 'S' when the head is clearly a naming head."""
+    m = re.search(r"\b(?:states|says|implies|asserts|shows|proves|holds|predicts) that\b\s*", sent, re.I)
+    if m and m.start() < 110:
+        head = sent[:m.start()]
+        # the head must look like 'X theorem/lemma/... (is) a ...' naming preamble, not content
+        if re.search(r"(theorem|lemma|inequality|formula|identity|law|porism|corollary|result|criterion|test|principle|rule)", head, re.I):
+            rest = sent[m.end():]
+            if len(rest) > 24:
+                return rest
     return sent
 
 

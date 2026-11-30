@@ -1,0 +1,637 @@
+[
+  {
+    "canonical": "Amazons",
+    "tier": "rare",
+    "detail": "Abstract territory game in which amazon queens move and shoot blocking arrows.",
+    "aliases": [
+      "game of the amazons"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Arimaa",
+    "tier": "deep_cut",
+    "detail": "Chess-like abstract strategy game designed to be difficult for computers.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Abalone",
+    "tier": "schooler",
+    "detail": "Hexagonal marble-pushing abstract game won by pushing six enemy marbles off.",
+    "aliases": [
+      "abalone game"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Othello",
+    "tier": "schooler",
+    "detail": "Disc-flipping territory game, the modern form of Reversi.",
+    "aliases": [
+      "reversi"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Checkers",
+    "tier": "schooler",
+    "detail": "The classic capture game of diagonal moves and forced jumps.",
+    "aliases": [
+      "draughts",
+      "english draughts"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Backgammon",
+    "tier": "schooler",
+    "detail": "Race game combining dice, blocking, hitting and bearing off.",
+    "aliases": [
+      "backgammon game"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Kalah",
+    "tier": "rare",
+    "detail": "The standard modern mancala sowing game with captures on empty pits.",
+    "aliases": [
+      "kalaha"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Oware",
+    "tier": "deep_cut",
+    "detail": "West African mancala sowing game played internationally.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Nine Men's Morris",
+    "tier": "rare",
+    "detail": "Ancient mill-forming alignment game with flying and moving phases.",
+    "aliases": [
+      "mill",
+      "morris"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Fox and Geese",
+    "tier": "deep_cut",
+    "detail": "Asymmetric hunt game in which surrounded geese try to trap the fox.",
+    "aliases": [
+      "fox and geese game"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Halma",
+    "tier": "deep_cut",
+    "detail": "Piece-transfer race game that inspired Chinese checkers.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Chinese Checkers",
+    "tier": "schooler",
+    "detail": "Sternhalma race game with chained jumps across a six-pointed star.",
+    "aliases": [
+      "sternhalma"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Camelot",
+    "tier": "deep_cut",
+    "detail": "Parker Brothers abstract capture-and-race game once championed by José Raúl Capablanca.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Lines of Action",
+    "tier": "rare",
+    "detail": "Abstract connection game by Claude Soucie in which groups must unite.",
+    "aliases": [
+      "LOA"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Breakthrough",
+    "tier": "deep_cut",
+    "detail": "Pawn-race abstract game won by reaching the opposite back rank.",
+    "aliases": [
+      "breakthrough game"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Epaminondas",
+    "tier": "deep_cut",
+    "detail": "Phalanx-moving abstract game of capture and breakthrough.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Neutron",
+    "tier": "deep_cut",
+    "detail": "Abstract game in which players move a shared neutral piece toward their own side.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Zertz",
+    "tier": "deep_cut",
+    "detail": "Kris Burm capture game in the GIPF series using shrinking rings.",
+    "aliases": [
+      "zertz game"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Dvonn",
+    "tier": "deep_cut",
+    "detail": "Kris Burm stacking game in the GIPF series controlled by red DVONN pieces.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Yinsh",
+    "tier": "deep_cut",
+    "detail": "GIPF-series ring-and-marker game of making five-in-a-row runs.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Gipf",
+    "tier": "deep_cut",
+    "detail": "The namesake first game of Kris Burm's GIPF project.",
+    "aliases": [
+      "gipf game"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Tzaar",
+    "tier": "deep_cut",
+    "detail": "GIPF-series stacking game of capture and control.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Lyngk",
+    "tier": "krillion",
+    "detail": "Final game of the GIPF project, synthesizing mechanics from the earlier games.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Hexapawn",
+    "tier": "rare",
+    "detail": "Tiny chess-like pawn game used as a classic machine-learning example.",
+    "aliases": [],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Seega",
+    "tier": "deep_cut",
+    "detail": "Egyptian abstract capture game using custodial captures.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Tablut",
+    "tier": "deep_cut",
+    "detail": "Tafl hunt game pitting a king and defenders against attackers.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Hnefatafl",
+    "tier": "rare",
+    "detail": "The Scandinavian tafl king-escape game.",
+    "aliases": [
+      "viking chess"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Brandubh",
+    "tier": "krillion",
+    "detail": "Small Irish tafl game in the hnefatafl family.",
+    "aliases": [
+      "brandub"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Alquerque",
+    "tier": "deep_cut",
+    "detail": "Medieval leap-capture ancestor of draughts.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Fanorona",
+    "tier": "deep_cut",
+    "detail": "Malagasy capture game with approach and withdrawal captures.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Konane",
+    "tier": "deep_cut",
+    "detail": "Hawaiian jump-capture abstract game.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Surakarta",
+    "tier": "deep_cut",
+    "detail": "Indonesian abstract game whose captures travel around looping corner paths.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Stratego",
+    "tier": "schooler",
+    "detail": "Hidden-rank capture-the-flag battlefield game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Quarto",
+    "tier": "rare",
+    "detail": "Shared-piece four-attribute alignment game; you hand your opponent their piece.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Qubic",
+    "tier": "deep_cut",
+    "detail": "Three-dimensional four-in-a-row game on a 4x4x4 lattice.",
+    "aliases": [
+      "3d tic tac toe"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Connect Four",
+    "tier": "schooler",
+    "detail": "The familiar dropped-checker four-in-a-row game.",
+    "aliases": [
+      "connect 4"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Pente",
+    "tier": "rare",
+    "detail": "Five-in-a-row game with custodial pair captures.",
+    "aliases": [
+      "pente game"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Gobblet",
+    "tier": "deep_cut",
+    "detail": "Nesting four-in-a-row game in which larger pieces gobble smaller ones.",
+    "aliases": [
+      "gobblet gobblers"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Tic-Tac-Toe",
+    "tier": "schooler",
+    "detail": "The elementary three-in-a-row paper game.",
+    "aliases": [
+      "noughts and crosses",
+      "xs and os"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Quantum Tic-Tac-Toe",
+    "tier": "deep_cut",
+    "detail": "Tic-tac-toe variant whose moves are superpositions of two squares.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Notakto",
+    "tier": "deep_cut",
+    "detail": "Misere tic-tac-toe variant in which both players use X.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Treblecross",
+    "tier": "deep_cut",
+    "detail": "One-dimensional tic-tac-toe impartial game in which both players place Xs.",
+    "aliases": [],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Sim",
+    "tier": "rare",
+    "detail": "Ramsey-theoretic edge-coloring game on six vertices; avoiding your triangle is impossible.",
+    "aliases": [],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Brussels Sprouts",
+    "tier": "deep_cut",
+    "detail": "Cross-using variant of Sprouts studied in combinatorial game theory.",
+    "aliases": [
+      "brussels sprouts game"
+    ],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Kayles",
+    "tier": "deep_cut",
+    "detail": "Impartial row-splitting bowling-pin game analyzed by octal-game theory.",
+    "aliases": [],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Nimble",
+    "tier": "deep_cut",
+    "detail": "Impartial coin-moving game equivalent to Nim.",
+    "aliases": [],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Northcott's Game",
+    "tier": "krillion",
+    "detail": "Pawn-moving strip game equivalent to Nim on the row gaps.",
+    "aliases": [
+      "northcotts game"
+    ],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Grundy's Game",
+    "tier": "deep_cut",
+    "detail": "Impartial heap-splitting game with unequal parts.",
+    "aliases": [
+      "grundys game"
+    ],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Dawson's Chess",
+    "tier": "krillion",
+    "detail": "Pawn-capture combinatorial game equivalent to Dawson's Kayles.",
+    "aliases": [
+      "dawsons chess"
+    ],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Dawson's Kayles",
+    "tier": "deep_cut",
+    "detail": "Octal game in which removing a pin forbids its immediate neighbors.",
+    "aliases": [
+      "dawsons kayles"
+    ],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Fibonacci Nim",
+    "tier": "rare",
+    "detail": "Nim variant in which a player may take at most twice the previous move.",
+    "aliases": [],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Green Hackenbush",
+    "tier": "deep_cut",
+    "detail": "Impartial Hackenbush in which either player may cut any green edge.",
+    "aliases": [
+      "green hackenbush game"
+    ],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Col",
+    "tier": "krillion",
+    "detail": "Partizan graph-coloring combinatorial game analyzed in Winning Ways.",
+    "aliases": [],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Snort",
+    "tier": "deep_cut",
+    "detail": "Partizan graph-coloring game companion to Col.",
+    "aliases": [
+      "snort game"
+    ],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Domineering",
+    "tier": "rare",
+    "detail": "Partizan domino-placement game in which Left plays vertically and Right horizontally.",
+    "aliases": [
+      "crosscram"
+    ],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Cutcake",
+    "tier": "deep_cut",
+    "detail": "Partizan cake-cutting combinatorial game.",
+    "aliases": [],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Toads and Frogs",
+    "tier": "deep_cut",
+    "detail": "Tiny partizan sliding-and-jumping game rich in surreal-number values.",
+    "aliases": [],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Geography",
+    "tier": "deep_cut",
+    "detail": "Vertex-deletion word-or-place-name path game also studied as a combinatorial game.",
+    "aliases": [
+      "geography game"
+    ],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Bridg-It",
+    "tier": "deep_cut",
+    "detail": "Classic Shannon edge-connection game played on offset grids.",
+    "aliases": [
+      "bridge-it"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Shannon Switching Game",
+    "tier": "deep_cut",
+    "detail": "Maker-breaker edge-selection connection game analyzed by Shannon switching theory.",
+    "aliases": [],
+    "source": "Winning Ways for Your Mathematical Plays"
+  },
+  {
+    "canonical": "Y",
+    "tier": "deep_cut",
+    "detail": "Hex-like connection game on a triangular board, attributed to Nash and Schensted.",
+    "aliases": [
+      "game of y"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Havannah",
+    "tier": "rare",
+    "detail": "Hex-like connection game on a hexagonal board with rings, forks and bridges.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Slither",
+    "tier": "deep_cut",
+    "detail": "Connection game using linked stones on a lattice.",
+    "aliases": [
+      "slither game"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Focus",
+    "tier": "deep_cut",
+    "detail": "Sid Sackson stacking abstract game of control and immobilization.",
+    "aliases": [
+      "domination focus"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Shobu",
+    "tier": "deep_cut",
+    "detail": "Compact two-board abstract pushing game.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Rithmomachy",
+    "tier": "krillion",
+    "detail": "Medieval mathematical board game based on numerical ratios and harmonies.",
+    "aliases": [
+      "philosophers game",
+      "rhythmomachy"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Chaturanga",
+    "tier": "rare",
+    "detail": "Ancient Indian ancestor of chess.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Courier Chess",
+    "tier": "deep_cut",
+    "detail": "Medieval German enlarged-board ancestor of modern chess.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Capablanca Chess",
+    "tier": "deep_cut",
+    "detail": "Chess variant on a 10x8 board adding the chancellor and archbishop.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Chess960",
+    "tier": "rare",
+    "detail": "Randomized-back-rank chess variant also called Fischer Random Chess.",
+    "aliases": [
+      "fischer random",
+      "fischerandom"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Kriegspiel",
+    "tier": "rare",
+    "detail": "Hidden-information chess variant in which illegal attempted moves are rejected by a referee.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Atomic Chess",
+    "tier": "rare",
+    "detail": "Chess variant in which captures explode nearby pieces.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Antichess",
+    "tier": "rare",
+    "detail": "Chess variant in which capturing is compulsory and losing your pieces wins.",
+    "aliases": [
+      "losing chess",
+      "suicide chess"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Horde Chess",
+    "tier": "deep_cut",
+    "detail": "Chess variant pitting a normal army against a horde of pawns.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Crazyhouse",
+    "tier": "rare",
+    "detail": "Chess variant in which captured pieces may be dropped back as your own.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Martian Chess",
+    "tier": "deep_cut",
+    "detail": "Icehouse chess-like game in which pieces change loyalty when crossing the canal.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Zendo",
+    "tier": "rare",
+    "detail": "Inductive logic game in which players build structures to infer the master's secret rule.",
+    "aliases": [
+      "zendo game"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Penultima",
+    "tier": "krillion",
+    "detail": "Chess-like hidden-rule game in which spectators secretly choose how pieces move.",
+    "aliases": [],
+    "source": "Wikipedia abstract strategy game listings"
+  },
+  {
+    "canonical": "Ultima",
+    "tier": "deep_cut",
+    "detail": "Robert Abbott chess variant also known as Baroque chess, with unusual capture types.",
+    "aliases": [
+      "baroque chess"
+    ],
+    "source": "Wikipedia abstract strategy game listings"
+  }
+]

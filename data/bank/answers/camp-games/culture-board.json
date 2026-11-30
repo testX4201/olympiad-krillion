@@ -1,0 +1,510 @@
+[
+  {
+    "canonical": "Ticket to Ride",
+    "tier": "schooler",
+    "detail": "Train-route set-collection board game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Carcassonne",
+    "tier": "schooler",
+    "detail": "Tile-laying landscape game with meeple majorities.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Pandemic",
+    "tier": "schooler",
+    "detail": "Cooperative disease-control board game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Forbidden Island",
+    "tier": "rare",
+    "detail": "Accessible cooperative treasure-rescue game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Forbidden Desert",
+    "tier": "deep_cut",
+    "detail": "Cooperative shifting-sand survival game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Betrayal at House on the Hill",
+    "tier": "rare",
+    "detail": "Exploration game that turns into a traitor-versus-haunt scenario.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Munchkin",
+    "tier": "rare",
+    "detail": "Take-that dungeon-parody card game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Small World",
+    "tier": "rare",
+    "detail": "Area-control game of pairing fantasy races with powers.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Risk",
+    "tier": "schooler",
+    "detail": "Classic dice-driven world-conquest game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Diplomacy",
+    "tier": "schooler",
+    "detail": "Negotiation-heavy no-dice strategy game notorious for destroying friendships.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Cosmic Encounter",
+    "tier": "rare",
+    "detail": "Alien-power negotiation game of shifting alliances.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Dune",
+    "tier": "deep_cut",
+    "detail": "Asymmetric negotiation-and-control board game based on Herbert's novel.",
+    "aliases": [
+      "dune board game"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Twilight Struggle",
+    "tier": "rare",
+    "detail": "Two-player Cold War card-driven strategy game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Scythe",
+    "tier": "rare",
+    "detail": "Engine-building area-control game in an alternate 1920s Europe.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Clank!",
+    "tier": "rare",
+    "detail": "Deck-building dungeon push-your-luck board game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Aeon's End",
+    "tier": "deep_cut",
+    "detail": "Cooperative deck-building game without shuffling.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Gloomhaven",
+    "tier": "rare",
+    "detail": "Campaign tactical combat game in a persistent fantasy world.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Ark Nova",
+    "tier": "deep_cut",
+    "detail": "Heavy zoo-building card-driven strategy game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Brass: Birmingham",
+    "tier": "rare",
+    "detail": "Industrial-network economic strategy game by Roxley.",
+    "aliases": [
+      "brass birmingham"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Through the Ages",
+    "tier": "deep_cut",
+    "detail": "Civilization-building card game by Vlaada Chvátil.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Food Chain Magnate",
+    "tier": "rare",
+    "detail": "Cutthroat restaurant-chain economic simulation beloved by heavy-game nerds.",
+    "aliases": [
+      "fcm"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "The Great Zimbabwe",
+    "tier": "deep_cut",
+    "detail": "Splotter logistics-and-craftsman economic game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Roads & Boats",
+    "tier": "krillion",
+    "detail": "Splotter logistical civilization game of transport networks.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Antiquity",
+    "tier": "deep_cut",
+    "detail": "Splotter city-building game of pollution and resource chains.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Agricola",
+    "tier": "rare",
+    "detail": "Worker-placement farming game of feeding a growing family.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Caverna",
+    "tier": "deep_cut",
+    "detail": "Uwe Rosenberg cave-and-farm worker-placement game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Le Havre",
+    "tier": "deep_cut",
+    "detail": "Uwe Rosenberg port economic game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Patchwork",
+    "tier": "rare",
+    "detail": "Two-player polyomino quilt-making game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Targi",
+    "tier": "deep_cut",
+    "detail": "Two-player desert-trader worker-placement game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "7 Wonders Duel",
+    "tier": "rare",
+    "detail": "Two-player drafting version of 7 Wonders.",
+    "aliases": [
+      "seven wonders duel"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Cascadia",
+    "tier": "rare",
+    "detail": "Tile-and-token habitat patterning game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Calico",
+    "tier": "deep_cut",
+    "detail": "Quilt-and-cat spatial patterning game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Everdell",
+    "tier": "rare",
+    "detail": "Woodland tableau-building worker-placement game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Dune: Imperium",
+    "tier": "rare",
+    "detail": "Deck-building worker-placement game set in the Dune universe.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Lost Ruins of Arnak",
+    "tier": "rare",
+    "detail": "Deck-building worker-placement exploration game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Concordia",
+    "tier": "deep_cut",
+    "detail": "Elegant hand-management economic game of Roman trading networks.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Istanbul",
+    "tier": "deep_cut",
+    "detail": "Bazaar movement-and-action economic game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Five Tribes",
+    "tier": "deep_cut",
+    "detail": "Mancala-movement worker-placement game in Naqala.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Isle of Skye",
+    "tier": "deep_cut",
+    "detail": "Tile-laying pricing-and-scoring game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Kingdomino",
+    "tier": "rare",
+    "detail": "Domino-tile kingdom drafting game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Photosynthesis",
+    "tier": "deep_cut",
+    "detail": "Sun-position tree-growing spatial game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "The Quacks of Quedlinburg",
+    "tier": "rare",
+    "detail": "Push-your-luck bag-building potion game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Ra",
+    "tier": "rare",
+    "detail": "Reiner Knizia auction-and-push-your-luck Egyptian classic.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Tigris & Euphrates",
+    "tier": "deep_cut",
+    "detail": "Reiner Knizia civilization game of leaders, monuments and conflicts.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Samurai",
+    "tier": "deep_cut",
+    "detail": "Reiner Knizia influence game around Japanese island settlements.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "El Grande",
+    "tier": "deep_cut",
+    "detail": "Classic area-majority game using a hidden castillo.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Hansa Teutonica",
+    "tier": "deep_cut",
+    "detail": "Route-blocking and office-building Hanseatic trading game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Orléans",
+    "tier": "deep_cut",
+    "detail": "Bag-building medieval worker-deployment game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Troyes",
+    "tier": "deep_cut",
+    "detail": "Dice-worker medieval city game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Grand Austria Hotel",
+    "tier": "deep_cut",
+    "detail": "Dice-drafting hotel-management game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Terra Mystica",
+    "tier": "rare",
+    "detail": "Heavy faction-based terrain-transformation engine game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Gaia Project",
+    "tier": "rare",
+    "detail": "Science-fiction reimplementation and expansion of Terra Mystica's system.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Eclipse",
+    "tier": "deep_cut",
+    "detail": "Space 4X game of exploration, research and ship combat.",
+    "aliases": [
+      "eclipse board game"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Twilight Imperium",
+    "tier": "rare",
+    "detail": "Epic space-opera game of politics, trade and warfare.",
+    "aliases": [
+      "ti4"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "RoboRally",
+    "tier": "rare",
+    "detail": "Programmed-movement robot racing game beloved by programmers.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Captain Sonar",
+    "tier": "rare",
+    "detail": "Real-time team submarine duel requiring coordinated role play.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Space Alert",
+    "tier": "deep_cut",
+    "detail": "Real-time cooperative soundtrack-driven spaceship defense game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Galaxy Trucker",
+    "tier": "deep_cut",
+    "detail": "Real-time ship-building tile game followed by a hazardous voyage.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Sherlock Holmes Consulting Detective",
+    "tier": "deep_cut",
+    "detail": "Narrative deduction game of reading leads and solving cases with minimal clues.",
+    "aliases": [
+      "consulting detective"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Turing Machine",
+    "tier": "rare",
+    "detail": "Deduction board game using perforated verifier cards to infer a numeric code.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Cryptid",
+    "tier": "rare",
+    "detail": "Deduction board game in which players question each other about a hidden habitat.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Sleuth",
+    "tier": "deep_cut",
+    "detail": "Sid Sackson deduction game of inferring a missing gem from questioned combinations.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "The Search for Planet X",
+    "tier": "rare",
+    "detail": "Logic-deduction board game of locating a hidden planet in the solar system.",
+    "aliases": [
+      "search for planet x"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Alchemists",
+    "tier": "deep_cut",
+    "detail": "Deduction-and-worker-placement game of inferring alchemical signatures.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Mystery of the Abbey",
+    "tier": "deep_cut",
+    "detail": "Monastic hidden-character deduction board game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Scotland Yard",
+    "tier": "rare",
+    "detail": "Hidden-movement chase game in which detectives hunt Mr X through London.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Whitehall Mystery",
+    "tier": "deep_cut",
+    "detail": "Hidden-movement Jack the Ripper deduction chase game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Fury of Dracula",
+    "tier": "deep_cut",
+    "detail": "Hidden-movement hunt in which Dracula evades vampire hunters.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Letters from Whitechapel",
+    "tier": "deep_cut",
+    "detail": "Hidden-movement deduction game of hunting Jack the Ripper.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "MicroMacro: Crime City",
+    "tier": "deep_cut",
+    "detail": "Visual map-search cooperative detective game.",
+    "aliases": [
+      "micromacro"
+    ],
+    "source": "BoardGameGeek"
+  }
+]

@@ -1,0 +1,598 @@
+[
+  {
+    "canonical": "Palace",
+    "tier": "rare",
+    "detail": "Shedding card game also widely known by ruder names, with face-up replacement cards.",
+    "aliases": [
+      "shithead",
+      "palace card game"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Kings in the Corner",
+    "tier": "deep_cut",
+    "detail": "Layout card game in which players play descending alternating-color sequences.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Gin Rummy",
+    "tier": "schooler",
+    "detail": "Two-player rummy game of melding and knocking.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Rummy",
+    "tier": "schooler",
+    "detail": "Classic draw-and-discard melding card game.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Canasta",
+    "tier": "rare",
+    "detail": "Partnership rummy game built around seven-card melds.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Hand and Foot",
+    "tier": "deep_cut",
+    "detail": "Multi-deck Canasta relative in which players receive a hand and a foot.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Phase 10",
+    "tier": "rare",
+    "detail": "Commercial rummy-like game of completing ten prescribed phases.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Rook",
+    "tier": "deep_cut",
+    "detail": "Partnership trick-taking game played with the special Rook bird deck.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Whist",
+    "tier": "schooler",
+    "detail": "Classic plain-trick partnership game and ancestor of bridge.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Bid Whist",
+    "tier": "deep_cut",
+    "detail": "Whist variant with bidding and a kitty, especially popular in Black American communities.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Cribbage",
+    "tier": "schooler",
+    "detail": "Race-counting card game scored on a peg board.",
+    "aliases": [
+      "crib"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Bezique",
+    "tier": "deep_cut",
+    "detail": "Two-player meld-and-trick game historically important in the ancestry of pinochle.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Piquet",
+    "tier": "deep_cut",
+    "detail": "Classic French two-player trick-taking game with elaborate declarations.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Cassino",
+    "tier": "deep_cut",
+    "detail": "Fishing card game in which table cards are captured by matching and building.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Go Fish",
+    "tier": "schooler",
+    "detail": "Children's set-collecting card game of asking ranks.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Old Maid",
+    "tier": "schooler",
+    "detail": "Card-matching game in which one unmatchable queen or odd card loses.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Crazy Eights",
+    "tier": "schooler",
+    "detail": "Shedding game in which eights are wild, ancestor of Uno.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Skip-Bo",
+    "tier": "rare",
+    "detail": "Commercial sequential-building shedding card game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Slapjack",
+    "tier": "rare",
+    "detail": "Reaction card game in which players slap jacks.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Snap",
+    "tier": "rare",
+    "detail": "Reaction card game in which matching ranks are claimed by shouting snap.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "War",
+    "tier": "schooler",
+    "detail": "Pure-luck comparison card game whose endless simulations are a programming rite of passage.",
+    "aliases": [
+      "war card game"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Beggar-My-Neighbour",
+    "tier": "deep_cut",
+    "detail": "Simple capture card game driven entirely by the initial deck order.",
+    "aliases": [
+      "beggar my neighbor"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Ninety-Nine",
+    "tier": "deep_cut",
+    "detail": "Exact-bidding trick-taking game using a reduced deck and hidden bid cards.",
+    "aliases": [
+      "99 card game"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Sergeant Major",
+    "tier": "deep_cut",
+    "detail": "Three-player trick-taking game also called 8-5-3.",
+    "aliases": [
+      "8-5-3"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Five Hundred",
+    "tier": "deep_cut",
+    "detail": "Bidding trick-taking game popular in Australia and North America.",
+    "aliases": [
+      "500 card game"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Belote",
+    "tier": "deep_cut",
+    "detail": "French partnership trick-taking game with declarations and trump promotion.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "French Tarot",
+    "tier": "deep_cut",
+    "detail": "French partnership tarot game of bidding, trump and captured counting cards.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Schafkopf",
+    "tier": "deep_cut",
+    "detail": "Bavarian trick-taking game played with the German deck.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Doppelkopf",
+    "tier": "deep_cut",
+    "detail": "North German partnership game derived from Schafkopf.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Sheepshead",
+    "tier": "deep_cut",
+    "detail": "Americanized Schafkopf especially associated with Wisconsin.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Watten",
+    "tier": "krillion",
+    "detail": "Bavarian bluffing trick-taking game with critical signaling.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Jass",
+    "tier": "deep_cut",
+    "detail": "Swiss trick-taking card game family, with the trump jack as highest card.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Klaverjassen",
+    "tier": "deep_cut",
+    "detail": "Dutch partnership Jass game.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Preferans",
+    "tier": "deep_cut",
+    "detail": "Russian bidding trick-taking game of contracts and penalties.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Briscola",
+    "tier": "deep_cut",
+    "detail": "Italian trick-taking game in which one suit is secretly strong.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Truco",
+    "tier": "deep_cut",
+    "detail": "Latin American bluffing trick-taking game played in teams.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Escoba",
+    "tier": "deep_cut",
+    "detail": "Spanish fishing card game in which captures are made to total fifteen.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Tute",
+    "tier": "deep_cut",
+    "detail": "Spanish marriage-declaration trick-taking game.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Mus",
+    "tier": "deep_cut",
+    "detail": "Basque partnership card game of betting, bluffing and signaling.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Ombre",
+    "tier": "krillion",
+    "detail": "Historic Spanish three-player trick-taking game that once dominated European card play.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Gong Zhu",
+    "tier": "deep_cut",
+    "detail": "Chinese hearts-like game whose name means Chase the Pig.",
+    "aliases": [
+      "chase the pig"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Daifugo",
+    "tier": "rare",
+    "detail": "Japanese climbing game of shedding cards and social ranks.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Zheng Shangyou",
+    "tier": "deep_cut",
+    "detail": "Chinese climbing card game related to Big Two.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Dou Dizhu",
+    "tier": "rare",
+    "detail": "Chinese three-player climbing game of landlords versus peasants.",
+    "aliases": [
+      "fight the landlord"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Guan Dan",
+    "tier": "deep_cut",
+    "detail": "Chinese partnership climbing card game played with two decks.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Haggis",
+    "tier": "deep_cut",
+    "detail": "Two-player climbing card game designed by Sean Ross.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Gang of Four",
+    "tier": "deep_cut",
+    "detail": "Climbing card game inspired by Big Two and similar Chinese games.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Scout",
+    "tier": "rare",
+    "detail": "No-sorting ladder-climbing card game in which cards can be scouted into your hand.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Cat in the Box",
+    "tier": "rare",
+    "detail": "Trick-taking game in which card colors are quantum until declared.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "The Crew: The Quest for Planet Nine",
+    "tier": "rare",
+    "detail": "Cooperative trick-taking game of completing assigned capture tasks.",
+    "aliases": [
+      "the crew"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "The Fox in the Forest",
+    "tier": "rare",
+    "detail": "Compact two-player trick-taking game with fairy-tale powers.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Claim",
+    "tier": "deep_cut",
+    "detail": "Two-player trick-taking game of winning followers and then scoring them.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Skull King",
+    "tier": "rare",
+    "detail": "Pirate-themed exact-bidding trick-taking game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Wizard",
+    "tier": "rare",
+    "detail": "Exact-bidding trick-taking game with wizards and jesters.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "German Whist",
+    "tier": "deep_cut",
+    "detail": "Two-player whist variant using a face-up stock.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Knockout Whist",
+    "tier": "deep_cut",
+    "detail": "Simple elimination form of whist.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Garbage",
+    "tier": "deep_cut",
+    "detail": "Card-layout replacement game also called Trash.",
+    "aliases": [
+      "trash card game"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Golf",
+    "tier": "deep_cut",
+    "detail": "Memory-and-replacement card game minimizing a grid of cards.",
+    "aliases": [
+      "golf card game"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Rat-a-Tat Cat",
+    "tier": "deep_cut",
+    "detail": "Children's memory-and-replacement low-score card game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Jaipur",
+    "tier": "rare",
+    "detail": "Fast two-player market-trading card game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Lost Cities",
+    "tier": "rare",
+    "detail": "Reiner Knizia two-player expedition-investment card game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Battle Line",
+    "tier": "deep_cut",
+    "detail": "Reiner Knizia two-player flag-formation card game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Schotten Totten",
+    "tier": "deep_cut",
+    "detail": "Battle Line's Scottish-themed predecessor and close relative.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Star Realms",
+    "tier": "rare",
+    "detail": "Compact deck-building space-combat card game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Magic: The Gathering",
+    "tier": "schooler",
+    "detail": "The original collectible card game, a durable nerd-camp fixture.",
+    "aliases": [
+      "mtg",
+      "magic"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Yu-Gi-Oh!",
+    "tier": "rare",
+    "detail": "Collectible card game based on chaining monster, spell and trap effects.",
+    "aliases": [
+      "yugioh"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Pokémon Trading Card Game",
+    "tier": "rare",
+    "detail": "Collectible card game of battling Pokémon.",
+    "aliases": [
+      "pokemon tcg"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "KeyForge",
+    "tier": "deep_cut",
+    "detail": "Richard Garfield unique-deck card game in which decks are never modified.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Android: Netrunner",
+    "tier": "rare",
+    "detail": "Asymmetric living card game of hacker runs and corporate agendas.",
+    "aliases": [
+      "netrunner"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "6 nimmt!",
+    "tier": "rare",
+    "detail": "Simultaneous-choice card-placement bullhead game by Wolfgang Kramer.",
+    "aliases": [
+      "take 5",
+      "category 5"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "The Game",
+    "tier": "deep_cut",
+    "detail": "Cooperative ascending-and-descending pile card game of painful restraint.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "The Mind",
+    "tier": "rare",
+    "detail": "Wordless cooperative card game of playing in ascending order by feel alone.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Koi-Koi",
+    "tier": "deep_cut",
+    "detail": "Hanafuda matching game of capturing month suits and declaring koi-koi.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Klondike Solitaire",
+    "tier": "schooler",
+    "detail": "The standard patience/solitaire layout game.",
+    "aliases": [
+      "solitaire",
+      "klondike"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "FreeCell",
+    "tier": "rare",
+    "detail": "Open-information solitaire game famous because nearly all deals are solvable.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Spider Solitaire",
+    "tier": "rare",
+    "detail": "Two-deck suit-building patience game.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Pyramid Solitaire",
+    "tier": "deep_cut",
+    "detail": "Patience game of removing pairs that sum to thirteen from a pyramid.",
+    "aliases": [],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Concentration",
+    "tier": "schooler",
+    "detail": "Memory matching card game also called Memory or Pairs.",
+    "aliases": [
+      "memory game",
+      "pairs card game"
+    ],
+    "source": "pagat.com"
+  },
+  {
+    "canonical": "Eleusis",
+    "tier": "rare",
+    "detail": "Robert Abbott inductive-reasoning card game in which players infer a secret rule.",
+    "aliases": [],
+    "source": "pagat.com"
+  }
+]

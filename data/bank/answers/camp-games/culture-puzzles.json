@@ -1,0 +1,213 @@
+[
+  {
+    "canonical": "Sudoku",
+    "tier": "schooler",
+    "detail": "Constraint-satisfaction number-placement puzzle on a 9x9 grid.",
+    "aliases": [],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Killer Sudoku",
+    "tier": "rare",
+    "detail": "Sudoku variant whose cages impose sum constraints.",
+    "aliases": [],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "KenKen",
+    "tier": "rare",
+    "detail": "Arithmetic cage logic puzzle also known as Calcudoku.",
+    "aliases": [
+      "calcudoku"
+    ],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Kakuro",
+    "tier": "rare",
+    "detail": "Cross-sum number logic puzzle.",
+    "aliases": [],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Picross",
+    "tier": "schooler",
+    "detail": "Nintendo picture-logic series based on nonogram row and column clues.",
+    "aliases": [
+      "nonograms",
+      "griddlers"
+    ],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Slitherlink",
+    "tier": "rare",
+    "detail": "Nikoli loop puzzle constrained by numbered edge clues.",
+    "aliases": [],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Hashiwokakero",
+    "tier": "rare",
+    "detail": "Nikoli bridge-building puzzle connecting numbered islands.",
+    "aliases": [
+      "hashi",
+      "bridges puzzle"
+    ],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Nurikabe",
+    "tier": "rare",
+    "detail": "Nikoli shading puzzle separating numbered islands from a continuous wall.",
+    "aliases": [],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Masyu",
+    "tier": "deep_cut",
+    "detail": "Nikoli loop puzzle using white and black pearl turning rules.",
+    "aliases": [],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Hitori",
+    "tier": "deep_cut",
+    "detail": "Nikoli elimination puzzle in which no number repeats in any row or column.",
+    "aliases": [],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Shikaku",
+    "tier": "deep_cut",
+    "detail": "Nikoli rectangle-division puzzle.",
+    "aliases": [],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Fillomino",
+    "tier": "deep_cut",
+    "detail": "Nikoli polyomino-sizing puzzle in which equal-sized regions cannot touch.",
+    "aliases": [],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Yajilin",
+    "tier": "deep_cut",
+    "detail": "Nikoli shading-and-loop puzzle.",
+    "aliases": [],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Heyawake",
+    "tier": "deep_cut",
+    "detail": "Nikoli room-shading logic puzzle.",
+    "aliases": [],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Star Battle",
+    "tier": "rare",
+    "detail": "Region logic puzzle placing stars without adjacency.",
+    "aliases": [
+      "queens puzzle"
+    ],
+    "source": "Nikoli puzzle canon"
+  },
+  {
+    "canonical": "Skyscrapers",
+    "tier": "deep_cut",
+    "detail": "Visibility logic puzzle using building heights as clues.",
+    "aliases": [
+      "skyscraper puzzle"
+    ],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Futoshiki",
+    "tier": "deep_cut",
+    "detail": "Latin-square inequality logic puzzle.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Tents and Trees",
+    "tier": "deep_cut",
+    "detail": "Logic puzzle pairing trees with non-touching tents.",
+    "aliases": [
+      "tents puzzle"
+    ],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Minesweeper",
+    "tier": "schooler",
+    "detail": "Mine-deduction computer game whose consistency problem is NP-complete.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Cryptogram",
+    "tier": "rare",
+    "detail": "Substitution-cipher pencil puzzle.",
+    "aliases": [
+      "cryptograms"
+    ],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Bulls and Cows",
+    "tier": "rare",
+    "detail": "Code-guessing deduction game ancestral to Mastermind.",
+    "aliases": [
+      "cows and bulls"
+    ],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Mastermind",
+    "tier": "schooler",
+    "detail": "Peg code-breaking deduction game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Black Box",
+    "tier": "deep_cut",
+    "detail": "Hidden-molecule ray-tracing deduction game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Racetrack",
+    "tier": "deep_cut",
+    "detail": "Vector-movement pencil-and-paper racing game.",
+    "aliases": [
+      "vector racer"
+    ],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "SOS",
+    "tier": "deep_cut",
+    "detail": "Pencil-and-paper pattern-making game in which players complete SOS sequences.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Paper Soccer",
+    "tier": "deep_cut",
+    "detail": "Pencil-and-paper path game of moving a ball into the opponent's goal.",
+    "aliases": [
+      "paper football"
+    ],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Battleship",
+    "tier": "schooler",
+    "detail": "Hidden-fleet guessing game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  }
+]

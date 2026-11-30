@@ -52,8 +52,8 @@ export interface AnswerEntry {
   aopsQuery?: string;
 }
 
-export type MatchMode = 'text' | 'person' | 'host_year' | 'imosl_code' | 'imo_code' | 'usamo_code';
-export type Pack = 'theorems' | 'theory' | 'imo_lore' | 'problem_hunter' | 'culture';
+export type MatchMode = 'text' | 'person' | 'host_year' | 'imosl_code' | 'imo_code' | 'usamo_code' | 'number';
+export type Pack = 'theorems' | 'theory' | 'imo_lore' | 'problem_hunter' | 'culture' | 'numbers';
 export type DailySlot = 'subject_theorem' | 'theory' | 'imo_history' | 'imo_people' | 'imosl_hunter' | 'problem_hunter_2' | 'culture';
 
 export interface Prompt {
@@ -69,6 +69,12 @@ export interface Prompt {
   highlightTerm?: string;
   sourceLabel: string;
   answers: AnswerEntry[];
+  /** matchMode 'number': a number that is not among `answers` is judged by this rule (see engine/numbers.ts) */
+  rule?: string;
+  /** matchMode 'number': also read "10^9+7", "2^61-1", "12!" (off where typing the formula would give the answer away) */
+  expressions?: boolean;
+  /** matchMode 'number': what earns each tier, shown on the result card, since the listed answers are only examples */
+  tierNotes?: Partial<Record<Tier, string>>;
 }
 
 export interface ImoslLookupEntry { subject: string; year: number; code: string }

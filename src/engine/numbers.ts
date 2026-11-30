@@ -1,0 +1,386 @@
+/**
+ * Prompts whose answers are numbers ("Write down a prime"): reading what was typed, and the rules that judge
+ * it. A rule decides whether the number qualifies and how rare an answer it is. No DOM here.
+ */
+import type { Tier } from './types';
+
+export type Verdict = { ok: true; tier: Tier; detail: string } | { ok: false; hint: string };
+
+export interface NumberRule {
+  /** how many whole numbers make one answer */
+  arity: number;
+  /** the largest value the rule will examine */
+  max: bigint;
+  judge: (n: bigint[]) => Verdict;
+}
+
+const EXPR_LIMIT = 10n ** 60n;
+
+/** what a player types, reduced to digits and operators */
+export function compactNumber(input: string): string {
+  return input.trim().toLowerCase()
+    .replace(/[−–—]/g, '-').replace(/[×·]/g, '*').replace(/\*\*/g, '^')
+    .replace(/(\d)[,_'\s](?=\d{3}(?!\d))/g, '$1')       // thousands separators
+    .replace(/\s+/g, '');
+}
+
+/**
+ * "1,000,000,007", "1 000 000 007" -> 1000000007. With `expressions`, also "10^9+7", "2**61 - 1", "1e9+7",
+ * "12!", "2*3*5*7+1". Null when it is not a non-negative whole number (or is absurdly large).
+ */
+export function parseInteger(input: string, expressions = false): bigint | null {
+  const s = compactNumber(input);
+  if (/^\d{1,60}$/.test(s)) return BigInt(s);
+  if (!expressions || !/^[\d+\-*^!()e]+$/.test(s)) return null;
+  let i = 0;
+  const fail = (): never => { throw new Error('not a number'); };
+  const digits = (): string => {
+    const m = /^\d+/.exec(s.slice(i));
+    if (!m) return fail();
+    i += m[0].length;
+    return m[0];
+  };
+  const atom = (): bigint => {
+    let v: bigint;
+    if (s[i] === '(') {
+      i++;
+      v = sum();
+      if (s[i] !== ')') fail();
+      i++;
+    } else {
+      v = BigInt(digits());
+      if (s[i] === 'e') {
+        i++;
+        const e = digits();
+        if (e.length > 2) fail();
+        v *= 10n ** BigInt(e);
+      }
+    }
+    while (s[i] === '!') {
+      i++;
+      if (v > 45n) fail();
+      let f = 1n;
+      for (let k = 2n; k <= v; k++) f *= k;
+      v = f;
+    }
+    return v;
+  };
+  const power = (): bigint => {
+    const b = atom();
+    if (s[i] !== '^') return b;
+    i++;
+    const e = power();
+    if (e > 400n) fail();
+    const v = b ** e;
+    return v > EXPR_LIMIT ? fail() : v;
+  };
+  const product = (): bigint => {
+    let v = power();
+    while (s[i] === '*') {
+      i++;
+      v *= power();
+      if (v > EXPR_LIMIT) fail();
+    }
+    return v;
+  };
+  function sum(): bigint {
+    let v = product();
+    while (s[i] === '+' || s[i] === '-') {
+      const minus = s[i] === '-';
+      i++;
+      const w = product();
+      v = minus ? v - w : v + w;
+    }
+    return v;
+  }
+  try {
+    const v = sum();
+    return i === s.length && v >= 0n && v <= EXPR_LIMIT ? v : null;
+  } catch {
+    return null;
+  }
+}
+
+/** "3, 4, 5", "(3 4 5)", "3-4-5", "11 and 13" -> the whole numbers in it, if there are exactly `arity` of them */
+export function parseTuple(input: string, arity: number): bigint[] | null {
+  const runs = input.match(/\d+/g);
+  if (!runs || runs.length !== arity || runs.some(r => r.length > 30)) return null;
+  return runs.map(r => BigInt(r));
+}
+
+// ---- arithmetic
+
+function modpow(b: bigint, e: bigint, m: bigint): bigint {
+  let r = 1n;
+  b %= m;
+  while (e > 0n) {
+    if (e & 1n) r = (r * b) % m;
+    b = (b * b) % m;
+    e >>= 1n;
+  }
+  return r;
+}
+
+const MR_BASES = [2n, 3n, 5n, 7n, 11n, 13n, 17n, 19n, 23n, 29n, 31n, 37n, 41n];
+/** Miller-Rabin with the first 13 primes as bases is a proof below 3,317,044,064,679,887,385,961,981 */
+export const PRIME_LIMIT = 10n ** 24n;
+
+export function isPrime(n: bigint): boolean {
+  if (n < 2n) return false;
+  for (const p of MR_BASES) if (n % p === 0n) return n === p;
+  let d = n - 1n;
+  let r = 0;
+  while ((d & 1n) === 0n) { d >>= 1n; r++; }
+  outer: for (const a of MR_BASES) {
+    let x = modpow(a, d, n);
+    if (x === 1n || x === n - 1n) continue;
+    for (let k = 1; k < r; k++) {
+      x = (x * x) % n;
+      if (x === n - 1n) continue outer;
+    }
+    return false;
+  }
+  return true;
+}
+
+export function isqrt(n: bigint): bigint {
+  if (n < 2n) return n;
+  let x = BigInt(Math.floor(Math.sqrt(Number(n))));
+  while (x * x > n) x--;
+  while ((x + 1n) * (x + 1n) <= n) x++;
+  return x;
+}
+
+const isSquare = (n: bigint) => { const r = isqrt(n); return r * r === n; };
+
+/** prime factorisation by trial division; only for n up to 10^12 */
+export function factorize(big: bigint): [number, number][] {
+  let n = Number(big);
+  const out: [number, number][] = [];
+  for (let d = 2; d * d <= n; d += d === 2 ? 1 : 2) {
+    if (n % d !== 0) continue;
+    let e = 0;
+    while (n % d === 0) { n /= d; e++; }
+    out.push([d, e]);
+  }
+  if (n > 1) out.push([n, 1]);
+  return out;
+}
+
+/** a factor below a million, if there is one (for telling the player why a number is not prime) */
+function smallFactor(n: bigint): bigint | null {
+  if (n < 2n ** 53n) {
+    const m = Number(n);
+    for (let d = 2; d * d <= m && d <= 1_000_000; d += d === 2 ? 1 : 2) if (m % d === 0) return BigInt(d);
+    return null;
+  }
+  for (let d = 2n; d <= 20_000n; d += d === 2n ? 1n : 2n) if (n % d === 0n) return d;
+  return null;
+}
+
+const whyComposite = (n: bigint): string => {
+  const f = smallFactor(n);
+  return f ? `${n} = ${f} × ${n / f}.` : `${n} is not prime.`;
+};
+
+let sieve: Uint8Array | null = null;
+/** the position of a prime below a million among the primes (2 is the 1st) */
+function primeIndex(p: number): number {
+  if (!sieve) {
+    sieve = new Uint8Array(1_000_000).fill(1);
+    sieve[0] = sieve[1] = 0;
+    for (let i = 2; i * i < sieve.length; i++) if (sieve[i]) for (let j = i * i; j < sieve.length; j += i) sieve[j] = 0;
+  }
+  let k = 0;
+  for (let i = 2; i <= p; i++) k += sieve[i];
+  return k;
+}
+
+function ordinal(k: number): string {
+  const t = k % 100;
+  const suffix = t >= 11 && t <= 13 ? 'th' : ['th', 'st', 'nd', 'rd', 'th', 'th', 'th', 'th', 'th', 'th'][k % 10];
+  return k.toLocaleString('en-US') + suffix;
+}
+
+const digitsOf = (n: bigint) => n.toString().length;
+const yes = (tier: Tier, detail: string): Verdict => ({ ok: true, tier, detail });
+const no = (hint: string): Verdict => ({ ok: false, hint });
+
+/** tier of a prime by how many people could write one that long from memory */
+function primeSizeTier(p: bigint): Tier {
+  const d = digitsOf(p);
+  return p < 20n ? 'plankton' : d <= 2 ? 'schooler' : d === 3 ? 'rare' : d <= 5 ? 'deep_cut' : 'krillion';
+}
+
+const describePrime = (p: bigint) =>
+  p < 1_000_000n ? `The ${ordinal(primeIndex(Number(p)))} prime.` : `A ${digitsOf(p)}-digit prime.`;
+
+const FERMAT_PRIMES = [3, 5, 17, 257, 65537];
+
+const gcd = (a: bigint, b: bigint): bigint => (b === 0n ? a : gcd(b, a % b));
+
+/** ways to write n as a sum of two positive squares, order ignored (n up to 10^12) */
+function twoSquareWays(big: bigint): [number, number][] {
+  const n = Number(big);
+  const out: [number, number][] = [];
+  for (let a = 1; 2 * a * a <= n; a++) {
+    const b = Math.round(Math.sqrt(n - a * a));
+    if (a * a + b * b === n) out.push([a, b]);
+  }
+  return out;
+}
+
+export const NUMBER_RULES: Record<string, NumberRule> = {
+  prime: {
+    arity: 1, max: PRIME_LIMIT,
+    judge: ([n]) => {
+      if (n < 2n) return no(`${n} is not prime: a prime has exactly two divisors.`);
+      if (!isPrime(n)) return no(n === 57n ? '57 = 3 × 19: the Grothendieck "prime".' : whyComposite(n));
+      return yes(primeSizeTier(n), describePrime(n));
+    },
+  },
+
+  twin_primes: {
+    arity: 2, max: PRIME_LIMIT,
+    judge: ([p, q]) => {
+      if (q - p !== 2n) return no('Twin primes are two primes that differ by 2.');
+      for (const x of [p, q]) if (!isPrime(x)) return no(x < 2n ? `${x} is not prime.` : whyComposite(x));
+      const tier: Tier = p < 12n ? 'plankton' : primeSizeTier(p);
+      return yes(tier, `${p} and ${q} are both prime.`);
+    },
+  },
+
+  sophie_germain: {
+    arity: 1, max: 10n ** 23n,
+    judge: ([p]) => {
+      if (!isPrime(p)) return no(p < 2n ? `${p} is not prime.` : whyComposite(p));
+      const q = 2n * p + 1n;
+      if (!isPrime(q)) return no(`${p} is prime, but 2 × ${p} + 1 = ${q} is not.`);
+      const tier: Tier = p < 6n ? 'plankton' : primeSizeTier(p) === 'plankton' ? 'schooler' : primeSizeTier(p);
+      return yes(tier, `${p} is prime and so is 2 × ${p} + 1 = ${q}.`);
+    },
+  },
+
+  palindromic_prime: {
+    arity: 1, max: PRIME_LIMIT,
+    judge: ([n]) => {
+      const s = n.toString();
+      if (s !== [...s].reverse().join('')) return no(`${n} does not read the same backwards.`);
+      if (s.length % 2 === 0 && n !== 11n) return no('A palindrome with an even number of digits is divisible by 11.');
+      if (!isPrime(n)) return no(n < 2n ? `${n} is not prime.` : whyComposite(n));
+      const tier: Tier = n < 12n ? 'plankton' : s.length === 3 ? 'schooler' : s.length === 5 ? 'deep_cut' : 'krillion';
+      return yes(tier, describePrime(n));
+    },
+  },
+
+  squarefree: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Squarefree numbers are positive.');
+      const f = factorize(n);
+      const sq = f.find(([, e]) => e > 1);
+      if (sq) return no(`${n} is divisible by ${sq[0]}² = ${sq[0] * sq[0]}.`);
+      const how = f.length === 0 ? '1 has no prime factors at all.' : f.length === 1 ? `${n} is prime, and every prime is squarefree.` : `${n} = ${f.map(([p]) => p).join(' × ')}.`;
+      const tier: Tier = n <= 10n ? 'plankton' : f.length === 1 ? 'too_clever' : f.length === 2 ? 'schooler' : f.length === 3 ? 'rare' : f.length === 4 ? 'deep_cut' : 'krillion';
+      return yes(tier, how);
+    },
+  },
+
+  triangular: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Triangular numbers start at 1.');
+      const r = isqrt(8n * n + 1n);
+      if (r * r !== 8n * n + 1n) {
+        const k = (r - 1n) / 2n;
+        return no(`${n} falls between T(${k}) = ${k * (k + 1n) / 2n} and T(${k + 1n}) = ${(k + 1n) * (k + 2n) / 2n}.`);
+      }
+      const k = (r - 1n) / 2n;
+      const round = k % 10n === 0n || k % 10n === 9n;
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 13n ? 'schooler' : k <= 44n ? 'rare' : k <= 140n || round ? 'deep_cut' : 'krillion';
+      return yes(tier, `T(${k}) = 1 + 2 + … + ${k}.`);
+    },
+  },
+
+  pythagorean_triple: {
+    arity: 3, max: 10n ** 15n,
+    judge: (t) => {
+      const [a, b, c] = [...t].sort((x, y) => (x < y ? -1 : x > y ? 1 : 0));
+      if (a < 1n) return no('All three sides must be positive.');
+      if (a * a + b * b !== c * c) return no(`${a}² + ${b}² = ${a * a + b * b}, but ${c}² = ${c * c}.`);
+      const g = gcd(gcd(a, b), c);
+      const [a0, b0, c0] = [a / g, b / g, c / g];
+      const detail = g === 1n ? 'A primitive triple: the sides share no common factor.' : `${g} × (${a0}, ${b0}, ${c0}).`;
+      const tier: Tier = c0 === 5n ? 'plankton' : c0 <= 25n ? 'too_clever' : c0 < 100n ? 'schooler' : c0 < 1000n ? 'rare'
+        : c0 - b0 <= 2n ? 'deep_cut' : 'krillion';
+      return yes(tier, detail);
+    },
+  },
+
+  two_squares_twice: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      const ways = twoSquareWays(n);
+      if (ways.length === 0) return no(`${n} is not a sum of two positive squares.`);
+      if (ways.length === 1) return no(`${n} = ${ways[0][0]}² + ${ways[0][1]}², and that is the only way.`);
+      const shown = ways.slice(0, 3).map(([a, b]) => `${a}² + ${b}²`).join(' = ');
+      const k = ways.length;
+      const tier: Tier = k === 2 ? (n < 100n ? 'plankton' : 'schooler') : k === 3 ? 'rare' : k <= 5 ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${shown}${k > 3 ? ` (${k} ways in all)` : ''}.`);
+    },
+  },
+
+  carmichael: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Carmichael numbers are composite.');
+      if (isPrime(n)) return no(`${n} is prime; a Carmichael number is a composite that passes Fermat's test.`);
+      const f = factorize(n);
+      const sq = f.find(([, e]) => e > 1);
+      if (sq) return no(`${n} is divisible by ${sq[0]}², and a Carmichael number is squarefree.`);
+      const bad = f.find(([p]) => (Number(n) - 1) % (p - 1) !== 0);
+      if (bad) return no(`Korselt's criterion fails: ${bad[0]} divides ${n}, but ${bad[0] - 1} does not divide ${n - 1n}.`);
+      const tier: Tier = n < 10_000n ? 'rare' : n < 1_000_000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${f.map(([p]) => p).join(' × ')}, and each p − 1 divides ${n - 1n}.`);
+    },
+  },
+
+  abundant: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Abundant numbers are positive.');
+      let sigma = 1n;
+      for (const [p, e] of factorize(n)) sigma *= (BigInt(p) ** BigInt(e + 1) - 1n) / BigInt(p - 1);
+      const proper = sigma - n;
+      if (proper === n) return no(`${n} is perfect: its proper divisors add up to exactly ${n}.`);
+      if (proper < n) return no(`The proper divisors of ${n} add up to only ${proper}.`);
+      const tier: Tier = n % 2n === 1n ? 'krillion' : n % 3n !== 0n ? 'rare' : n <= 30n ? 'plankton' : 'schooler';
+      return yes(tier, `Its proper divisors add up to ${proper}.`);
+    },
+  },
+
+  constructible_polygon: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 3n) return no('A polygon has at least 3 sides.');
+      let odd = Number(n);
+      while (odd % 2 === 0) odd /= 2;
+      const used: number[] = [];
+      for (const p of FERMAT_PRIMES) {
+        if (odd % p !== 0) continue;
+        odd /= p;
+        used.push(p);
+        if (odd % p === 0) return no(`${n} is divisible by ${p}²; each Fermat prime may be used only once.`);
+      }
+      if (odd !== 1) {
+        const p = factorize(BigInt(odd))[0][0];
+        return no(`${p} divides ${n} and is not a Fermat prime, so the regular ${n}-gon cannot be constructed.`);
+      }
+      const big = used.filter(p => p >= 17);
+      const tier: Tier = used.length >= 3 && big.length >= 1 ? 'krillion' : big.some(p => p >= 257) ? 'deep_cut' : big.length ? 'rare'
+        : n <= 12n ? 'plankton' : 'schooler';
+      const detail = used.length === 0 ? `${n} is a power of 2.` : `${n} = ${Number(n) / used.reduce((x, y) => x * y, 1) > 1 ? `${Number(n) / used.reduce((x, y) => x * y, 1)} × ` : ''}${used.join(' × ')}: a power of 2 times distinct Fermat primes.`;
+      return yes(tier, detail);
+    },
+  },
+};

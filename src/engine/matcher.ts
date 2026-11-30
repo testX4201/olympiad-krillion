@@ -1,9 +1,11 @@
 import type { AnswerEntry, ProblemLookup, Prompt } from './types';
+import { NUMBER_RULES, compactNumber, parseInteger, parseTuple } from './numbers';
 
 export type MatchResult =
   | { status: 'accepted'; entry: AnswerEntry; matchKind: 'exact' | 'typo' }
   | { status: 'close'; hint: string }
-  | { status: 'rejected'; hint: string };
+  /** `miss`: a well-formed answer that is simply wrong (number prompts count these) */
+  | { status: 'rejected'; hint: string; miss?: boolean };
 
 /** Lowercase, strip diacritics, normalize quotes/hyphens, strip punctuation. */
 export function normalizeText(s: string): string {
@@ -403,6 +405,63 @@ function matchUsamoCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup
   return { status: 'rejected', hint: `${canonical} isn't in the USAMO bank (1972–2025).` };
 }
 
+const numberKeyCache = new WeakMap<Prompt, Map<string, AnswerEntry>>();
+
+/** the listed answers of a number prompt, by every form they can be typed in */
+function numberKeys(prompt: Prompt): Map<string, AnswerEntry> {
+  let keys = numberKeyCache.get(prompt);
+  if (keys) return keys;
+  keys = new Map();
+  for (const entry of prompt.answers) {
+    for (const f of [entry.canonical, ...(entry.aliases ?? [])]) {
+      if (!keys.has(compactNumber(f))) keys.set(compactNumber(f), entry);
+      const runs = f.match(/\d+/g);
+      if (runs && runs.length > 1 && /^[\d\s,()]+$/.test(f)) keys.set(tupleKey(runs.map(BigInt)), entry);
+    }
+  }
+  numberKeyCache.set(prompt, keys);
+  return keys;
+}
+
+const tupleKey = (t: bigint[]) => [...t].sort((x, y) => (x < y ? -1 : x > y ? 1 : 0)).join(',');
+
+/**
+ * Number prompts. A listed answer wins (that is where the famous numbers get their own tier and note);
+ * anything else goes to the prompt's rule, if it has one. No spelling tolerance: 40321 is not 40320.
+ */
+function matchNumber(prompt: Prompt, rawInput: string): MatchResult {
+  const keys = numberKeys(prompt);
+  const rule = prompt.rule ? NUMBER_RULES[prompt.rule] : undefined;
+  const arity = rule?.arity ?? 1;
+  const typed = keys.get(compactNumber(rawInput));
+  if (typed) return { status: 'accepted', entry: typed, matchKind: 'exact' };
+  const nums = arity === 1
+    ? (v => (v === null ? null : [v]))(parseInteger(rawInput, prompt.expressions === true))
+    : parseTuple(rawInput, arity);
+  if (!nums) {
+    const want = arity === 1 ? 'a whole number' : `${arity} whole numbers`;
+    return { status: 'rejected', hint: `Type ${want}, e.g. ${prompt.placeholder.replace(/^e\.g\.\s*/, '')}.` };
+  }
+  const listed = keys.get(arity === 1 ? nums[0].toString() : tupleKey(nums));
+  if (listed) return { status: 'accepted', entry: listed, matchKind: 'exact' };
+  if (!rule) {
+    // a fixed list of numbers: say where the guess falls among them
+    const xs = prompt.answers.map(a => parseInteger(a.canonical)).filter((x): x is bigint => x !== null).sort((x, y) => (x < y ? -1 : 1));
+    const below = [...xs].reverse().find(x => x < nums[0]);
+    const above = xs.find(x => x > nums[0]);
+    const where = below !== undefined && above !== undefined ? ` It falls between ${below} and ${above}.` : '';
+    return { status: 'rejected', hint: `${nums[0]} is not one.${where}`, miss: true };
+  }
+  if (nums.some(n => n > rule.max)) return { status: 'rejected', hint: 'That is too large for me to check. Try something smaller.' };
+  const verdict = rule.judge(nums);
+  if (!verdict.ok) return { status: 'rejected', hint: verdict.hint, miss: true };
+  const canonical = arity === 1 ? nums[0].toString() : `(${[...nums].sort((x, y) => (x < y ? -1 : x > y ? 1 : 0)).join(', ')})`;
+  return {
+    status: 'accepted', matchKind: 'exact',
+    entry: { id: `${prompt.id}-n${canonical}`, canonical, tier: verdict.tier, detail: verdict.detail },
+  };
+}
+
 export function matchAnswer(prompt: Prompt, rawInput: string, lookup?: ProblemLookup): MatchResult {
   const input = rawInput.trim();
   if (!input) return { status: 'rejected', hint: 'Type an answer first!' };
@@ -413,5 +472,6 @@ export function matchAnswer(prompt: Prompt, rawInput: string, lookup?: ProblemLo
     case 'imosl_code': return matchImoslCode(prompt, input, lookup);
     case 'imo_code': return matchImoCode(prompt, input, lookup);
     case 'usamo_code': return matchUsamoCode(prompt, input, lookup);
+    case 'number': return matchNumber(prompt, input);
   }
 }

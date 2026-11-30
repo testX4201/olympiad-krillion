@@ -181,3 +181,71 @@ cd render && python3 climb.py status
   to hold at once, and tell it to write each prompt's tier file as soon as that prompt is reviewed.
 - The other three workers were still running at 21:09 and have started writing answer files; run
   `python3 scripts/check_bank.py` for current counts.
+
+## Update 21:20 (from the old tab): everything stopped, state committed and pushed
+
+The user stopped the workers and the other session so the project can be handed off to a cloud session.
+Repo: https://github.com/testX4201/olympiad-krillion (private, branch `main`).
+
+State at this commit (typecheck clean, 75/75 tests):
+- **Bank files written by the workers before they were stopped, NOT yet audited and NOT yet merged into
+  `public/data/`** (run `python3 scripts/build_dataset.py` after auditing):
+  - `triangle-center`: +3,699 from the Encyclopedia of Triangle Centers (53 → 3,752), four files `centers-*.json`.
+    The file names suggest it went up to X(73295). Check that the kept names are things a person would type, that
+    the tiers are sensible (most should be `deep_cut`), and that fuzzy matching is still fast with this many.
+  - `olympiad-contest`: +286 (80 → 366). `camp-games`: +312 (103 → 415).
+  - Theorem prompts: harvest scripts exist in `data/bank/raw/theorems/` but **no answers were written**.
+  - Tier labels: nothing written (that worker died). Still to do, for old and new answers.
+- The workers were stopped mid-task, so they left no reports in `data/bank/reports/`; cubics, conics, lines/circles,
+  books, techniques, lemmas were not reached.
+- The other session added a computed number match mode (`src/engine/numbers.ts`, changes in `matcher.ts`,
+  `types.ts`), presumably for prompts like "Write down a prime", and was working on the grading animation. Read the
+  code to see how far each got; I have not reviewed it.
+- Not in the repo (large or local): `render/out/`, `render/.venv/`, `data/bank/raw/` downloads, `node_modules/`,
+  `_archive/`. A cloud session must re-download raw sources with the harvest scripts if it needs them.
+
+On a cloud machine:
+- Node is not at the Mac paths in `AGENTS.md`; use the VM's own node/npm (`npm ci`, then `npx tsc --noEmit`,
+  `npx vitest run`, `npx vite build`). `./play` hard-codes the Mac node path; run
+  `npx vite-node scripts/play.ts ...` instead.
+- **Render:** the queue (`render/climb.py run`) is still running on the user's Mac and pushes the remaining Kaggle
+  jobs itself. A cloud session can only check or collect them if it has the Kaggle token (secret); the Kaggle CLI
+  would need installing (`pip install kaggle six`). Do not start a second queue: two queues would push duplicate jobs.
+- **DeepSeek players:** `dsh` exists only on the Mac. With a DeepSeek API key as a secret, call the API directly
+  (OpenAI-compatible, `https://api.deepseek.com`) from a small script that loops over `scripts/play.ts`.
+- The `swe-worker` profile lives in the user's Mac config, not in the repo; whether SWE-2.1 Max is available and free
+  for subagents in a cloud session is unknown. Ask the user before spawning workers there.
+
+## Update 21:20 (from the old tab): everything stopped, state committed and pushed
+
+The user stopped the workers and the other session so the project can be handed off to a cloud session.
+Repo: https://github.com/testX4201/olympiad-krillion (private, branch `main`).
+
+State at this commit (typecheck clean, 75/75 tests):
+- **Bank files written by the workers before they were stopped, NOT yet audited and NOT yet merged into
+  `public/data/`** (run `python3 scripts/build_dataset.py` after auditing):
+  - `triangle-center`: +3,699 from the Encyclopedia of Triangle Centers (53 -> 3,752), four files `centers-*.json`.
+    The file names suggest it went up to X(73295). Check that the kept names are things a person would type, that
+    the tiers are sensible (most should be `deep_cut`), and that fuzzy matching is still fast with this many.
+  - `olympiad-contest`: +286 (80 -> 366). `camp-games`: +312 (103 -> 415).
+  - Theorem prompts: harvest scripts exist in `data/bank/raw/theorems/` but **no answers were written**.
+  - Tier labels: nothing written (that worker died). Still to do, for old and new answers.
+- The workers were stopped mid-task, so they left no reports in `data/bank/reports/`; cubics, conics, lines/circles,
+  books, techniques, lemmas were not reached.
+- The other session added a computed number match mode (`src/engine/numbers.ts`, changes in `matcher.ts`,
+  `types.ts`), presumably for prompts like "Write down a prime", and was working on the grading animation. Read the
+  code to see how far each got; I have not reviewed it.
+- Not in the repo (large or local): `render/out/`, `render/.venv/`, `data/bank/raw/` downloads, `node_modules/`,
+  `_archive/`. A cloud session must re-download raw sources with the harvest scripts if it needs them.
+
+On a cloud machine:
+- Node is not at the Mac paths in `AGENTS.md`; use the VM's own node/npm (`npm ci`, then `npx tsc --noEmit`,
+  `npx vitest run`, `npx vite build`). `./play` hard-codes the Mac node path; run
+  `npx vite-node scripts/play.ts ...` instead.
+- **Render:** the queue (`render/climb.py run`) is still running on the user's Mac and pushes the remaining Kaggle
+  jobs itself. A cloud session can only check or collect them if it has the Kaggle token (secret); the Kaggle CLI
+  would need installing (`pip install kaggle six`). Do not start a second queue: two queues would push duplicate jobs.
+- **DeepSeek players:** `dsh` exists only on the Mac. With a DeepSeek API key as a secret, call the API directly
+  (OpenAI-compatible, `https://api.deepseek.com`) from a small script that loops over `scripts/play.ts`.
+- The `swe-worker` profile lives in the user's Mac config, not in the repo; whether SWE-2.1 Max is available and free
+  for subagents in a cloud session is unknown. Ask the user before spawning workers there.

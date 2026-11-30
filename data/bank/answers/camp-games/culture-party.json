@@ -1,0 +1,422 @@
+[
+  {
+    "canonical": "Charades",
+    "tier": "schooler",
+    "detail": "Acting party game in which teammates guess a word or phrase without speech.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Pictionary",
+    "tier": "schooler",
+    "detail": "Drawing-communication party game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Celebrities",
+    "tier": "rare",
+    "detail": "Team famous-name guessing game played in escalating rounds.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Time's Up!",
+    "tier": "deep_cut",
+    "detail": "Commercial three-round famous-name guessing game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Password",
+    "tier": "rare",
+    "detail": "One-word-clue partner guessing game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Scattergories",
+    "tier": "rare",
+    "detail": "Category-list word game constrained by an initial letter.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Balderdash",
+    "tier": "rare",
+    "detail": "Bluffing dictionary game of inventing plausible definitions.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Dixit",
+    "tier": "schooler",
+    "detail": "Surreal-image association game of clues that must be neither too easy nor too hard.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Mysterium",
+    "tier": "rare",
+    "detail": "Cooperative ghost-vision deduction game using illustrated clue cards.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Werewords",
+    "tier": "rare",
+    "detail": "Twenty-questions word game with hidden werewolf roles.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Insider",
+    "tier": "deep_cut",
+    "detail": "Social deduction game in which the hidden insider knows the answer.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "The Chameleon",
+    "tier": "rare",
+    "detail": "Hidden-role word game in which one player does not know the secret word.",
+    "aliases": [
+      "chameleon game"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "A Fake Artist Goes to New York",
+    "tier": "deep_cut",
+    "detail": "Hidden-role drawing game in which one collaborator does not know the prompt.",
+    "aliases": [
+      "fake artist"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Telestrations",
+    "tier": "schooler",
+    "detail": "Commercial telephone-and-drawing game descended from Eat Poop You Cat.",
+    "aliases": [
+      "epyc",
+      "eat poop you cat"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Gartic Phone",
+    "tier": "schooler",
+    "detail": "Online telephone-and-drawing game descended from Telestrations.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Quiplash",
+    "tier": "rare",
+    "detail": "Jackbox party game of writing funny answers and voting.",
+    "aliases": [
+      "jackbox quiplash"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Fibbage",
+    "tier": "rare",
+    "detail": "Jackbox bluffing trivia game of inventing believable false answers.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Drawful",
+    "tier": "deep_cut",
+    "detail": "Jackbox drawing-and-bluffing party game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Town of Salem",
+    "tier": "rare",
+    "detail": "Online hidden-role social-deduction game inspired by Mafia.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Among Us",
+    "tier": "schooler",
+    "detail": "Online hidden-role game of crewmate tasks and impostor kills.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Letter Jam",
+    "tier": "deep_cut",
+    "detail": "Cooperative word game in which everyone sees everyone else's letters but not their own.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Wordle",
+    "tier": "schooler",
+    "detail": "Daily five-letter word deduction game that became a camp and internet ritual.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Connections",
+    "tier": "rare",
+    "detail": "New York Times grouping puzzle of finding four sets of four related words.",
+    "aliases": [
+      "nyt connections"
+    ],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Semantle",
+    "tier": "deep_cut",
+    "detail": "Semantic-similarity word-guessing game with numerical hotness feedback.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Contexto",
+    "tier": "deep_cut",
+    "detail": "AI semantic-similarity word-guessing game.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Scrabble",
+    "tier": "schooler",
+    "detail": "The classic crossword-forming tile word game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Upwords",
+    "tier": "deep_cut",
+    "detail": "Word game in which tiles may be stacked to change existing words.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Boggle",
+    "tier": "schooler",
+    "detail": "Timed word-search dice-grid game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Shiritori",
+    "tier": "deep_cut",
+    "detail": "Japanese word-chain game in which each word begins with the last kana of the previous word.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Hangman",
+    "tier": "schooler",
+    "detail": "Classic letter-guessing pencil-and-paper word game.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Categories",
+    "tier": "rare",
+    "detail": "Paper word game of filling category columns under a chosen initial letter.",
+    "aliases": [
+      "stop",
+      "stadt land fluss"
+    ],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Exquisite Corpse",
+    "tier": "deep_cut",
+    "detail": "Collaborative surrealist drawing-or-writing game built by concealed continuation.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Twenty Questions",
+    "tier": "schooler",
+    "detail": "Classic yes/no object-guessing game.",
+    "aliases": [
+      "20 questions"
+    ],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "I Spy",
+    "tier": "schooler",
+    "detail": "Observation guessing game beginning with a letter or description.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Just One",
+    "tier": "rare",
+    "detail": "Cooperative word game in which duplicate clues are erased.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "So Clover!",
+    "tier": "deep_cut",
+    "detail": "Cooperative word-association game played on clover-shaped boards.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Poetry for Neanderthals",
+    "tier": "deep_cut",
+    "detail": "Party word game in which clues may use only one-syllable words.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Medium",
+    "tier": "deep_cut",
+    "detail": "Word-association game in which partners race to name the midpoint word.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Hues and Cues",
+    "tier": "deep_cut",
+    "detail": "Color-grid clue-giving party game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Herd Mentality",
+    "tier": "deep_cut",
+    "detail": "Party game of trying to write the answer everyone else writes.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Wits & Wagers",
+    "tier": "rare",
+    "detail": "Trivia betting party game in which estimates rather than exact answers matter.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Articulate!",
+    "tier": "deep_cut",
+    "detail": "Fast team word-description game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Sounds Fishy",
+    "tier": "deep_cut",
+    "detail": "Bluffing trivia game in which one player invents the false answer.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Snake Oil",
+    "tier": "deep_cut",
+    "detail": "Party pitching game in which players invent products from word cards.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Funemployed",
+    "tier": "deep_cut",
+    "detail": "Comic job-interview party game using absurd qualification cards.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Cards Against Humanity",
+    "tier": "rare",
+    "detail": "Adult fill-in-the-blank party game often present after hours at nerd gatherings.",
+    "aliases": [
+      "cah"
+    ],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Joking Hazard",
+    "tier": "deep_cut",
+    "detail": "Cyanide & Happiness comic-sequencing party game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Dungeons & Dragons",
+    "tier": "schooler",
+    "detail": "The tabletop role-playing fixture of generations of math and science camps.",
+    "aliases": [
+      "dnd",
+      "d&d"
+    ],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Pathfinder",
+    "tier": "rare",
+    "detail": "D20 fantasy tabletop role-playing system descended from D&D 3.5.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Farkle",
+    "tier": "rare",
+    "detail": "Push-your-luck dice game of scoring combinations and risking farkles.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Yahtzee",
+    "tier": "schooler",
+    "detail": "Classic category-filling dice game.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  },
+  {
+    "canonical": "Zombie Dice",
+    "tier": "deep_cut",
+    "detail": "Compact push-your-luck brain-eating dice game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Tenzi",
+    "tier": "deep_cut",
+    "detail": "Speed dice game in which everyone races to match all ten dice.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Qwixx",
+    "tier": "rare",
+    "detail": "Fast dice game of crossing off numbers in colored rows.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Can't Stop",
+    "tier": "rare",
+    "detail": "Sid Sackson push-your-luck dice game of advancing temporary runners.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "King of Tokyo",
+    "tier": "rare",
+    "detail": "Yahtzee-like monster battle dice game.",
+    "aliases": [],
+    "source": "BoardGameGeek"
+  },
+  {
+    "canonical": "Pig",
+    "tier": "deep_cut",
+    "detail": "Minimal push-your-luck dice game often used to teach expected value.",
+    "aliases": [],
+    "source": "Wikipedia game article"
+  }
+]
