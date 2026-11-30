@@ -27,7 +27,8 @@
         "encryption",
         "rsa/https crypto",
         "https crypto",
-        "rsa public key crypto"
+        "rsa public key crypto",
+        "https/rsa crypto"
       ],
       "detail": "Primes, modular arithmetic, and elliptic curves secure every password, bank transfer, and HTTPS website!"
     },
@@ -109,7 +110,8 @@
         "ct scanning",
         "mri (fourier)",
         "mri reconstruction (fourier)",
-        "mri imaging"
+        "mri imaging",
+        "mri fourier transform"
       ],
       "detail": "Reconstructs 3D cross-sections of the human body using inverse Radon and Fourier transforms!"
     },

@@ -433,6 +433,16 @@
         "foot of altitude complex"
       ],
       "detail": "Foot of z onto chord ab on the unit circle is ½(a + b + z − ab z̄) — complex-bash gold!"
+    },
+    {
+      "canonical": "Point-to-Line Distance Formula",
+      "tier": "plankton",
+      "aliases": [
+        "point line distance",
+        "pt-line distance",
+        "distance from point to line"
+      ],
+      "detail": "|Ax₀ + By₀ + C| / √(A² + B²) — the #1 coordinate-bash distance formula!"
     }
   ],
   "stripSuffixes": [

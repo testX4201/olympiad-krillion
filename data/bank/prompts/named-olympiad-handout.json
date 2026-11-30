@@ -18,7 +18,8 @@
       "aliases": [
         "napkin",
         "the napkin",
-        "evan chen napkin"
+        "evan chen napkin",
+        "evan chen olympiad notes"
       ],
       "detail": "Evan Chen's free expository tour of higher mathematics written for olympiad students."
     },
@@ -297,6 +298,15 @@
         "imo math"
       ],
       "detail": "Classic free Serbian olympiad training website packed with handouts & problems!"
+    },
+    {
+      "canonical": "Justin Stevens's Olympiad Number Theory Through Challenging Problems",
+      "tier": "too_clever",
+      "aliases": [
+        "justin stevens olympiad number theory",
+        "justin stevens nt"
+      ],
+      "detail": "Hugely popular free olympiad number theory text written by a high-schooler on AoPS!"
     }
   ]
 }

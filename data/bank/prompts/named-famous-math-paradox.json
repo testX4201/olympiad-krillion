@@ -289,6 +289,15 @@
         "heap paradox"
       ],
       "detail": "Removing one grain of sand never stops a heap from being a heap — until 0 grains remain!"
+    },
+    {
+      "canonical": "Richard's Paradox",
+      "tier": "rare",
+      "aliases": [
+        "richard paradox",
+        "richards paradox"
+      ],
+      "detail": "Self-referential diagonalization of all English-definable real numbers (precursor to Gödel's theorem)!"
     }
   ],
   "stripSuffixes": [

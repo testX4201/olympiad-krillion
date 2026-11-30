@@ -226,6 +226,15 @@
         "bayes rule"
       ],
       "detail": "P(A|B) = P(B|A) P(A) / P(B) — updating prior beliefs with observed evidence!"
+    },
+    {
+      "canonical": "Variance (σ²)",
+      "tier": "plankton",
+      "aliases": [
+        "variance",
+        "var(x)"
+      ],
+      "detail": "Expected squared deviation E[(X − μ)²] = E[X²] − (E[X])² measuring spread!"
     }
   ],
   "stripSuffixes": [

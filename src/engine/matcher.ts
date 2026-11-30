@@ -238,7 +238,8 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bsim\b/gi, 'similarity')
     .replace(/\bconst\b/gi, 'constant')
     .replace(/\beqns\b/gi, 'equations')
-    .replace(/\btopo\b/gi, 'topological');
+    .replace(/\btopo\b/gi, 'topological')
+    .replace(/\bstd\b/gi, 'standard');
   const altIn = normalizeText(expandedRaw);
   const altInProb = /\bprob\b/i.test(rawInput) ? normalizeText(expandedRaw.replace(/\bprobability\b/gi, 'problem')) : '';
   const colonPrefix = rawInput.includes(':') ? normalizeText(expandedRaw.split(':')[0]) : '';

@@ -285,6 +285,14 @@
       "canonical": "Lifting the Exponent Lemma (LTE)",
       "tier": "plankton",
       "detail": "Computes v_p(x^n − y^n) and v_p(x^n + y^n) — the #1 olympiad number theory hammer!"
+    },
+    {
+      "canonical": "Linear Congruence (ax ≡ b mod m)",
+      "tier": "plankton",
+      "aliases": [
+        "linear congruence"
+      ],
+      "detail": "Solvable iff gcd(a, m) | b, with exactly gcd(a, m) solutions modulo m!"
     }
   ],
   "stripSuffixes": [

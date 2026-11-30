@@ -24,7 +24,9 @@
         "gnomon proof",
         "1 + 3 + 5 + ... = n^2",
         "odd numbers square proof",
-        "sum of odd numbers square"
+        "sum of odd numbers square",
+        "sum odd numbers",
+        "sum of odd numbers"
       ],
       "detail": "Nesting L-shaped gnomons of sizes 1, 3, 5, …, 2n−1 builds an exact n × n square!"
     },
@@ -34,7 +36,9 @@
       "aliases": [
         "gauss staircase",
         "1 + 2 + ... + n visual",
-        "triangular numbers proof"
+        "triangular numbers proof",
+        "gauss sum",
+        "1+2+...+n"
       ],
       "detail": "Two inverted staircases interlock into an n × (n + 1) rectangle!"
     },
