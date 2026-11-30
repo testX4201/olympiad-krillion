@@ -1,0 +1,81 @@
+{
+  "id": "num-fifth-power-minus-two",
+  "title": "Write down a number of the form k⁵ − 2 (k ≥ 2)",
+  "scopeNote": "30, 241, 1022, 3123, 7774, 16805, 32766, 59047, 99998, …",
+  "placeholder": "e.g. 30, 241, 1022, 3123, 7774, 99998...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "fifth_power_minus_two",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 4 (30, 241, 1022)",
+    "too_clever": "5 ≤ k ≤ 10",
+    "schooler": "11 ≤ k ≤ 25",
+    "rare": "26 ≤ k ≤ 80",
+    "deep_cut": "81 ≤ k ≤ 400",
+    "krillion": "k > 400"
+  },
+  "answers": [
+    {
+      "canonical": "30",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ − 2."
+    },
+    {
+      "canonical": "241",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3⁵ − 2 (prime!)."
+    },
+    {
+      "canonical": "1022",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4⁵ − 2."
+    },
+    {
+      "canonical": "3123",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5⁵ − 2."
+    },
+    {
+      "canonical": "7774",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "6⁵ − 2."
+    },
+    {
+      "canonical": "99998",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "10⁵ − 2."
+    },
+    {
+      "canonical": "3199998",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "20⁵ − 2."
+    },
+    {
+      "canonical": "312499998",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "50⁵ − 2."
+    },
+    {
+      "canonical": "319999999998",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "200⁵ − 2."
+    },
+    {
+      "canonical": "999999999999998",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1000⁵ − 2."
+    }
+  ]
+}

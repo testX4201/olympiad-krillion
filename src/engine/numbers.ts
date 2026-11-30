@@ -2786,4 +2786,58 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 96 positive divisors.`);
     },
   },
+
+  fifth_power_plus_two: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 3n) return no('Numbers of the form k⁵ + 2 (k ≥ 1) start at 3 (3, 34, 245, 1026, 3127, …).');
+      const m = n - 2n;
+      let lo = 1n, hi = 1n;
+      while (hi ** 5n < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const p = mid ** 5n;
+        if (p === m) {
+          const tier: Tier = mid <= 4n ? 'plankton' : mid <= 10n ? 'too_clever' : mid <= 25n ? 'schooler' : mid <= 80n ? 'rare' : mid <= 400n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}⁵ + 2.`);
+        }
+        if (p < m) lo = mid + 1n; else hi = mid - 1n;
+      }
+      return no(`${n} − 2 = ${m} is not a positive 5th power.`);
+    },
+  },
+
+  fifth_power_minus_two: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 30n) return no('Numbers of the form k⁵ − 2 (k ≥ 2) start at 30 (30, 241, 1022, 3123, 7774, …).');
+      const m = n + 2n;
+      let lo = 2n, hi = 2n;
+      while (hi ** 5n < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const p = mid ** 5n;
+        if (p === m) {
+          const tier: Tier = mid <= 4n ? 'plankton' : mid <= 10n ? 'too_clever' : mid <= 25n ? 'schooler' : mid <= 80n ? 'rare' : mid <= 400n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}⁵ − 2.`);
+        }
+        if (p < m) lo = mid + 1n; else hi = mid - 1n;
+      }
+      return no(`${n} + 2 = ${m} is not a 5th power ≥ 32.`);
+    },
+  },
+
+  one_hundred_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 45360n) return no('Smallest positive integer with 100 positive divisors is 45360 = 2⁴ × 3⁴ × 5 × 7.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 100) return no(`${n} has ${tau} positive divisors, not 100.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 120000n ? 'plankton' : n <= 500000n ? 'too_clever' : n <= 5000000n ? 'schooler' : n <= 50000000n ? 'rare' : n <= 1000000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 100 positive divisors.`);
+    },
+  },
 };

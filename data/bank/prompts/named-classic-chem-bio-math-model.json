@@ -270,6 +270,15 @@
         "stochastic simulation algorithm"
       ],
       "detail": "Exact continuous-time Markov-chain Monte Carlo engine simulating single-molecule biochemical reactions inside living cells!"
+    },
+    {
+      "canonical": "Lotka-Volterra Equations",
+      "tier": "plankton",
+      "aliases": [
+        "predator-prey equations",
+        "lotka-volterra"
+      ],
+      "detail": "Coupled nonlinear ODEs producing oscillating predator-prey population cycles!"
     }
   ]
 }
