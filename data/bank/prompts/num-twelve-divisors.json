@@ -1,0 +1,87 @@
+{
+  "id": "num-twelve-divisors",
+  "title": "Write down a positive integer with exactly 12 positive divisors",
+  "scopeNote": "Any integer with τ(n) = 12 (form p¹¹, p⁵q, p³q², or p²qr): 60, 72, 84, 90, 96, 108, 126, 132, 140, 150, 2048 = 2¹¹, …",
+  "placeholder": "e.g. 60, 72, 84, 90, 96, 108, 2048...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "twelve_divisors",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "n ≤ 156 (60, 72, 84, 90, 96, 108, …)",
+    "too_clever": "157..600",
+    "schooler": "601..5000 (includes 2048 = 2¹¹!)",
+    "rare": "5001..100000",
+    "deep_cut": "100001..2000000 (includes 177147 = 3¹¹!)",
+    "krillion": "n > 2000000"
+  },
+  "answers": [
+    {
+      "canonical": "60",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 3 × 5 (smallest integer with 12 divisors — why an hour has 60 minutes!)."
+    },
+    {
+      "canonical": "72",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2³ × 3²."
+    },
+    {
+      "canonical": "84",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 3 × 7."
+    },
+    {
+      "canonical": "90",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2 × 3² × 5."
+    },
+    {
+      "canonical": "96",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ × 3."
+    },
+    {
+      "canonical": "108",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 3³."
+    },
+    {
+      "canonical": "160",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2⁵ × 5."
+    },
+    {
+      "canonical": "2048",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2¹¹ (smallest prime 11th power!)."
+    },
+    {
+      "canonical": "6728",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2³ × 29²."
+    },
+    {
+      "canonical": "177147",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "3¹¹."
+    },
+    {
+      "canonical": "48828125",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "5¹¹."
+    }
+  ]
+}

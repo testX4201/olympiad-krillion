@@ -1761,4 +1761,31 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `12^${k} = ${n}${note}.`);
     },
   },
+
+  power_of_eleven: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 11 start at 11^0 = 1 (1, 11, 121, 1331, 14641, …).');
+      let x = n, k = 0n;
+      while (x % 11n === 0n) { x /= 11n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 11.`);
+      const pascal = k <= 4n ? ` (row ${k} of Pascal's Triangle!)` : '';
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 6n ? 'too_clever' : k <= 9n ? 'schooler' : k <= 14n ? 'rare' : k <= 22n ? 'deep_cut' : 'krillion';
+      return yes(tier, `11^${k} = ${n}${pascal}.`);
+    },
+  },
+
+  twelve_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 60n) return no('Smallest positive integer with 12 positive divisors is 60 = 2² × 3 × 5.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 12) return no(`${n} has ${tau} positive divisors, not 12 (needs p¹¹, p⁵q, p³q², or p²qr).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 156n ? 'plankton' : n <= 600n ? 'too_clever' : n <= 5000n ? 'schooler' : n <= 100000n ? 'rare' : n <= 2000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 12 positive divisors.`);
+    },
+  },
 };

@@ -450,5 +450,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('octahedral'), '147').status).toBe('rejected');
     expect(matchAnswer(numPrompt('power_of_twelve'), '20736').status).toBe('accepted');
     expect(matchAnswer(numPrompt('power_of_twelve'), '20735').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_eleven'), '14641').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_eleven'), '14642').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('twelve_divisors'), '60').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('twelve_divisors'), '64').status).toBe('rejected');
   });
 });
