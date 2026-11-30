@@ -172,7 +172,8 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bintro\b/gi, 'introduction')
     .replace(/\bapprox\b/gi, 'approximation')
     .replace(/\bpts\b/gi, 'points')
-    .replace(/\bpt\b/gi, 'point');
+    .replace(/\bpt\b/gi, 'point')
+    .replace(/\binterp\b/gi, 'interpolation');
   const altIn = normalizeText(expandedRaw);
   // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the normalized
   for (const c of cands) {

@@ -57,7 +57,8 @@
       "tier": "too_clever",
       "detail": "Prime of the form 2^p - 1.",
       "aliases": [
-        "Mersenne"
+        "Mersenne",
+        "mersenne number"
       ]
     },
     {
@@ -474,6 +475,15 @@
         "heegner number"
       ],
       "detail": "The 9 numbers (1, 2, 3, 7, 11, 19, 43, 67, 163) where Q(√−d) has unique factorization!"
+    },
+    {
+      "canonical": "Factorial Number (n!)",
+      "tier": "plankton",
+      "aliases": [
+        "factorial number",
+        "factorial"
+      ],
+      "detail": "Product 1 · 2 · … · n of the first n positive integers!"
     }
   ]
 }

@@ -319,6 +319,15 @@
       "canonical": "Difference of nth Powers: xⁿ − yⁿ",
       "tier": "plankton",
       "detail": "(x − y)(x^{n−1} + x^{n−2}y + … + y^{n−1})!"
+    },
+    {
+      "canonical": "Square of a Trinomial: (a+b+c)²",
+      "tier": "plankton",
+      "aliases": [
+        "(a+b+c)^2 expansion",
+        "(a+b+c)^2"
+      ],
+      "detail": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)!"
     }
   ]
 }

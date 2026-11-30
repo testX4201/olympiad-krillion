@@ -157,7 +157,8 @@
       "canonical": "Descartes' Rule of Signs",
       "tier": "too_clever",
       "aliases": [
-        "rule of signs"
+        "rule of signs",
+        "descartes rule"
       ],
       "detail": "Number of positive real roots ≤ sign changes in coefficients (same parity!)."
     },

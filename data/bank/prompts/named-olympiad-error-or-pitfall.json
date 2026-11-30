@@ -129,7 +129,8 @@
         "asymmetric wlog",
         "wlog abuse",
         "assuming wlog when it isn't",
-        "invalid wlog"
+        "invalid wlog",
+        "wlog misuse"
       ],
       "detail": "Writing 'WLOG a ≥ b ≥ c' in a cyclic-but-not-symmetric inequality!"
     },
@@ -310,7 +311,9 @@
       "canonical": "Boundary / Degenerate Case",
       "tier": "too_clever",
       "aliases": [
-        "degenerate case"
+        "degenerate case",
+        "edge cases",
+        "forgetting edge cases"
       ],
       "detail": "Collinear points, tangent circles, or zero denominators silently breaking a general argument!"
     }

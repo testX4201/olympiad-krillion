@@ -670,6 +670,15 @@
       "canonical": "Sum of Binomial Coefficients: ∑ C(n, k) = 2ⁿ",
       "tier": "plankton",
       "detail": "Total number of subsets of an n-element set!"
+    },
+    {
+      "canonical": "Stirling Numbers of the Second Kind Recurrence",
+      "tier": "schooler",
+      "aliases": [
+        "stirling numbers of the second kind recurrence",
+        "stirling recurrence"
+      ],
+      "detail": "S(n, k) = k · S(n−1, k) + S(n−1, k−1) counting partitions of an n-set into k non-empty subsets!"
     }
   ]
 }
