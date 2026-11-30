@@ -92,7 +92,8 @@
       "canonical": "Pythagorean Water Wheel",
       "tier": "plankton",
       "aliases": [
-        "liquid pythagorean proof"
+        "liquid pythagorean proof",
+        "pythagorean water demo"
       ],
       "detail": "Spinning water-filled squares on legs a and b pours out to fill the c² square to the exact brim!"
     },
@@ -261,6 +262,32 @@
         "anagyre"
       ],
       "detail": "Asymmetric spinning canoe-shaped stone that refuses to spin clockwise — shudders to a halt and reverses counterclockwise!"
+    },
+    {
+      "canonical": "Pendulum Wave",
+      "tier": "plankton",
+      "aliases": [
+        "pendulum wave machine"
+      ],
+      "detail": "Row of pendulums with tuned lengths oscillating in and out of mesmerizing phase patterns!"
+    },
+    {
+      "canonical": "Conic Sections Flashlight",
+      "tier": "plankton",
+      "aliases": [
+        "flashlight conics",
+        "cone of light"
+      ],
+      "detail": "Tilting a flashlight beam against a wall projects a circle, ellipse, parabola, and hyperbola!"
+    },
+    {
+      "canonical": "Spaghetti Trigonometry",
+      "tier": "too_clever",
+      "aliases": [
+        "spaghetti sine curve",
+        "breaking spaghetti triangle"
+      ],
+      "detail": "Transferring unit-circle heights with dry spaghetti strands traces out y = sin x (or breaking spaghetti randomly gives P(triangle) = 1/4!)!"
     }
   ]
 }
