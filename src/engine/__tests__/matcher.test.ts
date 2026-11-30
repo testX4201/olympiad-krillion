@@ -350,5 +350,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('power_of_five'), '15626').status).toBe('rejected');
     expect(matchAnswer(numPrompt('square_minus_one'), '9999').status).toBe('accepted');
     expect(matchAnswer(numPrompt('square_minus_one'), '9998').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('not_sum_of_three_squares'), '28').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('not_sum_of_three_squares'), '29').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('pythagorean_hypotenuse'), '65').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('pythagorean_hypotenuse'), '21').status).toBe('rejected');
   });
 });

@@ -996,4 +996,31 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${r}² − 1 = (${r - 1n})(${r + 1n}).`);
     },
   },
+
+  not_sum_of_three_squares: {
+    arity: 1, max: 10n ** 18n,
+    judge: ([n]) => {
+      if (n < 7n) return no(`${n} can be written as a sum of 3 squares (smallest impossible is 7).`);
+      let x = n, a = 0n;
+      while (x % 4n === 0n) { x /= 4n; a++; }
+      if (x % 8n !== 7n) {
+        return no(`By Legendre's Three-Square Theorem, ${n} IS a sum of 3 squares (not of the form 4^a(8b+7)).`);
+      }
+      const b = (x - 7n) / 8n;
+      const tier: Tier = (a === 0n && n <= 31n) ? 'plankton' : n <= 100n ? 'too_clever' : (a >= 1n && n <= 500n) ? 'schooler' : n <= 5000n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 4^${a}·(8·${b} + 7) — cannot be a sum of 3 squares (Legendre).`);
+    },
+  },
+
+  pythagorean_hypotenuse: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 5n) return no('Smallest Pythagorean hypotenuse is 5 (3² + 4² = 5²).');
+      const f = factorize(n);
+      const p1 = f.find(([p]) => p % 4 === 1);
+      if (!p1) return no(`${n} has no prime factor ≡ 1 (mod 4), so it cannot be a Pythagorean hypotenuse.`);
+      const tier: Tier = n <= 25n ? 'plankton' : n <= 65n ? 'too_clever' : n <= 250n ? 'schooler' : n <= 2000n ? 'rare' : n <= 50000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} is divisible by ${p1[0]} ≡ 1 (mod 4) — valid Pythagorean hypotenuse!`);
+    },
+  },
 };

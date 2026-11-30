@@ -1,0 +1,251 @@
+{
+  "id": "named-famous-math-conjecture-proved",
+  "title": "Name a famous math conjecture that was eventually PROVED",
+  "scopeNote": "Historic conjectures that became theorems (e.g. Fermat's Last Theorem, Poincaré Conjecture, Four Color Theorem, Sensitivity Conjecture).",
+  "placeholder": "e.g. Fermat's Last Theorem, Poincaré Conjecture, Four Color Theorem...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Fermat's Last Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "flt",
+        "fermat's conjecture"
+      ],
+      "detail": "Proved by Andrew Wiles (with Richard Taylor) in 1994 after 358 years!"
+    },
+    {
+      "canonical": "Poincaré Conjecture",
+      "tier": "plankton",
+      "aliases": [
+        "poincare conjecture"
+      ],
+      "detail": "Only Millennium Prize Problem solved so far — proved by Grigori Perelman (2002–2003)."
+    },
+    {
+      "canonical": "Four Color Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "four color conjecture",
+        "4 color theorem"
+      ],
+      "detail": "Every planar map is 4-colorable — proved by Appel & Haken in 1976."
+    },
+    {
+      "canonical": "Prime Number Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "pnt"
+      ],
+      "detail": "π(x) ~ x / ln x — conjectured by Gauss & Legendre, proved independently by Hadamard and de la Vallée Poussin (1896)."
+    },
+    {
+      "canonical": "Kepler Conjecture",
+      "tier": "too_clever",
+      "aliases": [
+        "sphere packing 3d"
+      ],
+      "detail": "Cannonball packing has max density π/(3√2) ≈ 74.05% — proved by Thomas Hales (1998, formally verified 2014)."
+    },
+    {
+      "canonical": "Bertrand's Postulate",
+      "tier": "too_clever",
+      "aliases": [
+        "bertrand-chebyshev theorem"
+      ],
+      "detail": "Always a prime between n and 2n — proved by Chebyshev (1850) and famously in 1 page by Erdős at age 19!"
+    },
+    {
+      "canonical": "Catalan's Conjecture",
+      "tier": "too_clever",
+      "aliases": [
+        "mihailescu's theorem"
+      ],
+      "detail": "8 and 9 are the only consecutive perfect powers — proved by Preda Mihăilescu in 2002!"
+    },
+    {
+      "canonical": "Weak Goldbach Conjecture",
+      "tier": "too_clever",
+      "aliases": [
+        "ternary goldbach conjecture",
+        "odd goldbach"
+      ],
+      "detail": "Every odd integer > 5 is a sum of 3 primes — proved by Harald Helfgott in 2013."
+    },
+    {
+      "canonical": "Green-Tao Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "primes in arithmetic progression"
+      ],
+      "detail": "The primes contain arbitrarily long arithmetic progressions (Ben Green & Terence Tao, 2004)."
+    },
+    {
+      "canonical": "Szemerédi's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "erdos-turan density conjecture",
+        "szemeredi's theorem"
+      ],
+      "detail": "Any subset of N with positive upper density contains arbitrarily long arithmetic progressions (1975)."
+    },
+    {
+      "canonical": "Taniyama-Shimura Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "modularity theorem",
+        "shimura-taniyama"
+      ],
+      "detail": "Every rational elliptic curve is modular — Wiles's proof of the semistable case implied FLT!"
+    },
+    {
+      "canonical": "Mordell Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "faltings's theorem"
+      ],
+      "detail": "Curves of genus ≥ 2 over Q have only finitely many rational points (Gerd Faltings, 1983)."
+    },
+    {
+      "canonical": "Sensitivity Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "hao huang's theorem"
+      ],
+      "detail": "Open for 30 years in CS/combinatorics — proved in 2 pages by Hao Huang in 2019 using a signed hypercube matrix!"
+    },
+    {
+      "canonical": "Erdős Discrepancy Problem",
+      "tier": "schooler",
+      "aliases": [
+        "erdos discrepancy"
+      ],
+      "detail": "Every ±1 sequence has unbounded homogeneous AP sums — proved by Terence Tao in 2015!"
+    },
+    {
+      "canonical": "Bounded Gaps Between Primes",
+      "tier": "schooler",
+      "aliases": [
+        "yitang zhang's theorem",
+        "maynard-tao"
+      ],
+      "detail": "Infinitely many prime pairs differ by ≤ 246 (Yitang Zhang 2013, Maynard-Tao/Polymath8 2014)."
+    },
+    {
+      "canonical": "Cap Set Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "ellenberg-gijswijt theorem"
+      ],
+      "detail": "Subsets of F_3^n with no 3-term AP have size O(2.756^n) — proved via polynomial method in 2016!"
+    },
+    {
+      "canonical": "Sphere Packing in 8 and 24 Dimensions",
+      "tier": "rare",
+      "aliases": [
+        "viazovska's theorem",
+        "e8 packing",
+        "leech lattice packing"
+      ],
+      "detail": "E_8 and Leech lattices are optimal packings in 8D and 24D (Maryna Viazovska et al., 2016 — Fields Medal 2022!)."
+    },
+    {
+      "canonical": "Weil Conjectures",
+      "tier": "rare",
+      "aliases": [
+        "riemann hypothesis over finite fields"
+      ],
+      "detail": "Analogues of the Riemann Hypothesis for varieties over finite fields — completed by Deligne in 1974."
+    },
+    {
+      "canonical": "Bieberbach Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "de branges's theorem"
+      ],
+      "detail": "|a_n| ≤ n for univalent functions on the unit disk — proved by Louis de Branges in 1984."
+    },
+    {
+      "canonical": "Strong Perfect Graph Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "strong perfect graph theorem"
+      ],
+      "detail": "Berge's conjecture proved by Chudnovsky, Robertson, Seymour, and Thomas (2002)."
+    },
+    {
+      "canonical": "Kneser's Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "lovasz-kneser theorem"
+      ],
+      "detail": "Chromatic number of KG(n, k) is n − 2k + 2 — proved by Lovász (1978) using Borsuk-Ulam!"
+    },
+    {
+      "canonical": "Heawood Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "ringel-youngs theorem"
+      ],
+      "detail": "Exact chromatic number formula for surfaces of positive genus (1968)."
+    },
+    {
+      "canonical": "Van der Waerden's Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "permanent of doubly stochastic matrix"
+      ],
+      "detail": "Minimum permanent of an n×n doubly stochastic matrix is n!/n^n (Egorychev & Falikman, 1980)."
+    },
+    {
+      "canonical": "Kadison-Singer Problem",
+      "tier": "deep_cut",
+      "aliases": [
+        "marcus-spielman-srivastava"
+      ],
+      "detail": "54-year-old problem solved via interlacing polynomials in 2013."
+    },
+    {
+      "canonical": "Duffin-Schaeffer Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "koukoulopoulos-maynard"
+      ],
+      "detail": "1941 metric Diophantine approximation conjecture proved in 2019 (contributed to Maynard's 2022 Fields Medal!)."
+    },
+    {
+      "canonical": "Kahn-Kalai Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "park-pham theorem"
+      ],
+      "detail": "Expectation-threshold conjecture in random graphs — proved in 6 pages by Jinyoung Park & Huy Tuan Pham (2022)!"
+    },
+    {
+      "canonical": "Keller's Conjecture",
+      "tier": "krillion",
+      "aliases": [
+        "keller tiling"
+      ],
+      "detail": "Face-sharing hypercube tiling holds up to 7D and fails in ≥ 8D — final 7D case resolved via SAT in 2020!"
+    },
+    {
+      "canonical": "Gaussian Correlation Inequality",
+      "tier": "krillion",
+      "aliases": [
+        "royen's theorem"
+      ],
+      "detail": "1950s probability conjecture proved by retired statistician Thomas Royen in 2014!"
+    },
+    {
+      "canonical": "Geometric Langlands Conjecture",
+      "tier": "krillion",
+      "aliases": [
+        "gaitsgory geometric langlands"
+      ],
+      "detail": "Categorical geometric Langlands proved by Dennis Gaitsgory, Sam Raskin, and collaborators in 2024!"
+    }
+  ]
+}
