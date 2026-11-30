@@ -1387,4 +1387,36 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return no(`${n} is not a perfect fifth power k⁵.`);
     },
   },
+
+  sum_of_two_powers_of_three: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 4n) return no('Sums of two distinct powers of 3 start at 3^1 + 3^0 = 4.');
+      const t = n.toString(3);
+      if (t.includes('2')) return no(`${n} = ${t}₃ has a digit 2 in base 3, so it is not a sum of distinct powers of 3.`);
+      const exps: number[] = [];
+      for (let i = 0; i < t.length; i++) {
+        if (t[i] === '1') exps.push(t.length - 1 - i);
+      }
+      if (exps.length !== 2) return no(`${n} = ${t}₃ has ${exps.length} nonzero base-3 digits, not 2.`);
+      const [a, b] = exps;
+      const tier: Tier = a <= 3 ? 'plankton' : a <= 5 ? 'too_clever' : a <= 8 ? 'schooler' : a <= 12 ? 'rare' : a <= 18 ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 3^${a} + 3^${b} (${t}₃).`);
+    },
+  },
+
+  diff_consecutive_cubes: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Differences of consecutive cubes k³ − (k−1)³ start at 1³ − 0³ = 1 (1, 7, 19, 37, 61, …).');
+      if (n === 1n) return yes('plankton', '1 = 1³ − 0³ (first centered hexagonal number).');
+      if ((n - 1n) % 3n !== 0n) return no(`${n} is not ≡ 1 (mod 3), so it cannot equal k³ − (k−1)³ = 3k(k−1) + 1.`);
+      const d = 12n * n - 3n;
+      const r = isqrt(d);
+      if (r * r !== d || (3n + r) % 6n !== 0n) return no(`${n} is not a difference of two consecutive cubes k³ − (k−1)³.`);
+      const k = (3n + r) / 6n;
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 9n ? 'too_clever' : k <= 20n ? 'schooler' : k <= 60n ? 'rare' : k <= 250n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${k}³ − ${k - 1n}³ (centered hexagonal #${k}).`);
+    },
+  },
 };

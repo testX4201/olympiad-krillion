@@ -1,0 +1,261 @@
+{
+  "id": "named-classic-approximation-or-bound",
+  "title": "Name a classic mathematical approximation, bound, or asymptotic",
+  "scopeNote": "Famous approximations and bounds (e.g. Stirling's Approximation, Prime Number Theorem, Small-Angle Approximation, 22/7, Union Bound, Newton's Method).",
+  "placeholder": "e.g. Stirling's Approximation, Prime Number Theorem, 22/7, Small-Angle...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Stirling's Approximation",
+      "tier": "plankton",
+      "aliases": [
+        "stirling's formula"
+      ],
+      "detail": "n! ~ √(2πn) (n/e)^n."
+    },
+    {
+      "canonical": "Prime Number Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "pnt",
+        "x / ln x"
+      ],
+      "detail": "π(x) ~ x / ln x — density of primes near x is roughly 1 / ln x!"
+    },
+    {
+      "canonical": "Small-Angle Approximation",
+      "tier": "plankton",
+      "aliases": [
+        "sin x ~ x",
+        "small-angle"
+      ],
+      "detail": "sin θ ≈ θ and cos θ ≈ 1 − θ²/2 for small θ."
+    },
+    {
+      "canonical": "22/7",
+      "tier": "plankton",
+      "aliases": [
+        "archimedes pi approximation"
+      ],
+      "detail": "Classic rational approximation to π (accurate to 0.04%!)."
+    },
+    {
+      "canonical": "355/113",
+      "tier": "too_clever",
+      "aliases": [
+        "milu",
+        "zu chongzhi pi approximation"
+      ],
+      "detail": "Astonishing rational approximation to π accurate to 6 decimal places (3.1415929…)!"
+    },
+    {
+      "canonical": "Linear Approximation",
+      "tier": "plankton",
+      "aliases": [
+        "tangent line approximation",
+        "first-order approximation"
+      ],
+      "detail": "f(a + h) ≈ f(a) + h f'(a)."
+    },
+    {
+      "canonical": "Taylor Approximation",
+      "tier": "plankton",
+      "aliases": [
+        "taylor polynomial",
+        "maclaurin approximation"
+      ],
+      "detail": "Local degree-n polynomial approximation with explicit remainder bound."
+    },
+    {
+      "canonical": "Binomial Approximation",
+      "tier": "plankton",
+      "aliases": [
+        "(1+x)^n ~ 1+nx",
+        "bernoulli inequality"
+      ],
+      "detail": "(1 + x)^n ≈ 1 + nx for small |x|."
+    },
+    {
+      "canonical": "Harmonic Number Approximation",
+      "tier": "too_clever",
+      "aliases": [
+        "h_n ~ ln n",
+        "ln n + gamma"
+      ],
+      "detail": "1 + 1/2 + … + 1/n ≈ ln n + γ (γ ≈ 0.5772)."
+    },
+    {
+      "canonical": "Riemann Sum",
+      "tier": "plankton",
+      "aliases": [
+        "midpoint rule"
+      ],
+      "detail": "Rectangle approximation to a definite integral."
+    },
+    {
+      "canonical": "Trapezoidal Rule",
+      "tier": "plankton",
+      "aliases": [
+        "trapezium rule"
+      ],
+      "detail": "Linear-segment numerical integration rule."
+    },
+    {
+      "canonical": "Simpson's Rule",
+      "tier": "too_clever",
+      "aliases": [
+        "parabolic integration"
+      ],
+      "detail": "Quadratic numerical integration — exact for ALL cubic polynomials!"
+    },
+    {
+      "canonical": "Newton's Method",
+      "tier": "plankton",
+      "aliases": [
+        "newton-raphson",
+        "babylonian square root"
+      ],
+      "detail": "Doubles the number of accurate root digits every single iteration!"
+    },
+    {
+      "canonical": "Bisection Method",
+      "tier": "plankton",
+      "aliases": [
+        "binary search root finding"
+      ],
+      "detail": "Guaranteed root-bracketing via the Intermediate Value Theorem."
+    },
+    {
+      "canonical": "Euler's Method",
+      "tier": "too_clever",
+      "aliases": [
+        "runge-kutta"
+      ],
+      "detail": "Step-by-step tangent-line numerical ODE solver."
+    },
+    {
+      "canonical": "Monte Carlo Method",
+      "tier": "plankton",
+      "aliases": [
+        "random sampling approximation"
+      ],
+      "detail": "Estimate areas/integrals (like π via random darts in a square!) using random sampling."
+    },
+    {
+      "canonical": "Rule of 72",
+      "tier": "plankton",
+      "aliases": [
+        "rule of 70"
+      ],
+      "detail": "Doubling time at r% compound growth is roughly 72 / r (since ln 2 ≈ 0.693!)."
+    },
+    {
+      "canonical": "Fermi Estimation",
+      "tier": "too_clever",
+      "aliases": [
+        "order of magnitude estimation",
+        "back-of-the-envelope"
+      ],
+      "detail": "Breaking a huge unknown quantity into multiplied rough estimates."
+    },
+    {
+      "canonical": "Union Bound",
+      "tier": "too_clever",
+      "aliases": [
+        "boole's inequality"
+      ],
+      "detail": "P(⋃ A_i) ≤ ∑ P(A_i) — workhorse of the probabilistic method!"
+    },
+    {
+      "canonical": "Triangle Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "|a+b| <= |a|+|b|"
+      ],
+      "detail": "|a + b| ≤ |a| + |b|."
+    },
+    {
+      "canonical": "AM-GM Bound",
+      "tier": "plankton",
+      "aliases": [
+        "am-gm"
+      ],
+      "detail": "Bounding a product by a sum (or vice versa)."
+    },
+    {
+      "canonical": "Cauchy-Schwarz Bound",
+      "tier": "plankton",
+      "aliases": [
+        "cauchy-schwarz"
+      ],
+      "detail": "(∑ a_i b_i)² ≤ (∑ a_i²)(∑ b_i²)."
+    },
+    {
+      "canonical": "Markov's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "markov bound"
+      ],
+      "detail": "P(X ≥ a) ≤ E[X] / a for nonnegative X."
+    },
+    {
+      "canonical": "Chebyshev's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "chebyshev bound"
+      ],
+      "detail": "P(|X − μ| ≥ kσ) ≤ 1/k²."
+    },
+    {
+      "canonical": "Chernoff Bound",
+      "tier": "schooler",
+      "aliases": [
+        "hoeffding bound"
+      ],
+      "detail": "Exponentially decaying tail bound for sums of independent random variables."
+    },
+    {
+      "canonical": "Dirichlet Approximation Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "pigeonhole rational approximation"
+      ],
+      "detail": "Every irrational α has infinitely many rationals p/q with |α − p/q| < 1/q²!"
+    },
+    {
+      "canonical": "Euler-Maclaurin Formula",
+      "tier": "rare",
+      "aliases": [
+        "euler-maclaurin summation"
+      ],
+      "detail": "Connects discrete sums ∑ f(k) to continuous integrals ∫ f(x) dx + Bernoulli correction terms!"
+    },
+    {
+      "canonical": "Padé Approximant",
+      "tier": "rare",
+      "aliases": [
+        "rational approximation"
+      ],
+      "detail": "Best rational-function P(x)/Q(x) approximation to a power series (often beats Taylor!)."
+    },
+    {
+      "canonical": "Laplace's Method",
+      "tier": "deep_cut",
+      "aliases": [
+        "saddle-point method",
+        "method of steepest descent"
+      ],
+      "detail": "Asymptotics of ∫ e^{M f(x)} dx concentrated near the global maximum of f(x) (proves Stirling's formula!)."
+    },
+    {
+      "canonical": "Ramanujan's Partition Asymptotic",
+      "tier": "krillion",
+      "aliases": [
+        "hardy-ramanujan partition formula"
+      ],
+      "detail": "p(n) ~ exp(π √(2n/3)) / (4n √3) — breathtaking asymptotic for integer partitions!"
+    }
+  ]
+}

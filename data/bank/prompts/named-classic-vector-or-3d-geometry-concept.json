@@ -1,0 +1,270 @@
+{
+  "id": "named-classic-vector-or-3d-geometry-concept",
+  "title": "Name a classic 3D geometry or vector concept",
+  "scopeNote": "Core 3D & vector math (e.g. Dot Product, Cross Product, Skew Lines, Dihedral Angle, Cavalieri's Principle, Tetrahedron, Right-Hand Rule).",
+  "placeholder": "e.g. Dot Product, Cross Product, Dihedral Angle, Tetrahedron...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Vector",
+      "tier": "plankton",
+      "aliases": [
+        "position vector",
+        "displacement vector"
+      ],
+      "detail": "Quantity with both magnitude and direction."
+    },
+    {
+      "canonical": "Dot Product",
+      "tier": "plankton",
+      "aliases": [
+        "scalar product",
+        "inner product"
+      ],
+      "detail": "u · v = |u||v| cos θ — zero iff orthogonal!"
+    },
+    {
+      "canonical": "Cross Product",
+      "tier": "plankton",
+      "aliases": [
+        "vector product"
+      ],
+      "detail": "u × v is perpendicular to both u and v with length equal to the parallelogram area!"
+    },
+    {
+      "canonical": "Unit Vector",
+      "tier": "plankton",
+      "aliases": [
+        "normalized vector"
+      ],
+      "detail": "Vector of length 1 (e.g. i, j, k)."
+    },
+    {
+      "canonical": "Normal Vector",
+      "tier": "plankton",
+      "aliases": [
+        "surface normal"
+      ],
+      "detail": "Vector perpendicular to a plane Ax + By + Cz = D is simply (A, B, C)!"
+    },
+    {
+      "canonical": "Projection",
+      "tier": "plankton",
+      "aliases": [
+        "vector projection",
+        "orthogonal projection"
+      ],
+      "detail": "Shadow of one vector onto another: ((u · v)/|v|²) v."
+    },
+    {
+      "canonical": "Skew Lines",
+      "tier": "too_clever",
+      "aliases": [
+        "non-coplanar lines"
+      ],
+      "detail": "3D lines that neither intersect nor are parallel."
+    },
+    {
+      "canonical": "Dihedral Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "angle between two planes"
+      ],
+      "detail": "Angle between the normal vectors of two intersecting planes."
+    },
+    {
+      "canonical": "Tetrahedron",
+      "tier": "plankton",
+      "aliases": [
+        "triangular pyramid",
+        "regular tetrahedron"
+      ],
+      "detail": "3D analogue of a triangle — 4 vertices, 6 edges, 4 triangular faces."
+    },
+    {
+      "canonical": "Cube",
+      "tier": "plankton",
+      "aliases": [
+        "hexahedron"
+      ],
+      "detail": "6 square faces, 8 vertices, 12 edges."
+    },
+    {
+      "canonical": "Sphere",
+      "tier": "plankton",
+      "aliases": [
+        "ball",
+        "insphere",
+        "circumsphere"
+      ],
+      "detail": "Volume 4/3 π r³, surface area 4π r²."
+    },
+    {
+      "canonical": "Cylinder",
+      "tier": "plankton",
+      "aliases": [
+        "right circular cylinder"
+      ],
+      "detail": "Volume π r² h."
+    },
+    {
+      "canonical": "Cone",
+      "tier": "plankton",
+      "aliases": [
+        "right circular cone"
+      ],
+      "detail": "Volume 1/3 π r² h."
+    },
+    {
+      "canonical": "Prism",
+      "tier": "plankton",
+      "aliases": [
+        "rectangular prism",
+        "triangular prism"
+      ],
+      "detail": "Two congruent parallel bases joined by parallelogram faces."
+    },
+    {
+      "canonical": "Pyramid",
+      "tier": "plankton",
+      "aliases": [
+        "square pyramid"
+      ],
+      "detail": "Volume = 1/3 · Base Area · Height."
+    },
+    {
+      "canonical": "Frustum",
+      "tier": "too_clever",
+      "aliases": [
+        "truncated cone",
+        "truncated pyramid"
+      ],
+      "detail": "Pyramid or cone sliced by a plane parallel to its base."
+    },
+    {
+      "canonical": "Parallelepiped",
+      "tier": "too_clever",
+      "aliases": [
+        "3d parallelogram"
+      ],
+      "detail": "6 parallelogram faces — volume equals |a · (b × c)|!"
+    },
+    {
+      "canonical": "Scalar Triple Product",
+      "tier": "schooler",
+      "aliases": [
+        "box product",
+        "determinant volume"
+      ],
+      "detail": "a · (b × c) = det[a, b, c] — signed volume of a parallelepiped (0 iff coplanar)!"
+    },
+    {
+      "canonical": "Coplanar",
+      "tier": "plankton",
+      "aliases": [
+        "coplanar points",
+        "coplanar vectors"
+      ],
+      "detail": "Lying in a single common plane."
+    },
+    {
+      "canonical": "Cross-Section",
+      "tier": "plankton",
+      "aliases": [
+        "planar slice"
+      ],
+      "detail": "2D shape obtained by slicing a 3D solid with a plane."
+    },
+    {
+      "canonical": "Polyhedron Net",
+      "tier": "plankton",
+      "aliases": [
+        "net",
+        "unfolding"
+      ],
+      "detail": "2D flat unfolding of a 3D polyhedron — solves shortest ant-path problems on a cube or cone!"
+    },
+    {
+      "canonical": "Right-Hand Rule",
+      "tier": "plankton",
+      "aliases": [
+        "orientation"
+      ],
+      "detail": "Determines the direction of u × v in 3D space."
+    },
+    {
+      "canonical": "Cavalieri's Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "cavalieri"
+      ],
+      "detail": "Solids with equal cross-sectional area at every height have equal volume!"
+    },
+    {
+      "canonical": "Euler's Polyhedron Formula",
+      "tier": "plankton",
+      "aliases": [
+        "v - e + f = 2"
+      ],
+      "detail": "V − E + F = 2 for every convex polyhedron."
+    },
+    {
+      "canonical": "Spherical Coordinates",
+      "tier": "too_clever",
+      "aliases": [
+        "cylindrical coordinates"
+      ],
+      "detail": "(r, θ, φ) locating points on spheres and in 3D space."
+    },
+    {
+      "canonical": "Platonic Solid",
+      "tier": "plankton",
+      "aliases": [
+        "regular polyhedron"
+      ],
+      "detail": "The 5 regular convex polyhedra: tetrahedron, cube, octahedron, dodecahedron, icosahedron."
+    },
+    {
+      "canonical": "Solid Angle",
+      "tier": "schooler",
+      "aliases": [
+        "steradian"
+      ],
+      "detail": "Area cut out on a unit sphere — full sphere = 4π sr."
+    },
+    {
+      "canonical": "Orthocentric Tetrahedron",
+      "tier": "rare",
+      "aliases": [
+        "altitudes concurrent tetrahedron"
+      ],
+      "detail": "Tetrahedron whose four altitudes concur iff opposite edges are perpendicular (a²+a'² = b²+b'² = c²+c'²)!"
+    },
+    {
+      "canonical": "Cayley-Menger Determinant",
+      "tier": "deep_cut",
+      "aliases": [
+        "tetrahedron volume from edges"
+      ],
+      "detail": "Computes the exact volume of ANY tetrahedron directly from its 6 edge lengths (3D Heron's formula)!"
+    },
+    {
+      "canonical": "De Gua's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "3d pythagorean theorem"
+      ],
+      "detail": "In a trirectangular tetrahedron, the square of the hypotenuse face area equals the sum of squares of the 3 leg face areas!"
+    },
+    {
+      "canonical": "Dandelin Spheres",
+      "tier": "krillion",
+      "aliases": [
+        "dandelin sphere proof"
+      ],
+      "detail": "Two spheres tucked inside a cone tangent to a slicing plane — instant 3D proof of conic foci!"
+    }
+  ]
+}

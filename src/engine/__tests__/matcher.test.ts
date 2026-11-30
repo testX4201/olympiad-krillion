@@ -400,5 +400,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('eight_divisors'), '36').status).toBe('rejected');
     expect(matchAnswer(numPrompt('fifth_power'), '3125').status).toBe('accepted');
     expect(matchAnswer(numPrompt('fifth_power'), '3126').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sum_of_two_powers_of_three'), '84').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sum_of_two_powers_of_three'), '85').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('diff_consecutive_cubes'), '169').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('diff_consecutive_cubes'), '170').status).toBe('rejected');
   });
 });

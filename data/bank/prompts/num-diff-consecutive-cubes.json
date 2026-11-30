@@ -1,0 +1,87 @@
+{
+  "id": "num-diff-consecutive-cubes",
+  "title": "Write down a difference of two consecutive cubes k³ − (k−1)³",
+  "scopeNote": "Centered hexagonal numbers 3k(k−1) + 1: 1, 7, 19, 37, 61, 91, 127, 169 = 13², 217, …",
+  "placeholder": "e.g. 7, 19, 37, 61, 91, 169...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "diff_consecutive_cubes",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 4 (1, 7, 19, 37)",
+    "too_clever": "5 ≤ k ≤ 9 (61, 91, 127, 169, 217)",
+    "schooler": "10 ≤ k ≤ 20",
+    "rare": "21 ≤ k ≤ 60",
+    "deep_cut": "61 ≤ k ≤ 250",
+    "krillion": "k > 250"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1³ − 0³."
+    },
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2³ − 1³."
+    },
+    {
+      "canonical": "19",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3³ − 2³."
+    },
+    {
+      "canonical": "37",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4³ − 3³."
+    },
+    {
+      "canonical": "61",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5³ − 4³."
+    },
+    {
+      "canonical": "91",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "6³ − 5³ = 3³ + 4³!"
+    },
+    {
+      "canonical": "169",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "8³ − 7³ = 13²!"
+    },
+    {
+      "canonical": "271",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "10³ − 9³."
+    },
+    {
+      "canonical": "2611",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "30³ − 29³."
+    },
+    {
+      "canonical": "29701",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "100³ − 99³."
+    },
+    {
+      "canonical": "2997001",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1000³ − 999³."
+    }
+  ]
+}
