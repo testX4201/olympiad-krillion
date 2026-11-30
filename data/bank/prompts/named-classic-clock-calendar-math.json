@@ -13,7 +13,8 @@
       "tier": "plankton",
       "aliases": [
         "conway doomsday",
-        "doomsday rule"
+        "doomsday rule",
+        "doomsday alg"
       ],
       "detail": "John Conway's mental-math algorithm finding the weekday of ANY date in seconds!"
     },
@@ -41,7 +42,8 @@
       "tier": "plankton",
       "aliases": [
         "angle between clock hands",
-        "clock angle"
+        "clock angle",
+        "clock angle probability"
       ],
       "detail": "Classic AMC formula |30H − 5.5M| degrees between hour and minute hands!"
     },
@@ -61,7 +63,8 @@
         "clock arithmetic",
         "mod 12",
         "mod 7",
-        "modular arithmetic modulo 12"
+        "modular arithmetic modulo 12",
+        "mod time arithmetic"
       ],
       "detail": "Wrapping around every 12 hours or 7 days — every student's first encounter with ℤ/nℤ!"
     },
@@ -287,7 +290,9 @@
       "tier": "too_clever",
       "aliases": [
         "crt calendar",
-        "chinese remainder calendar"
+        "chinese remainder calendar",
+        "chinese remainder theorem",
+        "crt"
       ],
       "detail": "Finding when lunar, solar, and weekday cycles realign via simultaneous congruences!"
     }

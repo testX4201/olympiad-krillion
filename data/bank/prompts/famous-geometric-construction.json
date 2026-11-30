@@ -37,7 +37,10 @@
     {
       "canonical": "Squaring the Circle",
       "tier": "too_clever",
-      "detail": "Impossible: pi is transcendental (Lindemann, 1882)."
+      "detail": "Impossible: pi is transcendental (Lindemann, 1882).",
+      "aliases": [
+        "square the circle"
+      ]
     },
     {
       "canonical": "Trisecting an Angle",
@@ -45,7 +48,8 @@
       "detail": "Impossible in general: cos(20 deg) has degree 3 (Wantzel, 1837).",
       "aliases": [
         "Angle trisection",
-        "trisect an angle"
+        "trisect an angle",
+        "trisect the angle"
       ]
     },
     {
@@ -179,7 +183,8 @@
       "tier": "plankton",
       "detail": "Constructing a line parallel to a given line through an external point.",
       "aliases": [
-        "construct a parallel line through a point"
+        "construct a parallel line through a point",
+        "parallel line through point"
       ]
     },
     {

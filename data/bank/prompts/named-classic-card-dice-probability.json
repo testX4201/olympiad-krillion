@@ -309,6 +309,40 @@
         "gilbreath shuffle"
       ],
       "detail": "Single riffle shuffle of an alternating deck preserves paired-color blocks — cornerstone of mathematical card magic!"
+    },
+    {
+      "canonical": "Three of a Kind (Poker Odds)",
+      "tier": "plankton",
+      "aliases": [
+        "three of a kind",
+        "trips"
+      ],
+      "detail": "54,912 out of C(52, 5) = 2,598,960 five-card poker hands (~2.11%)!"
+    },
+    {
+      "canonical": "Two Pair (Poker Odds)",
+      "tier": "plankton",
+      "aliases": [
+        "two pair"
+      ],
+      "detail": "123,552 out of 2,598,960 five-card poker hands (~4.75%)!"
+    },
+    {
+      "canonical": "One Pair (Poker Odds)",
+      "tier": "plankton",
+      "aliases": [
+        "one pair",
+        "pair"
+      ],
+      "detail": "1,098,240 out of 2,598,960 five-card poker hands (~42.26%)!"
+    },
+    {
+      "canonical": "High Card (No Pair Poker Odds)",
+      "tier": "plankton",
+      "aliases": [
+        "high card"
+      ],
+      "detail": "1,302,540 out of 2,598,960 five-card poker hands (~50.12%)!"
     }
   ],
   "stripSuffixes": [

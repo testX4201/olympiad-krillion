@@ -140,7 +140,8 @@
       "tier": "too_clever",
       "aliases": [
         "elementary symmetric polynomial",
-        "fundamental theorem of symmetric polynomials"
+        "fundamental theorem of symmetric polynomials",
+        "symmetric polynomials"
       ],
       "detail": "Every symmetric polynomial is uniquely a polynomial in e_1, …, e_n."
     },

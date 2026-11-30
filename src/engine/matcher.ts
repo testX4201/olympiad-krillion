@@ -205,7 +205,12 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bdecomp\b/gi, 'decomposition')
     .replace(/\barith\b/gi, 'arithmetic')
     .replace(/\bcoeffs\b/gi, 'coefficients')
-    .replace(/\bcoeff\b/gi, 'coefficient');
+    .replace(/\bcoeff\b/gi, 'coefficient')
+    .replace(/\bseq\b/gi, 'sequence')
+    .replace(/\bpolys\b/gi, 'polynomials')
+    .replace(/\bpoly\b/gi, 'polynomial')
+    .replace(/\bsymm\b/gi, 'symmetric')
+    .replace(/\bthru\b/gi, 'through');
   const altIn = normalizeText(expandedRaw);
   // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the normalized
   for (const c of cands) {

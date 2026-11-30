@@ -296,6 +296,15 @@
         "yang-mills"
       ],
       "detail": "Non-abelian gauge field equations underlying the Standard Model of particle physics!"
+    },
+    {
+      "canonical": "Hamilton-Jacobi Equation",
+      "tier": "rare",
+      "aliases": [
+        "hamilton jacobi equation",
+        "hamilton-jacobi"
+      ],
+      "detail": "First-order nonlinear PDE linking classical mechanics directly to optics and quantum wavefunctions!"
     }
   ],
   "stripSuffixes": [
