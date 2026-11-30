@@ -237,6 +237,24 @@
         "four cubes puzzle"
       ],
       "detail": "4-colored-cubes stacking puzzle solved cleanly by a 4-vertex multigraph decomposition."
+    },
+    {
+      "canonical": "Pentomino Tiling (8×8 minus 2×2)",
+      "tier": "too_clever",
+      "aliases": [
+        "pentomino tiling",
+        "pentominoes"
+      ],
+      "detail": "Dana Scott's 1958 classic: tiling an 8×8 chessboard minus the central 2×2 with all 12 pentominoes (65 solutions)!"
+    },
+    {
+      "canonical": "Deficient Chessboard (L-Tromino Tiling)",
+      "tier": "plankton",
+      "aliases": [
+        "deficient chessboard",
+        "l-tromino tiling"
+      ],
+      "detail": "Golomb's induction gem: any 2^n × 2^n chessboard with one square removed can be tiled by L-trominoes!"
     }
   ],
   "matchMode": "text",
