@@ -145,7 +145,8 @@
       "canonical": "Newton's Sums",
       "tier": "schooler",
       "aliases": [
-        "newton-girard identities"
+        "newton-girard identities",
+        "newton's identities"
       ],
       "detail": "Computes power sums p_k = ∑ r_i^k recursively from elementary symmetric polynomials!"
     },
@@ -253,6 +254,15 @@
         "rogers-ramanujan"
       ],
       "detail": "Partitions with gap ≥ 2 equal partitions into parts ≡ ±1 (mod 5) — one of Ramanujan's crown jewels!"
+    },
+    {
+      "canonical": "Factor Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "remainder theorem",
+        "x - r divides p(x)"
+      ],
+      "detail": "(x − r) divides P(x) if and only if P(r) = 0!"
     }
   ]
 }

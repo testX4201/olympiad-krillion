@@ -13,7 +13,8 @@
       "aliases": [
         "1 = 2 proof",
         "dividing by zero",
-        "canceling zero"
+        "canceling zero",
+        "canceling variables"
       ],
       "detail": "The classic fake proof of 1 = 2 by quietly dividing by (a − b) when a = b!"
     },
@@ -75,7 +76,8 @@
       "tier": "too_clever",
       "aliases": [
         "pi = 4",
-        "diagonal equals 2"
+        "diagonal equals 2",
+        "staircase pi=4"
       ],
       "detail": "Folding a square's perimeter closer to a circle keeps perimeter = 4 while area → π — arc length is NOT continuous under uniform convergence!"
     },
@@ -84,7 +86,8 @@
       "tier": "plankton",
       "aliases": [
         "sqrt(-1)*sqrt(-1) = 1",
-        "1 = -1 proof"
+        "1 = -1 proof",
+        "ambiguous square root"
       ],
       "detail": "Claiming −1 = √(−1)√(−1) = √((−1)(−1)) = √1 = 1 — √(ab) = √a √b fails when both are negative!"
     },
@@ -191,7 +194,8 @@
       "tier": "schooler",
       "aliases": [
         "rearranging conditionally convergent series",
-        "riemann rearrangement"
+        "riemann rearrangement",
+        "rearranging infinite series"
       ],
       "detail": "Rearranging 1 − 1/2 + 1/3 − 1/4 + … can make it sum to ANY real number you want!"
     },
