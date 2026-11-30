@@ -602,5 +602,11 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('fifth_power_minus_two'), '242').status).toBe('rejected');
     expect(matchAnswer(numPrompt('one_hundred_divisors'), '45360').status).toBe('accepted');
     expect(matchAnswer(numPrompt('one_hundred_divisors'), '45361').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('pow2_plus_three'), '19').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('pow2_plus_three'), '20').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('pow2_minus_three'), '29').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('pow2_minus_three'), '30').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('one_hundred_twenty_divisors'), '55440').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('one_hundred_twenty_divisors'), '55441').status).toBe('rejected');
   });
 });

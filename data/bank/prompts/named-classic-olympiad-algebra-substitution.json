@@ -1,0 +1,287 @@
+{
+  "id": "named-classic-olympiad-algebra-substitution",
+  "title": "Name a classic algebraic or trigonometric substitution used in olympiad problems",
+  "scopeNote": "Olympiad substitutions (e.g. Ravi Substitution, Homogenization, Normalization, a = x/y Ratio Substitution, Tangent Half-Angle, Trigonometric Substitution, u = x + 1/x, Depressing a Cubic, pqr / uvw, Polar Coordinates).",
+  "placeholder": "e.g. Ravi Substitution, Homogenization, Normalization, Tangent Half-Angle, Trigonometric Substitution, Polar Coordinates...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Ravi Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "ravi",
+        "a = y+z b = z+x c = x+y",
+        "triangle side substitution"
+      ],
+      "detail": "a = y + z, b = z + x, c = x + y — instantly converts triangle-inequality constraints into free positive reals x, y, z > 0!"
+    },
+    {
+      "canonical": "Homogenization",
+      "tier": "plankton",
+      "aliases": [
+        "homogenizing"
+      ],
+      "detail": "Multiplying terms by (a + b + c) or (abc)^{1/3} until every term shares the exact same degree!"
+    },
+    {
+      "canonical": "Normalization",
+      "tier": "plankton",
+      "aliases": [
+        "scaling wlog",
+        "wlog a+b+c=1",
+        "wlog abc=1"
+      ],
+      "detail": "Scaling all variables by a constant so WLOG a + b + c = 1, abc = 1, or a² + b² + c² = 3!"
+    },
+    {
+      "canonical": "Ratio Substitution (abc = 1)",
+      "tier": "plankton",
+      "aliases": [
+        "a = x/y b = y/z c = z/x",
+        "cyclic ratio substitution",
+        "x/y y/z z/x"
+      ],
+      "detail": "When abc = 1, set a = x/y, b = y/z, c = z/x to eliminate the constraint completely!"
+    },
+    {
+      "canonical": "Tangent Half-Angle Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "weierstrass substitution",
+        "t = tan(x/2)",
+        "universal trig substitution",
+        "tangent half-angle"
+      ],
+      "detail": "t = tan(x/2) turns sin x = 2t/(1+t²), cos x = (1−t²)/(1+t²) into pure rational functions!"
+    },
+    {
+      "canonical": "Trigonometric Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "trig sub",
+        "x = sin theta",
+        "x = tan theta"
+      ],
+      "detail": "x = sin θ, tan θ, or sec θ killing √(1 − x²), √(1 + x²), and √(x² − 1)!"
+    },
+    {
+      "canonical": "Hyperbolic Substitution",
+      "tier": "too_clever",
+      "aliases": [
+        "x = sinh t",
+        "x = cosh t"
+      ],
+      "detail": "x = sinh t or cosh t exploiting cosh² t − sinh² t = 1!"
+    },
+    {
+      "canonical": "u-Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "change of variables",
+        "substitution method"
+      ],
+      "detail": "Core calculus & algebra variable change collapsing nested expressions!"
+    },
+    {
+      "canonical": "Depressing a Cubic",
+      "tier": "plankton",
+      "aliases": [
+        "tschirnhaus transformation",
+        "x = t - b/(3a)",
+        "shift substitution"
+      ],
+      "detail": "Setting x = t − b/(3a) wipes out the quadratic term of ANY cubic ax³ + bx² + cx + d!"
+    },
+    {
+      "canonical": "Vieta's Substitution",
+      "tier": "too_clever",
+      "aliases": [
+        "cardano substitution",
+        "t = w - p/(3w)"
+      ],
+      "detail": "t = w − p/(3w) turns the depressed cubic t³ + pt + q = 0 into a quadratic in w³!"
+    },
+    {
+      "canonical": "Reciprocal Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "u = x + 1/x",
+        "palindromic substitution",
+        "symmetric polynomial sub"
+      ],
+      "detail": "u = x + 1/x slashes the degree of any palindromic polynomial in HALF!"
+    },
+    {
+      "canonical": "Sum and Difference Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "u = a+b v = a-b",
+        "symmetric difference sub"
+      ],
+      "detail": "a = (u + v)/2, b = (u − v)/2 simplifying symmetric 2-variable expressions!"
+    },
+    {
+      "canonical": "pqr / uvw Substitution",
+      "tier": "too_clever",
+      "aliases": [
+        "pqr method",
+        "uvw method",
+        "elementary symmetric substitution"
+      ],
+      "detail": "Rewriting 3-variable symmetric inequalities in p = a+b+c, q = ab+bc+ca, r = abc!"
+    },
+    {
+      "canonical": "Chebyshev Substitution",
+      "tier": "too_clever",
+      "aliases": [
+        "x = 2 cos theta",
+        "x = cos theta"
+      ],
+      "detail": "x = 2 cos θ turning polynomials into cos(nθ) (essential for |x| ≤ 2 olympiad equations!)!"
+    },
+    {
+      "canonical": "Triangle Tangent Substitution",
+      "tier": "too_clever",
+      "aliases": [
+        "a = tan A b = tan B c = tan C",
+        "a+b+c = abc trig sub"
+      ],
+      "detail": "When a + b + c = abc, set a = tan A, b = tan B, c = tan C with A + B + C = π!"
+    },
+    {
+      "canonical": "Cotangent / Tangent Half-Angle (ab+bc+ca=1)",
+      "tier": "too_clever",
+      "aliases": [
+        "ab+bc+ca = 1 trig sub",
+        "x = tan(A/2)"
+      ],
+      "detail": "When xy + yz + zx = 1, set x = tan(A/2), y = tan(B/2), z = tan(C/2) in a triangle!"
+    },
+    {
+      "canonical": "Unit Circle Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "a = cos theta b = sin theta",
+        "x^2 + y^2 = 1"
+      ],
+      "detail": "Whenever a² + b² = 1, immediately write a = cos θ, b = sin θ!"
+    },
+    {
+      "canonical": "Polar Coordinates",
+      "tier": "plankton",
+      "aliases": [
+        "polar substitution",
+        "x = r cos theta y = r sin theta"
+      ],
+      "detail": "x = r cos θ, y = r sin θ turning circular domains and x² + y² into clean r²!"
+    },
+    {
+      "canonical": "Exponential Substitution",
+      "tier": "too_clever",
+      "aliases": [
+        "a = e^x",
+        "log-convexity substitution"
+      ],
+      "detail": "Setting a = e^x > 0 to unlock Jensen's Inequality and Karamata on positive variables!"
+    },
+    {
+      "canonical": "Zero-Mean Shift",
+      "tier": "too_clever",
+      "aliases": [
+        "centering substitution",
+        "x_i = y_i + mean"
+      ],
+      "detail": "Shifting variables by their average so ∑ y_i = 0!"
+    },
+    {
+      "canonical": "Euler Substitution",
+      "tier": "schooler",
+      "aliases": [
+        "euler's quadratic radical substitution"
+      ],
+      "detail": "Three classic rationalizing substitutions for ∫ R(x, √(ax² + bx + c)) dx!"
+    },
+    {
+      "canonical": "Rationalizing Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "u = sqrt(x)",
+        "nth root substitution"
+      ],
+      "detail": "Setting u = x^{1/n} to clear fractional exponents and nested radicals!"
+    },
+    {
+      "canonical": "Complex Unit-Circle Substitution",
+      "tier": "too_clever",
+      "aliases": [
+        "z bar = 1/z",
+        "complex bash substitution"
+      ],
+      "detail": "Placing ΔABC on |z| = 1 so every conjugate simplifies to z̄ = 1/z!"
+    },
+    {
+      "canonical": "Cauchy Functional Shift",
+      "tier": "too_clever",
+      "aliases": [
+        "g(x) = f(x) - f(0)",
+        "functional equation shift"
+      ],
+      "detail": "Subtracting f(0) or dividing by f(0) to normalize a functional equation to g(0) = 0!"
+    },
+    {
+      "canonical": "Logarithmic Linearization",
+      "tier": "too_clever",
+      "aliases": [
+        "g(x) = ln f(e^x)",
+        "multiplicative to additive"
+      ],
+      "detail": "Turning multiplicative Cauchy f(xy) = f(x)f(y) into additive g(u + v) = g(u) + g(v)!"
+    },
+    {
+      "canonical": "Barycentric Normalization",
+      "tier": "schooler",
+      "aliases": [
+        "x + y + z = 1",
+        "affine barycentric coords"
+      ],
+      "detail": "Enforcing x + y + z = 1 for clean weighted-average barycentric geometry coordinates!"
+    },
+    {
+      "canonical": "Cyclic Difference Substitution",
+      "tier": "schooler",
+      "aliases": [
+        "u = a - b",
+        "sos substitution"
+      ],
+      "detail": "Expressing symmetric expressions in (a − b), (b − c), (c − a) for Sum of Squares (SOS)!"
+    },
+    {
+      "canonical": "Bring-Jerrard Reduction",
+      "tier": "rare",
+      "aliases": [
+        "tschirnhaus quintic"
+      ],
+      "detail": "Quartic Tschirnhaus substitution knocking out the x⁴, x³, AND x² terms of a general quintic!"
+    },
+    {
+      "canonical": "Cayley Transform",
+      "tier": "deep_cut",
+      "aliases": [
+        "(z - i)/(z + i)",
+        "upper half-plane to unit disk"
+      ],
+      "detail": "Möbius map w = (z − i)/(z + i) sending the upper half-plane bijectively onto the open unit disk!"
+    },
+    {
+      "canonical": "Klamkin's Triangle Duality Substitution",
+      "tier": "krillion",
+      "aliases": [
+        "klamkin duality",
+        "s-a s-b s-c duality"
+      ],
+      "detail": "Mapping triangle side lengths to dual triangle expressions to generate twin geometric inequalities automatically!"
+    }
+  ]
+}
