@@ -438,5 +438,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('ten_divisors'), '510').status).toBe('rejected');
     expect(matchAnswer(numPrompt('heptagonal'), '112').status).toBe('accepted');
     expect(matchAnswer(numPrompt('heptagonal'), '113').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('centered_pentagonal'), '106').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('centered_pentagonal'), '107').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('star_number'), '121').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('star_number'), '122').status).toBe('rejected');
   });
 });

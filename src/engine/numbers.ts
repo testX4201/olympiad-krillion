@@ -1675,4 +1675,30 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${k}(5×${k} − 3)/2 (heptagonal #${k}).`);
     },
   },
+
+  centered_pentagonal: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Centered pentagonal numbers (5k² + 5k + 2)/2 start at 1 (1, 6, 16, 31, 51, 76, …).');
+      const d = 40n * n - 15n;
+      const r = isqrt(d);
+      if (r * r !== d || (r - 5n) % 10n !== 0n) return no(`${n} is not a centered pentagonal number (5k² + 5k + 2)/2.`);
+      const k = (r - 5n) / 10n;
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 30n ? 'schooler' : k <= 100n ? 'rare' : k <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = (5×${k}² + 5×${k} + 2)/2 (centered pentagonal #${k + 1n}).`);
+    },
+  },
+
+  star_number: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Star numbers 6k(k − 1) + 1 start at 1 (1, 13, 37, 73, 121, 181, …).');
+      const d = 24n * n + 12n;
+      const r = isqrt(d);
+      if (r * r !== d || (r + 6n) % 12n !== 0n) return no(`${n} is not a 6-pointed star number 6k(k − 1) + 1.`);
+      const k = (r + 6n) / 12n;
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 30n ? 'schooler' : k <= 100n ? 'rare' : k <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 6×${k}×${k - 1n} + 1 (star number #${k}).`);
+    },
+  },
 };
