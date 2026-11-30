@@ -16,7 +16,8 @@
       "tier": "plankton",
       "detail": "sin(x): odd periodic trigonometric wave.",
       "aliases": [
-        "sin"
+        "sin",
+        "Sine function"
       ]
     },
     {
@@ -24,7 +25,8 @@
       "tier": "plankton",
       "detail": "cos(x): even periodic trigonometric wave.",
       "aliases": [
-        "cos"
+        "cos",
+        "Cosine function"
       ]
     },
     {
@@ -32,7 +34,8 @@
       "tier": "plankton",
       "detail": "tan(x) = sin(x) / cos(x).",
       "aliases": [
-        "tan"
+        "tan",
+        "Tangent function"
       ]
     },
     {
@@ -51,58 +54,82 @@
       "aliases": [
         "Natural logarithm",
         "ln",
-        "log"
+        "log",
+        "Logarithm function"
       ]
     },
     {
       "canonical": "Linear",
       "tier": "plankton",
-      "detail": "f(x) = mx + b."
+      "detail": "f(x) = mx + b.",
+      "aliases": [
+        "Linear function"
+      ]
     },
     {
       "canonical": "Quadratic",
       "tier": "plankton",
-      "detail": "f(x) = ax^2 + bx + c: parabola."
+      "detail": "f(x) = ax^2 + bx + c: parabola.",
+      "aliases": [
+        "Quadratic function"
+      ]
     },
     {
       "canonical": "Polynomial",
       "tier": "too_clever",
-      "detail": "Finite sum of nonnegative integer powers a_n x^n + ... + a_0."
+      "detail": "Finite sum of nonnegative integer powers a_n x^n + ... + a_0.",
+      "aliases": [
+        "Polynomial function"
+      ]
     },
     {
       "canonical": "Absolute Value",
       "tier": "too_clever",
-      "detail": "|x|: distance from 0 on the real line."
+      "detail": "|x|: distance from 0 on the real line.",
+      "aliases": [
+        "Absolute Value function"
+      ]
     },
     {
       "canonical": "Square Root",
       "tier": "too_clever",
-      "detail": "sqrt(x): inverse of x^2 on [0, infinity)."
+      "detail": "sqrt(x): inverse of x^2 on [0, infinity).",
+      "aliases": [
+        "Square Root function"
+      ]
     },
     {
       "canonical": "Floor",
       "tier": "too_clever",
       "detail": "floor(x): greatest integer <= x.",
       "aliases": [
-        "Greatest integer function"
+        "Greatest integer function",
+        "Floor function"
       ]
     },
     {
       "canonical": "Ceiling",
       "tier": "too_clever",
-      "detail": "ceil(x): least integer >= x."
+      "detail": "ceil(x): least integer >= x.",
+      "aliases": [
+        "Ceiling function"
+      ]
     },
     {
       "canonical": "Cubic",
       "tier": "schooler",
-      "detail": "Degree-3 polynomial ax^3 + bx^2 + cx + d."
+      "detail": "Degree-3 polynomial ax^3 + bx^2 + cx + d.",
+      "aliases": [
+        "Cubic function"
+      ]
     },
     {
       "canonical": "Secant",
       "tier": "schooler",
       "detail": "sec(x) = 1 / cos(x).",
       "aliases": [
-        "sec"
+        "sec",
+        "Secant function"
       ]
     },
     {
@@ -110,7 +137,8 @@
       "tier": "schooler",
       "detail": "csc(x) = 1 / sin(x).",
       "aliases": [
-        "csc"
+        "csc",
+        "Cosecant function"
       ]
     },
     {
@@ -118,7 +146,8 @@
       "tier": "schooler",
       "detail": "cot(x) = cos(x) / sin(x).",
       "aliases": [
-        "cot"
+        "cot",
+        "Cotangent function"
       ]
     },
     {
@@ -126,7 +155,8 @@
       "tier": "schooler",
       "detail": "arcsin(x) = sin^{-1}(x).",
       "aliases": [
-        "arcsin"
+        "arcsin",
+        "Arcsine function"
       ]
     },
     {
@@ -134,7 +164,8 @@
       "tier": "schooler",
       "detail": "arccos(x) = cos^{-1}(x).",
       "aliases": [
-        "arccos"
+        "arccos",
+        "Arccosine function"
       ]
     },
     {
@@ -142,13 +173,17 @@
       "tier": "schooler",
       "detail": "arctan(x) = tan^{-1}(x).",
       "aliases": [
-        "arctan"
+        "arctan",
+        "Arctangent function"
       ]
     },
     {
       "canonical": "Reciprocal",
       "tier": "schooler",
-      "detail": "f(x) = 1/x: standard hyperbola."
+      "detail": "f(x) = 1/x: standard hyperbola.",
+      "aliases": [
+        "Reciprocal function"
+      ]
     },
     {
       "canonical": "Rational Function",
@@ -160,7 +195,8 @@
       "tier": "rare",
       "detail": "sinh(x) = (e^x - e^{-x})/2.",
       "aliases": [
-        "sinh"
+        "sinh",
+        "Hyperbolic Sine function"
       ]
     },
     {
@@ -168,7 +204,8 @@
       "tier": "rare",
       "detail": "cosh(x) = (e^x + e^{-x})/2: catenary curve.",
       "aliases": [
-        "cosh"
+        "cosh",
+        "Hyperbolic Cosine function"
       ]
     },
     {
@@ -176,7 +213,8 @@
       "tier": "rare",
       "detail": "tanh(x) = sinh(x) / cosh(x).",
       "aliases": [
-        "tanh"
+        "tanh",
+        "Hyperbolic Tangent function"
       ]
     },
     {
@@ -185,7 +223,8 @@
       "detail": "sgn(x): -1, 0, or +1 according to the sign of x.",
       "aliases": [
         "Sign function",
-        "sgn"
+        "sgn",
+        "Signum function"
       ]
     },
     {
@@ -193,7 +232,8 @@
       "tier": "rare",
       "detail": "Logistic function 1 / (1 + e^{-x}).",
       "aliases": [
-        "Logistic function"
+        "Logistic function",
+        "Sigmoid function"
       ]
     },
     {
@@ -201,26 +241,34 @@
       "tier": "rare",
       "detail": "Bell curve e^{-x^2}.",
       "aliases": [
-        "Bell curve"
+        "Bell curve",
+        "Gaussian function"
       ]
     },
     {
       "canonical": "Fractional Part",
       "tier": "deep_cut",
-      "detail": "{x} = x - floor(x) in [0, 1)."
+      "detail": "{x} = x - floor(x) in [0, 1).",
+      "aliases": [
+        "Fractional Part function"
+      ]
     },
     {
       "canonical": "Heaviside Step",
       "tier": "deep_cut",
       "detail": "Unit step function: 0 for x < 0, 1 for x >= 0.",
       "aliases": [
-        "Step function"
+        "Step function",
+        "Heaviside Step function"
       ]
     },
     {
       "canonical": "Gamma",
       "tier": "deep_cut",
-      "detail": "Gamma(z): analytic continuation of (n - 1)! to complex numbers."
+      "detail": "Gamma(z): analytic continuation of (n - 1)! to complex numbers.",
+      "aliases": [
+        "Gamma function"
+      ]
     },
     {
       "canonical": "Error Function",
@@ -235,7 +283,8 @@
       "tier": "krillion",
       "detail": "Product logarithm: inverse of w e^w = z.",
       "aliases": [
-        "Product log"
+        "Product log",
+        "Lambert W function"
       ]
     },
     {
@@ -246,7 +295,10 @@
     {
       "canonical": "Riemann Zeta",
       "tier": "krillion",
-      "detail": "zeta(s) = sum 1/n^s analytically continued to C \\ {1}."
+      "detail": "zeta(s) = sum 1/n^s analytically continued to C \\ {1}.",
+      "aliases": [
+        "Riemann Zeta function"
+      ]
     }
   ]
 }

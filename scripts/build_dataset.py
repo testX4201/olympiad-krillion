@@ -895,7 +895,7 @@ def ensure_tier_spread_people(ans):
 country_gold_prompt("imo-us-gold",
     "Name a USA IMO Gold Medalist",
     "Contestants who won at least one IMO Gold Medal representing the United States (1974\u20132025).",
-    "e.g. Reid Barton or Po-Shen Loh", {"USA"})
+    "e.g. Reid Barton or Luke Robitaille", {"USA"})
 country_gold_prompt("imo-china-gold",
     "Name a China IMO Gold Medalist",
     "Contestants who won at least one IMO Gold Medal representing China (1985\u20132025).",
@@ -907,7 +907,7 @@ country_gold_prompt("imo-uk-gold",
 country_gold_prompt("imo-australia-gold",
     "Name an Australia IMO Gold Medalist",
     "Contestants who won at least one IMO Gold Medal representing Australia (1981\u20132025).",
-    "e.g. Terence Tao or Akshay Venkatesh", {"AUS"})
+    "e.g. Terence Tao or Alexander Gunning", {"AUS"})
 country_gold_prompt("imo-canada-gold",
     "Name a Canada IMO Gold Medalist",
     "Contestants who won at least one IMO Gold Medal representing Canada (1981\u20132025).",
