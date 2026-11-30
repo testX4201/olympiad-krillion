@@ -1,0 +1,268 @@
+{
+  "id": "named-classic-optimization-problem",
+  "title": "Name a famous mathematical or geometric optimization problem",
+  "scopeNote": "Iconic max/min problems (e.g. Isoperimetric Problem, Brachistochrone, Fermat Point, Traveling Salesman, Secretary Problem, Fagnano's Problem, Knapsack).",
+  "placeholder": "e.g. Isoperimetric Problem, Brachistochrone, Fermat Point, Traveling Salesman...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Isoperimetric Problem",
+      "tier": "plankton",
+      "aliases": [
+        "circle maximizes area",
+        "dido's problem"
+      ],
+      "detail": "Among all closed curves of fixed perimeter, the CIRCLE encloses the maximum area!"
+    },
+    {
+      "canonical": "Brachistochrone Problem",
+      "tier": "plankton",
+      "aliases": [
+        "brachistochrone",
+        "curve of fastest descent"
+      ],
+      "detail": "Fastest frictionless gravity slide between two points is an inverted CYCLOID (Johann Bernoulli 1696)!"
+    },
+    {
+      "canonical": "Fermat Point",
+      "tier": "plankton",
+      "aliases": [
+        "fermat-torricelli point",
+        "steiner point of triangle"
+      ],
+      "detail": "Minimizes PA + PB + PC for a triangle with all angles < 120° (120° angles around P)!"
+    },
+    {
+      "canonical": "Heron's Shortest Path",
+      "tier": "plankton",
+      "aliases": [
+        "light reflection problem",
+        "fermat's principle"
+      ],
+      "detail": "Shortest path from A to a line and then to B reflects at equal angles — reflect B across the line!"
+    },
+    {
+      "canonical": "Traveling Salesman Problem",
+      "tier": "plankton",
+      "aliases": [
+        "tsp",
+        "traveling salesman"
+      ],
+      "detail": "Shortest tour visiting every city once and returning home — flagship NP-hard problem!"
+    },
+    {
+      "canonical": "Knapsack Problem",
+      "tier": "plankton",
+      "aliases": [
+        "0-1 knapsack"
+      ],
+      "detail": "Pack highest-value items into a weight-limited backpack."
+    },
+    {
+      "canonical": "Shortest Path Problem",
+      "tier": "plankton",
+      "aliases": [
+        "dijkstra shortest path"
+      ],
+      "detail": "Minimum-weight path between two vertices in a weighted graph."
+    },
+    {
+      "canonical": "Minimum Spanning Tree",
+      "tier": "plankton",
+      "aliases": [
+        "mst"
+      ],
+      "detail": "Minimum total edge weight to connect all vertices of a graph."
+    },
+    {
+      "canonical": "Max-Flow Min-Cut",
+      "tier": "too_clever",
+      "aliases": [
+        "maximum flow problem"
+      ],
+      "detail": "Maximum network flow from source to sink equals the minimum capacity of a separating cut!"
+    },
+    {
+      "canonical": "Secretary Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "37 percent rule",
+        "optimal stopping problem",
+        "marriage problem"
+      ],
+      "detail": "Reject the first n/e ≈ 37% of candidates, then pick the first one better than all seen so far!"
+    },
+    {
+      "canonical": "Catenary Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "hanging chain problem"
+      ],
+      "detail": "A uniform hanging chain minimizes gravitational potential energy in the shape y = a cosh(x/a)!"
+    },
+    {
+      "canonical": "Plateau's Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "minimal surface",
+        "soap film problem"
+      ],
+      "detail": "Find the surface of minimum area spanning a given 3D wire boundary!"
+    },
+    {
+      "canonical": "Linear Programming",
+      "tier": "plankton",
+      "aliases": [
+        "simplex method",
+        "diet problem"
+      ],
+      "detail": "Optimize a linear objective over a convex polytope of linear inequalities."
+    },
+    {
+      "canonical": "Fagnano's Problem",
+      "tier": "schooler",
+      "aliases": [
+        "minimum perimeter inscribed triangle",
+        "orthic triangle optimization"
+      ],
+      "detail": "In an acute triangle, the ORTHIC triangle (feet of the 3 altitudes!) has the minimum perimeter of any inscribed triangle!"
+    },
+    {
+      "canonical": "Steiner Tree Problem",
+      "tier": "schooler",
+      "aliases": [
+        "minimum steiner tree"
+      ],
+      "detail": "Shortest network connecting n points in the plane when you are allowed to add extra junction points!"
+    },
+    {
+      "canonical": "Assignment Problem",
+      "tier": "schooler",
+      "aliases": [
+        "hungarian algorithm",
+        "minimum weight bipartite matching"
+      ],
+      "detail": "Match n workers to n tasks at minimum total cost."
+    },
+    {
+      "canonical": "Bin Packing Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "bin packing"
+      ],
+      "detail": "Pack items of various sizes into the fewest fixed-capacity bins."
+    },
+    {
+      "canonical": "Optimal Transport",
+      "tier": "schooler",
+      "aliases": [
+        "monge-kantorovich problem",
+        "earth mover's distance"
+      ],
+      "detail": "Cheapest way to move a pile of sand from one shape into another!"
+    },
+    {
+      "canonical": "Sylvester's Smallest Enclosing Circle",
+      "tier": "schooler",
+      "aliases": [
+        "smallest bounding circle",
+        "1-center problem"
+      ],
+      "detail": "Unique minimum-radius circle covering a finite set of points in the plane."
+    },
+    {
+      "canonical": "Facility Location Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "weber problem",
+        "geometric median"
+      ],
+      "detail": "Place a warehouse minimizing total distance to all customers."
+    },
+    {
+      "canonical": "Set Cover Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "vertex cover"
+      ],
+      "detail": "Pick the fewest subsets whose union covers the entire universe."
+    },
+    {
+      "canonical": "Portfolio Optimization",
+      "tier": "too_clever",
+      "aliases": [
+        "kelly criterion",
+        "markowitz optimization"
+      ],
+      "detail": "Maximize expected log growth (Kelly Criterion) or risk-adjusted return."
+    },
+    {
+      "canonical": "Chebyshev Equioscillation",
+      "tier": "rare",
+      "aliases": [
+        "minimax polynomial approximation"
+      ],
+      "detail": "Best uniform degree-n polynomial approximation to f(x) alternates its maximum error at least n + 2 times!"
+    },
+    {
+      "canonical": "Malfatti's Marble Problem",
+      "tier": "rare",
+      "aliases": [
+        "three circles in a triangle"
+      ],
+      "detail": "Pack 3 non-overlapping circles of maximum total area inside a triangle."
+    },
+    {
+      "canonical": "Regiomontanus's Angle Maximization",
+      "tier": "schooler",
+      "aliases": [
+        "hanging picture problem",
+        "statue viewing angle"
+      ],
+      "detail": "Stand at distance √(ab) from a wall to maximize your viewing angle of a painting — solved by a tangent circle!"
+    },
+    {
+      "canonical": "Box-Cutting Optimization",
+      "tier": "plankton",
+      "aliases": [
+        "open box maximum volume",
+        "fence area problem"
+      ],
+      "detail": "Classic calculus optimization: cut squares from corners of cardboard to maximize box volume."
+    },
+    {
+      "canonical": "Newton's Minimal Resistance Problem",
+      "tier": "deep_cut",
+      "aliases": [
+        "bullet shape problem"
+      ],
+      "detail": "Isaac Newton's 1685 calculus-of-variations problem: optimal nose-cone shape minimizing fluid drag!"
+    },
+    {
+      "canonical": "Kakeya Minimal Area",
+      "tier": "schooler",
+      "aliases": [
+        "besicovitch needle"
+      ],
+      "detail": "Minimizing area required to turn a unit needle 360° — infimum is 0!"
+    },
+    {
+      "canonical": "Loomis-Whitney / Box Projection",
+      "tier": "rare",
+      "aliases": [
+        "maximum volume from shadows"
+      ],
+      "detail": "V² ≤ A_{xy} A_{yz} A_{zx} — a 3D box maximizes volume for given shadow areas!"
+    },
+    {
+      "canonical": "Pontryagin Maximum Principle",
+      "tier": "krillion",
+      "aliases": [
+        "optimal control"
+      ],
+      "detail": "Generalized Euler-Lagrange principle for bang-bang optimal control (like landing a rocket on minimum fuel!)!"
+    }
+  ]
+}

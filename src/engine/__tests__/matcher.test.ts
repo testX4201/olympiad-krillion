@@ -434,5 +434,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('centered_triangular'), '65').status).toBe('rejected');
     expect(matchAnswer(numPrompt('sum_of_first_k_cubes'), '2025').status).toBe('accepted');
     expect(matchAnswer(numPrompt('sum_of_first_k_cubes'), '2026').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('ten_divisors'), '512').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('ten_divisors'), '510').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('heptagonal'), '112').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('heptagonal'), '113').status).toBe('rejected');
   });
 });

@@ -1648,4 +1648,31 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `1³ + 2³ + … + ${k}³ = ${s}² = ${n}${k === 9n ? ' (the year 2025!)' : ''}.`);
     },
   },
+
+  ten_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 48n) return no('Smallest positive integer with 10 positive divisors is 48 = 2⁴ × 3.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 10) return no(`${n} has ${tau} positive divisors, not 10 (needs p⁹ or p⁴q).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 208n ? 'plankton' : n <= 1000n ? 'too_clever' : n <= 10000n ? 'schooler' : n <= 200000n ? 'rare' : n <= 5000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 10 positive divisors.`);
+    },
+  },
+
+  heptagonal: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Heptagonal numbers k(5k−3)/2 start at 1 (1, 7, 18, 34, 55, 81, 112, …).');
+      const d = 40n * n + 9n;
+      const r = isqrt(d);
+      if (r * r !== d || (r + 3n) % 10n !== 0n) return no(`${n} is not a heptagonal number k(5k−3)/2.`);
+      const k = (r + 3n) / 10n;
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 30n ? 'schooler' : k <= 100n ? 'rare' : k <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${k}(5×${k} − 3)/2 (heptagonal #${k}).`);
+    },
+  },
 };
