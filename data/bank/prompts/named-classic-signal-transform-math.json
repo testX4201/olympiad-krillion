@@ -290,6 +290,14 @@
       "tier": "rare",
       "aliases": [],
       "detail": "Maximizes output signal-to-noise ratio for detecting a known template waveform in white noise!"
+    },
+    {
+      "canonical": "Legendre Transform (Convex Conjugate)",
+      "tier": "schooler",
+      "aliases": [
+        "legendre transform"
+      ],
+      "detail": "f*(p) = sup_x (px − f(x)) — converts Lagrangians to Hamiltonians and underpins convex duality!"
     }
   ],
   "stripSuffixes": [

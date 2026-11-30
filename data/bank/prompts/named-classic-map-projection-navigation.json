@@ -284,6 +284,32 @@
         "quincuncial map"
       ],
       "detail": "Charles Sanders Peirce's 1879 conformal world map tiling the entire plane periodically via Jacobi elliptic functions!"
+    },
+    {
+      "canonical": "Transverse Mercator Projection (UTM)",
+      "tier": "too_clever",
+      "aliases": [
+        "transverse mercator",
+        "transverse mercator projection"
+      ],
+      "detail": "Rotated conformal cylindrical projection powering the Universal Transverse Mercator (UTM) grid!"
+    },
+    {
+      "canonical": "Albers Equal-Area Conic Projection",
+      "tier": "schooler",
+      "aliases": [
+        "albers equal area conic projection",
+        "albers projection"
+      ],
+      "detail": "Standard USGS two-standard-parallel equal-area conic projection for mid-latitude countries!"
+    },
+    {
+      "canonical": "Cassini Projection (Cassini–Soldner)",
+      "tier": "rare",
+      "aliases": [
+        "cassini projection"
+      ],
+      "detail": "Transverse equirectangular projection historically used for the Ordnance Survey of Great Britain!"
     }
   ],
   "stripSuffixes": [

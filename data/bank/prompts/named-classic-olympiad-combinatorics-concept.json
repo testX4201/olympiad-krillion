@@ -287,6 +287,34 @@
         "coloring invariant"
       ],
       "detail": "Coloring vertices/squares to prove impossibility (mutilated chessboard & domino tilings!)!"
+    },
+    {
+      "canonical": "Kőnig's Theorem (Bipartite Matching = Vertex Cover)",
+      "tier": "schooler",
+      "aliases": [
+        "konig's theorem",
+        "konigs theorem",
+        "koenig theorem"
+      ],
+      "detail": "In any bipartite graph, maximum matching size equals minimum vertex cover size!"
+    },
+    {
+      "canonical": "Erdős–Szekeres Theorem (Monotone Subsequence)",
+      "tier": "too_clever",
+      "aliases": [
+        "erdos-szekeres theorem",
+        "erdos szekeres"
+      ],
+      "detail": "Any sequence of mn + 1 distinct reals has an increasing subsequence of length m + 1 or decreasing of length n + 1!"
+    },
+    {
+      "canonical": "Burnside's Lemma (Orbit-Counting Theorem)",
+      "tier": "too_clever",
+      "aliases": [
+        "burnside's lemma",
+        "burnside lemma"
+      ],
+      "detail": "Number of distinct colorings under symmetry group G equals the average number of fixed points!"
     }
   ],
   "stripSuffixes": [

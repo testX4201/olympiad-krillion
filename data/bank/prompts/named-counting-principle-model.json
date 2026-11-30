@@ -256,6 +256,36 @@
         "cycle index"
       ],
       "detail": "Multivariate polynomial encoding cycle structures of a symmetry group for counting inequivalent colorings!"
+    },
+    {
+      "canonical": "Stirling Numbers of the Second Kind (S(n, k))",
+      "tier": "schooler",
+      "aliases": [
+        "stirling numbers of the second kind"
+      ],
+      "detail": "Counts partitions of an n-element set into k nonempty unlabeled blocks!"
+    },
+    {
+      "canonical": "Eulerian Numbers (A(n, k))",
+      "tier": "rare",
+      "aliases": [
+        "eulerian numbers"
+      ],
+      "detail": "Counts permutations of {1..n} with exactly k ascents!"
+    },
+    {
+      "canonical": "Linearity of Expectation",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "E[X + Y] = E[X] + E[Y] ALWAYS — even when X and Y are wildly dependent!"
+    },
+    {
+      "canonical": "Lagrange Inversion Formula",
+      "tier": "deep_cut",
+      "aliases": [
+        "lagrange inversion"
+      ],
+      "detail": "Extracts Taylor coefficients of the compositional inverse of a power series — proves Cayley's n^{n-2} and Catalan numbers!"
     }
   ],
   "stripSuffixes": [

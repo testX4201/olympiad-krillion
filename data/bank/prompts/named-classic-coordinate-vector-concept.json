@@ -443,6 +443,48 @@
         "distance from point to line"
       ],
       "detail": "|Ax₀ + By₀ + C| / √(A² + B²) — the #1 coordinate-bash distance formula!"
+    },
+    {
+      "canonical": "Parametric Form of a Line (r(t) = r₀ + tv)",
+      "tier": "plankton",
+      "aliases": [
+        "parametric form of a line",
+        "parametric line"
+      ],
+      "detail": "Traces every point on a 2D/3D line as a linear function of scalar parameter t!"
+    },
+    {
+      "canonical": "Normal Form of a Line (x cos α + y sin α = p)",
+      "tier": "schooler",
+      "aliases": [
+        "normal form of a line",
+        "hesse normal form"
+      ],
+      "detail": "Hesse normal form encoding perpendicular distance p from the origin directly!"
+    },
+    {
+      "canonical": "Angle Bisector Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "angle bisector equation"
+      ],
+      "detail": "(A₁x+B₁y+C₁)/√(A₁²+B₁²) = ±(A₂x+B₂y+C₂)/√(A₂²+B₂²) — locus equidistant from two lines!"
+    },
+    {
+      "canonical": "Shortest Distance Between Skew Lines",
+      "tier": "schooler",
+      "aliases": [
+        "distance between skew lines"
+      ],
+      "detail": "|(p₂ − p₁) · (d₁ × d₂)| / ‖d₁ × d₂‖!"
+    },
+    {
+      "canonical": "Foot of Perpendicular Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "foot of perpendicular"
+      ],
+      "detail": "Exact coordinates of the orthogonal projection of a point onto a line or plane!"
     }
   ],
   "stripSuffixes": [

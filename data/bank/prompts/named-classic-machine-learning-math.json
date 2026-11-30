@@ -300,6 +300,53 @@
         "ntk"
       ],
       "detail": "In the infinite-width limit, gradient-descent training of deep neural networks becomes EXACT kernel regression with a fixed kernel!"
+    },
+    {
+      "canonical": "Kullback–Leibler Divergence (KL Divergence)",
+      "tier": "too_clever",
+      "aliases": [
+        "kullback-leibler divergence",
+        "kl divergence"
+      ],
+      "detail": "D_KL(P ‖ Q) = Σ P(x) log(P(x)/Q(x)) — asymmetric information loss when approximating P with Q!"
+    },
+    {
+      "canonical": "Expectation–Maximization (EM) Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "em algorithm",
+        "expectation-maximization algorithm"
+      ],
+      "detail": "Alternating E-step and M-step coordinate ascent on the ELBO for latent-variable MLE!"
+    },
+    {
+      "canonical": "Huber Loss",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Quadratic near zero and linear in the tails — combines MSE smoothness with L1 outlier robustness!"
+    },
+    {
+      "canonical": "Hinge Loss",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "max(0, 1 − y f(x)) — the convex margin-maximizing loss behind Support Vector Machines!"
+    },
+    {
+      "canonical": "Lasso Regression (L1 Regularization)",
+      "tier": "too_clever",
+      "aliases": [
+        "lasso regression",
+        "lasso"
+      ],
+      "detail": "Least squares plus λ‖w‖₁ penalty — drives irrelevant feature weights to exact zero!"
+    },
+    {
+      "canonical": "AdaBoost (Adaptive Boosting)",
+      "tier": "schooler",
+      "aliases": [
+        "adaboost"
+      ],
+      "detail": "Sequentially reweights misclassified examples to combine weak learners into a strong classifier!"
     }
   ]
 }

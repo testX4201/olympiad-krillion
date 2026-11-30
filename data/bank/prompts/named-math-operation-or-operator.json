@@ -334,6 +334,22 @@
         "commutator"
       ],
       "detail": "[A, B] = AB − BA measuring failure of commutativity."
+    },
+    {
+      "canonical": "Scalar Triple Product ([a, b, c] = a · (b × c))",
+      "tier": "too_clever",
+      "aliases": [
+        "scalar triple product"
+      ],
+      "detail": "Signed volume of the parallelepiped spanned by three 3D vectors!"
+    },
+    {
+      "canonical": "Directional Derivative (D_u f = ∇f · u)",
+      "tier": "too_clever",
+      "aliases": [
+        "directional derivative"
+      ],
+      "detail": "Instantaneous rate of change of a multivariable function along unit vector u!"
     }
   ]
 }

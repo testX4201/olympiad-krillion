@@ -275,6 +275,25 @@
         "directed mst"
       ],
       "detail": "Finds a Minimum Spanning Arborescence (directed MST!) by contracting zero-weight directed cycles!"
+    },
+    {
+      "canonical": "Tarjan's Strongly Connected Components Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "tarjan scc",
+        "tarjan's scc"
+      ],
+      "detail": "Single-pass O(V + E) DFS using low-link values and a stack to find all SCCs of a directed graph!"
+    },
+    {
+      "canonical": "Goldberg–Tarjan Push–Relabel Algorithm",
+      "tier": "rare",
+      "aliases": [
+        "push-relabel",
+        "push relabel",
+        "goldberg-tarjan push-relabel algorithm"
+      ],
+      "detail": "Max-flow algorithm pushing excess preflow downhill along height-labeled vertices in O(V² √E)!"
     }
   ]
 }

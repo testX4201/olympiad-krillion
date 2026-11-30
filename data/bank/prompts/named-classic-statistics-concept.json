@@ -310,6 +310,85 @@
         "likelihood ratio test"
       ],
       "detail": "Proves the likelihood-ratio test achieves the MAXIMUM possible statistical power among all level-α tests!"
+    },
+    {
+      "canonical": "Welch's t-Test",
+      "tier": "too_clever",
+      "aliases": [
+        "welch t test",
+        "welchs t-test"
+      ],
+      "detail": "Unequal-variance two-sample t-test using the Welch–Satterthwaite degrees of freedom!"
+    },
+    {
+      "canonical": "Mann–Whitney U Test (Wilcoxon Rank-Sum)",
+      "tier": "schooler",
+      "aliases": [
+        "mann-whitney u test",
+        "mann whitney u test"
+      ],
+      "detail": "Non-parametric rank test comparing whether one distribution is stochastically greater than another!"
+    },
+    {
+      "canonical": "Kruskal–Wallis Test",
+      "tier": "schooler",
+      "aliases": [
+        "kruskal-wallis test",
+        "kruskal wallis test"
+      ],
+      "detail": "Non-parametric rank-based extension of Mann–Whitney U to three or more independent groups!"
+    },
+    {
+      "canonical": "Kolmogorov–Smirnov Test (KS Test)",
+      "tier": "schooler",
+      "aliases": [
+        "kolmogorov-smirnov test",
+        "ks test"
+      ],
+      "detail": "Non-parametric test using max |F_n(x) − F(x)| to compare empirical and reference CDFs!"
+    },
+    {
+      "canonical": "Shapiro–Wilk Test",
+      "tier": "schooler",
+      "aliases": [
+        "shapiro-wilk test"
+      ],
+      "detail": "High-power test for whether a sample comes from a normal distribution!"
+    },
+    {
+      "canonical": "Tukey's HSD (Honestly Significant Difference)",
+      "tier": "rare",
+      "aliases": [
+        "tukey's hsd",
+        "tukeys hsd"
+      ],
+      "detail": "Post-hoc pairwise comparison test controlling family-wise error rate after ANOVA!"
+    },
+    {
+      "canonical": "Levene's Test",
+      "tier": "rare",
+      "aliases": [
+        "levene test"
+      ],
+      "detail": "Robust test for equality of variances across groups using absolute deviations from the group center!"
+    },
+    {
+      "canonical": "Durbin–Watson Statistic",
+      "tier": "rare",
+      "aliases": [
+        "durbin-watson statistic",
+        "durbin watson"
+      ],
+      "detail": "Detects lag-1 autocorrelation in regression residuals (value near 2 means no autocorrelation)!"
+    },
+    {
+      "canonical": "Akaike Information Criterion (AIC)",
+      "tier": "schooler",
+      "aliases": [
+        "akaike information criterion",
+        "aic"
+      ],
+      "detail": "AIC = 2k − 2 ln(L̂) — balances model fit against parameter count to prevent overfitting!"
     }
   ]
 }

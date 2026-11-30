@@ -347,6 +347,73 @@
         "sorting"
       ],
       "detail": "Comparison sorting requires Ω(n log n) comparisons by the decision-tree lower bound!"
+    },
+    {
+      "canonical": "Dilworth's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "dilworth theorem"
+      ],
+      "detail": "Minimum chain cover equals maximum antichain in any finite partially ordered set!"
+    },
+    {
+      "canonical": "Kőnig's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "konig's theorem",
+        "konig theorem"
+      ],
+      "detail": "Maximum matching equals minimum vertex cover in bipartite graphs!"
+    },
+    {
+      "canonical": "Menger's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "menger theorem"
+      ],
+      "detail": "Minimum vertex/edge cut equals maximum number of internally disjoint s–t paths!"
+    },
+    {
+      "canonical": "Turán's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "turan theorem",
+        "turan's theorem"
+      ],
+      "detail": "Exact maximum edge count of a K_{r+1}-free graph on n vertices!"
+    },
+    {
+      "canonical": "Ramsey's Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "ramsey theorem"
+      ],
+      "detail": "Complete disorder is impossible: every sufficiently large 2-colored K_N contains a monochromatic K_n!"
+    },
+    {
+      "canonical": "Sperner's Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "sperner lemma"
+      ],
+      "detail": "Any Sperner-colored triangulation of a simplex has an odd number of rainbow cells (proves Brouwer's fixed-point theorem)!"
+    },
+    {
+      "canonical": "Lovász Local Lemma (LLL)",
+      "tier": "rare",
+      "aliases": [
+        "lovasz local lemma",
+        "lll"
+      ],
+      "detail": "Proves non-zero probability of avoiding all bad events when each depends on only a few others!"
+    },
+    {
+      "canonical": "Matroid",
+      "tier": "schooler",
+      "aliases": [
+        "matroids"
+      ],
+      "detail": "Abstract independence structure characterizing exactly when the greedy algorithm is optimal!"
     }
   ],
   "stripSuffixes": [

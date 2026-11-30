@@ -489,6 +489,38 @@
         "mapping"
       ],
       "detail": "Relation assigning every domain element a unique codomain element!"
+    },
+    {
+      "canonical": "Reflexive Closure",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "R ∪ Δ — smallest reflexive relation containing R!"
+    },
+    {
+      "canonical": "Symmetric Closure",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "R ∪ R^{-1} — smallest symmetric relation containing R!"
+    },
+    {
+      "canonical": "Total Preorder (Weak Ordering)",
+      "tier": "rare",
+      "aliases": [
+        "total preorder"
+      ],
+      "detail": "Reflexive, transitive, total relation allowing ties (models ranked preferences)!"
+    },
+    {
+      "canonical": "Strict Weak Order",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Irreflexive, transitive order with transitive incomparability — exact requirement of C++ std::sort!"
+    },
+    {
+      "canonical": "Well-Founded Relation",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Relation with no infinite descending chains — enables Noetherian / structural induction!"
     }
   ]
 }

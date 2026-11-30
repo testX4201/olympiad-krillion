@@ -320,6 +320,33 @@
         "sylvester inertia"
       ],
       "detail": "Triple (n_+, n_−, n_0) of positive, negative, and zero eigenvalues preserved under congruence!"
+    },
+    {
+      "canonical": "Adjugate Matrix (Classical Adjoint)",
+      "tier": "too_clever",
+      "aliases": [
+        "adjugate matrix",
+        "adjugate"
+      ],
+      "detail": "Transpose of the cofactor matrix — satisfies A · adj(A) = det(A) · I!"
+    },
+    {
+      "canonical": "Cofactor (Signed Minor)",
+      "tier": "plankton",
+      "aliases": [
+        "cofactor",
+        "cofactor matrix"
+      ],
+      "detail": "C_{ij} = (−1)^{i+j} M_{ij} — building block of Laplace determinant expansion!"
+    },
+    {
+      "canonical": "Minor (Submatrix Determinant)",
+      "tier": "too_clever",
+      "aliases": [
+        "minor",
+        "principal minor"
+      ],
+      "detail": "Determinant of a square submatrix obtained by deleting rows and columns!"
     }
   ]
 }

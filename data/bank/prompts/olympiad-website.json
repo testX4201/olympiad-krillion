@@ -521,6 +521,33 @@
         "imo official site"
       ],
       "detail": "Official database of every IMO contestant, country ranking, and problem since 1959!"
+    },
+    {
+      "canonical": "Kalva Archive (John Scholes's Olympiad Problems)",
+      "tier": "schooler",
+      "aliases": [
+        "kalva",
+        "kalva archive"
+      ],
+      "detail": "Classic plain-HTML archive of IMO, Putnam, and national olympiad problems & solutions!"
+    },
+    {
+      "canonical": "Yufei Zhao's Olympiad Handouts Page",
+      "tier": "too_clever",
+      "aliases": [
+        "yufei zhao",
+        "yufei zhao's olympiad page"
+      ],
+      "detail": "MIT professor & former IMO medalist's iconic page of projective geometry, polynomials, and combo handouts!"
+    },
+    {
+      "canonical": "NRICH (University of Cambridge)",
+      "tier": "too_clever",
+      "aliases": [
+        "nrich",
+        "nrich.maths.org"
+      ],
+      "detail": "Cambridge's free library of rich problem-solving tasks and STEP/olympiad prep!"
     }
   ]
 }

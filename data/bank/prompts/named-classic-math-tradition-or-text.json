@@ -292,6 +292,31 @@
         "kitab al-jabr"
       ],
       "detail": "Al-Khwarizmi's 9th-century treatise that literally gave 'algebra' its name!"
+    },
+    {
+      "canonical": "Līlāvatī (Bhāskara II, 1150)",
+      "tier": "schooler",
+      "aliases": [
+        "lilavati"
+      ],
+      "detail": "Bhāskara II's poetic Sanskrit treatise on arithmetic, algebra, combinatorics, and geometry!"
+    },
+    {
+      "canonical": "Pappus's Collection (Synagoge, ~340 AD)",
+      "tier": "rare",
+      "aliases": [
+        "pappus's collection",
+        "pappus collection"
+      ],
+      "detail": "Eight-book encyclopedia of Greek geometry preserving Pappus's hexagon theorem and centroid theorems!"
+    },
+    {
+      "canonical": "Sūrya Siddhānta",
+      "tier": "rare",
+      "aliases": [
+        "surya siddhanta"
+      ],
+      "detail": "Classical Indian astronomical-trigonometric treatise introducing sine (jyā) and cosine (kojyā) tables!"
     }
   ]
 }

@@ -308,6 +308,33 @@
         "nesbitts inequality"
       ],
       "detail": "a/(b+c) + b/(c+a) + c/(a+b) ≥ 3/2 for positive reals — the gateway olympiad inequality!"
+    },
+    {
+      "canonical": "Mixing Variables Method (MV)",
+      "tier": "schooler",
+      "aliases": [
+        "mixing variables",
+        "mixing variables method"
+      ],
+      "detail": "Replace two variables by their arithmetic/geometric mean to monotonically push an inequality toward equality!"
+    },
+    {
+      "canonical": "Abel's Summation Formula (Summation by Parts)",
+      "tier": "schooler",
+      "aliases": [
+        "abel summation",
+        "abel's summation formula"
+      ],
+      "detail": "Discrete integration by parts: Σ a_k b_k = A_n b_n − Σ A_k (b_{k+1} − b_k)!"
+    },
+    {
+      "canonical": "SOS–Schur Method",
+      "tier": "rare",
+      "aliases": [
+        "sos-schur",
+        "sos-schur method"
+      ],
+      "detail": "Combines Sum of Squares and Schur's inequality to crush stubborn 3-variable symmetric inequalities!"
     }
   ],
   "stripSuffixes": [

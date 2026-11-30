@@ -271,6 +271,18 @@
         "cambridge probability prize"
       ],
       "detail": "Prestigious early-career Cambridge award for breakthroughs in probability theory!"
+    },
+    {
+      "canonical": "Clay Research Award",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Annual Clay Mathematics Institute award honoring major breakthroughs (Wiles, Tao, Scholze, Maynard)!"
+    },
+    {
+      "canonical": "Ostrowski Prize",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Biennial Swiss prize for outstanding achievements in pure and numerical mathematics!"
     }
   ]
 }

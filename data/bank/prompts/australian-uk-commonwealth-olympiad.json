@@ -295,6 +295,41 @@
         "ukmt jmo"
       ],
       "detail": "UKMT's flagship proof olympiad for Year 8 and below!"
+    },
+    {
+      "canonical": "Indian Olympiad Qualifier in Mathematics (IOQM)",
+      "tier": "plankton",
+      "aliases": [
+        "ioqm",
+        "prmo"
+      ],
+      "detail": "First stage of India's IMO selection pipeline leading to RMO and INMO!"
+    },
+    {
+      "canonical": "UKMT Mathematical Olympiad for Girls (MOG)",
+      "tier": "too_clever",
+      "aliases": [
+        "mog",
+        "ukmt mog"
+      ],
+      "detail": "Annual UKMT proof olympiad selecting the UK team for EGMO!"
+    },
+    {
+      "canonical": "Mathematics Challenge for Young Australians (MCYA)",
+      "tier": "too_clever",
+      "aliases": [
+        "mcya"
+      ],
+      "detail": "AMT's 3-week Australian problem-solving challenge feeding into AIMO and AMO!"
+    },
+    {
+      "canonical": "UKMT Senior Team Maths Challenge (STMC)",
+      "tier": "too_clever",
+      "aliases": [
+        "stmc",
+        "ukmt senior team challenge"
+      ],
+      "detail": "UKMT's fast-paced team relay, crossnumber, and shuttle competition!"
     }
   ]
 }

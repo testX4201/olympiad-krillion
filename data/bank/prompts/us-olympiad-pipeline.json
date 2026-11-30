@@ -273,6 +273,39 @@
         "aops mock aime"
       ],
       "detail": "Community-written practice AIME contests run on the AoPS forums every winter."
+    },
+    {
+      "canonical": "USAMTS (USA Mathematical Talent Search)",
+      "tier": "plankton",
+      "aliases": [
+        "usamts"
+      ],
+      "detail": "Month-long proof-based US high-school competition whose top scorers qualify directly for AIME!"
+    },
+    {
+      "canonical": "CMIMC (Carnegie Mellon Informatics & Math Competition)",
+      "tier": "too_clever",
+      "aliases": [
+        "cmimc"
+      ],
+      "detail": "Premier student-run math & CS tournament at Carnegie Mellon University!"
+    },
+    {
+      "canonical": "BMT (Berkeley Math Tournament)",
+      "tier": "too_clever",
+      "aliases": [
+        "bmt",
+        "berkeley math tournament"
+      ],
+      "detail": "UC Berkeley's flagship annual high-school math tournament!"
+    },
+    {
+      "canonical": "MathILy (Serious Mathematics Infused with Levity)",
+      "tier": "schooler",
+      "aliases": [
+        "mathily"
+      ],
+      "detail": "Intensive 5-week summer residential math program for high-schoolers!"
     }
   ]
 }

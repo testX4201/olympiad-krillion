@@ -325,6 +325,29 @@
         "erdos-renyi infinite graph"
       ],
       "detail": "The unique countable universal homogeneous graph — almost surely obtained by flipping a coin for every edge!"
+    },
+    {
+      "canonical": "Chvátal Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "chvatal graph"
+      ],
+      "detail": "12-vertex, 24-edge 4-regular triangle-free graph with chromatic number 4!"
+    },
+    {
+      "canonical": "Möbius–Kantor Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "mobius-kantor graph",
+        "mobius kantor graph"
+      ],
+      "detail": "16-vertex 3-regular symmetric graph GP(8, 3)!"
+    },
+    {
+      "canonical": "Franklin Graph",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "12-vertex 3-regular bipartite graph showing Heawood's bound is tight on the Klein bottle (6 colors)!"
     }
   ]
 }

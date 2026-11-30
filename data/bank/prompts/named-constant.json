@@ -281,6 +281,15 @@
         "chaitin omega"
       ],
       "detail": "Algorithmically random halting probability of a prefix-free universal Turing machine."
+    },
+    {
+      "canonical": "Landau–Ramanujan Constant (K ≈ 0.7642236)",
+      "tier": "deep_cut",
+      "aliases": [
+        "landau-ramanujan constant",
+        "landau ramanujan constant"
+      ],
+      "detail": "Governs the count of integers ≤ x representable as a sum of two squares: ~ K x / √(ln x)!"
     }
   ]
 }
