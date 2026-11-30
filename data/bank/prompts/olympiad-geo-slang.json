@@ -1,0 +1,287 @@
+{
+  "id": "olympiad-geo-slang",
+  "title": "Name an AoPS / Olympiad Geometry slang lemma or famous configuration",
+  "scopeNote": "Nicknames and classic configurations from olympiad geometry culture (e.g. Evan Chen's 'Lemmas in AoPS Geometry' & EGMO).",
+  "placeholder": "e.g. Fact 5, Sharky-Devil, Humpty point...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "point",
+    "line",
+    "circle",
+    "configuration"
+  ],
+  "answers": [
+    {
+      "canonical": "Fact 5",
+      "tier": "plankton",
+      "aliases": [
+        "incenter excenter lemma",
+        "incenter-excenter lemma",
+        "trillium theorem",
+        "chicken feet theorem",
+        "chicken feet"
+      ],
+      "detail": "The circumcenter of B, I, C, I_A is the midpoint of arc BC (named after Fact5.pdf)."
+    },
+    {
+      "canonical": "Power of a Point",
+      "tier": "plankton",
+      "aliases": [
+        "pop",
+        "poap"
+      ],
+      "detail": "PA · PB = PC · PD for secants/tangents to a circle."
+    },
+    {
+      "canonical": "Radical Axis",
+      "tier": "plankton",
+      "aliases": [
+        "radical center"
+      ],
+      "detail": "Locus of points with equal power to two circles; three radical axes concur."
+    },
+    {
+      "canonical": "Spiral Similarity",
+      "tier": "plankton",
+      "aliases": [
+        "spiral sim"
+      ],
+      "detail": "Rotation + homothety sending one segment to another; pairs with Miquel points."
+    },
+    {
+      "canonical": "Miquel Point",
+      "tier": "plankton",
+      "aliases": [
+        "miquel",
+        "spiral similarity center"
+      ],
+      "detail": "Center of spiral similarity of a complete quadrilateral."
+    },
+    {
+      "canonical": "Reim's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "reim",
+        "reims"
+      ],
+      "detail": "Two intersecting circles + parallel chords / antiparallel lines angle-chase shortcut."
+    },
+    {
+      "canonical": "Shooting Lemma",
+      "tier": "too_clever",
+      "aliases": [
+        "death star lemma",
+        "death star"
+      ],
+      "detail": "EGMO Lemma 4.33: tangency of mixtilinear/curvilinear circles via inversion at the touchpoint."
+    },
+    {
+      "canonical": "Symmedian",
+      "tier": "too_clever",
+      "aliases": [
+        "symmedian point",
+        "lemoine point"
+      ],
+      "detail": "Isogonal conjugate of the median; passes through tangent intersections at B and C."
+    },
+    {
+      "canonical": "Phantom Points",
+      "tier": "too_clever",
+      "aliases": [
+        "phantom point"
+      ],
+      "detail": "Redefining a point by a nicer property and proving it coincides with the original."
+    },
+    {
+      "canonical": "Nine-Point Circle",
+      "tier": "too_clever",
+      "aliases": [
+        "euler circle",
+        "feuerbach circle"
+      ],
+      "detail": "Passes through midpoints, feet of altitudes, and Euler midpoints."
+    },
+    {
+      "canonical": "Iran Incenter Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "iran lemma",
+        "iran 1999 lemma"
+      ],
+      "detail": "EGMO Lemma 1.45: reflection/orthocenter-like angle chase with the incenter and touchpoints."
+    },
+    {
+      "canonical": "Sharky-Devil Point",
+      "tier": "schooler",
+      "aliases": [
+        "sharkydevil",
+        "sharky devil"
+      ],
+      "detail": "Second intersection of (AEF) and (ABC) in the intouch/mixtilinear configuration."
+    },
+    {
+      "canonical": "Humpty Point",
+      "tier": "schooler",
+      "aliases": [
+        "humpty",
+        "hm point"
+      ],
+      "detail": "Projection of the orthocenter H onto the A-median AM (lies on the B, H, C circle!)."
+    },
+    {
+      "canonical": "Dumpty Point",
+      "tier": "schooler",
+      "aliases": [
+        "dumpty"
+      ],
+      "detail": "Isogonal conjugate of the Humpty point; center of spiral similarity sending B to C."
+    },
+    {
+      "canonical": "Mixtilinear Incircle",
+      "tier": "schooler",
+      "aliases": [
+        "mixtilinear",
+        "a-mixtilinear"
+      ],
+      "detail": "Circle tangent to two sides of a triangle and internally to the circumcircle."
+    },
+    {
+      "canonical": "Moving Points",
+      "tier": "schooler",
+      "aliases": [
+        "projective moving points"
+      ],
+      "detail": "Varying one point and matching degrees of rational maps to prove a geometric identity."
+    },
+    {
+      "canonical": "DDIT",
+      "tier": "rare",
+      "aliases": [
+        "desargues involution theorem",
+        "desargues involution"
+      ],
+      "detail": "Desargues' Involution Theorem: conics through 4 points induce an involution on a line."
+    },
+    {
+      "canonical": "Ratio Lemma",
+      "tier": "rare",
+      "aliases": [
+        "ratio"
+      ],
+      "detail": "Relates BD/DC to AB/AC and the sines of the split angles at vertex A."
+    },
+    {
+      "canonical": "Curvilinear Incircle",
+      "tier": "rare",
+      "aliases": [
+        "curvilinear"
+      ],
+      "detail": "Circle tangent to two segments and an arc of a circle (generalizes mixtilinear)."
+    },
+    {
+      "canonical": "Root bc Inversion",
+      "tier": "rare",
+      "aliases": [
+        "sqrt bc inversion",
+        "inversion plus reflection",
+        "inversion + reflection"
+      ],
+      "detail": "Inversion at A of radius sqrt(AB·AC) composed with reflection across the angle bisector."
+    },
+    {
+      "canonical": "First Isogonality Lemma",
+      "tier": "rare",
+      "aliases": [
+        "isogonality lemma"
+      ],
+      "detail": "If AP, AQ are isogonal in angle BAC and P, Q lie on BC, then AB·AC = AP·AQ·..."
+    },
+    {
+      "canonical": "Prism Lemma",
+      "tier": "deep_cut",
+      "aliases": [
+        "prism"
+      ],
+      "detail": "Length-based lemma in Evan Chen's 'Lemmas in AoPS Geometry'."
+    },
+    {
+      "canonical": "Salmon Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "salmon"
+      ],
+      "detail": "Harmonic/cyclic configuration catalogued in 'Lemmas in AoPS Geometry'."
+    },
+    {
+      "canonical": "Queue Point",
+      "tier": "deep_cut",
+      "aliases": [
+        "queue",
+        "queue and ex points"
+      ],
+      "detail": "Named triangle-vertex point with neat collinearity and concyclicity properties."
+    },
+    {
+      "canonical": "EFFT",
+      "tier": "deep_cut",
+      "aliases": [
+        "evan's favorite fact about triangles"
+      ],
+      "detail": "EGMO Theorems 7.16 & 7.25 — a staple barycentric/projective shortcut."
+    },
+    {
+      "canonical": "Evan Is Old Point",
+      "tier": "krillion",
+      "aliases": [
+        "evan is old"
+      ],
+      "detail": "Tongue-in-cheek named point in Evan Chen's 'Lemmas in AoPS Geometry'."
+    },
+    {
+      "canonical": "Muricaaaaaaa",
+      "tier": "krillion",
+      "aliases": [
+        "murica",
+        "'muricaaaaaaa"
+      ],
+      "detail": "Meme configuration by i3435 in Section 4 of 'Lemmas in AoPS Geometry'."
+    },
+    {
+      "canonical": "Butterfly Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "butterfly"
+      ],
+      "detail": "Midpoint M of chord PQ gives MX = MY for two other chords through M."
+    },
+    {
+      "canonical": "Isogonal Conjugate",
+      "tier": "schooler",
+      "aliases": [
+        "isogonal"
+      ],
+      "detail": "Reflection of cevians across internal angle bisectors; maps O to H and centroid to symmedian."
+    },
+    {
+      "canonical": "Simson Line",
+      "tier": "schooler",
+      "aliases": [
+        "wallace-simson line",
+        "simson"
+      ],
+      "detail": "Feet of perpendiculars from a point on the circumcircle to the three sides are collinear."
+    },
+    {
+      "canonical": "Feuerbach Point",
+      "tier": "rare",
+      "aliases": [
+        "feuerbach"
+      ],
+      "detail": "Point of tangency between the incircle and the nine-point circle."
+    }
+  ]
+}

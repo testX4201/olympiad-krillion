@@ -1,0 +1,245 @@
+{
+  "id": "famous-student-math-contest",
+  "title": "Name a famous university-run, student-run, or online math competition",
+  "scopeNote": "High-school or open math tournaments run by universities, student orgs, or online communities (e.g. HMMT, PUMaC, OMO).",
+  "placeholder": "e.g. HMMT, PUMaC, BMT, USEMO, OMO...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "math tournament",
+    "math meet",
+    "mathematics tournament",
+    "competition",
+    "contest"
+  ],
+  "answers": [
+    {
+      "canonical": "HMMT",
+      "tier": "plankton",
+      "aliases": [
+        "harvard mit math tournament",
+        "harvard-mit"
+      ],
+      "detail": "Student-run tournament at Harvard (Nov) and MIT (Feb), featuring Guts Round."
+    },
+    {
+      "canonical": "PUMaC",
+      "tier": "plankton",
+      "aliases": [
+        "princeton university mathematics competition"
+      ],
+      "detail": "Annual November tournament run by Princeton undergrads with a famous Power Round."
+    },
+    {
+      "canonical": "BMT",
+      "tier": "plankton",
+      "aliases": [
+        "berkeley math tournament"
+      ],
+      "detail": "Annual fall tournament run by UC Berkeley students."
+    },
+    {
+      "canonical": "SMT",
+      "tier": "plankton",
+      "aliases": [
+        "stanford math tournament"
+      ],
+      "detail": "Annual spring tournament run by Stanford students."
+    },
+    {
+      "canonical": "CMIMC",
+      "tier": "plankton",
+      "aliases": [
+        "carnegie mellon informatics and mathematics competition"
+      ],
+      "detail": "Carnegie Mellon's annual math & CS tournament (plus AI/optimization rounds)."
+    },
+    {
+      "canonical": "CHMMC",
+      "tier": "too_clever",
+      "aliases": [
+        "caltech harvey mudd math competition"
+      ],
+      "detail": "Annual Southern California tournament hosted jointly by Caltech and Harvey Mudd."
+    },
+    {
+      "canonical": "Duke Math Meet",
+      "tier": "too_clever",
+      "aliases": [
+        "dmm"
+      ],
+      "detail": "Annual fall high-school team tournament at Duke University."
+    },
+    {
+      "canonical": "MIT Integration Bee",
+      "tier": "too_clever",
+      "aliases": [
+        "integration bee"
+      ],
+      "detail": "Famous IAP single-elimination definite/indefinite integral showdown at MIT."
+    },
+    {
+      "canonical": "Purple Comet",
+      "tier": "too_clever",
+      "aliases": [
+        "purple comet math meet"
+      ],
+      "detail": "Free annual online team math competition for middle and high schools worldwide."
+    },
+    {
+      "canonical": "USEMO",
+      "tier": "too_clever",
+      "aliases": [
+        "us ersatz math olympiad"
+      ],
+      "detail": "Open IMO-level proof contest founded by Evan Chen."
+    },
+    {
+      "canonical": "OMO",
+      "tier": "schooler",
+      "aliases": [
+        "online math open"
+      ],
+      "detail": "Long-running student-written online team math contest hosted on AoPS (Spring & Fall)."
+    },
+    {
+      "canonical": "NIMO",
+      "tier": "schooler",
+      "aliases": [
+        "national internet math olympiad"
+      ],
+      "detail": "Student-run online math contest series founded in 2012."
+    },
+    {
+      "canonical": "JHMT",
+      "tier": "schooler",
+      "aliases": [
+        "johns hopkins math tournament"
+      ],
+      "detail": "Annual tournament run by Johns Hopkins University students."
+    },
+    {
+      "canonical": "Tournament of Towns",
+      "tier": "schooler",
+      "aliases": [
+        "tot"
+      ],
+      "detail": "International city-based proof olympiad founded in Moscow in 1980."
+    },
+    {
+      "canonical": "Sharygin Geometry Olympiad",
+      "tier": "schooler",
+      "aliases": [
+        "sharygin"
+      ],
+      "detail": "Prestigious international geometry-only olympiad with a correspondence round and Moscow finals."
+    },
+    {
+      "canonical": "Math Madness",
+      "tier": "rare",
+      "aliases": [
+        "arete labs math madness"
+      ],
+      "detail": "March-Madness-style bracketed online team math competition."
+    },
+    {
+      "canonical": "Náboj",
+      "tier": "rare",
+      "aliases": [
+        "naboj"
+      ],
+      "detail": "Fast-paced 120-minute European team math race where solving a problem unlocks the next."
+    },
+    {
+      "canonical": "ELMO",
+      "tier": "rare",
+      "aliases": [
+        "elmo contest"
+      ],
+      "detail": "Returning-MOPpers-written mock olympiad at MOP."
+    },
+    {
+      "canonical": "AoPS FTW!",
+      "tier": "rare",
+      "aliases": [
+        "ftw",
+        "for the win"
+      ],
+      "detail": "Real-time multiplayer MATHCOUNTS-style buzzer game on Art of Problem Solving."
+    },
+    {
+      "canonical": "Mock AIME",
+      "tier": "rare",
+      "aliases": [
+        "aops mock aime"
+      ],
+      "detail": "Community-authored mock AIME contests run every year on AoPS."
+    },
+    {
+      "canonical": "MMATHS",
+      "tier": "deep_cut",
+      "aliases": [
+        "yale mmaths",
+        "columbia mmaths"
+      ],
+      "detail": "Multi-site high-school tournament run by Yale, Columbia, Michigan, and Florida students."
+    },
+    {
+      "canonical": "BAMO",
+      "tier": "deep_cut",
+      "aliases": [
+        "bay area mathematical olympiad"
+      ],
+      "detail": "Annual 5-problem proof olympiad for San Francisco Bay Area students."
+    },
+    {
+      "canonical": "LMT",
+      "tier": "deep_cut",
+      "aliases": [
+        "lexington math tournament"
+      ],
+      "detail": "Student-run high-school tournament hosted by Lexington High School in Massachusetts."
+    },
+    {
+      "canonical": "MBMT",
+      "tier": "deep_cut",
+      "aliases": [
+        "montgomery blair math tournament"
+      ],
+      "detail": "Student-run middle-school tournament hosted by Montgomery Blair High School."
+    },
+    {
+      "canonical": "MathDash",
+      "tier": "krillion",
+      "aliases": [
+        "math dash"
+      ],
+      "detail": "Competitive real-time math racing platform popular among modern AMC/AIME students."
+    },
+    {
+      "canonical": "OMO Spring",
+      "tier": "krillion",
+      "aliases": [
+        "omo fall"
+      ],
+      "detail": "Biannual 30-problem, 10-day team marathon on AoPS."
+    },
+    {
+      "canonical": "CMIMC Programming",
+      "tier": "krillion",
+      "aliases": [
+        "cmimc ai"
+      ],
+      "detail": "Optimization & game-playing coding track of Carnegie Mellon's CMIMC."
+    },
+    {
+      "canonical": "ARML",
+      "tier": "plankton",
+      "aliases": [
+        "american regions mathematics league"
+      ],
+      "detail": "Annual 15-student regional team competition across US sites."
+    }
+  ]
+}

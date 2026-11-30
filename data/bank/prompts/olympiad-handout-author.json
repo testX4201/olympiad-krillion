@@ -1,0 +1,258 @@
+{
+  "id": "olympiad-handout-author",
+  "title": "Name a famous Math Olympiad handout author, coach, or math blogger",
+  "scopeNote": "Authors of famous olympiad handouts, AoPS blogs, training notes, or national team coaches.",
+  "placeholder": "e.g. Evan Chen, Yufei Zhao, Po-Shen Loh...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "stripSuffixes": [],
+  "answers": [
+    {
+      "canonical": "Evan Chen",
+      "tier": "plankton",
+      "aliases": [
+        "vEnhance",
+        "chen"
+      ],
+      "detail": "Author of EGMO, OTIS, Napkin, and dozens of iconic olympiad handouts; MOP Assistant Academic Director."
+    },
+    {
+      "canonical": "Po-Shen Loh",
+      "tier": "plankton",
+      "aliases": [
+        "loh"
+      ],
+      "detail": "Former USA IMO head coach (2014–2023), CMU professor, and combinatorics handout author."
+    },
+    {
+      "canonical": "Terence Tao",
+      "tier": "plankton",
+      "aliases": [
+        "terry tao",
+        "tao"
+      ],
+      "detail": "Youngest IMO gold medalist, Fields Medalist, author of 'Solving Mathematical Problems' and iconic blog."
+    },
+    {
+      "canonical": "Titu Andreescu",
+      "tier": "plankton",
+      "aliases": [
+        "andreescu"
+      ],
+      "detail": "Former USA IMO coach and co-author of '104 Number Theory Problems', 'Problems from the Book', and AwesomeMath."
+    },
+    {
+      "canonical": "Richard Rusczyk",
+      "tier": "plankton",
+      "aliases": [
+        "rusczyk"
+      ],
+      "detail": "Founder of Art of Problem Solving (AoPS) and co-author of the AoPS Volume 1 & 2 textbooks."
+    },
+    {
+      "canonical": "Yufei Zhao",
+      "tier": "too_clever",
+      "aliases": [
+        "zhao"
+      ],
+      "detail": "MIT professor whose MOP/Canada handouts ('Cyclic Quadrilaterals', 'Three Lemmas in Geometry') are classics."
+    },
+    {
+      "canonical": "Zuming Feng",
+      "tier": "too_clever",
+      "aliases": [
+        "feng"
+      ],
+      "detail": "Longtime USA IMO head coach, Phillips Exeter teacher, and co-author of 101/102/103/104 olympiad books."
+    },
+    {
+      "canonical": "Paul Zeitz",
+      "tier": "too_clever",
+      "aliases": [
+        "zeitz"
+      ],
+      "detail": "Author of 'The Art and Craft of Problem Solving' and 1974 USAMO winner."
+    },
+    {
+      "canonical": "Arthur Engel",
+      "tier": "too_clever",
+      "aliases": [
+        "engel"
+      ],
+      "detail": "Author of the classic 'Problem-Solving Strategies'."
+    },
+    {
+      "canonical": "Kiran Kedlaya",
+      "tier": "too_clever",
+      "aliases": [
+        "kedlaya"
+      ],
+      "detail": "MIT/UCSD professor, Putnam Fellow, and author of the famous 'Geometry Unbound' & Inequalities handouts."
+    },
+    {
+      "canonical": "John Berman",
+      "tier": "schooler",
+      "aliases": [
+        "berman",
+        "geodemath"
+      ],
+      "detail": "USA IMO team leader (2024+) and author of the GeodeMath blog."
+    },
+    {
+      "canonical": "Alex Remorov",
+      "tier": "schooler",
+      "aliases": [
+        "alexander remorov",
+        "remorov"
+      ],
+      "detail": "Author of the classic Projective Geometry and Russian-Style Problems handouts."
+    },
+    {
+      "canonical": "Darij Grinberg",
+      "tier": "schooler",
+      "aliases": [
+        "grinberg"
+      ],
+      "detail": "Prolific AoPS geometry/algebra expositor and Drexel professor."
+    },
+    {
+      "canonical": "Dimitar Grozev",
+      "tier": "schooler",
+      "aliases": [
+        "dgrozev",
+        "grozev"
+      ],
+      "detail": "Author of the widely read 'A Point of View' (dgrozev.wordpress.com) olympiad blog."
+    },
+    {
+      "canonical": "Geoff Smith",
+      "tier": "schooler",
+      "aliases": [
+        "smith"
+      ],
+      "detail": "Longtime UK IMO team leader, Bath professor, and former IMO Advisory Board chair."
+    },
+    {
+      "canonical": "Viktor Prasolov",
+      "tier": "schooler",
+      "aliases": [
+        "prasolov"
+      ],
+      "detail": "Author of 'Problems in Plane Geometry' and 'Polynomials'."
+    },
+    {
+      "canonical": "Gabriel Dospinescu",
+      "tier": "rare",
+      "aliases": [
+        "dospinescu"
+      ],
+      "detail": "Co-author of 'Problems from the Book' and 'Straight from the Book'."
+    },
+    {
+      "canonical": "Luke Robitaille",
+      "tier": "rare",
+      "aliases": [
+        "robitaille"
+      ],
+      "detail": "Four-time IMO gold medalist, MOP puzzle hunt lead, and olympiad problem writer."
+    },
+    {
+      "canonical": "Ankan Bhattacharya",
+      "tier": "rare",
+      "aliases": [
+        "bhattacharya"
+      ],
+      "detail": "Prolific olympiad problem proposer (IMO/USAMO/TST) and MOP instructor."
+    },
+    {
+      "canonical": "Holden Mui",
+      "tier": "rare",
+      "aliases": [
+        "mui"
+      ],
+      "detail": "MOP instructor and famous olympiad problem author (notorious for tough MOP test problems)."
+    },
+    {
+      "canonical": "Justin Stevens",
+      "tier": "rare",
+      "aliases": [
+        "stevens"
+      ],
+      "detail": "Author of 'Olympiad Number Theory Through Challenging Problems'."
+    },
+    {
+      "canonical": "Aditya Khurmi",
+      "tier": "deep_cut",
+      "aliases": [
+        "khurmi"
+      ],
+      "detail": "Author of 'Modern Olympiad Number Theory' (MONT)."
+    },
+    {
+      "canonical": "Pranav Sriram",
+      "tier": "deep_cut",
+      "aliases": [
+        "sriram",
+        "pranav a sriram"
+      ],
+      "detail": "Author of the classic free textbook 'Olympiad Combinatorics'."
+    },
+    {
+      "canonical": "CJ Quines",
+      "tier": "deep_cut",
+      "aliases": [
+        "quines"
+      ],
+      "detail": "Philippine IMO medalist and popular math/olympiad blogger."
+    },
+    {
+      "canonical": "Carl Schildkraut",
+      "tier": "deep_cut",
+      "aliases": [
+        "schildkraut"
+      ],
+      "detail": "IMO gold medalist, MOP instructor, and prolific olympiad problem author."
+    },
+    {
+      "canonical": "Amir Hossein Parvardi",
+      "tier": "krillion",
+      "aliases": [
+        "parvardi"
+      ],
+      "detail": "Author of the famous 'Lifting The Exponent Lemma (LTE)' handout read by nearly every olympiad student."
+    },
+    {
+      "canonical": "Rushil Mathur",
+      "tier": "krillion",
+      "aliases": [
+        "mathur"
+      ],
+      "detail": "Author of 'An Exploration of Olympiad Combinatorics'."
+    },
+    {
+      "canonical": "Thomas Lam",
+      "tier": "krillion",
+      "aliases": [
+        "lam"
+      ],
+      "detail": "Author of the CMUMC POTD (Problem of the Day) Book recommended by Evan Chen."
+    },
+    {
+      "canonical": "Thomas Mildorf",
+      "tier": "schooler",
+      "aliases": [
+        "mildorf"
+      ],
+      "detail": "Author of the legendary MIT/MOP 'Olympiad Inequalities' handout."
+    },
+    {
+      "canonical": "Hojoo Lee",
+      "tier": "schooler",
+      "aliases": [
+        "lee"
+      ],
+      "detail": "Author of the classic 'Topics in Inequalities' and 'Problems in Elementary Number Theory' (PEN) handouts."
+    }
+  ]
+}

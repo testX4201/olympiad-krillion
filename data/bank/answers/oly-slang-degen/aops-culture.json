@@ -1,0 +1,233 @@
+[
+  {
+    "canonical": "snipe",
+    "tier": "plankton",
+    "aliases": [
+      "sniped",
+      "edit sniped"
+    ],
+    "detail": "Posting a solution on AoPS seconds before someone else finishes typing theirs ('EDIT: sniped').",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPSWiki:FAQ"
+  },
+  {
+    "canonical": "trivial",
+    "tier": "plankton",
+    "aliases": [
+      "triv",
+      "trivially"
+    ],
+    "detail": "Classic olympiad understatement for anything the speaker already knows how to do.",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPSWiki:FAQ"
+  },
+  {
+    "canonical": "nontrivial",
+    "tier": "plankton",
+    "aliases": [
+      "non-trivial"
+    ],
+    "detail": "MOPper everyday speech for 'significant' or 'not small' ('a nontrivial amount of sleep').",
+    "source": "https://krit.me/stuff/talkon's_Reports_from_MOP_2017.pdf"
+  },
+  {
+    "canonical": "trig bash",
+    "tier": "plankton",
+    "aliases": [
+      "trig bashing",
+      "trigonometric bash"
+    ],
+    "detail": "Crushing a geometry problem with Law of Sines, trig Ceva, and angle identities.",
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "bary bash",
+    "tier": "too_clever",
+    "aliases": [
+      "barycentric bash",
+      "bary bashing"
+    ],
+    "detail": "Solving a triangle geometry problem using barycentric coordinates.",
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "coord bash",
+    "tier": "plankton",
+    "aliases": [
+      "coordinate bash",
+      "cartesian bash"
+    ],
+    "detail": "Putting a geometry diagram on Cartesian axes and grinding algebra.",
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "handwave",
+    "tier": "plankton",
+    "aliases": [
+      "handwaving",
+      "handwaved"
+    ],
+    "detail": "Glossing over a messy technical step in a proof and hoping graders don't dock points.",
+    "source": "https://web.evanchen.cc/faq-rules.html"
+  },
+  {
+    "canonical": "choke",
+    "tier": "plankton",
+    "aliases": [
+      "choked",
+      "choking"
+    ],
+    "detail": "Missing a problem you normally solve easily under contest pressure.",
+    "source": "https://artofproblemsolving.com/community"
+  },
+  {
+    "canonical": "clutch",
+    "tier": "too_clever",
+    "aliases": [
+      "clutched",
+      "clutching"
+    ],
+    "detail": "Solving a crucial problem in the final minutes of a contest.",
+    "source": "https://artofproblemsolving.com/community"
+  },
+  {
+    "canonical": "instakill",
+    "tier": "too_clever",
+    "aliases": [
+      "insta kill",
+      "oneshot",
+      "one shot",
+      "kill",
+      "killed"
+    ],
+    "detail": "Solving an olympiad problem almost immediately upon reading it.",
+    "source": "https://artofproblemsolving.com/community"
+  },
+  {
+    "canonical": "porblem",
+    "tier": "rare",
+    "aliases": [
+      "porblems"
+    ],
+    "detail": "Classic MOP typo/inside joke for 'problem' that persisted for decades.",
+    "source": "https://en.wikipedia.org/wiki/Talk:Mathematical_Olympiad_Program"
+  },
+  {
+    "canonical": "murderply",
+    "tier": "deep_cut",
+    "aliases": [
+      "murderplied"
+    ],
+    "detail": "Classic MOP inside-joke pun on 'multiply'.",
+    "source": "https://en.wikipedia.org/wiki/Talk:Mathematical_Olympiad_Program"
+  },
+  {
+    "canonical": "MOHS",
+    "tier": "too_clever",
+    "aliases": [
+      "math olympiad hardness scale"
+    ],
+    "detail": "Evan Chen's 0–50 Math Olympiad Hardness Scale used in OTIS and AoPS discussions.",
+    "source": "https://web.evanchen.cc/upload/otis-syllabus.pdf"
+  },
+  {
+    "canonical": "necropost",
+    "tier": "schooler",
+    "aliases": [
+      "necro",
+      "necroing"
+    ],
+    "detail": "Reviving a years-old AoPS forum thread with a new reply.",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPSWiki:FAQ"
+  },
+  {
+    "canonical": "bump",
+    "tier": "schooler",
+    "aliases": [
+      "bumping"
+    ],
+    "detail": "Posting on an unanswered AoPS thread to move it back to the top of the forum.",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPSWiki:FAQ"
+  },
+  {
+    "canonical": "protractor bash",
+    "tier": "rare",
+    "aliases": [
+      "ruler bash",
+      "diagram bash",
+      "compass bash"
+    ],
+    "detail": "Drawing an ultra-accurate geometry diagram to guess collinearities or numerical answers.",
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "rubber ducking",
+    "tier": "rare",
+    "aliases": [
+      "rubber duck"
+    ],
+    "detail": "Explaining a stuck proof aloud to someone (or a duck) until you spot the missing step.",
+    "source": "https://artofproblemsolving.com/community"
+  },
+  {
+    "canonical": "pidge",
+    "tier": "schooler",
+    "aliases": [
+      "php"
+    ],
+    "detail": "Short slang for the Pigeonhole Principle.",
+    "source": "https://artofproblemsolving.com/community"
+  },
+  {
+    "canonical": "coordination",
+    "tier": "schooler",
+    "aliases": [
+      "mock coordination"
+    ],
+    "detail": "IMO/ELMO grading negotiation where team leaders argue with coordinators for partial credit.",
+    "source": "https://web.evanchen.cc/mop.html"
+  },
+  {
+    "canonical": "pink cutoff",
+    "tier": "rare",
+    "aliases": [
+      "pink mop"
+    ],
+    "detail": "Unofficial student slang for the EGMO/female invitation track to MOP.",
+    "source": "https://web.evanchen.cc/faq-rules.html"
+  },
+  {
+    "canonical": "degen",
+    "tier": "plankton",
+    "aliases": [
+      "degenerate",
+      "oly degen"
+    ],
+    "detail": "Self-deprecating olympiad slang for staying up at 3am grinding problems or AoPS Discord."
+  },
+  {
+    "canonical": "grind",
+    "tier": "plankton",
+    "aliases": [
+      "grinding",
+      "geo grind",
+      "problem grind"
+    ],
+    "detail": "Doing huge volumes of past olympiad problems or OTIS units."
+  },
+  {
+    "canonical": "cope",
+    "tier": "too_clever",
+    "aliases": [
+      "copium"
+    ],
+    "detail": "Rationalizing a choke or missing the cutoff by 1 point."
+  },
+  {
+    "canonical": "bait",
+    "tier": "too_clever",
+    "aliases": [
+      "baited",
+      "geo bait"
+    ],
+    "detail": "A problem or diagram that looks like an easy bash/lemma but turns into a trap."
+  }
+]

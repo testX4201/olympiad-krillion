@@ -1,0 +1,77 @@
+[
+  {
+    "canonical": "Evan Is Old Point",
+    "tier": "krillion",
+    "aliases": [
+      "evan is old"
+    ],
+    "detail": "Named triangle-vertex point catalogued in Evan Chen's 'Lemmas in AoPS Geometry'.",
+    "source": "https://web.evanchen.cc/handouts/GeoSlang/GeoSlang.pdf"
+  },
+  {
+    "canonical": "Queue Point",
+    "tier": "deep_cut",
+    "aliases": [
+      "queue and ex points",
+      "queue lemma"
+    ],
+    "detail": "Special named point with respect to a triangle vertex in AoPS geometry folklore.",
+    "source": "https://web.evanchen.cc/handouts/GeoSlang/GeoSlang.pdf"
+  },
+  {
+    "canonical": "EFFT",
+    "tier": "deep_cut",
+    "aliases": [
+      "evan's favorite fact about triangles"
+    ],
+    "detail": "EGMO Theorems 7.16 & 7.25 — nicknamed EFFT in 'Lemmas in AoPS Geometry'.",
+    "source": "https://web.evanchen.cc/handouts/GeoSlang/GeoSlang.pdf"
+  },
+  {
+    "canonical": "Prism Lemma",
+    "tier": "rare",
+    "aliases": [
+      "prism"
+    ],
+    "detail": "Length-based olympiad geometry lemma catalogued in 'Lemmas in AoPS Geometry'.",
+    "source": "https://web.evanchen.cc/handouts/GeoSlang/GeoSlang.pdf"
+  },
+  {
+    "canonical": "Salmon Theorem",
+    "tier": "rare",
+    "aliases": [
+      "salmon's theorem"
+    ],
+    "detail": "Harmonic/angle-chasing configuration listed in Evan Chen's 'Lemmas in AoPS Geometry'.",
+    "source": "https://web.evanchen.cc/handouts/GeoSlang/GeoSlang.pdf"
+  },
+  {
+    "canonical": "Death Star Lemma",
+    "tier": "deep_cut",
+    "aliases": [
+      "death star"
+    ],
+    "detail": "AoPS slang nickname for the Shooting Lemma (EGMO Lemma 4.33).",
+    "source": "https://web.evanchen.cc/handouts/GeoSlang/GeoSlang.pdf"
+  },
+  {
+    "canonical": "Chicken Feet Theorem",
+    "tier": "rare",
+    "aliases": [
+      "chicken feet",
+      "trillium theorem"
+    ],
+    "detail": "Nickname for the Incenter/Excenter Lemma (Fact 5) from the shape of BI, CI, I_A I.",
+    "source": "https://web.evanchen.cc/handouts/GeoSlang/GeoSlang.pdf"
+  },
+  {
+    "canonical": "Muricaaaaaaa",
+    "tier": "krillion",
+    "aliases": [
+      "murica",
+      "'muricaaaaaaa"
+    ],
+    "detail": "Meme configuration contributed by i3435 in Evan Chen's 'Lemmas in AoPS Geometry'.",
+    "source": "https://web.evanchen.cc/handouts/GeoSlang/GeoSlang.pdf"
+  }
+]
