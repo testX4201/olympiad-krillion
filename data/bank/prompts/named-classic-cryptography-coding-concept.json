@@ -272,6 +272,23 @@
         "squaring mod pq"
       ],
       "detail": "Encryption c = m² mod pq — provably as hard to break as integer factorization itself!"
+    },
+    {
+      "canonical": "BCH Code",
+      "tier": "rare",
+      "aliases": [
+        "bose-chaudhuri-hocquenghem code"
+      ],
+      "detail": "Cyclic polynomial error-correcting code generalizing Reed-Solomon over finite fields!"
+    },
+    {
+      "canonical": "LDPC Code",
+      "tier": "rare",
+      "aliases": [
+        "low-density parity-check code",
+        "gallager code"
+      ],
+      "detail": "Sparse bipartite-graph error-correcting code approaching the Shannon capacity limit (used in Wi-Fi & 5G!)!"
     }
   ]
 }

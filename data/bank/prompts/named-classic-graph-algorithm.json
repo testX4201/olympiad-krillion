@@ -115,7 +115,8 @@
       "tier": "schooler",
       "aliases": [
         "tarjan scc",
-        "strongly connected components"
+        "strongly connected components",
+        "tarjan"
       ],
       "detail": "Single-pass linear-time DFS finding strongly connected components, bridges, and articulation points!"
     },
