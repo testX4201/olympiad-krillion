@@ -272,6 +272,36 @@
         "mixtilinear incircle"
       ],
       "detail": "Circle tangent to two sides of a triangle AND internally tangent to its circumcircle!"
+    },
+    {
+      "canonical": "Radical Center",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Unique concurrency point of the three pairwise radical axes of three non-coaxial circles!"
+    },
+    {
+      "canonical": "Common Internal Tangent",
+      "tier": "plankton",
+      "aliases": [
+        "internal tangent"
+      ],
+      "detail": "Line tangent to two circles that crosses the segment joining their centers!"
+    },
+    {
+      "canonical": "Common External Tangent",
+      "tier": "plankton",
+      "aliases": [
+        "external tangent"
+      ],
+      "detail": "Line tangent to two circles keeping both circles on the same side!"
+    },
+    {
+      "canonical": "Chord of Contact (Polar Segment)",
+      "tier": "too_clever",
+      "aliases": [
+        "chord of contact"
+      ],
+      "detail": "Segment joining the two tangency points from an external point P to a circle!"
     }
   ]
 }

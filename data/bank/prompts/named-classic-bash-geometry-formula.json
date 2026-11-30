@@ -338,6 +338,60 @@
         "barycentric ceva"
       ],
       "detail": "Cevian points (0:y:z), (x:0:z), (x:y:0) concur iff the product of ratios is 1!"
+    },
+    {
+      "canonical": "Apollonius's Theorem (Median Length m_a² = (2b²+2c²−a²)/4)",
+      "tier": "plankton",
+      "aliases": [
+        "apollonius's theorem",
+        "apollonius theorem"
+      ],
+      "detail": "Instant median length from side lengths — special case of Stewart's theorem!"
+    },
+    {
+      "canonical": "Routh's Theorem (Cevian Triangle Area Ratio)",
+      "tier": "schooler",
+      "aliases": [
+        "routh's theorem",
+        "routh theorem"
+      ],
+      "detail": "Exact area ratio of the triangle formed by three arbitrary cevians dividing the sides in ratios x, y, z!"
+    },
+    {
+      "canonical": "Euler's Formula (OI² = R(R − 2r))",
+      "tier": "too_clever",
+      "aliases": [
+        "euler's formula oi^2 = r(r-2r)",
+        "euler oi^2 = r(r-2r)"
+      ],
+      "detail": "Exact distance between circumcenter O and incenter I — immediately implies R ≥ 2r!"
+    },
+    {
+      "canonical": "Complex Orthocenter (h = a + b + c on Unit Circle)",
+      "tier": "plankton",
+      "aliases": [
+        "complex orthocenter h = a+b+c",
+        "h = a+b+c"
+      ],
+      "detail": "The #1 reason olympiad geometry kids reach for unit-circle complex bash!"
+    },
+    {
+      "canonical": "Barycentric Line Equation (ux + vy + wz = 0)",
+      "tier": "too_clever",
+      "aliases": [
+        "barycentric line equation ux+vy+wz=0",
+        "barycentric line equation"
+      ],
+      "detail": "Every line in homogeneous barycentrics is a linear equation, and concurrency is a 3×3 determinant = 0!"
+    },
+    {
+      "canonical": "Symmedian Point Barycentrics (a² : b² : c²)",
+      "tier": "too_clever",
+      "aliases": [
+        "symmedian point barycentrics (a^2:b^2:c^2)",
+        "symmedian point barycentrics"
+      ],
+      "detail": "Lemoine/symmedian point K has the cleanest barycentric coordinates in the triangle!"
     }
   ],
   "stripSuffixes": [

@@ -234,6 +234,39 @@
         "pairing strategy"
       ],
       "detail": "Partition the board into disjoint pairs and always respond in your opponent's pair!"
+    },
+    {
+      "canonical": "Erdős–Selfridge Theorem (Maker–Breaker Criterion)",
+      "tier": "rare",
+      "aliases": [
+        "erdos-selfridge theorem",
+        "erdos selfridge"
+      ],
+      "detail": "If Σ_{A ∈ F} 2^{-|A|} < 1/2, Breaker has an explicit pairing/potential winning strategy!"
+    },
+    {
+      "canonical": "Colonel Blotto Game",
+      "tier": "schooler",
+      "aliases": [
+        "colonel blotto"
+      ],
+      "detail": "Zero-sum resource-allocation game distributing troops across multiple battlefields simultaneously!"
+    },
+    {
+      "canonical": "Dollar Auction (Shubik's Escalation Trap)",
+      "tier": "schooler",
+      "aliases": [
+        "dollar auction"
+      ],
+      "detail": "All-pay auction where the second-highest bidder also pays their bid — traps rational players into bidding > $1 for $1!"
+    },
+    {
+      "canonical": "Traveler's Dilemma",
+      "tier": "schooler",
+      "aliases": [
+        "travelers dilemma"
+      ],
+      "detail": "Backward-induction paradox where unique Nash equilibrium is $2 even though cooperation yields $100!"
     }
   ],
   "stripSuffixes": [

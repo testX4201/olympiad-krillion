@@ -345,6 +345,31 @@
         "distance between skew lines"
       ],
       "detail": "|(p₂ − p₁) · (d₁ × d₂)| / ‖d₁ × d₂‖!"
+    },
+    {
+      "canonical": "Rodrigues' Rotation Formula",
+      "tier": "schooler",
+      "aliases": [
+        "rodrigues rotation formula",
+        "rodrigues' rotation formula"
+      ],
+      "detail": "Rotates any 3D vector v by angle θ around unit axis k: v cos θ + (k × v) sin θ + k(k · v)(1 − cos θ)!"
+    },
+    {
+      "canonical": "Monge Point (3D Orthocenter Analog)",
+      "tier": "rare",
+      "aliases": [
+        "monge point"
+      ],
+      "detail": "Concurrency point of the six planes through each edge midpoint of a tetrahedron perpendicular to the opposite edge!"
+    },
+    {
+      "canonical": "Tetrahedral Angle (arccos(−1/3) ≈ 109.47°)",
+      "tier": "too_clever",
+      "aliases": [
+        "tetrahedral angle"
+      ],
+      "detail": "Central bond angle of a regular tetrahedron (and methane CH₄)!"
     }
   ]
 }

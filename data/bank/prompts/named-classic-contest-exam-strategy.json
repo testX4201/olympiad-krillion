@@ -387,6 +387,84 @@
         "skip n come back"
       ],
       "detail": "Never burn 40 minutes on one AMC/AIME problem while easy points sit untouched!"
+    },
+    {
+      "canonical": "Two-Pass Strategy",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Solve all fast problems on Pass 1, then return to hard problems on Pass 2!"
+    },
+    {
+      "canonical": "Time Boxing",
+      "tier": "plankton",
+      "aliases": [
+        "time-boxing"
+      ],
+      "detail": "Cap how long you spend stuck on a single problem before switching!"
+    },
+    {
+      "canonical": "Difficulty Tagging (Triage)",
+      "tier": "too_clever",
+      "aliases": [
+        "difficulty tagging"
+      ],
+      "detail": "Skim all problems first and rank them easy / medium / hard before diving in!"
+    },
+    {
+      "canonical": "Back-Substitute to Verify",
+      "tier": "plankton",
+      "aliases": [
+        "back-substitution",
+        "plug answer back in"
+      ],
+      "detail": "Plug your final answer straight back into the original problem statement!"
+    },
+    {
+      "canonical": "Sanity Check Magnitude (Order of Magnitude)",
+      "tier": "plankton",
+      "aliases": [
+        "sanity check magnitude"
+      ],
+      "detail": "Verify your answer has the right sign, size, and ballpark before bubbling or boxing!"
+    },
+    {
+      "canonical": "Edge Case Testing",
+      "tier": "plankton",
+      "aliases": [
+        "test edge cases"
+      ],
+      "detail": "Test n = 0, 1, 2 and boundary values to kill false conjectures instantly!"
+    },
+    {
+      "canonical": "Symmetry Reduction",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Exploit symmetry to cut casework or search space by a factor of n!"
+    },
+    {
+      "canonical": "Modular / Parity Check",
+      "tier": "plankton",
+      "aliases": [
+        "modular/parity check",
+        "parity check"
+      ],
+      "detail": "Check your formula mod 2, mod 3, or mod 9 to catch arithmetic slips in seconds!"
+    },
+    {
+      "canonical": "Consider the Extremes",
+      "tier": "plankton",
+      "aliases": [
+        "extreme cases"
+      ],
+      "detail": "Push parameters to 0, 1, or ∞ to guess the right closed form or bound!"
+    },
+    {
+      "canonical": "Draw a Table / Organize Small Cases",
+      "tier": "plankton",
+      "aliases": [
+        "draw a table"
+      ],
+      "detail": "Tabulate n = 1, 2, 3, 4, 5 cleanly so the pattern jumps right off the page!"
     }
   ]
 }

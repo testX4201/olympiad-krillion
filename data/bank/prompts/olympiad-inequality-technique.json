@@ -279,6 +279,14 @@
         "n-1 ev"
       ],
       "detail": "Vasile Cirtoaje's theorem: symmetric extrema under fixed sum & sum of squares occur with n − 1 variables equal!"
+    },
+    {
+      "canonical": "Separating Tangents (Tangent Line Method)",
+      "tier": "schooler",
+      "aliases": [
+        "separating tangents"
+      ],
+      "detail": "Bound each term f(x_i) ≥ mx_i + c by a common supporting tangent line!"
     }
   ],
   "stripSuffixes": [

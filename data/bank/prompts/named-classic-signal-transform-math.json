@@ -298,6 +298,23 @@
         "legendre transform"
       ],
       "detail": "f*(p) = sup_x (px − f(x)) — converts Lagrangians to Hamiltonians and underpins convex duality!"
+    },
+    {
+      "canonical": "Wigner–Ville Distribution",
+      "tier": "deep_cut",
+      "aliases": [
+        "wigner-ville distribution",
+        "wigner distribution"
+      ],
+      "detail": "High-resolution quadratic time-frequency signal representation!"
+    },
+    {
+      "canonical": "Butterworth Filter (Maximally Flat Magnitude)",
+      "tier": "schooler",
+      "aliases": [
+        "butterworth filter"
+      ],
+      "detail": "Signal filter with maximally flat frequency response in the passband!"
     }
   ],
   "stripSuffixes": [

@@ -473,6 +473,15 @@
         "dedekind psi function"
       ],
       "detail": "Multiplicative function n Π_{p|n} (1 + 1/p) — index of the congruence subgroup Γ₀(n) in SL₂(ℤ)!"
+    },
+    {
+      "canonical": "Chebyshev Theta Function (θ(x) = Σ_{p ≤ x} ln p)",
+      "tier": "rare",
+      "aliases": [
+        "chebyshev theta function",
+        "first chebyshev function"
+      ],
+      "detail": "Prime-counting weight function — PNT is equivalent to θ(x) ~ x!"
     }
   ]
 }

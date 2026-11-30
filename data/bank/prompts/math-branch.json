@@ -321,6 +321,39 @@
       "tier": "too_clever",
       "aliases": [],
       "detail": "Uses complex analysis, ζ(s), and sieve methods to study primes and arithmetic functions!"
+    },
+    {
+      "canonical": "Probabilistic Combinatorics",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Erdős's probabilistic method, random graphs G(n, p), and threshold phenomena!"
+    },
+    {
+      "canonical": "Analytic Combinatorics",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Flajolet–Sedgewick singularity analysis of generating functions for exact asymptotics!"
+    },
+    {
+      "canonical": "Spectral Graph Theory",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Links adjacency/Laplacian eigenvalues to expanders, cuts, and random-walk mixing!"
+    },
+    {
+      "canonical": "Arithmetic Combinatorics (Additive Combinatorics)",
+      "tier": "schooler",
+      "aliases": [
+        "arithmetic combinatorics",
+        "additive combinatorics"
+      ],
+      "detail": "Sumsets, Roth/Szemerédi progressions, Freiman's theorem, and Green–Tao!"
+    },
+    {
+      "canonical": "Diophantine Approximation",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "How closely irrational numbers can be approximated by rationals (Dirichlet, Hurwitz, Roth, Continued Fractions)!"
     }
   ]
 }

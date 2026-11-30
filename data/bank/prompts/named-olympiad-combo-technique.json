@@ -43,7 +43,8 @@
       "tier": "too_clever",
       "detail": "Quantity unchanged by every legal move, proving a target state is unreachable.",
       "aliases": [
-        "Invariants"
+        "Invariants",
+        "invariant/monovariant"
       ]
     },
     {
@@ -134,7 +135,10 @@
     {
       "canonical": "Linear Algebra Method",
       "tier": "rare",
-      "detail": "Proving combinatorial bounds via vector-space dimension and rank (Oddtown / Fisher's inequality)."
+      "detail": "Proving combinatorial bounds via vector-space dimension and rank (Oddtown / Fisher's inequality).",
+      "aliases": [
+        "linear algebra/eigenvalue method"
+      ]
     },
     {
       "canonical": "Polynomial Method",

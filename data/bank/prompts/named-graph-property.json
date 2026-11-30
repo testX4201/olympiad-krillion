@@ -234,6 +234,26 @@
       "tier": "rare",
       "aliases": [],
       "detail": "Undirected graph admitting a transitive orientation (comparability relation of a poset)!"
+    },
+    {
+      "canonical": "Cactus Graph",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Connected graph in which every edge belongs to at most one simple cycle!"
+    },
+    {
+      "canonical": "Turán Graph (T(n, r))",
+      "tier": "too_clever",
+      "aliases": [
+        "turan graph"
+      ],
+      "detail": "Complete r-partite graph with balanced part sizes — maximizes edges without containing K_{r+1}!"
+    },
+    {
+      "canonical": "Hypohamiltonian Graph",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Non-Hamiltonian graph where deleting ANY single vertex makes it Hamiltonian (smallest is the Petersen graph)!"
     }
   ],
   "stripSuffixes": [

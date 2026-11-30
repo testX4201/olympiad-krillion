@@ -276,6 +276,29 @@
         "uniform sum"
       ],
       "detail": "Sum of n independent Uniform(0, 1) random variables."
+    },
+    {
+      "canonical": "Beta-Binomial Distribution",
+      "tier": "schooler",
+      "aliases": [
+        "beta binomial distribution",
+        "beta-binomial"
+      ],
+      "detail": "Compound binomial distribution whose success probability p is drawn from Beta(α, β)!"
+    },
+    {
+      "canonical": "Negative Hypergeometric Distribution",
+      "tier": "rare",
+      "aliases": [
+        "negative hypergeometric"
+      ],
+      "detail": "Number of draws without replacement until observing r successes!"
+    },
+    {
+      "canonical": "Bates Distribution",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Distribution of the mean of n independent Uniform(0, 1) random variables (rescaled Irwin–Hall)!"
     }
   ]
 }

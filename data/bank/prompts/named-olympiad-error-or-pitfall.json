@@ -344,6 +344,49 @@
         "non-injective substitution"
       ],
       "detail": "Substituting x = t² or sin θ without checking range/surjectivity or extraneous roots!"
+    },
+    {
+      "canonical": "Squaring Both Sides Without Checking Extraneous Roots",
+      "tier": "plankton",
+      "aliases": [
+        "extraneous roots from squaring"
+      ],
+      "detail": "Squaring A = B creates phantom solutions where A = −B!"
+    },
+    {
+      "canonical": "Omitted Induction Base Case",
+      "tier": "plankton",
+      "aliases": [
+        "forgetting base case",
+        "missing base case"
+      ],
+      "detail": "Proving P(k) ⇒ P(k+1) without checking P(1) (or P(2) in Pólya's all-horses fallacy)!"
+    },
+    {
+      "canonical": "Unattainable Equality Case in an Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "unattainable equality case"
+      ],
+      "detail": "Applying AM-GM to two pieces whose equality conditions contradict each other!"
+    },
+    {
+      "canonical": "Ignoring Degenerate or Boundary Cases",
+      "tier": "plankton",
+      "aliases": [
+        "ignoring boundary cases",
+        "degenerate cases"
+      ],
+      "detail": "Forgetting collinear points, zero denominators, or n = 1!"
+    },
+    {
+      "canonical": "Confusing Necessary and Sufficient Conditions",
+      "tier": "plankton",
+      "aliases": [
+        "necessary vs sufficient",
+        "converse error"
+      ],
+      "detail": "Proving only one direction of an 'if and only if' or failing to verify your candidate solutions actually work!"
     }
   ]
 }

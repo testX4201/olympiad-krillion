@@ -219,6 +219,24 @@
         "law of averages"
       ],
       "detail": "Mistakenly believing past tails make the next fair coin flip 'due' to be heads!"
+    },
+    {
+      "canonical": "Quantifier Scope Fallacy (∀∃ vs ∃∀ Swap)",
+      "tier": "schooler",
+      "aliases": [
+        "quantifier scope fallacy",
+        "quantifier shift fallacy"
+      ],
+      "detail": "Illegally swapping 'for all x there exists y' into 'there exists y for all x'!"
+    },
+    {
+      "canonical": "False Proof That Every Triangle Is Isosceles",
+      "tier": "plankton",
+      "aliases": [
+        "every triangle is isosceles",
+        "all triangles are isosceles"
+      ],
+      "detail": "W. W. Rouse Ball's classic diagram fallacy where the angle bisector and perpendicular bisector actually meet OUTSIDE the triangle!"
     }
   ],
   "stripSuffixes": [

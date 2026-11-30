@@ -209,6 +209,32 @@
         "optimal string alignment"
       ],
       "detail": "Edit distance counting insertions, deletions, substitutions, AND adjacent transpositions (used in Krillion's own matcher!)!"
+    },
+    {
+      "canonical": "Lévy–Prokhorov Metric (Prokhorov Metric)",
+      "tier": "deep_cut",
+      "aliases": [
+        "prokhorov metric",
+        "levy-prokhorov metric"
+      ],
+      "detail": "Metrizes weak convergence of probability measures on a separable metric space!"
+    },
+    {
+      "canonical": "Rényi Divergence",
+      "tier": "rare",
+      "aliases": [
+        "renyi divergence"
+      ],
+      "detail": "Order-α family generalizing KL divergence (α → 1) and Bhattacharyya distance!"
+    },
+    {
+      "canonical": "Sørensen–Dice Distance (Dice Dissimilarity)",
+      "tier": "schooler",
+      "aliases": [
+        "sorensen-dice distance",
+        "dice distance"
+      ],
+      "detail": "1 − 2|A ∩ B|/(|A| + |B|) — sister to Jaccard distance!"
     }
   ]
 }

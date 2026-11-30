@@ -316,6 +316,30 @@
         "proportional divider"
       ],
       "detail": "Double-ended hinged divider scaling lengths in a fixed geometric ratio!"
+    },
+    {
+      "canonical": "Gunter's Scale",
+      "tier": "deep_cut",
+      "aliases": [
+        "gunters scale",
+        "gunter scale"
+      ],
+      "detail": "Edmund Gunter's 1620 logarithmic ruler — direct precursor to the slide rule!"
+    },
+    {
+      "canonical": "Spherometer",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Three-legged micrometer screw gauge measuring the exact radius of curvature of lenses and spheres!"
+    },
+    {
+      "canonical": "Opisometer (Curvimeter / Map Measurer)",
+      "tier": "rare",
+      "aliases": [
+        "opisometer",
+        "curvimeter"
+      ],
+      "detail": "Rolling-wheel mechanical dial measuring curved path lengths directly off maps!"
     }
   ]
 }

@@ -452,6 +452,15 @@
       "tier": "too_clever",
       "aliases": [],
       "detail": "a⁴ + 4b⁴ = (a² − 2ab + 2b²)(a² + 2ab + 2b²)."
+    },
+    {
+      "canonical": "Primitive Root Modulo n",
+      "tier": "too_clever",
+      "aliases": [
+        "primitive root",
+        "primitive roots"
+      ],
+      "detail": "Generator g of (ℤ/pℤ)* turning multiplicative congruences into additive exponent congruences!"
     }
   ],
   "stripSuffixes": [

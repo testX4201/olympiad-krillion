@@ -343,6 +343,24 @@
         "even-paz"
       ],
       "detail": "Divide-and-conquer proportional cake-cutting algorithm using only O(n log n) cuts!"
+    },
+    {
+      "canonical": "Stromquist Moving-Knife Procedure",
+      "tier": "rare",
+      "aliases": [
+        "stromquist moving knife",
+        "stromquist"
+      ],
+      "detail": "4-knife continuous protocol giving 3 players an envy-free connected cake division!"
+    },
+    {
+      "canonical": "Dubins–Spanier Protocol (Moving Knife)",
+      "tier": "schooler",
+      "aliases": [
+        "dubins-spanier protocol",
+        "dubins spanier"
+      ],
+      "detail": "Single moving knife giving n players a proportional connected piece of cake!"
     }
   ],
   "stripSuffixes": [
