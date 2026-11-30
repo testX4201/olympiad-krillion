@@ -306,6 +306,22 @@
         "p or not p"
       ],
       "detail": "Every proposition P is either true or false (P ∨ ¬P)."
+    },
+    {
+      "canonical": "Modus Ponens",
+      "tier": "too_clever",
+      "aliases": [
+        "law of detachment"
+      ],
+      "detail": "From P and (P ⇒ Q), infer Q."
+    },
+    {
+      "canonical": "Fundamental Theorem of Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "unique prime factorization"
+      ],
+      "detail": "Every integer > 1 factors uniquely into primes up to order."
     }
   ]
 }

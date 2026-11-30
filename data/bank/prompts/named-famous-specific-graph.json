@@ -275,6 +275,14 @@
         "chvatal graph"
       ],
       "detail": "Smallest triangle-free 4-regular 4-chromatic graph (12 vertices, 24 edges)."
+    },
+    {
+      "canonical": "Pappus Graph",
+      "tier": "rare",
+      "aliases": [
+        "pappus"
+      ],
+      "detail": "18-vertex, 27-edge bipartite 3-regular Levi graph of the Pappus configuration!"
     }
   ]
 }
