@@ -2301,4 +2301,55 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 28 positive divisors.`);
     },
   },
+
+  square_plus_nine: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 10n) return no('Numbers of the form k² + 9 (k ≥ 1) start at 10 (10, 13, 18, 25, 34, 45, 58, …).');
+      const s = isqrt(n - 9n);
+      if (s * s !== n - 9n || s < 1n) return no(`${n} − 9 = ${n - 9n} is not a positive perfect square.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² + 3² (sum of two squares!).`);
+    },
+  },
+
+  square_minus_nine: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 7n) return no('Numbers of the form k² − 9 (k ≥ 4) start at 7 (7, 16, 27, 40, 55, 72, …).');
+      const s = isqrt(n + 9n);
+      if (s * s !== n + 9n || s < 4n) return no(`${n} + 9 = ${n + 9n} is not a perfect square ≥ 16.`);
+      const note = s === 4n ? ' (the ONLY prime of the form k² − 9!)' : ` = (${s - 3n})(${s + 3n})`;
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² − 9${note}.`);
+    },
+  },
+
+  forty_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 1680n) return no('Smallest positive integer with 40 positive divisors is 1680 = 2⁴ × 3 × 5 × 7.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 40) return no(`${n} has ${tau} positive divisors, not 40.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 4000n ? 'plankton' : n <= 20000n ? 'too_clever' : n <= 200000n ? 'schooler' : n <= 2000000n ? 'rare' : n <= 50000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 40 positive divisors.`);
+    },
+  },
+
+  forty_eight_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 2520n) return no('Smallest positive integer with 48 positive divisors is 2520 = lcm(1..10) = 2³ × 3² × 5 × 7.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 48) return no(`${n} has ${tau} positive divisors, not 48.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 6000n ? 'plankton' : n <= 30000n ? 'too_clever' : n <= 300000n ? 'schooler' : n <= 3000000n ? 'rare' : n <= 50000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 48 positive divisors.`);
+    },
+  },
 };

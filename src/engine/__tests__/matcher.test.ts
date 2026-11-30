@@ -534,5 +534,13 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('square_minus_eight'), '74').status).toBe('rejected');
     expect(matchAnswer(numPrompt('twenty_eight_divisors'), '960').status).toBe('accepted');
     expect(matchAnswer(numPrompt('twenty_eight_divisors'), '961').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_plus_nine'), '25').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_plus_nine'), '26').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_minus_nine'), '7').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_minus_nine'), '8').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('forty_divisors'), '1680').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('forty_divisors'), '1681').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('forty_eight_divisors'), '2520').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('forty_eight_divisors'), '2521').status).toBe('rejected');
   });
 });

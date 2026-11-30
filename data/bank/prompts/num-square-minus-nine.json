@@ -1,0 +1,81 @@
+{
+  "id": "num-square-minus-nine",
+  "title": "Write down a number of the form k² − 9 (k ≥ 4)",
+  "scopeNote": "7 (the ONLY prime of this form!), 16, 27, 40, 55, 72, 91, 112, … — always factors as (k − 3)(k + 3)!",
+  "placeholder": "e.g. 7, 16, 27, 40, 55, 72, 91...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "square_minus_nine",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 10 (7..91)",
+    "too_clever": "11 ≤ k ≤ 25",
+    "schooler": "26 ≤ k ≤ 100",
+    "rare": "101 ≤ k ≤ 1000",
+    "deep_cut": "1001 ≤ k ≤ 10000",
+    "krillion": "k > 10000"
+  },
+  "answers": [
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4² − 9 (the ONLY prime of the form k² − 9!)."
+    },
+    {
+      "canonical": "16",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5² − 9 = 4²."
+    },
+    {
+      "canonical": "27",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "6² − 9 = 3³."
+    },
+    {
+      "canonical": "55",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "8² − 9 = 5 × 11."
+    },
+    {
+      "canonical": "91",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "10² − 9 = 7 × 13."
+    },
+    {
+      "canonical": "391",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "20² − 9 = 17 × 23."
+    },
+    {
+      "canonical": "2491",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "50² − 9 = 47 × 53."
+    },
+    {
+      "canonical": "159991",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "400² − 9 = 397 × 403."
+    },
+    {
+      "canonical": "3999991",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2000² − 9."
+    },
+    {
+      "canonical": "9999999991",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "100000² − 9."
+    }
+  ]
+}

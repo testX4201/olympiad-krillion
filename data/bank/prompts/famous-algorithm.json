@@ -137,7 +137,8 @@
       "tier": "rare",
       "detail": "Probabilistic (and deterministic for small n) strong pseudoprime test.",
       "aliases": [
-        "Miller-Rabin"
+        "Miller-Rabin",
+        "miller-rabin algorithm"
       ]
     },
     {
