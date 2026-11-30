@@ -276,6 +276,15 @@
         "regularity lemma"
       ],
       "detail": "Every giant dense graph can be partitioned into a bounded number of quasi-random bipartite pairs!"
+    },
+    {
+      "canonical": "Cayley's Tree Formula",
+      "tier": "schooler",
+      "aliases": [
+        "cayley's formula",
+        "n^(n-2)"
+      ],
+      "detail": "There are exactly n^{n−2} labeled trees on n vertices!"
     }
   ]
 }

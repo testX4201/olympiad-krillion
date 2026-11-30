@@ -53,7 +53,8 @@
       "tier": "too_clever",
       "aliases": [
         "a - b | p(a) - p(b)",
-        "integer polynomial divisibility"
+        "integer polynomial divisibility",
+        "a-b divides p(a)-p(b)"
       ],
       "detail": "a − b divides P(a) − P(b) for every integer polynomial P — the #1 olympiad polynomial lemma!"
     },
@@ -205,7 +206,8 @@
       "canonical": "Conjugate Root Theorem",
       "tier": "plankton",
       "aliases": [
-        "complex conjugate roots"
+        "complex conjugate roots",
+        "complex conjugate root theorem"
       ],
       "detail": "Non-real roots of real polynomials always come in conjugate pairs a ± bi."
     },

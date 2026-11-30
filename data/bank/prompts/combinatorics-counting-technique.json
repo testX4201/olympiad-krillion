@@ -84,7 +84,8 @@
       "aliases": [
         "recursion",
         "dynamic programming",
-        "state recursion"
+        "state recursion",
+        "recurrence"
       ],
       "detail": "Express a_n in terms of smaller terms by conditioning on the last step!"
     },
@@ -121,7 +122,8 @@
       "tier": "plankton",
       "aliases": [
         "checkerboard coloring",
-        "grid coloring"
+        "grid coloring",
+        "coloring argument"
       ],
       "detail": "Color cells or vertices to expose parity or mod-k obstructions."
     },
