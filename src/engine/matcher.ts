@@ -196,7 +196,16 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bequiv\b/gi, 'equivalence')
     .replace(/\bdist\b/gi, 'distance')
     .replace(/\bdev\b/gi, 'deviation')
-    .replace(/\bmult\b/gi, 'multiply');
+    .replace(/\bmult\b/gi, 'multiply')
+    .replace(/\beq\b/gi, 'equation')
+    .replace(/\bfn\b/gi, 'function')
+    .replace(/\bfuncs\b/gi, 'functions')
+    .replace(/\bfunc\b/gi, 'function')
+    .replace(/\belim\b/gi, 'elimination')
+    .replace(/\bdecomp\b/gi, 'decomposition')
+    .replace(/\barith\b/gi, 'arithmetic')
+    .replace(/\bcoeffs\b/gi, 'coefficients')
+    .replace(/\bcoeff\b/gi, 'coefficient');
   const altIn = normalizeText(expandedRaw);
   // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the normalized
   for (const c of cands) {

@@ -301,6 +301,15 @@
         "boat upstream"
       ],
       "detail": "Effective speeds v + c downstream and v − c upstream!"
+    },
+    {
+      "canonical": "Work-Rate Problem (Combined Pipes/Workers)",
+      "tier": "plankton",
+      "aliases": [
+        "work problem",
+        "rates and work"
+      ],
+      "detail": "1/A + 1/B = 1/T — classic harmonic-mean contest word problem!"
     }
   ],
   "stripSuffixes": [

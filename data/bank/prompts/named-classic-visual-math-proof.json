@@ -23,7 +23,8 @@
       "aliases": [
         "gnomon proof",
         "1 + 3 + 5 + ... = n^2",
-        "odd numbers square proof"
+        "odd numbers square proof",
+        "sum of odd numbers square"
       ],
       "detail": "Nesting L-shaped gnomons of sizes 1, 3, 5, …, 2n−1 builds an exact n × n square!"
     },
@@ -61,7 +62,8 @@
       "tier": "plankton",
       "aliases": [
         "yang hui triangle",
-        "binomial triangle"
+        "binomial triangle",
+        "binomial theorem rectangle"
       ],
       "detail": "Visual triangular array revealing Fibonacci diagonals, powers of 2, and Sierpinski mod 2!"
     },
@@ -108,7 +110,8 @@
         "sum of cubes visual",
         "1^3 + 2^3 + ... = t_n^2",
         "sum of cubes",
-        "sum of cubes nicomachus"
+        "sum of cubes nicomachus",
+        "nicomachus odd cubes"
       ],
       "detail": "Tiling a T_n × T_n square with k copies of k × k squares proves ∑ k³ = (∑ k)²!"
     },

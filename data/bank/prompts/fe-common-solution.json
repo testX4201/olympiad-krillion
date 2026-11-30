@@ -284,6 +284,33 @@
         "conway base 13"
       ],
       "detail": "Takes EVERY real value on EVERY open interval — famous counterexample to the converse of IVT!"
+    },
+    {
+      "canonical": "Linear Function: f(x) = cx",
+      "tier": "plankton",
+      "aliases": [
+        "linear f(x)=cx",
+        "f(x)=cx"
+      ],
+      "detail": "Classic Cauchy functional equation solution!"
+    },
+    {
+      "canonical": "Zero Function: f(x) = 0",
+      "tier": "plankton",
+      "aliases": [
+        "zero function",
+        "f(x)=0"
+      ],
+      "detail": "Trivial solution that solves almost every homogeneous FE!"
+    },
+    {
+      "canonical": "Affine Function: f(x) = ax + b",
+      "tier": "plankton",
+      "aliases": [
+        "affine ax+b",
+        "f(x)=ax+b"
+      ],
+      "detail": "Linear plus constant shift — ubiquitous FE solution!"
     }
   ],
   "stripSuffixes": [

@@ -47,7 +47,9 @@
       "tier": "plankton",
       "aliases": [
         "linearithmic",
-        "n log n"
+        "n log n",
+        "o(nlogn)",
+        "nlogn"
       ],
       "detail": "Optimal comparison sorting (Merge Sort, Heap Sort), FFT, and Convex Hull!"
     },

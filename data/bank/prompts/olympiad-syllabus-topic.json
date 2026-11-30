@@ -296,7 +296,8 @@
       "canonical": "Chinese Remainder Theorem",
       "tier": "plankton",
       "aliases": [
-        "crt"
+        "crt",
+        "chinese remainder"
       ],
       "detail": "Solving simultaneous congruences modulo pairwise coprime moduli!"
     },

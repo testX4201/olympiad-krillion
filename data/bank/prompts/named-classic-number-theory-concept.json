@@ -20,7 +20,8 @@
       "tier": "plankton",
       "aliases": [
         "congruence",
-        "mod"
+        "mod",
+        "mod arithmetic"
       ],
       "detail": "Arithmetic of remainders a ≡ b (mod m)."
     },

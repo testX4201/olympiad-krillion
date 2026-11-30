@@ -311,6 +311,32 @@
         "boundary values"
       ],
       "detail": "Testing extreme or boundary inputs immediately catches off-by-one and sign errors!"
+    },
+    {
+      "canonical": "Try Constant Functions (f(x) = c)",
+      "tier": "plankton",
+      "aliases": [
+        "try constant functions",
+        "constant function check"
+      ],
+      "detail": "Always plug f(x) ≡ c into an FE first to see which constants survive!"
+    },
+    {
+      "canonical": "Plug Back Into Original Equation",
+      "tier": "plankton",
+      "aliases": [
+        "plug back into original"
+      ],
+      "detail": "Necessary conditions often admit extraneous solutions — always substitute back!"
+    },
+    {
+      "canonical": "Test Degenerate / Trivial Cases",
+      "tier": "plankton",
+      "aliases": [
+        "test degenerate case",
+        "degenerate case"
+      ],
+      "detail": "Check equilateral triangles, zero variables, and collinear points!"
     }
   ]
 }

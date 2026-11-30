@@ -61,7 +61,8 @@
         "elliptical reflector",
         "whispering gallery",
         "elliptic mirror",
-        "ellipse billiard property"
+        "ellipse billiard property",
+        "elliptic billiard"
       ],
       "detail": "Every ray leaving one focus of an ellipse reflects directly into the other focus!"
     },
@@ -130,7 +131,8 @@
       "aliases": [
         "constructive interference",
         "destructive interference",
-        "wave interference"
+        "wave interference",
+        "interference fringes"
       ],
       "detail": "Linear superposition of waves adding in-phase or canceling out-of-phase!"
     },
