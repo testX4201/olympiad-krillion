@@ -1,0 +1,195 @@
+{
+  "id": "named-complex-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a concept or theorem about complex numbers / complex analysis",
+  "scopeNote": "Complex numbers in olympiads and analysis (complex conjugate, modulus, roots of unity, Euler's formula, Residue theorem, Cauchy-Riemann, etc.).",
+  "placeholder": "e.g. Roots of unity or Residue theorem",
+  "matchMode": "text",
+  "sourceLabel": "Complex Numbers & Analysis",
+  "answers": [
+    {
+      "canonical": "Complex Conjugate",
+      "tier": "plankton",
+      "detail": "z bar = a - bi reflecting across the real axis.",
+      "aliases": [
+        "Conjugate"
+      ]
+    },
+    {
+      "canonical": "Modulus",
+      "tier": "plankton",
+      "detail": "|a + bi| = sqrt(a^2 + b^2).",
+      "aliases": [
+        "Absolute value"
+      ]
+    },
+    {
+      "canonical": "Argument",
+      "tier": "plankton",
+      "detail": "Angle arg(z) measured counterclockwise from the positive real axis."
+    },
+    {
+      "canonical": "Imaginary Unit",
+      "tier": "plankton",
+      "detail": "i satisfying i^2 = -1.",
+      "aliases": [
+        "i"
+      ]
+    },
+    {
+      "canonical": "Roots of Unity",
+      "tier": "too_clever",
+      "detail": "Complex solutions to z^n = 1 forming a regular n-gon on the unit circle.",
+      "aliases": [
+        "nth roots of unity"
+      ]
+    },
+    {
+      "canonical": "Polar Form",
+      "tier": "too_clever",
+      "detail": "z = r(cos theta + i sin theta) = r e^{i theta}.",
+      "aliases": [
+        "cis"
+      ]
+    },
+    {
+      "canonical": "Argand Diagram",
+      "tier": "too_clever",
+      "detail": "Geometric representation of complex numbers in the 2D plane.",
+      "aliases": [
+        "Complex plane"
+      ]
+    },
+    {
+      "canonical": "Fundamental Theorem of Algebra",
+      "tier": "too_clever",
+      "detail": "Every nonconstant complex polynomial has a complex root.",
+      "aliases": [
+        "FTA"
+      ]
+    },
+    {
+      "canonical": "Möbius Transformation",
+      "tier": "schooler",
+      "detail": "f(z) = (az + b)/(cz + d) mapping circles and lines to circles and lines.",
+      "aliases": [
+        "Mobius transformation",
+        "Linear fractional transformation"
+      ]
+    },
+    {
+      "canonical": "Riemann Sphere",
+      "tier": "schooler",
+      "detail": "Extended complex plane C U {infinity} identified with S^2."
+    },
+    {
+      "canonical": "Cauchy-Riemann Equations",
+      "tier": "schooler",
+      "detail": "u_x = v_y and u_y = -v_x characterizing holomorphic functions.",
+      "aliases": [
+        "Cauchy-Riemann"
+      ]
+    },
+    {
+      "canonical": "Contour Integral",
+      "tier": "schooler",
+      "detail": "Line integral of a complex function along a curve in C."
+    },
+    {
+      "canonical": "Residue Theorem",
+      "tier": "schooler",
+      "detail": "Evaluates closed contour integrals as 2 pi i times the sum of enclosed residues.",
+      "aliases": [
+        "Cauchy's residue theorem"
+      ]
+    },
+    {
+      "canonical": "Cauchy's Integral Formula",
+      "tier": "rare",
+      "detail": "f(a) = (1 / 2 pi i) oint f(z)/(z - a) dz."
+    },
+    {
+      "canonical": "Liouville's Theorem",
+      "tier": "rare",
+      "detail": "Every bounded entire function is constant."
+    },
+    {
+      "canonical": "Laurent Series",
+      "tier": "rare",
+      "detail": "Power series with both positive and negative powers around a singularity."
+    },
+    {
+      "canonical": "Conformal Map",
+      "tier": "rare",
+      "detail": "Angle-preserving holomorphic map with nonzero derivative.",
+      "aliases": [
+        "Conformal mapping"
+      ]
+    },
+    {
+      "canonical": "Winding Number",
+      "tier": "rare",
+      "detail": "Integer count of how many times a closed curve wraps around a point."
+    },
+    {
+      "canonical": "Maximum Modulus Principle",
+      "tier": "deep_cut",
+      "detail": "A nonconstant holomorphic function cannot attain a local max of |f| in the interior."
+    },
+    {
+      "canonical": "Rouché's Theorem",
+      "tier": "deep_cut",
+      "detail": "Counts zeros inside a contour by comparing |f| and |g| on the boundary.",
+      "aliases": [
+        "Rouche's theorem"
+      ]
+    },
+    {
+      "canonical": "Analytic Continuation",
+      "tier": "deep_cut",
+      "detail": "Extending a holomorphic function uniquely beyond its original domain."
+    },
+    {
+      "canonical": "Identity Theorem",
+      "tier": "deep_cut",
+      "detail": "Two holomorphic functions agreeing on a set with an accumulation point are identical."
+    },
+    {
+      "canonical": "Riemann Mapping Theorem",
+      "tier": "krillion",
+      "detail": "Every nonempty simply connected proper open subset of C is biholomorphic to the unit disk."
+    },
+    {
+      "canonical": "Picard's Great Theorem",
+      "tier": "krillion",
+      "detail": "Near an essential singularity, f takes every complex value infinitely often with at most one exception.",
+      "aliases": [
+        "Picard's theorem"
+      ]
+    },
+    {
+      "canonical": "Schwarz Lemma",
+      "tier": "krillion",
+      "detail": "Self-maps of the unit disk fixing 0 satisfy |f(z)| <= |z| and |f'(0)| <= 1."
+    },
+    {
+      "canonical": "Euler's Formula",
+      "tier": "plankton",
+      "detail": "e^{i theta} = cos theta + i sin theta (and e^{i pi} + 1 = 0)."
+    },
+    {
+      "canonical": "De Moivre's Theorem",
+      "tier": "too_clever",
+      "detail": "(cos theta + i sin theta)^n = cos(n theta) + i sin(n theta).",
+      "aliases": [
+        "De Moivre's formula"
+      ]
+    },
+    {
+      "canonical": "Triangle Inequality",
+      "tier": "plankton",
+      "detail": "|z + w| <= |z| + |w| in the complex plane."
+    }
+  ]
+}

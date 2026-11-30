@@ -596,4 +596,68 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return no(`${n} is not a tetrahedral number C(k + 2, 3).`);
     },
   },
+
+  hexagonal: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Hexagonal numbers start at 1 (1, 6, 15, 28, 45, …).');
+      const d = 8n * n + 1n;
+      const r = isqrt(d);
+      if (r * r !== d || (r + 1n) % 4n !== 0n) return no(`${n} is not of the form k(2k − 1).`);
+      const k = (r + 1n) / 4n;
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 7n ? 'too_clever' : k <= 15n ? 'schooler' : k <= 40n ? 'rare' : k <= 120n ? 'deep_cut' : 'krillion';
+      return yes(tier, `H(${k}) = ${k}(2×${k} − 1) = ${n}.`);
+    },
+  },
+
+  kaprekar: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Kaprekar numbers are positive integers.');
+      if (n === 1n) return yes('plankton', '1² = 1.');
+      const sq = (n * n).toString();
+      for (let cut = 1; cut < sq.length; cut++) {
+        const left = BigInt(sq.slice(0, cut));
+        const right = BigInt(sq.slice(cut));
+        if (right > 0n && left + right === n) {
+          const tier: Tier = n <= 55n ? 'plankton' : n <= 99n ? 'too_clever' : n <= 999n ? 'schooler' : n <= 9999n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n}² = ${sq}, and ${left} + ${right} = ${n}.`);
+        }
+      }
+      return no(`${n}² = ${sq} cannot be split into two parts summing to ${n}.`);
+    },
+  },
+
+  smith: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 4n) return no('Smith numbers are composite integers (starting at 4, 22, 27, 58, …).');
+      if (isPrime(n)) return no(`${n} is prime; Smith numbers must be composite.`);
+      const dsum = (x: bigint | number) => [...x.toString()].reduce((acc, ch) => acc + Number(ch), 0);
+      const f = factorize(n);
+      const lhs = dsum(n);
+      const rhs = f.reduce((acc, [p, e]) => acc + dsum(p) * e, 0);
+      if (lhs !== rhs) return no(`Digit sum of ${n} is ${lhs}, while its prime factors' digits sum to ${rhs}.`);
+      const tier: Tier = n <= 27n ? 'plankton' : n <= 94n ? 'too_clever' : n <= 350n ? 'schooler' : n <= 1000n ? 'rare' : n <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${f.map(([p, e]) => (e > 1 ? `${p}^${e}` : `${p}`)).join(' × ')}; both digit sums equal ${lhs}.`);
+    },
+  },
+
+  achilles: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 72n) return no('Achilles numbers (powerful but not a perfect power) start at 72 = 2³ × 3².');
+      const f = factorize(n);
+      const bad = f.find(([, e]) => e < 2);
+      if (bad) return no(`${n} is not powerful: ${bad[0]} divides ${n} only once.`);
+      const g = f.reduce((acc, [, e]) => {
+        let a = acc, b = e;
+        while (b !== 0) { const t = a % b; a = b; b = t; }
+        return a;
+      }, 0);
+      if (g > 1) return no(`${n} is a perfect ${g}th power, so it is not an Achilles number.`);
+      const tier: Tier = n <= 200n ? 'plankton' : n <= 500n ? 'too_clever' : n <= 2000n ? 'schooler' : n <= 20000n ? 'rare' : n <= 200000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${f.map(([p, e]) => `${p}^${e}`).join(' × ')} (powerful, not a perfect power).`);
+    },
+  },
 };

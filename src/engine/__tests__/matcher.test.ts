@@ -296,5 +296,13 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('pronic'), '133').status).toBe('rejected');
     expect(matchAnswer(numPrompt('tetrahedral'), '120').status).toBe('accepted');
     expect(matchAnswer(numPrompt('tetrahedral'), '121').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('hexagonal'), '45').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('hexagonal'), '46').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('kaprekar'), '297').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('kaprekar'), '298').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('smith'), '666').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('smith'), '667').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('achilles'), '72').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('achilles'), '36').status).toBe('rejected');
   });
 });

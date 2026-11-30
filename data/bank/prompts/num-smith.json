@@ -1,0 +1,77 @@
+{
+  "id": "num-smith",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a Smith number",
+  "scopeNote": "A composite integer whose digit sum equals the sum of digits of its prime factors with multiplicity (4, 22, 27, 58, 85, 94, 121, 666, ...).",
+  "placeholder": "e.g. 22 or 666",
+  "matchMode": "number",
+  "rule": "smith",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "<= 27",
+    "too_clever": "28..94",
+    "schooler": "95..350",
+    "rare": "351..1000",
+    "deep_cut": "1001..10000",
+    "krillion": "> 10000"
+  },
+  "sourceLabel": "Number Theory (verified live)",
+  "answers": [
+    {
+      "canonical": "4",
+      "tier": "plankton",
+      "detail": "2 x 2, sum 4"
+    },
+    {
+      "canonical": "22",
+      "tier": "plankton",
+      "detail": "2 x 11, sum 4"
+    },
+    {
+      "canonical": "27",
+      "tier": "plankton",
+      "detail": "3^3, sum 9"
+    },
+    {
+      "canonical": "58",
+      "tier": "too_clever",
+      "detail": "2 x 29, sum 13"
+    },
+    {
+      "canonical": "85",
+      "tier": "too_clever",
+      "detail": "5 x 17, sum 13"
+    },
+    {
+      "canonical": "94",
+      "tier": "too_clever",
+      "detail": "2 x 47, sum 13"
+    },
+    {
+      "canonical": "121",
+      "tier": "schooler",
+      "detail": "11^2, sum 4"
+    },
+    {
+      "canonical": "202",
+      "tier": "schooler",
+      "detail": "2 x 101, sum 4"
+    },
+    {
+      "canonical": "666",
+      "tier": "rare",
+      "detail": "2 x 3^2 x 37, sum 18"
+    },
+    {
+      "canonical": "1086",
+      "tier": "deep_cut",
+      "detail": "2 x 3 x 181, sum 15"
+    },
+    {
+      "canonical": "10086",
+      "tier": "krillion",
+      "detail": "Smith number (2 x 3 x 41 x 41)"
+    }
+  ]
+}

@@ -17,7 +17,9 @@
       "tier": "plankton",
       "detail": "x^2 + y^2 = z^2.",
       "aliases": [
-        "Pythagorean triples"
+        "Pythagorean triples",
+        "x^2 + y^2 = z^2",
+        "a^2 + b^2 = c^2"
       ]
     },
     {
@@ -25,7 +27,9 @@
       "tier": "plankton",
       "detail": "x^n + y^n = z^n has no positive integer solutions for n >= 3.",
       "aliases": [
-        "Fermat equation"
+        "Fermat equation",
+        "x^n + y^n = z^n",
+        "a^n + b^n = c^n"
       ]
     },
     {
@@ -34,7 +38,10 @@
       "detail": "x^2 - D y^2 = 1 for non-square D > 0.",
       "aliases": [
         "Pell",
-        "Pell-Fermat equation"
+        "Pell-Fermat equation",
+        "x^2 - Dy^2 = 1",
+        "x^2 - ny^2 = 1",
+        "Pell's equation x^2-Dy^2=1"
       ]
     },
     {
@@ -42,7 +49,8 @@
       "tier": "too_clever",
       "detail": "ax + by = c, solvable iff gcd(a,b) divides c.",
       "aliases": [
-        "Bezout equation"
+        "Bezout equation",
+        "ax + by = c"
       ]
     },
     {
@@ -68,7 +76,8 @@
       "detail": "x^2 + y^2 + z^2 = 3xyz (Vieta jumping classic).",
       "aliases": [
         "Markoff equation",
-        "Markov"
+        "Markov",
+        "x^2 + y^2 + z^2 = 3xyz"
       ]
     },
     {
@@ -76,7 +85,8 @@
       "tier": "schooler",
       "detail": "y^2 = x^3 + k.",
       "aliases": [
-        "Mordell"
+        "Mordell",
+        "y^2 = x^3 + k"
       ]
     },
     {

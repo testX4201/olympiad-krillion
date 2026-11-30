@@ -1,0 +1,192 @@
+{
+  "id": "named-arithmetic-function",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name an arithmetic or number-theoretic function",
+  "scopeNote": "Functions on positive integers studied in number theory (Euler's totient, divisor count, sum of divisors, Möbius function, prime counting, partition function, etc.).",
+  "placeholder": "e.g. Euler's totient or Mobius function",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "function"
+  ],
+  "sourceLabel": "Number Theory",
+  "answers": [
+    {
+      "canonical": "Euler's Totient Function",
+      "tier": "plankton",
+      "detail": "phi(n): count of integers in 1..n coprime to n.",
+      "aliases": [
+        "Totient",
+        "phi(n)"
+      ]
+    },
+    {
+      "canonical": "Divisor Count Function",
+      "tier": "plankton",
+      "detail": "d(n) or tau(n): number of positive divisors of n.",
+      "aliases": [
+        "d(n)",
+        "tau(n)",
+        "Number of divisors"
+      ]
+    },
+    {
+      "canonical": "Sum of Divisors Function",
+      "tier": "plankton",
+      "detail": "sigma(n): sum of all positive divisors of n.",
+      "aliases": [
+        "sigma(n)",
+        "Divisor sum"
+      ]
+    },
+    {
+      "canonical": "Floor Function",
+      "tier": "plankton",
+      "detail": "Greatest integer <= x.",
+      "aliases": [
+        "Floor"
+      ]
+    },
+    {
+      "canonical": "Prime-Counting Function",
+      "tier": "too_clever",
+      "detail": "pi(x): number of primes <= x (Prime Number Theorem: ~ x / ln x).",
+      "aliases": [
+        "pi(x)",
+        "Prime counting"
+      ]
+    },
+    {
+      "canonical": "Möbius Function",
+      "tier": "too_clever",
+      "detail": "mu(n) in {-1, 0, 1} for Möbius inversion.",
+      "aliases": [
+        "Mobius function",
+        "mu(n)",
+        "Mobius"
+      ]
+    },
+    {
+      "canonical": "Partition Function",
+      "tier": "too_clever",
+      "detail": "p(n): number of ways to write n as a sum of positive integers.",
+      "aliases": [
+        "p(n)"
+      ]
+    },
+    {
+      "canonical": "Ceiling Function",
+      "tier": "too_clever",
+      "detail": "Least integer >= x.",
+      "aliases": [
+        "Ceiling"
+      ]
+    },
+    {
+      "canonical": "Fractional Part",
+      "tier": "schooler",
+      "detail": "{x} = x - floor(x) in [0, 1)."
+    },
+    {
+      "canonical": "Riemann Zeta Function",
+      "tier": "schooler",
+      "detail": "zeta(s) = sum 1/n^s = prod (1 - p^{-s})^{-1}.",
+      "aliases": [
+        "Zeta function",
+        "zeta(s)"
+      ]
+    },
+    {
+      "canonical": "Carmichael Function",
+      "tier": "schooler",
+      "detail": "lambda(n): smallest m with a^m = 1 (mod n) for all gcd(a, n) = 1.",
+      "aliases": [
+        "lambda(n)"
+      ]
+    },
+    {
+      "canonical": "Prime Omega Function",
+      "tier": "schooler",
+      "detail": "omega(n) (distinct prime factors) or Omega(n) (with multiplicity).",
+      "aliases": [
+        "omega(n)"
+      ]
+    },
+    {
+      "canonical": "Radical",
+      "tier": "schooler",
+      "detail": "rad(n): product of distinct prime factors of n.",
+      "aliases": [
+        "rad(n)",
+        "Radical function"
+      ]
+    },
+    {
+      "canonical": "Liouville Function",
+      "tier": "rare",
+      "detail": "lambda(n) = (-1)^{Omega(n)}."
+    },
+    {
+      "canonical": "von Mangoldt Function",
+      "tier": "rare",
+      "detail": "Lambda(n) = ln(p) if n = p^k, else 0; central to the PNT.",
+      "aliases": [
+        "von Mangoldt"
+      ]
+    },
+    {
+      "canonical": "Mertens Function",
+      "tier": "rare",
+      "detail": "M(n) = sum_{k=1}^n mu(k)."
+    },
+    {
+      "canonical": "Chebyshev Function",
+      "tier": "rare",
+      "detail": "theta(x) = sum_{p<=x} ln p and psi(x) = sum_{n<=x} Lambda(n)."
+    },
+    {
+      "canonical": "Dedekind Psi Function",
+      "tier": "deep_cut",
+      "detail": "psi(n) = n prod_{p|n} (1 + 1/p)."
+    },
+    {
+      "canonical": "Ramanujan Tau Function",
+      "tier": "deep_cut",
+      "detail": "Coefficients tau(n) of the weight-12 modular discriminant Delta(z).",
+      "aliases": [
+        "tau"
+      ]
+    },
+    {
+      "canonical": "Jordan's Totient Function",
+      "tier": "deep_cut",
+      "detail": "J_k(n) = n^k prod_{p|n} (1 - p^{-k}) generalizing phi(n)."
+    },
+    {
+      "canonical": "Aliquot Sum",
+      "tier": "deep_cut",
+      "detail": "s(n) = sigma(n) - n: sum of proper divisors of n.",
+      "aliases": [
+        "Sum of proper divisors"
+      ]
+    },
+    {
+      "canonical": "Pillai's Arithmetical Function",
+      "tier": "krillion",
+      "detail": "P(n) = sum_{k=1}^n gcd(k, n)."
+    },
+    {
+      "canonical": "Landau's Function",
+      "tier": "krillion",
+      "detail": "g(n): maximum order of an element in the symmetric group S_n."
+    },
+    {
+      "canonical": "Kempner Function",
+      "tier": "krillion",
+      "detail": "S(n): smallest m such that n divides m!.",
+      "aliases": [
+        "Smarandache function"
+      ]
+    }
+  ]
+}

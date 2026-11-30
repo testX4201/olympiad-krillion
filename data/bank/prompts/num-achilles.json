@@ -1,0 +1,82 @@
+{
+  "id": "num-achilles",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name an Achilles number (powerful, not a perfect power)",
+  "scopeNote": "A powerful integer (every prime factor appears with exponent >= 2) that is NOT a perfect power m^k (72, 108, 200, 288, 392, 432, 500, ...).",
+  "placeholder": "e.g. 72 or 108",
+  "matchMode": "number",
+  "rule": "achilles",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "<= 200",
+    "too_clever": "201..500",
+    "schooler": "501..2000",
+    "rare": "2001..20000",
+    "deep_cut": "20001..200000",
+    "krillion": "> 200000"
+  },
+  "sourceLabel": "Number Theory (verified live)",
+  "answers": [
+    {
+      "canonical": "72",
+      "tier": "plankton",
+      "detail": "2^3 x 3^2"
+    },
+    {
+      "canonical": "108",
+      "tier": "plankton",
+      "detail": "2^2 x 3^3"
+    },
+    {
+      "canonical": "200",
+      "tier": "plankton",
+      "detail": "2^3 x 5^2"
+    },
+    {
+      "canonical": "288",
+      "tier": "too_clever",
+      "detail": "2^5 x 3^2"
+    },
+    {
+      "canonical": "392",
+      "tier": "too_clever",
+      "detail": "2^3 x 7^2"
+    },
+    {
+      "canonical": "432",
+      "tier": "too_clever",
+      "detail": "2^4 x 3^3"
+    },
+    {
+      "canonical": "500",
+      "tier": "too_clever",
+      "detail": "2^2 x 5^3"
+    },
+    {
+      "canonical": "648",
+      "tier": "schooler",
+      "detail": "2^3 x 3^4"
+    },
+    {
+      "canonical": "800",
+      "tier": "schooler",
+      "detail": "2^5 x 5^2"
+    },
+    {
+      "canonical": "2700",
+      "tier": "rare",
+      "detail": "2^2 x 3^3 x 5^2"
+    },
+    {
+      "canonical": "20808",
+      "tier": "deep_cut",
+      "detail": "2^3 x 3^2 x 17^2"
+    },
+    {
+      "canonical": "202248",
+      "tier": "krillion",
+      "detail": "2^3 x 3^2 x 53^2"
+    }
+  ]
+}

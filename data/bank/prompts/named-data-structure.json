@@ -1,0 +1,174 @@
+{
+  "id": "named-data-structure",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a classic data structure in computer science / IOI",
+  "scopeNote": "Standard & competitive-programming data structures (array, stack, queue, heap, hash table, segment tree, Fenwick tree, DSU, etc.).",
+  "placeholder": "e.g. Segment tree or Hash table",
+  "matchMode": "text",
+  "sourceLabel": "Algorithms & Data Structures",
+  "answers": [
+    {
+      "canonical": "Array",
+      "tier": "plankton",
+      "detail": "Contiguous O(1)-indexed sequence of elements."
+    },
+    {
+      "canonical": "Linked List",
+      "tier": "plankton",
+      "detail": "Nodes connected sequentially by pointers."
+    },
+    {
+      "canonical": "Stack",
+      "tier": "plankton",
+      "detail": "LIFO (last-in, first-out) container."
+    },
+    {
+      "canonical": "Queue",
+      "tier": "plankton",
+      "detail": "FIFO (first-in, first-out) container."
+    },
+    {
+      "canonical": "Hash Table",
+      "tier": "plankton",
+      "detail": "Expected O(1) key-value lookup via hashing.",
+      "aliases": [
+        "Hash map",
+        "Dictionary"
+      ]
+    },
+    {
+      "canonical": "Binary Search Tree",
+      "tier": "too_clever",
+      "detail": "Ordered binary tree supporting search, insert, and delete.",
+      "aliases": [
+        "BST"
+      ]
+    },
+    {
+      "canonical": "Heap",
+      "tier": "too_clever",
+      "detail": "Priority queue tree maintaining min or max at the root.",
+      "aliases": [
+        "Priority queue",
+        "Binary heap"
+      ]
+    },
+    {
+      "canonical": "Deque",
+      "tier": "too_clever",
+      "detail": "Double-ended queue supporting O(1) push/pop at both ends."
+    },
+    {
+      "canonical": "Trie",
+      "tier": "too_clever",
+      "detail": "Prefix tree for fast string lookup and autocomplete.",
+      "aliases": [
+        "Prefix tree"
+      ]
+    },
+    {
+      "canonical": "Segment Tree",
+      "tier": "schooler",
+      "detail": "IOI staple for O(log n) range queries and point/range updates.",
+      "aliases": [
+        "Segtree"
+      ]
+    },
+    {
+      "canonical": "Fenwick Tree",
+      "tier": "schooler",
+      "detail": "Binary Indexed Tree (BIT) for compact O(log n) prefix sums.",
+      "aliases": [
+        "Binary indexed tree",
+        "BIT"
+      ]
+    },
+    {
+      "canonical": "Disjoint Set Union",
+      "tier": "schooler",
+      "detail": "Union-Find with path compression and union by rank.",
+      "aliases": [
+        "DSU",
+        "Union-Find",
+        "Union find"
+      ]
+    },
+    {
+      "canonical": "Red-Black Tree",
+      "tier": "schooler",
+      "detail": "Self-balancing binary search tree with O(log n) worst-case ops."
+    },
+    {
+      "canonical": "AVL Tree",
+      "tier": "schooler",
+      "detail": "Height-balanced BST (Adelson-Velsky & Landis, 1962)."
+    },
+    {
+      "canonical": "Sparse Table",
+      "tier": "rare",
+      "detail": "O(1) static range minimum/maximum query structure."
+    },
+    {
+      "canonical": "Skip List",
+      "tier": "rare",
+      "detail": "Randomized layered linked list with expected O(log n) search."
+    },
+    {
+      "canonical": "Bloom Filter",
+      "tier": "rare",
+      "detail": "Space-efficient probabilistic set with no false negatives."
+    },
+    {
+      "canonical": "Treap",
+      "tier": "rare",
+      "detail": "Randomized BST + heap hybrid supporting split and merge."
+    },
+    {
+      "canonical": "Suffix Array",
+      "tier": "rare",
+      "detail": "Sorted array of all suffixes of a string for fast substring queries."
+    },
+    {
+      "canonical": "Suffix Tree",
+      "tier": "deep_cut",
+      "detail": "Compressed trie of all suffixes of a string (Ukkonen's algorithm)."
+    },
+    {
+      "canonical": "Splay Tree",
+      "tier": "deep_cut",
+      "detail": "Self-adjusting BST with amortized O(log n) access (Sleator & Tarjan)."
+    },
+    {
+      "canonical": "B-Tree",
+      "tier": "deep_cut",
+      "detail": "Balanced multiway search tree optimized for disk/database pages.",
+      "aliases": [
+        "B+ tree"
+      ]
+    },
+    {
+      "canonical": "KD-Tree",
+      "tier": "deep_cut",
+      "detail": "Space-partitioning tree for k-dimensional nearest-neighbor search.",
+      "aliases": [
+        "k-d tree"
+      ]
+    },
+    {
+      "canonical": "Link-Cut Tree",
+      "tier": "krillion",
+      "detail": "Dynamic tree structure supporting path aggregates and link/cut in O(log n) amortized."
+    },
+    {
+      "canonical": "Wavelet Tree",
+      "tier": "krillion",
+      "detail": "Succinct structure answering range k-th smallest and frequency queries in O(log sigma)."
+    },
+    {
+      "canonical": "Fibonacci Heap",
+      "tier": "krillion",
+      "detail": "Amortized O(1) insert and decrease-key heap improving Dijkstra's bound."
+    }
+  ]
+}

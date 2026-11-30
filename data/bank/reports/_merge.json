@@ -125,8 +125,19 @@
  },
  "alg-theorem": {
   "added": 658,
-  "duplicates": [],
-  "aliases_absorbed": 0,
+  "duplicates": [
+   [
+    "playtest-aliases.json",
+    "Dumas's Criterion",
+    "Dumas's Criterion"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Perron's Irreducibility Criterion",
+    "Perron's Irreducibility Criterion"
+   ]
+  ],
+  "aliases_absorbed": 2,
   "aliases_dropped": [
    [
     "theorems-wikipedia.json",
@@ -304,11 +315,6 @@
    ],
    [
     "theorems-wikipedia.json",
-    "Perron's Irreducibility Criterion",
-    "no form of at most 32 characters"
-   ],
-   [
-    "theorems-wikipedia.json",
     "Plancherel Theorem for Spherical Functions",
     "no form of at most 32 characters"
    ],
@@ -374,13 +380,17 @@
    ]
   ],
   "files": {
+   "playtest-aliases.json": {
+    "entries": 2,
+    "added": 1
+   },
    "theorems-mathworld.json": {
     "entries": 158,
     "added": 158
    },
    "theorems-wikipedia.json": {
     "entries": 500,
-    "added": 500
+    "added": 499
    }
   },
   "tiers_changed": 29,
@@ -1300,8 +1310,14 @@
  },
  "named-inequality": {
   "added": 190,
-  "duplicates": [],
-  "aliases_absorbed": 0,
+  "duplicates": [
+   [
+    "playtest-aliases.json",
+    "Pedoe's Inequality",
+    "Pedoe's Inequality"
+   ]
+  ],
+  "aliases_absorbed": 2,
   "aliases_dropped": [],
   "invalid": [],
   "warnings": [
@@ -1387,6 +1403,10 @@
    ]
   ],
   "files": {
+   "playtest-aliases.json": {
+    "entries": 1,
+    "added": 0
+   },
    "theorems-mathworld.json": {
     "entries": 48,
     "added": 48

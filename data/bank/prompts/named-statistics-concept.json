@@ -1,0 +1,195 @@
+{
+  "id": "named-statistics-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a statistics concept, test, or estimator",
+  "scopeNote": "Core statistics terms, hypothesis tests, and metrics (mean, median, p-value, t-test, chi-squared test, linear regression, confidence interval, etc.).",
+  "placeholder": "e.g. p-value or Chi-squared test",
+  "matchMode": "text",
+  "sourceLabel": "Statistics",
+  "answers": [
+    {
+      "canonical": "Mean",
+      "tier": "plankton",
+      "detail": "Arithmetic average of a dataset.",
+      "aliases": [
+        "Average"
+      ]
+    },
+    {
+      "canonical": "Median",
+      "tier": "plankton",
+      "detail": "Middle value of a sorted dataset."
+    },
+    {
+      "canonical": "Mode",
+      "tier": "plankton",
+      "detail": "Most frequently occurring value."
+    },
+    {
+      "canonical": "p-value",
+      "tier": "plankton",
+      "detail": "Probability of observing data at least as extreme under the null hypothesis.",
+      "aliases": [
+        "P value"
+      ]
+    },
+    {
+      "canonical": "Linear Regression",
+      "tier": "too_clever",
+      "detail": "Fitting a line by minimizing squared residuals (OLS).",
+      "aliases": [
+        "Least squares",
+        "Ordinary least squares"
+      ]
+    },
+    {
+      "canonical": "Confidence Interval",
+      "tier": "too_clever",
+      "detail": "Range estimate with a specified long-run coverage probability."
+    },
+    {
+      "canonical": "Correlation",
+      "tier": "too_clever",
+      "detail": "Pearson's r measuring linear association between two variables.",
+      "aliases": [
+        "Pearson correlation"
+      ]
+    },
+    {
+      "canonical": "t-test",
+      "tier": "too_clever",
+      "detail": "Student's test comparing means using the t-distribution.",
+      "aliases": [
+        "Student's t-test"
+      ]
+    },
+    {
+      "canonical": "Chi-Squared Test",
+      "tier": "schooler",
+      "detail": "Goodness-of-fit or independence test for categorical counts.",
+      "aliases": [
+        "Chi-square test"
+      ]
+    },
+    {
+      "canonical": "Z-Score",
+      "tier": "schooler",
+      "detail": "Number of standard deviations a value lies from the mean.",
+      "aliases": [
+        "Standard score"
+      ]
+    },
+    {
+      "canonical": "ANOVA",
+      "tier": "schooler",
+      "detail": "Analysis of Variance comparing means across three or more groups.",
+      "aliases": [
+        "Analysis of variance"
+      ]
+    },
+    {
+      "canonical": "Interquartile Range",
+      "tier": "schooler",
+      "detail": "IQR = Q3 - Q1 measuring middle-50% spread.",
+      "aliases": [
+        "IQR"
+      ]
+    },
+    {
+      "canonical": "Null Hypothesis",
+      "tier": "schooler",
+      "detail": "Baseline hypothesis H_0 tested against an alternative."
+    },
+    {
+      "canonical": "R-Squared",
+      "tier": "schooler",
+      "detail": "Coefficient of determination: fraction of variance explained.",
+      "aliases": [
+        "R^2",
+        "Coefficient of determination"
+      ]
+    },
+    {
+      "canonical": "Maximum Likelihood Estimation",
+      "tier": "rare",
+      "detail": "Choosing parameters maximizing the probability of the observed sample.",
+      "aliases": [
+        "MLE",
+        "Maximum likelihood"
+      ]
+    },
+    {
+      "canonical": "Bootstrap",
+      "tier": "rare",
+      "detail": "Resampling with replacement to estimate sampling distributions."
+    },
+    {
+      "canonical": "Fisher's Exact Test",
+      "tier": "rare",
+      "detail": "Exact p-value test for 2x2 contingency tables."
+    },
+    {
+      "canonical": "Kolmogorov-Smirnov Test",
+      "tier": "rare",
+      "detail": "Nonparametric test comparing empirical CDFs.",
+      "aliases": [
+        "KS test"
+      ]
+    },
+    {
+      "canonical": "Mann-Whitney U Test",
+      "tier": "rare",
+      "detail": "Nonparametric rank-sum test comparing two distributions.",
+      "aliases": [
+        "Wilcoxon rank-sum test"
+      ]
+    },
+    {
+      "canonical": "Bayes Factor",
+      "tier": "deep_cut",
+      "detail": "Ratio of marginal likelihoods comparing two statistical models."
+    },
+    {
+      "canonical": "Akaike Information Criterion",
+      "tier": "deep_cut",
+      "detail": "AIC = 2k - 2 ln(L) balancing goodness-of-fit and model complexity.",
+      "aliases": [
+        "AIC"
+      ]
+    },
+    {
+      "canonical": "Cramér-Rao Bound",
+      "tier": "deep_cut",
+      "detail": "Lower bound on the variance of any unbiased estimator via Fisher information.",
+      "aliases": [
+        "Cramer-Rao bound"
+      ]
+    },
+    {
+      "canonical": "Rao-Blackwell Theorem",
+      "tier": "krillion",
+      "detail": "Conditioning an estimator on a sufficient statistic never increases its MSE."
+    },
+    {
+      "canonical": "Neyman-Pearson Lemma",
+      "tier": "krillion",
+      "detail": "Likelihood-ratio test is the most powerful test for simple hypotheses."
+    },
+    {
+      "canonical": "James-Stein Estimator",
+      "tier": "krillion",
+      "detail": "Shrinkage estimator dominating the sample mean in dimension >= 3."
+    },
+    {
+      "canonical": "Standard Deviation",
+      "tier": "plankton",
+      "detail": "Square root of variance, measuring spread around the mean."
+    },
+    {
+      "canonical": "Odds Ratio",
+      "tier": "schooler",
+      "detail": "Ratio of odds of an event between two groups."
+    }
+  ]
+}
