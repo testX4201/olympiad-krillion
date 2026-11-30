@@ -1,0 +1,358 @@
+{
+  "id": "named-famous-historical-mathematician",
+  "title": "Name a famous historical mathematician (born before 1950)",
+  "scopeNote": "Iconic mathematicians from antiquity through the 20th century (e.g. Euler, Gauss, Euclid, Ramanujan, Emmy Noether).",
+  "placeholder": "e.g. Euler, Gauss, Ramanujan, Emmy Noether...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "person",
+  "answers": [
+    {
+      "canonical": "Leonhard Euler",
+      "tier": "plankton",
+      "aliases": [
+        "euler"
+      ],
+      "detail": "Most prolific mathematician in history — e^{iπ}+1=0, graph theory, Euler line, totient function."
+    },
+    {
+      "canonical": "Carl Friedrich Gauss",
+      "tier": "plankton",
+      "aliases": [
+        "gauss"
+      ],
+      "detail": "Prince of Mathematicians — Disquisitiones Arithmeticae, quadratic reciprocity, normal distribution."
+    },
+    {
+      "canonical": "Euclid",
+      "tier": "plankton",
+      "aliases": [
+        "euclid of alexandria"
+      ],
+      "detail": "Author of the Elements — foundation of Euclidean geometry and infinitude of primes."
+    },
+    {
+      "canonical": "Archimedes",
+      "tier": "plankton",
+      "aliases": [
+        "archimedes of syracuse"
+      ],
+      "detail": "Greatest mathematician of antiquity — sphere volume, π bounds, method of exhaustion."
+    },
+    {
+      "canonical": "Isaac Newton",
+      "tier": "plankton",
+      "aliases": [
+        "newton"
+      ],
+      "detail": "Co-inventor of calculus, generalized binomial theorem, and Principia Mathematica."
+    },
+    {
+      "canonical": "Pythagoras",
+      "tier": "plankton",
+      "aliases": [
+        "pythagoras of samos"
+      ],
+      "detail": "Namesake of the Pythagorean theorem and founder of the Pythagorean school."
+    },
+    {
+      "canonical": "Pierre de Fermat",
+      "tier": "plankton",
+      "aliases": [
+        "fermat"
+      ],
+      "detail": "Fermat's Little Theorem, Fermat's Last Theorem, infinite descent, and early probability."
+    },
+    {
+      "canonical": "Blaise Pascal",
+      "tier": "plankton",
+      "aliases": [
+        "pascal"
+      ],
+      "detail": "Pascal's triangle, Pascal's hexagrammum mysticum, and co-founder of probability theory."
+    },
+    {
+      "canonical": "Srinivasa Ramanujan",
+      "tier": "plankton",
+      "aliases": [
+        "ramanujan"
+      ],
+      "detail": "Self-taught Indian genius — mock theta functions, partition asymptotics, 1729, and 1/π series."
+    },
+    {
+      "canonical": "René Descartes",
+      "tier": "plankton",
+      "aliases": [
+        "descartes"
+      ],
+      "detail": "Cartesian coordinates unifying algebra and geometry."
+    },
+    {
+      "canonical": "Gottfried Wilhelm Leibniz",
+      "tier": "plankton",
+      "aliases": [
+        "leibniz"
+      ],
+      "detail": "Co-inventor of calculus (∫ and dy/dx notation) and pioneer of binary arithmetic."
+    },
+    {
+      "canonical": "Bernhard Riemann",
+      "tier": "too_clever",
+      "aliases": [
+        "riemann"
+      ],
+      "detail": "Riemann hypothesis, Riemannian geometry, and Riemann integration."
+    },
+    {
+      "canonical": "Augustin-Louis Cauchy",
+      "tier": "too_clever",
+      "aliases": [
+        "cauchy"
+      ],
+      "detail": "Cauchy-Schwarz, Cauchy's integral theorem, and rigorous ε-δ analysis."
+    },
+    {
+      "canonical": "David Hilbert",
+      "tier": "too_clever",
+      "aliases": [
+        "hilbert"
+      ],
+      "detail": "23 famous problems of 1900, Hilbert spaces, and Nullstellensatz."
+    },
+    {
+      "canonical": "Évariste Galois",
+      "tier": "too_clever",
+      "aliases": [
+        "galois"
+      ],
+      "detail": "Invented Galois theory and group theory before dying in a duel at age 20!"
+    },
+    {
+      "canonical": "Paul Erdős",
+      "tier": "too_clever",
+      "aliases": [
+        "erdos",
+        "paul erdos"
+      ],
+      "detail": "Wandering combinatorics & number theory legend with 1,500+ papers and the Erdős number."
+    },
+    {
+      "canonical": "Alan Turing",
+      "tier": "plankton",
+      "aliases": [
+        "turing"
+      ],
+      "detail": "Turing machines, halting problem, and foundations of theoretical computer science."
+    },
+    {
+      "canonical": "Kurt Gödel",
+      "tier": "too_clever",
+      "aliases": [
+        "godel"
+      ],
+      "detail": "Incompleteness theorems shattering Hilbert's formalist dream."
+    },
+    {
+      "canonical": "Emmy Noether",
+      "tier": "too_clever",
+      "aliases": [
+        "noether"
+      ],
+      "detail": "Mother of modern abstract algebra (Noetherian rings) and Noether's symmetry theorem."
+    },
+    {
+      "canonical": "John von Neumann",
+      "tier": "too_clever",
+      "aliases": [
+        "von neumann"
+      ],
+      "detail": "Game theory, minimax theorem, operator algebras, and modern computer architecture."
+    },
+    {
+      "canonical": "Georg Cantor",
+      "tier": "too_clever",
+      "aliases": [
+        "cantor"
+      ],
+      "detail": "Founder of set theory, diagonal argument, and transfinite cardinalities."
+    },
+    {
+      "canonical": "Henri Poincaré",
+      "tier": "schooler",
+      "aliases": [
+        "poincare"
+      ],
+      "detail": "Last universalist — algebraic topology, chaos theory, and the Poincaré conjecture."
+    },
+    {
+      "canonical": "Joseph-Louis Lagrange",
+      "tier": "schooler",
+      "aliases": [
+        "lagrange"
+      ],
+      "detail": "Lagrange's four-square theorem, Lagrange interpolation, and Lagrange multipliers."
+    },
+    {
+      "canonical": "Fibonacci",
+      "tier": "plankton",
+      "aliases": [
+        "leonardo of pisa",
+        "leonardo bonacci"
+      ],
+      "detail": "Popularized Hindu-Arabic numerals in Europe via Liber Abaci (1202) and the Fibonacci sequence."
+    },
+    {
+      "canonical": "Al-Khwarizmi",
+      "tier": "too_clever",
+      "aliases": [
+        "muhammad ibn musa al-khwarizmi"
+      ],
+      "detail": "Father of algebra (al-jabr) and namesake of the word 'algorithm'."
+    },
+    {
+      "canonical": "Sophie Germain",
+      "tier": "schooler",
+      "aliases": [
+        "germain"
+      ],
+      "detail": "Sophie Germain primes, elasticity theory, and early breakthroughs on Fermat's Last Theorem."
+    },
+    {
+      "canonical": "Niels Henrik Abel",
+      "tier": "schooler",
+      "aliases": [
+        "abel"
+      ],
+      "detail": "Proved insolvability of the general quintic and namesake of abelian groups & the Abel Prize."
+    },
+    {
+      "canonical": "Joseph Fourier",
+      "tier": "schooler",
+      "aliases": [
+        "fourier"
+      ],
+      "detail": "Fourier series and harmonic analysis."
+    },
+    {
+      "canonical": "Pierre-Simon Laplace",
+      "tier": "schooler",
+      "aliases": [
+        "laplace"
+      ],
+      "detail": "Laplace transform, celestial mechanics, and Bayesian probability."
+    },
+    {
+      "canonical": "George Pólya",
+      "tier": "schooler",
+      "aliases": [
+        "polya"
+      ],
+      "detail": "Author of 'How to Solve It', Pólya enumeration, and random walks."
+    },
+    {
+      "canonical": "G. H. Hardy",
+      "tier": "schooler",
+      "aliases": [
+        "hardy",
+        "godfrey harold hardy"
+      ],
+      "detail": "Analytic number theorist, Ramanujan's mentor, and author of 'A Mathematician's Apology'."
+    },
+    {
+      "canonical": "Peter Gustav Lejeune Dirichlet",
+      "tier": "rare",
+      "aliases": [
+        "dirichlet"
+      ],
+      "detail": "Pigeonhole principle, primes in arithmetic progressions, and Dirichlet L-functions."
+    },
+    {
+      "canonical": "Brahmagupta",
+      "tier": "rare",
+      "aliases": [
+        "brahmagupta"
+      ],
+      "detail": "7th-century Indian master — zero arithmetic, cyclic quadrilateral area, and Pell's equation."
+    },
+    {
+      "canonical": "Alexander Grothendieck",
+      "tier": "rare",
+      "aliases": [
+        "grothendieck"
+      ],
+      "detail": "Revolutionized algebraic geometry with schemes, toposes, and étale cohomology."
+    },
+    {
+      "canonical": "John Conway",
+      "tier": "schooler",
+      "aliases": [
+        "conway"
+      ],
+      "detail": "Game of Life, surreal numbers, monstrous moonshine, and Doomsday rule."
+    },
+    {
+      "canonical": "Richard Dedekind",
+      "tier": "rare",
+      "aliases": [
+        "dedekind"
+      ],
+      "detail": "Dedekind cuts constructing the real numbers and ideal theory."
+    },
+    {
+      "canonical": "Karl Weierstrass",
+      "tier": "rare",
+      "aliases": [
+        "weierstrass"
+      ],
+      "detail": "Father of modern analysis — uniform convergence and nowhere-differentiable continuous function."
+    },
+    {
+      "canonical": "Andrey Kolmogorov",
+      "tier": "rare",
+      "aliases": [
+        "kolmogorov"
+      ],
+      "detail": "Axiomatic probability theory, Kolmogorov complexity, and turbulence."
+    },
+    {
+      "canonical": "Carl Gustav Jacob Jacobi",
+      "tier": "deep_cut",
+      "aliases": [
+        "jacobi"
+      ],
+      "detail": "Elliptic functions, Jacobians, and the Jacobi triple product."
+    },
+    {
+      "canonical": "Liu Hui",
+      "tier": "deep_cut",
+      "aliases": [
+        "liu hui"
+      ],
+      "detail": "3rd-century Chinese mathematician who computed π to 5 digits and proved the Gougu theorem."
+    },
+    {
+      "canonical": "Édouard Lucas",
+      "tier": "krillion",
+      "aliases": [
+        "lucas"
+      ],
+      "detail": "Lucas's theorem mod p, Lucas-Lehmer Mersenne prime test, and inventor of Tower of Hanoi!"
+    },
+    {
+      "canonical": "Pafnuty Chebyshev",
+      "tier": "krillion",
+      "aliases": [
+        "chebyshev"
+      ],
+      "detail": "Chebyshev polynomials, Chebyshev's inequality, and first proof of Bertrand's postulate!"
+    },
+    {
+      "canonical": "Hermann Minkowski",
+      "tier": "krillion",
+      "aliases": [
+        "minkowski"
+      ],
+      "detail": "Geometry of numbers, Minkowski's convex body theorem, and 4D spacetime."
+    }
+  ]
+}

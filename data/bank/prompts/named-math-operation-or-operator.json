@@ -1,0 +1,339 @@
+{
+  "id": "named-math-operation-or-operator",
+  "title": "Name a mathematical operation or operator",
+  "scopeNote": "Arithmetic, algebraic, logical, set-theoretic, vector, and calculus operations (e.g. Addition, Modulo, Derivative, Dot Product, XOR).",
+  "placeholder": "e.g. Addition, Modulo, Derivative, Dot Product...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Addition",
+      "tier": "plankton",
+      "aliases": [
+        "plus",
+        "sum"
+      ],
+      "detail": "Combining two quantities a + b."
+    },
+    {
+      "canonical": "Subtraction",
+      "tier": "plankton",
+      "aliases": [
+        "minus",
+        "difference"
+      ],
+      "detail": "Inverse of addition: a − b."
+    },
+    {
+      "canonical": "Multiplication",
+      "tier": "plankton",
+      "aliases": [
+        "times",
+        "product"
+      ],
+      "detail": "Repeated addition / scaling a × b."
+    },
+    {
+      "canonical": "Division",
+      "tier": "plankton",
+      "aliases": [
+        "quotient"
+      ],
+      "detail": "Inverse of multiplication: a / b for b ≠ 0."
+    },
+    {
+      "canonical": "Exponentiation",
+      "tier": "plankton",
+      "aliases": [
+        "power",
+        "raising to a power"
+      ],
+      "detail": "a^b — repeated multiplication extended to real and complex exponents."
+    },
+    {
+      "canonical": "Logarithm",
+      "tier": "plankton",
+      "aliases": [
+        "log",
+        "natural log"
+      ],
+      "detail": "Inverse of exponentiation: log_b(a)."
+    },
+    {
+      "canonical": "Square Root",
+      "tier": "plankton",
+      "aliases": [
+        "sqrt",
+        "root extraction"
+      ],
+      "detail": "Nonnegative inverse of squaring: √x."
+    },
+    {
+      "canonical": "Modulo",
+      "tier": "plankton",
+      "aliases": [
+        "mod",
+        "remainder",
+        "modular reduction"
+      ],
+      "detail": "Remainder of Euclidean division a mod n."
+    },
+    {
+      "canonical": "Factorial",
+      "tier": "plankton",
+      "aliases": [
+        "n!"
+      ],
+      "detail": "Product 1 · 2 · … · n."
+    },
+    {
+      "canonical": "Absolute Value",
+      "tier": "plankton",
+      "aliases": [
+        "modulus",
+        "abs"
+      ],
+      "detail": "Distance from zero: |x|."
+    },
+    {
+      "canonical": "Derivative",
+      "tier": "plankton",
+      "aliases": [
+        "differentiation",
+        "d/dx"
+      ],
+      "detail": "Instantaneous rate of change f'(x)."
+    },
+    {
+      "canonical": "Integral",
+      "tier": "plankton",
+      "aliases": [
+        "integration",
+        "antiderivative"
+      ],
+      "detail": "Signed area / accumulation ∫ f(x) dx."
+    },
+    {
+      "canonical": "Floor",
+      "tier": "too_clever",
+      "aliases": [
+        "floor function",
+        "greatest integer"
+      ],
+      "detail": "Largest integer ≤ x."
+    },
+    {
+      "canonical": "Ceiling",
+      "tier": "too_clever",
+      "aliases": [
+        "ceiling function",
+        "ceil"
+      ],
+      "detail": "Smallest integer ≥ x."
+    },
+    {
+      "canonical": "Dot Product",
+      "tier": "too_clever",
+      "aliases": [
+        "inner product",
+        "scalar product"
+      ],
+      "detail": "u · v = |u||v| cos θ — zero iff vectors are orthogonal."
+    },
+    {
+      "canonical": "Cross Product",
+      "tier": "too_clever",
+      "aliases": [
+        "vector product"
+      ],
+      "detail": "3D vector u × v perpendicular to both u and v with length |u||v| sin θ."
+    },
+    {
+      "canonical": "Matrix Multiplication",
+      "tier": "too_clever",
+      "aliases": [
+        "matrix product"
+      ],
+      "detail": "Associative, non-commutative composition of linear maps."
+    },
+    {
+      "canonical": "Function Composition",
+      "tier": "too_clever",
+      "aliases": [
+        "composition",
+        "f o g"
+      ],
+      "detail": "(f ∘ g)(x) = f(g(x))."
+    },
+    {
+      "canonical": "Greatest Common Divisor",
+      "tier": "plankton",
+      "aliases": [
+        "gcd"
+      ],
+      "detail": "Largest positive integer dividing both a and b."
+    },
+    {
+      "canonical": "Least Common Multiple",
+      "tier": "plankton",
+      "aliases": [
+        "lcm"
+      ],
+      "detail": "Smallest positive integer divisible by both a and b."
+    },
+    {
+      "canonical": "Bitwise XOR",
+      "tier": "too_clever",
+      "aliases": [
+        "xor",
+        "exclusive or",
+        "nim-sum"
+      ],
+      "detail": "Addition mod 2 on each bit — the winning-move operation of Nim!"
+    },
+    {
+      "canonical": "Union",
+      "tier": "plankton",
+      "aliases": [
+        "set union"
+      ],
+      "detail": "A ∪ B — elements in A or B."
+    },
+    {
+      "canonical": "Intersection",
+      "tier": "plankton",
+      "aliases": [
+        "set intersection"
+      ],
+      "detail": "A ∩ B — elements in both A and B."
+    },
+    {
+      "canonical": "Cartesian Product",
+      "tier": "too_clever",
+      "aliases": [
+        "direct product"
+      ],
+      "detail": "A × B = {(a, b) : a ∈ A, b ∈ B}."
+    },
+    {
+      "canonical": "Convolution",
+      "tier": "schooler",
+      "aliases": [
+        "discrete convolution",
+        "cauchy product"
+      ],
+      "detail": "(f * g)(n) = ∑ f(k)g(n − k) — corresponds to multiplying polynomials / generating functions!"
+    },
+    {
+      "canonical": "Gradient",
+      "tier": "schooler",
+      "aliases": [
+        "grad",
+        "nabla f"
+      ],
+      "detail": "Vector of partial derivatives pointing in the direction of steepest ascent."
+    },
+    {
+      "canonical": "Divergence",
+      "tier": "schooler",
+      "aliases": [
+        "div"
+      ],
+      "detail": "∇ · F measuring outward flux density of a vector field."
+    },
+    {
+      "canonical": "Curl",
+      "tier": "schooler",
+      "aliases": [
+        "rot",
+        "rotation"
+      ],
+      "detail": "∇ × F measuring local circulation/spin of a 3D vector field."
+    },
+    {
+      "canonical": "Laplacian",
+      "tier": "schooler",
+      "aliases": [
+        "laplace operator",
+        "delta"
+      ],
+      "detail": "∇²f = ∑ ∂²f/∂x_i²."
+    },
+    {
+      "canonical": "Symmetric Difference",
+      "tier": "schooler",
+      "aliases": [
+        "set xor",
+        "a delta b"
+      ],
+      "detail": "A △ B = (A \\ B) ∪ (B \\ A) — makes subsets a vector space over F_2!"
+    },
+    {
+      "canonical": "Transpose",
+      "tier": "too_clever",
+      "aliases": [
+        "matrix transpose"
+      ],
+      "detail": "Flipping a matrix across its main diagonal: (A^T)_{ij} = A_{ji}."
+    },
+    {
+      "canonical": "Determinant",
+      "tier": "too_clever",
+      "aliases": [
+        "det"
+      ],
+      "detail": "Signed volume scaling factor of a square matrix."
+    },
+    {
+      "canonical": "Tetration",
+      "tier": "rare",
+      "aliases": [
+        "power tower",
+        "iterated exponentiation"
+      ],
+      "detail": "Repeated exponentiation: ^n a = a^{a^{…^a}}."
+    },
+    {
+      "canonical": "Kronecker Product",
+      "tier": "rare",
+      "aliases": [
+        "tensor product of matrices"
+      ],
+      "detail": "Block matrix A ⊗ B multiplying every entry of A by the entire matrix B."
+    },
+    {
+      "canonical": "Minkowski Sum",
+      "tier": "deep_cut",
+      "aliases": [
+        "sumset",
+        "a + b"
+      ],
+      "detail": "A + B = {a + b : a ∈ A, b ∈ B} — core of additive combinatorics & convex geometry!"
+    },
+    {
+      "canonical": "Wedge Product",
+      "tier": "deep_cut",
+      "aliases": [
+        "exterior product"
+      ],
+      "detail": "Antisymmetric product of differential forms / multivectors."
+    },
+    {
+      "canonical": "Dirichlet Convolution",
+      "tier": "krillion",
+      "aliases": [
+        "number-theoretic convolution"
+      ],
+      "detail": "(f * g)(n) = ∑_{d|n} f(d)g(n/d) — powers Möbius inversion!"
+    },
+    {
+      "canonical": "Lie Bracket",
+      "tier": "krillion",
+      "aliases": [
+        "commutator"
+      ],
+      "detail": "[A, B] = AB − BA measuring failure of commutativity."
+    }
+  ]
+}

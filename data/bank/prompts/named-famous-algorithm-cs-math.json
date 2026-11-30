@@ -1,0 +1,336 @@
+{
+  "id": "named-famous-algorithm-cs-math",
+  "title": "Name a famous mathematical or computer-science algorithm",
+  "scopeNote": "Classic algorithms from number theory, linear algebra, and computer science (e.g. Euclidean Algorithm, Sieve of Eratosthenes, Dijkstra, FFT).",
+  "placeholder": "e.g. Euclidean Algorithm, Sieve of Eratosthenes, Binary Search...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Euclidean Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "euclid's algorithm",
+        "gcd algorithm"
+      ],
+      "detail": "Fastest classical algorithm for gcd(a, b) via repeated remainders (300 BCE!)."
+    },
+    {
+      "canonical": "Sieve of Eratosthenes",
+      "tier": "plankton",
+      "aliases": [
+        "eratosthenes sieve"
+      ],
+      "detail": "Ancient O(n log log n) algorithm finding all primes up to n."
+    },
+    {
+      "canonical": "Binary Search",
+      "tier": "plankton",
+      "aliases": [
+        "bisection method"
+      ],
+      "detail": "O(log n) divide-and-conquer search on a sorted/monotone space."
+    },
+    {
+      "canonical": "Gaussian Elimination",
+      "tier": "plankton",
+      "aliases": [
+        "row reduction",
+        "gauss-jordan elimination"
+      ],
+      "detail": "Solving linear systems Ax = b by reducing to row echelon form."
+    },
+    {
+      "canonical": "Dijkstra's Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "dijkstra"
+      ],
+      "detail": "Shortest paths from a source in a graph with nonnegative edge weights."
+    },
+    {
+      "canonical": "QuickSort",
+      "tier": "plankton",
+      "aliases": [
+        "quick sort"
+      ],
+      "detail": "Tony Hoare's O(n log n) average-time partition sort."
+    },
+    {
+      "canonical": "MergeSort",
+      "tier": "plankton",
+      "aliases": [
+        "merge sort"
+      ],
+      "detail": "Guaranteed O(n log n) divide-and-conquer stable sort."
+    },
+    {
+      "canonical": "Breadth-First Search",
+      "tier": "plankton",
+      "aliases": [
+        "bfs"
+      ],
+      "detail": "Layer-by-layer graph traversal finding unweighted shortest paths."
+    },
+    {
+      "canonical": "Depth-First Search",
+      "tier": "plankton",
+      "aliases": [
+        "dfs"
+      ],
+      "detail": "Recursive graph traversal powering topological sort, bridges, and SCCs."
+    },
+    {
+      "canonical": "Newton's Method",
+      "tier": "too_clever",
+      "aliases": [
+        "newton-raphson method",
+        "newton-raphson"
+      ],
+      "detail": "Quadratically convergent root-finding iteration x_{n+1} = x_n − f(x_n)/f'(x_n)."
+    },
+    {
+      "canonical": "Fast Fourier Transform",
+      "tier": "too_clever",
+      "aliases": [
+        "fft",
+        "cooley-tukey"
+      ],
+      "detail": "O(n log n) polynomial multiplication and signal processing."
+    },
+    {
+      "canonical": "Dynamic Programming",
+      "tier": "plankton",
+      "aliases": [
+        "dp",
+        "memoization"
+      ],
+      "detail": "Solving overlapping subproblems once and reusing cached results."
+    },
+    {
+      "canonical": "Kruskal's Algorithm",
+      "tier": "too_clever",
+      "aliases": [
+        "kruskal"
+      ],
+      "detail": "Greedy minimum spanning tree algorithm using Union-Find (DSU)."
+    },
+    {
+      "canonical": "Prim's Algorithm",
+      "tier": "too_clever",
+      "aliases": [
+        "prim"
+      ],
+      "detail": "Greedy minimum spanning tree grown from a starting vertex."
+    },
+    {
+      "canonical": "Binary Exponentiation",
+      "tier": "too_clever",
+      "aliases": [
+        "exponentiation by squaring",
+        "fast power"
+      ],
+      "detail": "Computing a^n mod m in O(log n) multiplications."
+    },
+    {
+      "canonical": "Extended Euclidean Algorithm",
+      "tier": "too_clever",
+      "aliases": [
+        "extended gcd"
+      ],
+      "detail": "Computes Bézout coefficients ax + by = gcd(a, b) and modular inverses."
+    },
+    {
+      "canonical": "Bellman-Ford Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "bellman-ford"
+      ],
+      "detail": "Single-source shortest paths handling negative weights and detecting negative cycles."
+    },
+    {
+      "canonical": "Floyd-Warshall Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "floyd-warshall"
+      ],
+      "detail": "O(V³) all-pairs shortest paths via 3-line dynamic programming."
+    },
+    {
+      "canonical": "A* Search",
+      "tier": "too_clever",
+      "aliases": [
+        "a star",
+        "a* algorithm"
+      ],
+      "detail": "Heuristic-guided shortest-path search powering GPS and game AI."
+    },
+    {
+      "canonical": "Huffman Coding",
+      "tier": "schooler",
+      "aliases": [
+        "huffman algorithm"
+      ],
+      "detail": "Optimal prefix-free binary compression tree."
+    },
+    {
+      "canonical": "Miller-Rabin Primality Test",
+      "tier": "schooler",
+      "aliases": [
+        "miller-rabin"
+      ],
+      "detail": "Fast randomized primality test used in real-world cryptography."
+    },
+    {
+      "canonical": "AKS Primality Test",
+      "tier": "rare",
+      "aliases": [
+        "agrawal-kayal-saxena"
+      ],
+      "detail": "First deterministic polynomial-time primality test (2002)!"
+    },
+    {
+      "canonical": "Simplex Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "dantzig simplex"
+      ],
+      "detail": "Walking vertices of a convex polytope to solve linear programs."
+    },
+    {
+      "canonical": "Gradient Descent",
+      "tier": "too_clever",
+      "aliases": [
+        "sgd",
+        "stochastic gradient descent"
+      ],
+      "detail": "Iterative first-order optimization stepping opposite the gradient."
+    },
+    {
+      "canonical": "Karatsuba Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "karatsuba multiplication"
+      ],
+      "detail": "O(n^{1.585}) divide-and-conquer multiplication using 3 products instead of 4."
+    },
+    {
+      "canonical": "Strassen's Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "strassen matrix multiplication"
+      ],
+      "detail": "O(n^{2.807}) matrix multiplication using 7 block products instead of 8!"
+    },
+    {
+      "canonical": "Gram-Schmidt Process",
+      "tier": "schooler",
+      "aliases": [
+        "gram-schmidt"
+      ],
+      "detail": "Orthonormalizing any basis of an inner product space."
+    },
+    {
+      "canonical": "Ford-Fulkerson Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "edmonds-karp",
+        "dinic's algorithm"
+      ],
+      "detail": "Augmenting-path algorithms for maximum network flow."
+    },
+    {
+      "canonical": "Knuth-Morris-Pratt",
+      "tier": "schooler",
+      "aliases": [
+        "kmp",
+        "kmp algorithm"
+      ],
+      "detail": "O(n + m) linear-time string pattern matching via prefix function."
+    },
+    {
+      "canonical": "Minimax Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "alpha-beta pruning",
+        "minimax"
+      ],
+      "detail": "Optimal zero-sum two-player game-tree search."
+    },
+    {
+      "canonical": "PageRank",
+      "tier": "too_clever",
+      "aliases": [
+        "google pagerank"
+      ],
+      "detail": "Markov-chain eigenvector centrality that launched Google."
+    },
+    {
+      "canonical": "Hungarian Algorithm",
+      "tier": "rare",
+      "aliases": [
+        "kuhn-munkres"
+      ],
+      "detail": "O(n³) optimal weighted bipartite matching."
+    },
+    {
+      "canonical": "Pollard's Rho Algorithm",
+      "tier": "rare",
+      "aliases": [
+        "pollard rho"
+      ],
+      "detail": "Floyd cycle-finding integer factorization in O(n^{1/4}) expected time."
+    },
+    {
+      "canonical": "Shor's Algorithm",
+      "tier": "too_clever",
+      "aliases": [
+        "shor's factoring algorithm"
+      ],
+      "detail": "Quantum polynomial-time integer factorization threatening RSA!"
+    },
+    {
+      "canonical": "Grover's Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "grover search"
+      ],
+      "detail": "O(√N) quantum unstructured search."
+    },
+    {
+      "canonical": "Tarjan's Algorithm",
+      "tier": "rare",
+      "aliases": [
+        "tarjan scc",
+        "kosaraju's algorithm"
+      ],
+      "detail": "Linear-time DFS algorithm for strongly connected components."
+    },
+    {
+      "canonical": "Berlekamp-Massey Algorithm",
+      "tier": "deep_cut",
+      "aliases": [
+        "berlekamp-massey"
+      ],
+      "detail": "Finds the shortest linear recurrence generating a given sequence."
+    },
+    {
+      "canonical": "LLL Algorithm",
+      "tier": "krillion",
+      "aliases": [
+        "lenstra-lenstra-lovasz",
+        "lattice reduction"
+      ],
+      "detail": "Polynomial-time lattice basis reduction — factors polynomials over Q and breaks weak crypto!"
+    },
+    {
+      "canonical": "Tonelli-Shanks Algorithm",
+      "tier": "krillion",
+      "aliases": [
+        "tonelli-shanks"
+      ],
+      "detail": "Computes modular square roots x² ≡ n (mod p) in polynomial time."
+    }
+  ]
+}

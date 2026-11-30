@@ -356,5 +356,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('pythagorean_hypotenuse'), '21').status).toBe('rejected');
     expect(matchAnswer(numPrompt('sum_of_two_powers_of_two'), '1025').status).toBe('accepted');
     expect(matchAnswer(numPrompt('sum_of_two_powers_of_two'), '7').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('odd_square'), '225').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('odd_square'), '144').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sum_of_cubes'), '2025').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sum_of_cubes'), '2024').status).toBe('rejected');
   });
 });

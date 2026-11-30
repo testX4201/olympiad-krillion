@@ -1041,4 +1041,33 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = 2^${a} + 2^${b} (${bin}₂).`);
     },
   },
+
+  odd_square: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive odd squares start at 1² = 1.');
+      if (n % 2n === 0n) return no(`${n} is even (odd squares are always ≡ 1 mod 8!).`);
+      const r = isqrt(n);
+      if (r * r !== n) return no(`${n} is not a perfect square.`);
+      const tier: Tier = r <= 9n ? 'plankton' : r <= 25n ? 'too_clever' : r <= 65n ? 'schooler' : r <= 200n ? 'rare' : r <= 1000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${r}² (≡ 1 mod 8).`);
+    },
+  },
+
+  sum_of_cubes: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Sums of consecutive cubes 1³ + 2³ + … + k³ start at 1 (1, 9, 36, 100, 225, …).');
+      const s = isqrt(n);
+      if (s * s !== n) return no(`${n} is not a perfect square — by Nicomachus's theorem, ∑_{i=1}^k i³ = (k(k+1)/2)² is always a squared triangular number!`);
+      const disc = 1n + 8n * s;
+      const d = isqrt(disc);
+      if (d * d !== disc || (d - 1n) % 2n !== 0n) {
+        return no(`${n} = ${s}², but ${s} is not a triangular number k(k+1)/2.`);
+      }
+      const k = (d - 1n) / 2n;
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 8n ? 'too_clever' : k <= 15n ? 'schooler' : k <= 35n ? 'rare' : k <= 100n ? 'deep_cut' : 'krillion';
+      return yes(tier, `1³ + 2³ + … + ${k}³ = ${s}² = ${n}.`);
+    },
+  },
 };
