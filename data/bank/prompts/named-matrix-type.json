@@ -1,0 +1,172 @@
+{
+  "id": "named-matrix-type",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named type or class of matrix",
+  "scopeNote": "Special matrices in linear algebra and combinatorics (identity, diagonal, symmetric, orthogonal, unitary, triangular, invertible, Vandermonde, Toeplitz, etc.).",
+  "placeholder": "e.g. Orthogonal matrix or Symmetric matrix",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "matrix",
+    "matrices"
+  ],
+  "sourceLabel": "Matrix Theory",
+  "answers": [
+    {
+      "canonical": "Identity Matrix",
+      "tier": "plankton",
+      "detail": "I_n: 1s on the main diagonal, 0s elsewhere."
+    },
+    {
+      "canonical": "Zero Matrix",
+      "tier": "plankton",
+      "detail": "All entries equal to 0.",
+      "aliases": [
+        "Null matrix"
+      ]
+    },
+    {
+      "canonical": "Diagonal Matrix",
+      "tier": "plankton",
+      "detail": "All off-diagonal entries are 0."
+    },
+    {
+      "canonical": "Symmetric Matrix",
+      "tier": "plankton",
+      "detail": "Equals its own transpose: A^T = A."
+    },
+    {
+      "canonical": "Square Matrix",
+      "tier": "plankton",
+      "detail": "Same number of rows and columns (n x n)."
+    },
+    {
+      "canonical": "Triangular Matrix",
+      "tier": "too_clever",
+      "detail": "All entries above or below the main diagonal are 0.",
+      "aliases": [
+        "Upper triangular",
+        "Lower triangular"
+      ]
+    },
+    {
+      "canonical": "Orthogonal Matrix",
+      "tier": "too_clever",
+      "detail": "Real square matrix with Q^T Q = I (preserves lengths and angles)."
+    },
+    {
+      "canonical": "Invertible Matrix",
+      "tier": "too_clever",
+      "detail": "Nonsingular square matrix with det(A) != 0.",
+      "aliases": [
+        "Nonsingular matrix"
+      ]
+    },
+    {
+      "canonical": "Singular Matrix",
+      "tier": "too_clever",
+      "detail": "Square matrix with determinant 0 (no inverse)."
+    },
+    {
+      "canonical": "Skew-Symmetric Matrix",
+      "tier": "schooler",
+      "detail": "A^T = -A (zero diagonal, purely imaginary eigenvalues).",
+      "aliases": [
+        "Antisymmetric matrix"
+      ]
+    },
+    {
+      "canonical": "Permutation Matrix",
+      "tier": "schooler",
+      "detail": "Exactly one 1 in each row and column, 0s elsewhere."
+    },
+    {
+      "canonical": "Unitary Matrix",
+      "tier": "schooler",
+      "detail": "Complex square matrix with U* U = I."
+    },
+    {
+      "canonical": "Hermitian Matrix",
+      "tier": "schooler",
+      "detail": "Complex matrix equal to its conjugate transpose A* = A (real eigenvalues!)."
+    },
+    {
+      "canonical": "Positive Definite Matrix",
+      "tier": "schooler",
+      "detail": "Symmetric/Hermitian matrix with x^T A x > 0 for all nonzero x (all eigenvalues > 0)."
+    },
+    {
+      "canonical": "Stochastic Matrix",
+      "tier": "schooler",
+      "detail": "Nonnegative rows (or columns) summing to 1 (Markov chains).",
+      "aliases": [
+        "Markov matrix"
+      ]
+    },
+    {
+      "canonical": "Adjacency Matrix",
+      "tier": "schooler",
+      "detail": "Graph connectivity matrix with A_{ij} = 1 iff edge (i, j) exists."
+    },
+    {
+      "canonical": "Idempotent Matrix",
+      "tier": "rare",
+      "detail": "A^2 = A (projection matrix)."
+    },
+    {
+      "canonical": "Nilpotent Matrix",
+      "tier": "rare",
+      "detail": "A^k = 0 for some positive integer k (all eigenvalues are 0)."
+    },
+    {
+      "canonical": "Vandermonde Matrix",
+      "tier": "rare",
+      "detail": "Row i has powers 1, x_i, x_i^2, ... (polynomial interpolation!)."
+    },
+    {
+      "canonical": "Sparse Matrix",
+      "tier": "rare",
+      "detail": "Matrix whose entries are almost all zero."
+    },
+    {
+      "canonical": "Rotation Matrix",
+      "tier": "rare",
+      "detail": "Orthogonal matrix with det = +1 representing a rigid rotation."
+    },
+    {
+      "canonical": "Toeplitz Matrix",
+      "tier": "deep_cut",
+      "detail": "Constant along every descending diagonal: A_{i,j} = a_{i-j}."
+    },
+    {
+      "canonical": "Circulant Matrix",
+      "tier": "deep_cut",
+      "detail": "Each row is a cyclic shift of the previous row (diagonalized by the DFT!)."
+    },
+    {
+      "canonical": "Hankel Matrix",
+      "tier": "deep_cut",
+      "detail": "Constant along every ascending anti-diagonal: A_{i,j} = a_{i+j}."
+    },
+    {
+      "canonical": "Doubly Stochastic Matrix",
+      "tier": "deep_cut",
+      "detail": "Nonnegative matrix with every row and column summing to 1 (Birkhoff-von Neumann!)."
+    },
+    {
+      "canonical": "Unimodular Matrix",
+      "tier": "krillion",
+      "detail": "Integer square matrix with determinant +1 or -1 (inverse is also integer)."
+    },
+    {
+      "canonical": "Hilbert Matrix",
+      "tier": "krillion",
+      "detail": "H_{i,j} = 1/(i + j - 1): notoriously ill-conditioned symmetric positive-definite matrix."
+    },
+    {
+      "canonical": "Cauchy Matrix",
+      "tier": "krillion",
+      "detail": "A_{i,j} = 1/(x_i - y_j) with explicit closed-form determinant."
+    }
+  ]
+}

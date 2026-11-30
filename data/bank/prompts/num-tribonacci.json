@@ -1,0 +1,87 @@
+{
+  "id": "num-tribonacci",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a Tribonacci number (T_n = T_{n-1} + T_{n-2} + T_{n-3})",
+  "scopeNote": "Positive Tribonacci numbers starting 1, 1, 2, 4, 7, 13, 24, 44, 81, 149, 274, 504, ...",
+  "placeholder": "e.g. 13 or 44",
+  "matchMode": "number",
+  "rule": "tribonacci",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "T_1..T_6 (1..13)",
+    "too_clever": "T_7..T_8 (24, 44)",
+    "schooler": "T_9..T_11 (81..274)",
+    "rare": "T_12..T_16",
+    "deep_cut": "T_17..T_24",
+    "krillion": "T_25+"
+  },
+  "sourceLabel": "Number Theory (verified live)",
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "T_1 = T_2"
+    },
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "detail": "T_3"
+    },
+    {
+      "canonical": "4",
+      "tier": "plankton",
+      "detail": "T_4"
+    },
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "detail": "T_5"
+    },
+    {
+      "canonical": "13",
+      "tier": "plankton",
+      "detail": "T_6"
+    },
+    {
+      "canonical": "24",
+      "tier": "too_clever",
+      "detail": "T_7"
+    },
+    {
+      "canonical": "44",
+      "tier": "too_clever",
+      "detail": "T_8"
+    },
+    {
+      "canonical": "81",
+      "tier": "schooler",
+      "detail": "T_9"
+    },
+    {
+      "canonical": "149",
+      "tier": "schooler",
+      "detail": "T_10"
+    },
+    {
+      "canonical": "274",
+      "tier": "schooler",
+      "detail": "T_11"
+    },
+    {
+      "canonical": "504",
+      "tier": "rare",
+      "detail": "T_12"
+    },
+    {
+      "canonical": "10609",
+      "tier": "deep_cut",
+      "detail": "T_17"
+    },
+    {
+      "canonical": "1389537",
+      "tier": "krillion",
+      "detail": "T_25"
+    }
+  ]
+}

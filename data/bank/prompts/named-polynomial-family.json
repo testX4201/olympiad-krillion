@@ -1,0 +1,164 @@
+{
+  "id": "named-polynomial-family",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named type or family of polynomials",
+  "scopeNote": "Polynomial classes and orthogonal/special families (quadratic, cubic, monic, irreducible, symmetric, cyclotomic, Chebyshev, Legendre, Hermite, chromatic, etc.).",
+  "placeholder": "e.g. Cyclotomic polynomial or Chebyshev polynomial",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "polynomial",
+    "polynomials"
+  ],
+  "sourceLabel": "Algebra & Special Functions",
+  "answers": [
+    {
+      "canonical": "Linear Polynomial",
+      "tier": "plankton",
+      "detail": "Degree 1: ax + b."
+    },
+    {
+      "canonical": "Quadratic Polynomial",
+      "tier": "plankton",
+      "detail": "Degree 2: ax^2 + bx + c."
+    },
+    {
+      "canonical": "Cubic Polynomial",
+      "tier": "plankton",
+      "detail": "Degree 3: ax^3 + bx^2 + cx + d."
+    },
+    {
+      "canonical": "Constant Polynomial",
+      "tier": "plankton",
+      "detail": "Degree 0 (or zero polynomial)."
+    },
+    {
+      "canonical": "Quartic Polynomial",
+      "tier": "too_clever",
+      "detail": "Degree 4 (solvable by radicals via Ferrari's method)."
+    },
+    {
+      "canonical": "Quintic Polynomial",
+      "tier": "too_clever",
+      "detail": "Degree 5 (generally unsolvable by radicals: Abel-Ruffini!)."
+    },
+    {
+      "canonical": "Monic Polynomial",
+      "tier": "too_clever",
+      "detail": "Leading coefficient equal to 1."
+    },
+    {
+      "canonical": "Irreducible Polynomial",
+      "tier": "too_clever",
+      "detail": "Cannot be factored into lower-degree polynomials over the base field."
+    },
+    {
+      "canonical": "Symmetric Polynomial",
+      "tier": "schooler",
+      "detail": "Unchanged under any permutation of its variables (elementary symmetric, power sums)."
+    },
+    {
+      "canonical": "Homogeneous Polynomial",
+      "tier": "schooler",
+      "detail": "Every term has the same total degree."
+    },
+    {
+      "canonical": "Characteristic Polynomial",
+      "tier": "schooler",
+      "detail": "det(lambda I - A): roots are the eigenvalues of matrix A."
+    },
+    {
+      "canonical": "Taylor Polynomial",
+      "tier": "schooler",
+      "detail": "Degree-n Maclaurin/Taylor approximation of a smooth function."
+    },
+    {
+      "canonical": "Cyclotomic Polynomial",
+      "tier": "schooler",
+      "detail": "Phi_n(x): irreducible monic polynomial whose roots are the primitive n-th roots of unity."
+    },
+    {
+      "canonical": "Chebyshev Polynomial",
+      "tier": "schooler",
+      "detail": "T_n(cos theta) = cos(n theta): minimax approximation champion!"
+    },
+    {
+      "canonical": "Minimal Polynomial",
+      "tier": "rare",
+      "detail": "Lowest-degree monic polynomial annihilating an algebraic number or matrix."
+    },
+    {
+      "canonical": "Legendre Polynomial",
+      "tier": "rare",
+      "detail": "P_n(x): orthogonal on [-1, 1], key to Gaussian quadrature and spherical harmonics."
+    },
+    {
+      "canonical": "Lagrange Polynomial",
+      "tier": "rare",
+      "detail": "Basis polynomial equaling 1 at x_i and 0 at all other nodes."
+    },
+    {
+      "canonical": "Palindromic Polynomial",
+      "tier": "rare",
+      "detail": "Coefficients read the same forwards and backwards: a_k = a_{n-k}.",
+      "aliases": [
+        "Reciprocal polynomial"
+      ]
+    },
+    {
+      "canonical": "Chromatic Polynomial",
+      "tier": "rare",
+      "detail": "P(G, k): counts proper k-colorings of a graph G."
+    },
+    {
+      "canonical": "Hermite Polynomial",
+      "tier": "deep_cut",
+      "detail": "Orthogonal under the Gaussian weight e^{-x^2/2} (quantum harmonic oscillator!)."
+    },
+    {
+      "canonical": "Laguerre Polynomial",
+      "tier": "deep_cut",
+      "detail": "Orthogonal on [0, infinity) under e^{-x} (hydrogen atom radial wavefunctions!)."
+    },
+    {
+      "canonical": "Bernoulli Polynomial",
+      "tier": "deep_cut",
+      "detail": "B_n(x): generalizes Bernoulli numbers and Faulhaber's sum of powers."
+    },
+    {
+      "canonical": "Bernstein Polynomial",
+      "tier": "deep_cut",
+      "detail": "Used in Bernstein's constructive proof of Weierstrass approximation and Bézier curves."
+    },
+    {
+      "canonical": "Jones Polynomial",
+      "tier": "krillion",
+      "detail": "Vaughan Jones's Laurent polynomial knot invariant distinguishing mirror knots."
+    },
+    {
+      "canonical": "Tutte Polynomial",
+      "tier": "krillion",
+      "detail": "Two-variable universal deletion-contraction invariant of graphs and matroids."
+    },
+    {
+      "canonical": "Ehrhart Polynomial",
+      "tier": "krillion",
+      "detail": "Counts integer lattice points inside integer dilations t P of a lattice polytope."
+    },
+    {
+      "canonical": "Jacobi Polynomial",
+      "tier": "deep_cut",
+      "detail": "P_n^{(a,b)}(x): classical orthogonal polynomials generalizing Legendre & Chebyshev."
+    },
+    {
+      "canonical": "Euler Polynomial",
+      "tier": "deep_cut",
+      "detail": "E_n(x): Appell sequence generating alternating power sums."
+    },
+    {
+      "canonical": "Fibonacci Polynomial",
+      "tier": "rare",
+      "detail": "F_n(x) = x F_{n-1}(x) + F_{n-2}(x), evaluating to Fibonacci numbers at x = 1."
+    }
+  ]
+}

@@ -2,80 +2,76 @@
   "id": "num-abundant",
   "pack": "numbers",
   "dailySlot": "theory",
-  "title": "Write down an abundant number",
-  "scopeNote": "A positive integer whose proper divisors sum to strictly more than itself (up to 10^12). Odd abundant numbers are Special Prize!",
+  "title": "Name an abundant number (sum of proper divisors > n)",
+  "scopeNote": "A positive integer n whose proper divisors sum to strictly more than n (12, 18, 20, 24, ...; odd abundant starts at 945!).",
   "placeholder": "e.g. 12 or 945",
   "matchMode": "number",
   "rule": "abundant",
-  "sourceLabel": "Computed divisor sum",
+  "expressions": true,
   "tierNotes": {
-    "plankton": "Even multiples of 6 up to 30 (12, 18, 24, 30)",
-    "too_clever": "20 or 36",
-    "schooler": "Other multiples of 6 > 30",
-    "rare": "Even abundant numbers not divisible by 3 (e.g. 40, 56, 70)",
-    "deep_cut": "Weird numbers like 70 or large non-multiples of 3",
-    "krillion": "Odd abundant numbers (smallest is 945)"
+    "plankton": "<= 48",
+    "too_clever": "49..120",
+    "schooler": "121..500",
+    "rare": "501..5000",
+    "deep_cut": "5001..50000 or odd abundant (945)",
+    "krillion": "> 50000 or large odd abundant"
   },
+  "sourceLabel": "Number Theory (verified live)",
   "answers": [
     {
       "canonical": "12",
       "tier": "plankton",
-      "detail": "Proper divisors sum to 16 > 12 (smallest abundant number)."
+      "detail": "1+2+3+4+6 = 16 > 12"
     },
     {
       "canonical": "18",
       "tier": "plankton",
-      "detail": "Proper divisors sum to 21 > 18."
-    },
-    {
-      "canonical": "24",
-      "tier": "plankton",
-      "detail": "Proper divisors sum to 36 > 24."
+      "detail": "1+2+3+6+9 = 21 > 18"
     },
     {
       "canonical": "20",
-      "tier": "too_clever",
-      "detail": "Proper divisors sum to 22 > 20 (smallest not divisible by 3)."
-    },
-    {
-      "canonical": "36",
-      "tier": "too_clever",
-      "detail": "Proper divisors sum to 55 > 36."
-    },
-    {
-      "canonical": "48",
-      "tier": "schooler",
-      "detail": "Proper divisors sum to 76 > 48."
+      "tier": "plankton",
+      "detail": "1+2+4+5+10 = 22 > 20"
     },
     {
       "canonical": "60",
+      "tier": "too_clever",
+      "detail": "proper divisors sum to 108"
+    },
+    {
+      "canonical": "72",
+      "tier": "too_clever",
+      "detail": "proper divisors sum to 123"
+    },
+    {
+      "canonical": "180",
       "tier": "schooler",
-      "detail": "Proper divisors sum to 108 > 60."
+      "detail": "proper divisors sum to 366"
     },
     {
-      "canonical": "40",
+      "canonical": "360",
+      "tier": "schooler",
+      "detail": "proper divisors sum to 810"
+    },
+    {
+      "canonical": "720",
       "tier": "rare",
-      "detail": "Proper divisors sum to 50 > 40."
-    },
-    {
-      "canonical": "56",
-      "tier": "rare",
-      "detail": "Proper divisors sum to 64 > 56."
-    },
-    {
-      "canonical": "70",
-      "tier": "deep_cut",
-      "detail": "Smallest weird number: abundant (sum 74) but not semiperfect."
+      "detail": "proper divisors sum to 1698"
     },
     {
       "canonical": "945",
-      "tier": "krillion",
-      "detail": "945 = 3^3 * 5 * 7: the smallest odd abundant number."
+      "tier": "deep_cut",
+      "detail": "Smallest odd abundant number!"
     },
     {
       "canonical": "1575",
+      "tier": "deep_cut",
+      "detail": "Second odd abundant number"
+    },
+    {
+      "canonical": "5355",
       "tier": "krillion",
-      "detail": "1575 = 3^2 * 5^2 * 7: the 2nd odd abundant number."
+      "detail": "Odd abundant > 5000"
     }
   ]
 }

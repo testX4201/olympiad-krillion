@@ -312,5 +312,13 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('centered_square'), '42').status).toBe('rejected');
     expect(matchAnswer(numPrompt('automorphic'), '376').status).toBe('accepted');
     expect(matchAnswer(numPrompt('automorphic'), '377').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('abundant'), '12').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('abundant'), '14').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('tribonacci'), '44').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('tribonacci'), '45').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('octagonal'), '65').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('octagonal'), '66').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sum_of_two_cubes'), '1729').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sum_of_two_cubes'), '10').status).toBe('rejected');
   });
 });

@@ -1,0 +1,198 @@
+{
+  "id": "named-math-website-community",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a famous math website, database, or online community",
+  "scopeNote": "Sites mathematicians and olympiad students actually use (AoPS, OEIS, MathOverflow, Math StackExchange, arXiv, Project Euler, Desmos, GeoGebra, Brilliant, etc.).",
+  "placeholder": "e.g. AoPS, OEIS, or Project Euler",
+  "matchMode": "text",
+  "sourceLabel": "Math Culture & Web",
+  "answers": [
+    {
+      "canonical": "Art of Problem Solving",
+      "tier": "plankton",
+      "detail": "AoPS: the hub of math olympiad forums, wiki, Alcumus, and classes.",
+      "aliases": [
+        "AoPS"
+      ]
+    },
+    {
+      "canonical": "Khan Academy",
+      "tier": "plankton",
+      "detail": "Free online math video & practice platform."
+    },
+    {
+      "canonical": "Desmos",
+      "tier": "plankton",
+      "detail": "Interactive online graphing calculator."
+    },
+    {
+      "canonical": "WolframAlpha",
+      "tier": "plankton",
+      "detail": "Computational knowledge engine by Wolfram Research.",
+      "aliases": [
+        "Wolfram Alpha"
+      ]
+    },
+    {
+      "canonical": "GeoGebra",
+      "tier": "plankton",
+      "detail": "Interactive geometry, algebra, and olympiad diagram tool."
+    },
+    {
+      "canonical": "Brilliant",
+      "tier": "too_clever",
+      "detail": "Interactive STEM problem-solving platform.",
+      "aliases": [
+        "Brilliant.org"
+      ]
+    },
+    {
+      "canonical": "Project Euler",
+      "tier": "too_clever",
+      "detail": "Classic collection of 900+ computational math & programming problems."
+    },
+    {
+      "canonical": "OEIS",
+      "tier": "too_clever",
+      "detail": "On-Line Encyclopedia of Integer Sequences founded by Neil Sloane."
+    },
+    {
+      "canonical": "arXiv",
+      "tier": "too_clever",
+      "detail": "Open-access preprint repository for mathematics, physics, and CS."
+    },
+    {
+      "canonical": "Math StackExchange",
+      "tier": "too_clever",
+      "detail": "Q&A site for math students and enthusiasts.",
+      "aliases": [
+        "MSE",
+        "Math.SE"
+      ]
+    },
+    {
+      "canonical": "MathOverflow",
+      "tier": "schooler",
+      "detail": "Research-level Q&A site for professional mathematicians.",
+      "aliases": [
+        "MO"
+      ]
+    },
+    {
+      "canonical": "Wolfram MathWorld",
+      "tier": "schooler",
+      "detail": "Eric Weisstein's online mathematics encyclopedia.",
+      "aliases": [
+        "MathWorld"
+      ]
+    },
+    {
+      "canonical": "Overleaf",
+      "tier": "schooler",
+      "detail": "Collaborative cloud LaTeX editor."
+    },
+    {
+      "canonical": "IMO Official",
+      "tier": "schooler",
+      "detail": "imo-official.org: complete database of IMO results, teams, and medalists.",
+      "aliases": [
+        "imo-official.org"
+      ]
+    },
+    {
+      "canonical": "3Blue1Brown",
+      "tier": "schooler",
+      "detail": "Grant Sanderson's visual math video site & Manim ecosystem."
+    },
+    {
+      "canonical": "Numberphile",
+      "tier": "schooler",
+      "detail": "Brady Haran's YouTube channel featuring mathematicians."
+    },
+    {
+      "canonical": "Quanta Magazine",
+      "tier": "schooler",
+      "detail": "Simons Foundation science and math journalism site."
+    },
+    {
+      "canonical": "ProofWiki",
+      "tier": "rare",
+      "detail": "Collaborative compendium of formal step-by-step mathematical proofs."
+    },
+    {
+      "canonical": "Cut the Knot",
+      "tier": "rare",
+      "detail": "Alexander Bogomolny's classic interactive olympiad/recreational math site."
+    },
+    {
+      "canonical": "nLab",
+      "tier": "rare",
+      "detail": "Wiki for higher category theory, homotopy theory, and mathematical physics."
+    },
+    {
+      "canonical": "Polymath Project",
+      "tier": "rare",
+      "detail": "Tim Gowers's massively collaborative online math research platform.",
+      "aliases": [
+        "Polymath"
+      ]
+    },
+    {
+      "canonical": "Evan Chen's Website",
+      "tier": "rare",
+      "detail": "web.evanchen.cc: OTIS, Napkin, handouts, and olympiad advice.",
+      "aliases": [
+        "evanchen.cc",
+        "OTIS"
+      ]
+    },
+    {
+      "canonical": "Encyclopedia of Triangle Centers",
+      "tier": "deep_cut",
+      "detail": "Clark Kimberling's ETC cataloging 60,000+ triangle centers.",
+      "aliases": [
+        "ETC"
+      ]
+    },
+    {
+      "canonical": "LMFDB",
+      "tier": "deep_cut",
+      "detail": "L-functions and Modular Forms Database."
+    },
+    {
+      "canonical": "Stacks Project",
+      "tier": "deep_cut",
+      "detail": "Johan de Jong's open-source algebraic geometry textbook wiki."
+    },
+    {
+      "canonical": "MathGenealogy",
+      "tier": "deep_cut",
+      "detail": "Mathematics Genealogy Project tracking PhD advisor-student trees.",
+      "aliases": [
+        "Mathematics Genealogy Project"
+      ]
+    },
+    {
+      "canonical": "Erdős Problems",
+      "tier": "krillion",
+      "detail": "Thomas Bloom's curated tracker of Paul Erdős's open and solved problems.",
+      "aliases": [
+        "erdosproblems.com"
+      ]
+    },
+    {
+      "canonical": "Zulip Lean",
+      "tier": "krillion",
+      "detail": "Leanprover Zulip chat coordinating mathlib formalization.",
+      "aliases": [
+        "Lean Zulip"
+      ]
+    },
+    {
+      "canonical": "MathSciNet",
+      "tier": "krillion",
+      "detail": "AMS bibliographic database of mathematical reviews."
+    }
+  ]
+}

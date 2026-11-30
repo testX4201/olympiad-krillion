@@ -711,4 +711,56 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n}² = ${sq}, ending in ${s} (mod 10^${len}).`);
     },
   },
+
+  tribonacci: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive Tribonacci numbers start at 1 (1, 1, 2, 4, 7, 13, 24, 44, …).');
+      let a = 1n, b = 1n, c = 2n, idx = 3;
+      if (n === 1n) return yes('plankton', 'T_1 = T_2 = 1.');
+      if (n === 2n) return yes('plankton', 'T_3 = 2.');
+      while (c < n) { const nxt = a + b + c; a = b; b = c; c = nxt; idx++; }
+      if (c !== n) return no(`${n} is not a Tribonacci number (nearest above is ${c}).`);
+      const tier: Tier = idx <= 6 ? 'plankton' : idx <= 8 ? 'too_clever' : idx <= 11 ? 'schooler' : idx <= 16 ? 'rare' : idx <= 24 ? 'deep_cut' : 'krillion';
+      return yes(tier, `T_${idx} = ${n} (each term is the sum of the previous three).`);
+    },
+  },
+
+  octagonal: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Octagonal numbers start at 1 (1, 8, 21, 40, 65, 96, …).');
+      // n = k(3k - 2) => 3k^2 - 2k - n = 0 => disc = 4 + 12n = 4(3n + 1)
+      const d = 3n * n + 1n;
+      const r = isqrt(d);
+      if (r * r !== d || (1n + r) % 3n !== 0n) return no(`${n} is not an octagonal number k(3k − 2).`);
+      const k = (1n + r) / 3n;
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 7n ? 'too_clever' : k <= 14n ? 'schooler' : k <= 35n ? 'rare' : k <= 100n ? 'deep_cut' : 'krillion';
+      return yes(tier, `O_${k} = ${k}(3·${k} − 2) = ${n}.`);
+    },
+  },
+
+  sum_of_two_cubes: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Smallest sum of two positive cubes is 1³ + 1³ = 2.');
+      const pairs: [bigint, bigint][] = [];
+      let a = 1n;
+      while (2n * a * a * a <= n) {
+        const rem = n - a * a * a;
+        // integer cube root of rem via Newton's method
+        let b = BigInt(Math.round(Math.cbrt(Number(rem))));
+        if (b < 1n) b = 1n;
+        while ((b + 1n) ** 3n <= rem) b++;
+        while (b ** 3n > rem && b > 1n) b--;
+        if (b >= a && b ** 3n === rem) pairs.push([a, b]);
+        a++;
+      }
+      if (!pairs.length) return no(`${n} cannot be written as a³ + b³ with positive integers a, b.`);
+      const rep = pairs.map(([x, y]) => `${x}³ + ${y}³`).join(' = ');
+      const tier: Tier = pairs.length >= 2 ? 'krillion'
+        : n <= 35n ? 'plankton' : n <= 135n ? 'too_clever' : n <= 1000n ? 'schooler' : n <= 10000n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${rep}${pairs.length >= 2 ? ' (taxicab number!)' : ''}.`);
+    },
+  },
 };

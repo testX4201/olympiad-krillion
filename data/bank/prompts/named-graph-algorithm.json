@@ -1,0 +1,190 @@
+{
+  "id": "named-graph-algorithm",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named graph algorithm",
+  "scopeNote": "Classic graph traversal, shortest path, spanning tree, flow, and matching algorithms (BFS, DFS, Dijkstra, Kruskal, Prim, Bellman-Ford, Floyd-Warshall, Dinic, etc.).",
+  "placeholder": "e.g. Dijkstra's algorithm or Kruskal's algorithm",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "algorithm"
+  ],
+  "sourceLabel": "Graph Algorithms",
+  "answers": [
+    {
+      "canonical": "Breadth-First Search",
+      "tier": "plankton",
+      "detail": "Layer-by-layer unweighted shortest-path traversal.",
+      "aliases": [
+        "BFS"
+      ]
+    },
+    {
+      "canonical": "Depth-First Search",
+      "tier": "plankton",
+      "detail": "Recursive backtracking graph traversal.",
+      "aliases": [
+        "DFS"
+      ]
+    },
+    {
+      "canonical": "Dijkstra's Algorithm",
+      "tier": "plankton",
+      "detail": "Single-source shortest paths with nonnegative edge weights.",
+      "aliases": [
+        "Dijkstra"
+      ]
+    },
+    {
+      "canonical": "Kruskal's Algorithm",
+      "tier": "too_clever",
+      "detail": "Greedy MST sorting edges by weight with Disjoint Set Union.",
+      "aliases": [
+        "Kruskal"
+      ]
+    },
+    {
+      "canonical": "Prim's Algorithm",
+      "tier": "too_clever",
+      "detail": "Greedy MST growing a single tree from a start vertex.",
+      "aliases": [
+        "Prim"
+      ]
+    },
+    {
+      "canonical": "Bellman-Ford",
+      "tier": "too_clever",
+      "detail": "Single-source shortest paths handling negative edge weights and cycle detection."
+    },
+    {
+      "canonical": "Floyd-Warshall",
+      "tier": "too_clever",
+      "detail": "O(V^3) dynamic programming for all-pairs shortest paths."
+    },
+    {
+      "canonical": "Topological Sort",
+      "tier": "too_clever",
+      "detail": "Linear ordering of vertices in a DAG.",
+      "aliases": [
+        "Toposort"
+      ]
+    },
+    {
+      "canonical": "A* Search",
+      "tier": "schooler",
+      "detail": "Heuristic-guided shortest path search.",
+      "aliases": [
+        "A*"
+      ]
+    },
+    {
+      "canonical": "Ford-Fulkerson",
+      "tier": "schooler",
+      "detail": "Augmenting-path method for maximum network flow."
+    },
+    {
+      "canonical": "Edmonds-Karp",
+      "tier": "schooler",
+      "detail": "BFS-based Ford-Fulkerson running in O(VE^2)."
+    },
+    {
+      "canonical": "Kahn's Algorithm",
+      "tier": "schooler",
+      "detail": "Queue-based in-degree-zero topological sorting."
+    },
+    {
+      "canonical": "Kosaraju's Algorithm",
+      "tier": "schooler",
+      "detail": "Two-pass DFS finding strongly connected components.",
+      "aliases": [
+        "Kosaraju"
+      ]
+    },
+    {
+      "canonical": "Tarjan's Algorithm",
+      "tier": "schooler",
+      "detail": "Single-pass DFS low-link algorithm for SCCs, bridges, and articulation points.",
+      "aliases": [
+        "Tarjan"
+      ]
+    },
+    {
+      "canonical": "Dinic's Algorithm",
+      "tier": "rare",
+      "detail": "Level-graph blocking-flow max-flow algorithm in O(V^2 E).",
+      "aliases": [
+        "Dinitz"
+      ]
+    },
+    {
+      "canonical": "Hungarian Algorithm",
+      "tier": "rare",
+      "detail": "Kuhn-Munkres O(n^3) minimum-weight bipartite matching.",
+      "aliases": [
+        "Kuhn-Munkres"
+      ]
+    },
+    {
+      "canonical": "Hopcroft-Karp",
+      "tier": "rare",
+      "detail": "O(E sqrt(V)) maximum cardinality bipartite matching."
+    },
+    {
+      "canonical": "Hierholzer's Algorithm",
+      "tier": "rare",
+      "detail": "Linear-time construction of an Eulerian circuit.",
+      "aliases": [
+        "Hierholzer"
+      ]
+    },
+    {
+      "canonical": "Johnson's Algorithm",
+      "tier": "rare",
+      "detail": "Reweighting sparse graphs with Bellman-Ford + Dijkstra for all-pairs shortest paths."
+    },
+    {
+      "canonical": "Borůvka's Algorithm",
+      "tier": "deep_cut",
+      "detail": "1926 parallel-friendly MST algorithm merging each component's lightest outgoing edge.",
+      "aliases": [
+        "Boruvka"
+      ]
+    },
+    {
+      "canonical": "Blossom Algorithm",
+      "tier": "deep_cut",
+      "detail": "Jack Edmonds's polynomial-time maximum matching in general non-bipartite graphs.",
+      "aliases": [
+        "Edmonds' blossom algorithm"
+      ]
+    },
+    {
+      "canonical": "Push-Relabel",
+      "tier": "deep_cut",
+      "detail": "Preflow-push max-flow algorithm maintaining height labels.",
+      "aliases": [
+        "Goldberg-Tarjan"
+      ]
+    },
+    {
+      "canonical": "SPFA",
+      "tier": "deep_cut",
+      "detail": "Shortest Path Faster Algorithm: queue-optimized Bellman-Ford."
+    },
+    {
+      "canonical": "Bron-Kerbosch",
+      "tier": "krillion",
+      "detail": "Recursive backtracking algorithm listing all maximal cliques."
+    },
+    {
+      "canonical": "Christofides Algorithm",
+      "tier": "krillion",
+      "detail": "1.5-approximation for metric Traveling Salesman Problem using MST + min matching."
+    },
+    {
+      "canonical": "Karger's Algorithm",
+      "tier": "krillion",
+      "detail": "Randomized edge-contraction algorithm for global minimum cut."
+    }
+  ]
+}
