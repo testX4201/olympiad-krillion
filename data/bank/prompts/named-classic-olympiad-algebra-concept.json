@@ -1,0 +1,262 @@
+{
+  "id": "named-classic-olympiad-algebra-concept",
+  "title": "Name a classic concept, tool, or theorem in olympiad algebra",
+  "scopeNote": "Core AMC/AIME/USAMO/IMO algebra tools from AM-GM and Vieta to Homogenization, Smoothing, and Schur's Inequality.",
+  "placeholder": "e.g. AM-GM Inequality, Cauchy-Schwarz, Vieta's Formulas...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "AM-GM Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "am-gm",
+        "am gm"
+      ],
+      "detail": "Arithmetic mean ≥ geometric mean for nonnegative reals."
+    },
+    {
+      "canonical": "Cauchy-Schwarz Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "cauchy-schwarz",
+        "cs"
+      ],
+      "detail": "(∑ a_i²)(∑ b_i²) ≥ (∑ a_i b_i)²."
+    },
+    {
+      "canonical": "Vieta's Formulas",
+      "tier": "plankton",
+      "aliases": [
+        "vieta",
+        "vietas"
+      ],
+      "detail": "Links elementary symmetric sums of polynomial roots to coefficients."
+    },
+    {
+      "canonical": "Functional Equation",
+      "tier": "plankton",
+      "aliases": [
+        "fe"
+      ],
+      "detail": "Equation whose unknown is a function f (e.g. f(x+y)=f(x)+f(y))."
+    },
+    {
+      "canonical": "Quadratic Formula",
+      "tier": "plankton",
+      "aliases": [
+        "discriminant"
+      ],
+      "detail": "x = (−b ± √(b² − 4ac))/(2a)."
+    },
+    {
+      "canonical": "Remainder Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "factor theorem"
+      ],
+      "detail": "Remainder of P(x) mod (x − a) equals P(a)."
+    },
+    {
+      "canonical": "Telescoping Sum",
+      "tier": "plankton",
+      "aliases": [
+        "telescoping"
+      ],
+      "detail": "Intermediate terms cancel pairwise."
+    },
+    {
+      "canonical": "Titu's Lemma",
+      "tier": "too_clever",
+      "aliases": [
+        "engel form",
+        "cauchy-schwarz engel form"
+      ],
+      "detail": "∑ a_i²/b_i ≥ (∑ a_i)² / (∑ b_i) for positive b_i."
+    },
+    {
+      "canonical": "Jensen's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "jensen",
+        "convexity"
+      ],
+      "detail": "For convex f, f((x_1+…+x_n)/n) ≤ (f(x_1)+…+f(x_n))/n."
+    },
+    {
+      "canonical": "Rearrangement Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "rearrangement"
+      ],
+      "detail": "Similarly sorted arrays maximize ∑ a_i b_i; oppositely sorted minimize it."
+    },
+    {
+      "canonical": "Power Mean Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "qm-am-gm-hm",
+        "rms-am-gm-hm"
+      ],
+      "detail": "QM ≥ AM ≥ GM ≥ HM."
+    },
+    {
+      "canonical": "Homogenization",
+      "tier": "too_clever",
+      "aliases": [
+        "homogenizing"
+      ],
+      "detail": "Using a constraint like abc = 1 or a + b + c = 3 to make every term the same degree."
+    },
+    {
+      "canonical": "Normalization",
+      "tier": "too_clever",
+      "aliases": [
+        "scaling wlog"
+      ],
+      "detail": "Setting a + b + c = 1 or abc = 1 in a homogeneous inequality."
+    },
+    {
+      "canonical": "Lagrange Interpolation",
+      "tier": "too_clever",
+      "aliases": [
+        "polynomial interpolation"
+      ],
+      "detail": "Unique degree ≤ n polynomial matching n + 1 points."
+    },
+    {
+      "canonical": "Cauchy's Functional Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "cauchy fe"
+      ],
+      "detail": "f(x + y) = f(x) + f(y) — linear over Q (and over R if bounded/monotone/continuous)."
+    },
+    {
+      "canonical": "Injective Function",
+      "tier": "plankton",
+      "aliases": [
+        "injective",
+        "one-to-one"
+      ],
+      "detail": "f(a) = f(b) ⇒ a = b — key first step in almost every IMO functional equation!"
+    },
+    {
+      "canonical": "Surjective Function",
+      "tier": "plankton",
+      "aliases": [
+        "surjective",
+        "onto"
+      ],
+      "detail": "Every value in the codomain is hit by f — lets you plug in f(x) = 0!"
+    },
+    {
+      "canonical": "Schur's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "schur"
+      ],
+      "detail": "∑ x^r(x − y)(x − z) ≥ 0 for nonnegative x, y, z and r > 0."
+    },
+    {
+      "canonical": "Hölder's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "holder's inequality",
+        "holder"
+      ],
+      "detail": "Multi-variable generalization of Cauchy-Schwarz — crushes cyclic radical inequalities!"
+    },
+    {
+      "canonical": "Chebyshev's Sum Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "chebyshev inequality"
+      ],
+      "detail": "Same-sorted sequences satisfy n ∑ a_i b_i ≥ (∑ a_i)(∑ b_i)."
+    },
+    {
+      "canonical": "Muirhead's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "bunching",
+        "majorization"
+      ],
+      "detail": "Symmetric sum [a] ≥ [b] whenever exponent vector a majorizes b!"
+    },
+    {
+      "canonical": "Smoothing",
+      "tier": "schooler",
+      "aliases": [
+        "mixing variables",
+        "sturm's method"
+      ],
+      "detail": "Moving two variables closer together (or to the boundary) while preserving their sum or product."
+    },
+    {
+      "canonical": "Ravi Substitution",
+      "tier": "schooler",
+      "aliases": [
+        "ravi sub"
+      ],
+      "detail": "a = y + z, b = z + x, c = x + y for triangle side inequalities."
+    },
+    {
+      "canonical": "Tangent Line Trick",
+      "tier": "schooler",
+      "aliases": [
+        "tangent line method"
+      ],
+      "detail": "Bounding f(x) ≥ mx + b at the equality point to prove ∑ f(x_i) ≥ const!"
+    },
+    {
+      "canonical": "Newton's Sums",
+      "tier": "schooler",
+      "aliases": [
+        "newton's identities"
+      ],
+      "detail": "Computes power sums ∑ r_i^k from polynomial coefficients."
+    },
+    {
+      "canonical": "SOS Method",
+      "tier": "rare",
+      "aliases": [
+        "sum of squares"
+      ],
+      "detail": "Rewriting a symmetric inequality as S_a(b−c)² + S_b(c−a)² + S_c(a−b)² ≥ 0!"
+    },
+    {
+      "canonical": "Karamata's Inequality",
+      "tier": "rare",
+      "aliases": [
+        "majorization inequality"
+      ],
+      "detail": "Convexity + majorization: if a ≻ b then ∑ f(a_i) ≥ ∑ f(b_i)!"
+    },
+    {
+      "canonical": "Abel Summation",
+      "tier": "rare",
+      "aliases": [
+        "summation by parts"
+      ],
+      "detail": "Discrete integration by parts for olympiad sums and inequalities."
+    },
+    {
+      "canonical": "u-v-w Method",
+      "tier": "deep_cut",
+      "aliases": [
+        "uvw"
+      ],
+      "detail": "Fixing u = (a+b+c)/3 and v² = (ab+bc+ca)/3 reduces symmetric 3-var inequalities to extremal w = abc!"
+    },
+    {
+      "canonical": "Popoviciu's Inequality",
+      "tier": "krillion",
+      "aliases": [
+        "popoviciu"
+      ],
+      "detail": "For convex f, f(a)+f(b)+f(c)+3f((a+b+c)/3) ≥ 2[f((a+b)/2)+f((b+c)/2)+f((c+a)/2)]!"
+    }
+  ]
+}

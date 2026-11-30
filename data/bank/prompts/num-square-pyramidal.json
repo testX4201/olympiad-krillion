@@ -1,0 +1,87 @@
+{
+  "id": "num-square-pyramidal",
+  "title": "Write down a square pyramidal number (1² + 2² + … + k²)",
+  "scopeNote": "Sum of the first k squares: k(k+1)(2k+1)/6 (1, 5, 14, 30, 55, 91, 140, …). 4900 = 70² is the legendary Cannonball Krillion!",
+  "placeholder": "e.g. 5, 14, 30, 55, 91, 4900...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "square_pyramidal",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 4 (1, 5, 14, 30)",
+    "too_clever": "5 ≤ k ≤ 8 (55, 91, 140, 204)",
+    "schooler": "9 ≤ k ≤ 15 (285, 385, 506, …)",
+    "rare": "16 ≤ k ≤ 40",
+    "deep_cut": "41 ≤ k ≤ 150",
+    "krillion": "k > 150 or k = 24 (4900 = 70²!)"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1²."
+    },
+    {
+      "canonical": "5",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1² + 2²."
+    },
+    {
+      "canonical": "14",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1² + 2² + 3²."
+    },
+    {
+      "canonical": "30",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1² + 2² + 3² + 4²."
+    },
+    {
+      "canonical": "55",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "1² + … + 5² (also F_10 and T_10!)."
+    },
+    {
+      "canonical": "91",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "1² + … + 6²."
+    },
+    {
+      "canonical": "204",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "1² + … + 8² (squares on an 8×8 chessboard!)."
+    },
+    {
+      "canonical": "385",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "1² + … + 10²."
+    },
+    {
+      "canonical": "2870",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "1² + … + 20²."
+    },
+    {
+      "canonical": "338350",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "1² + … + 100²."
+    },
+    {
+      "canonical": "4900",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1² + … + 24² = 70² — the ONLY nontrivial square pyramidal perfect square (Lucas's Cannonball Problem)!"
+    }
+  ]
+}

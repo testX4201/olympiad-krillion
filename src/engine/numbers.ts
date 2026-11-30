@@ -1126,4 +1126,40 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `2^${k} + 1 = ${n}${prime ? ' (Fermat prime!)' : ''}.`);
     },
   },
+
+  fourth_power: {
+    arity: 1, max: 10n ** 32n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive fourth powers start at 1⁴ = 1 (1, 16, 81, 256, 625, …).');
+      const s = isqrt(n);
+      if (s * s !== n) return no(`${n} is not a perfect fourth power n⁴.`);
+      const r = isqrt(s);
+      if (r * r !== s) return no(`${n} = ${s}², but ${s} is not a perfect square.`);
+      const tier: Tier = r <= 4n ? 'plankton' : r <= 8n ? 'too_clever' : r <= 15n ? 'schooler' : r <= 35n ? 'rare' : r <= 100n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${r}⁴ = ${n}.`);
+    },
+  },
+
+  square_pyramidal: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Square pyramidal numbers 1² + 2² + … + k² start at 1 (1, 5, 14, 30, 55, …).');
+      const target = 6n * n;
+      let lo = 1n, hi = 1n;
+      while (hi * (hi + 1n) * (2n * hi + 1n) < target) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const val = mid * (mid + 1n) * (2n * mid + 1n);
+        if (val === target) {
+          const cannon = mid === 24n;
+          const tier: Tier = cannon ? 'krillion'
+            : mid <= 4n ? 'plankton' : mid <= 8n ? 'too_clever' : mid <= 15n ? 'schooler' : mid <= 40n ? 'rare' : mid <= 150n ? 'deep_cut' : 'krillion';
+          return yes(tier, `1² + 2² + … + ${mid}² = ${n}${cannon ? ' = 70² (Lucas Cannonball coincidence!)' : ''}.`);
+        }
+        if (val < target) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} is not a square pyramidal number k(k+1)(2k+1)/6.`);
+    },
+  },
 };

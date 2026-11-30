@@ -368,5 +368,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('prime_3_mod_4'), '165').status).toBe('rejected');
     expect(matchAnswer(numPrompt('power_of_two_plus_one'), '65537').status).toBe('accepted');
     expect(matchAnswer(numPrompt('power_of_two_plus_one'), '65536').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('fourth_power'), '14641').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('fourth_power'), '14642').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_pyramidal'), '4900').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_pyramidal'), '4901').status).toBe('rejected');
   });
 });

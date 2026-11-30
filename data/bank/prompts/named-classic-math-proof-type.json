@@ -265,6 +265,15 @@
         "glazer proof"
       ],
       "detail": "Using non-principal ultrafilters (e.g. Hindman's theorem or Arrow's theorem in 10 lines!)."
+    },
+    {
+      "canonical": "Pigeonhole Proof",
+      "tier": "plankton",
+      "aliases": [
+        "pigeonhole principle",
+        "php proof"
+      ],
+      "detail": "Proving existence of a collision or match by counting pigeons vs holes."
     }
   ]
 }

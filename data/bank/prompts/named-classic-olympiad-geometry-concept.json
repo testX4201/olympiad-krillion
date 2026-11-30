@@ -1,0 +1,269 @@
+{
+  "id": "named-classic-olympiad-geometry-concept",
+  "title": "Name a classic concept or configuration in olympiad geometry",
+  "scopeNote": "Core synthetic & bash geometry staples (e.g. Cyclic Quadrilateral, Power of a Point, Radical Axis, Spiral Similarity, Inversion).",
+  "placeholder": "e.g. Cyclic Quadrilateral, Power of a Point, Spiral Similarity...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Cyclic Quadrilateral",
+      "tier": "plankton",
+      "aliases": [
+        "cyclic quad",
+        "concyclic points"
+      ],
+      "detail": "Four vertices on a circle — opposite angles sum to 180°."
+    },
+    {
+      "canonical": "Power of a Point",
+      "tier": "plankton",
+      "aliases": [
+        "pop"
+      ],
+      "detail": "PA · PB = PC · PD = PT² for chords, secants, and tangents."
+    },
+    {
+      "canonical": "Radical Axis",
+      "tier": "too_clever",
+      "aliases": [
+        "radical center"
+      ],
+      "detail": "Line of equal power to two circles; three pairwise radical axes concur at the radical center!"
+    },
+    {
+      "canonical": "Incenter",
+      "tier": "plankton",
+      "aliases": [
+        "incircle center"
+      ],
+      "detail": "Intersection of internal angle bisectors."
+    },
+    {
+      "canonical": "Circumcenter",
+      "tier": "plankton",
+      "aliases": [
+        "circumcircle center"
+      ],
+      "detail": "Intersection of perpendicular bisectors."
+    },
+    {
+      "canonical": "Orthocenter",
+      "tier": "plankton",
+      "aliases": [
+        "altitude intersection"
+      ],
+      "detail": "Intersection of the three altitudes."
+    },
+    {
+      "canonical": "Centroid",
+      "tier": "plankton",
+      "aliases": [
+        "center of mass"
+      ],
+      "detail": "Intersection of the three medians, dividing each 2:1."
+    },
+    {
+      "canonical": "Nine-Point Circle",
+      "tier": "too_clever",
+      "aliases": [
+        "feuerbach circle",
+        "euler circle"
+      ],
+      "detail": "Passes through side midpoints, altitude feet, and Euler midpoints."
+    },
+    {
+      "canonical": "Euler Line",
+      "tier": "too_clever",
+      "aliases": [
+        "ohg line"
+      ],
+      "detail": "Line through O, G, N, H with HG = 2 GO."
+    },
+    {
+      "canonical": "Simson Line",
+      "tier": "too_clever",
+      "aliases": [
+        "wallace-simson line"
+      ],
+      "detail": "Feet of perpendiculars from P to sides of ABC are collinear iff P lies on (ABC)."
+    },
+    {
+      "canonical": "Ceva's Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "ceva",
+        "trig ceva"
+      ],
+      "detail": "Product of ratios = 1 iff three cevians concur."
+    },
+    {
+      "canonical": "Menelaus's Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "menelaus"
+      ],
+      "detail": "Signed product of ratios = −1 iff three sideline points are collinear."
+    },
+    {
+      "canonical": "Ptolemy's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "ptolemy"
+      ],
+      "detail": "AC · BD = AB · CD + BC · DA iff ABCD is cyclic."
+    },
+    {
+      "canonical": "Angle Bisector Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "internal angle bisector theorem"
+      ],
+      "detail": "BD / DC = AB / AC."
+    },
+    {
+      "canonical": "Homothety",
+      "tier": "too_clever",
+      "aliases": [
+        "dilation",
+        "central similarity"
+      ],
+      "detail": "Scaling from a fixed center — maps circles to tangent circles!"
+    },
+    {
+      "canonical": "Spiral Similarity",
+      "tier": "schooler",
+      "aliases": [
+        "rotational homothety",
+        "miquel point"
+      ],
+      "detail": "Rotation + scaling pairing two segments AB → CD; always comes in dual pairs!"
+    },
+    {
+      "canonical": "Inversion",
+      "tier": "schooler",
+      "aliases": [
+        "circle inversion",
+        "sqrt(bc) inversion"
+      ],
+      "detail": "OP · OP' = R² swaps circles through O with straight lines."
+    },
+    {
+      "canonical": "Incenter-Excenter Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "fact 5",
+        "trillium theorem"
+      ],
+      "detail": "Midpoint M of arc BC satisfies MB = MC = MI = MI_A!"
+    },
+    {
+      "canonical": "Symmedian",
+      "tier": "schooler",
+      "aliases": [
+        "symmedian point",
+        "lemoine point"
+      ],
+      "detail": "Isogonal of a median; meets (ABC) at the tangent intersection's ray."
+    },
+    {
+      "canonical": "Harmonic Bundle",
+      "tier": "schooler",
+      "aliases": [
+        "harmonic quadrilateral",
+        "cross-ratio"
+      ],
+      "detail": "Four collinear points (A, B; C, D) = −1 — preserved under every projection!"
+    },
+    {
+      "canonical": "Pole and Polar",
+      "tier": "schooler",
+      "aliases": [
+        "la hire's theorem",
+        "brokard's theorem"
+      ],
+      "detail": "Projective duality between points and lines with respect to a circle."
+    },
+    {
+      "canonical": "Pascal's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "pascal's hexagram"
+      ],
+      "detail": "Opposite sides of a hexagon inscribed in a conic meet in 3 collinear points!"
+    },
+    {
+      "canonical": "Desargues's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "desargues"
+      ],
+      "detail": "Two triangles are perspective from a point iff they are perspective from a line."
+    },
+    {
+      "canonical": "Directed Angles",
+      "tier": "schooler",
+      "aliases": [
+        "directed angle chasing"
+      ],
+      "detail": "Modulo 180° angles eliminating acute/obtuse configuration casework."
+    },
+    {
+      "canonical": "Orthocenter Reflection",
+      "tier": "too_clever",
+      "aliases": [
+        "reflection of orthocenter"
+      ],
+      "detail": "Reflections of H across sides and side midpoints all lie on the circumcircle (ABC)!"
+    },
+    {
+      "canonical": "Mixtilinear Incircle",
+      "tier": "rare",
+      "aliases": [
+        "mixtilinear"
+      ],
+      "detail": "Internally tangent to AB, AC, and (ABC) — touchpoint line passes through I!"
+    },
+    {
+      "canonical": "Isogonal Conjugate",
+      "tier": "schooler",
+      "aliases": [
+        "isogonal conjugates"
+      ],
+      "detail": "Reflecting AP, BP, CP across angle bisectors concurs at P* (e.g. O and H!)."
+    },
+    {
+      "canonical": "Butterfly Theorem",
+      "tier": "rare",
+      "aliases": [
+        "butterfly"
+      ],
+      "detail": "Through midpoint M of chord PQ, two chords AB and CD cut PQ at X, Y with MX = MY!"
+    },
+    {
+      "canonical": "Feuerbach's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "feuerbach point"
+      ],
+      "detail": "The nine-point circle is tangent to the incircle and all three excircles!"
+    },
+    {
+      "canonical": "Sharky-Devil Point",
+      "tier": "deep_cut",
+      "aliases": [
+        "sharky devil"
+      ],
+      "detail": "Second intersection of (ABC) with the circumcircle of the intouch/mixtilinear configuration!"
+    },
+    {
+      "canonical": "Poncelet's Porism",
+      "tier": "krillion",
+      "aliases": [
+        "poncelet closure theorem"
+      ],
+      "detail": "If one n-gon is simultaneously inscribed in conic C and circumscribed about conic D, infinitely many are!"
+    }
+  ]
+}
