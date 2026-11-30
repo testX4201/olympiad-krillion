@@ -259,6 +259,23 @@
         "conway doomsday"
       ],
       "detail": "John Conway's 4/4, 6/6, 8/8, 10/10, 12/12 weekday anchors for mental calendar calculation!"
+    },
+    {
+      "canonical": "Mathematics Awareness Month",
+      "tier": "schooler",
+      "aliases": [
+        "math awareness month",
+        "mathematics and statistics awareness month"
+      ],
+      "detail": "Held every April in the US to celebrate math and statistics."
+    },
+    {
+      "canonical": "International Mathematical Olympiad",
+      "tier": "plankton",
+      "aliases": [
+        "imo"
+      ],
+      "detail": "Annual July global championship for high-school math students from 100+ countries."
     }
   ]
 }

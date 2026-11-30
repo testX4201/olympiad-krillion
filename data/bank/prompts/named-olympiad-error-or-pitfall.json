@@ -85,7 +85,8 @@
       "tier": "too_clever",
       "aliases": [
         "missing base case",
-        "bad induction"
+        "bad induction",
+        "faulty induction"
       ],
       "detail": "Induction step works, except the base case fails (like proving all horses are the same color!)."
     },
@@ -114,7 +115,8 @@
       "aliases": [
         "fake wlog",
         "bad wlog",
-        "asymmetric wlog"
+        "asymmetric wlog",
+        "wlog abuse"
       ],
       "detail": "Writing 'WLOG a ≥ b ≥ c' in a cyclic-but-not-symmetric inequality!"
     },
@@ -132,7 +134,9 @@
       "aliases": [
         "forgetting edge cases",
         "missing boundary case",
-        "forgetting n=1"
+        "forgetting n=1",
+        "ignoring cases",
+        "boundary case"
       ],
       "detail": "Missing n = 1, x = 0, collinear points, or degenerate triangles."
     },
@@ -159,7 +163,8 @@
       "tier": "plankton",
       "aliases": [
         "double counting error",
-        "undercounting"
+        "undercounting",
+        "double counting"
       ],
       "detail": "Counting unordered pairs as ordered pairs (or missing symmetry divisions)."
     },

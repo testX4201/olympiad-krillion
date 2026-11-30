@@ -264,6 +264,22 @@
         "chicken mcnugget equation"
       ],
       "detail": "ax + by = n — largest unrepresentable integer is ab − a − b."
+    },
+    {
+      "canonical": "Riemann Functional Equation",
+      "tier": "rare",
+      "aliases": [
+        "zeta functional equation"
+      ],
+      "detail": "Relates ζ(s) to ζ(1 − s), underpinning the symmetry of the critical strip Re(s) = 1/2."
+    },
+    {
+      "canonical": "Bernoulli's Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "bernoulli equation"
+      ],
+      "detail": "Fluid dynamics energy conservation P + ½ρv² + ρgh = const (and also the Bernoulli ODE y' + P(x)y = Q(x)y^n)."
     }
   ]
 }
