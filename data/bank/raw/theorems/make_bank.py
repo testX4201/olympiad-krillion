@@ -177,7 +177,7 @@ def main():
     print("skips:", nskip)
     json.dump({k: sorted([t for t, v in skips.items()], key=str.lower) for k in []}, open("/dev/null", "w")) if False else None
     with open(HERE / "skips.txt", "w") as f:
-        for t, v in sorted(skips.items(), key=str.lower):
+        for t, v in sorted(skips.items(), key=lambda z: z[0].lower()):
             f.write("%s\t%s\n" % (v, t))
 
     if "--write" in sys.argv:

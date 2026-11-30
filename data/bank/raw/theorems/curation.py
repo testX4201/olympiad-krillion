@@ -124,9 +124,32 @@ EXCLUDE = {
     "Dittert conjecture": "conj", "Ross's conjecture": "conj",
 }
 
+# --- geometry pass 1 (from extract scan) ---
+EXCLUDE.update({
+    "Affine plank problem": "conj", "Almost flat manifold": "obj", "Angular defect": "obj",
+    "Flexible polyhedron": "obj", "Homography": "obj", "Mixed volume": "obj",
+    "Transversal (geometry)": "obj", "Supporting hyperplane": "obj", "Wijsman convergence": "obj",
+    "List of trigonometric identities": "gen", "Congruence (geometry)": "obj",
+    "Constructible polygon": "obj", "CORDIC": "algo", "Curve-shortening flow": "obj",
+    "Dévissage": "algo", "Disk covering problem": "conj", "Cartan formula": "gen",
+    "Sylvester's triangle problem": "gen", "Tonelli's theorem (functional analysis)": "field",
+    "Shadowing lemma": "field", "Splitting theorem": "gen", "Poisson summation formula": "field",
+    "Hadamard three-lines theorem": "field", "Intersection theorem": "gen",
+    "Quadratrix of Hippias": "obj", "Thébault's theorem": "gen",
+    "Ekeland's variational principle": "field", "Fenchel's duality theorem": "field",
+    "Fenchel–Moreau theorem": "field", "Moreau's theorem": "field",
+    "M. Riesz extension theorem": "field", "Dieudonné's theorem": "field",
+    "Kachurovskii's theorem": "field", "Hilbert projection theorem": "field",
+    "Bipolar theorem": "field", "Vitali covering lemma": "field",
+    "Hesse's principle of transfer": "gen", "Descartes's theorem": "inbank",
+    "Minkowski's theorem": "inbank-nt", "Erdős–Szekeres theorem": "inbank-combo",
+    "Sperner's lemma": "inbank-combo",
+})
+
 # conj-keep / ok-check / gen-check / misnomer-check entries are NOT excluded: the tag is a
-# review reminder only. Only exact reasons obj/conj/notthm/algo/field/gen/person exclude.
-HARD_REASONS = {"obj", "conj", "notthm", "algo", "field", "gen", "person"}
+# review reminder only. Only hard reasons exclude.
+HARD_REASONS = {"obj", "conj", "notthm", "algo", "field", "gen", "person",
+                "inbank", "inbank-nt", "inbank-combo", "inbank-geo", "inbank-alg", "inbank-ineq"}
 
 
 def is_excluded(title):
@@ -136,20 +159,96 @@ def is_excluded(title):
 
 # ---------- force subject classification ----------
 SUBJECT_OVERRIDES = {
-    # geometric inequalities belong in named-inequality AND geo (cross-listed), primary geo:
+    # geometry-of-numbers -> nt
+    "Minkowski's second theorem": "nt", "Minkowski–Hlawka theorem": "nt",
+    "Blichfeldt's theorem": "nt", "Schinzel's theorem": "nt",
+    # combinatorial results misfiled under geometry categories
+    "Szemerédi–Trotter theorem": "combo", "Tutte homotopy theorem": "combo",
+    "Whitney's planarity criterion": "combo", "Boolean Pythagorean triples problem": "combo",
 }
 
 # ---------- extra prompts an entry should ALSO appear in ----------
-CROSS = {}
+CROSS = {
+    "Radon's theorem": ["combo"],
+}
 
 # ---------- tier overrides (promotions from deep_cut) ----------
-TIER = {}
+TIER = {
+    # geometry promotions (olympiad fame)
+    "British flag theorem": "schooler", "Varignon's theorem": "schooler",
+    "Parallelogram law": "schooler", "Cavalieri's principle": "schooler",
+    "Exterior angle theorem": "schooler", "Geometric mean theorem": "schooler",
+    "Midpoint theorem (triangle)": "schooler",
+    "Brahmagupta theorem": "rare", "Cayley–Bacharach theorem": "rare",
+    "Circle packing theorem": "rare", "Incenter–excenter lemma": "rare",
+    "Gauss–Bonnet theorem": "rare", "Monsky's theorem": "rare", "Fagnano's problem": "rare",
+    "Erdős–Anning theorem": "rare", "Niven's theorem": "rare", "Four vertex theorem": "rare",
+    "Radon's theorem": "rare", "Steinitz's theorem": "rare", "Theorema Egregium": "rare",
+    "Newton's theorem (quadrilateral)": "rare", "Commandino's theorem": "rare",
+    "Five points determine a conic": "rare",
+    "Euler's rotation theorem": "rare", "Jordan curve theorem": "rare",
+    "Pappus's centroid theorem": "rare", "Uniformization theorem": "rare",
+    "Kepler conjecture": "rare", "Happy ending problem": "rare",
+    "Qvist's theorem": "krillion", "Roberts's triangle theorem": "krillion",
+    "Gerbaldi's theorem": "krillion", "Lee Hwa Chung theorem": "krillion",
+    "Longuerre's theorem": "krillion", "Reuschle's theorem": "krillion",
+    "Murakami–Yano formula": "krillion", "Pestov–Ionin theorem": "krillion",
+}
 
 # ---------- hand-written aliases ----------
-ALIASES = {}
+ALIASES = {
+    "Circle packing theorem": ["Koebe-Andreev-Thurston theorem", "KAT theorem"],
+    "Myers's theorem": ["Bonnet-Myers theorem"],
+    "Theorema Egregium": ["Gauss's Theorema Egregium", "Remarkable theorem"],
+    "Pappus's centroid theorem": ["Guldinus theorem", "Pappus-Guldinus theorem"],
+    "Non-squeezing theorem": ["Gromov's non-squeezing theorem"],
+    "Kepler conjecture": ["Hales's theorem", "Kepler-Hales theorem"],
+    "Geometric mean theorem": ["Right triangle altitude theorem", "Altitude-on-hypotenuse theorem"],
+    "Midpoint theorem (triangle)": ["Midline theorem", "Midsegment theorem"],
+    "Petr–Douglas–Neumann theorem": ["PDN theorem"],
+    "Happy ending problem": ["Erdős-Szekeres cups-caps theorem", "Cups-caps theorem"],
+    "Cross's theorem": ["Vecten's theorem"],
+    "Uniformization theorem": ["Koebe uniformization theorem"],
+    "Fagnano's problem": ["Schwarz's triangle problem"],
+    "Euler's quadrilateral theorem": ["Euler's law on quadrilaterals"],
+    "Cauchy's theorem (geometry)": ["Cauchy's rigidity theorem", "Cauchy rigidity theorem"],
+    "Sphere theorem": ["Quarter-pinched sphere theorem"],
+    "Pythagorean trigonometric identity": ["Pythagorean identity"],
+    "Harcourt's theorem": ["Harcourt's formula"],
+}
 
 # ---------- hand-written details ----------
-DETAIL = {}
+DETAIL = {
+    "Besicovitch covering theorem": "A covering theorem guaranteeing a subcover of small bounded overlap of a subset of Euclidean space by balls centered on it.",
+    "Cavalieri's principle": "Two regions with equal cross-sectional lengths at every height have the same area, and the 3D analogue for volumes.",
+    "British flag theorem": "For a point P and rectangle ABCD (labeled cyclically), PA^2 + PC^2 = PB^2 + PD^2.",
+    "Varignon's theorem": "The midpoints of the sides of any quadrilateral form a parallelogram whose area is half the original.",
+    "Brahmagupta theorem": "In an orthodiagonal cyclic quadrilateral, the perpendicular from the intersection of the diagonals to a side bisects the opposite side.",
+    "Incenter–excenter lemma": "The midpoint of arc BC of a triangle's circumcircle is equidistant from B, C, the incenter I and the A-excenter.",
+    "Niven's theorem": "The only rational multiples of pi in [0, pi/2] whose sine is rational are 0, pi/6 and pi/2.",
+    "Monsky's theorem": "A square cannot be dissected into an odd number of triangles of equal area.",
+    "Radon's theorem": "Any d+2 points in R^d can be split into two disjoint subsets whose convex hulls intersect.",
+    "Gauss–Bonnet theorem": "The integral of Gaussian curvature over a compact surface equals 2pi times its Euler characteristic.",
+    "Theorema Egregium": "Gauss's result that the Gaussian curvature of a surface is intrinsic: it depends only on distances measured within the surface.",
+    "Kepler conjecture": "Hales's theorem: no packing of congruent spheres in 3-space is denser than face-centered cubic packing.",
+    "Circle packing theorem": "Every planar graph can be realized as the tangency graph of non-overlapping circles, uniquely for triangulations.",
+    "Cayley–Bacharach theorem": "If two cubics meet in nine points, then any cubic through eight of them passes through the ninth.",
+    "Fagnano's problem": "The inscribed triangle of minimal perimeter in an acute triangle is the orthic triangle.",
+    "Erdős–Anning theorem": "If infinitely many points in the plane are pairwise at integer distances, they all lie on a straight line.",
+    "Four vertex theorem": "Every simple closed smooth plane curve has at least four vertices (local extrema of curvature).",
+    "Steinitz's theorem": "A graph is the edge graph of a convex polyhedron iff it is planar and 3-connected.",
+}
+
+# ---------- canonical-name overrides (keep disambiguators, fix names) ----------
+CANON_OVERRIDES = {
+    "Midpoint theorem (conics)": "Midpoint Theorem (Conics)",
+    "Midpoint theorem (triangle)": "Midpoint Theorem (Triangle)",
+    "Carnot's theorem (inradius, circumradius)": "Carnot's Theorem",
+    "Carnot's theorem (conics)": "Carnot's Theorem (Conics)",
+    "Carnot's theorem (perpendiculars)": "Carnot's Perpendiculars Theorem",
+    "Newton's theorem (quadrilateral)": "Newton's Theorem (Quadrilateral)",
+    "Cauchy's theorem (geometry)": "Cauchy's Rigidity Theorem",
+}
 
 # ---------- manual additions not in any harvest ----------
 MANUAL_ADD = []

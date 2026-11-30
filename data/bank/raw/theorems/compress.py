@@ -85,7 +85,7 @@ def compress_detail(title, extract):
         s = s[:-1]
     # cut trailing weak clauses if too long
     if len(s) > MAX:
-        for cut in (" which ", " where ", "; ", ", and ", ", so ", ", hence ", ", thus "):
+        for cut in (" which ", " where ", "; ", ", and ", ", so ", ", hence ", ", thus ", ". "):
             i = s.find(cut, 60)
             if 0 < i < MAX - 5:
                 s = s[:i]
@@ -95,6 +95,20 @@ def compress_detail(title, extract):
         i = s.rfind(" ", 60, MAX - 1)
         s = s[:i] if i > 0 else s[:MAX - 1]
         s = s.rstrip(" ,;:-") + "…"
+    # never end on a dangling stopword
+    stop = (" the", " of", " to", " in", " and", " or", " a", " an", " is", " are", " that",
+            " which", " by", " for", " on", " with", " according", " if", " then", " when",
+            " as", " at", " be", " been", " being", " it", " its", " their", " this", " these")
+    changed = True
+    while changed:
+        changed = False
+        for w in stop:
+            if s.lower().endswith(w) or s.lower().endswith(w + "…"):
+                s = s[: -len(w)].rstrip(" ,;:-")
+                changed = True
+    if len(s) > MAX:
+        i = s.rfind(" ", 60, MAX - 1)
+        s = (s[:i] if i > 0 else s[:MAX - 1]).rstrip(" ,;:-")
     # capitalize first letter
     if s and s[0].islower() and not s[0] == "x":
         s = s[0].upper() + s[1:]

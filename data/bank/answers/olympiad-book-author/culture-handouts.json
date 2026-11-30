@@ -1,0 +1,570 @@
+[
+  {
+    "canonical": "Cyclic Quadrilaterals—The Big Picture",
+    "tier": "schooler",
+    "detail": "Yufei Zhao geometry handout on complete cyclic quadrilaterals and Miquel structure",
+    "aliases": [
+      "cyclic quads big picture"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Three Lemmas in Geometry",
+    "tier": "schooler",
+    "detail": "Yufei Zhao handout on three useful olympiad geometry lemmas",
+    "aliases": [
+      "three geometry lemmas"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Lemmas in Euclidean Geometry",
+    "tier": "schooler",
+    "detail": "Yufei Zhao collection of recurring Euclidean-geometry configurations",
+    "aliases": [
+      "zhao geometry lemmas"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Integer Polynomials",
+    "tier": "rare",
+    "detail": "Yufei Zhao MOP handout on integer-valued and integer polynomials",
+    "aliases": [
+      "zhao integer polynomials"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Inequalities by Yufei Zhao",
+    "tier": "rare",
+    "detail": "Yufei Zhao Canadian-training handout on olympiad inequalities",
+    "aliases": [
+      "yufei zhao inequalities"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Polynomials by Yufei Zhao",
+    "tier": "rare",
+    "detail": "Yufei Zhao advanced polynomials handout for Canadian training",
+    "aliases": [
+      "zhao polynomials"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Determinants: Evaluation and Manipulation",
+    "tier": "deep_cut",
+    "detail": "Yufei Zhao Putnam linear-algebra handout",
+    "aliases": [
+      "determinants handout"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Linear Algebra Tricks for the Putnam",
+    "tier": "rare",
+    "detail": "Yufei Zhao handout on linear-algebra methods",
+    "aliases": [
+      "putnam linear algebra"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Bijections",
+    "tier": "schooler",
+    "detail": "Yufei Zhao combinatorics handout on bijective proofs",
+    "aliases": [
+      "zhao bijections"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Algebraic Techniques in Combinatorics",
+    "tier": "rare",
+    "detail": "Yufei Zhao black-group handout on algebraic combinatorics",
+    "aliases": [
+      "algebraic combinatorics zhao"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Tiling",
+    "tier": "rare",
+    "detail": "Yufei Zhao MOP handout on tiling and coloring arguments",
+    "aliases": [
+      "zhao tiling"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Counting in Two Ways",
+    "tier": "schooler",
+    "detail": "Yufei Zhao double-counting handout",
+    "aliases": [
+      "double counting zhao"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Power of a Point",
+    "tier": "schooler",
+    "detail": "Yufei Zhao geometry handout on power of a point",
+    "aliases": [
+      "pop handout"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Circles by Yufei Zhao",
+    "tier": "rare",
+    "detail": "Yufei Zhao olympiad geometry handout on circles",
+    "aliases": [
+      "zhao circles"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Similarity by Yufei Zhao",
+    "tier": "deep_cut",
+    "detail": "Yufei Zhao geometry handout on similarity",
+    "aliases": [
+      "zhao similarity"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "a^n ± 1",
+    "tier": "rare",
+    "detail": "Yufei Zhao exponent-lifting and orders handout",
+    "aliases": [
+      "exponent lifting",
+      "an plus minus 1"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Modular Arithmetic by Yufei Zhao",
+    "tier": "rare",
+    "detail": "Yufei Zhao modular-arithmetic handout covering orders and residue classes",
+    "aliases": [
+      "zhao modular arithmetic"
+    ],
+    "source": "https://yufeizhao.com/olympiad/"
+  },
+  {
+    "canonical": "Probabilistic Method Notes",
+    "tier": "rare",
+    "detail": "Yufei Zhao notes on the probabilistic method",
+    "aliases": [
+      "zhao probabilistic method"
+    ],
+    "source": "https://yufeizhao.com/pm/probmethod_notes.pdf"
+  },
+  {
+    "canonical": "Introduction to Functional Equations",
+    "tier": "schooler",
+    "detail": "Evan Chen introductory functional-equations handout",
+    "aliases": [
+      "func eq intro"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Monsters",
+    "tier": "schooler",
+    "detail": "Evan Chen handout on pathological functional equations",
+    "aliases": [
+      "evan chen monsters"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Lagrange Multipliers Done Correctly",
+    "tier": "rare",
+    "detail": "Evan Chen handout on rigorous Lagrange-multiplier solutions",
+    "aliases": [
+      "lm done correctly"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Olympiad Inequalities",
+    "tier": "schooler",
+    "detail": "Evan Chen handout on standard inequality strategies",
+    "aliases": [
+      "evan chen inequalities"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "SOS: A Dumbass's Perspective",
+    "tier": "rare",
+    "detail": "Evan Chen handout explaining the SOS inequality method",
+    "aliases": [
+      "sos dumbass"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Summation",
+    "tier": "rare",
+    "detail": "Evan Chen handout on sums, products and generating functions",
+    "aliases": [
+      "evan chen summation"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Expected Uses of Probability",
+    "tier": "rare",
+    "detail": "Evan Chen probabilistic-method article inspired by Po-Shen Loh",
+    "aliases": [
+      "expected probability"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "A Guessing Game: Mixtilinear Incircles",
+    "tier": "schooler",
+    "detail": "Evan Chen handout exploring the mixtilinear-incircle configuration",
+    "aliases": [
+      "mixt geoguessr"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Barycentric Coordinates in Olympiad Geometry",
+    "tier": "schooler",
+    "detail": "Evan Chen's canonical barycentric-coordinates handout",
+    "aliases": [
+      "bary handout"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Bashing Geometry with Complex Numbers",
+    "tier": "schooler",
+    "detail": "Evan Chen complex-bash geometry handout",
+    "aliases": [
+      "complex bash handout"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Constructing Diagrams",
+    "tier": "rare",
+    "detail": "Evan Chen handout on drawing useful olympiad geometry diagrams",
+    "aliases": [
+      "constructions evan chen"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Curves of Degree Greater Than 2",
+    "tier": "deep_cut",
+    "detail": "Evan Chen lecture on Chasles and Cayley-Bacharach in geometry",
+    "aliases": [
+      "cubics handout"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "How to Use Directed Angles",
+    "tier": "schooler",
+    "detail": "Evan Chen note on directed-angle bookkeeping",
+    "aliases": [
+      "directed angles handout"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Lemmas in AoPS Geometry",
+    "tier": "rare",
+    "detail": "Evan Chen humorous catalog of AoPS geometry slang and configurations",
+    "aliases": [
+      "geo slang handout"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "The Incenter/Excenter Lemma",
+    "tier": "schooler",
+    "detail": "Evan Chen problem collection around Fact 5",
+    "aliases": [
+      "fact 5 handout"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Writing Olympiad Geometry Problems",
+    "tier": "deep_cut",
+    "detail": "Evan Chen article on composing olympiad geometry problems",
+    "aliases": [
+      "writing oly geo"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Orders Modulo a Prime",
+    "tier": "schooler",
+    "detail": "Evan Chen handout on orders, primitive roots and cyclotomic polynomials",
+    "aliases": [
+      "orpr"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "The Chinese Remainder Theorem",
+    "tier": "rare",
+    "detail": "Evan Chen number-theory handout on CRT",
+    "aliases": [
+      "crt handout"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Unofficial Syllabus for Math Olympiads",
+    "tier": "schooler",
+    "detail": "Evan Chen topic-syllabus handout for new olympiad students",
+    "aliases": [
+      "oly syllabus"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "From the Author's Side",
+    "tier": "deep_cut",
+    "detail": "Evan Chen note on writing olympiad problems",
+    "aliases": [
+      "problem writing evan chen"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Intro to Proofs for the Morbidly Curious",
+    "tier": "rare",
+    "detail": "Evan Chen long introduction to mathematical proof",
+    "aliases": [
+      "natural proof"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "USAMO 2014 Contest Analysis",
+    "tier": "deep_cut",
+    "detail": "Evan Chen solution-analysis journal for USAMO 2014",
+    "aliases": [
+      "usamo 2014 analysis"
+    ],
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "Olympiad Inequalities by Thomas Mildorf",
+    "tier": "schooler",
+    "detail": "Thomas Mildorf's widely used inequalities handout",
+    "aliases": [
+      "mildorf oly inequalities"
+    ],
+    "source": "https://www.math.cmu.edu/~ploh/docs/math/mop2008/inequalities.pdf"
+  },
+  {
+    "canonical": "Inversion on the Fly",
+    "tier": "rare",
+    "detail": "Olympiad handout on inversion technique",
+    "aliases": [
+      "inversion handout"
+    ],
+    "source": "Awesome-Math-Olympiad repository"
+  },
+  {
+    "canonical": "The Method of Moving Points",
+    "tier": "schooler",
+    "detail": "Advanced handout introducing moving-points projective geometry",
+    "aliases": [
+      "moving points handout"
+    ],
+    "source": "Awesome-Math-Olympiad repository"
+  },
+  {
+    "canonical": "The Method of Animation",
+    "tier": "deep_cut",
+    "detail": "Handout on the animation/moving-points method",
+    "aliases": [
+      "animation method handout"
+    ],
+    "source": "AoPS geometry handout"
+  },
+  {
+    "canonical": "Polar Duality in Olympiad Geometry",
+    "tier": "deep_cut",
+    "detail": "Mathematical Reflections article on poles, polars and reciprocation",
+    "aliases": [
+      "polar duality handout"
+    ],
+    "source": "https://www.awesomemath.org/wp-pdf-files/math-reflections/mr-2020-03/mr_3_2020_polar_duality.pdf"
+  },
+  {
+    "canonical": "Desargues Involution Theorem",
+    "tier": "rare",
+    "detail": "Handout on Desargues' involution theorem and applications",
+    "aliases": [
+      "dit handout"
+    ],
+    "source": "AoPS geometry handout"
+  },
+  {
+    "canonical": "Linearity of Power of a Point",
+    "tier": "rare",
+    "detail": "Handout on LinPOP and linearity in circle powers",
+    "aliases": [
+      "linpop handout"
+    ],
+    "source": "Olympiad geometry handout"
+  },
+  {
+    "canonical": "A Factoring Lemma",
+    "tier": "deep_cut",
+    "detail": "Number-theory handout on a useful polynomial factoring lemma",
+    "aliases": [
+      "factoring lemma handout"
+    ],
+    "source": "Awesome-Math-Olympiad repository"
+  },
+  {
+    "canonical": "Lifting the Exponent Lemma",
+    "tier": "schooler",
+    "detail": "Handout on LTE valuations in olympiad number theory",
+    "aliases": [
+      "lte handout"
+    ],
+    "source": "AoPS LTE handout"
+  },
+  {
+    "canonical": "Cyclotomic Polynomials in Number Theory",
+    "tier": "rare",
+    "detail": "Handout on cyclotomic polynomials in olympiad problems",
+    "aliases": [
+      "cyclotomic handout"
+    ],
+    "source": "AoPS cyclotomic handout"
+  },
+  {
+    "canonical": "A Taste of Analytic Number Theory",
+    "tier": "deep_cut",
+    "detail": "Olympiad-oriented introduction to analytic number-theory ideas",
+    "aliases": [
+      "analytic nt handout"
+    ],
+    "source": "https://www.cmi.ac.in/~ayannath/olympiad-analytic-nt.pdf"
+  },
+  {
+    "canonical": "Algorithms",
+    "tier": "deep_cut",
+    "detail": "Cody Johnson handout on algorithmic methods in combinatorics",
+    "aliases": [
+      "cody johnson algorithms"
+    ],
+    "source": "https://people.bath.ac.uk/masgcs/algorithms.pdf"
+  },
+  {
+    "canonical": "Stronger Mixing Variables Method",
+    "tier": "deep_cut",
+    "detail": "Inequalities handout on mixing variables",
+    "aliases": [
+      "mixing variables handout"
+    ],
+    "source": "AoPS inequality handout"
+  },
+  {
+    "canonical": "Inequalities, A Brief Approach",
+    "tier": "deep_cut",
+    "detail": "Concise olympiad inequalities handout",
+    "aliases": [
+      "inequalities brief approach"
+    ],
+    "source": "AoPS inequality handout"
+  },
+  {
+    "canonical": "Geometry by Alexander Remorov",
+    "tier": "schooler",
+    "detail": "Alexander Remorov's widely circulated olympiad geometry notes",
+    "aliases": [
+      "remorov geometry"
+    ],
+    "source": "Olympiad geometry notes"
+  },
+  {
+    "canonical": "Olympiad Combinatorics Chapters",
+    "tier": "schooler",
+    "detail": "Pranav A. Sriram's chapter-by-chapter combinatorics text circulated online",
+    "aliases": [
+      "pranav combinatorics chapters"
+    ],
+    "source": "Olympiad Combinatorics"
+  },
+  {
+    "canonical": "Mathematical Excalibur",
+    "tier": "rare",
+    "detail": "Hong Kong olympiad journal/newsletter with problem columns",
+    "aliases": [
+      "math excalibur"
+    ],
+    "source": "https://www.math.hkust.edu.hk/excalibur/excalibur.htm"
+  },
+  {
+    "canonical": "Gazeta Matematică",
+    "tier": "deep_cut",
+    "detail": "Romanian mathematics magazine central to Romanian olympiad culture",
+    "aliases": [
+      "gazeta matematica"
+    ],
+    "source": "Romanian mathematical journal"
+  },
+  {
+    "canonical": "Mathematics Competitions",
+    "tier": "deep_cut",
+    "detail": "Journal of the World Federation of National Mathematics Competitions",
+    "aliases": [
+      "wfnmc journal"
+    ],
+    "source": "https://www.wfnmc.org/"
+  },
+  {
+    "canonical": "Journal of Classical Geometry",
+    "tier": "deep_cut",
+    "detail": "Free online journal devoted to classical Euclidean geometry",
+    "aliases": [
+      "jcg"
+    ],
+    "source": "Journal of Classical Geometry"
+  },
+  {
+    "canonical": "Parabola",
+    "tier": "deep_cut",
+    "detail": "Australian mathematics enrichment magazine for school students",
+    "aliases": [
+      "parabola magazine"
+    ],
+    "source": "https://www.parabola.unsw.edu.au/"
+  },
+  {
+    "canonical": "Delta",
+    "tier": "krillion",
+    "detail": "Polish mathematics, physics and astronomy magazine with a strong problem tradition",
+    "aliases": [
+      "delta magazine"
+    ],
+    "source": "Delta magazine"
+  },
+  {
+    "canonical": "Function",
+    "tier": "krillion",
+    "detail": "Former Australian school-mathematics journal published at Monash University",
+    "aliases": [
+      "function journal"
+    ],
+    "source": "Function mathematics journal"
+  }
+]

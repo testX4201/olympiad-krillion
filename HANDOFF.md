@@ -249,3 +249,29 @@ On a cloud machine:
   (OpenAI-compatible, `https://api.deepseek.com`) from a small script that loops over `scripts/play.ts`.
 - The `swe-worker` profile lives in the user's Mac config, not in the repo; whether SWE-2.1 Max is available and free
   for subagents in a cloud session is unknown. Ask the user before spawning workers there.
+
+## Update 21:43 (from the second tab): corrections to the notes above
+
+The second tab only inspected the project; it changed nothing except this section.
+
+1. **"Everything stopped" (21:20 update) was not true at 21:36.** `harvest_subjects.py` (pid 42365, started 21:21) was
+   still writing `data/bank/raw/theorems/subject_membership.json`, and worker scripts (`curation.py`,
+   `harvest_centers.py`, `parse_mathworld.py`) were edited between 21:31 and 21:33. The old tab's workers may still be
+   alive. Before relaunching a worker or changing anything under `data/bank/`, check whether files there are still
+   changing (`find data/bank -type f -mmin -3`). Never have two writers on the same batch.
+2. **21 paths are uncommitted since commit `3ac0a5e`** (which equals `origin/main`): new answer files in
+   `data/bank/answers/` for `alg-theorem`, `combo-theorem`, `geo-theorem`, `named-inequality`, `nt-theorem` and
+   `olympiad-book-author`, plus re-harvested triangle-center files under new names (`centers-01-x1-13446.json` to
+   `centers-04-x43570-73295.json`; the four committed ones are deleted). None of it is audited or merged into
+   `public/data/`. So the line "Theorem prompts: no answers were written" above is no longer true.
+3. `python3 scripts/check_bank.py` ran to the end on those files at 21:34: duplicates of existing names, 31 aliases
+   dropped because another answer owns them, 13 warnings for names with no form of at most 32 characters (all
+   triangle centers).
+4. **Render at 21:34:** `olympus-video-0` done (13.5 s/frame), `video-1` and `video-2` running, `video-3` and both
+   stills jobs pending. The queue (pid 27005, under `caffeinate`) and the dev server on port 4185 (pid 27050) are alive.
+5. `data/bank/tiers/` is empty; `data/bank/reports/` holds one file from 20:24 and no worker reports.
+6. Typecheck and tests have not been run since the 21:19 commit (a run in the second tab was interrupted).
+7. `rg` is not on PATH in the agent shell; use `grep` and `find`.
+8. **Cloud handoff failed with "No git remote found"** because the tab was opened on `~/Documents/Devin`, which is not
+   a git repository. Hand off only from a tab opened on the `olympiad-krillion` folder, and commit and push the
+   uncommitted work first (ask the user before pushing).

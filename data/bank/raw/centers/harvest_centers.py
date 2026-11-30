@@ -118,7 +118,7 @@ def cap_token(w, first=False):
 
 def title_case(name):
     s = math_visible_text(name)
-    s = re.sub(r"\s*,\s*", ", ", s)
+    s = re.sub(r"\s*,\s*", ",", s)
     s = re.sub(r"\(\s+", "(", s)
     s = re.sub(r"\s+\)", ")", s)
     words = s.split(" ")
@@ -140,9 +140,9 @@ def title_case(name):
     s = re.sub(r"\bPlus (?=\d)", "plus ", s)
     s = re.sub(r"\bOver (?=\d)", "over ", s)
     # Spacing conventions for named parameterised families.
-    s = re.sub(r"\b(Gibert|Moses) \(", r"\1 (", s)
-    s = re.sub(r"\b(Gibert|Moses)\(", r"\1 (", s)
-    s = re.sub(r"\b(Point (?:Celaeno|Castor|Polaris|Capella|Pollux|Procyon|Propus))\(", r"\1 (", s)
+    s = re.sub(r"\b(Gibert|Moses) \(", r"\1(", s)
+    s = re.sub(r"\b(Gibert|Moses)\(", r"\1(", s)
+    s = re.sub(r"\b(Point (?:Celaeno|Castor|Polaris|Capella|Pollux|Procyon|Propus))\(", r"\1(", s)
     if s.startswith("O-("):
         s = "o-(" + s[3:]
     # The tokeniser sees 1st as digits plus letters; normalise the ordinal suffix explicitly.
@@ -200,6 +200,22 @@ def classify(c):
         return False, "contains an X(n) construction reference"
     if OPAQUE_RE.search(u):
         return False, "opaque formula or notation"
+    if re.match(r"^(?:COEFFICIENT POINT|TETRAHEDRAL PROJECTION|PERSPECTOR\s*\()", u):
+        return False, "coordinate, projection, or perspector construction"
+    if re.match(r"^HOMOTHEITIC CENTER\b", u) or re.search(r"\bTRIANGLE [TU]\(", u):
+        return False, "construction recipe"
+    if re.match(r"^(?:SIMPEDAL POINT OF|GAMMA-CENTER OF SIMILITUDE\b)", u):
+        return False, "generated triangle-relative construction"
+    if "LOUD POINT OF THE" in u:
+        return False, "X-number tuple construction on a cubic"
+    if "-POLE OF " in u or "((" in u or re.search(r"^CENTER OF ELLIPSE \[", u):
+        return False, "circle-pole or circle-line intersection construction"
+    if u.startswith("SHINAGAWA-EULER POINT"):
+        return False, "Euler-coordinate formula rather than a stable typeable name"
+    if re.search(r"(?<=\d)\s*[-+]\s*(?=\d)", u):
+        return False, "arithmetic parameter expression rather than a compact name"
+    if re.match(r"^(?:EXTERNAL|INTERNAL) SEVEN CIRCLES POINT OF\b", u):
+        return False, "generated circle-configuration construction"
     # Very short center-of-a-named-object descriptions are admitted by the assignment; long ones are not.
     if DESCRIPTIVE_START.match(u):
         if len(u) <= 40 and not re.search(r"\b(THESE|TRILINEAR SQUARE|BICEVIAN|GPC|HEX\d+)\b", u):
@@ -264,25 +280,74 @@ def ordinal_alias(canon):
     return None
 
 
-def compressed_alias(canon):
-    """A natural typing shorthand for very long ordinal/eponymous labels."""
-    words = canon.split()
-    if not words:
-        return None
+GENERIC_ALIAS_WORDS = {
+    "point", "center", "centre", "even", "odd", "centroid", "circumcenter", "orthocenter",
+    "incenter", "perspector", "vertex", "focus", "congruent", "equal", "tetrahedral", "coefficient",
+}
+
+
+def descriptive_short_aliases(canon):
+    """Natural re-orderings of 'centre-type of the named triangle/circle' labels."""
     out = []
+    m = re.match(r"^Center of (?:the )?(.+?) (Circle|Circumcircle|Conic|Ellipse|Hyperbola)$", canon, re.I)
+    if m:
+        out.append(m.group(1) + " center")
+        out.append(m.group(1) + " " + m.group(2).lower())
+    m = re.match(r"^(Centroid|Circumcenter|Orthocenter|Incenter|Nine-Point Center|Symmedian Point|Gergonne Point|Nagel Point|Fermat Point|Feuerbach Point|Parry Point|Steiner Point|de Longchamps Point) of (?:the )?(.+? Triangle)$", canon, re.I)
+    if m:
+        kind, obj = m.group(1), m.group(2)
+        out.append(obj + " " + kind)
+        out.append(re.sub(r"\s+Triangle$", "", obj, flags=re.I) + " " + kind)
+    m = re.match(r"^(Inner|Outer) Vertex of (.+? Triangle)$", canon, re.I)
+    if m:
+        out.append(re.sub(r"\s+Triangle$", "", m.group(2), flags=re.I) + " " + m.group(1) + " vertex")
+    m = re.match(r"^(?:1st |2nd )?Vertex of (?:the )?(.+)$", canon, re.I)
+    if m and len(canon) > 32:
+        out.append(m.group(1) + " vertex")
+    m = re.match(r"^(\d+(?:st|nd|rd|th)) (Real |Imaginary )?Focus of (?:the )?(.+)$", canon, re.I)
+    if m:
+        out.append((m.group(1) + " " + m.group(3) + " focus").replace("  ", " "))
+    m = re.match(r"^(\d+(?:st|nd|rd|th)) Vertex of (?:the )?(.+)$", canon, re.I)
+    if m:
+        out.append(m.group(1) + " " + m.group(2) + " vertex")
+    m = re.match(r"^(Inner|Outer) Vertex of (\d+(?:st|nd|rd|th)) Brocard Equilateral Triangle$", canon, re.I)
+    if m:
+        out.append(m.group(2) + " Brocard " + m.group(1).lower() + " vertex")
+    m = re.match(r"^(\d+(?:st|nd|rd|th)) Hatzipolakis-Suppa Point on the Nine-Point Circle$", canon, re.I)
+    if m:
+        out.append(m.group(1) + " Hatzipolakis-Suppa NPC")
+    m = re.match(r"^\(([^()]*)\) Brocard-Euler Point of Type (\d)$", canon, re.I)
+    if m:
+        prm = re.sub(r"negative\s+", "m", m.group(1), flags=re.I).replace(" ", "")
+        out.append("Brocard-Euler(" + prm + ") type " + m.group(2))
+    return [x for x in out if len(x) <= 32 and x.split()[0].lower() not in GENERIC_ALIAS_WORDS]
+
+
+def compressed_alias(canon):
+    """A surname-preserving shorthand used only when no ordinary form is short enough."""
+    words = canon.split()
+    if not words or canon.startswith("("):
+        return None
     i = 0
+    prefix = []
     if re.fullmatch(r"\d+(st|nd|rd|th)", words[0]):
-        out.append(words[0])
+        prefix.append(words[0])
         i = 1
-    if i < len(words) and words[i].lower() in {"inner", "outer", "major", "minor", "external", "internal"}:
-        out.append(words[i])
+    # Find the first non-generic, preferably eponymous/hyphenated token.
+    while i < len(words) and words[i].strip("(),.").lower() in GENERIC_ALIAS_WORDS | {"of", "the", "and"}:
         i += 1
-    if i < len(words):
-        out.append(words[i])
-        # Keep a second word when it is part of a personal name rather than a descriptor.
-        if i + 1 < len(words) and words[i].lower() in {"de", "van", "tran", "garcía"}:
-            out.append(words[i + 1])
-    ans = " ".join(out)
+    if i >= len(words):
+        return None
+    key = words[i].strip("(),.")
+    if key.lower() in {"de", "van", "tran", "garcía"} and i + 1 < len(words):
+        key += " " + words[i + 1].strip("(),.")
+    if key.lower() in GENERIC_ALIAS_WORDS or len(key) < 3:
+        return None
+    ans = " ".join(prefix + [key])
+    # If there is room, keep the head noun as well; otherwise the context of the prompt supplies it.
+    head = re.search(r"\b(Point|Center|Perspector|Midpoint|Antipode)\b", canon)
+    if head and len(ans + " " + head.group(1)) <= 32:
+        ans += " " + head.group(1)
     return ans if len(ans) >= 4 and ans.lower() != canon.lower() else None
 
 
@@ -299,34 +364,24 @@ def make_aliases(n, canon, supplied):
         add("X%d" % n)
     for x in supplied:
         add(x)
-    oa = ordinal_alias(canon)
-    add(oa)
+    add(ordinal_alias(canon))
     if canon.startswith("Point "):
         rest = canon[6:]
         add(rest + " Point")
         add(rest)
-    add(re.sub(r"\s+Point$", "", canon, flags=re.I))
-    add(re.sub(r"\s+Center$", "", canon, flags=re.I))
-    if re.search(r"\bCentre\b", canon):
-        add(re.sub(r"\bCentre\b", "Center", canon))
-    if re.search(r"\bCenter\b", canon):
-        add(re.sub(r"\bCenter\b", "Centre", canon))
+    # In this prompt players may omit a trailing Point/Center.  Keep the alias only if it is
+    # still a distinctive multiword, numerical, or hyphenated form—not a bare surname/category word.
+    for suffix in ("Point", "Center"):
+        stripped = re.sub(r"\s+" + suffix + r"$", "", canon, flags=re.I)
+        if stripped != canon and (len(stripped.split()) > 1 or re.search(r"[\d()\-]", stripped)):
+            add(stripped)
     if re.search(r"negative| over |sqrt|\(", canon, re.I):
         add(compact_math_alias(canon))
-    ca = compressed_alias(canon)
-    add(ca)
-    if ca and re.search(r"\b(Point|Center|Perspector|Midpoint|Antipode)\b", canon):
-        head = re.search(r"\b(Point|Center|Perspector|Midpoint|Antipode)\b", canon).group(1)
-        add(ca + " " + head)
-    # Ensure the 32-character typing requirement wherever possible.
-    forms = [canon] + aliases
-    if min(len(x) for x in forms) > 32:
-        # Last-resort abbreviation: ordinal plus the first eponymous block, or the first two words.
-        bits = canon.split()
-        if re.fullmatch(r"\d+(st|nd|rd|th)", bits[0]) and len(bits) > 1:
-            add(bits[0] + " " + bits[1])
-        elif len(bits) > 1:
-            add(bits[0] + " " + bits[1])
+    for x in descriptive_short_aliases(canon):
+        add(x)
+    # Only use compressed eponymous shorthand when every ordinary form is too long.
+    if min(len(x) for x in [canon] + aliases) > 32:
+        add(compressed_alias(canon))
     return aliases
 
 
@@ -421,7 +476,7 @@ def build():
         main, supplied = split_name_aliases(c["n"], c["name"])
         canon = title_case(main)
         # Canonical spacing and punctuation cleanup.
-        canon = re.sub(r"\s+", " ", canon).strip(" ,;)")
+        canon = re.sub(r"\s+", " ", canon).strip(" ,;")
         aliases = make_aliases(c["n"], canon, supplied)
         detail = detail_from_section(c, canon)
         kept.append({

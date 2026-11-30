@@ -1,0 +1,623 @@
+[
+  {
+    "canonical": "The USSR Olympiad Problem Book",
+    "tier": "schooler",
+    "detail": "classic Soviet olympiad problem book by D. O. Shklarsky, N. N. Chentzov and I. M. Yaglom.",
+    "aliases": [
+      "ussr olympiad book"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Leningrad Mathematical Olympiads 1987-1991",
+    "tier": "rare",
+    "detail": "English translation of Leningrad olympiad problems by Dmitry Fomin and Alexey Kirichenko.",
+    "aliases": [
+      "leningrad olympiads"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Moscow Mathematical Olympiads",
+    "tier": "rare",
+    "detail": "collection of Moscow olympiad problems by Roman Fedorov, Alexei Belov and Ivan Ivashko.",
+    "aliases": [
+      "moscow olympiads book"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "International Mathematical Olympiads 1959-1977",
+    "tier": "rare",
+    "detail": "IMO problem compilation edited by Murray Klamkin by Murray Klamkin.",
+    "aliases": [
+      "imo 1959-1977"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "International Mathematical Olympiads 1978-1985",
+    "tier": "deep_cut",
+    "detail": "IMO problem compilation with supplementary problems by Murray Klamkin.",
+    "aliases": [
+      "imo 1978-1985"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "International Mathematical Olympiads 1986-1999",
+    "tier": "deep_cut",
+    "detail": "IMO problem compilation by Murray Klamkin.",
+    "aliases": [
+      "imo 1986-1999"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Mathematical Miniatures",
+    "tier": "rare",
+    "detail": "short problem-solving essays by Svetoslav Savchev and Titu Andreescu.",
+    "aliases": [
+      "miniatures"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Solving Mathematical Problems",
+    "tier": "schooler",
+    "detail": "problem-solving book by Terence Tao.",
+    "aliases": [
+      "tao solving mathematical problems"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Thinking Mathematically",
+    "tier": "rare",
+    "detail": "problem-solving process book by John Mason, Leone Burton and Kaye Stacey.",
+    "aliases": [],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Problems in Mathematics",
+    "tier": "rare",
+    "detail": "problem book with hints and solutions by V. V. Prasolov.",
+    "aliases": [
+      "prasolov problems in mathematics"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Geometry of Conics",
+    "tier": "schooler",
+    "detail": "projective geometry of conics for olympiad students by A. V. Akopyan and A. A. Zaslavsky.",
+    "aliases": [
+      "akopyan zaslavsky conics"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Geometry",
+    "tier": "rare",
+    "detail": "geometry textbook in the Gelfand school tradition by I. M. Gelfand and Tatiana Alekseyevskaya.",
+    "aliases": [
+      "gelfand geometry"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Kiselev's Geometry",
+    "tier": "rare",
+    "detail": "classical Russian geometry textbook adapted into English by A. P. Kiselev.",
+    "aliases": [
+      "kiselev geometry"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Mathematics via Problems: Part 1",
+    "tier": "deep_cut",
+    "detail": "problem-based translation of the Russian mathematical-school tradition by Mikhail Skopenkov and Alexey Zaslavsky.",
+    "aliases": [
+      "mathematics via problems 1"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Mathematics via Problems: Part 2: Geometry",
+    "tier": "rare",
+    "detail": "problem-based geometry book by Alexey Zaslavsky and Mikhail Skopenkov.",
+    "aliases": [
+      "mvp geometry",
+      "mathematics via problems geometry"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Mathematics via Problems: Part 3",
+    "tier": "deep_cut",
+    "detail": "problem-based mathematics book by Alexey Zaslavsky and Mikhail Skopenkov.",
+    "aliases": [
+      "mathematics via problems 3"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Geometric Transformations I",
+    "tier": "deep_cut",
+    "detail": "first volume of Yaglom's geometric-transformations series by I. M. Yaglom.",
+    "aliases": [
+      "yaglom transformations i"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Geometric Transformations II",
+    "tier": "deep_cut",
+    "detail": "second volume of Yaglom's geometric-transformations series by I. M. Yaglom.",
+    "aliases": [
+      "yaglom transformations ii"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Geometric Transformations III",
+    "tier": "deep_cut",
+    "detail": "third volume of Yaglom's geometric-transformations series by I. M. Yaglom.",
+    "aliases": [
+      "yaglom transformations iii"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Geometric Transformations IV",
+    "tier": "deep_cut",
+    "detail": "fourth volume of Yaglom's geometric-transformations series by I. M. Yaglom.",
+    "aliases": [
+      "yaglom transformations iv"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Challenging Problems in Algebra",
+    "tier": "rare",
+    "detail": "algebra problem book for strong students by Alfred Posamentier and Charles Salkind.",
+    "aliases": [
+      "posamentier algebra"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Episodes in Nineteenth and Twentieth Century Euclidean Geometry",
+    "tier": "rare",
+    "detail": "elegant geometry essays by Ross Honsberger.",
+    "aliases": [
+      "honsberger episodes"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Japanese Temple Geometry Problems",
+    "tier": "deep_cut",
+    "detail": "sangaku geometry problem collection by Hidetoshi Fukagawa and Dan Pedoe.",
+    "aliases": [
+      "sangaku problems"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "An Introduction to Inequalities",
+    "tier": "rare",
+    "detail": "classic introduction to inequalities by Richard Bellman and Edwin Beckenbach.",
+    "aliases": [
+      "bellman beckenbach inequalities"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Analytic Inequalities",
+    "tier": "deep_cut",
+    "detail": "comprehensive inequalities reference by D. S. Mitrinović.",
+    "aliases": [
+      "mitrinovic inequalities"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "The Cauchy-Schwarz Master Class",
+    "tier": "schooler",
+    "detail": "masterclass in Cauchy-Schwarz and related inequalities by J. Michael Steele.",
+    "aliases": [
+      "cauchy schwarz masterclass"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Basics of Olympiad Inequalities",
+    "tier": "schooler",
+    "detail": "free olympiad inequalities text by Samin Riasat.",
+    "aliases": [
+      "riasat inequalities"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Old and New Inequalities",
+    "tier": "rare",
+    "detail": "inequalities problem book by Titu Andreescu, Vasile Cirtoaje, Gabriel Dospinescu and Mircea Lascu.",
+    "aliases": [
+      "old new inequalities"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Old and New Inequalities Volume 2",
+    "tier": "deep_cut",
+    "detail": "second inequalities problem collection by Vasile Cirtoaje and Vo Quoc Ba Can.",
+    "aliases": [
+      "old new inequalities 2"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Geometric Inequalities",
+    "tier": "rare",
+    "detail": "classic geometric-inequalities reference by O. Bottema and others.",
+    "aliases": [
+      "bottema geometric inequalities"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Recent Advances in Geometric Inequalities",
+    "tier": "deep_cut",
+    "detail": "encyclopedic geometric-inequalities reference by D. S. Mitrinović, J. E. Pečarić and V. Volenec.",
+    "aliases": [
+      "recent geometric inequalities",
+      "mitrinovic geometric inequalities"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Secrets in Inequalities Volume 1",
+    "tier": "rare",
+    "detail": "first volume of Pham Kim Hung's inequalities work by Pham Kim Hung.",
+    "aliases": [
+      "pham kim hung inequalities"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Secrets in Inequalities Volume 2",
+    "tier": "deep_cut",
+    "detail": "second volume of Pham Kim Hung's inequalities work by Pham Kim Hung.",
+    "aliases": [
+      "pham hung volume 2"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Inequalities: Theorems, Techniques and Selected Problems",
+    "tier": "rare",
+    "detail": "olympiad inequalities text by Zdravko Cvetkovski.",
+    "aliases": [
+      "cvetkovski inequalities"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Number Theory for Mathematical Contests",
+    "tier": "rare",
+    "detail": "free number-theory text for contests by David A. Santos.",
+    "aliases": [
+      "david santos number theory"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Olympiad Number Theory Through Challenging Problems",
+    "tier": "schooler",
+    "detail": "free introductory olympiad number-theory text by Justin Stevens.",
+    "aliases": [
+      "justin stevens nt"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "An Introduction to Diophantine Equations",
+    "tier": "schooler",
+    "detail": "olympiad Diophantine-equations book by Titu Andreescu, Dorin Andrica and Ion Cucurezeanu.",
+    "aliases": [
+      "diophantine equations andreescu"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Pell's Equation",
+    "tier": "rare",
+    "detail": "problem-oriented book on Pell equations by Edward J. Barbeau.",
+    "aliases": [
+      "pell equation barbeau"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "250 Problems in Elementary Number Theory",
+    "tier": "schooler",
+    "detail": "classical number-theory problem collection by Wacław Sierpiński.",
+    "aliases": [
+      "sierpinski 250 problems"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "An Introduction to the Theory of Numbers",
+    "tier": "rare",
+    "detail": "classical number-theory textbook by Ivan Niven, Herbert Zuckerman and Hugh Montgomery.",
+    "aliases": [
+      "niven zuckerman"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "The Theory of Numbers: A Text and Source Book of Problems",
+    "tier": "deep_cut",
+    "detail": "number-theory text and problem source by Andrew Adler and John Coury.",
+    "aliases": [
+      "adler coury numbers"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Problem-Solving Methods in Combinatorics",
+    "tier": "schooler",
+    "detail": "olympiad combinatorics textbook by Pablo Soberón.",
+    "aliases": [
+      "soberon combinatorics"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Enumerative Combinatorics Through Guided Discovery",
+    "tier": "rare",
+    "detail": "guided combinatorics text by Kenneth Bogart.",
+    "aliases": [
+      "bogart combinatorics"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Combinatorial Problems and Exercises",
+    "tier": "deep_cut",
+    "detail": "advanced combinatorics problem book by László Lovász.",
+    "aliases": [
+      "lovasz problems exercises"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Combinatorics: Topics, Techniques, Algorithms",
+    "tier": "rare",
+    "detail": "broad combinatorics textbook by Peter J. Cameron.",
+    "aliases": [
+      "cameron combinatorics"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "A Course in Combinatorics",
+    "tier": "deep_cut",
+    "detail": "advanced combinatorics textbook by J. H. van Lint and R. M. Wilson.",
+    "aliases": [
+      "van lint wilson"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Generatingfunctionology",
+    "tier": "rare",
+    "detail": "generating-functions textbook by Herbert S. Wilf.",
+    "aliases": [
+      "gfology"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Linear Algebra Methods in Combinatorics",
+    "tier": "rare",
+    "detail": "classic linear-algebra combinatorics monograph by László Babai and Péter Frankl.",
+    "aliases": [
+      "babai frankl"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Counting: The Art of Enumerative Combinatorics",
+    "tier": "deep_cut",
+    "detail": "combinatorics textbook with problem-solving emphasis by George E. Martin.",
+    "aliases": [
+      "martin counting"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Principles and Techniques in Combinatorics",
+    "tier": "rare",
+    "detail": "combinatorics textbook by Chen Chuan-Chong and Koh Khee-Meng.",
+    "aliases": [
+      "chen koh combinatorics"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Polynomials",
+    "tier": "schooler",
+    "detail": "problem-oriented polynomial book by Edward J. Barbeau.",
+    "aliases": [
+      "barbeau polynomials"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Functional Equations and How to Solve Them",
+    "tier": "schooler",
+    "detail": "olympiad functional-equations book by Christopher G. Small.",
+    "aliases": [
+      "small functional equations"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Functional Equations",
+    "tier": "schooler",
+    "detail": "olympiad functional-equations textbook by B. J. Venkatachala.",
+    "aliases": [
+      "venkatachala functional equations"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Topics in Functional Equations",
+    "tier": "schooler",
+    "detail": "XYZ Press functional-equations book by Titu Andreescu, Iurie Boreico, Oleg Mushkarov and Nikolai Nikolov.",
+    "aliases": [
+      "tfe"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "A Guide to Functional Equations in Math Olympiads",
+    "tier": "rare",
+    "detail": "functional-equations olympiad guide by Amir Hossein Parvardi.",
+    "aliases": [
+      "parvardi functional equations"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "The William Lowell Putnam Mathematical Competition 1985-2000",
+    "tier": "schooler",
+    "detail": "Putnam problems and solutions by Kiran Kedlaya, Bjorn Poonen and Ravi Vakil.",
+    "aliases": [
+      "kedlaya poonen vakil"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "The William Lowell Putnam Mathematical Competition 1938-1964",
+    "tier": "deep_cut",
+    "detail": "early Putnam problems and solutions by A. M. Gleason, R. E. Greenwood and L. M. Kelly.",
+    "aliases": [
+      "putnam 1938-1964"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "A Path to Combinatorics for Undergraduates",
+    "tier": "rare",
+    "detail": "undergraduate combinatorics problem book by Titu Andreescu and Zuming Feng.",
+    "aliases": [
+      "path to combinatorics"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Mathematical Olympiads 1998-1999",
+    "tier": "deep_cut",
+    "detail": "contest problems and solutions compilation by Titu Andreescu and Zuming Feng.",
+    "aliases": [
+      "math olympiads 1998-1999"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Mathematical Olympiads 1999-2000",
+    "tier": "deep_cut",
+    "detail": "contest problems and solutions compilation by Titu Andreescu and Zuming Feng.",
+    "aliases": [
+      "math olympiads 1999-2000"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Mathematical Olympiads 2000-2001",
+    "tier": "deep_cut",
+    "detail": "contest problems and solutions compilation by Titu Andreescu, Zuming Feng and George Lee Jr..",
+    "aliases": [
+      "math olympiads 2000-2001"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "USA and International Mathematical Olympiads 2001",
+    "tier": "deep_cut",
+    "detail": "olympiad problem compilation by Titu Andreescu and Zuming Feng.",
+    "aliases": [
+      "usa imo 2001"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "USA and International Mathematical Olympiads 2002",
+    "tier": "deep_cut",
+    "detail": "olympiad problem compilation by Titu Andreescu and Zuming Feng.",
+    "aliases": [
+      "usa imo 2002"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "USA and International Mathematical Olympiads 2003",
+    "tier": "deep_cut",
+    "detail": "olympiad problem compilation by Titu Andreescu and Zuming Feng.",
+    "aliases": [
+      "usa imo 2003"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "USA and International Mathematical Olympiads 2004",
+    "tier": "deep_cut",
+    "detail": "olympiad problem compilation by Titu Andreescu and Zuming Feng.",
+    "aliases": [
+      "usa imo 2004"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "USA and International Mathematical Olympiads 2005",
+    "tier": "deep_cut",
+    "detail": "olympiad problem compilation by Titu Andreescu and Zuming Feng.",
+    "aliases": [
+      "usa imo 2005"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "The Geometry of Numbers",
+    "tier": "deep_cut",
+    "detail": "geometry-of-numbers introduction by C. D. Olds, Anneli Lax and Giuliana Davidoff.",
+    "aliases": [
+      "geometry of numbers book"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Complex Numbers and Geometry",
+    "tier": "deep_cut",
+    "detail": "complex-number methods in geometry by Liang-shin Hahn.",
+    "aliases": [
+      "hahn complex geometry"
+    ],
+    "source": "standard olympiad bibliography"
+  },
+  {
+    "canonical": "Numbers and Geometry",
+    "tier": "deep_cut",
+    "detail": "accessible mathematics book connecting algebra and geometry by John Stillwell.",
+    "aliases": [
+      "stillwell numbers geometry"
+    ],
+    "source": "standard olympiad bibliography"
+  }
+]
