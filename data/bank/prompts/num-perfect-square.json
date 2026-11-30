@@ -1,0 +1,86 @@
+{
+  "id": "num-perfect-square",
+  "title": "Write down a perfect square (n²)",
+  "scopeNote": "Any positive square n² (1, 4, 9, 16, 25, …). Bigger memorized squares score higher — >1000² hits Krillion!",
+  "placeholder": "e.g. 144, 625, 1024, 9801...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "numberRule": "perfect_square",
+  "tierNotes": {
+    "plankton": "1² .. 10² (1..100)",
+    "too_clever": "11² .. 25² (121..625)",
+    "schooler": "26² .. 60² (676..3600)",
+    "rare": "61² .. 200²",
+    "deep_cut": "201² .. 1000²",
+    "krillion": "1001² and beyond (e.g. 11111² = 123454321)"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1²."
+    },
+    {
+      "canonical": "25",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5²."
+    },
+    {
+      "canonical": "100",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "10²."
+    },
+    {
+      "canonical": "144",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "12² (a gross, and the largest Fibonacci square!)."
+    },
+    {
+      "canonical": "625",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "25² = 5^4."
+    },
+    {
+      "canonical": "1024",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "32² = 2^10."
+    },
+    {
+      "canonical": "2025",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "45² = (1+2+...+9)² — the only square year of the century!"
+    },
+    {
+      "canonical": "9801",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "99²."
+    },
+    {
+      "canonical": "40000",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "200²."
+    },
+    {
+      "canonical": "998001",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "999²."
+    },
+    {
+      "canonical": "123454321",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "11111² (palindromic repunit square!)."
+    }
+  ]
+}

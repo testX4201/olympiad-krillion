@@ -1,0 +1,268 @@
+{
+  "id": "named-classic-area-volume-formula",
+  "title": "Name a classic area, volume, or geometric measurement formula",
+  "scopeNote": "Well-known formulas for area, volume, length, or angle in Euclidean & spherical geometry (e.g. Heron's Formula, Shoelace, Pick's Theorem).",
+  "placeholder": "e.g. Heron's Formula, Shoelace Formula, Pick's Theorem...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Pythagorean Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "pythagoras",
+        "a^2+b^2=c^2"
+      ],
+      "detail": "a² + b² = c² in any right triangle."
+    },
+    {
+      "canonical": "Heron's Formula",
+      "tier": "plankton",
+      "aliases": [
+        "hero's formula",
+        "heron"
+      ],
+      "detail": "Triangle area K = √(s(s−a)(s−b)(s−c))."
+    },
+    {
+      "canonical": "Law of Cosines",
+      "tier": "plankton",
+      "aliases": [
+        "cosine rule",
+        "al-kashi's theorem"
+      ],
+      "detail": "c² = a² + b² − 2ab cos C."
+    },
+    {
+      "canonical": "Law of Sines",
+      "tier": "plankton",
+      "aliases": [
+        "sine rule",
+        "extended law of sines"
+      ],
+      "detail": "a / sin A = b / sin B = c / sin C = 2R."
+    },
+    {
+      "canonical": "Area of a Circle",
+      "tier": "plankton",
+      "aliases": [
+        "pi r squared"
+      ],
+      "detail": "A = πr²."
+    },
+    {
+      "canonical": "Volume of a Sphere",
+      "tier": "plankton",
+      "aliases": [
+        "sphere volume"
+      ],
+      "detail": "V = (4/3)πr³ (Archimedes' proudest discovery!)."
+    },
+    {
+      "canonical": "Shoelace Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "gauss's area formula",
+        "surveyor's formula"
+      ],
+      "detail": "Polygon area from vertex coordinates: ½ |∑ (x_i y_{i+1} − x_{i+1} y_i)|."
+    },
+    {
+      "canonical": "Pick's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "pick's formula"
+      ],
+      "detail": "Lattice polygon area A = I + B/2 − 1."
+    },
+    {
+      "canonical": "Brahmagupta's Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "brahmagupta"
+      ],
+      "detail": "Cyclic quadrilateral area K = √((s−a)(s−b)(s−c)(s−d))."
+    },
+    {
+      "canonical": "Inradius Area Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "k = rs",
+        "a = rs",
+        "semiperimeter formula"
+      ],
+      "detail": "Triangle (or tangential polygon) area K = r·s."
+    },
+    {
+      "canonical": "Circumradius Area Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "abc / 4r",
+        "k = abc/4r"
+      ],
+      "detail": "Triangle area K = abc / (4R)."
+    },
+    {
+      "canonical": "Volume of a Cone",
+      "tier": "plankton",
+      "aliases": [
+        "cone volume",
+        "volume of a pyramid"
+      ],
+      "detail": "V = (1/3)Bh (one third base times height)."
+    },
+    {
+      "canonical": "Surface Area of a Sphere",
+      "tier": "too_clever",
+      "aliases": [
+        "sphere surface area"
+      ],
+      "detail": "S = 4πr² (equals the lateral area of its circumscribed cylinder!)."
+    },
+    {
+      "canonical": "Stewart's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "man + dad = bmb + cnc",
+        "stewart"
+      ],
+      "detail": "Cevian length formula: man + dad = bmb + cnc."
+    },
+    {
+      "canonical": "Apollonius's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "median length formula",
+        "parallelogram law"
+      ],
+      "detail": "Median length: b² + c² = 2(m_a² + (a/2)²)."
+    },
+    {
+      "canonical": "Cavalieri's Principle",
+      "tier": "schooler",
+      "aliases": [
+        "cavalieri"
+      ],
+      "detail": "Solids with equal cross-sectional areas at every height have equal volumes."
+    },
+    {
+      "canonical": "Pappus's Centroid Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "pappus-guldinus theorem",
+        "pappus volume theorem"
+      ],
+      "detail": "Surface/volume of revolution equals length/area times distance traveled by the centroid."
+    },
+    {
+      "canonical": "Bretschneider's Formula",
+      "tier": "schooler",
+      "aliases": [
+        "bretschneider"
+      ],
+      "detail": "General quadrilateral area generalizing Brahmagupta with −abcd cos²((A+C)/2)."
+    },
+    {
+      "canonical": "Law of Tangents",
+      "tier": "schooler",
+      "aliases": [
+        "tangent rule"
+      ],
+      "detail": "(a − b)/(a + b) = tan((A − B)/2) / tan((A + B)/2)."
+    },
+    {
+      "canonical": "Euler's Polyhedron Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "v - e + f = 2"
+      ],
+      "detail": "For convex polyhedra and planar graphs, V − E + F = 2."
+    },
+    {
+      "canonical": "Girard's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "spherical excess",
+        "spherical triangle area"
+      ],
+      "detail": "Area of a spherical triangle on radius R is R²(A + B + C − π)."
+    },
+    {
+      "canonical": "Volume of a Frustum",
+      "tier": "rare",
+      "aliases": [
+        "frustum volume"
+      ],
+      "detail": "V = (h/3)(B_1 + B_2 + √(B_1 B_2))."
+    },
+    {
+      "canonical": "Simpson's Prismatoid Formula",
+      "tier": "rare",
+      "aliases": [
+        "prismatoid formula",
+        "prismoidal formula"
+      ],
+      "detail": "V = (h/6)(B_1 + 4M + B_2) — exact for all prisms, pyramids, cones, spheres, and frustums!"
+    },
+    {
+      "canonical": "Archimedes' Parabola Quadrature",
+      "tier": "rare",
+      "aliases": [
+        "quadrature of the parabola"
+      ],
+      "detail": "Area of a parabolic segment is 4/3 the area of its inscribed triangle."
+    },
+    {
+      "canonical": "Cayley-Menger Determinant",
+      "tier": "deep_cut",
+      "aliases": [
+        "tartaglia's formula",
+        "tetrahedron volume formula"
+      ],
+      "detail": "Gives the n-simplex volume (including tetrahedron volume) purely from its edge lengths!"
+    },
+    {
+      "canonical": "Cross Product Area",
+      "tier": "too_clever",
+      "aliases": [
+        "determinant area",
+        "parallelogram area"
+      ],
+      "detail": "Area of parallelogram spanned by u, v is |u × v|."
+    },
+    {
+      "canonical": "Scalar Triple Product",
+      "tier": "schooler",
+      "aliases": [
+        "parallelepiped volume",
+        "box product"
+      ],
+      "detail": "Volume of parallelepiped is |a · (b × c)|; tetrahedron is 1/6 of that."
+    },
+    {
+      "canonical": "L'Huilier's Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "lhuilier formula"
+      ],
+      "detail": "Spherical analog of Heron's formula expressing spherical excess tan(E/4) from side lengths."
+    },
+    {
+      "canonical": "Ehrhart Polynomial",
+      "tier": "krillion",
+      "aliases": [
+        "ehrhart's theorem"
+      ],
+      "detail": "Higher-dimensional generalization of Pick's Theorem counting lattice points in dilated polytopes."
+    },
+    {
+      "canonical": "Crofton Formula",
+      "tier": "krillion",
+      "aliases": [
+        "cauchy-crofton formula"
+      ],
+      "detail": "Computes curve length by averaging its number of intersections with random lines."
+    }
+  ]
+}

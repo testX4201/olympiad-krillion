@@ -1,0 +1,258 @@
+{
+  "id": "named-classic-board-game-math",
+  "title": "Name a classic board or card game studied in math",
+  "scopeNote": "Well-known board, card, or abstract strategy games analyzed in combinatorics & game theory (e.g. Chess, Go, Set, Nim, Hex).",
+  "placeholder": "e.g. Chess, Go, Set, Connect Four, Nim...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Chess",
+      "tier": "plankton",
+      "aliases": [
+        "infinite chess"
+      ],
+      "detail": "Classic 8×8 strategy game inspiring Knight's Tours, 8 Queens, and Zermelo's theorem."
+    },
+    {
+      "canonical": "Go",
+      "tier": "plankton",
+      "aliases": [
+        "weiqi",
+        "baduk"
+      ],
+      "detail": "Ancient territory game whose endgames inspired Conway's surreal numbers!"
+    },
+    {
+      "canonical": "Tic-Tac-Toe",
+      "tier": "plankton",
+      "aliases": [
+        "noughts and crosses",
+        "xo"
+      ],
+      "detail": "Solved 3×3 game (draw with best play) generalizing to Hales-Jewett / Maker-Breaker games."
+    },
+    {
+      "canonical": "Checkers",
+      "tier": "plankton",
+      "aliases": [
+        "draughts"
+      ],
+      "detail": "Weakly solved in 2007 by Jonathan Schaeffer (Chinook): perfect play is a draw."
+    },
+    {
+      "canonical": "Connect Four",
+      "tier": "plankton",
+      "aliases": [
+        "connect 4"
+      ],
+      "detail": "Solved in 1988 by Victor Allis & James Allen: first player wins by starting in the center column."
+    },
+    {
+      "canonical": "Poker",
+      "tier": "plankton",
+      "aliases": [
+        "texas hold'em"
+      ],
+      "detail": "Imperfect-information game that motivated von Neumann's minimax & Nash equilibrium."
+    },
+    {
+      "canonical": "Nim",
+      "tier": "too_clever",
+      "aliases": [
+        "game of nim"
+      ],
+      "detail": "Solved by Bouton (1901) via binary XOR (nim-sum); universal under Sprague-Grundy."
+    },
+    {
+      "canonical": "Set",
+      "tier": "too_clever",
+      "aliases": [
+        "set game",
+        "set card game"
+      ],
+      "detail": "Card game of affine lines in F_3^4; cap-set problem asks the max cards with no Set (20!)."
+    },
+    {
+      "canonical": "Hex",
+      "tier": "too_clever",
+      "aliases": [
+        "nash",
+        "polygon"
+      ],
+      "detail": "Invented by Piet Hein & John Nash; no draws possible (equivalent to 2D Brouwer fixed point)."
+    },
+    {
+      "canonical": "Dots and Boxes",
+      "tier": "too_clever",
+      "aliases": [
+        "dots and dashes"
+      ],
+      "detail": "Deceptively deep pencil-and-paper game analyzed in Berlekamp's 'Winning Ways'."
+    },
+    {
+      "canonical": "Othello",
+      "tier": "too_clever",
+      "aliases": [
+        "reversi"
+      ],
+      "detail": "8×8 disk-flipping game weakly solved in 2023 as a draw with perfect play."
+    },
+    {
+      "canonical": "Backgammon",
+      "tier": "too_clever",
+      "aliases": [
+        "tables"
+      ],
+      "detail": "Ancient dice-and-doubling-cube race game studied for optimal stochastic equity."
+    },
+    {
+      "canonical": "Mancala",
+      "tier": "schooler",
+      "aliases": [
+        "kalah",
+        "oware"
+      ],
+      "detail": "Sowing-and-capture family; Kalah and Oware have both been solved by retrograde analysis."
+    },
+    {
+      "canonical": "Mastermind",
+      "tier": "schooler",
+      "aliases": [
+        "bulls and cows"
+      ],
+      "detail": "Knuth proved in 1977 that 5 guesses always suffice for standard 4-peg, 6-color Mastermind."
+    },
+    {
+      "canonical": "Spot It!",
+      "tier": "schooler",
+      "aliases": [
+        "dobble"
+      ],
+      "detail": "57-card matching game built directly from the finite projective plane PG(2, 7)!"
+    },
+    {
+      "canonical": "Chomp",
+      "tier": "schooler",
+      "aliases": [
+        "gale's game"
+      ],
+      "detail": "Poset-biting game with a famous non-constructive strategy-stealing proof that Player 1 wins."
+    },
+    {
+      "canonical": "Bridge",
+      "tier": "schooler",
+      "aliases": [
+        "contract bridge"
+      ],
+      "detail": "Trick-taking partnership card game full of conditional probability & restricted choice."
+    },
+    {
+      "canonical": "Gomoku",
+      "tier": "schooler",
+      "aliases": [
+        "five in a row",
+        "renju"
+      ],
+      "detail": "15×15 five-in-a-row game solved as a first-player win by Victor Allis (1994)."
+    },
+    {
+      "canonical": "Shogi",
+      "tier": "schooler",
+      "aliases": [
+        "japanese chess"
+      ],
+      "detail": "Chess variant with piece drops creating massive branching factor."
+    },
+    {
+      "canonical": "Xiangqi",
+      "tier": "schooler",
+      "aliases": [
+        "chinese chess"
+      ],
+      "detail": "Classic Asian strategy game played on grid intersections."
+    },
+    {
+      "canonical": "Sprouts",
+      "tier": "rare",
+      "aliases": [
+        "conway's sprouts"
+      ],
+      "detail": "Conway & Paterson's topological dot-and-curve game ending in at most 3n − 1 moves."
+    },
+    {
+      "canonical": "Hackenbush",
+      "tier": "rare",
+      "aliases": [
+        "blue-red hackenbush"
+      ],
+      "detail": "Graph-chopping game used in 'Winning Ways' to construct dyadic rationals and surreal numbers."
+    },
+    {
+      "canonical": "Nine Men's Morris",
+      "tier": "rare",
+      "aliases": [
+        "mill",
+        "merels"
+      ],
+      "detail": "Solved in 1993 by Ralph Gasser as a draw with perfect play."
+    },
+    {
+      "canonical": "Hanabi",
+      "tier": "rare",
+      "aliases": [
+        "hanabi card game"
+      ],
+      "detail": "Cooperative hidden-card game famous for hat-puzzle / modular-sum encoding strategies!"
+    },
+    {
+      "canonical": "Quoridor",
+      "tier": "rare",
+      "aliases": [
+        "blockade"
+      ],
+      "detail": "Shortest-path vs wall-placement abstract board game."
+    },
+    {
+      "canonical": "Bridg-It",
+      "tier": "deep_cut",
+      "aliases": [
+        "gale"
+      ],
+      "detail": "David Gale's edge-connection game with a clean explicit pairing strategy via spanning trees."
+    },
+    {
+      "canonical": "Domineering",
+      "tier": "deep_cut",
+      "aliases": [
+        "crosscram"
+      ],
+      "detail": "Vertical vs horizontal domino placement game — showcase of combinatorial game theory temperatures."
+    },
+    {
+      "canonical": "TwixT",
+      "tier": "krillion",
+      "aliases": [
+        "twixt game"
+      ],
+      "detail": "Alex Randolph's knight's-move connection game on a 24×24 pegboard."
+    },
+    {
+      "canonical": "Sylver Coinage",
+      "tier": "krillion",
+      "aliases": [
+        "sylver"
+      ],
+      "detail": "Conway's Frobenius-coin-problem number theory game where players ban linear combinations!"
+    },
+    {
+      "canonical": "Kayles",
+      "tier": "krillion",
+      "aliases": [
+        "bowling game"
+      ],
+      "detail": "Row-of-pins bowling impartial game whose Sprague-Grundy values become periodic with period 12."
+    }
+  ]
+}

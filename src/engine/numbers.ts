@@ -893,4 +893,27 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return no(`${n} is not a perfect cube n³.`);
     },
   },
+
+  perfect_square: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive perfect squares start at 1² = 1.');
+      const r = isqrt(n);
+      if (r * r !== n) return no(`${n} is not a perfect square n².`);
+      const tier: Tier = r <= 10n ? 'plankton' : r <= 25n ? 'too_clever' : r <= 60n ? 'schooler' : r <= 200n ? 'rare' : r <= 1000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${r}² = ${n}.`);
+    },
+  },
+
+  power_of_three: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Powers of 3 start at 3^0 = 1.');
+      let x = n, k = 0n;
+      while (x % 3n === 0n) { x /= 3n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 3.`);
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 6n ? 'too_clever' : k <= 9n ? 'schooler' : k <= 13n ? 'rare' : k <= 18n ? 'deep_cut' : 'krillion';
+      return yes(tier, `3^${k} = ${n}.`);
+    },
+  },
 };

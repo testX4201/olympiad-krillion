@@ -334,5 +334,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('factorial'), '5041').status).toBe('rejected');
     expect(matchAnswer(numPrompt('perfect_cube'), '1728').status).toBe('accepted');
     expect(matchAnswer(numPrompt('perfect_cube'), '1729').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('perfect_square'), '9801').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('perfect_square'), '9802').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_three'), '19683').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_three'), '19684').status).toBe('rejected');
   });
 });
