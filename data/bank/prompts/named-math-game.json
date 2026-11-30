@@ -533,6 +533,14 @@
         "ramsey k6 game"
       ],
       "detail": "Two players color edges of K_6 red/blue trying NOT to complete a monochromatic triangle — draws are impossible by R(3, 3) = 6!"
+    },
+    {
+      "canonical": "Clobber",
+      "tier": "deep_cut",
+      "aliases": [
+        "clobber game"
+      ],
+      "detail": "Partizan checkerboard capture game famous in combinatorial game theory!"
     }
   ]
 }

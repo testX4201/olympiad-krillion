@@ -348,6 +348,15 @@
         "dickson polynomial"
       ],
       "detail": "Finite-field relatives of Chebyshev polynomials: D_n(x + a/x, a) = x^n + (a/x)^n."
+    },
+    {
+      "canonical": "Gegenbauer Polynomials",
+      "tier": "deep_cut",
+      "aliases": [
+        "ultraspherical polynomials",
+        "gegenbauer"
+      ],
+      "detail": "Orthogonal polynomials generalizing both Legendre and Chebyshev polynomials!"
     }
   ]
 }

@@ -165,6 +165,12 @@
         "half circle"
       ],
       "detail": "Half of a disk bounded by a diameter and its semicircular arc."
+    },
+    {
+      "canonical": "Regular Hexagon",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "6-sided regular polygon made of 6 equilateral triangles — nature's honeycomb tiler!"
     }
   ]
 }

@@ -272,6 +272,14 @@
         "heterological paradox"
       ],
       "detail": "Is the word 'heterological' (does not describe itself) heterological?"
+    },
+    {
+      "canonical": "Curry's Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "curry paradox"
+      ],
+      "detail": "Self-referential sentence 'If this sentence is true, then X' proves ANY claim without negation!"
     }
   ]
 }

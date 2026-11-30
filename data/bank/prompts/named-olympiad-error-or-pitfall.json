@@ -270,6 +270,29 @@
         "all triangles are isosceles"
       ],
       "detail": "Relying on an inaccurate sketch (like the famous 'every triangle is isosceles' fallacy!)."
+    },
+    {
+      "canonical": "Assuming the Conclusion",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Starting from the desired inequality and working backwards without checking reversibility!"
+    },
+    {
+      "canonical": "Missing Case",
+      "tier": "plankton",
+      "aliases": [
+        "missed case",
+        "incomplete casework"
+      ],
+      "detail": "Forgetting n = 0, negative roots, or a degenerate configuration in casework!"
+    },
+    {
+      "canonical": "Forgetting the Equality Condition",
+      "tier": "plankton",
+      "aliases": [
+        "equality condition"
+      ],
+      "detail": "Proving f(x) ≥ k without exhibiting an actual x that achieves equality!"
     }
   ]
 }

@@ -212,6 +212,31 @@
         "principle of optimality"
       ],
       "detail": "Recursive characterization of optimal value functions in dynamic programming."
+    },
+    {
+      "canonical": "Bellman-Ford Algorithm",
+      "tier": "too_clever",
+      "aliases": [
+        "bellman-ford"
+      ],
+      "detail": "Single-source shortest paths handling negative edge weights and detecting negative cycles!"
+    },
+    {
+      "canonical": "Ford-Fulkerson Algorithm",
+      "tier": "too_clever",
+      "aliases": [
+        "ford-fulkerson"
+      ],
+      "detail": "Augmenting-path method computing maximum network flow!"
+    },
+    {
+      "canonical": "Hungarian Algorithm",
+      "tier": "too_clever",
+      "aliases": [
+        "kuhn-munkres algorithm",
+        "hungarian method"
+      ],
+      "detail": "O(n³) exact minimum-weight bipartite matching algorithm!"
     }
   ]
 }

@@ -396,6 +396,24 @@
         "alternating zeta"
       ],
       "detail": "η(s) = Σ (-1)^{n-1}/n^s = (1 - 2^{1-s}) ζ(s)."
+    },
+    {
+      "canonical": "Partition Function p(n)",
+      "tier": "too_clever",
+      "aliases": [
+        "partition function",
+        "p(n)"
+      ],
+      "detail": "Counts ways to write n as a sum of positive integers — Ramanujan congruences & Hardy-Ramanujan!"
+    },
+    {
+      "canonical": "Chebyshev Function (ϑ(x) / ψ(x))",
+      "tier": "schooler",
+      "aliases": [
+        "chebyshev function",
+        "chebyshev psi function"
+      ],
+      "detail": "Logarithmic prime-counting functions central to elementary & analytic proofs of the PNT!"
     }
   ]
 }

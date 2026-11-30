@@ -161,6 +161,22 @@
       "canonical": "Centipede Game",
       "tier": "rare",
       "detail": "Finite sequential game where backward induction predicts immediate defection."
+    },
+    {
+      "canonical": "Matching Pennies",
+      "tier": "plankton",
+      "aliases": [
+        "matching pennies game"
+      ],
+      "detail": "Archetypal 2×2 zero-sum game with NO pure-strategy Nash equilibrium (50/50 mixed)!"
+    },
+    {
+      "canonical": "Ultimatum Game",
+      "tier": "plankton",
+      "aliases": [
+        "ultimatum"
+      ],
+      "detail": "Behavioral game-theory classic where fairness overrides subgame-perfect rationality!"
     }
   ]
 }

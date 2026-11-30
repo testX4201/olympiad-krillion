@@ -316,6 +316,15 @@
         "edge graph"
       ],
       "detail": "Graph whose vertices are the edges of G, adjacent when they share an endpoint."
+    },
+    {
+      "canonical": "Rado Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "random graph",
+        "erdos-renyi infinite graph"
+      ],
+      "detail": "The unique countable universal homogeneous graph — almost surely obtained by flipping a coin for every edge!"
     }
   ]
 }

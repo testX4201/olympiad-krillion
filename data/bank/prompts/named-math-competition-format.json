@@ -256,6 +256,30 @@
         "written response"
       ],
       "detail": "Open-ended written answer format without multiple-choice options."
+    },
+    {
+      "canonical": "Super Relay",
+      "tier": "too_clever",
+      "aliases": [
+        "arml super relay"
+      ],
+      "detail": "ARML's signature 15-person bidirectional answer-passing relay round!"
+    },
+    {
+      "canonical": "Basic Round",
+      "tier": "schooler",
+      "aliases": [
+        "basic"
+      ],
+      "detail": "Introductory / first-tier contest round (e.g. Purple Comet, regional tournaments)!"
+    },
+    {
+      "canonical": "Advanced Round",
+      "tier": "schooler",
+      "aliases": [
+        "advanced"
+      ],
+      "detail": "Upper-tier contest round for veteran competitors!"
     }
   ]
 }

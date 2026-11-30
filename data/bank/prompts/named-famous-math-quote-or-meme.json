@@ -299,6 +299,32 @@
         "obvious by inspection"
       ],
       "detail": "Spotting x = 1, 2, 3 immediately without showing how you found it."
+    },
+    {
+      "canonical": "It is easy to see",
+      "tier": "plankton",
+      "aliases": [
+        "it is easy to show"
+      ],
+      "detail": "Classic textbook/AoPS euphemism for a 3-page computation left to the reader!"
+    },
+    {
+      "canonical": "God made the integers, all else is the work of man",
+      "tier": "plankton",
+      "aliases": [
+        "god made the integers",
+        "kronecker integers quote"
+      ],
+      "detail": "Leopold Kronecker's famous finitist declaration!"
+    },
+    {
+      "canonical": "I have discovered a truly marvelous proof",
+      "tier": "plankton",
+      "aliases": [
+        "margin is too narrow",
+        "fermat margin quote"
+      ],
+      "detail": "Pierre de Fermat's legendary 1637 margin note that launched 358 years of number theory!"
     }
   ]
 }

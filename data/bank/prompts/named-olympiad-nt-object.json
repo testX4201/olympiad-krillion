@@ -317,6 +317,22 @@
         "qr law"
       ],
       "detail": "Gauss's golden theorem relating (p/q) and (q/p) for odd primes p, q."
+    },
+    {
+      "canonical": "Riemann Zeta Function",
+      "tier": "plankton",
+      "aliases": [
+        "zeta function"
+      ],
+      "detail": "ζ(s) = ∑ n^{−s} = ∏ (1 − p^{−s})⁻¹ linking primes to complex analysis!"
+    },
+    {
+      "canonical": "Dirichlet Character",
+      "tier": "schooler",
+      "aliases": [
+        "dirichlet characters"
+      ],
+      "detail": "Completely multiplicative periodic arithmetic function χ(n) proving primes in APs!"
     }
   ]
 }

@@ -420,6 +420,24 @@
         "chilia-"
       ],
       "detail": "Greek 1,000 (chiliagon — Descartes's famous 1,000-sided polygon thought experiment!)."
+    },
+    {
+      "canonical": "Fish Number 7",
+      "tier": "deep_cut",
+      "aliases": [
+        "f7",
+        "fish 7"
+      ],
+      "detail": "Googology landmark built via an oracle-enhanced Rayo-style language!"
+    },
+    {
+      "canonical": "SCG(13)",
+      "tier": "deep_cut",
+      "aliases": [
+        "subcubic graph number",
+        "scg(n)"
+      ],
+      "detail": "Harvey Friedman's Subcubic Graph number — dwarfs TREE(3)!"
     }
   ]
 }

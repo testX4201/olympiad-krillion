@@ -336,6 +336,15 @@
         "3-digit kaprekar constant"
       ],
       "detail": "3-digit Kaprekar constant: every 3-digit number (not all equal digits) reaches 495 under descending − ascending!"
+    },
+    {
+      "canonical": "3435 (Munchausen Number)",
+      "tier": "schooler",
+      "aliases": [
+        "3435",
+        "munchausen number"
+      ],
+      "detail": "The ONLY nontrivial base-10 number equal to the sum of its digits raised to themselves: 3³+4⁴+3³+5⁵ = 3435!"
     }
   ]
 }

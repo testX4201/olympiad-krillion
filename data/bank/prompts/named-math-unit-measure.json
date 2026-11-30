@@ -266,6 +266,23 @@
         "wb"
       ],
       "detail": "SI unit of magnetic flux."
+    },
+    {
+      "canonical": "Volt",
+      "tier": "plankton",
+      "aliases": [
+        "v",
+        "volts"
+      ],
+      "detail": "SI unit of electric potential difference (1 J/C)!"
+    },
+    {
+      "canonical": "Ohm",
+      "tier": "plankton",
+      "aliases": [
+        "ohms"
+      ],
+      "detail": "SI unit of electrical resistance (1 V/A)!"
     }
   ],
   "matchMode": "text"

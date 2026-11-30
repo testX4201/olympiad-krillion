@@ -188,6 +188,23 @@
         "bose-chaudhuri-hocquenghem code"
       ],
       "detail": "Cyclic error-correcting codes constructed over finite fields using minimal polynomials."
+    },
+    {
+      "canonical": "Turbo Code",
+      "tier": "schooler",
+      "aliases": [
+        "turbo codes"
+      ],
+      "detail": "Parallel concatenated convolutional codes that revolutionized deep-space & 3G/4G comms!"
+    },
+    {
+      "canonical": "Rate-Distortion Theory",
+      "tier": "schooler",
+      "aliases": [
+        "rate-distortion",
+        "rate distortion"
+      ],
+      "detail": "Shannon's exact trade-off between minimum bit rate and maximum allowed lossy distortion!"
     }
   ]
 }

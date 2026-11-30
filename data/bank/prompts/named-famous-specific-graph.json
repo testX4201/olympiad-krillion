@@ -283,6 +283,54 @@
         "pappus"
       ],
       "detail": "18-vertex, 27-edge bipartite 3-regular Levi graph of the Pappus configuration!"
+    },
+    {
+      "canonical": "Complete Graph K_n",
+      "tier": "plankton",
+      "aliases": [
+        "kn"
+      ],
+      "detail": "Every pair of n vertices connected by an edge — C(n, 2) edges total!"
+    },
+    {
+      "canonical": "Utility Graph K_{3,3}",
+      "tier": "plankton",
+      "aliases": [
+        "k3,3"
+      ],
+      "detail": "Complete bipartite graph on 3+3 vertices — one of Kuratowski's two forbidden non-planar minors!"
+    },
+    {
+      "canonical": "Hypercube Graph Q_n",
+      "tier": "too_clever",
+      "aliases": [
+        "hypercube q_n"
+      ],
+      "detail": "n-regular bipartite graph on 2^n binary strings differing in 1 bit!"
+    },
+    {
+      "canonical": "Cycle Graph C_n",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Single closed cycle of n vertices and n edges!"
+    },
+    {
+      "canonical": "Path Graph P_n",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Simple path on n vertices with n − 1 edges!"
+    },
+    {
+      "canonical": "Star Graph K_{1,n}",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "One central hub connected to n leaf vertices!"
+    },
+    {
+      "canonical": "Wheel Graph W_n",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Cycle C_n joined to a central universal hub vertex!"
     }
   ]
 }

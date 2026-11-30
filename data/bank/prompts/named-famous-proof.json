@@ -263,6 +263,45 @@
         "four color computer proof"
       ],
       "detail": "1976 first major computer-assisted proof, checking 1,936 reducible configurations."
+    },
+    {
+      "canonical": "Euler's Solution to the Basel Problem",
+      "tier": "plankton",
+      "aliases": [
+        "euler basel problem proof"
+      ],
+      "detail": "Expanding sin(x)/x as an infinite product to prove ∑ 1/n² = π²/6!"
+    },
+    {
+      "canonical": "Lindemann's Proof that π Is Transcendental",
+      "tier": "too_clever",
+      "aliases": [
+        "lindemann's proof",
+        "transcendence of pi"
+      ],
+      "detail": "1882 proof settling the 2,000-year-old problem of squaring the circle!"
+    },
+    {
+      "canonical": "Appel-Haken Proof of the Four Color Theorem",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1976 landmark first major computer-assisted mathematical proof (1,834 reducible configurations)!"
+    },
+    {
+      "canonical": "Perelman's Proof of the Poincaré Conjecture",
+      "tier": "plankton",
+      "aliases": [
+        "poincare conjecture proof"
+      ],
+      "detail": "Ricci flow with surgery settling the only solved Clay Millennium Prize Problem (2003)!"
+    },
+    {
+      "canonical": "Gauss's Proof of the Fundamental Theorem of Algebra",
+      "tier": "too_clever",
+      "aliases": [
+        "fundamental theorem of algebra proof"
+      ],
+      "detail": "Gauss's 1799 doctoral dissertation proving every nonconstant complex polynomial has a root!"
     }
   ]
 }

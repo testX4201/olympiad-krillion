@@ -60,7 +60,8 @@
       "aliases": [
         "green-eyed dragons",
         "muddy children",
-        "blue-eyed islanders"
+        "blue-eyed islanders",
+        "blue eyes"
       ],
       "detail": "Common-knowledge induction classic popularized by Terence Tao & xkcd."
     },
@@ -78,7 +79,8 @@
       "aliases": [
         "counterfeit coin",
         "twelve coins",
-        "balance scale puzzle"
+        "balance scale puzzle",
+        "12 coins"
       ],
       "detail": "Find the one heavier or lighter counterfeit coin among 12 in just 3 weighings (3^3 = 27 states)."
     },
@@ -266,6 +268,31 @@
         "two armies problem"
       ],
       "detail": "Impossibility of guaranteed common knowledge over an unreliable communication channel."
+    },
+    {
+      "canonical": "Two Doors Riddle (Knights and Knaves)",
+      "tier": "plankton",
+      "aliases": [
+        "two doors",
+        "two guards two doors"
+      ],
+      "detail": "Ask one guard what the OTHER guard would say is the safe door!"
+    },
+    {
+      "canonical": "Prisoners and Hats Riddle",
+      "tier": "plankton",
+      "aliases": [
+        "prisoners and hats"
+      ],
+      "detail": "Parity / modular-sum strategy saves 99 out of 100 prisoners in a line!"
+    },
+    {
+      "canonical": "Sum and Product Puzzle (Freudenthal)",
+      "tier": "too_clever",
+      "aliases": [
+        "sum and product"
+      ],
+      "detail": "Classic 1969 epistemic logic puzzle uniquely pinning down (4, 13)!"
     }
   ]
 }

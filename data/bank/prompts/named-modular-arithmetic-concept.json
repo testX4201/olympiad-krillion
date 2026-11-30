@@ -199,6 +199,14 @@
       "canonical": "Euler's Criterion",
       "tier": "schooler",
       "detail": "a^{(p-1)/2} = (a/p) (mod p) for odd prime p."
+    },
+    {
+      "canonical": "Quadratic Reciprocity",
+      "tier": "too_clever",
+      "aliases": [
+        "law of quadratic reciprocity"
+      ],
+      "detail": "Gauss's Golden Theorem linking Legendre symbols (p/q) and (q/p)!"
     }
   ]
 }

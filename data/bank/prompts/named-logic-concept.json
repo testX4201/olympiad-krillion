@@ -248,6 +248,14 @@
         "conditional proof"
       ],
       "detail": "If A ⊢ B then ⊢ A → B."
+    },
+    {
+      "canonical": "Peirce's Law",
+      "tier": "schooler",
+      "aliases": [
+        "peirce law"
+      ],
+      "detail": "((P → Q) → P) → P — valid in classical logic, unprovable in intuitionistic logic!"
     }
   ]
 }
