@@ -156,8 +156,19 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
   const nIn = normalizeText(rawInput);
   const rIn = rawLower(rawInput);
   if (!nIn && !rIn) return { status: 'rejected', hint: 'Type an answer first!' };
-  const altIn = normalizeText(rawInput.replace(/['’]s\b/gi, '').replace(/^the\s+/i, ''));
-  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then possessive/leading-the stripped
+  const expandedRaw = rawInput
+    .replace(/['’]s\b/gi, '')
+    .replace(/^the\s+/i, '')
+    .replace(/\bthms\b/gi, 'theorems')
+    .replace(/\bthm\b/gi, 'theorem')
+    .replace(/\bineqs\b/gi, 'inequalities')
+    .replace(/\bineq\b/gi, 'inequality')
+    .replace(/\blem\b/gi, 'lemma')
+    .replace(/\bconj\b/gi, 'conjecture')
+    .replace(/\beqn\b/gi, 'equation')
+    .replace(/\balgo\b/gi, 'algorithm');
+  const altIn = normalizeText(expandedRaw);
+  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the normalized
   for (const c of cands) {
     if (c.raw === rIn || c.key === nIn || (altIn.length >= 3 && c.key === altIn)) {
       return { status: 'accepted', entry: c.entry, matchKind: 'exact' };

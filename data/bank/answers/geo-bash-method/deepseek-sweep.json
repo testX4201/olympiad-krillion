@@ -67,5 +67,14 @@
       "rational parameterization"
     ],
     "detail": "Parametrizing unit-circle points as ((1−t²)/(1+t²), 2t/(1+t²)) to eliminate radicals!"
+  },
+  {
+    "canonical": "Signed Areas (Shoelace / Area Method)",
+    "tier": "too_clever",
+    "aliases": [
+      "signed areas",
+      "area method"
+    ],
+    "detail": "Chou-Gao-Zhang's signed-area ratio method proving collinearity and concurrency algebraically!"
   }
 ]

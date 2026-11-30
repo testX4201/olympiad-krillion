@@ -53,7 +53,8 @@
         "orthogonal latin squares",
         "mols",
         "36 officers problem",
-        "euler's 36 officers square"
+        "euler's 36 officers square",
+        "euler's 36 officers problem"
       ],
       "detail": "Two orthogonal Latin squares exist for EVERY order n ≠ 2, 6 (Bose-Shrikhande-Parker disproved Euler!)!"
     },
@@ -277,6 +278,15 @@
         "most-perfect panmagic square"
       ],
       "detail": "4k×4k panmagic square where EVERY 2×2 sub-block sums to 2S/n and opposite pairs equal n²+1!"
+    },
+    {
+      "canonical": "Strachey's Method (Singly-Even Magic Squares)",
+      "tier": "rare",
+      "aliases": [
+        "strachey's method",
+        "strachey method"
+      ],
+      "detail": "Classic quadrant-swapping algorithm building magic squares of order 4k + 2 (like 6×6, 10×10)!"
     }
   ],
   "stripSuffixes": [

@@ -1734,7 +1734,7 @@
   "tiers_bad": []
  },
  "geo-bash-method": {
-  "added": 21,
+  "added": 22,
   "duplicates": [
    [
     "culture-selective.json",
@@ -1771,6 +1771,12 @@
     "Trig Bashing",
     "trig bash",
     "Trig Bash"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Signed Areas (Shoelace / Area Method)",
+    "area method",
+    "Area bash"
    ]
   ],
   "invalid": [],
@@ -1814,6 +1820,11 @@
     "deepseek-sweep.json",
     "Coordinate Parameterization",
     "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Signed Areas (Shoelace / Area Method)",
+    "no source"
    ]
   ],
   "files": {
@@ -1822,8 +1833,8 @@
     "added": 14
    },
    "deepseek-sweep.json": {
-    "entries": 8,
-    "added": 7
+    "entries": 9,
+    "added": 8
    },
    "playtest-aliases.json": {
     "entries": 1,

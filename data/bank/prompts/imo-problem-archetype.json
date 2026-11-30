@@ -11,7 +11,8 @@
       "canonical": "Functional Equation",
       "tier": "plankton",
       "aliases": [
-        "fe"
+        "fe",
+        "functional equations (fe)"
       ],
       "detail": "Find all functions f satisfying a given relation (often A1/A4 or P1/P4!)."
     },
@@ -28,7 +29,8 @@
       "canonical": "Inequality",
       "tier": "plankton",
       "aliases": [
-        "algebraic inequality"
+        "algebraic inequality",
+        "inequalities"
       ],
       "detail": "Prove a symmetric or cyclic inequality using AM-GM, Cauchy-Schwarz, or Schur."
     },
@@ -101,7 +103,9 @@
       "tier": "too_clever",
       "aliases": [
         "process termination",
-        "algorithm problem"
+        "algorithm problem",
+        "invariants/monovariants",
+        "monovariants"
       ],
       "detail": "Repeated operations on numbers or tokens — prove the process terminates or find reachable states!"
     },
@@ -389,7 +393,6 @@
     {
       "canonical": "Polynomial Method",
       "tier": "deep_cut",
-      "aliases": [],
       "detail": "Alon's Combinatorial Nullstellensatz or Chevalley-Warning on C6/C7 problems."
     },
     {

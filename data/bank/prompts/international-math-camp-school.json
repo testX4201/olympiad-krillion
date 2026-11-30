@@ -246,26 +246,22 @@
     {
       "canonical": "MathPath",
       "tier": "schooler",
-      "detail": "Summer camp for mathematically talented middle school students.",
-      "aliases": []
+      "detail": "Summer camp for mathematically talented middle school students."
     },
     {
       "canonical": "SPARC",
       "tier": "schooler",
-      "detail": "Summer Program for Applied Rationality and Cognition.",
-      "aliases": []
+      "detail": "Summer Program for Applied Rationality and Cognition."
     },
     {
       "canonical": "CTY",
       "tier": "schooler",
-      "detail": "Johns Hopkins Center for Talented Youth.",
-      "aliases": []
+      "detail": "Johns Hopkins Center for Talented Youth."
     },
     {
       "canonical": "Euler Circle",
       "tier": "rare",
-      "detail": "Palo Alto advanced math classes founded by Simon Rubinstein-Salzedo.",
-      "aliases": []
+      "detail": "Palo Alto advanced math classes founded by Simon Rubinstein-Salzedo."
     },
     {
       "canonical": "UKMT National Mathematics Summer School",
@@ -278,8 +274,7 @@
     {
       "canonical": "CMO Winter Camp",
       "tier": "deep_cut",
-      "detail": "Chinese Mathematical Olympiad national team training camp / TST.",
-      "aliases": []
+      "detail": "Chinese Mathematical Olympiad national team training camp / TST."
     },
     {
       "canonical": "Budapest Semesters in Mathematics",
@@ -292,20 +287,26 @@
     {
       "canonical": "MathZoom",
       "tier": "krillion",
-      "detail": "Areteem Institute's summer olympiad training camp.",
-      "aliases": []
+      "detail": "Areteem Institute's summer olympiad training camp."
     },
     {
       "canonical": "Epsilon Camp",
       "tier": "krillion",
-      "detail": "Intensive summer math camp for young prodigies aged 7–11.",
-      "aliases": []
+      "detail": "Intensive summer math camp for young prodigies aged 7–11."
     },
     {
       "canonical": "MOP Red/Blue/Green/Black",
       "tier": "krillion",
-      "detail": "Historical color-coded group tracks at US MOP.",
-      "aliases": []
+      "detail": "Historical color-coded group tracks at US MOP."
+    },
+    {
+      "canonical": "UK IMO Training Camp (Trinity College / UKMT)",
+      "tier": "too_clever",
+      "aliases": [
+        "uk imo training camp",
+        "trinity camp"
+      ],
+      "detail": "UKMT's annual Cambridge/Oxford training camps selecting the British IMO team!"
     }
   ]
 }

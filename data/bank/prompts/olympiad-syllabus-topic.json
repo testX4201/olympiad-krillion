@@ -16,7 +16,8 @@
       "tier": "plankton",
       "aliases": [
         "php",
-        "dirichlet box principle"
+        "dirichlet box principle",
+        "pigeonhole"
       ],
       "detail": "If n+1 pigeons occupy n holes, at least one hole holds two pigeons."
     },
