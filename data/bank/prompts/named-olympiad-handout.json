@@ -25,7 +25,6 @@
     {
       "canonical": "OTIS Excerpts",
       "tier": "plankton",
-      "aliases": [],
       "detail": "Evan Chen's free collection of selected OTIS algebra, NT, and combinatorics chapters."
     },
     {
@@ -208,7 +207,6 @@
     {
       "canonical": "Counting Rocks!",
       "tier": "deep_cut",
-      "aliases": [],
       "detail": "Free arXiv introductory combinatorics textbook recommended by Evan Chen."
     },
     {
@@ -243,6 +241,44 @@
         "unofficial syllabus"
       ],
       "detail": "Evan Chen's informal syllabus of what topics actually appear on math olympiads."
+    },
+    {
+      "canonical": "Evan Chen Handouts (OTIS / Napkin)",
+      "tier": "plankton",
+      "aliases": [
+        "evan chen handouts",
+        "otis handouts"
+      ],
+      "detail": "Evan Chen's legendary free olympiad handouts (Barycentric, Complex, Lifting the Exponent, EGMO)!"
+    },
+    {
+      "canonical": "Yufei Zhao Handouts",
+      "tier": "plankton",
+      "aliases": [
+        "yufei zhao notes"
+      ],
+      "detail": "MIT professor & IMO gold medalist Yufei Zhao's classic geometry & combinatorics handouts!"
+    },
+    {
+      "canonical": "Po-Shen Loh Handouts",
+      "tier": "too_clever",
+      "detail": "Former US IMO coach Po-Shen Loh's MOP combinatorics & probabilistic method notes!"
+    },
+    {
+      "canonical": "Darij Grinberg Notes",
+      "tier": "too_clever",
+      "aliases": [
+        "darij grinberg handouts"
+      ],
+      "detail": "Ultra-thorough olympiad algebra, inequality, and combinatorics notes by Darij Grinberg!"
+    },
+    {
+      "canonical": "Kiran Kedlaya Handouts (Geometry Unbound)",
+      "tier": "too_clever",
+      "aliases": [
+        "kiran kedlaya handouts"
+      ],
+      "detail": "Kiran Kedlaya's classic MOP handouts and Geometry Unbound book!"
     }
   ]
 }

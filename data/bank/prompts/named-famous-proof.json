@@ -44,7 +44,8 @@
       "detail": "Euler's 1736 birth of graph theory via odd vertex degrees.",
       "aliases": [
         "Konigsberg bridges",
-        "Euler's Konigsberg proof"
+        "Euler's Konigsberg proof",
+        "euler's proof of infinitely many primes"
       ]
     },
     {
@@ -132,7 +133,8 @@
       "tier": "rare",
       "detail": "1947 elementary one-page calculus proof that pi is irrational.",
       "aliases": [
-        "Niven's proof"
+        "Niven's proof",
+        "niven's proof that pi is irrational"
       ]
     },
     {
@@ -171,8 +173,7 @@
     {
       "canonical": "Kelly's Proof of Sylvester-Gallai",
       "tier": "deep_cut",
-      "detail": "Minimal point-line distance extremal proof of the Sylvester-Gallai theorem.",
-      "aliases": []
+      "detail": "Minimal point-line distance extremal proof of the Sylvester-Gallai theorem."
     },
     {
       "canonical": "Brouwer Fixed-Point via Sperner's Lemma",
@@ -217,8 +218,7 @@
     {
       "canonical": "Gödel's Incompleteness Proof",
       "tier": "too_clever",
-      "detail": "1931 Gödel numbering & self-referential sentence G proving incompleteness.",
-      "aliases": []
+      "detail": "1931 Gödel numbering & self-referential sentence G proving incompleteness."
     },
     {
       "canonical": "Euler's Proof of the Polyhedron Formula",
@@ -243,7 +243,8 @@
       "tier": "schooler",
       "aliases": [
         "gauss's proof of fundamental theorem of algebra",
-        "gauss fundamental theorem of algebra"
+        "gauss fundamental theorem of algebra",
+        "gauss's first proof of the fundamental theorem of algebra"
       ],
       "detail": "Gauss's 1799 dissertation proving every nonconstant complex polynomial has a root."
     },
@@ -253,7 +254,8 @@
       "aliases": [
         "lindemann's proof of pi's transcendence",
         "lindemann-weierstrass proof",
-        "lindemann-weierstrass proof of the transcendence of pi"
+        "lindemann-weierstrass proof of the transcendence of pi",
+        "lindemann's proof that pi is transcendental"
       ],
       "detail": "1882 proof that π is transcendental, settling squaring the circle forever."
     },
@@ -286,7 +288,6 @@
     {
       "canonical": "Appel-Haken Proof of the Four Color Theorem",
       "tier": "plankton",
-      "aliases": [],
       "detail": "1976 landmark first major computer-assisted mathematical proof (1,834 reducible configurations)!"
     },
     {
@@ -332,6 +333,16 @@
         "godel numbering proof"
       ],
       "detail": "1931 Gödel-numbering diagonalization proving no consistent strong system can prove all arithmetic truths!"
+    },
+    {
+      "canonical": "Euler's Proof of Infinitely Many Primes (Harmonic Series)",
+      "tier": "too_clever",
+      "detail": "Showing ∑ 1/p diverges via the Euler product of the harmonic series!"
+    },
+    {
+      "canonical": "Niven's One-Page Proof That π Is Irrational",
+      "tier": "too_clever",
+      "detail": "Ivan Niven's 1947 one-page calculus integration-by-parts proof!"
     }
   ],
   "stripSuffixes": [

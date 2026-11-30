@@ -191,7 +191,9 @@
       "tier": "plankton",
       "aliases": [
         "divide and choose",
-        "cut and choose"
+        "cut and choose",
+        "divider-chooser protocol",
+        "divider-chooser"
       ],
       "detail": "Ancient 2-player proportional & envy-free cake-cutting protocol!"
     },

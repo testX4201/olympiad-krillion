@@ -57,7 +57,8 @@
       "aliases": [
         "proof by contradiction",
         "reductio ad absurdum",
-        "absurd"
+        "absurd",
+        "suppose not"
       ],
       "detail": "Deriving a false statement from assuming the negation of the claim."
     },
@@ -280,6 +281,23 @@
         "all the more"
       ],
       "detail": "Latin for 'from the stronger' — holds by an even stronger reason."
+    },
+    {
+      "canonical": "With Respect To (w.r.t.)",
+      "tier": "plankton",
+      "aliases": [
+        "w.r.t.",
+        "wrt"
+      ],
+      "detail": "Universal math shorthand specifying the variable or circle/basis of reference!"
+    },
+    {
+      "canonical": "Suppose Not (Proof by Contradiction)",
+      "tier": "plankton",
+      "aliases": [
+        "assume for the sake of contradiction"
+      ],
+      "detail": "Classic 2-word opening of a proof by contradiction!"
     }
   ]
 }

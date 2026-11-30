@@ -22,7 +22,8 @@
       "tier": "plankton",
       "aliases": [
         "gnomon proof",
-        "1 + 3 + 5 + ... = n^2"
+        "1 + 3 + 5 + ... = n^2",
+        "odd numbers square proof"
       ],
       "detail": "Nesting L-shaped gnomons of sizes 1, 3, 5, …, 2n−1 builds an exact n × n square!"
     },
@@ -41,7 +42,8 @@
       "tier": "plankton",
       "aliases": [
         "1/2 + 1/4 + 1/8 = 1",
-        "halving square"
+        "halving square",
+        "1/2+1/4+...=1 square"
       ],
       "detail": "Repeatedly halving a unit square visually sums 1/2 + 1/4 + 1/8 + … = 1!"
     },
@@ -105,7 +107,8 @@
       "aliases": [
         "sum of cubes visual",
         "1^3 + 2^3 + ... = t_n^2",
-        "sum of cubes"
+        "sum of cubes",
+        "sum of cubes nicomachus"
       ],
       "detail": "Tiling a T_n × T_n square with k copies of k × k squares proves ∑ k³ = (∑ k)²!"
     },
@@ -294,7 +297,8 @@
       "tier": "plankton",
       "aliases": [
         "difference of squares",
-        "a^2 - b^2 visual"
+        "a^2 - b^2 visual",
+        "difference of squares rectangle"
       ],
       "detail": "Cutting a b×b corner from an a×a square and sliding the strip forms an (a+b)×(a−b) rectangle!"
     },
@@ -347,7 +351,6 @@
       "tier": "plankton",
       "aliases": [
         "thales' theorem",
-        "thales theorem",
         "thales theorem semicircle"
       ],
       "detail": "Two isosceles triangles from the center give α + β = 90° in any semicircle!"
@@ -388,6 +391,16 @@
         "gcd square tiling"
       ],
       "detail": "Repeatedly slicing off the largest square from an a × b rectangle leaves squares of side gcd(a, b)!"
+    },
+    {
+      "canonical": "Odd Numbers Sum to n² (L-Shape Proof)",
+      "tier": "plankton",
+      "detail": "Nesting L-shaped gnomons of 1, 3, 5, …, 2n−1 dots forms an n × n square!"
+    },
+    {
+      "canonical": "Difference of Squares Rectangle Proof",
+      "tier": "plankton",
+      "detail": "Cutting a b × b corner out of an a × a square and rearranging into (a + b) × (a − b)!"
     }
   ],
   "stripSuffixes": [

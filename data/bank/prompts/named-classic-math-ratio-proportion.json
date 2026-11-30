@@ -11,7 +11,6 @@
       "canonical": "Pi",
       "tier": "plankton",
       "aliases": [
-        "π",
         "circumference to diameter"
       ],
       "detail": "Ratio of ANY circle's circumference to its diameter: 3.14159265…!"
@@ -20,7 +19,6 @@
       "canonical": "Tau",
       "tier": "plankton",
       "aliases": [
-        "τ",
         "2 pi"
       ],
       "detail": "Ratio of a circle's circumference to its RADIUS: 2π ≈ 6.283185…!"
@@ -30,7 +28,6 @@
       "tier": "plankton",
       "aliases": [
         "phi",
-        "φ",
         "1.618",
         "divine proportion"
       ],
@@ -287,6 +284,14 @@
         "pv number"
       ],
       "detail": "Real algebraic integer > 1 whose conjugates ALL lie strictly inside the unit circle — its powers approach integers exponentially fast!"
+    },
+    {
+      "canonical": "Euler's Number (e)",
+      "tier": "plankton",
+      "aliases": [
+        "e = 2.71828"
+      ],
+      "detail": "Continuous compounding limit lim (1 + 1/n)^n ≈ 2.71828…!"
     }
   ],
   "stripSuffixes": [

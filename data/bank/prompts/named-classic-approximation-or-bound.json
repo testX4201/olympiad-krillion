@@ -283,6 +283,15 @@
         "maclaurin series"
       ],
       "detail": "Local polynomial approximation f(a) + f'(a)(x−a) + f''(a)(x−a)²/2! + …!"
+    },
+    {
+      "canonical": "Berry-Esseen Bound",
+      "tier": "rare",
+      "aliases": [
+        "berry-esseen theorem",
+        "berry-esseen"
+      ],
+      "detail": "Quantitative O(1/√n) error bound on the Central Limit Theorem's normal approximation!"
     }
   ],
   "stripSuffixes": [

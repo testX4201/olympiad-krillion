@@ -13,7 +13,8 @@
       "aliases": [
         "collect like terms",
         "simplify",
-        "simplifying expressions"
+        "simplifying expressions",
+        "combine like terms"
       ],
       "detail": "Merge terms with the exact same variable powers (3x + 5x = 8x)."
     },
@@ -22,7 +23,8 @@
       "tier": "plankton",
       "aliases": [
         "distributive property",
-        "expanding"
+        "expanding",
+        "distribute"
       ],
       "detail": "Multiply a factor across every term inside parentheses: a(b + c) = ab + ac."
     },
@@ -40,7 +42,9 @@
       "aliases": [
         "factoring",
         "ac method",
-        "splitting the middle term"
+        "splitting the middle term",
+        "factor a quadratic",
+        "factor quadratics"
       ],
       "detail": "Rewrite x² + bx + c as (x + r)(x + s) with r + s = b and rs = c!"
     },
@@ -56,7 +60,8 @@
       "canonical": "Completing the Square",
       "tier": "plankton",
       "aliases": [
-        "vertex form"
+        "vertex form",
+        "complete the square"
       ],
       "detail": "Add and subtract (b/2)² to rewrite x² + bx as (x + b/2)² − b²/4!"
     },
@@ -163,7 +168,8 @@
         "inverse operations",
         "solve for x",
         "isolating a variable",
-        "solving linear equations"
+        "solving linear equations",
+        "isolate the variable"
       ],
       "detail": "Apply the same operation to both sides to get x alone."
     },
@@ -254,8 +260,7 @@
       "tier": "plankton",
       "aliases": [
         "soap factoring",
-        "a^3 + b^3",
-        "a^3 - b^3"
+        "a^3 + b^3"
       ],
       "detail": "a³ ± b³ = (a ± b)(a² ∓ ab + b²) — Same, Opposite, Always Positive (SOAP)!"
     },
@@ -301,6 +306,14 @@
         "plus minus square root"
       ],
       "detail": "Solving x² = k via x = ±√k (don't forget the ±)!"
+    },
+    {
+      "canonical": "Distribute (Distributive Property)",
+      "tier": "plankton",
+      "aliases": [
+        "expanding parentheses"
+      ],
+      "detail": "Expanding a(b + c) = ab + ac!"
     }
   ],
   "stripSuffixes": [

@@ -292,8 +292,16 @@
     {
       "canonical": "Check Boundary Cases",
       "tier": "plankton",
-      "aliases": [],
       "detail": "Testing n = 0, n = 1, degenerate triangles, and endpoints before submitting!"
+    },
+    {
+      "canonical": "Check Zero Polynomial / Zero Function",
+      "tier": "plankton",
+      "aliases": [
+        "check zero polynomial",
+        "zero function"
+      ],
+      "detail": "Always verify whether f(x) ≡ 0 is a valid (or excluded!) solution to a functional equation!"
     }
   ]
 }

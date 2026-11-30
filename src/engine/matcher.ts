@@ -169,7 +169,8 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\balgo\b/gi, 'algorithm')
     .replace(/\bcoords\b/gi, 'coordinates')
     .replace(/\bcoord\b/gi, 'coordinate')
-    .replace(/\bintro\b/gi, 'introduction');
+    .replace(/\bintro\b/gi, 'introduction')
+    .replace(/\bapprox\b/gi, 'approximation');
   const altIn = normalizeText(expandedRaw);
   // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the normalized
   for (const c of cands) {
