@@ -2388,4 +2388,59 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 60 positive divisors.`);
     },
   },
+
+  cube_plus_two: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 3n) return no('Numbers of the form k³ + 2 (k ≥ 1) start at 3 (3, 10, 29, 66, 127, 218, …).');
+      const m = n - 2n;
+      let lo = 1n, hi = 1n;
+      while (hi * hi * hi < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const c = mid * mid * mid;
+        if (c === m) {
+          const tier: Tier = mid <= 5n ? 'plankton' : mid <= 12n ? 'too_clever' : mid <= 30n ? 'schooler' : mid <= 100n ? 'rare' : mid <= 1000n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}³ + 2.`);
+        }
+        if (c < m) lo = mid + 1n; else hi = mid - 1n;
+      }
+      return no(`${n} − 2 = ${m} is not a positive perfect cube.`);
+    },
+  },
+
+  cube_minus_two: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 6n) return no('Numbers of the form k³ − 2 (k ≥ 2) start at 6 (6, 25, 62, 123, 214, 341, …).');
+      const m = n + 2n;
+      let lo = 2n, hi = 2n;
+      while (hi * hi * hi < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const c = mid * mid * mid;
+        if (c === m) {
+          const note = n === 25n ? ' = 5² (the ONLY perfect square of the form k³ − 2 — Fermat\'s theorem!)' : '';
+          const tier: Tier = mid <= 5n ? 'plankton' : mid <= 12n ? 'too_clever' : mid <= 30n ? 'schooler' : mid <= 100n ? 'rare' : mid <= 1000n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}³ − 2${note}.`);
+        }
+        if (c < m) lo = mid + 1n; else hi = mid - 1n;
+      }
+      return no(`${n} + 2 = ${m} is not a perfect cube ≥ 8.`);
+    },
+  },
+
+  seventy_two_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 10080n) return no('Smallest positive integer with 72 positive divisors is 10080 = 2⁵ × 3² × 5 × 7 (exact minutes in one week!).');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 72) return no(`${n} has ${tau} positive divisors, not 72.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 25000n ? 'plankton' : n <= 100000n ? 'too_clever' : n <= 1000000n ? 'schooler' : n <= 10000000n ? 'rare' : n <= 200000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 72 positive divisors.`);
+    },
+  },
 };

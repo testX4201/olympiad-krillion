@@ -1,0 +1,288 @@
+{
+  "id": "named-classic-physics-math-law",
+  "title": "Name a classic mathematical law or principle in physics",
+  "scopeNote": "Iconic physics laws (e.g. Newton's Second Law, Universal Gravitation, Conservation of Energy, Hooke's Law, Ohm's Law, Coulomb's Law, Snell's Law, Kepler's Laws, Ideal Gas Law, Noether's Theorem).",
+  "placeholder": "e.g. Newton's Second Law, Hooke's Law, Ohm's Law, Coulomb's Law, Snell's Law, Kepler's Laws...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Newton's First Law",
+      "tier": "plankton",
+      "aliases": [
+        "law of inertia",
+        "inertia"
+      ],
+      "detail": "Objects stay at rest or in uniform motion unless acted on by a net external force!"
+    },
+    {
+      "canonical": "Newton's Second Law",
+      "tier": "plankton",
+      "aliases": [
+        "f = ma",
+        "f=ma",
+        "newton's laws"
+      ],
+      "detail": "F = ma = dp/dt — the most famous ODE in all of science!"
+    },
+    {
+      "canonical": "Newton's Third Law",
+      "tier": "plankton",
+      "aliases": [
+        "action and reaction"
+      ],
+      "detail": "Every force has an equal and opposite reaction force!"
+    },
+    {
+      "canonical": "Law of Universal Gravitation",
+      "tier": "plankton",
+      "aliases": [
+        "newton's law of gravitation",
+        "inverse square law",
+        "gravity law"
+      ],
+      "detail": "F = G m_1 m_2 / r² — unified falling apples and orbiting planets!"
+    },
+    {
+      "canonical": "Conservation of Energy",
+      "tier": "plankton",
+      "aliases": [
+        "law of conservation of energy",
+        "first law of thermodynamics"
+      ],
+      "detail": "Total energy in an isolated system never changes (time-translation symmetry via Noether's Theorem!)!"
+    },
+    {
+      "canonical": "Conservation of Momentum",
+      "tier": "plankton",
+      "aliases": [
+        "linear momentum conservation"
+      ],
+      "detail": "Total momentum p = ∑ m v stays constant in every collision (space-translation symmetry!)!"
+    },
+    {
+      "canonical": "Conservation of Angular Momentum",
+      "tier": "plankton",
+      "aliases": [
+        "angular momentum conservation"
+      ],
+      "detail": "L = r × p = Iω stays constant when net torque is zero (rotational symmetry!)!"
+    },
+    {
+      "canonical": "Hooke's Law",
+      "tier": "plankton",
+      "aliases": [
+        "f = -kx",
+        "spring law"
+      ],
+      "detail": "F = −kx — linear restoring force of a spring producing simple harmonic motion!"
+    },
+    {
+      "canonical": "Ohm's Law",
+      "tier": "plankton",
+      "aliases": [
+        "v = ir",
+        "v=ir"
+      ],
+      "detail": "V = IR — linear link between voltage, current, and resistance!"
+    },
+    {
+      "canonical": "Coulomb's Law",
+      "tier": "plankton",
+      "aliases": [
+        "electrostatic force law"
+      ],
+      "detail": "F = k q_1 q_2 / r² — electrostatic twin of Newton's inverse-square gravity!"
+    },
+    {
+      "canonical": "Snell's Law",
+      "tier": "plankton",
+      "aliases": [
+        "law of refraction"
+      ],
+      "detail": "n_1 sin θ_1 = n_2 sin θ_2 — derived directly from Fermat's Principle of Least Time!"
+    },
+    {
+      "canonical": "Kepler's Laws",
+      "tier": "plankton",
+      "aliases": [
+        "kepler's first law",
+        "kepler's second law",
+        "kepler's third law"
+      ],
+      "detail": "Elliptical orbits, equal areas in equal times, and T² ∝ a³!"
+    },
+    {
+      "canonical": "Archimedes' Principle",
+      "tier": "plankton",
+      "aliases": [
+        "buoyancy principle",
+        "eureka"
+      ],
+      "detail": "Upward buoyant force equals the weight of the displaced fluid!"
+    },
+    {
+      "canonical": "Pascal's Principle",
+      "tier": "plankton",
+      "aliases": [
+        "pascal's law"
+      ],
+      "detail": "Pressure change in a confined incompressible fluid transmits undiminished everywhere!"
+    },
+    {
+      "canonical": "Bernoulli's Principle",
+      "tier": "plankton",
+      "aliases": [
+        "bernoulli's equation"
+      ],
+      "detail": "P + ½ρv² + ρgh = const — faster-flowing fluid has lower pressure!"
+    },
+    {
+      "canonical": "Ideal Gas Law",
+      "tier": "plankton",
+      "aliases": [
+        "pv = nrt",
+        "boyle's law",
+        "charles's law"
+      ],
+      "detail": "PV = nRT — unifies Boyle's, Charles's, and Avogadro's gas laws!"
+    },
+    {
+      "canonical": "Second Law of Thermodynamics",
+      "tier": "plankton",
+      "aliases": [
+        "entropy law",
+        "law of entropy"
+      ],
+      "detail": "Total entropy of an isolated system never decreases: ΔS ≥ 0!"
+    },
+    {
+      "canonical": "Faraday's Law of Induction",
+      "tier": "too_clever",
+      "aliases": [
+        "faraday's law",
+        "lenz's law"
+      ],
+      "detail": "ℰ = −dΦ_B/dt — changing magnetic flux induces electric voltage (powers generators!)!"
+    },
+    {
+      "canonical": "Gauss's Law",
+      "tier": "too_clever",
+      "aliases": [
+        "gauss's law for electricity"
+      ],
+      "detail": "∮ E · dA = Q_enc / ε_0 — Divergence Theorem applied to electrostatics!"
+    },
+    {
+      "canonical": "Ampère's Law",
+      "tier": "too_clever",
+      "aliases": [
+        "ampere's law",
+        "ampere-maxwell law"
+      ],
+      "detail": "∮ B · dl = μ_0 I_enc — Stokes's Theorem linking magnetic circulation to electric current!"
+    },
+    {
+      "canonical": "Kirchhoff's Laws",
+      "tier": "plankton",
+      "aliases": [
+        "kirchhoff's current law",
+        "kirchhoff's voltage law",
+        "kcl",
+        "kvl"
+      ],
+      "detail": "Current in = current out at every node; voltage drops around every closed loop sum to 0!"
+    },
+    {
+      "canonical": "Fermat's Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "principle of least time"
+      ],
+      "detail": "Light always travels along the path taking stationary (least) time!"
+    },
+    {
+      "canonical": "Principle of Least Action",
+      "tier": "too_clever",
+      "aliases": [
+        "hamilton's principle",
+        "euler-lagrange"
+      ],
+      "detail": "Physical trajectories make the action integral S = ∫ (T − V) dt stationary!"
+    },
+    {
+      "canonical": "Noether's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "emmy noether's theorem"
+      ],
+      "detail": "Every continuous symmetry of a physical system produces an EXACT conservation law!"
+    },
+    {
+      "canonical": "Heisenberg Uncertainty Principle",
+      "tier": "plankton",
+      "aliases": [
+        "uncertainty principle"
+      ],
+      "detail": "Δx · Δp ≥ ħ/2 — fundamental Fourier-analytic limit on simultaneous position and momentum!"
+    },
+    {
+      "canonical": "Pauli Exclusion Principle",
+      "tier": "plankton",
+      "aliases": [
+        "exclusion principle"
+      ],
+      "detail": "No two identical fermions can occupy the exact same quantum state (creates all of chemistry!)!"
+    },
+    {
+      "canonical": "Stefan-Boltzmann Law",
+      "tier": "too_clever",
+      "aliases": [
+        "t^4 radiation law"
+      ],
+      "detail": "Blackbody radiated power scales as the FOURTH power of temperature: P = σ A T⁴!"
+    },
+    {
+      "canonical": "Doppler Effect",
+      "tier": "plankton",
+      "aliases": [
+        "redshift"
+      ],
+      "detail": "Observed wave frequency shifts when source and observer move relative to each other!"
+    },
+    {
+      "canonical": "Hubble's Law",
+      "tier": "too_clever",
+      "aliases": [
+        "hubble-lemaitre law",
+        "v = h0 d"
+      ],
+      "detail": "Distant galaxies recede at speed v = H_0 d proportional to their distance!"
+    },
+    {
+      "canonical": "Equipartition Theorem",
+      "tier": "rare",
+      "aliases": [
+        "kt/2 per degree of freedom"
+      ],
+      "detail": "Every quadratic degree of freedom holds average thermal energy ½ k_B T!"
+    },
+    {
+      "canonical": "Liouville's Theorem (Physics)",
+      "tier": "deep_cut",
+      "aliases": [
+        "phase space volume conservation"
+      ],
+      "detail": "Hamiltonian time evolution preserves phase-space volume identically!"
+    },
+    {
+      "canonical": "CPT Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "cpt symmetry"
+      ],
+      "detail": "Every Lorentz-invariant local quantum field theory is strictly invariant under combined Charge, Parity, and Time reversal!"
+    }
+  ]
+}

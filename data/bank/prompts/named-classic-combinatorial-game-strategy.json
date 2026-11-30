@@ -1,0 +1,281 @@
+{
+  "id": "named-classic-combinatorial-game-strategy",
+  "title": "Name a classic two-player math game or winning-strategy idea in olympiad combinatorics",
+  "scopeNote": "Olympiad games & winning strategies (e.g. Nim, Chomp, Hex, Wythoff's Game, Symmetry / Mirroring Strategy, Strategy Stealing, Pairing Strategy, Nim-Sum / XOR, Sprague-Grundy Theorem, P/N-Positions).",
+  "placeholder": "e.g. Nim, Chomp, Hex, Symmetry Strategy, Strategy Stealing, Pairing Strategy, Nim-Sum, Sprague-Grundy...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Nim",
+      "tier": "plankton",
+      "aliases": [
+        "game of nim",
+        "bouton's theorem"
+      ],
+      "detail": "Remove stones from any single pile — P-position iff XOR of pile sizes is 0!"
+    },
+    {
+      "canonical": "Chomp",
+      "tier": "plankton",
+      "aliases": [
+        "chocolate bar game"
+      ],
+      "detail": "Poisoned corner chocolate bar — First Player ALWAYS wins by Strategy Stealing, yet no general formula is known!"
+    },
+    {
+      "canonical": "Hex",
+      "tier": "plankton",
+      "aliases": [
+        "nash hex"
+      ],
+      "detail": "Hexagonal board connection game — can NEVER end in a draw (equivalent to Brouwer's Fixed-Point Theorem!)!"
+    },
+    {
+      "canonical": "Wythoff's Game",
+      "tier": "too_clever",
+      "aliases": [
+        "wythoff nim",
+        "golden ratio game"
+      ],
+      "detail": "Take from one pile OR equal amounts from BOTH piles — losing positions are (⌊nφ⌋, ⌊nφ²⌋) via Beatty's Theorem!"
+    },
+    {
+      "canonical": "Tic-Tac-Toe",
+      "tier": "plankton",
+      "aliases": [
+        "noughts and crosses"
+      ],
+      "detail": "3×3 classic drawn under optimal play — stepping stone to Hales-Jewett & Maker-Breaker games!"
+    },
+    {
+      "canonical": "Connect Four",
+      "tier": "plankton",
+      "aliases": [
+        "connect 4"
+      ],
+      "detail": "First player wins with perfect play starting in the center column (solved 1988)!"
+    },
+    {
+      "canonical": "Dots and Boxes",
+      "tier": "plankton",
+      "aliases": [
+        "dots & boxes"
+      ],
+      "detail": "Classic grid game analyzed deeply in Berlekamp-Conway-Guy's Winning Ways!"
+    },
+    {
+      "canonical": "Sprouts",
+      "tier": "too_clever",
+      "aliases": [
+        "conway sprouts"
+      ],
+      "detail": "Topological dot-and-curve game invented by John Conway & Michael Paterson — always ends in ≤ 3n − 1 moves!"
+    },
+    {
+      "canonical": "Hackenbush",
+      "tier": "schooler",
+      "aliases": [
+        "red-blue hackenbush"
+      ],
+      "detail": "Cutting grounded stick figures — generates ALL dyadic rationals and surreal numbers!"
+    },
+    {
+      "canonical": "Subtraction Game",
+      "tier": "plankton",
+      "aliases": [
+        "take-away game",
+        "bash game",
+        "mod k+1 game"
+      ],
+      "detail": "Take 1..k stones from a pile of n — maintain multiples of k + 1!"
+    },
+    {
+      "canonical": "Symmetry Strategy",
+      "tier": "plankton",
+      "aliases": [
+        "mirroring strategy",
+        "copycat strategy",
+        "mirror strategy"
+      ],
+      "detail": "Mirror your opponent's move across the center or axis (e.g. putting the first coin dead center on a round table!)!"
+    },
+    {
+      "canonical": "Strategy Stealing",
+      "tier": "plankton",
+      "aliases": [
+        "strategy-stealing argument"
+      ],
+      "detail": "Non-constructive proof that Player 1 wins: if Player 2 had a winning strategy, Player 1 could just steal it!"
+    },
+    {
+      "canonical": "Pairing Strategy",
+      "tier": "plankton",
+      "aliases": [
+        "domino pairing",
+        "matching strategy"
+      ],
+      "detail": "Pair up board squares or moves — whenever opponent plays one half of a pair, immediately take its partner!"
+    },
+    {
+      "canonical": "P-Positions and N-Positions",
+      "tier": "plankton",
+      "aliases": [
+        "winning and losing positions",
+        "p-position",
+        "n-position"
+      ],
+      "detail": "Previous-player win (all moves go to N) vs Next-player win (at least one move reaches P)!"
+    },
+    {
+      "canonical": "Backward Induction",
+      "tier": "plankton",
+      "aliases": [
+        "minimax",
+        "game tree induction"
+      ],
+      "detail": "Label terminal positions first and work backward to determine the exact outcome of any finite game!"
+    },
+    {
+      "canonical": "Nim-Sum",
+      "tier": "plankton",
+      "aliases": [
+        "xor",
+        "bitwise xor",
+        "nimber addition"
+      ],
+      "detail": "Binary addition without carry (a ⊕ b) — exact algebra of impartial combinatorial games!"
+    },
+    {
+      "canonical": "Sprague-Grundy Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "grundy numbers",
+        "mex",
+        "minimum excludant",
+        "sprague-grundy"
+      ],
+      "detail": "EVERY finite impartial game is equivalent to a single Nim heap of size mex(options)!"
+    },
+    {
+      "canonical": "Invariant Strategy",
+      "tier": "plankton",
+      "aliases": [
+        "parity strategy",
+        "monovariant strategy"
+      ],
+      "detail": "Keep a modular or parity invariant true after every one of your turns!"
+    },
+    {
+      "canonical": "Checkerboard Coloring Strategy",
+      "tier": "plankton",
+      "aliases": [
+        "coloring strategy"
+      ],
+      "detail": "Use black/white parity to force your opponent onto losing squares!"
+    },
+    {
+      "canonical": "Misère Play",
+      "tier": "too_clever",
+      "aliases": [
+        "misere nim",
+        "last player loses"
+      ],
+      "detail": "Reverse winning condition where taking the LAST piece LOSES!"
+    },
+    {
+      "canonical": "Maker-Breaker Game",
+      "tier": "too_clever",
+      "aliases": [
+        "erdos-selfridge theorem",
+        "positional game"
+      ],
+      "detail": "Maker tries to claim a full winning set while Breaker only needs one element in each!"
+    },
+    {
+      "canonical": "Cops and Robbers",
+      "tier": "too_clever",
+      "aliases": [
+        "pursuit-evasion game",
+        "cop number"
+      ],
+      "detail": "Graph pursuit game — on every planar graph, 3 cops always suffice to catch the robber!"
+    },
+    {
+      "canonical": "Lights Out",
+      "tier": "plankton",
+      "aliases": [
+        "toggle puzzle",
+        "f2 linear algebra game"
+      ],
+      "detail": "5×5 toggle grid solved cleanly by linear algebra over F_2!"
+    },
+    {
+      "canonical": "Pirate Game",
+      "tier": "plankton",
+      "aliases": [
+        "5 pirates 100 gold coins"
+      ],
+      "detail": "Classic backward-induction game where Pirate 1 keeps 98 of the 100 gold coins!"
+    },
+    {
+      "canonical": "Zermelo's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "determinacy of finite games"
+      ],
+      "detail": "In every finite two-player perfect-information game with no draws, either Player 1 or Player 2 has a forced winning strategy!"
+    },
+    {
+      "canonical": "Tweedledum-Tweedledee Principle",
+      "tier": "schooler",
+      "aliases": [
+        "sum of twin games"
+      ],
+      "detail": "The disjunctive sum G + (−G) of two identical opposite games is ALWAYS a Second-Player win!"
+    },
+    {
+      "canonical": "Kayles",
+      "tier": "schooler",
+      "aliases": [
+        "bowling pin game"
+      ],
+      "detail": "Knock down 1 or 2 adjacent bowling pins — classic testbed for periodic Grundy sequences!"
+    },
+    {
+      "canonical": "Sim",
+      "tier": "schooler",
+      "aliases": [
+        "ramsey k6 game"
+      ],
+      "detail": "Two players color edges of K_6 red/blue trying NOT to complete a monochromatic triangle — draws are impossible by R(3, 3) = 6!"
+    },
+    {
+      "canonical": "Angel and Devil Problem",
+      "tier": "rare",
+      "aliases": [
+        "conway's angel problem"
+      ],
+      "detail": "Can an angel jumping distance k escape a devil eating one square per turn? Solved independently in 2006 for k = 2!"
+    },
+    {
+      "canonical": "Bridg-It",
+      "tier": "deep_cut",
+      "aliases": [
+        "gale's game",
+        "shannon switching game"
+      ],
+      "detail": "Grid-bridge connection game with an explicit pairing winning strategy via spanning-tree partitioning!"
+    },
+    {
+      "canonical": "Surreal Numbers",
+      "tier": "krillion",
+      "aliases": [
+        "conway games",
+        "onag"
+      ],
+      "detail": "John Conway's class of ALL partisan games {L | R} simultaneously containing ℝ, ordinals, and infinitesimals!"
+    }
+  ]
+}
