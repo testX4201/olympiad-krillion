@@ -166,6 +166,72 @@
       "tier": "krillion",
       "detail": "Countable union of circles of radius 1/n tangent at the origin.",
       "aliases": []
+    },
+    {
+      "canonical": "Pythagoras Tree",
+      "tier": "schooler",
+      "detail": "Binary fractal tree built from right triangles and squares.",
+      "aliases": []
+    },
+    {
+      "canonical": "Weierstrass Function",
+      "tier": "rare",
+      "detail": "Continuous everywhere, differentiable nowhere fractal graph.",
+      "aliases": []
+    },
+    {
+      "canonical": "Burning Ship Fractal",
+      "tier": "rare",
+      "detail": "z -> (|Re z| + i|Im z|)^2 + c producing a dramatic ship silhouette.",
+      "aliases": []
+    },
+    {
+      "canonical": "Newton Fractal",
+      "tier": "rare",
+      "detail": "Basins of attraction for Newton's method on complex polynomials like z^3 - 1.",
+      "aliases": []
+    },
+    {
+      "canonical": "Sierpinski Tetrahedron",
+      "tier": "rare",
+      "detail": "Tetrix: 3D tetrahedral fractal of Hausdorff dimension exactly 2.",
+      "aliases": []
+    },
+    {
+      "canonical": "Gosper Curve",
+      "tier": "deep_cut",
+      "detail": "Flowsnake: hexagonal space-filling fractal curve.",
+      "aliases": []
+    },
+    {
+      "canonical": "Lévy C Curve",
+      "tier": "deep_cut",
+      "detail": "Self-similar curve turning 45° at each step with dimension 2.",
+      "aliases": []
+    },
+    {
+      "canonical": "Vicsek Fractal",
+      "tier": "deep_cut",
+      "detail": "Saltire / box-cross fractal of dimension log(5)/log(3).",
+      "aliases": []
+    },
+    {
+      "canonical": "Brownian Motion",
+      "tier": "deep_cut",
+      "detail": "Random walk scaling limit with sample-path graph dimension 1.5 (2D trace dimension 2).",
+      "aliases": []
+    },
+    {
+      "canonical": "Rauzy Fractal",
+      "tier": "krillion",
+      "detail": "Self-similar tile associated with the Tribonacci substitution.",
+      "aliases": []
+    },
+    {
+      "canonical": "Mandelbulb",
+      "tier": "krillion",
+      "detail": "3D spherical-coordinate analog of the Mandelbrot set.",
+      "aliases": []
     }
   ]
 }

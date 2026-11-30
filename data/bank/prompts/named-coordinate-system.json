@@ -184,6 +184,24 @@
       "aliases": [
         "Curvilinear"
       ]
+    },
+    {
+      "canonical": "Geographic Coordinates",
+      "tier": "plankton",
+      "aliases": [
+        "latitude and longitude",
+        "lat lon"
+      ],
+      "detail": "Spherical latitude/longitude grid on Earth."
+    },
+    {
+      "canonical": "Celestial Coordinates",
+      "tier": "rare",
+      "aliases": [
+        "right ascension and declination",
+        "equatorial coordinates"
+      ],
+      "detail": "Astronomical spherical coordinate system on the celestial sphere."
     }
   ]
 }
