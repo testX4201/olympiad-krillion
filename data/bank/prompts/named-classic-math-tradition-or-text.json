@@ -1,0 +1,272 @@
+{
+  "id": "named-classic-math-tradition-or-text",
+  "title": "Name a famous historical mathematical school, tradition, or classic text",
+  "scopeNote": "From Euclid's Elements, Pythagorean School, and House of Wisdom to Bourbaki, Göttingen, Hungarian School, and Sangaku.",
+  "placeholder": "e.g. Euclid's Elements, Pythagorean School, Bourbaki, Sangaku...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Euclid's Elements",
+      "tier": "plankton",
+      "aliases": [
+        "the elements",
+        "elements"
+      ],
+      "detail": "13-book axiomatic foundation of geometry and number theory (~300 BCE) — most influential math textbook ever written!"
+    },
+    {
+      "canonical": "Pythagorean School",
+      "tier": "plankton",
+      "aliases": [
+        "pythagoreans"
+      ],
+      "detail": "Ancient Greek brotherhood worshipping whole-number ratios — shocked by √2's irrationality!"
+    },
+    {
+      "canonical": "Alexandrian School",
+      "tier": "too_clever",
+      "aliases": [
+        "library of alexandria",
+        "ancient greek mathematics"
+      ],
+      "detail": "Home of Euclid, Archimedes, Apollonius, Eratosthenes, Diophantus, and Hypatia."
+    },
+    {
+      "canonical": "Babylonian Mathematics",
+      "tier": "plankton",
+      "aliases": [
+        "plimpton 322",
+        "mesopotamian mathematics"
+      ],
+      "detail": "Base-60 clay tablets containing Pythagorean triples and quadratic equations 1,000 years before Pythagoras!"
+    },
+    {
+      "canonical": "Egyptian Mathematics",
+      "tier": "plankton",
+      "aliases": [
+        "rhind papyrus",
+        "rhind mathematical papyrus"
+      ],
+      "detail": "Unit-fraction arithmetic and pyramid frustum volumes recorded on papyrus (~1650 BCE)."
+    },
+    {
+      "canonical": "Islamic Golden Age",
+      "tier": "plankton",
+      "aliases": [
+        "house of wisdom",
+        "baghdad house of wisdom",
+        "al-jabr"
+      ],
+      "detail": "Al-Khwarizmi, Omar Khayyam, and al-Kashi birthed algebra and decimal algorithms in Baghdad!"
+    },
+    {
+      "canonical": "Indian Mathematics",
+      "tier": "too_clever",
+      "aliases": [
+        "kerala school",
+        "aryabhatiya"
+      ],
+      "detail": "Zero, positional decimals, Pell's equation (Brahmagupta/Bhaskara), and power series for π and sin x in Kerala!"
+    },
+    {
+      "canonical": "Chinese Mathematics",
+      "tier": "too_clever",
+      "aliases": [
+        "nine chapters on the mathematical art",
+        "jiuzhang suanshu"
+      ],
+      "detail": "Gaussian elimination, negative numbers, and the Chinese Remainder Theorem centuries ahead of Europe!"
+    },
+    {
+      "canonical": "Bourbaki",
+      "tier": "too_clever",
+      "aliases": [
+        "nicolas bourbaki",
+        "elements of mathematics"
+      ],
+      "detail": "Secretive collective of French mathematicians (Weil, Cartan, Dieudonné) who reshaped 20th-century rigor."
+    },
+    {
+      "canonical": "Göttingen School",
+      "tier": "schooler",
+      "aliases": [
+        "gottingen",
+        "university of gottingen"
+      ],
+      "detail": "Legendary home of Gauss, Dirichlet, Riemann, Klein, Hilbert, and Emmy Noether!"
+    },
+    {
+      "canonical": "Hungarian School",
+      "tier": "schooler",
+      "aliases": [
+        "komal",
+        "budapest school"
+      ],
+      "detail": "Combinatorics & olympiad powerhouse of Erdős, Pólya, Turán, Lovász, and KöMaL!"
+    },
+    {
+      "canonical": "Moscow School",
+      "tier": "schooler",
+      "aliases": [
+        "russian school",
+        "kvant",
+        "kolmogorov school"
+      ],
+      "detail": "Legendary Russian olympiad & math circle culture (Kolmogorov, Gelfand, Arnold, Kvant magazine)!"
+    },
+    {
+      "canonical": "Polish School",
+      "tier": "schooler",
+      "aliases": [
+        "scottish cafe",
+        "scottish book",
+        "lwov school"
+      ],
+      "detail": "Banach, Ulam, and Steinhaus writing open problems in a café notebook — prizes included a live goose!"
+    },
+    {
+      "canonical": "Cambridge Tripos",
+      "tier": "too_clever",
+      "aliases": [
+        "cambridge mathematical tripos",
+        "senior wrangler"
+      ],
+      "detail": "Historic Cambridge math exam culture of Newton, Cayley, Hardy, Littlewood, and Ramanujan."
+    },
+    {
+      "canonical": "Principia Mathematica",
+      "tier": "plankton",
+      "aliases": [
+        "newton's principia",
+        "russell whitehead principia"
+      ],
+      "detail": "Newton's 1687 masterwork of calculus and mechanics (and Russell & Whitehead's 1910 logic tome)."
+    },
+    {
+      "canonical": "Disquisitiones Arithmeticae",
+      "tier": "schooler",
+      "aliases": [
+        "gauss disquisitiones"
+      ],
+      "detail": "Gauss's 1801 masterpiece (written at age 21!) launching modern modular arithmetic and number theory."
+    },
+    {
+      "canonical": "Liber Abaci",
+      "tier": "too_clever",
+      "aliases": [
+        "book of calculation"
+      ],
+      "detail": "Fibonacci's 1202 book introducing Hindu-Arabic numerals (and the rabbit problem!) to Europe."
+    },
+    {
+      "canonical": "Ars Magna",
+      "tier": "schooler",
+      "aliases": [
+        "cardano's ars magna"
+      ],
+      "detail": "Cardano's 1545 Renaissance treatise publishing cubic and quartic radical formulas!"
+    },
+    {
+      "canonical": "Sangaku",
+      "tier": "schooler",
+      "aliases": [
+        "japanese temple geometry",
+        "wasan"
+      ],
+      "detail": "Edo-period wooden geometry tablets hung in Japanese shrines — packed with tangent-circle gems!"
+    },
+    {
+      "canonical": "Hilbert's 23 Problems",
+      "tier": "plankton",
+      "aliases": [
+        "hilbert problems"
+      ],
+      "detail": "David Hilbert's 1900 Paris speech setting the agenda for 20th-century mathematics."
+    },
+    {
+      "canonical": "Millennium Prize Problems",
+      "tier": "plankton",
+      "aliases": [
+        "clay millennium problems"
+      ],
+      "detail": "Seven $1,000,000 open problems posed in 2000 (only Poincaré Conjecture solved so far!)."
+    },
+    {
+      "canonical": "The Book",
+      "tier": "too_clever",
+      "aliases": [
+        "erdos's the book",
+        "proofs from the book"
+      ],
+      "detail": "Paul Erdős's mythical ledger containing God's shortest, cleanest proof of every theorem!"
+    },
+    {
+      "canonical": "Renaissance Algebra",
+      "tier": "too_clever",
+      "aliases": [
+        "italian algebraists",
+        "bologna school"
+      ],
+      "detail": "Public cubic-solving duels between del Ferro, Tartaglia, Cardano, and Ferrari!"
+    },
+    {
+      "canonical": "Princeton IAS",
+      "tier": "too_clever",
+      "aliases": [
+        "institute for advanced study"
+      ],
+      "detail": "Home of Einstein, Gödel, von Neumann, Weyl, Milnor, and Deligne."
+    },
+    {
+      "canonical": "École Normale Supérieure",
+      "tier": "schooler",
+      "aliases": [
+        "ens paris",
+        "french school"
+      ],
+      "detail": "Paris powerhouse producing more Fields Medalists per capita than anywhere on Earth!"
+    },
+    {
+      "canonical": "Arithmetica",
+      "tier": "schooler",
+      "aliases": [
+        "diophantus arithmetica"
+      ],
+      "detail": "Diophantus's ancient problem book — in whose margin Fermat scribbled his Last Theorem!"
+    },
+    {
+      "canonical": "Suan Shu Shu",
+      "tier": "rare",
+      "aliases": [
+        "book on numbers and computation"
+      ],
+      "detail": "Ancient Chinese bamboo-strip math manuscript (~200 BCE)."
+    },
+    {
+      "canonical": "Sulba Sutras",
+      "tier": "rare",
+      "aliases": [
+        "baudhayana sulba sutra"
+      ],
+      "detail": "Ancient Vedic altar-construction texts stating the Pythagorean theorem and √2 approximations!"
+    },
+    {
+      "canonical": "Bakhshali Manuscript",
+      "tier": "deep_cut",
+      "aliases": [
+        "bakhshali"
+      ],
+      "detail": "Ancient Indian birch-bark math manuscript featuring one of the earliest recorded dot symbols for zero!"
+    },
+    {
+      "canonical": "Moscow Mathematical Papyrus",
+      "tier": "krillion",
+      "aliases": [
+        "golenishchev papyrus"
+      ],
+      "detail": "Ancient Egyptian papyrus (~1850 BCE) containing the exact frustum volume formula h(a² + ab + b²)/3!"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "named-classic-complex-numbers-concept",
+  "title": "Name a classic concept, operation, or theorem about complex numbers",
+  "scopeNote": "Core complex number tools from i, Complex Conjugate, and Roots of Unity to De Moivre's Theorem, Euler's Formula, and Complex Bash.",
+  "placeholder": "e.g. Imaginary Unit, Complex Conjugate, Roots of Unity, Euler's Formula...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Imaginary Unit",
+      "tier": "plankton",
+      "aliases": [
+        "i",
+        "sqrt(-1)"
+      ],
+      "detail": "i² = −1 — generator of the complex numbers C."
+    },
+    {
+      "canonical": "Complex Conjugate",
+      "tier": "plankton",
+      "aliases": [
+        "conjugate",
+        "z bar"
+      ],
+      "detail": "a − bi — reflection across the real axis, with z · z̄ = |z|²!"
+    },
+    {
+      "canonical": "Modulus",
+      "tier": "plankton",
+      "aliases": [
+        "absolute value",
+        "|z|",
+        "magnitude"
+      ],
+      "detail": "|a + bi| = √(a² + b²) — multiplicative: |zw| = |z||w|!"
+    },
+    {
+      "canonical": "Argument",
+      "tier": "plankton",
+      "aliases": [
+        "arg(z)",
+        "phase angle"
+      ],
+      "detail": "Polar angle θ of z = r e^{iθ} — multiplying complex numbers ADDS arguments!"
+    },
+    {
+      "canonical": "Real Part",
+      "tier": "plankton",
+      "aliases": [
+        "re(z)"
+      ],
+      "detail": "Re(z) = (z + z̄)/2."
+    },
+    {
+      "canonical": "Imaginary Part",
+      "tier": "plankton",
+      "aliases": [
+        "im(z)"
+      ],
+      "detail": "Im(z) = (z − z̄)/(2i)."
+    },
+    {
+      "canonical": "Polar Form",
+      "tier": "plankton",
+      "aliases": [
+        "trigonometric form",
+        "cis form",
+        "exponential form"
+      ],
+      "detail": "z = r(cos θ + i sin θ) = r e^{iθ}."
+    },
+    {
+      "canonical": "Argand Diagram",
+      "tier": "plankton",
+      "aliases": [
+        "complex plane",
+        "gaussian plane"
+      ],
+      "detail": "2D plane identifying a + bi with (a, b)."
+    },
+    {
+      "canonical": "Euler's Formula",
+      "tier": "plankton",
+      "aliases": [
+        "euler's identity",
+        "e^(i pi) + 1 = 0"
+      ],
+      "detail": "e^{iθ} = cos θ + i sin θ (and e^{iπ} + 1 = 0!)."
+    },
+    {
+      "canonical": "De Moivre's Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "de moivre"
+      ],
+      "detail": "(cos θ + i sin θ)^n = cos(nθ) + i sin(nθ)."
+    },
+    {
+      "canonical": "Roots of Unity",
+      "tier": "too_clever",
+      "aliases": [
+        "nth roots of unity",
+        "primitive root of unity"
+      ],
+      "detail": "Solutions to z^n = 1 forming a regular n-gon on the unit circle!"
+    },
+    {
+      "canonical": "Unit Circle",
+      "tier": "plankton",
+      "aliases": [
+        "|z| = 1"
+      ],
+      "detail": "On the unit circle, z̄ = 1/z — the superpower behind olympiad complex bash!"
+    },
+    {
+      "canonical": "Fundamental Theorem of Algebra",
+      "tier": "plankton",
+      "aliases": [
+        "fta"
+      ],
+      "detail": "Every nonconstant polynomial splits completely over C!"
+    },
+    {
+      "canonical": "Conjugate Root Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "complex conjugate roots"
+      ],
+      "detail": "Non-real roots of real polynomials come in conjugate pairs z and z̄."
+    },
+    {
+      "canonical": "Gaussian Integer",
+      "tier": "too_clever",
+      "aliases": [
+        "z[i]",
+        "gaussian primes"
+      ],
+      "detail": "Complex numbers a + bi with integer a, b — forms a unique factorization domain!"
+    },
+    {
+      "canonical": "Triangle Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "|z + w| <= |z| + |w|"
+      ],
+      "detail": "|z + w| ≤ |z| + |w| with equality iff z and w point in the same ray!"
+    },
+    {
+      "canonical": "Parallelogram Law",
+      "tier": "too_clever",
+      "aliases": [
+        "|z+w|^2 + |z-w|^2 = 2(|z|^2+|w|^2)"
+      ],
+      "detail": "|z + w|² + |z − w|² = 2(|z|² + |w|²)."
+    },
+    {
+      "canonical": "Complex Bash",
+      "tier": "schooler",
+      "aliases": [
+        "unit circle bash"
+      ],
+      "detail": "Put (ABC) on the unit circle: orthocenter is a + b + c, nine-point center is (a+b+c)/2!"
+    },
+    {
+      "canonical": "Mandelbrot Set",
+      "tier": "too_clever",
+      "aliases": [
+        "julia set"
+      ],
+      "detail": "Parameters c ∈ C where z_{n+1} = z_n² + c stays bounded!"
+    },
+    {
+      "canonical": "Möbius Transformation",
+      "tier": "schooler",
+      "aliases": [
+        "fractional linear transformation",
+        "mobius map"
+      ],
+      "detail": "z ↦ (az + b)/(cz + d) — maps circles and lines to circles and lines!"
+    },
+    {
+      "canonical": "Riemann Sphere",
+      "tier": "schooler",
+      "aliases": [
+        "extended complex plane",
+        "point at infinity"
+      ],
+      "detail": "C ∪ {∞} via stereographic projection onto a sphere."
+    },
+    {
+      "canonical": "Complex Cross-Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "concyclic criterion"
+      ],
+      "detail": "Four points a, b, c, d are concyclic or collinear iff (a−c)(b−d)/((a−d)(b−c)) is REAL!"
+    },
+    {
+      "canonical": "Quaternion",
+      "tier": "too_clever",
+      "aliases": [
+        "hamilton quaternions"
+      ],
+      "detail": "4D non-commutative extension a + bi + cj + dk with i² = j² = k² = ijk = −1."
+    },
+    {
+      "canonical": "Spiral Similarity",
+      "tier": "schooler",
+      "aliases": [
+        "complex multiplication rotation"
+      ],
+      "detail": "Multiplying by r e^{iθ} simultaneously rotates by θ and scales by r!"
+    },
+    {
+      "canonical": "Cauchy-Riemann Equations",
+      "tier": "rare",
+      "aliases": [
+        "holomorphic",
+        "analytic function"
+      ],
+      "detail": "u_x = v_y and u_y = −v_x — condition for complex differentiability!"
+    },
+    {
+      "canonical": "Residue Theorem",
+      "tier": "rare",
+      "aliases": [
+        "cauchy integral formula",
+        "contour integration"
+      ],
+      "detail": "∮ f(z) dz = 2πi ∑ Res(f, a_k) — crushes hard real definite integrals!"
+    },
+    {
+      "canonical": "Eisenstein Integer",
+      "tier": "rare",
+      "aliases": [
+        "z[omega]"
+      ],
+      "detail": "a + bω where ω = e^{2πi/3} — triangular lattice UFD that proves Fermat's Last Theorem for n = 3!"
+    },
+    {
+      "canonical": "Rouché's Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "dog walking theorem"
+      ],
+      "detail": "If |g| < |f| on a closed curve, then f and f + g have the exact same number of zeros inside!"
+    },
+    {
+      "canonical": "Casorati-Weierstrass Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "picard's great theorem"
+      ],
+      "detail": "Near an essential singularity, a holomorphic function hits EVERY complex value (except at most one!) infinitely often!"
+    }
+  ]
+}

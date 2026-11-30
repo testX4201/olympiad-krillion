@@ -1353,4 +1353,38 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 6 positive divisors.`);
     },
   },
+
+  eight_divisors: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 24n) return no('Smallest positive integer with 8 positive divisors is 24 = 2³ × 3.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 8) return no(`${n} has ${tau} positive divisors, not 8 (needs p⁷, p³q, or pqr).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 70n ? 'plankton' : n <= 200n ? 'too_clever' : n <= 1500n ? 'schooler' : n <= 25000n ? 'rare' : n <= 400000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 8 positive divisors.`);
+    },
+  },
+
+  fifth_power: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive fifth powers start at 1⁵ = 1 (1, 32, 243, 1024, 3125, …).');
+      let lo = 1n, hi = 1n;
+      while (hi ** 5n < n) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const p5 = mid ** 5n;
+        if (p5 === n) {
+          const tier: Tier = mid <= 4n ? 'plankton' : mid <= 8n ? 'too_clever' : mid <= 15n ? 'schooler' : mid <= 35n ? 'rare' : mid <= 100n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${mid}⁵ = ${n} (note: same last digit as ${mid}!).`);
+        }
+        if (p5 < n) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} is not a perfect fifth power k⁵.`);
+    },
+  },
 };

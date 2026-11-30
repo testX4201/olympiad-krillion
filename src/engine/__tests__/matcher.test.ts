@@ -396,5 +396,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('power_of_seven'), '16808').status).toBe('rejected');
     expect(matchAnswer(numPrompt('six_divisors'), '243').status).toBe('accepted');
     expect(matchAnswer(numPrompt('six_divisors'), '24').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('eight_divisors'), '128').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('eight_divisors'), '36').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('fifth_power'), '3125').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('fifth_power'), '3126').status).toBe('rejected');
   });
 });
