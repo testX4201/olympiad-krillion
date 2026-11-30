@@ -6,6 +6,12 @@
   "source": "https://en.wikipedia.org/wiki/15_and_290_theorems"
  },
  {
+  "canonical": "AKS Primality Test",
+  "tier": "deep_cut",
+  "detail": "The Agrawal–Kayal–Saxena primality test (also known as the AKS primality test and the cyclotomic AKS test) is a deterministic primality-proving algorithm…",
+  "source": "https://en.wikipedia.org/wiki/AKS_primality_test"
+ },
+ {
   "canonical": "ATS Theorem",
   "tier": "deep_cut",
   "detail": "The ATS theorem is the theorem on the approximation of a trigonometric sum by a shorter one",
@@ -18,19 +24,28 @@
   "source": "https://en.wikipedia.org/wiki/Abel's_summation_formula"
  },
  {
-  "canonical": "Algebraic Number Field",
+  "canonical": "Adleman-Pomerance-Rumely Primality Test",
   "tier": "deep_cut",
-  "detail": "An algebraic number field (or simply number field) is an extension field K of the field of rational numbers ℚ such that the field extension K/ℚ has finite…",
-  "source": "https://en.wikipedia.org/wiki/Algebraic_number_field",
-  "aliases": [
-   "Dedekind Discriminant Theorem"
-  ]
+  "detail": "The Adleman–Pomerance–Rumely primality test is an algorithm for determining whether a number is prime",
+  "source": "https://en.wikipedia.org/wiki/Adleman–Pomerance–Rumely_primality_test"
+ },
+ {
+  "canonical": "Albert-Brauer-Hasse-Noether Theorem",
+  "tier": "deep_cut",
+  "detail": "A central simple algebra over an algebraic number field K which splits over every completion Kv is a matrix algebra over K",
+  "source": "https://en.wikipedia.org/wiki/Albert–Brauer–Hasse–Noether_theorem"
  },
  {
   "canonical": "Analytic Subgroup Theorem",
   "tier": "deep_cut",
   "detail": "The analytic subgroup theorem is a significant result in modern transcendental number theory",
   "source": "https://en.wikipedia.org/wiki/Analytic_subgroup_theorem"
+ },
+ {
+  "canonical": "Ankeny-Artin-Chowla Congruence",
+  "tier": "deep_cut",
+  "detail": "The Ankeny–Artin–Chowla congruence is a result published in 1953 by N. C. Ankeny, Emil Artin and S. Chowla",
+  "source": "https://en.wikipedia.org/wiki/Ankeny–Artin–Chowla_congruence"
  },
  {
   "canonical": "Apéry's Theorem",
@@ -45,13 +60,10 @@
   "source": "https://en.wikipedia.org/wiki/Artin–Verdier_duality"
  },
  {
-  "canonical": "Auxiliary Function",
+  "canonical": "Baillie-PSW Primality Test",
   "tier": "deep_cut",
-  "detail": "Auxiliary functions are an important construction in transcendental number theory",
-  "source": "https://en.wikipedia.org/wiki/Auxiliary_function",
-  "aliases": [
-   "Auxiliary Polynomial Theorem"
-  ]
+  "detail": "The Baillie–PSW primality test is a probabilistic or possibly deterministic primality testing algorithm that determines whether a number is composite",
+  "source": "https://en.wikipedia.org/wiki/Baillie–PSW_primality_test"
  },
  {
   "canonical": "Barban-Davenport-Halberstam Theorem",
@@ -61,9 +73,13 @@
  },
  {
   "canonical": "Basel Problem",
-  "tier": "deep_cut",
-  "detail": "The Basel problem is a problem in mathematical analysis with relevance to number theory, concerning an infinite sum of inverse squares",
-  "source": "https://en.wikipedia.org/wiki/Basel_problem"
+  "tier": "rare",
+  "detail": "Euler's result: the sum of the reciprocals of the squares is pi^2/6.",
+  "source": "https://en.wikipedia.org/wiki/Basel_problem",
+  "aliases": [
+   "Euler's Basel theorem",
+   "Basel theorem"
+  ]
  },
  {
   "canonical": "Behrend's Theorem",
@@ -102,6 +118,12 @@
   "source": "https://en.wikipedia.org/wiki/Brauer's_theorem_on_forms"
  },
  {
+  "canonical": "Brauer-Siegel Theorem",
+  "tier": "deep_cut",
+  "detail": "The Brauer–Siegel theorem, is an asymptotic result on the behaviour of algebraic number fields, obtained by Richard Brauer and Carl Ludwig Siegel",
+  "source": "https://en.wikipedia.org/wiki/Brauer–Siegel_theorem"
+ },
+ {
   "canonical": "Brumer Bound",
   "tier": "deep_cut",
   "detail": "The Brumer bound is a bound for the rank of an elliptic curve, proved by Brumer (1992)",
@@ -126,10 +148,13 @@
   "source": "https://en.wikipedia.org/wiki/Centered_polygonal_number_theorem"
  },
  {
-  "canonical": "Chebyshev's Bias",
-  "tier": "deep_cut",
-  "detail": "Chebyshev's bias is the phenomenon that most of the time, there are more primes of the form 4k + 3 than of the form 4k + 1, up to the same limit",
-  "source": "https://en.wikipedia.org/wiki/Chebyshev's_bias"
+  "canonical": "Chebotarev Density Theorem",
+  "tier": "rare",
+  "detail": "The splitting types of primes in a Galois extension occur with densities equal to conjugacy class proportions.",
+  "source": "https://en.wikipedia.org/wiki/Chebotarev_density_theorem",
+  "aliases": [
+   "Chebotarev's density theorem"
+  ]
  },
  {
   "canonical": "Chowla-Mordell Theorem",
@@ -163,7 +188,7 @@
  },
  {
   "canonical": "Cubic Reciprocity",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "Cubic reciprocity is a collection of theorems in elementary and algebraic number theory that state conditions under",
   "source": "https://en.wikipedia.org/wiki/Cubic_reciprocity"
  },
@@ -186,19 +211,22 @@
   "source": "https://en.wikipedia.org/wiki/Dedekind–Kummer_theorem"
  },
  {
+  "canonical": "Degen's Eight-Square Identity",
+  "tier": "rare",
+  "detail": "Degen's eight-square identity establishes that the product of two numbers, each of which is a sum of eight squares, is itself the sum of eight squares",
+  "source": "https://en.wikipedia.org/wiki/Degen's_eight-square_identity"
+ },
+ {
   "canonical": "Deshouillers-Dress-Tenenbaum Theorem",
   "tier": "deep_cut",
   "detail": "The Deshouillers–Dress–Tenenbaum theorem (or in short DDT theorem) is a result from probabilistic number theory,",
   "source": "https://en.wikipedia.org/wiki/Deshouillers–Dress–Tenenbaum_theorem"
  },
  {
-  "canonical": "Diophantine Approximation",
+  "canonical": "Dirichlet's Unit Theorem",
   "tier": "deep_cut",
-  "detail": "The study of Diophantine approximation deals with the approximation of real numbers by rational numbers",
-  "source": "https://en.wikipedia.org/wiki/Diophantine_approximation",
-  "aliases": [
-   "Khinchin's Theorem on Diophantine Approximations"
-  ]
+  "detail": "Dirichlet's unit theorem is a basic result in algebraic number theory due to Peter Gustav Lejeune Dirichlet",
+  "source": "https://en.wikipedia.org/wiki/Dirichlet's_unit_theorem"
  },
  {
   "canonical": "Divergence of the Sum of the Reciprocals of the Primes",
@@ -207,29 +235,41 @@
   "source": "https://en.wikipedia.org/wiki/Divergence_of_the_sum_of_the_reciprocals_of_the_primes"
  },
  {
-  "canonical": "Divisor Function",
-  "tier": "deep_cut",
-  "detail": "A divisor function is an arithmetic function related to the divisors of an integer",
-  "source": "https://en.wikipedia.org/wiki/Divisor_function",
-  "aliases": [
-   "Robin's Theorem"
-  ]
- },
- {
   "canonical": "Divisor Sum Identities",
   "tier": "deep_cut",
   "detail": "This page catalogs new, interesting, and useful identities related to number-theoretic divisor sums, i.e., sums of an arithmetic function over the divisors",
   "source": "https://en.wikipedia.org/wiki/Divisor_sum_identities"
  },
  {
+  "canonical": "Donaldson's Theorem",
+  "tier": "deep_cut",
+  "detail": "A definite intersection form of a closed, oriented, smooth manifold of dimension 4 is diagonalizable",
+  "source": "https://en.wikipedia.org/wiki/Donaldson's_theorem"
+ },
+ {
+  "canonical": "Drinfeld Reciprocity",
+  "tier": "deep_cut",
+  "detail": "Introduced by Drinfeld (1974), is a correspondence between eigenforms of the moduli space of Drinfeld modules and factors of the corresponding Jacobian…",
+  "source": "https://en.wikipedia.org/wiki/Drinfeld_reciprocity"
+ },
+ {
+  "canonical": "Duffin-Schaeffer Theorem",
+  "tier": "deep_cut",
+  "detail": "The Koukoulopoulos–Maynard theorem, historically known as the Duffin–Schaeffer conjecture, is a theorem in mathematics, specifically Diophantine approximation",
+  "source": "https://en.wikipedia.org/wiki/Duffin–Schaeffer_theorem"
+ },
+ {
   "canonical": "Eichler-Shimura Congruence Relation",
   "tier": "deep_cut",
   "detail": "The Eichler–Shimura congruence relation expresses the local L-function of a modular curve at a prime p in terms of the eigenvalues of Hecke operators",
-  "source": "https://en.wikipedia.org/wiki/Eichler–Shimura_congruence_relation"
+  "source": "https://en.wikipedia.org/wiki/Eichler–Shimura_congruence_relation",
+  "aliases": [
+   "Eichler-Shimura Congruence"
+  ]
  },
  {
   "canonical": "Eisenstein Reciprocity",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "In algebraic number theory Eisenstein's reciprocity law is a reciprocity law that extends the law of quadratic reciprocity and the cubic reciprocity law",
   "source": "https://en.wikipedia.org/wiki/Eisenstein_reciprocity"
  },
@@ -270,6 +310,12 @@
   "source": "https://en.wikipedia.org/wiki/Erdős–Szemerédi_theorem"
  },
  {
+  "canonical": "Erdős-Tetali Theorem",
+  "tier": "deep_cut",
+  "detail": "The Erdős–Tetali theorem is an existence theorem concerning economical additive bases of every order",
+  "source": "https://en.wikipedia.org/wiki/Erdős–Tetali_theorem"
+ },
+ {
   "canonical": "Erdős-Wintner Theorem",
   "tier": "deep_cut",
   "detail": "A real-valued function f(n) on the integers is additive if f(mn)=f(m)+f(n) for coprime ⁠m⁠, ⁠n⁠. The Erdős–Wintner theorem gives a condition under",
@@ -277,36 +323,46 @@
  },
  {
   "canonical": "Euclid's Lemma",
-  "tier": "deep_cut",
-  "detail": "Euclid's lemma is a lemma that captures a fundamental property of prime numbers: For example, if p = 19, a = 133, b = 143, then ab = 133 × 143 = 19019",
+  "tier": "schooler",
+  "detail": "If a prime divides a product, it divides one of the factors.",
   "source": "https://en.wikipedia.org/wiki/Euclid's_lemma"
  },
  {
   "canonical": "Euclid's Theorem",
-  "tier": "deep_cut",
-  "detail": "There are infinitely many prime numbers",
-  "source": "https://en.wikipedia.org/wiki/Euclid's_theorem"
- },
- {
-  "canonical": "Euclidean Division",
-  "tier": "deep_cut",
-  "detail": "In arithmetic, Euclidean division – or division with remainder – is the process of dividing one integer (the dividend) by another (the divisor), in a way",
-  "source": "https://en.wikipedia.org/wiki/Euclidean_division",
+  "tier": "schooler",
+  "detail": "There are infinitely many prime numbers.",
+  "source": "https://en.wikipedia.org/wiki/Euclid's_theorem",
   "aliases": [
-   "Division Theorem"
+   "Infinitude of primes",
+   "Euclid's theorem on primes"
   ]
  },
  {
   "canonical": "Euclid-Euler Theorem",
+  "tier": "schooler",
+  "detail": "Every even perfect number has the form 2^(p-1)(2^p - 1) with 2^p - 1 a Mersenne prime.",
+  "source": "https://en.wikipedia.org/wiki/Euclid–Euler_theorem",
+  "aliases": [
+   "Euclid-Euler perfect number theorem"
+  ]
+ },
+ {
+  "canonical": "Euler's Continued Fraction Formula",
   "tier": "deep_cut",
-  "detail": "The Euclid–Euler theorem is a theorem in number theory that relates perfect numbers to Mersenne primes",
-  "source": "https://en.wikipedia.org/wiki/Euclid–Euler_theorem"
+  "detail": "In the analytic theory of continued fractions, Euler's continued fraction formula is an identity connecting a certain very general infinite series",
+  "source": "https://en.wikipedia.org/wiki/Euler's_continued_fraction_formula"
  },
  {
   "canonical": "Euler's Criterion",
-  "tier": "deep_cut",
+  "tier": "schooler",
   "detail": "Euler's criterion is a formula for determining whether an integer is a quadratic residue modulo a prime",
   "source": "https://en.wikipedia.org/wiki/Euler's_criterion"
+ },
+ {
+  "canonical": "Euler's Four-Square Identity",
+  "tier": "rare",
+  "detail": "The product of two numbers, each of which is a sum of four squares, is itself a sum of four squares",
+  "source": "https://en.wikipedia.org/wiki/Euler's_four-square_identity"
  },
  {
   "canonical": "Explicit Reciprocity Law",
@@ -327,10 +383,22 @@
   "source": "https://en.wikipedia.org/wiki/Fermat_polygonal_number_theorem"
  },
  {
+  "canonical": "Fermat Primality Test",
+  "tier": "deep_cut",
+  "detail": "The Fermat primality test is a probabilistic test to determine whether a number is a probable prime",
+  "source": "https://en.wikipedia.org/wiki/Fermat_primality_test"
+ },
+ {
   "canonical": "Fermat's Right Triangle Theorem",
   "tier": "deep_cut",
   "detail": "Fermat's right triangle theorem is a non-existence proof in number theory, published in 1670 among the works of Pierre de Fermat, soon after his death",
   "source": "https://en.wikipedia.org/wiki/Fermat's_right_triangle_theorem"
+ },
+ {
+  "canonical": "Ferrero-Washington Theorem",
+  "tier": "deep_cut",
+  "detail": "Iwasawa's μ-invariant vanishes for cyclotomic Zp-extensions of abelian algebraic number fields",
+  "source": "https://en.wikipedia.org/wiki/Ferrero–Washington_theorem"
  },
  {
   "canonical": "Formulas for Generating Pythagorean Triples",
@@ -349,15 +417,18 @@
  },
  {
   "canonical": "Fueter-Pólya Theorem",
-  "tier": "deep_cut",
-  "detail": "The only quadratic polynomial pairing functions are the Cantor polynomials",
+  "tier": "rare",
+  "detail": "The Cantor pairing function is the essentially unique quadratic polynomial bijection from N^2 to N.",
   "source": "https://en.wikipedia.org/wiki/Fueter–Pólya_theorem"
  },
  {
   "canonical": "Fundamental Lemma of Sieve Theory",
   "tier": "deep_cut",
   "detail": "The fundamental lemma of sieve theory is any of several results that systematize the process of applying sieve methods to particular problems",
-  "source": "https://en.wikipedia.org/wiki/Fundamental_lemma_of_sieve_theory"
+  "source": "https://en.wikipedia.org/wiki/Fundamental_lemma_of_sieve_theory",
+  "aliases": [
+   "Fundamental Lemma"
+  ]
  },
  {
   "canonical": "Gauss Composition Law",
@@ -367,9 +438,13 @@
  },
  {
   "canonical": "Gelfond-Schneider Theorem",
-  "tier": "deep_cut",
-  "detail": "The Gelfond–Schneider theorem establishes the transcendence of a large class of numbers",
-  "source": "https://en.wikipedia.org/wiki/Gelfond–Schneider_theorem"
+  "tier": "rare",
+  "detail": "If a is algebraic (not 0 or 1) and b is irrational algebraic, then a^b is transcendental.",
+  "source": "https://en.wikipedia.org/wiki/Gelfond–Schneider_theorem",
+  "aliases": [
+   "Gelfond's theorem",
+   "Hilbert's seventh problem theorem"
+  ]
  },
  {
   "canonical": "Glaisher's Theorem",
@@ -378,10 +453,32 @@
   "source": "https://en.wikipedia.org/wiki/Glaisher's_theorem"
  },
  {
+  "canonical": "Goldbach's Weak Conjecture",
+  "tier": "deep_cut",
+  "detail": "Also known as the odd Goldbach conjecture, the ternary Goldbach problem, or the 3-primes problem, is the proposition that every odd number greater than 5 can…",
+  "source": "https://en.wikipedia.org/wiki/Goldbach's_weak_conjecture"
+ },
+ {
+  "canonical": "Goodstein's Theorem",
+  "tier": "rare",
+  "detail": "Every Goodstein sequence of hereditary base-changing eventually terminates at zero.",
+  "source": "https://en.wikipedia.org/wiki/Goodstein's_theorem",
+  "aliases": [
+   "Goodstein sequence theorem",
+   "Kirby-Paris Theorem"
+  ]
+ },
+ {
   "canonical": "Grosswald-Schnitzer Theorem",
   "tier": "deep_cut",
   "detail": "The Grosswald–Schnitzer theorem is a mathematical theorem in the field of analytic number theory that demonstrates the existence of a class of modified zeta…",
   "source": "https://en.wikipedia.org/wiki/Grosswald–Schnitzer_theorem"
+ },
+ {
+  "canonical": "Grunwald-Wang Theorem",
+  "tier": "deep_cut",
+  "detail": "The Grunwald–Wang theorem is a local-global principle stating that—except in some precisely defined cases—an element x in a number field K is an nth power",
+  "source": "https://en.wikipedia.org/wiki/Grunwald–Wang_theorem"
  },
  {
   "canonical": "Hardy-Ramanujan Theorem",
@@ -390,24 +487,40 @@
   "source": "https://en.wikipedia.org/wiki/Hardy–Ramanujan_theorem"
  },
  {
-  "canonical": "Hasse Principle",
+  "canonical": "Hasse Norm Theorem",
   "tier": "deep_cut",
+  "detail": "If L/K is a cyclic extension of number fields, then if a nonzero element of K is a local norm everywhere, then it is a global norm",
+  "source": "https://en.wikipedia.org/wiki/Hasse_norm_theorem"
+ },
+ {
+  "canonical": "Hasse Principle",
+  "tier": "rare",
   "detail": "Helmut Hasse's local–global principle, also known as the Hasse principle, is the idea that one can find an integer solution to an equation by using",
   "source": "https://en.wikipedia.org/wiki/Hasse_principle"
  },
  {
-  "canonical": "Hasse-Minkowski Theorem",
+  "canonical": "Hasse's Theorem on Elliptic Curves",
   "tier": "deep_cut",
-  "detail": "Two quadratic forms over a number field are equivalent if and only if they are equivalent locally at all places, i.e",
-  "source": "https://en.wikipedia.org/wiki/Hasse–Minkowski_theorem"
+  "detail": "Also referred to as the Hasse bound, provides an estimate of the number of points on an elliptic curve over a finite field",
+  "source": "https://en.wikipedia.org/wiki/Hasse's_theorem_on_elliptic_curves",
+  "aliases": [
+   "Hasse's Theorem"
+  ]
  },
  {
-  "canonical": "Heegner Point",
+  "canonical": "Hasse-Arf Theorem",
   "tier": "deep_cut",
-  "detail": "A Heegner point is a point on a modular curve that is the image of a quadratic imaginary point of the upper half-plane",
-  "source": "https://en.wikipedia.org/wiki/Heegner_point",
+  "detail": "The Hasse–Arf theorem is a result concerning jumps of the upper numbering filtration of the Galois group of a finite Galois extension",
+  "source": "https://en.wikipedia.org/wiki/Hasse–Arf_theorem"
+ },
+ {
+  "canonical": "Hasse-Minkowski Theorem",
+  "tier": "rare",
+  "detail": "A quadratic form over the rationals represents zero nontrivially iff it does so over every completion.",
+  "source": "https://en.wikipedia.org/wiki/Hasse–Minkowski_theorem",
   "aliases": [
-   "Gross-Zagier Theorem"
+   "Hasse-Minkowski",
+   "Local-global principle for quadratic forms"
   ]
  },
  {
@@ -417,19 +530,34 @@
   "source": "https://en.wikipedia.org/wiki/Heegner's_lemma"
  },
  {
-  "canonical": "Herzog-Schönheim Conjecture",
+  "canonical": "Herbrand-Ribet Theorem",
   "tier": "deep_cut",
-  "detail": "The Herzog–Schönheim conjecture is a combinatorial problem in the area of group theory, posed by Marcel Herzog and Jochanan Schönheim in 1974",
-  "source": "https://en.wikipedia.org/wiki/Herzog–Schönheim_conjecture",
-  "aliases": [
-   "Mirsky-Newman Theorem"
-  ]
+  "detail": "The Herbrand–Ribet theorem is a result on the class group of certain number fields",
+  "source": "https://en.wikipedia.org/wiki/Herbrand–Ribet_theorem"
  },
  {
   "canonical": "Hilbert's Irreducibility Theorem",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "Conceived by David Hilbert in 1892, states that every finite set of irreducible polynomials in a finite number of variables and having rational number…",
   "source": "https://en.wikipedia.org/wiki/Hilbert's_irreducibility_theorem"
+ },
+ {
+  "canonical": "Hilbert's Tenth Problem",
+  "tier": "deep_cut",
+  "detail": "Hilbert's tenth problem is the tenth on the list of mathematical problems that the German mathematician David Hilbert posed in 1900",
+  "source": "https://en.wikipedia.org/wiki/Hilbert's_tenth_problem"
+ },
+ {
+  "canonical": "Honda-Tate Theorem",
+  "tier": "deep_cut",
+  "detail": "The Honda–Tate theorem classifies abelian varieties over finite fields up to isogeny",
+  "source": "https://en.wikipedia.org/wiki/Honda–Tate_theorem"
+ },
+ {
+  "canonical": "Hua's Lemma",
+  "tier": "deep_cut",
+  "detail": "Named for Hua Loo-keng, is an estimate for exponential sums",
+  "source": "https://en.wikipedia.org/wiki/Hua's_lemma"
  },
  {
   "canonical": "Ihara's Lemma",
@@ -439,7 +567,7 @@
  },
  {
   "canonical": "Jacobi Triple Product",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "The Jacobi triple product is the identity: ∏m=1∞(1−x2m)(1+x2m−1y2)(1+x2m−1y2)=∑n=−∞∞xn2y2n, for complex numbers x and y, with |x| < 1 and y ≠ 0",
   "source": "https://en.wikipedia.org/wiki/Jacobi_triple_product"
  },
@@ -453,7 +581,10 @@
   "canonical": "Kaplansky's Theorem on Quadratic Forms",
   "tier": "deep_cut",
   "detail": "Kaplansky's theorem on quadratic forms is a result on simultaneous representation of primes by quadratic forms",
-  "source": "https://en.wikipedia.org/wiki/Kaplansky's_theorem_on_quadratic_forms"
+  "source": "https://en.wikipedia.org/wiki/Kaplansky's_theorem_on_quadratic_forms",
+  "aliases": [
+   "Kaplansky's Theorem"
+  ]
  },
  {
   "canonical": "Katz-Lang Finiteness Theorem",
@@ -486,6 +617,15 @@
   "source": "https://en.wikipedia.org/wiki/Kronecker's_theorem"
  },
  {
+  "canonical": "Kronecker-Weber Theorem",
+  "tier": "rare",
+  "detail": "Every finite abelian extension of the rationals is contained in a cyclotomic field.",
+  "source": "https://en.wikipedia.org/wiki/Kronecker–Weber_theorem",
+  "aliases": [
+   "Kronecker-Weber"
+  ]
+ },
+ {
   "canonical": "Kummer's Congruence",
   "tier": "deep_cut",
   "detail": "Kummer's congruences are some congruences involving Bernoulli numbers, found by Ernst Eduard Kummer",
@@ -499,8 +639,8 @@
  },
  {
   "canonical": "Lambek-Moser Theorem",
-  "tier": "deep_cut",
-  "detail": "The Lambek–Moser theorem is a mathematical description of the partitions of natural numbers into two complementary sets",
+  "tier": "rare",
+  "detail": "The nth term of a sequence and of its complement are related by f(n) + n and F(n) + n inverse-type relations.",
   "source": "https://en.wikipedia.org/wiki/Lambek–Moser_theorem"
  },
  {
@@ -528,19 +668,13 @@
   "source": "https://en.wikipedia.org/wiki/Langlands–Tunnell_theorem"
  },
  {
-  "canonical": "Large Sieve",
-  "tier": "deep_cut",
-  "detail": "The large sieve is a method (or family of methods and related ideas) in analytic number theory",
-  "source": "https://en.wikipedia.org/wiki/Large_sieve",
-  "aliases": [
-   "Large Sieve Inequality"
-  ]
- },
- {
   "canonical": "Lindemann-Weierstrass Theorem",
-  "tier": "deep_cut",
-  "detail": "In transcendental number theory, the Lindemann–Weierstrass theorem is a result that is very useful in establishing the transcendence of numbers",
-  "source": "https://en.wikipedia.org/wiki/Lindemann–Weierstrass_theorem"
+  "tier": "rare",
+  "detail": "For distinct algebraic numbers a_i, the exponentials e^(a_i) are linearly independent over the algebraic numbers.",
+  "source": "https://en.wikipedia.org/wiki/Lindemann–Weierstrass_theorem",
+  "aliases": [
+   "Lindemann-Weierstrass"
+  ]
  },
  {
   "canonical": "Local Euler Characteristic Formula",
@@ -561,16 +695,28 @@
   "source": "https://en.wikipedia.org/wiki/Lochs's_theorem"
  },
  {
+  "canonical": "Lucas Primality Test",
+  "tier": "deep_cut",
+  "detail": "The Lucas test is a primality test for a natural number n; it requires that the prime factors of n − 1 be already known",
+  "source": "https://en.wikipedia.org/wiki/Lucas_primality_test"
+ },
+ {
+  "canonical": "Lucas-Lehmer-Riesel Test",
+  "tier": "deep_cut",
+  "detail": "The Lucas–Lehmer–Riesel test is a primality test for numbers of the form N = k · 2n − 1 with odd k < 2n",
+  "source": "https://en.wikipedia.org/wiki/Lucas–Lehmer–Riesel_test"
+ },
+ {
+  "canonical": "Luhn Mod N Algorithm",
+  "tier": "deep_cut",
+  "detail": "The Luhn mod N algorithm is an extension to the Luhn algorithm (also known as mod 10 algorithm) that allows it to work with sequences of values in any…",
+  "source": "https://en.wikipedia.org/wiki/Luhn_mod_N_algorithm"
+ },
+ {
   "canonical": "Mahler's Compactness Theorem",
   "tier": "deep_cut",
   "detail": "Proved by Kurt Mahler (1946), is a foundational result on lattices in Euclidean space, characterising sets of lattices that are 'bounded' in a certain…",
   "source": "https://en.wikipedia.org/wiki/Mahler's_compactness_theorem"
- },
- {
-  "canonical": "Mahler's Theorem",
-  "tier": "deep_cut",
-  "detail": "Introduced by Kurt Mahler (1958), expresses any continuous p-adic function as an infinite series of certain special polynomials",
-  "source": "https://en.wikipedia.org/wiki/Mahler's_theorem"
  },
  {
   "canonical": "Maier's Theorem",
@@ -591,6 +737,12 @@
   "source": "https://en.wikipedia.org/wiki/Marsaglia's_theorem"
  },
  {
+  "canonical": "Mazur's Control Theorem",
+  "tier": "deep_cut",
+  "detail": "Proved by Barry Mazur, describes the behavior of the Selmer group of an abelian variety over a number field in Zp-extensions",
+  "source": "https://en.wikipedia.org/wiki/Mazur's_control_theorem"
+ },
+ {
   "canonical": "Mestre Bound",
   "tier": "deep_cut",
   "detail": "The Mestre bound is a bound on the analytic rank of an elliptic curve in terms of its conductor, introduced by Mestre (1986)",
@@ -604,9 +756,18 @@
  },
  {
   "canonical": "Midy's Theorem",
+  "tier": "rare",
+  "detail": "For prime p and period-2k repetend of a/p, splitting the repetend in halves gives halves summing to all 9s.",
+  "source": "https://en.wikipedia.org/wiki/Midy's_theorem",
+  "aliases": [
+   "Midy's theorem on repetends"
+  ]
+ },
+ {
+  "canonical": "Miller-Rabin Primality Test",
   "tier": "deep_cut",
-  "detail": "Named after French mathematician E. Midy, is a statement about the decimal expansion of fractions a/p",
-  "source": "https://en.wikipedia.org/wiki/Midy's_theorem"
+  "detail": "The Miller–Rabin primality test or Rabin–Miller primality test is a probabilistic primality test: an algorithm",
+  "source": "https://en.wikipedia.org/wiki/Miller–Rabin_primality_test"
  },
  {
   "canonical": "Minkowski's Second Theorem",
@@ -622,9 +783,13 @@
  },
  {
   "canonical": "Modularity Theorem",
-  "tier": "deep_cut",
-  "detail": "Elliptic curves over the field of rational numbers are related to modular forms in a particular way",
-  "source": "https://en.wikipedia.org/wiki/Modularity_theorem"
+  "tier": "rare",
+  "detail": "Every elliptic curve over the rationals is modular; the key ingredient of the proof of Fermat's Last Theorem.",
+  "source": "https://en.wikipedia.org/wiki/Modularity_theorem",
+  "aliases": [
+   "Taniyama-Shimura-Weil conjecture",
+   "Taniyama-Shimura conjecture"
+  ]
  },
  {
   "canonical": "Moessner's Theorem",
@@ -633,10 +798,25 @@
   "source": "https://en.wikipedia.org/wiki/Moessner's_theorem"
  },
  {
-  "canonical": "Multiplicity-One Theorem",
+  "canonical": "Mordell-Weil Theorem",
+  "tier": "rare",
+  "detail": "For an abelian variety A over a number field K, the group A(K) of K-rational points of A is a finitely-generated abelian group, called the Mordell–Weil group",
+  "source": "https://en.wikipedia.org/wiki/Mordell–Weil_theorem",
+  "aliases": [
+   "Mordell-Weil"
+  ]
+ },
+ {
+  "canonical": "Neukirch-Uchida Theorem",
   "tier": "deep_cut",
-  "detail": "In the mathematical theory of automorphic representations, a multiplicity-one theorem is a result about the representation theory of an adelic reductive…",
-  "source": "https://en.wikipedia.org/wiki/Multiplicity-one_theorem"
+  "detail": "All problems about algebraic number fields can be reduced to problems about their absolute Galois groups",
+  "source": "https://en.wikipedia.org/wiki/Neukirch–Uchida_theorem"
+ },
+ {
+  "canonical": "Oppenheim Conjecture",
+  "tier": "deep_cut",
+  "detail": "The Oppenheim conjecture concerns representations of numbers by real quadratic forms in several variables",
+  "source": "https://en.wikipedia.org/wiki/Oppenheim_conjecture"
  },
  {
   "canonical": "Perron's Formula",
@@ -651,23 +831,38 @@
   "source": "https://en.wikipedia.org/wiki/Petersson_trace_formula"
  },
  {
-  "canonical": "Proizvolov's Identity",
+  "canonical": "Pfister's Sixteen-Square Identity",
   "tier": "deep_cut",
+  "detail": "Pfister's sixteen-square identity is a non-bilinear identity of form (x12+x22+x32+⋯+x162)(y12+y22+y32+⋯+y162)=z12+z22+z32+⋯+z162 It was first proven to exist…",
+  "source": "https://en.wikipedia.org/wiki/Pfister's_sixteen-square_identity"
+ },
+ {
+  "canonical": "Pocklington Primality Test",
+  "tier": "deep_cut",
+  "detail": "The Pocklington n−1 primality test (or Pocklington–Lehmer primality test) is a primality test devised by Henry Cabourn Pocklington and Derrick Henry Lehmer",
+  "source": "https://en.wikipedia.org/wiki/Pocklington_primality_test"
+ },
+ {
+  "canonical": "Proizvolov's Identity",
+  "tier": "rare",
   "detail": "Proizvolov's identity is an identity concerning sums of differences of positive integers",
   "source": "https://en.wikipedia.org/wiki/Proizvolov's_identity"
  },
  {
-  "canonical": "Quadratic Residue",
+  "canonical": "Q-Expansion Principle",
   "tier": "deep_cut",
-  "detail": "An integer q is a quadratic residue modulo n if it is congruent to a perfect square modulo n; that is, if there exists an integer x such that x2≡q(modn)",
-  "source": "https://en.wikipedia.org/wiki/Quadratic_residue",
-  "aliases": [
-   "Pólya-Vinogradov Inequality"
-  ]
+  "detail": "A modular form f has coefficients in a module M if its q-expansion at enough cusps resembles the q-expansion of a modular form g with coefficients in M",
+  "source": "https://en.wikipedia.org/wiki/Q-expansion_principle"
+ },
+ {
+  "canonical": "Quadratic Frobenius Test",
+  "tier": "deep_cut",
+  "detail": "The quadratic Frobenius test (QFT) is a probabilistic primality test to determine whether a number is a probable prime",
+  "source": "https://en.wikipedia.org/wiki/Quadratic_Frobenius_test"
  },
  {
   "canonical": "Quartic Reciprocity",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "Quartic or biquadratic reciprocity is a collection of theorems in elementary and algebraic number theory that state conditions under",
   "source": "https://en.wikipedia.org/wiki/Quartic_reciprocity"
  },
@@ -697,6 +892,12 @@
   "aliases": [
    "Ramanujan-Skolem's Theorem"
   ]
+ },
+ {
+  "canonical": "Ramanujan-Petersson Conjecture",
+  "tier": "deep_cut",
+  "detail": "The Ramanujan-Petersson conjecture is a conjecture concerning the growth rate of coefficients of modular forms and more generally, automorphic forms",
+  "source": "https://en.wikipedia.org/wiki/Ramanujan–Petersson_conjecture"
  },
  {
   "canonical": "Rational Reciprocity Law",
@@ -738,6 +939,18 @@
   "source": "https://en.wikipedia.org/wiki/Riemann–von_Mangoldt_formula"
  },
  {
+  "canonical": "Rogers Sieving Theorem",
+  "tier": "deep_cut",
+  "detail": "The Rogers theorem on excluding congruence classes is an elementary result of C",
+  "source": "https://en.wikipedia.org/wiki/Rogers_sieving_theorem"
+ },
+ {
+  "canonical": "Rogers-Ramanujan Identities",
+  "tier": "deep_cut",
+  "detail": "The Rogers–Ramanujan identities are two identities related to basic hypergeometric series and integer partitions",
+  "source": "https://en.wikipedia.org/wiki/Rogers–Ramanujan_identities"
+ },
+ {
   "canonical": "Romanov's Theorem",
   "tier": "deep_cut",
   "detail": "Romanov's theorem is a mathematical theorem proved by Nikolai Pavlovich Romanov",
@@ -753,7 +966,16 @@
   "canonical": "Roth's Theorem on Arithmetic Progressions",
   "tier": "deep_cut",
   "detail": "Roth's theorem on arithmetic progressions is a result in additive combinatorics concerning the existence of arithmetic progressions in subsets of the natural…",
-  "source": "https://en.wikipedia.org/wiki/Roth's_theorem_on_arithmetic_progressions"
+  "source": "https://en.wikipedia.org/wiki/Roth's_theorem_on_arithmetic_progressions",
+  "aliases": [
+   "Roth's Theorem"
+  ]
+ },
+ {
+  "canonical": "Schanuel's Conjecture",
+  "tier": "deep_cut",
+  "detail": "Specifically transcendental number theory, Schanuel's conjecture is a conjecture about the transcendence degree of certain field extensions of the rational…",
+  "source": "https://en.wikipedia.org/wiki/Schanuel's_conjecture"
  },
  {
   "canonical": "Schinzel's Theorem",
@@ -778,6 +1000,30 @@
   ]
  },
  {
+  "canonical": "Scholz Conjecture",
+  "tier": "deep_cut",
+  "detail": "The Scholz conjecture is a conjecture on the length of certain addition chains",
+  "source": "https://en.wikipedia.org/wiki/Scholz_conjecture"
+ },
+ {
+  "canonical": "Second Hardy-Littlewood Conjecture",
+  "tier": "deep_cut",
+  "detail": "The second Hardy–Littlewood conjecture concerns the number of primes in intervals",
+  "source": "https://en.wikipedia.org/wiki/Second_Hardy–Littlewood_conjecture"
+ },
+ {
+  "canonical": "Section Conjecture",
+  "tier": "deep_cut",
+  "detail": "In anabelian geometry, a branch of algebraic geometry, the section conjecture gives a conjectural description of the splittings of the group homomorphism…",
+  "source": "https://en.wikipedia.org/wiki/Section_conjecture"
+ },
+ {
+  "canonical": "Selberg's Identity",
+  "tier": "deep_cut",
+  "detail": "Selberg's identity is an approximate identity involving logarithms of primes found by Atle Selberg",
+  "source": "https://en.wikipedia.org/wiki/Selberg's_identity"
+ },
+ {
   "canonical": "Serre's Modularity Conjecture",
   "tier": "deep_cut",
   "detail": "Introduced by Jean-Pierre Serre (1975, 1987), states that an odd, irreducible, two-dimensional Galois representation over a finite field arises from a modular…",
@@ -790,6 +1036,12 @@
   "source": "https://en.wikipedia.org/wiki/Shimura's_reciprocity_law"
  },
  {
+  "canonical": "Siegel Identity",
+  "tier": "deep_cut",
+  "detail": "Siegel's identity refers to one of two formulae that are used in the resolution of Diophantine equations",
+  "source": "https://en.wikipedia.org/wiki/Siegel_identity"
+ },
+ {
   "canonical": "Siegel's Lemma",
   "tier": "deep_cut",
   "detail": "Specifically in transcendental number theory and Diophantine approximation, Siegel's lemma refers to bounds on the solutions of linear equations obtained",
@@ -799,7 +1051,10 @@
   "canonical": "Siegel's Theorem on Integral Points",
   "tier": "deep_cut",
   "detail": "A smooth algebraic curve of genus greater than zero, defined over a number field, has only finitely many integral points",
-  "source": "https://en.wikipedia.org/wiki/Siegel's_theorem_on_integral_points"
+  "source": "https://en.wikipedia.org/wiki/Siegel's_theorem_on_integral_points",
+  "aliases": [
+   "Siegel's Theorem"
+  ]
  },
  {
   "canonical": "Siegel-Walfisz Theorem",
@@ -820,16 +1075,40 @@
   "source": "https://en.wikipedia.org/wiki/Six_exponentials_theorem"
  },
  {
+  "canonical": "Smith-Minkowski-Siegel Mass Formula",
+  "tier": "deep_cut",
+  "detail": "The Smith–Minkowski–Siegel mass formula (or Minkowski–Siegel mass formula) is a formula for the sum of the weights of the lattices (quadratic forms)",
+  "source": "https://en.wikipedia.org/wiki/Smith–Minkowski–Siegel_mass_formula"
+ },
+ {
+  "canonical": "Solovay-Strassen Primality Test",
+  "tier": "deep_cut",
+  "detail": "The Solovay–Strassen primality test, developed by Robert M. Solovay and Volker Strassen in 1977, is a probabilistic primality test to determine if a number",
+  "source": "https://en.wikipedia.org/wiki/Solovay–Strassen_primality_test"
+ },
+ {
   "canonical": "Subspace Theorem",
   "tier": "deep_cut",
   "detail": "Points of small height in projective space lie in a finite number of hyperplanes",
   "source": "https://en.wikipedia.org/wiki/Subspace_theorem"
  },
  {
+  "canonical": "Sum of Four Cubes Problem",
+  "tier": "deep_cut",
+  "detail": "The sum of four cubes problem asks whether every integer is the sum of four cubes of integers",
+  "source": "https://en.wikipedia.org/wiki/Sum_of_four_cubes_problem"
+ },
+ {
   "canonical": "Sum of Two Squares Theorem",
   "tier": "deep_cut",
   "detail": "The sum of two squares theorem relates the prime decomposition of any integer n > 1 to whether it can be written as a sum of two squares, such that n = a2 +…",
   "source": "https://en.wikipedia.org/wiki/Sum_of_two_squares_theorem"
+ },
+ {
+  "canonical": "Tate Conjecture",
+  "tier": "deep_cut",
+  "detail": "The Tate conjecture is a 1963 conjecture of John Tate that would describe the algebraic cycles on a variety in terms of a more computable invariant",
+  "source": "https://en.wikipedia.org/wiki/Tate_conjecture"
  },
  {
   "canonical": "Thomae's Formula",
@@ -850,6 +1129,12 @@
   "source": "https://en.wikipedia.org/wiki/Tijdeman's_theorem"
  },
  {
+  "canonical": "Tonelli-Shanks Algorithm",
+  "tier": "deep_cut",
+  "detail": "The Tonelli–Shanks algorithm (referred to by Shanks as the RESSOL algorithm) is used in modular arithmetic to solve for r in a congruence of the form r2 ≡ n…",
+  "source": "https://en.wikipedia.org/wiki/Tonelli–Shanks_algorithm"
+ },
+ {
   "canonical": "Tunnell's Theorem",
   "tier": "deep_cut",
   "detail": "Tunnell's theorem gives a partial resolution to the congruent number problem, and under the Birch and Swinnerton-Dyer conjecture, a full resolution",
@@ -862,8 +1147,14 @@
   "source": "https://en.wikipedia.org/wiki/Turán–Kubilius_inequality"
  },
  {
-  "canonical": "Vantieghems Theorem",
+  "canonical": "Uniform Boundedness Conjecture for Rational Points",
   "tier": "deep_cut",
+  "detail": "In arithmetic geometry, the uniform boundedness conjecture for rational points asserts that for a given number field K and a positive integer g≥2, there…",
+  "source": "https://en.wikipedia.org/wiki/Uniform_boundedness_conjecture_for_rational_points"
+ },
+ {
+  "canonical": "Vantieghems Theorem",
+  "tier": "krillion",
   "detail": "Vantieghem's theorem is a primality criterion",
   "source": "https://en.wikipedia.org/wiki/Vantieghems_theorem"
  },
@@ -875,6 +1166,12 @@
   "aliases": [
    "Vaughan's Lemma"
   ]
+ },
+ {
+  "canonical": "Verhoeff Algorithm",
+  "tier": "deep_cut",
+  "detail": "The Verhoeff algorithm is a checksum for error detection first published by Dutch mathematician Jacobus Verhoeff in 1969",
+  "source": "https://en.wikipedia.org/wiki/Verhoeff_algorithm"
  },
  {
   "canonical": "Vinogradov's Mean-Value Theorem",
@@ -889,6 +1186,12 @@
   "source": "https://en.wikipedia.org/wiki/Von_Staudt–Clausen_theorem"
  },
  {
+  "canonical": "Voronoi Formula",
+  "tier": "deep_cut",
+  "detail": "A Voronoi formula is an equality involving Fourier coefficients of automorphic forms, with the coefficients twisted by additive characters on either side",
+  "source": "https://en.wikipedia.org/wiki/Voronoi_formula"
+ },
+ {
   "canonical": "Waldspurger Formula",
   "tier": "deep_cut",
   "detail": "The Waldspurger formula relates the special values of two L-functions of two related admissible irreducible representations",
@@ -901,10 +1204,28 @@
   "source": "https://en.wikipedia.org/wiki/Waldspurger's_theorem"
  },
  {
+  "canonical": "Waring's Prime Number Conjecture",
+  "tier": "deep_cut",
+  "detail": "Waring's prime number conjecture is a conjecture related to Vinogradov's theorem, named after the English mathematician Edward Waring",
+  "source": "https://en.wikipedia.org/wiki/Waring's_prime_number_conjecture"
+ },
+ {
+  "canonical": "Waring-Goldbach Problem",
+  "tier": "deep_cut",
+  "detail": "The Waring–Goldbach problem is a problem in additive number theory, concerning the representation of integers as sums of powers of prime numbers",
+  "source": "https://en.wikipedia.org/wiki/Waring–Goldbach_problem"
+ },
+ {
   "canonical": "Weil Conjectures",
   "tier": "deep_cut",
   "detail": "The Weil conjectures were highly influential proposals by André Weil (1949)",
   "source": "https://en.wikipedia.org/wiki/Weil_conjectures"
+ },
+ {
+  "canonical": "Weyl's Inequality",
+  "tier": "deep_cut",
+  "detail": "Weyl's inequality is a theorem about the changes to eigenvalues of a Hermitian matrix that is perturbed",
+  "source": "https://en.wikipedia.org/wiki/Weyl's_inequality"
  },
  {
   "canonical": "Wiener-Ikehara Theorem",
@@ -913,9 +1234,21 @@
   "source": "https://en.wikipedia.org/wiki/Wiener–Ikehara_theorem"
  },
  {
+  "canonical": "Wike's Law of Low Odd Primes",
+  "tier": "deep_cut",
+  "detail": "Wike's law of low odd primes is a methodological principle to help design experiments in psychology",
+  "source": "https://en.wikipedia.org/wiki/Wike's_law_of_low_odd_primes"
+ },
+ {
   "canonical": "Zolotarev's Lemma",
   "tier": "deep_cut",
   "detail": "The Legendre symbol (ap) for an integer a modulo an odd prime number p,",
   "source": "https://en.wikipedia.org/wiki/Zolotarev's_lemma"
+ },
+ {
+  "canonical": "Śleszyński-Pringsheim Theorem",
+  "tier": "deep_cut",
+  "detail": "The Śleszyński–Pringsheim theorem is a statement about convergence of certain continued fractions",
+  "source": "https://en.wikipedia.org/wiki/Śleszyński–Pringsheim_theorem"
  }
 ]

@@ -1,0 +1,75 @@
+[
+  {
+    "canonical": "Concave",
+    "tier": "rare",
+    "detail": "Jensen concavity of an additive function forces linearity by applying the convexity theorem to its negative.",
+    "aliases": [
+      "midpoint concave",
+      "jensen concave"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Polynomial growth",
+    "tier": "deep_cut",
+    "detail": "A finite polynomial growth bound at infinity prevents the local unboundedness of pathological additive functions.",
+    "aliases": [
+      "polynomially bounded"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Finite limit at infinity",
+    "tier": "deep_cut",
+    "detail": "A finite limit as x goes to infinity forces the additive function to vanish linearly.",
+    "aliases": [
+      "limit exists at infinity"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Finite limit at negative infinity",
+    "tier": "krillion",
+    "detail": "A finite limit as x goes to negative infinity likewise rules out wild additive behavior.",
+    "aliases": [
+      "limit at negative infinity"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Locally integrable",
+    "tier": "rare",
+    "detail": "Local Lebesgue integrability implies measurability, and measurable additive functions are linear.",
+    "aliases": [
+      "lebesgue integrable on compact intervals"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Borel graph",
+    "tier": "deep_cut",
+    "detail": "An additive function whose graph is a Borel subset of the plane cannot be pathological and is linear.",
+    "aliases": [
+      "graph is borel"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Continuous outside a countable set",
+    "tier": "deep_cut",
+    "detail": "If continuity holds except on a countable set, some continuity point exists and propagation gives continuity everywhere.",
+    "aliases": [
+      "continuous co-countably"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Absolutely continuous on an interval",
+    "tier": "rare",
+    "detail": "Absolute continuity on an interval is stronger than continuity there and therefore forces linearity.",
+    "aliases": [
+      "absolutely continuous"
+    ],
+    "source": "standard mathematical literature"
+  }
+]

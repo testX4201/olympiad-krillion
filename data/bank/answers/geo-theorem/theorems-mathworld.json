@@ -1,0 +1,752 @@
+[
+ {
+  "canonical": "AAA Theorem",
+  "tier": "deep_cut",
+  "detail": "Specifying three angles A , B , and C does not uniquely define a triangle , but any two triangles with the same angles are similar ",
+  "source": "https://mathworld.wolfram.com/AAATheorem.html"
+ },
+ {
+  "canonical": "AAS Theorem",
+  "tier": "deep_cut",
+  "detail": "Specifying two angles A and B and a side a opposite A uniquely determines a triangle with area K = (a^2sinBsinC)/(2sinA) (1) = (a^2sinBsin(pi-A-B))/(2sinA)",
+  "source": "https://mathworld.wolfram.com/AASTheorem.html"
+ },
+ {
+  "canonical": "ASA Theorem",
+  "tier": "deep_cut",
+  "detail": "Specifying two adjacent angles A and B and the side between them c uniquely (up to geometric congruence ) determines a triangle with area K=(c^2)/(2(cotA+cotB))",
+  "source": "https://mathworld.wolfram.com/ASATheorem.html"
+ },
+ {
+  "canonical": "ASS Theorem",
+  "tier": "deep_cut",
+  "detail": "Specifying two adjacent side lengths a and c of a triangle (with a and one acute angle A opposite a does not, in general, uniquely determine a triangle",
+  "source": "https://mathworld.wolfram.com/ASSTheorem.html"
+ },
+ {
+  "canonical": "Aleksandrov's Uniqueness Theorem",
+  "tier": "deep_cut",
+  "detail": "A convex body in Euclidean space that is centrally symmetric with center at the origin is determined among all such bodies by its brightness function (the",
+  "source": "https://mathworld.wolfram.com/AleksandrovsUniquenessTheorem.html"
+ },
+ {
+  "canonical": "Archimedes' Hat-Box Theorem",
+  "tier": "deep_cut",
+  "detail": "ArchimedesHatBox Archimedes' hat-box theorem equates the lateral surface area of a spherical segment with that cut from its circumscribing cylinder ",
+  "source": "https://mathworld.wolfram.com/ArchimedesHat-BoxTheorem.html"
+ },
+ {
+  "canonical": "Archimedes' Midpoint Theorem",
+  "tier": "deep_cut",
+  "detail": "If M is the midpoint of the arc AMB , C is a point on this arc with AC>BC , and D lies on AC with MD perpendicular to AC , then AD=DC+BC",
+  "source": "https://mathworld.wolfram.com/ArchimedesMidpointTheorem.html"
+ },
+ {
+  "canonical": "Area Principle",
+  "tier": "deep_cut",
+  "detail": "There are at least two results known as \"the area principle.\" AreaPrinciple The geometric area principle states that (|A_1P|)/(|A_2P|)=(|A_1BC|)/(|A_2BC|)",
+  "source": "https://mathworld.wolfram.com/AreaPrinciple.html"
+ },
+ {
+  "canonical": "Bernstein Minimal Surface Theorem",
+  "tier": "deep_cut",
+  "detail": "If a minimal surface is given by the equation z=f(x,y) and f has continuous first and second partial derivatives for all real x and y , then f is a plane ",
+  "source": "https://mathworld.wolfram.com/BernsteinMinimalSurfaceTheorem.html"
+ },
+ {
+  "canonical": "Bevan's Theorem",
+  "tier": "deep_cut",
+  "detail": "If I and O are the incenter and circumcenter of a reference triangle DeltaABC ",
+  "source": "https://mathworld.wolfram.com/BevansTheorem.html"
+ },
+ {
+  "canonical": "Bishop's Inequality",
+  "tier": "deep_cut",
+  "detail": "Let V(r) be the volume of a ball of radius r in a complete n -dimensional Riemannian manifold with Ricci curvature tensor >=(n-1)kappa . Then V(r)",
+  "source": "https://mathworld.wolfram.com/BishopsInequality.html"
+ },
+ {
+  "canonical": "Blaschke's Theorem",
+  "tier": "deep_cut",
+  "detail": "A convex planar domain in which the minimal generalized diameter is >1 always contains a circle of radius 1/3",
+  "source": "https://mathworld.wolfram.com/BlaschkesTheorem.html"
+ },
+ {
+  "canonical": "Box-Packing Theorem",
+  "tier": "deep_cut",
+  "detail": "The number of \"prime\" boxes is always finite, where a set of boxes is prime if it cannot be built up from one or more given configurations of boxes",
+  "source": "https://mathworld.wolfram.com/Box-PackingTheorem.html"
+ },
+ {
+  "canonical": "Carnot's Perpendicularity Theorem",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook CarnotsPerpendicularityTheorem Carnot's perpendicularity theorem gives a criterion for three lines , each perpendicular to an",
+  "source": "https://mathworld.wolfram.com/CarnotsPerpendicularityTheorem.html"
+ },
+ {
+  "canonical": "Carnot's Polygon Theorem",
+  "tier": "deep_cut",
+  "detail": "Is a product-of- ratios relation for intersections with the extended sides of a polygon ",
+  "source": "https://mathworld.wolfram.com/CarnotsPolygonTheorem.html"
+ },
+ {
+  "canonical": "Carnot's Theorems",
+  "tier": "deep_cut",
+  "detail": "The name Carnot's theorem is used for several distinct results in geometry ",
+  "source": "https://mathworld.wolfram.com/CarnotsTheorems.html"
+ },
+ {
+  "canonical": "Cauchy's Perimeter Formula",
+  "tier": "deep_cut",
+  "detail": "The perimeter L of the boundary of a compact convex set K with nonempty interior in the plane is the integral of its orthogonal projection lengths over all",
+  "source": "https://mathworld.wolfram.com/CauchysPerimeterFormula.html"
+ },
+ {
+  "canonical": "Cauchy's Projection Formula",
+  "tier": "deep_cut",
+  "detail": "Gives the (n-1) - dimensional volume of the orthogonal projection of a compact convex set K subset R^n with nonempty interior onto any hyperplane ",
+  "source": "https://mathworld.wolfram.com/CauchysProjectionFormula.html"
+ },
+ {
+  "canonical": "Cesàro's Theorem",
+  "tier": "deep_cut",
+  "detail": "The three points determined on three coplanar edges of a tetrahedron by the external bisecting planes of the opposite dihedral angles are collinear ",
+  "source": "https://mathworld.wolfram.com/CesarosTheorem.html"
+ },
+ {
+  "canonical": "Chasles's Polar Triangle Theorem",
+  "tier": "deep_cut",
+  "detail": "A triangle and its polar triangle with respect to a conic are perspective",
+  "source": "https://mathworld.wolfram.com/ChaslessPolarTriangleTheorem.html"
+ },
+ {
+  "canonical": "Chasles's Polars Theorem",
+  "tier": "deep_cut",
+  "detail": "If the trilinear polars of the polygon vertices of a triangle are distinct from the respectively opposite sides, they meet the sides in three collinear points",
+  "source": "https://mathworld.wolfram.com/ChaslessPolarsTheorem.html"
+ },
+ {
+  "canonical": "Chordal Theorem",
+  "tier": "deep_cut",
+  "detail": "The locus of the point at which two given circles possess the same circle power is a straight line perpendicular to the line joining the midpoints of the",
+  "source": "https://mathworld.wolfram.com/ChordalTheorem.html"
+ },
+ {
+  "canonical": "Circle-Point Midpoint Theorem",
+  "tier": "deep_cut",
+  "detail": "The locus of the midpoints of the line segments joining a fixed point to the points of a circle of radius r is a circle of radius r/2 ",
+  "source": "https://mathworld.wolfram.com/Circle-PointMidpointTheorem.html"
+ },
+ {
+  "canonical": "Clifford's Circle Theorem",
+  "tier": "deep_cut",
+  "detail": "Let C_1 , C_2 , C_3 , and C_4 be four circles of general position through a point P ",
+  "source": "https://mathworld.wolfram.com/CliffordsCircleTheorem.html"
+ },
+ {
+  "canonical": "Colorful Carathéodory Theorem",
+  "tier": "deep_cut",
+  "detail": ", if each of d+1 sets F_i subset= R^d has a given point in its convex hull , there are points f_i in F_i , one from each set, such that the chosen points",
+  "source": "https://mathworld.wolfram.com/ColorfulCaratheodoryTheorem.html"
+ },
+ {
+  "canonical": "Conservation of Number Principle",
+  "tier": "deep_cut",
+  "detail": "A generalization of Poncelet's continuity principle made by H. Schubert in 1874-1879",
+  "source": "https://mathworld.wolfram.com/ConservationofNumberPrinciple.html"
+ },
+ {
+  "canonical": "Continuity Principle",
+  "tier": "deep_cut",
+  "detail": "The metric properties discovered for a primitive figure remain applicable, without modifications other than changes of signs, to all correlative figures",
+  "source": "https://mathworld.wolfram.com/ContinuityPrinciple.html"
+ },
+ {
+  "canonical": "Crofton's Formula",
+  "tier": "deep_cut",
+  "detail": "Gives the first-order change in the probability of an event when the underlying domain changes",
+  "source": "https://mathworld.wolfram.com/CroftonsFormula.html"
+ },
+ {
+  "canonical": "Crossed Ladders Theorem",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook CrossedLaddersTheorem In the above figure, let E be the intersection of AD and BC and specify that AB∥EF∥CD ",
+  "source": "https://mathworld.wolfram.com/CrossedLaddersTheorem.html"
+ },
+ {
+  "canonical": "Dao's Conic Theorem",
+  "tier": "deep_cut",
+  "detail": "Three intersections associated with a triangle inscribed in a conic section are collinear . Let DeltaABC be inscribed in a nondegenerate conic section K ",
+  "source": "https://mathworld.wolfram.com/DaosConicTheorem.html"
+ },
+ {
+  "canonical": "Donkin's Theorem",
+  "tier": "deep_cut",
+  "detail": "The product of three translations along the directed sides of a triangle through twice the lengths of these sides is the identity map ",
+  "source": "https://mathworld.wolfram.com/DonkinsTheorem.html"
+ },
+ {
+  "canonical": "Double Contact Theorem",
+  "tier": "deep_cut",
+  "detail": "If S_1 , S_2 , and S_3 are three conics having the property that there is a point X , not on any of the conics, lying on a common chord of each pair of the",
+  "source": "https://mathworld.wolfram.com/DoubleContactTheorem.html"
+ },
+ {
+  "canonical": "Douglas-Neumann Theorem",
+  "tier": "deep_cut",
+  "detail": "If the lines joining corresponding points of two directly similar figures are divided proportionally, then the locus of the points of the division will be a",
+  "source": "https://mathworld.wolfram.com/Douglas-NeumannTheorem.html"
+ },
+ {
+  "canonical": "Duality Principle",
+  "tier": "deep_cut",
+  "detail": "All the propositions in projective geometry occur in dual pairs",
+  "source": "https://mathworld.wolfram.com/DualityPrinciple.html"
+ },
+ {
+  "canonical": "Eight-Point Circle Theorem",
+  "tier": "deep_cut",
+  "detail": "EightPointCircle Let ABCD be a quadrilateral with perpendicular polygon diagonals . The midpoints of the sides ( a , b , c ",
+  "source": "https://mathworld.wolfram.com/Eight-PointCircleTheorem.html"
+ },
+ {
+  "canonical": "Erdős-Mordell Theorem",
+  "tier": "deep_cut",
+  "detail": "If P is a pedal point inside a triangle DeltaABC , and P_A , P_B ",
+  "source": "https://mathworld.wolfram.com/Erdos-MordellTheorem.html"
+ },
+ {
+  "canonical": "Euler's Displacement Theorem",
+  "tier": "deep_cut",
+  "detail": "The general displacement of a rigid body (or coordinate frame) with one point fixed is a rotation about some axis",
+  "source": "https://mathworld.wolfram.com/EulersDisplacementTheorem.html"
+ },
+ {
+  "canonical": "Euler's Distribution Theorem",
+  "tier": "deep_cut",
+  "detail": "For signed distances on a line segment , AB^_·CD^_+AC^_·DB^_+AD^_·BC^_=0, since (b-a)(d-c)+(c-a)(b-d)+(d-a)(c-b)=0",
+  "source": "https://mathworld.wolfram.com/EulersDistributionTheorem.html"
+ },
+ {
+  "canonical": "Fagnano's Theorem",
+  "tier": "deep_cut",
+  "detail": "If P(x,y) and P(x^',y^') are two points on an ellipse (x^2)/(a^2)+(y^2)/(b^2)=1, (1) with eccentric angles phi and phi^' such that tanphitanphi^'=b/a (2) and",
+  "source": "https://mathworld.wolfram.com/FagnanosTheorem.html"
+ },
+ {
+  "canonical": "Feuerbach's Conic Theorem",
+  "tier": "deep_cut",
+  "detail": "The locus of the centers of all circumconics that also pass through the orthocenter of a triangle (which, when not degenerate, are rectangular hyperbolas )",
+  "source": "https://mathworld.wolfram.com/FeuerbachsConicTheorem.html"
+ },
+ {
+  "canonical": "Four Conics Theorem",
+  "tier": "deep_cut",
+  "detail": "If two intersections of each pair of three conics S_1 , S_2 ",
+  "source": "https://mathworld.wolfram.com/FourConicsTheorem.html"
+ },
+ {
+  "canonical": "Frégier's Theorem",
+  "tier": "deep_cut",
+  "detail": "If a right angle with vertex P on a nondegenerate conic section meets the conic section again at A and B , then the line AB passes through a fixed point P^'",
+  "source": "https://mathworld.wolfram.com/FregiersTheorem.html"
+ },
+ {
+  "canonical": "Gallucci's Theorem",
+  "tier": "deep_cut",
+  "detail": "If three skew lines all meet three other skew lines , any transversal to the first set of three meets any transversal to the second set of three",
+  "source": "https://mathworld.wolfram.com/GalluccisTheorem.html"
+ },
+ {
+  "canonical": "Garfunkel's Inequality",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook GarfunkelsInequality Let I be the incenter of a triangle DeltaABC and U , V ",
+  "source": "https://mathworld.wolfram.com/GarfunkelsInequality.html"
+ },
+ {
+  "canonical": "Gauss-Bodenmiller Theorem",
+  "tier": "deep_cut",
+  "detail": "The circles on the polygon diagonals of a complete quadrilateral as diameters are coaxal ",
+  "source": "https://mathworld.wolfram.com/Gauss-BodenmillerTheorem.html"
+ },
+ {
+  "canonical": "Gauss's Formulas",
+  "tier": "deep_cut",
+  "detail": "Relate the sides and opposite angles of a spherical triangle . Let a spherical triangle have sides a , b ",
+  "source": "https://mathworld.wolfram.com/GausssFormulas.html"
+ },
+ {
+  "canonical": "Gergonne's Theorem",
+  "tier": "deep_cut",
+  "detail": "The internal (external) bisecting plane of a dihedral angle of a tetrahedron divides the opposite edge in the ratio of the areas of the adjacent faces",
+  "source": "https://mathworld.wolfram.com/GergonnesTheorem.html"
+ },
+ {
+  "canonical": "Girard's Spherical Excess Formula",
+  "tier": "deep_cut",
+  "detail": "Gives the spherical excess of a spherical triangle in terms of its angles . Let a spherical triangle Delta have angles A , B ",
+  "source": "https://mathworld.wolfram.com/GirardsSphericalExcessFormula.html"
+ },
+ {
+  "canonical": "Graves's Theorem",
+  "tier": "deep_cut",
+  "detail": "If a closed nonstretchable loop of string longer than the perimeter of a nondegenerate ellipse is pulled taut around the ellipse by a point in its exterior",
+  "source": "https://mathworld.wolfram.com/GravessTheorem.html"
+ },
+ {
+  "canonical": "Groemer Theorem",
+  "tier": "deep_cut",
+  "detail": ", given n circles and a perimeter p , the total area of the convex hull is A_(Convex Hull)=2sqrt(3)(n-1)+p(1-1/2sqrt(3))+pi(sqrt(3)-1)",
+  "source": "https://mathworld.wolfram.com/GroemerTheorem.html"
+ },
+ {
+  "canonical": "Hart's Theorem",
+  "tier": "deep_cut",
+  "detail": "Any one of the eight Apollonius circles of three given circles is tangent to a circle H known as a Hart circle , as are the other three Apollonius circles",
+  "source": "https://mathworld.wolfram.com/HartsTheorem.html"
+ },
+ {
+  "canonical": "Heptagon Theorem",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook HeptagonTheorem Let H be a heptagon with seven vertices given in cyclic order inscribed in a conic ",
+  "source": "https://mathworld.wolfram.com/HeptagonTheorem.html"
+ },
+ {
+  "canonical": "Hoehn's Theorem",
+  "tier": "deep_cut",
+  "detail": ", also called the Pratt-Kasapi theorem, is a geometric theorem related to the pentagram ",
+  "source": "https://mathworld.wolfram.com/HoehnsTheorem.html"
+ },
+ {
+  "canonical": "Howe's Theorem",
+  "tier": "deep_cut",
+  "detail": "Let P be a primitive polytope with eight vertices. Then there is a unimodular map that maps P to the polyhedron whose vertices are (0, 0, 0), (1, 0, 0), (0",
+  "source": "https://mathworld.wolfram.com/HowesTheorem.html"
+ },
+ {
+  "canonical": "Intersecting Chord Theorem",
+  "tier": "deep_cut",
+  "detail": "If chords AB and CD of a circle intersect at an interior point P , then PA·PB=PC·PD",
+  "source": "https://mathworld.wolfram.com/IntersectingChordTheorem.html"
+ },
+ {
+  "canonical": "Jacobi's Curvature Theorem",
+  "tier": "deep_cut",
+  "detail": "The principal normal indicatrix of a closed space curve with nonvanishing curvature bisects the area of the unit sphere if it is embedded",
+  "source": "https://mathworld.wolfram.com/JacobisCurvatureTheorem.html"
+ },
+ {
+  "canonical": "John's Theorem",
+  "tier": "deep_cut",
+  "detail": "If K subset R^n is a compact set that is convex and has nonempty interior ",
+  "source": "https://mathworld.wolfram.com/JohnsTheorem.html"
+ },
+ {
+  "canonical": "Klarner's Theorem",
+  "tier": "deep_cut",
+  "detail": "An a×b rectangle can be packed with 1×n strips iff n|a or n|b ",
+  "source": "https://mathworld.wolfram.com/KlarnersTheorem.html"
+ },
+ {
+  "canonical": "Kollros' Theorem",
+  "tier": "deep_cut",
+  "detail": "For every ring containing p spheres , there exists a ring of q spheres , each touching each of the p spheres , where 1/p+1/q=1/2, (1)",
+  "source": "https://mathworld.wolfram.com/KollrosTheorem.html"
+ },
+ {
+  "canonical": "Kulikowski's Theorem",
+  "tier": "deep_cut",
+  "detail": "For every positive integer n , there exists a sphere which has exactly n lattice points on its surface",
+  "source": "https://mathworld.wolfram.com/KulikowskisTheorem.html"
+ },
+ {
+  "canonical": "Kűrschák's Theorem",
+  "tier": "deep_cut",
+  "detail": "The area of the dodecagon ( n=12 ) inscribed in a unit circle with R=1 is A=1/2nR^2sin((2pi)/n)=3",
+  "source": "https://mathworld.wolfram.com/KurschaksTheorem.html"
+ },
+ {
+  "canonical": "Lemoyne's Theorem",
+  "tier": "deep_cut",
+  "detail": "If P is any point on a line TT^' whose orthopole is S , then the circle power of S with respect to the pedal circle of P is a constant (Gallatly 1913, p",
+  "source": "https://mathworld.wolfram.com/LemoynesTheorem.html"
+ },
+ {
+  "canonical": "Léon Anne's Theorem",
+  "tier": "deep_cut",
+  "detail": "Pick a point O in the interior of a quadrilateral which is not a parallelogram ",
+  "source": "https://mathworld.wolfram.com/LeonAnnesTheorem.html"
+ },
+ {
+  "canonical": "Liebmann's Theorem",
+  "tier": "deep_cut",
+  "detail": "States that a sphere is rigid",
+  "source": "https://mathworld.wolfram.com/LiebmannsTheorem.html"
+ },
+ {
+  "canonical": "Lindelöf's Catenary Theorem",
+  "tier": "deep_cut",
+  "detail": "The surface of revolution generated by the external catenary between a fixed point a and its conjugate on the envelope of the catenary through the fixed",
+  "source": "https://mathworld.wolfram.com/LindeloefsCatenaryTheorem.html"
+ },
+ {
+  "canonical": "Liouville's Conic Theorem",
+  "tier": "deep_cut",
+  "detail": "The lengths of the tangents from a point P to a conic C are proportional to the cube roots of the radii of curvature of C at the corresponding points of contact",
+  "source": "https://mathworld.wolfram.com/LiouvillesConicTheorem.html"
+ },
+ {
+  "canonical": "Lobachevsky's Formula",
+  "tier": "deep_cut",
+  "detail": "AngleOfParallelism Lobachevsky's formula gives the angle of parallelism as a function of perpendicular distance",
+  "source": "https://mathworld.wolfram.com/LobachevskysFormula.html"
+ },
+ {
+  "canonical": "Logarithmic Brunn-Minkowski Inequality",
+  "tier": "deep_cut",
+  "detail": "The logarithmic Brunn-Minkowski inequality compares the volume of the logarithmic interpolation of two convex bodies with the geometric mean of their volumes",
+  "source": "https://mathworld.wolfram.com/LogarithmicBrunn-MinkowskiInequality.html"
+ },
+ {
+  "canonical": "Mannheim's Theorem",
+  "tier": "deep_cut",
+  "detail": "The four planes determined by the four altitudes of a tetrahedron and the orthocenters of the corresponding faces pass through the Monge point of the",
+  "source": "https://mathworld.wolfram.com/MannheimsTheorem.html"
+ },
+ {
+  "canonical": "Medial Triangle Locus Theorem",
+  "tier": "deep_cut",
+  "detail": "MedialTriangleLocus Given an original triangle (thick line), find the medial triangle (outer thin line) and its incircle ",
+  "source": "https://mathworld.wolfram.com/MedialTriangleLocusTheorem.html"
+ },
+ {
+  "canonical": "Meteorology Theorem",
+  "tier": "deep_cut",
+  "detail": "Somewhere on the Earth, there is a pair of antipodal points having simultaneously the same temperature and pressure",
+  "source": "https://mathworld.wolfram.com/MeteorologyTheorem.html"
+ },
+ {
+  "canonical": "Miquel Five Circles Theorem",
+  "tier": "deep_cut",
+  "detail": "FiveCirclesTheorem Let five circles with concyclic centers be drawn such that each intersects its neighbors in two points, with one of these intersections",
+  "source": "https://mathworld.wolfram.com/MiquelFiveCirclesTheorem.html"
+ },
+ {
+  "canonical": "Miquel's Pentagram Theorem",
+  "tier": "deep_cut",
+  "detail": "Consider a convex pentagon and extend the sides to a pentagram",
+  "source": "https://mathworld.wolfram.com/MiquelsPentagramTheorem.html"
+ },
+ {
+  "canonical": "Möbius Tetrad Theorem",
+  "tier": "deep_cut",
+  "detail": "The theorem of Möbius tetrads, also simply called Möbius's theorem by Baker (1925, p",
+  "source": "https://mathworld.wolfram.com/MoebiusTetradTheorem.html"
+ },
+ {
+  "canonical": "Mollweide's Formulas",
+  "tier": "deep_cut",
+  "detail": "Relate the side lengths a , b , and c of a triangle to its angles A , B ",
+  "source": "https://mathworld.wolfram.com/MollweidesFormulas.html"
+ },
+ {
+  "canonical": "Monge's Tetrahedron Theorem",
+  "tier": "deep_cut",
+  "detail": "The six planes through the midpoints of the edges of a tetrahedron and perpendicular to the opposite edges concur in a point known as the Monge point ",
+  "source": "https://mathworld.wolfram.com/MongesTetrahedronTheorem.html"
+ },
+ {
+  "canonical": "Newton's Formulas",
+  "tier": "deep_cut",
+  "detail": "Relate the side lengths and opposite angles of a triangle . Let a triangle have side lengths a , b ",
+  "source": "https://mathworld.wolfram.com/NewtonsFormulas.html"
+ },
+ {
+  "canonical": "Nine Circles Theorem",
+  "tier": "deep_cut",
+  "detail": "Let A , B , and C be three circles in the plane, and let X be any circle touching B and C ",
+  "source": "https://mathworld.wolfram.com/NineCirclesTheorem.html"
+ },
+ {
+  "canonical": "One-Mouth Theorem",
+  "tier": "deep_cut",
+  "detail": "Except for convex polygons, every simple polygon has at least one mouth ",
+  "source": "https://mathworld.wolfram.com/One-MouthTheorem.html"
+ },
+ {
+  "canonical": "Padoa's Inequality",
+  "tier": "deep_cut",
+  "detail": "The side lengths a , b , and c of a nondegenerate triangle satisfy abc>=(a+b-c)(b+c-a)(c+a-b), (1) with equality iff the triangle is an equilateral triangle",
+  "source": "https://mathworld.wolfram.com/PadoasInequality.html"
+ },
+ {
+  "canonical": "Pappus's Harmonic Theorem",
+  "tier": "deep_cut",
+  "detail": "AW , AB , and AY in the above figure are in a harmonic range ",
+  "source": "https://mathworld.wolfram.com/PappussHarmonicTheorem.html"
+ },
+ {
+  "canonical": "Perpendicular Bisector Theorem",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Perpendicular bisector theorem The perpendicular bisector theorem states that the perpendicular bisector of a line segment is the",
+  "source": "https://mathworld.wolfram.com/PerpendicularBisectorTheorem.html"
+ },
+ {
+  "canonical": "Petersen-Schoute Theorem",
+  "tier": "deep_cut",
+  "detail": "The Petersen-Schoute theorem is a beautiful general theorem of which the following two statements are special cases (Coxeter and Greitzer 1967, pp",
+  "source": "https://mathworld.wolfram.com/Petersen-SchouteTheorem.html"
+ },
+ {
+  "canonical": "Petr-Neumann-Douglas Theorem",
+  "tier": "deep_cut",
+  "detail": "If isosceles triangles with apex angles 2kpi/n are erected on the sides of an arbitrary n -gon A_0 ",
+  "source": "https://mathworld.wolfram.com/Petr-Neumann-DouglasTheorem.html"
+ },
+ {
+  "canonical": "Poincaré Formula",
+  "tier": "deep_cut",
+  "detail": "The polyhedral formula generalized to a surface of genus g , V-E+F=chi(g),",
+  "source": "https://mathworld.wolfram.com/PoincareFormula.html"
+ },
+ {
+  "canonical": "Prismatoid Theorem",
+  "tier": "deep_cut",
+  "detail": "The volume of a prismatoid is equal to the sum of the volumes of a pyramid , a wedge ",
+  "source": "https://mathworld.wolfram.com/PrismatoidTheorem.html"
+ },
+ {
+  "canonical": "Projection Theorem",
+  "tier": "deep_cut",
+  "detail": "For a Hilbert space H , a closed subspace M of H , and any vector x in H , there is a unique vector m_0 in M such that |x-m_0| for all m in M ",
+  "source": "https://mathworld.wolfram.com/ProjectionTheorem.html"
+ },
+ {
+  "canonical": "Purser's Theorem",
+  "tier": "deep_cut",
+  "detail": "Let t , u , and v be the lengths of the tangents to a circle C from the vertices of a triangle with sides of lengths a , b ",
+  "source": "https://mathworld.wolfram.com/PursersTheorem.html"
+ },
+ {
+  "canonical": "Pythagorean Identity",
+  "tier": "deep_cut",
+  "detail": "The fundamental Pythagorean identity is sin^2theta+cos^2theta=1",
+  "source": "https://mathworld.wolfram.com/PythagoreanIdentity.html"
+ },
+ {
+  "canonical": "Rectangular Peg Theorem",
+  "tier": "deep_cut",
+  "detail": ", for every smooth Jordan curve in the Euclidean plane and every rectangle R , the curve contains four points that are the vertices of a rectangle similar to",
+  "source": "https://mathworld.wolfram.com/RectangularPegTheorem.html"
+ },
+ {
+  "canonical": "Regularity Theorem",
+  "tier": "deep_cut",
+  "detail": "An area -minimizing surface ( rectifiable current ) bounded by a smooth curve in R^3 is a smooth submanifold with boundary",
+  "source": "https://mathworld.wolfram.com/RegularityTheorem.html"
+ },
+ {
+  "canonical": "Reverse Isoperimetric Inequality",
+  "tier": "deep_cut",
+  "detail": "A reverse isoperimetric inequality gives an upper bound for surface area in terms of volume after a suitable affine transformation or under additional",
+  "source": "https://mathworld.wolfram.com/ReverseIsoperimetricInequality.html"
+ },
+ {
+  "canonical": "Rigidity Theorem",
+  "tier": "deep_cut",
+  "detail": "If the faces of a convex polyhedron were made of metal plates and the polyhedron edges were replaced by hinges, the polyhedron would be rigid ",
+  "source": "https://mathworld.wolfram.com/RigidityTheorem.html"
+ },
+ {
+  "canonical": "Rotation Formula",
+  "tier": "deep_cut",
+  "detail": "A rotation formula is a formula which transforms a given coordinate system by rotating it through a counterclockwise angle Phi about an axis n^^ ",
+  "source": "https://mathworld.wolfram.com/RotationFormula.html"
+ },
+ {
+  "canonical": "SAS Similarity Theorem",
+  "tier": "deep_cut",
+  "detail": "Two triangles are similar triangles if one pair of corresponding angles is equal and the lengths of the two pairs of corresponding sides that include those",
+  "source": "https://mathworld.wolfram.com/SASSimilarityTheorem.html"
+ },
+ {
+  "canonical": "SAS Theorem",
+  "tier": "deep_cut",
+  "detail": "Specifying two sides and the angle between them uniquely (up to geometric congruence ) determines a triangle . Let c be the base length and h be the height",
+  "source": "https://mathworld.wolfram.com/SASTheorem.html"
+ },
+ {
+  "canonical": "SSS Similarity Theorem",
+  "tier": "deep_cut",
+  "detail": "Two triangles are similar triangles if their three pairs of corresponding sides have proportional lengths",
+  "source": "https://mathworld.wolfram.com/SSSSimilarityTheorem.html"
+ },
+ {
+  "canonical": "SSS Theorem",
+  "tier": "deep_cut",
+  "detail": "Specifying three sides uniquely determines a triangle whose area is given by Heron's formula , K=sqrt(s(s-a)(s-b)(s-c)), (1)",
+  "source": "https://mathworld.wolfram.com/SSSTheorem.html"
+ },
+ {
+  "canonical": "Schläfli Differential Formula",
+  "tier": "deep_cut",
+  "detail": "The Schläfli differential formula relates the first-order change in the volume of a polyhedron to the changes in its dihedral angles during a deformation",
+  "source": "https://mathworld.wolfram.com/SchlaefliDifferentialFormula.html"
+ },
+ {
+  "canonical": "Schoute's Theorem",
+  "tier": "deep_cut",
+  "detail": "In any triangle , the locus of a point whose pedal triangle has a constant Brocard angle and is described in a given direction is a circle of the Schoute",
+  "source": "https://mathworld.wolfram.com/SchoutesTheorem.html"
+ },
+ {
+  "canonical": "Schwarz-Pick Lemma",
+  "tier": "deep_cut",
+  "detail": "Let f be analytic on the unit disk , and assume that 1. |f(z)| z , and 2",
+  "source": "https://mathworld.wolfram.com/Schwarz-PickLemma.html"
+ },
+ {
+  "canonical": "Screw Theorem",
+  "tier": "deep_cut",
+  "detail": "Any motion of a rigid body in space at every instant is a screw motion",
+  "source": "https://mathworld.wolfram.com/ScrewTheorem.html"
+ },
+ {
+  "canonical": "Self-Transversality Theorem",
+  "tier": "deep_cut",
+  "detail": "Let j , r , and s be distinct integers (mod n ), and let W_i be the point of intersection of the side or diagonal V_iV_(i+j) of the n -gon P=[V_1,...,V_n]",
+  "source": "https://mathworld.wolfram.com/Self-TransversalityTheorem.html"
+ },
+ {
+  "canonical": "Seydewitz's Theorem",
+  "tier": "deep_cut",
+  "detail": "If a triangle is inscribed in a conic section , any line conjugate to one side meets the other two sides in conjugate points",
+  "source": "https://mathworld.wolfram.com/SeydewitzsTheorem.html"
+ },
+ {
+  "canonical": "Sine-Tangent Theorem",
+  "tier": "deep_cut",
+  "detail": "If (sinalpha)/(sinbeta)=m/n, then (tan[1/2(alpha-beta)])/(tan[1/2(alpha+beta)])=(m-n)/(m+n)",
+  "source": "https://mathworld.wolfram.com/Sine-TangentTheorem.html"
+ },
+ {
+  "canonical": "Small-Angle Formula",
+  "tier": "deep_cut",
+  "detail": "The small-angle formula, also called the small-angle approximation, replaces trigonometric functions by the leading terms of their Taylor series near zero",
+  "source": "https://mathworld.wolfram.com/Small-AngleFormula.html"
+ },
+ {
+  "canonical": "Steiner's Porism",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook SteinersPorism If a Steiner chain is formed from one starting circle, then a Steiner chain is formed from any other starting circle",
+  "source": "https://mathworld.wolfram.com/SteinersPorism.html"
+ },
+ {
+  "canonical": "Steiner's Theorem",
+  "tier": "deep_cut",
+  "detail": "The most common statement known as Steiner's theorem (Casey 1893, p",
+  "source": "https://mathworld.wolfram.com/SteinersTheorem.html"
+ },
+ {
+  "canonical": "Steinitz's Lemma",
+  "tier": "deep_cut",
+  "detail": "If, in a plane or spherical convex polygon ABCDEFG , all of whose sides AB , BC , CD , ..., FG (with the exception of AG ) have fixed lengths, one",
+  "source": "https://mathworld.wolfram.com/SteinitzsLemma.html"
+ },
+ {
+  "canonical": "Symmetry Principle",
+  "tier": "deep_cut",
+  "detail": "Symmetric points are preserved under a Möbius transformation . The Schwarz reflection principle is sometimes called the symmetry principle (Needham 2000, p",
+  "source": "https://mathworld.wolfram.com/SymmetryPrinciple.html"
+ },
+ {
+  "canonical": "Tangency Theorem",
+  "tier": "deep_cut",
+  "detail": "The external (internal) similarity point of two fixed circles is the point at",
+  "source": "https://mathworld.wolfram.com/TangencyTheorem.html"
+ },
+ {
+  "canonical": "Thābit ibn Qurra's Theorem",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook ThabitIbnQurraPythagoreanGeneralization Thābit ibn Qurra's theorem generalizes the Pythagorean theorem to an arbitrary triangle",
+  "source": "https://mathworld.wolfram.com/ThabitibnQurrasTheorem.html"
+ },
+ {
+  "canonical": "Three-Chord Lemma",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook ThreeChordLemma The three-chord lemma relates the lengths of three chords of a circle that share an endpoint ",
+  "source": "https://mathworld.wolfram.com/Three-ChordLemma.html"
+ },
+ {
+  "canonical": "Three Conics Theorem",
+  "tier": "deep_cut",
+  "detail": "If three conics pass through two given points Q and Q^' , then the lines joining the other two intersections of each pair of conics P_(ij)P_(ij)^' are",
+  "source": "https://mathworld.wolfram.com/ThreeConicsTheorem.html"
+ },
+ {
+  "canonical": "Tiling Theorem",
+  "tier": "deep_cut",
+  "detail": "Due to Lebesgue and Brouwer. If an n -dimensional figure is covered in any way by sufficiently small subregions, then there will exist points",
+  "source": "https://mathworld.wolfram.com/TilingTheorem.html"
+ },
+ {
+  "canonical": "Triangle Half-Angle Formulas",
+  "tier": "deep_cut",
+  "detail": "Express the sine , cosine , and tangent of half an angle of a triangle in terms of its side lengths",
+  "source": "https://mathworld.wolfram.com/TriangleHalf-AngleFormulas.html"
+ },
+ {
+  "canonical": "Triangle Transformation Principle",
+  "tier": "deep_cut",
+  "detail": "The triangle transformation principle gives rules for transforming equations involving an incircle to equations about excircles ",
+  "source": "https://mathworld.wolfram.com/TriangleTransformationPrinciple.html"
+ },
+ {
+  "canonical": "Tweedie's Theorem",
+  "tier": "deep_cut",
+  "detail": "Consider two directly similar triangles DeltaA_1B_1C_1 and DeltaA_2B_2C_2 with B_1C_1:A_1C_1:A_1B_1=B_2C_2:A_2C_2:A_2B_2=a:b:c",
+  "source": "https://mathworld.wolfram.com/TweediesTheorem.html"
+ },
+ {
+  "canonical": "Volume Theorem",
+  "tier": "deep_cut",
+  "detail": "If the top and bottom bases of a solid are equal in area, lie in parallel planes ",
+  "source": "https://mathworld.wolfram.com/VolumeTheorem.html"
+ },
+ {
+  "canonical": "Weill's Theorem",
+  "tier": "deep_cut",
+  "detail": ", given the incircle and circumcircle of a bicentric polygon of n sides, the centroid of the tangent points on the incircle is a fixed point W , known as the",
+  "source": "https://mathworld.wolfram.com/WeillsTheorem.html"
+ },
+ {
+  "canonical": "Werner Formulas",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The Werner formulas are the trigonometric product formulas 2sinalphacosbeta = sin(alpha-beta)+sin(alpha+beta) (1) 2cosalphacosbeta",
+  "source": "https://mathworld.wolfram.com/WernerFormulas.html"
+ },
+ {
+  "canonical": "Wittenbauer's Theorem",
+  "tier": "deep_cut",
+  "detail": "The geometric centroid of a quadrilateral lamina is the center of its Wittenbauer's parallelogram ",
+  "source": "https://mathworld.wolfram.com/WittenbauersTheorem.html"
+ },
+ {
+  "canonical": "Yff Center of Congruence",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook YffCenter Begin with the Yff central triangle and then parallel-displace the isoscelizers in such a way as to reduce the central",
+  "source": "https://mathworld.wolfram.com/YffCenterofCongruence.html"
+ },
+ {
+  "canonical": "d'Alembert's Theorem",
+  "tier": "deep_cut",
+  "detail": "If three circles A , B , and C are taken in pairs, the external similarity points of the three pairs lie on a straight line ",
+  "source": "https://mathworld.wolfram.com/dAlembertsTheorem.html"
+ },
+ {
+  "canonical": "de Bruijn-Erdős Point-Line Theorem",
+  "tier": "deep_cut",
+  "detail": "N points in the plane that are not all collinear determine at least n distinct lines (de Bruijn and Erdős 1948)",
+  "source": "https://mathworld.wolfram.com/deBruijn-ErdosPoint-LineTheorem.html"
+ }
+]

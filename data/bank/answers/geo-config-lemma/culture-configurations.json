@@ -266,7 +266,7 @@
   },
   {
     "canonical": "Bankoff triplet circle",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Bankoff's circle in the arbelos congruent to Archimedes' twin circles.",
     "aliases": [
       "bankoff circle"
@@ -275,7 +275,7 @@
   },
   {
     "canonical": "Schoch circles",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "A family of notable equal circles associated with the arbelos.",
     "aliases": [
       "schoch circle"
@@ -339,7 +339,7 @@
   },
   {
     "canonical": "Japanese theorem for cyclic polygons",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Sum of inradii in a triangulated cyclic polygon is independent of triangulation.",
     "aliases": [
       "japanese polygon theorem"
@@ -583,7 +583,7 @@
   },
   {
     "canonical": "Feuerbach hyperbola",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Rectangular circumhyperbola associated with the incenter and Nagel-line geometry.",
     "aliases": [
       "feuerbach hyperbola"
@@ -601,7 +601,7 @@
   },
   {
     "canonical": "Orthocubic configuration",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Triangle cubic or locus built from perpendicularity conditions.",
     "aliases": [
       "orthocubic"
@@ -610,7 +610,7 @@
   },
   {
     "canonical": "Droz-Farny line",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Pair of perpendicular lines through the orthocenter producing collinear axis intercepts.",
     "aliases": [
       "droz farny"
@@ -619,7 +619,7 @@
   },
   {
     "canonical": "Orthopole",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Point associated with projecting triangle vertices onto a line; the orthopoles satisfy cyclic relations.",
     "aliases": [
       "orthopole theorem"
@@ -808,7 +808,7 @@
   },
   {
     "canonical": "Cyclocevian conjugate",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Point whose cyclocevian triangle corresponds to that of another point.",
     "aliases": [
       "cyclocevian conjugate"
@@ -817,7 +817,7 @@
   },
   {
     "canonical": "Cross conjugate",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Triangle-center transformation defined using cross ratios or cross-products of cevian feet.",
     "aliases": [
       "cross conjugate"
@@ -826,7 +826,7 @@
   },
   {
     "canonical": "Cevapoint",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Composite triangle-center transformation built from two cevian constructions.",
     "aliases": [
       "cevapoint"
@@ -835,7 +835,7 @@
   },
   {
     "canonical": "Antigonal conjugate",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Reflection-type conjugate defined by equal angles around vertices.",
     "aliases": [
       "antigonal conjugate"
@@ -916,7 +916,7 @@
   },
   {
     "canonical": "Fuhrmann circle",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Circle through notable centers including Nagel and orthocenter-related points.",
     "aliases": [
       "fuhrmann"
@@ -970,7 +970,7 @@
   },
   {
     "canonical": "Brocard porism",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Family of triangles sharing Brocard angle, circumcircle, and symmedian structure.",
     "aliases": [
       "brocard porism"
@@ -1007,7 +1007,7 @@
   },
   {
     "canonical": "Taylor circle",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Tucker circle obtained from projections of orthic-triangle feet onto the sides.",
     "aliases": [
       "taylor circle"
@@ -1016,7 +1016,7 @@
   },
   {
     "canonical": "Adams circle",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Circle associated with Gergonne/contact geometry in a triangle.",
     "aliases": [
       "adams circle"
@@ -1070,7 +1070,7 @@
   },
   {
     "canonical": "Frégier point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Point through which chords perpendicular at a fixed point of a conic pass after involution.",
     "aliases": [
       "fregier point"
@@ -1088,7 +1088,7 @@
   },
   {
     "canonical": "Eleven-point conic",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Conic through centers and midpoints associated with a complete quadrilateral.",
     "aliases": [
       "eleven point conic"
@@ -1242,7 +1242,7 @@
   },
   {
     "canonical": "Absolute involution",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Involution conjugating directions through the circular points, encoding perpendicularity projectively.",
     "aliases": [
       "absolute"
@@ -1305,7 +1305,7 @@
   },
   {
     "canonical": "Urquhart theorem",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Equality of two broken-line lengths in a configuration often called the most elementary theorem of Euclidean geometry.",
     "aliases": [
       "urquhart"
@@ -1350,7 +1350,7 @@
   },
   {
     "canonical": "Incentral triangle",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Triangle whose vertices are the incenters of triangles adjacent to a complete quadrilateral.",
     "aliases": [
       "incentral"

@@ -1,0 +1,392 @@
+[
+ {
+  "canonical": "Balinski-Young Impossibility Theorem",
+  "tier": "deep_cut",
+  "detail": ", for four or more states, no apportionment method can always satisfy the quota rule while also being free of the population paradox ",
+  "source": "https://mathworld.wolfram.com/Balinski-YoungImpossibilityTheorem.html"
+ },
+ {
+  "canonical": "Beineke Theorem",
+  "tier": "deep_cut",
+  "detail": "A finite simple graph is the line graph of a finite simple graph iff it has no induced subgraph isomorphic to any of the nine Beineke graphs illustrated",
+  "source": "https://mathworld.wolfram.com/BeinekeTheorem.html"
+ },
+ {
+  "canonical": "Binomial Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The binomial identity defined by Roman (1984, p",
+  "source": "https://mathworld.wolfram.com/BinomialIdentity.html"
+ },
+ {
+  "canonical": "Bit Pigeonhole Principle",
+  "tier": "deep_cut",
+  "detail": "The bit pigeonhole principle is a family of sentential formulas in propositional calculus encoding the assertion that m>n pigeons cannot be injected into n",
+  "source": "https://mathworld.wolfram.com/BitPigeonholePrinciple.html"
+ },
+ {
+  "canonical": "Blum's Speed-Up Theorem",
+  "tier": "deep_cut",
+  "detail": "There exists a total computable predicate P such that for any algorithm computing P(x) with running time T(x) , there exists another algorithm computing P(x)",
+  "source": "https://mathworld.wolfram.com/BlumsSpeed-UpTheorem.html"
+ },
+ {
+  "canonical": "Boomerang Identity",
+  "tier": "deep_cut",
+  "detail": "Kellner (2026b) calls a family of generalizations of the Christmas stocking theorem boomerang identities",
+  "source": "https://mathworld.wolfram.com/BoomerangIdentity.html"
+ },
+ {
+  "canonical": "Browkin's Theorem",
+  "tier": "deep_cut",
+  "detail": "For every positive integer n , there exists a square in the plane with exactly n lattice points in its interior",
+  "source": "https://mathworld.wolfram.com/BrowkinsTheorem.html"
+ },
+ {
+  "canonical": "Cardy Formula",
+  "tier": "deep_cut",
+  "detail": "Cardy's formula is a conformally invariant prediction for the probability of a crossing in critical planar percolation ",
+  "source": "https://mathworld.wolfram.com/CardyFormula.html"
+ },
+ {
+  "canonical": "Chvátal's Theorem",
+  "tier": "deep_cut",
+  "detail": "Gives a sufficient degree sequence condition for a graph to be Hamiltonian ",
+  "source": "https://mathworld.wolfram.com/ChvatalsTheorem.html"
+ },
+ {
+  "canonical": "Cohen-Kung Theorem",
+  "tier": "deep_cut",
+  "detail": "A theorem that guarantees that the trajectory of Langton's ant is unbounded",
+  "source": "https://mathworld.wolfram.com/Cohen-KungTheorem.html"
+ },
+ {
+  "canonical": "Counting Generalized Principle",
+  "tier": "deep_cut",
+  "detail": "If r experiments are performed with n_i possible outcomes for each experiment i=1,2,...,r , then there are a total of product_(i=1)^(r)n_i possible outcomes",
+  "source": "https://mathworld.wolfram.com/CountingGeneralizedPrinciple.html"
+ },
+ {
+  "canonical": "Dilcher's Formula",
+  "tier": "deep_cut",
+  "detail": "Is given by sum_(1 (1) where (n; k) is a binomial coefficient (Dilcher 1995, Flajolet and Sedgewick 1995, Prodinger 2000)",
+  "source": "https://mathworld.wolfram.com/DilchersFormula.html"
+ },
+ {
+  "canonical": "Directed Erdős-Sós Theorem",
+  "tier": "deep_cut",
+  "detail": "Every Eulerian digraph on n vertices and with more than (t-1)n arcs contains every oriented tree having t arcs ",
+  "source": "https://mathworld.wolfram.com/DirectedErdos-SosTheorem.html"
+ },
+ {
+  "canonical": "Erdős-Littlewood-Offord Inequality",
+  "tier": "deep_cut",
+  "detail": "If v_1 , ..., v_n are real numbers satisfying |v_i|>=1 , then at most the binomial coefficient (n",
+  "source": "https://mathworld.wolfram.com/Erdos-Littlewood-OffordInequality.html"
+ },
+ {
+  "canonical": "Erdős-Menger Theorem",
+  "tier": "deep_cut",
+  "detail": "The Erdős-Menger theorem is the infinite form of Menger's n -arc theorem ",
+  "source": "https://mathworld.wolfram.com/Erdos-MengerTheorem.html"
+ },
+ {
+  "canonical": "Eventown Theorem",
+  "tier": "deep_cut",
+  "detail": "A family of subsets of an n -element set has at most 2^(|_n/2_|) members if each member and the intersection of every two distinct members have even size",
+  "source": "https://mathworld.wolfram.com/EventownTheorem.html"
+ },
+ {
+  "canonical": "Excluded Grid Theorem",
+  "tier": "deep_cut",
+  "detail": ", for each positive integer g , sufficiently large treewidth forces a g×g grid graph as a graph minor (Robertson and Seymour 1984)",
+  "source": "https://mathworld.wolfram.com/ExcludedGridTheorem.html"
+ },
+ {
+  "canonical": "Fisher's Block Design Inequality",
+  "tier": "deep_cut",
+  "detail": "A balanced incomplete block design ( v , k , lambda , r , b ) exists only for b>=v (or, equivalently, r>=k )",
+  "source": "https://mathworld.wolfram.com/FishersBlockDesignInequality.html"
+ },
+ {
+  "canonical": "Fubini Principle",
+  "tier": "deep_cut",
+  "detail": "If the average number of envelopes per pigeonhole is a , then some pigeonhole will have at least a envelopes",
+  "source": "https://mathworld.wolfram.com/FubiniPrinciple.html"
+ },
+ {
+  "canonical": "Furstenberg's Theorem",
+  "tier": "deep_cut",
+  "detail": "Guarantees a uniformly recurrent infinite word whose finite subwords all occur in a given infinite word",
+  "source": "https://mathworld.wolfram.com/FurstenbergsTheorem.html"
+ },
+ {
+  "canonical": "Garsia-Milne Involution Principle",
+  "tier": "deep_cut",
+  "detail": "Let C=C^+ union C^- (where C^+ intersection C^-=⌀ ) be the disjoint union of two finite components C^+ and C^- ",
+  "source": "https://mathworld.wolfram.com/Garsia-MilneInvolutionPrinciple.html"
+ },
+ {
+  "canonical": "Goldberg-Seymour Theorem",
+  "tier": "deep_cut",
+  "detail": "The Goldberg-Seymour theorem bounds the edge chromatic number chi^'(G) of a finite loopless multigraph G in terms of its maximum vertex degree Delta(G) and",
+  "source": "https://mathworld.wolfram.com/Goldberg-SeymourTheorem.html"
+ },
+ {
+  "canonical": "Goodman's Formula",
+  "tier": "deep_cut",
+  "detail": "A two-coloring of a complete graph K_n of n nodes which contains exactly the number of monochromatic forced triangles and no more (i.e., a minimum of R+B",
+  "source": "https://mathworld.wolfram.com/GoodmansFormula.html"
+ },
+ {
+  "canonical": "Gould and Hsu Matrix Inversion Formula",
+  "tier": "deep_cut",
+  "detail": "The Gould and Hsu matrix inversion formula defines lower triangular matrices F=(f)_(nk) and G=(g)_(nk) from a sequence (a)_i of complex numbers by",
+  "source": "https://mathworld.wolfram.com/GouldandHsuMatrixInversionFormula.html"
+ },
+ {
+  "canonical": "Grinberg Formula",
+  "tier": "deep_cut",
+  "detail": "A formula satisfied by all Hamiltonian cycles with n nodes",
+  "source": "https://mathworld.wolfram.com/GrinbergFormula.html"
+ },
+ {
+  "canonical": "Hardy's Circle Discrepancy Formula",
+  "tier": "deep_cut",
+  "detail": "Expresses the error in the lattice point count for Gauss's circle problem as a series of Bessel functions of the first kind ",
+  "source": "https://mathworld.wolfram.com/HardysCircleDiscrepancyFormula.html"
+ },
+ {
+  "canonical": "Hoffman-Singleton Theorem",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The Hoffman-Singleton theorem restricts a regular graph of girth 5 and graph diameter 2 to degree 2, 3, 7, or 57",
+  "source": "https://mathworld.wolfram.com/Hoffman-SingletonTheorem.html"
+ },
+ {
+  "canonical": "Jonah Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook A formula for the generalized Catalan number _pd_(qi) . The general formula is (n-q; k-1)=sum_(i=1)^k_pd_(qi)(n-pi; k-i),",
+  "source": "https://mathworld.wolfram.com/JonahFormula.html"
+ },
+ {
+  "canonical": "Kerkhoffs' Principle",
+  "tier": "deep_cut",
+  "detail": "The security of a cryptosystem must not depend on keeping the cryptographic algorithm secret",
+  "source": "https://mathworld.wolfram.com/KerkhoffsPrinciple.html"
+ },
+ {
+  "canonical": "König's Line Coloring Theorem",
+  "tier": "deep_cut",
+  "detail": "The edge chromatic number of any bipartite graph equals its maximum vertex degree ",
+  "source": "https://mathworld.wolfram.com/KoenigsLineColoringTheorem.html"
+ },
+ {
+  "canonical": "Krattenthaler Matrix Inversion Formula",
+  "tier": "deep_cut",
+  "detail": "The Krattenthaler matrix inversion formula defines lower triangular matrices F=(f)_(nk) and G=(g)_(nk) from sequences (a)_i and (b)_i of complex numbers such",
+  "source": "https://mathworld.wolfram.com/KrattenthalerMatrixInversionFormula.html"
+ },
+ {
+  "canonical": "Laisant's Recurrence Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The recurrence relation (n-1)A_(n+1)=(n^2-1)A_n+(n+1)A_(n-1)+4(-1)^n valid for n=4 , 5, ... with A(2)=0 and A(3)=1 and",
+  "source": "https://mathworld.wolfram.com/LaisantsRecurrenceFormula.html"
+ },
+ {
+  "canonical": "Laman's Theorem",
+  "tier": "deep_cut",
+  "detail": "Characterizes minimal generic planar rigidity of finite simple graphs by graph edge counts (Laman 1970)",
+  "source": "https://mathworld.wolfram.com/LamansTheorem.html"
+ },
+ {
+  "canonical": "Logarithmic Binomial Theorem",
+  "tier": "deep_cut",
+  "detail": "For all integers n and |x| lambda_n^((t))(x+a)=sum_(k=0)^infty|_n; k]lambda_(n-k)^((t))(a)x^k,",
+  "source": "https://mathworld.wolfram.com/LogarithmicBinomialTheorem.html"
+ },
+ {
+  "canonical": "Lucas Correspondence Theorem",
+  "tier": "deep_cut",
+  "detail": "Let p be prime and r = r_mp^m+...+r_1p+r_0 (0 (1) k = k_mp^m+...+k_1p+k_0 (0 (2) then (r; k)=product_(i=0)^m(r_i; k_i) (mod p)",
+  "source": "https://mathworld.wolfram.com/LucasCorrespondenceTheorem.html"
+ },
+ {
+  "canonical": "Menger's n-Arc Theorem",
+  "tier": "deep_cut",
+  "detail": "Menger's n -arc theorem gives an alternative between n pairwise disjoint paths and a separating set of fewer than n graph vertices ",
+  "source": "https://mathworld.wolfram.com/Mengersn-ArcTheorem.html"
+ },
+ {
+  "canonical": "Morse-Hedlund Theorem",
+  "tier": "deep_cut",
+  "detail": "A right-infinite word w is ultimately periodic if and only if its factor complexity satisfies p_w(n) for some positive integer n ",
+  "source": "https://mathworld.wolfram.com/Morse-HedlundTheorem.html"
+ },
+ {
+  "canonical": "Noncommutative Arithmetic Formula",
+  "tier": "deep_cut",
+  "detail": "A noncommutative arithmetic formula is a rooted tree whose leaves are variables or scalars and whose binary gates perform addition or ordered multiplication",
+  "source": "https://mathworld.wolfram.com/NoncommutativeArithmeticFormula.html"
+ },
+ {
+  "canonical": "Otter's Theorem",
+  "tier": "deep_cut",
+  "detail": "In any tree , the number of dissimilar points minus the number of dissimilar lines plus the number of symmetry lines equals 1",
+  "source": "https://mathworld.wolfram.com/OttersTheorem.html"
+ },
+ {
+  "canonical": "Pancake Theorem",
+  "tier": "deep_cut",
+  "detail": "The pancake theorem is the two-dimensional version of the ham sandwich theorem ",
+  "source": "https://mathworld.wolfram.com/PancakeTheorem.html"
+ },
+ {
+  "canonical": "Pascal's Formula",
+  "tier": "deep_cut",
+  "detail": "Each subsequent row of Pascal's triangle is obtained by adding the two entries diagonally above",
+  "source": "https://mathworld.wolfram.com/PascalsFormula.html"
+ },
+ {
+  "canonical": "Quota Rule",
+  "tier": "deep_cut",
+  "detail": "A quota rule is the recurrence relation for the function Q(n,r) that counts quota systems for n voters with initial quota q_0=r+1",
+  "source": "https://mathworld.wolfram.com/QuotaRule.html"
+ },
+ {
+  "canonical": "Rabin's Compression Theorem",
+  "tier": "deep_cut",
+  "detail": "For any constructible function f , there exists a function P_f such that for all functions t , the following two statements are equivalent: 1",
+  "source": "https://mathworld.wolfram.com/RabinsCompressionTheorem.html"
+ },
+ {
+  "canonical": "Ramanujan's Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Ramanujan's identity is given by 5((x^5)_infty^5)/((x)_infty^6)=sum_(m=0)^inftyP(5m+4)x^m,",
+  "source": "https://mathworld.wolfram.com/RamanujansIdentity.html"
+ },
+ {
+  "canonical": "Riddell's Formula",
+  "tier": "deep_cut",
+  "detail": "For unlabeled graphs is the Euler transform relating the number of unlabeled connected graphs on n nodes satisfying some property with the corresponding",
+  "source": "https://mathworld.wolfram.com/RiddellsFormula.html"
+ },
+ {
+  "canonical": "Ruzsa-Szemerédi Theorem",
+  "tier": "deep_cut",
+  "detail": "A 3-uniform hypergraph on n vertices in which no six vertices contain three distinct hyperedges has o(n^2) hyperedges (Ruzsa and Szemerédi 1978)",
+  "source": "https://mathworld.wolfram.com/Ruzsa-SzemerediTheorem.html"
+ },
+ {
+  "canonical": "Sandwich Theorem",
+  "tier": "deep_cut",
+  "detail": "There are several theorems known as the \"sandwich theorem.\" In calculus, the squeeze theorem is also sometimes known as the sandwich theorem",
+  "source": "https://mathworld.wolfram.com/SandwichTheorem.html"
+ },
+ {
+  "canonical": "Sárközy's Theorem",
+  "tier": "deep_cut",
+  "detail": "The binomial coefficient (2n; n) is never squarefree for all sufficiently large n>=n_0 ",
+  "source": "https://mathworld.wolfram.com/SarkoezysTheorem.html"
+ },
+ {
+  "canonical": "Schur's Ramsey Theorem",
+  "tier": "deep_cut",
+  "detail": "As shown by Schur (1916), the Schur number S(n) satisfies S(n) for n=1 , 2, ...,",
+  "source": "https://mathworld.wolfram.com/SchursRamseyTheorem.html"
+ },
+ {
+  "canonical": "Schwenk's Formula",
+  "tier": "deep_cut",
+  "detail": "Counts monochromatic forced triangles in an extremal graph . Let R+B be the number of monochromatic forced triangles (where R and B are the number of red and",
+  "source": "https://mathworld.wolfram.com/SchwenksFormula.html"
+ },
+ {
+  "canonical": "Scott's Inequality",
+  "tier": "deep_cut",
+  "detail": "Bounds the number B of boundary lattice points of a convex lattice polygon in terms of its number I of interior lattice points",
+  "source": "https://mathworld.wolfram.com/ScottsInequality.html"
+ },
+ {
+  "canonical": "Segner's Recurrence Formula",
+  "tier": "deep_cut",
+  "detail": "Is the recurrence relation E_n=E_2E_(n-1)+E_3E_(n-2)+...+E_(n-1)E_2 for integer n>=3 , with E_2=1 ",
+  "source": "https://mathworld.wolfram.com/SegnersRecurrenceFormula.html"
+ },
+ {
+  "canonical": "Six-Color Theorem",
+  "tier": "deep_cut",
+  "detail": "Any map on the sphere or the plane can be colored using at most six colors",
+  "source": "https://mathworld.wolfram.com/Six-ColorTheorem.html"
+ },
+ {
+  "canonical": "Six Standard Deviations Suffice Theorem",
+  "tier": "deep_cut",
+  "detail": "Every family F of n subsets of an n - element set has set system discrepancy satisfying disc(F) Spencer (1985) proved the result",
+  "source": "https://mathworld.wolfram.com/SixStandardDeviationsSufficeTheorem.html"
+ },
+ {
+  "canonical": "Smith's Network Theorem",
+  "tier": "deep_cut",
+  "detail": "In a network with three graph edges at each graph vertex , the number of Hamiltonian cycles through a specified graph edge is 0 or even ",
+  "source": "https://mathworld.wolfram.com/SmithsNetworkTheorem.html"
+ },
+ {
+  "canonical": "Stanley's Identity",
+  "tier": "deep_cut",
+  "detail": "Is given by sum_(k=-infty)^infty(a; m-k)(b; n-k)(a+b+k; k)=(a+n; m)(b+m; n)",
+  "source": "https://mathworld.wolfram.com/StanleysIdentity.html"
+ },
+ {
+  "canonical": "Stanley's Theorem",
+  "tier": "deep_cut",
+  "detail": "The total number of 1s across all unordered partitions of a positive integer equals the total obtained by counting each distinct part size once per partition",
+  "source": "https://mathworld.wolfram.com/StanleysTheorem.html"
+ },
+ {
+  "canonical": "Strehl Identities",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The Strehl identities are two binomial sum identities valid for nonnegative integers n . The first is sum_(k=0)^n(n",
+  "source": "https://mathworld.wolfram.com/StrehlIdentities.html"
+ },
+ {
+  "canonical": "Székely Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook A Székely identity is given by sum_(k=-infty)^infty(A+B+C+D+E-k; E-k)(A+D; k+D)(B+C; k+C)=(A+C+D+E; A+C)(B+C+D+E; C+E)",
+  "source": "https://mathworld.wolfram.com/SzekelyIdentity.html"
+ },
+ {
+  "canonical": "Touchard's Congruence",
+  "tier": "deep_cut",
+  "detail": "Is given by B_(p+k)=B_k+B_(k+1) (mod p) when p is prime and B_n is a Bell number ",
+  "source": "https://mathworld.wolfram.com/TouchardsCongruence.html"
+ },
+ {
+  "canonical": "Tutte's Wheel Theorem",
+  "tier": "deep_cut",
+  "detail": "Every polyhedral graph can be derived from a wheel graph via repeated graph contraction and edge splitting ",
+  "source": "https://mathworld.wolfram.com/TuttesWheelTheorem.html"
+ },
+ {
+  "canonical": "Visible Point Vector Identity",
+  "tier": "deep_cut",
+  "detail": "A set of identities involving n -dimensional visible lattice points was discovered by Campbell (1994)",
+  "source": "https://mathworld.wolfram.com/VisiblePointVectorIdentity.html"
+ },
+ {
+  "canonical": "Waring Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The Waring formula is given by A^n+B^n=sum_(j=0)^(|_n/2_|)(-1)^jn/(n-j)(n-j; j)(AB)^j(A+B)^(n-2j),",
+  "source": "https://mathworld.wolfram.com/WaringFormula.html"
+ },
+ {
+  "canonical": "Worpitzky's Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Worpitzky's identity expresses a power as a sum involving Eulerian numbers and binomial coefficients , x^n=sum_(k=0)^n (x+k; n),",
+  "source": "https://mathworld.wolfram.com/WorpitzkysIdentity.html"
+ },
+ {
+  "canonical": "de Bruijn-Erdős Compactness Theorem",
+  "tier": "deep_cut",
+  "detail": "For a positive integer k , a graph has a proper vertex coloring with at most k colors iff all its finite subgraphs have such a coloring (de Bruijn and Erdős",
+  "source": "https://mathworld.wolfram.com/deBruijn-ErdosCompactnessTheorem.html"
+ }
+]

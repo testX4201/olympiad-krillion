@@ -84,7 +84,10 @@
   "canonical": "Behnke-Stein Theorem on Stein Manifolds",
   "tier": "deep_cut",
   "detail": "A connected, non-compact (open) Riemann surface is a Stein manifold",
-  "source": "https://en.wikipedia.org/wiki/Behnke–Stein_theorem_on_Stein_manifolds"
+  "source": "https://en.wikipedia.org/wiki/Behnke–Stein_theorem_on_Stein_manifolds",
+  "aliases": [
+   "Behnke-Stein Theorem"
+  ]
  },
  {
   "canonical": "Beltrami's Theorem",
@@ -450,7 +453,10 @@
   "canonical": "Density Theorem for Kleinian Groups",
   "tier": "deep_cut",
   "detail": "In the mathematical theory of Kleinian groups, the density conjecture of Lipman Bers, Dennis Sullivan",
-  "source": "https://en.wikipedia.org/wiki/Density_theorem_for_Kleinian_groups"
+  "source": "https://en.wikipedia.org/wiki/Density_theorem_for_Kleinian_groups",
+  "aliases": [
+   "Density Theorem"
+  ]
  },
  {
   "canonical": "Dodecahedral Conjecture",
@@ -594,7 +600,10 @@
   "canonical": "Fundamental Theorem of Riemannian Geometry",
   "tier": "deep_cut",
   "detail": "On any Riemannian manifold (or pseudo-Riemannian manifold) there is a unique affine connection that is torsion-free and metric-compatible, called",
-  "source": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_Riemannian_geometry"
+  "source": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_Riemannian_geometry",
+  "aliases": [
+   "Fundamental Theorem"
+  ]
  },
  {
   "canonical": "Fundamental Theorem of Curves",
@@ -670,7 +679,10 @@
   "canonical": "Gromov's Systolic Inequality for Essential Manifolds",
   "tier": "deep_cut",
   "detail": "In the mathematical field of Riemannian geometry, M. Gromov's systolic inequality bounds the length of the shortest non-contractible loop on a Riemannian…",
-  "source": "https://en.wikipedia.org/wiki/Gromov's_systolic_inequality_for_essential_manifolds"
+  "source": "https://en.wikipedia.org/wiki/Gromov's_systolic_inequality_for_essential_manifolds",
+  "aliases": [
+   "Gromov's Systolic Inequality"
+  ]
  },
  {
   "canonical": "Hadwiger's Theorem",
@@ -796,7 +808,8 @@
   "detail": "The centers of the incircles of certain triangles inside a cyclic quadrilateral are vertices of a rectangle",
   "source": "https://en.wikipedia.org/wiki/Japanese_theorem_for_cyclic_quadrilaterals",
   "aliases": [
-   "Japanese Theorem for Concyclic Quadrilaterals"
+   "Japanese Theorem for Concyclic Quadrilaterals",
+   "Japanese Theorem"
   ]
  },
  {
@@ -879,7 +892,10 @@
   "canonical": "Legendre's Theorem on Spherical Triangles",
   "tier": "deep_cut",
   "detail": "Legendre's theorem on spherical triangles, is stated as follows: Let ABC be a spherical triangle on the unit sphere with small sides a, b, c",
-  "source": "https://en.wikipedia.org/wiki/Legendre's_theorem_on_spherical_triangles"
+  "source": "https://en.wikipedia.org/wiki/Legendre's_theorem_on_spherical_triangles",
+  "aliases": [
+   "Legendre's Theorem"
+  ]
  },
  {
   "canonical": "Lickorish-Wallace Theorem",
@@ -1160,7 +1176,10 @@
   "canonical": "Riemann-Roch Theorem for Smooth Manifolds",
   "tier": "deep_cut",
   "detail": "A Riemann–Roch theorem for smooth manifolds is a version of results such as the Hirzebruch–Riemann–Roch theorem or Grothendieck–Riemann–Roch theorem (GRR)…",
-  "source": "https://en.wikipedia.org/wiki/Riemann–Roch_theorem_for_smooth_manifolds"
+  "source": "https://en.wikipedia.org/wiki/Riemann–Roch_theorem_for_smooth_manifolds",
+  "aliases": [
+   "Riemann-Roch Theorem"
+  ]
  },
  {
   "canonical": "Roberts's Triangle Theorem",

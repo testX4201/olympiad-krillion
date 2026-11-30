@@ -13,13 +13,13 @@
  },
  {
   "canonical": "Azuma's Inequality",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "Azuma's inequality or the Azuma–Hoeffding inequality (named after Kazuoki Azuma and Wassily Hoeffding) gives a concentration result for the values",
   "source": "https://en.wikipedia.org/wiki/Azuma's_inequality"
  },
  {
   "canonical": "BRS-Inequality",
-  "tier": "deep_cut",
+  "tier": "krillion",
   "detail": "BRS-inequality is the short name for Bruss-Robertson-Steele inequality",
   "source": "https://en.wikipedia.org/wiki/BRS-inequality"
  },
@@ -64,7 +64,7 @@
  },
  {
   "canonical": "Bessel's Inequality",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "Bessel's inequality is a statement about the coefficients of an element x in a Hilbert space with respect to an orthonormal sequence",
   "source": "https://en.wikipedia.org/wiki/Bessel's_inequality"
  },
@@ -112,9 +112,13 @@
  },
  {
   "canonical": "Boole's Inequality",
-  "tier": "deep_cut",
-  "detail": "Also known as the union bound, says that for any finite or countable set of events, the probability that at least one of the events happens is no greater than…",
-  "source": "https://en.wikipedia.org/wiki/Boole's_inequality"
+  "tier": "schooler",
+  "detail": "The union bound: the probability of a union of events is at most the sum of their probabilities.",
+  "source": "https://en.wikipedia.org/wiki/Boole's_inequality",
+  "aliases": [
+   "Union bound",
+   "Boole inequality"
+  ]
  },
  {
   "canonical": "Borell-Brascamp-Lieb Inequality",
@@ -181,12 +185,6 @@
   "tier": "deep_cut",
   "detail": "The Cotlar–Stein almost orthogonality lemma is a mathematical lemma in the field of functional analysis",
   "source": "https://en.wikipedia.org/wiki/Cotlar–Stein_lemma"
- },
- {
-  "canonical": "Crossing Number Inequality",
-  "tier": "deep_cut",
-  "detail": "In the mathematics of graph drawing, the crossing number inequality or crossing lemma gives a lower bound on the minimum number of edge crossings in a plane…",
-  "source": "https://en.wikipedia.org/wiki/Crossing_number_inequality"
  },
  {
   "canonical": "Denjoy-Koksma Inequality",
@@ -259,15 +257,18 @@
  },
  {
   "canonical": "Fano's Inequality",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "Fano's inequality (also known as the Fano converse and the Fano lemma) relates the average information lost in a noisy channel to the probability",
   "source": "https://en.wikipedia.org/wiki/Fano's_inequality"
  },
  {
   "canonical": "Fatou's Lemma",
-  "tier": "deep_cut",
-  "detail": "Fatou's lemma establishes an inequality relating the Lebesgue integral of the limit inferior of a sequence of functions to the limit inferior of integrals",
-  "source": "https://en.wikipedia.org/wiki/Fatou's_lemma"
+  "tier": "rare",
+  "detail": "The integral of the liminf of nonnegative measurable functions is at most the liminf of their integrals.",
+  "source": "https://en.wikipedia.org/wiki/Fatou's_lemma",
+  "aliases": [
+   "Fatou lemma"
+  ]
  },
  {
   "canonical": "Fekete-Szegő Inequality",
@@ -280,12 +281,6 @@
   "tier": "deep_cut",
   "detail": "Fischer's inequality gives an upper bound for the determinant of a positive-semidefinite matrix whose entries are complex numbers in terms of the determinants…",
   "source": "https://en.wikipedia.org/wiki/Fischer's_inequality"
- },
- {
-  "canonical": "Fisher's Inequality",
-  "tier": "deep_cut",
-  "detail": "Fisher's inequality is a necessary condition for the existence of a balanced incomplete block design, that is, a system of subsets that satisfy certain…",
-  "source": "https://en.wikipedia.org/wiki/Fisher's_inequality"
  },
  {
   "canonical": "Friedrichs' Inequality",
@@ -330,12 +325,6 @@
   "source": "https://en.wikipedia.org/wiki/Gibbs'_inequality"
  },
  {
-  "canonical": "Golden-Thompson Inequality",
-  "tier": "deep_cut",
-  "detail": "In physics and mathematics, the Golden–Thompson inequality is a trace inequality between exponentials of symmetric and Hermitian matrices proved independently…",
-  "source": "https://en.wikipedia.org/wiki/Golden–Thompson_inequality"
- },
- {
   "canonical": "Griffiths Inequality",
   "tier": "deep_cut",
   "detail": "In statistical mechanics, the Griffiths inequality, sometimes also called Griffiths–Kelly–Sherman inequality or GKS inequality, named after Robert B",
@@ -348,7 +337,10 @@
   "canonical": "Gromov's Inequality for Complex Projective Space",
   "tier": "deep_cut",
   "detail": "Gromov's optimal stable 2-systolic inequality is the inequality stsys2n≤n!vol2n(ℂℙn), valid for an arbitrary Riemannian metric on the complex projective…",
-  "source": "https://en.wikipedia.org/wiki/Gromov's_inequality_for_complex_projective_space"
+  "source": "https://en.wikipedia.org/wiki/Gromov's_inequality_for_complex_projective_space",
+  "aliases": [
+   "Gromov's Inequality"
+  ]
  },
  {
   "canonical": "Grothendieck Inequality",
@@ -358,9 +350,14 @@
  },
  {
   "canonical": "Grönwall's Inequality",
-  "tier": "deep_cut",
-  "detail": "Grönwall's inequality (also called Grönwall's lemma or the Grönwall–Bellman inequality) allows one to bound a function that is known to satisfy a certain…",
-  "source": "https://en.wikipedia.org/wiki/Grönwall's_inequality"
+  "tier": "rare",
+  "detail": "A function bounded by the integral of itself times a constant grows at most exponentially.",
+  "source": "https://en.wikipedia.org/wiki/Grönwall's_inequality",
+  "aliases": [
+   "Gronwall's lemma",
+   "Grönwall's lemma",
+   "Gronwall inequality"
+  ]
  },
  {
   "canonical": "Gårding's Inequality",
@@ -373,12 +370,6 @@
   "tier": "deep_cut",
   "detail": "The Hadamard three-circle theorem is a result about the behavior of holomorphic functions",
   "source": "https://en.wikipedia.org/wiki/Hadamard_three-circle_theorem"
- },
- {
-  "canonical": "Hadamard's Inequality",
-  "tier": "deep_cut",
-  "detail": "Hadamard's inequality (also known as Hadamard's theorem on determinants) is a result first published by Jacques Hadamard in 1893",
-  "source": "https://en.wikipedia.org/wiki/Hadamard's_inequality"
  },
  {
   "canonical": "Hanner's Inequalities",
@@ -400,7 +391,7 @@
  },
  {
   "canonical": "Hausdorff-Young Inequality",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "The Hausdorff−Young inequality is a foundational result in the mathematical field of Fourier analysis",
   "source": "https://en.wikipedia.org/wiki/Hausdorff–Young_inequality"
  },
@@ -427,21 +418,19 @@
  },
  {
   "canonical": "Hoeffding's Inequality",
-  "tier": "deep_cut",
-  "detail": "Hoeffding's inequality provides an upper bound on the probability that the sum of bounded independent random variables deviates from its expected value",
-  "source": "https://en.wikipedia.org/wiki/Hoeffding's_inequality"
+  "tier": "schooler",
+  "detail": "Bounds the tail probability of a sum of independent bounded random variables.",
+  "source": "https://en.wikipedia.org/wiki/Hoeffding's_inequality",
+  "aliases": [
+   "Hoeffding",
+   "Hoeffding bound"
+  ]
  },
  {
   "canonical": "Hoeffding's Lemma",
   "tier": "deep_cut",
   "detail": "Hoeffding's lemma is an inequality that bounds the moment-generating function of any bounded random variable, implying that such variables are subgaussian",
   "source": "https://en.wikipedia.org/wiki/Hoeffding's_lemma"
- },
- {
-  "canonical": "Hsu-Robbins-Erdős Theorem",
-  "tier": "deep_cut",
-  "detail": "If X1,…,Xn is a sequence of i.i.d. random variables with zero mean and finite variance and Sn=X1+⋯+Xn, then ∑n⩾1P(|Sn|>εn)<∞ for every ε>0",
-  "source": "https://en.wikipedia.org/wiki/Hsu–Robbins–Erdős_theorem"
  },
  {
   "canonical": "Ingleton's Inequality",
@@ -463,8 +452,8 @@
  },
  {
   "canonical": "Jordan's Inequality",
-  "tier": "deep_cut",
-  "detail": "Named after Camille Jordan, states that 2πx≤sin⁡(x)≤x for x∈[0,π2]. It can be proven through the geometry of circles (see drawing)",
+  "tier": "rare",
+  "detail": "For x in [0, pi/2], 2x/pi <= sin x <= x.",
   "source": "https://en.wikipedia.org/wiki/Jordan's_inequality"
  },
  {
@@ -481,7 +470,7 @@
  },
  {
   "canonical": "Khintchine Inequality",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "The Khintchine inequality, is a result in probability also frequently used in analysis bounding the expectation a weighted sum of Rademacher random variables…",
   "source": "https://en.wikipedia.org/wiki/Khintchine_inequality"
  },
@@ -499,10 +488,12 @@
  },
  {
   "canonical": "Kraft-McMillan Inequality",
-  "tier": "deep_cut",
-  "detail": "The Kraft–McMillan inequality gives a necessary and sufficient condition for the existence of a prefix code (in Leon G",
+  "tier": "rare",
+  "detail": "A prefix-free binary code with lengths l_i exists iff the sum of 2^(-l_i) is at most 1.",
   "source": "https://en.wikipedia.org/wiki/Kraft–McMillan_inequality",
   "aliases": [
+   "Kraft inequality",
+   "Kraft's inequality",
    "Kraft's Inequality",
    "Kraft-McMillan Theorem"
   ]
@@ -536,12 +527,6 @@
   "tier": "deep_cut",
   "detail": "The Landau–Kolmogorov inequality, is the following family of interpolation inequalities between different derivatives of a function f defined on a subset T",
   "source": "https://en.wikipedia.org/wiki/Landau–Kolmogorov_inequality"
- },
- {
-  "canonical": "Le Cam's Theorem",
-  "tier": "deep_cut",
-  "detail": "Named after Lucien Le Cam, states the following",
-  "source": "https://en.wikipedia.org/wiki/Le_Cam's_theorem"
  },
  {
   "canonical": "Lebedev-Milin Inequality",
@@ -584,7 +569,7 @@
  },
  {
   "canonical": "Loewner's Torus Inequality",
-  "tier": "deep_cut",
+  "tier": "krillion",
   "detail": "Loewner's torus inequality is an inequality due to Charles Loewner",
   "source": "https://en.wikipedia.org/wiki/Loewner's_torus_inequality"
  },
@@ -607,12 +592,6 @@
   "source": "https://en.wikipedia.org/wiki/Lorden's_inequality"
  },
  {
-  "canonical": "Lubell-Yamamoto-Meshalkin Inequality",
-  "tier": "deep_cut",
-  "detail": "In combinatorial mathematics, the Lubell–Yamamoto–Meshalkin inequality, more commonly known as the LYM inequality, is an inequality on the sizes of sets",
-  "source": "https://en.wikipedia.org/wiki/Lubell–Yamamoto–Meshalkin_inequality"
- },
- {
   "canonical": "Mahler's Inequality",
   "tier": "deep_cut",
   "detail": "Named after Kurt Mahler, states that the geometric mean of the term-by-term sum of two finite sequences of positive numbers is greater than or equal",
@@ -632,9 +611,12 @@
  },
  {
   "canonical": "Markov's Inequality",
-  "tier": "deep_cut",
-  "detail": "Markov's inequality gives an upper bound on the probability that a non-negative random variable is greater than or equal to some positive constant",
-  "source": "https://en.wikipedia.org/wiki/Markov's_inequality"
+  "tier": "schooler",
+  "detail": "For a nonnegative random variable X and a > 0, P(X >= a) <= E[X]/a.",
+  "source": "https://en.wikipedia.org/wiki/Markov's_inequality",
+  "aliases": [
+   "Markov inequality"
+  ]
  },
  {
   "canonical": "Mashreghi-Ransford Inequality",
@@ -650,23 +632,21 @@
  },
  {
   "canonical": "McDiarmid's Inequality",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "McDiarmid's inequality (named after Colin McDiarmid ) is a concentration inequality",
-  "source": "https://en.wikipedia.org/wiki/McDiarmid's_inequality"
+  "source": "https://en.wikipedia.org/wiki/McDiarmid's_inequality",
+  "aliases": [
+   "Bounded differences inequality",
+   "Azuma-Hoeffding"
+  ]
  },
  {
   "canonical": "Minkowski's First Inequality for Convex Bodies",
   "tier": "deep_cut",
   "detail": "Minkowski's first inequality for convex bodies is a geometrical result due to the German mathematician Hermann Minkowski",
-  "source": "https://en.wikipedia.org/wiki/Minkowski's_first_inequality_for_convex_bodies"
- },
- {
-  "canonical": "Morse Theory",
-  "tier": "deep_cut",
-  "detail": "Morse theory enables one to analyze the topology of a manifold by studying differentiable functions on that manifold",
-  "source": "https://en.wikipedia.org/wiki/Morse_theory",
+  "source": "https://en.wikipedia.org/wiki/Minkowski's_first_inequality_for_convex_bodies",
   "aliases": [
-   "Morse Inequalities"
+   "Minkowski's First Inequality"
   ]
  },
  {
@@ -683,7 +663,7 @@
  },
  {
   "canonical": "Nosarzewska's Inequality",
-  "tier": "deep_cut",
+  "tier": "krillion",
   "detail": "In the geometry of numbers, Nosarzewska's inequality relates the area and perimeter of a two-dimensional convex set with the number of integer lattice points…",
   "source": "https://en.wikipedia.org/wiki/Nosarzewska's_inequality"
  },
@@ -695,19 +675,13 @@
  },
  {
   "canonical": "Paley-Zygmund Inequality",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "The Paley–Zygmund inequality bounds the probability that a positive random variable is small, in terms of its first two moments",
   "source": "https://en.wikipedia.org/wiki/Paley–Zygmund_inequality"
  },
  {
-  "canonical": "Peetre's Inequality",
-  "tier": "deep_cut",
-  "detail": "Named after Jaak Peetre, says that for any real number t and any vectors x and y in ℝn, the following inequality holds: (1+|x|21+|y|2)t ≤ 2|t|(1+|x−y|2)|t|.…",
-  "source": "https://en.wikipedia.org/wiki/Peetre's_inequality"
- },
- {
   "canonical": "Pinsker's Inequality",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "Named after its inventor Mark Semenovich Pinsker, is an inequality that bounds the total variation distance (or statistical distance) in terms",
   "source": "https://en.wikipedia.org/wiki/Pinsker's_inequality"
  },
@@ -719,7 +693,7 @@
  },
  {
   "canonical": "Poincaré Inequality",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "The Poincaré inequality is a result in the theory of Sobolev spaces, named after the French mathematician Henri Poincaré",
   "source": "https://en.wikipedia.org/wiki/Poincaré_inequality"
  },
@@ -727,7 +701,10 @@
   "canonical": "Popoviciu's Inequality on Variances",
   "tier": "deep_cut",
   "detail": "Named after Tiberiu Popoviciu, is an upper bound on the variance σ2 of any bounded probability distribution",
-  "source": "https://en.wikipedia.org/wiki/Popoviciu's_inequality_on_variances"
+  "source": "https://en.wikipedia.org/wiki/Popoviciu's_inequality_on_variances",
+  "aliases": [
+   "Popoviciu's Inequality"
+  ]
  },
  {
   "canonical": "Prékopa-Leindler Inequality",
@@ -737,7 +714,7 @@
  },
  {
   "canonical": "Pu's Inequality",
-  "tier": "deep_cut",
+  "tier": "krillion",
   "detail": "Proved by Pao Ming Pu, relates the area of an arbitrary Riemannian surface homeomorphic to the real projective plane with the lengths of the closed curves…",
   "source": "https://en.wikipedia.org/wiki/Pu's_inequality"
  },
@@ -775,22 +752,10 @@
   "source": "https://en.wikipedia.org/wiki/Ring_lemma"
  },
  {
-  "canonical": "Saint-Venant's Theorem",
-  "tier": "deep_cut",
-  "detail": "In solid mechanics, it is common to analyze the properties of beams with constant cross section",
-  "source": "https://en.wikipedia.org/wiki/Saint-Venant's_theorem"
- },
- {
   "canonical": "Samuelson's Inequality",
   "tier": "deep_cut",
   "detail": "Named after the economist Paul Samuelson, also called the Laguerre–Samuelson inequality, after the mathematician Edmond Laguerre, states that every one of any…",
   "source": "https://en.wikipedia.org/wiki/Samuelson's_inequality"
- },
- {
-  "canonical": "Sanov's Theorem",
-  "tier": "deep_cut",
-  "detail": "Sanov's theorem gives a bound on the probability of observing an atypical sequence of samples from a given probability distribution",
-  "source": "https://en.wikipedia.org/wiki/Sanov's_theorem"
  },
  {
   "canonical": "Schur Test",
@@ -806,7 +771,7 @@
  },
  {
   "canonical": "Sobolev Inequality",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "The Sobolev inequalities are a class of inequalities relating norms including those of Sobolev spaces",
   "source": "https://en.wikipedia.org/wiki/Sobolev_inequality",
   "aliases": [
@@ -827,12 +792,6 @@
   "source": "https://en.wikipedia.org/wiki/Steffensen's_inequality"
  },
  {
-  "canonical": "Stein-Strömberg Theorem",
-  "tier": "deep_cut",
-  "detail": "The Stein–Strömberg theorem or Stein–Strömberg inequality is a result in measure theory concerning the Hardy–Littlewood maximal operator",
-  "source": "https://en.wikipedia.org/wiki/Stein–Strömberg_theorem"
- },
- {
   "canonical": "Stochastic Gronwall Inequality",
   "tier": "deep_cut",
   "detail": "Stochastic Gronwall inequality is a generalization of Gronwall's inequality and has been used for proving the well-posedness of path-dependent stochastic…",
@@ -851,16 +810,14 @@
   "source": "https://en.wikipedia.org/wiki/Three_spheres_inequality"
  },
  {
-  "canonical": "Trudinger's Theorem",
-  "tier": "deep_cut",
-  "detail": "Trudinger's theorem or the Trudinger inequality (also sometimes called the Moser–Trudinger inequality) is a result of functional analysis on Sobolev spaces",
-  "source": "https://en.wikipedia.org/wiki/Trudinger's_theorem"
- },
- {
   "canonical": "Tupper's Self-Referential Formula",
-  "tier": "deep_cut",
-  "detail": "Tupper's self-referential formula is a formula that visually represents itself when graphed at a specific location in the (x, y) plane",
-  "source": "https://en.wikipedia.org/wiki/Tupper's_self-referential_formula"
+  "tier": "krillion",
+  "detail": "An inequality whose pixel plot, at one enormous y-offset, is the formula's own bitmap.",
+  "source": "https://en.wikipedia.org/wiki/Tupper's_self-referential_formula",
+  "aliases": [
+   "Tupper's formula",
+   "Tupper formula"
+  ]
  },
  {
   "canonical": "Turán's Inequalities",
@@ -922,8 +879,8 @@
  {
   "canonical": "Weyl's Inequality",
   "tier": "deep_cut",
-  "detail": "Weyl's inequality is a theorem about the changes to eigenvalues of a Hermitian matrix that is perturbed",
-  "source": "https://en.wikipedia.org/wiki/Weyl's_inequality"
+  "detail": "Named for Hermann Weyl, states that if M, N, a and q are integers, with a and q coprime, q > 0",
+  "source": "https://en.wikipedia.org/wiki/Weyl's_inequality_(number_theory)"
  },
  {
   "canonical": "Wirtinger Inequality",
@@ -935,7 +892,10 @@
   "canonical": "Wirtinger's Inequality for Functions",
   "tier": "deep_cut",
   "detail": "For other inequalities named after Wirtinger, see Wirtinger's inequality",
-  "source": "https://en.wikipedia.org/wiki/Wirtinger's_inequality_for_functions"
+  "source": "https://en.wikipedia.org/wiki/Wirtinger's_inequality_for_functions",
+  "aliases": [
+   "Wirtinger's Inequality"
+  ]
  },
  {
   "canonical": "Young's Convolution Inequality",
@@ -947,7 +907,10 @@
   "canonical": "Young's Inequality for Integral Operators",
   "tier": "deep_cut",
   "detail": "The Young's inequality for integral operators, is a bound on the Lp→Lq operator norm of an integral operator in terms of Lr norms of the kernel itself",
-  "source": "https://en.wikipedia.org/wiki/Young's_inequality_for_integral_operators"
+  "source": "https://en.wikipedia.org/wiki/Young's_inequality_for_integral_operators",
+  "aliases": [
+   "Young's Inequality"
+  ]
  },
  {
   "canonical": "Young's Inequality for Products",

@@ -186,17 +186,17 @@
   },
   {
     "canonical": "Coupon-collector tail argument",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Control completion time by estimating uncollected types after repeated random choices.",
     "aliases": [],
     "source": "olympiad proof-strategy literature, MOP/OTIS handouts, and standard problem-solving texts"
   },
   {
-    "canonical": "Rost's coupling argument",
-    "tier": "krillion",
-    "detail": "Compare two random processes on one probability space so one dominates the other.",
+    "canonical": "Coupling argument",
+    "tier": "deep_cut",
+    "detail": "Compare two random processes by realizing them on one probability space so one controls the other.",
     "aliases": [
-      "coupling argument"
+      "probabilistic coupling"
     ],
     "source": "olympiad proof-strategy literature, MOP/OTIS handouts, and standard problem-solving texts"
   },
@@ -581,7 +581,7 @@
   },
   {
     "canonical": "Thue's lemma method",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Represent residues by small numerator and denominator using lattice-box counting.",
     "aliases": [
       "thue lemma"
@@ -599,7 +599,7 @@
   },
   {
     "canonical": "Quadratic form descent",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Use automorphs of a quadratic form to generate a smaller representation.",
     "aliases": [
       "quadratic descent"
@@ -1308,7 +1308,7 @@
   },
   {
     "canonical": "Linear programming bound",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Relax an integer combinatorial quantity to linear constraints and bound the resulting program.",
     "aliases": [
       "lp relaxation method"
@@ -1326,7 +1326,7 @@
   },
   {
     "canonical": "Compression entropy",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Use entropy together with compression or shifting to bound extremal set systems.",
     "aliases": [
       "entropy compression"
@@ -1415,8 +1415,8 @@
     "source": "olympiad proof-strategy literature, MOP/OTIS handouts, and standard problem-solving texts"
   },
   {
-    "canonical": "Cominatorial energy increment",
-    "tier": "krillion",
+    "canonical": "Combinatorial energy increment",
+    "tier": "deep_cut",
     "detail": "Increment a structured subset whenever additive energy is large, as in additive-combinatorial proofs.",
     "aliases": [
       "energy increment"
@@ -1550,9 +1550,9 @@
     "source": "olympiad proof-strategy literature, MOP/OTIS handouts, and standard problem-solving texts"
   },
   {
-    "canonical": "Sem invariant",
+    "canonical": "Semi-invariant",
     "tier": "rare",
-    "detail": "Find a quantity whose parity, residue, or sign is invariant modulo the operations.",
+    "detail": "A quantity whose residue, sign, or comparison class is preserved by the allowed operations.",
     "aliases": [
       "semi invariant"
     ],
@@ -1596,7 +1596,7 @@
   },
   {
     "canonical": "Rotating-calipers method",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Use parallel supporting lines around a convex polygon to examine diameter-type pairs.",
     "aliases": [
       "rotating calipers"
@@ -1605,7 +1605,7 @@
   },
   {
     "canonical": "Ham-sandwich continuity",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Use continuity or topology to bisect multiple measures simultaneously.",
     "aliases": [
       "ham sandwich method"
@@ -1614,7 +1614,7 @@
   },
   {
     "canonical": "Kneser coloring argument",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "Use chromatic-number lower bounds of Kneser-type graphs in combinatorial geometry.",
     "aliases": [
       "kneser method"

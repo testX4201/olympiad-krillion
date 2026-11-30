@@ -1,0 +1,140 @@
+[
+  {
+    "canonical": "Sine rule bash",
+    "tier": "schooler",
+    "detail": "Convert lengths and ratios among several triangles using the sine rule.",
+    "aliases": [
+      "sine rule",
+      "law of sines"
+    ],
+    "source": "standard olympiad geometry"
+  },
+  {
+    "canonical": "Cosine rule bash",
+    "tier": "schooler",
+    "detail": "Convert side lengths and angles into algebra using the cosine rule.",
+    "aliases": [
+      "cosine rule",
+      "law of cosines"
+    ],
+    "source": "standard olympiad geometry"
+  },
+  {
+    "canonical": "Ceva chase",
+    "tier": "schooler",
+    "detail": "Turn cevian concurrence or ratios into algebraic products using Ceva.",
+    "aliases": [
+      "ceva method"
+    ],
+    "source": "standard olympiad geometry"
+  },
+  {
+    "canonical": "Menelaus chase",
+    "tier": "schooler",
+    "detail": "Turn collinearity and side ratios into algebraic products using Menelaus.",
+    "aliases": [
+      "menelaus method"
+    ],
+    "source": "standard olympiad geometry"
+  },
+  {
+    "canonical": "Stewart bash",
+    "tier": "rare",
+    "detail": "Compute cevian lengths and force equations using Stewart's theorem.",
+    "aliases": [
+      "stewart theorem bash"
+    ],
+    "source": "standard olympiad geometry"
+  },
+  {
+    "canonical": "Power-of-a-point bash",
+    "tier": "schooler",
+    "detail": "Generate algebraic length equations from powers with respect to circles.",
+    "aliases": [
+      "power of a point",
+      "pop bash"
+    ],
+    "source": "standard olympiad geometry"
+  },
+  {
+    "canonical": "Area bash",
+    "tier": "schooler",
+    "detail": "Compare or decompose areas algebraically to obtain ratios and incidence relations.",
+    "aliases": [
+      "area method"
+    ],
+    "source": "standard olympiad geometry"
+  },
+  {
+    "canonical": "Shoelace formula",
+    "tier": "rare",
+    "detail": "Compute polygon areas and collinearity directly from coordinates.",
+    "aliases": [
+      "shoelace bash"
+    ],
+    "source": "standard analytic geometry"
+  },
+  {
+    "canonical": "Determinant area bash",
+    "tier": "deep_cut",
+    "detail": "Use signed determinant expressions for area, collinearity, and concurrence.",
+    "aliases": [
+      "determinant bash"
+    ],
+    "source": "standard analytic geometry"
+  },
+  {
+    "canonical": "Circle equation bash",
+    "tier": "rare",
+    "detail": "Substitute point coordinates into expanded circle equations to force intersections or concurrence.",
+    "aliases": [
+      "cartesian circle bash"
+    ],
+    "source": "standard analytic geometry"
+  },
+  {
+    "canonical": "Slope bash",
+    "tier": "schooler",
+    "detail": "Use slopes, perpendicularity, and line equations directly in Cartesian coordinates.",
+    "aliases": [
+      "slope method"
+    ],
+    "source": "standard analytic geometry"
+  },
+  {
+    "canonical": "Distance formula bash",
+    "tier": "schooler",
+    "detail": "Expand distance equations directly after placing the figure in coordinates.",
+    "aliases": [
+      "distance formula"
+    ],
+    "source": "standard analytic geometry"
+  },
+  {
+    "canonical": "Dot-product bash",
+    "tier": "rare",
+    "detail": "Use vector dot products to encode perpendicularity, lengths, and projections.",
+    "aliases": [
+      "dot product method"
+    ],
+    "source": "standard vector geometry"
+  },
+  {
+    "canonical": "Trilinear equation bash",
+    "tier": "deep_cut",
+    "detail": "Compute with line and conic equations in trilinear coordinates.",
+    "aliases": [
+      "trilinear bash"
+    ],
+    "source": "triangle-geometry literature"
+  },
+  {
+    "canonical": "Barycentric line interpolation",
+    "tier": "deep_cut",
+    "detail": "Parametrize points on lines in normalized barycentric coordinates and compute intersections.",
+    "aliases": [
+      "bary interpolation"
+    ],
+    "source": "olympiad barycentric handouts"
+  }
+]

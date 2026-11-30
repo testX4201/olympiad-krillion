@@ -31,3 +31,6 @@ _archive/
 # repositories the workers cloned as source material (anything under raw/ that has its own .git)
 data/bank/raw/*/*/
 !data/bank/raw/*/*.py
+
+# transient message from the lead to running workers (printed by scripts/check_bank.py)
+data/bank/NOTICE.md

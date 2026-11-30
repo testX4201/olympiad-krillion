@@ -77,7 +77,14 @@ def check(pid, b, limit):
     return not (st["invalid"] or unknown or bad)
 
 
+def notice():
+    f = bank.BANK / "NOTICE.md"
+    if f.exists():
+        print("\n" + "!" * 78 + "\n" + f.read_text(encoding="utf-8").strip() + "\n" + "!" * 78 + "\n")
+
+
 def main():
+    notice()
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     limit = 10 ** 9 if "--all" in sys.argv else 15
     b = base()
@@ -99,4 +106,6 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    notice()
+    sys.exit(code)

@@ -1,0 +1,75 @@
+[
+  {
+    "canonical": "Dart",
+    "tier": "schooler",
+    "detail": "Concave kite-shaped quadrilateral, sometimes called a deltoid or arrowhead.",
+    "aliases": [
+      "arrowhead",
+      "concave kite"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Oblong",
+    "tier": "rare",
+    "detail": "Non-square rectangle; a rectangle with unequal adjacent sides.",
+    "aliases": [
+      "non square rectangle"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Crossed rectangle",
+    "tier": "deep_cut",
+    "detail": "Self-intersecting quadrilateral formed by crossing the opposite sides of a rectangle ordering.",
+    "aliases": [
+      "crossed rect"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Crossed square",
+    "tier": "deep_cut",
+    "detail": "Self-intersecting four-sided figure obtained from square vertices in crossing order.",
+    "aliases": [
+      "bowtie square"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Crossed trapezoid",
+    "tier": "deep_cut",
+    "detail": "Self-intersecting quadrilateral with one pair of opposite sides parallel.",
+    "aliases": [
+      "crossed trapezium"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Equidiagonal trapezoid",
+    "tier": "rare",
+    "detail": "Trapezoid whose two diagonals have equal length.",
+    "aliases": [
+      "equal diagonal trapezoid"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Orthodiagonal trapezoid",
+    "tier": "rare",
+    "detail": "Trapezoid whose diagonals are perpendicular.",
+    "aliases": [
+      "perpendicular diagonal trapezoid"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Bicentric trapezoid",
+    "tier": "deep_cut",
+    "detail": "Trapezoid possessing both an incircle and a circumcircle.",
+    "aliases": [
+      "bicentric trapezium"
+    ],
+    "source": "standard mathematical literature"
+  }
+]

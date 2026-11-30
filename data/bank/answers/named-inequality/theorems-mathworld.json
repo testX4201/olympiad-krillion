@@ -1,0 +1,290 @@
+[
+ {
+  "canonical": "Abi-Khuzam Inequality",
+  "tier": "deep_cut",
+  "detail": "SinAsinBsinC where A , B , and C are the vertex angles of a triangle , measured in radians ",
+  "source": "https://mathworld.wolfram.com/Abi-KhuzamInequality.html"
+ },
+ {
+  "canonical": "Anti-Concentration Inequality",
+  "tier": "deep_cut",
+  "detail": "An anti-concentration inequality bounds the probability that a random variable lies in a short interval , or that a discrete random variable takes any one value",
+  "source": "https://mathworld.wolfram.com/Anti-ConcentrationInequality.html"
+ },
+ {
+  "canonical": "Arithmetic-Logarithmic-Geometric Mean Inequality",
+  "tier": "deep_cut",
+  "detail": "For positive numbers a and b with a!=b , (a+b)/2>(b-a)/(lnb-lna)>sqrt(ab)",
+  "source": "https://mathworld.wolfram.com/Arithmetic-Logarithmic-GeometricMeanInequality.html"
+ },
+ {
+  "canonical": "Autoconvolution Inequality",
+  "tier": "deep_cut",
+  "detail": "The autoconvolution inequality, also called the Martin-O'Bryant autoconvolution inequality, concerns the least constant C for",
+  "source": "https://mathworld.wolfram.com/AutoconvolutionInequality.html"
+ },
+ {
+  "canonical": "Bell Inequality",
+  "tier": "deep_cut",
+  "detail": "A Bell inequality is a constraint on correlations that follows from a classical joint distribution of measurement outcomes",
+  "source": "https://mathworld.wolfram.com/BellInequality.html"
+ },
+ {
+  "canonical": "Birkhoff's Inequality",
+  "tier": "deep_cut",
+  "detail": "In homogeneous coordinates, the first positive quadrant joins (0,1) with (1,0) by \"points\" (f_1,f_2) ",
+  "source": "https://mathworld.wolfram.com/BirkhoffsInequality.html"
+ },
+ {
+  "canonical": "Bohr-Favard Inequalities",
+  "tier": "deep_cut",
+  "detail": "State that if f has no spectrum in [-lambda,lambda] , then ||f||_infty (1) (Bohr 1935)",
+  "source": "https://mathworld.wolfram.com/Bohr-FavardInequalities.html"
+ },
+ {
+  "canonical": "Bombieri's Inequality",
+  "tier": "deep_cut",
+  "detail": "For homogeneous polynomials P and Q of degree m and n , then sqrt((m!n!)/((m+n)!))[P]_2[Q]_2 where [P·Q]_2 is the Bombieri norm ",
+  "source": "https://mathworld.wolfram.com/BombierisInequality.html"
+ },
+ {
+  "canonical": "Bonferroni Inequalities",
+  "tier": "deep_cut",
+  "detail": "Bound the probability of a union of events in terms of the probabilities of the individual events . Let P(E_i) be the probability that E_i is true",
+  "source": "https://mathworld.wolfram.com/BonferroniInequalities.html"
+ },
+ {
+  "canonical": "Cauchy's Inequality",
+  "tier": "deep_cut",
+  "detail": "A special case of Hölder's sum inequality with p=q=2 , (sum_(k=1)^na_kb_k)^2 (1)",
+  "source": "https://mathworld.wolfram.com/CauchysInequality.html"
+ },
+ {
+  "canonical": "Charged Penrose Inequality",
+  "tier": "deep_cut",
+  "detail": "The charged Penrose inequality adds electric and magnetic charge to a mass-area bound for initial data",
+  "source": "https://mathworld.wolfram.com/ChargedPenroseInequality.html"
+ },
+ {
+  "canonical": "Chebyshev Integral Inequality",
+  "tier": "deep_cut",
+  "detail": "A Chebyshev integral inequality is given by int_a^bf_1(x)dxint_a^bf_2(x)dx...int_a^bf_n(x)dx",
+  "source": "https://mathworld.wolfram.com/ChebyshevIntegralInequality.html"
+ },
+ {
+  "canonical": "Clauser-Horne Inequality",
+  "tier": "deep_cut",
+  "detail": "The Clauser-Horne inequality is a Bell inequality for jointly distributed indicator functions , written in terms of single-event and pair-event probabilities",
+  "source": "https://mathworld.wolfram.com/Clauser-HorneInequality.html"
+ },
+ {
+  "canonical": "Copson's Inequality",
+  "tier": "deep_cut",
+  "detail": "Let {a_n} be a nonnegative sequence and f(x) a nonnegative integrable function",
+  "source": "https://mathworld.wolfram.com/CopsonsInequality.html"
+ },
+ {
+  "canonical": "Discrete Hardy Inequality",
+  "tier": "deep_cut",
+  "detail": "The discrete Hardy inequality on the integer lattice Z^d bounds a weighted sum of squared function values by a sum of squared nearest-neighbor differences",
+  "source": "https://mathworld.wolfram.com/DiscreteHardyInequality.html"
+ },
+ {
+  "canonical": "Entropy Photon-Number Inequality",
+  "tier": "deep_cut",
+  "detail": "The entropy photon-number inequality is a lower bound on the effective photon number associated with the von Neumann entropy of two independently prepared",
+  "source": "https://mathworld.wolfram.com/EntropyPhoton-NumberInequality.html"
+ },
+ {
+  "canonical": "Exponential Inequality",
+  "tier": "deep_cut",
+  "detail": "For c x^c For c>1 , x^c>1+c(x-1)",
+  "source": "https://mathworld.wolfram.com/ExponentialInequality.html"
+ },
+ {
+  "canonical": "Fisher's Estimator Inequality",
+  "tier": "deep_cut",
+  "detail": "Given T an unbiased estimator of theta so that =theta . Then var(T)>=1/(Nint_(-infty)^infty[(partial(lnf))/(partialtheta)]^2fdx),",
+  "source": "https://mathworld.wolfram.com/FishersEstimatorInequality.html"
+ },
+ {
+  "canonical": "Hyperbolic Penrose Inequality",
+  "tier": "deep_cut",
+  "detail": "The hyperbolic Penrose inequality is a mass-area comparison for initial data approaching a hyperbolic reference metric at infinity",
+  "source": "https://mathworld.wolfram.com/HyperbolicPenroseInequality.html"
+ },
+ {
+  "canonical": "Jarnick's Inequality",
+  "tier": "deep_cut",
+  "detail": "Given a convex plane region with area A and perimeter p , then |N-A| where N is the number of enclosed lattice points ",
+  "source": "https://mathworld.wolfram.com/JarnicksInequality.html"
+ },
+ {
+  "canonical": "Kerr-Newman Penrose Inequality",
+  "tier": "deep_cut",
+  "detail": "The Kerr-Newman Penrose inequality is a mass-area-charge-angular-momentum comparison of the form m^2>=A/(16pi)+(Q^2)/2+(pi(Q^4+4J^2))/A",
+  "source": "https://mathworld.wolfram.com/Kerr-NewmanPenroseInequality.html"
+ },
+ {
+  "canonical": "Le Cam's Inequality",
+  "tier": "deep_cut",
+  "detail": "Let S_n be the sum of n random variates X_i with a Bernoulli distribution with P(X_i=1)=p_i . Then sum_(k=0)^infty|P(S_n=k)-(e^(-lambda)lambda^k)/(k!)|",
+  "source": "https://mathworld.wolfram.com/LeCamsInequality.html"
+ },
+ {
+  "canonical": "Logarithmic Sobolev Inequality",
+  "tier": "deep_cut",
+  "detail": "A logarithmic Sobolev inequality for a probability measure mu on R^n bounds the entropy of the square of a function by its gradient energy",
+  "source": "https://mathworld.wolfram.com/LogarithmicSobolevInequality.html"
+ },
+ {
+  "canonical": "Matroid Prophet Inequality",
+  "tier": "deep_cut",
+  "detail": "A matroid prophet inequality is a prophet inequality in which the accepted elements must form an independent set of a known finite matroid M=(E,I) ",
+  "source": "https://mathworld.wolfram.com/MatroidProphetInequality.html"
+ },
+ {
+  "canonical": "Minkowski's Inequalities",
+  "tier": "deep_cut",
+  "detail": "Express the triangle inequality for L p -spaces . On any measure space , for 1 f,g in L^p , ||f+g||_p (1) The infinity norm is the essential supremum (Axler",
+  "source": "https://mathworld.wolfram.com/MinkowskisInequalities.html"
+ },
+ {
+  "canonical": "Morton-Franks-Williams Inequality",
+  "tier": "deep_cut",
+  "detail": "Let E be the largest and e the smallest power of l in the HOMFLY polynomial of an oriented link ",
+  "source": "https://mathworld.wolfram.com/Morton-Franks-WilliamsInequality.html"
+ },
+ {
+  "canonical": "Napier's Inequality",
+  "tier": "deep_cut",
+  "detail": "For b>a>0 , 1/b Explore with Wolfram|Alpha WolframAlpha More things to try: Archimedes' axiom 125 + 375 feigenbaum alpha <!-- Begin",
+  "source": "https://mathworld.wolfram.com/NapiersInequality.html"
+ },
+ {
+  "canonical": "One-Sided Chebyshev Inequality",
+  "tier": "deep_cut",
+  "detail": "A random variable X with finite mean mu and variance sigma^2 satisfies P(X-mu>=a) (sigma^2)/(sigma^2+a^2) (1) P(X-mu (sigma^2)/(sigma^2+a^2), (2) for a>0 ",
+  "source": "https://mathworld.wolfram.com/One-SidedChebyshevInequality.html"
+ },
+ {
+  "canonical": "Ostrowski's Inequality",
+  "tier": "deep_cut",
+  "detail": "If f(x) is a monotonically increasing integrable function on [a,b] with f(b) then if g is a real function integrable on [a,b] , |int_a^bf(x)g(x)dx| Explore",
+  "source": "https://mathworld.wolfram.com/OstrowskisInequality.html"
+ },
+ {
+  "canonical": "Penrose Inequality",
+  "tier": "deep_cut",
+  "detail": "The Penrose inequality is a mass-area bound for an initial data set containing an outward trapped region",
+  "source": "https://mathworld.wolfram.com/PenroseInequality.html"
+ },
+ {
+  "canonical": "Poincaré-Friedrichs Inequalities",
+  "tier": "deep_cut",
+  "detail": "In functional analysis are inequalities which are qualitatively similar to the classical Poincaré inequality and/or Friedrichs inequalities ",
+  "source": "https://mathworld.wolfram.com/Poincare-FriedrichsInequalities.html"
+ },
+ {
+  "canonical": "Polygonal Saint-Venant Inequality",
+  "tier": "deep_cut",
+  "detail": "Among simple polygons of fixed area with at most n sides , where n>=3 , the regular polygon with n sides uniquely maximizes torsional rigidity , up to",
+  "source": "https://mathworld.wolfram.com/PolygonalSaint-VenantInequality.html"
+ },
+ {
+  "canonical": "Probability Inequality",
+  "tier": "deep_cut",
+  "detail": "If B superset A ( B is a superset of A ), then P(A) Explore with Wolfram|Alpha WolframAlpha More things to try: birthday problem probability Bayes' theorem",
+  "source": "https://mathworld.wolfram.com/ProbabilityInequality.html"
+ },
+ {
+  "canonical": "Reverse Triangle Inequality",
+  "tier": "deep_cut",
+  "detail": "For vectors x and y in a normed space , ||x|-|y|| It follows by applying the triangle inequality to x=(x-y)+y and then interchanging x and y ",
+  "source": "https://mathworld.wolfram.com/ReverseTriangleInequality.html"
+ },
+ {
+  "canonical": "Robbin's Inequality",
+  "tier": "deep_cut",
+  "detail": "If the fourth moment mu_4!=0 , then P(|x^_-mu_4|>=lambda) where sigma^2 is the variance ",
+  "source": "https://mathworld.wolfram.com/RobbinsInequality.html"
+ },
+ {
+  "canonical": "Saint-Venant Inequality",
+  "tier": "deep_cut",
+  "detail": "A ball maximizes torsional rigidity among bounded smooth domains of a given volume in Euclidean space",
+  "source": "https://mathworld.wolfram.com/Saint-VenantInequality.html"
+ },
+ {
+  "canonical": "Slice-Bennequin Inequality",
+  "tier": "deep_cut",
+  "detail": "For a braid with M strands, R components, P positive crossings, and N negative crossings, {P-N =N; P-N (1)",
+  "source": "https://mathworld.wolfram.com/Slice-BennequinInequality.html"
+ },
+ {
+  "canonical": "Square Root Inequality",
+  "tier": "deep_cut",
+  "detail": "2sqrt(n+1)-2sqrt(n) for n>=1 ",
+  "source": "https://mathworld.wolfram.com/SquareRootInequality.html"
+ },
+ {
+  "canonical": "Stolarsky's Inequality",
+  "tier": "deep_cut",
+  "detail": "If 0 interval [0, 1], then for all possible values of a and b , int_0^1g(x^(1/(a+b)))dx>=int_0^1g(x^(1/a))dxint_0^1g(x^(1/b))dx",
+  "source": "https://mathworld.wolfram.com/StolarskysInequality.html"
+ },
+ {
+  "canonical": "Strict Inequality",
+  "tier": "deep_cut",
+  "detail": "A strict inequality is an inequality for which replacing any \"less than\" and \"greater than\" signs with equal signs never gives a true expression",
+  "source": "https://mathworld.wolfram.com/StrictInequality.html"
+ },
+ {
+  "canonical": "Strong Subadditivity Inequality",
+  "tier": "deep_cut",
+  "detail": "The strong subadditivity inequality for a function phi on sets is phi(A)+phi(B)-phi(A union B)>=phi(A intersection B)",
+  "source": "https://mathworld.wolfram.com/StrongSubadditivityInequality.html"
+ },
+ {
+  "canonical": "Strong Triangle Inequality",
+  "tier": "deep_cut",
+  "detail": "The p -adic norm satisfies |x+y|_p for all x and y ",
+  "source": "https://mathworld.wolfram.com/StrongTriangleInequality.html"
+ },
+ {
+  "canonical": "System of Inequalities",
+  "tier": "deep_cut",
+  "detail": "A system of inequalities is a collection of inequalities in the same variables that must all hold simultaneously",
+  "source": "https://mathworld.wolfram.com/SystemofInequalities.html"
+ },
+ {
+  "canonical": "Taylor's Inequality",
+  "tier": "deep_cut",
+  "detail": "Is an estimate result for the value of the remainder term R_n(x) in a Taylor polynomial approximation",
+  "source": "https://mathworld.wolfram.com/TaylorsInequality.html"
+ },
+ {
+  "canonical": "Triangular Inequalities",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The triangular inequalities are the inequalities |x-y| for real numbers (x,y,z) (Messiah 1962, p",
+  "source": "https://mathworld.wolfram.com/TriangularInequalities.html"
+ },
+ {
+  "canonical": "Variational Inequality",
+  "tier": "deep_cut",
+  "detail": "A variational inequality on a nonempty closed convex set K in a Hilbert space H , for an operator A and f in H , asks for u in K such that >=0 for every v in",
+  "source": "https://mathworld.wolfram.com/VariationalInequality.html"
+ },
+ {
+  "canonical": "Wilker's Inequalities",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook WilkersInequalities Wilker's inequalities state that 2+(16)/(pi^4)x^3tanx for 0",
+  "source": "https://mathworld.wolfram.com/WilkersInequalities.html"
+ },
+ {
+  "canonical": "Willmore Inequality",
+  "tier": "deep_cut",
+  "detail": "Every smooth immersion of a closed surface Sigma into 3-dimensional Euclidean space satisfies W(Sigma)=int_SigmaH^2dA>=4pi,",
+  "source": "https://mathworld.wolfram.com/WillmoreInequality.html"
+ }
+]

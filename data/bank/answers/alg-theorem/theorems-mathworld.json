@@ -1,0 +1,950 @@
+[
+ {
+  "canonical": "Abel's Addition Theorem",
+  "tier": "deep_cut",
+  "detail": "Reduces a sum of integrals of a fixed algebraic function to a bounded number of integrals of the same function, together with an elementary function of the",
+  "source": "https://mathworld.wolfram.com/AbelsAdditionTheorem.html"
+ },
+ {
+  "canonical": "Abel's Curve Theorem",
+  "tier": "deep_cut",
+  "detail": "The sum of the values of an integral of the \"first\" or \"second\" sort int_(x_0,y_0)^(x_1,y_1)(Pdx)/Q+...+int_(x_0,y_0)^(x_N,y_N)(Pdx)/Q=F(z) and",
+  "source": "https://mathworld.wolfram.com/AbelsCurveTheorem.html"
+ },
+ {
+  "canonical": "Abel's Impossibility Theorem",
+  "tier": "deep_cut",
+  "detail": "The general polynomial equation of degree n>=5 cannot be solved in terms of a finite number of additions , subtractions , multiplications , divisions ",
+  "source": "https://mathworld.wolfram.com/AbelsImpossibilityTheorem.html"
+ },
+ {
+  "canonical": "Abel's Lemma",
+  "tier": "deep_cut",
+  "detail": "The pure equation x^p=C of prime degree p is irreducible over a field when C is a number of the field but not the p th power of an element of the field ",
+  "source": "https://mathworld.wolfram.com/AbelsLemma.html"
+ },
+ {
+  "canonical": "André-Oort Theorem",
+  "tier": "deep_cut",
+  "detail": "The Zariski closure of a set of special points in a Shimura variety is a finite union of special subvarieties",
+  "source": "https://mathworld.wolfram.com/Andre-OortTheorem.html"
+ },
+ {
+  "canonical": "Artin's Induction Theorem",
+  "tier": "deep_cut",
+  "detail": "Every complex group character chi of a finite group G is a linear combination with rational number coefficients of group characters of induced",
+  "source": "https://mathworld.wolfram.com/ArtinsInductionTheorem.html"
+ },
+ {
+  "canonical": "Aschbacher's Component Theorem",
+  "tier": "deep_cut",
+  "detail": "If E(G) (the commuting product of all components of G ) is simple and G contains a semisimple group involution , then there is some semisimple group",
+  "source": "https://mathworld.wolfram.com/AschbachersComponentTheorem.html"
+ },
+ {
+  "canonical": "Ax-Kochen Isomorphism Theorem",
+  "tier": "deep_cut",
+  "detail": "An ultraproduct of the fields of p -adic numbers is isomorphic to the corresponding ultraproduct of formal power series fields",
+  "source": "https://mathworld.wolfram.com/Ax-KochenIsomorphismTheorem.html"
+ },
+ {
+  "canonical": "BAC-CAB Identity",
+  "tier": "deep_cut",
+  "detail": "The BAC-CAB identity is the vector triple product identity Ax(BxC)=B(A·C)-C(A·B)",
+  "source": "https://mathworld.wolfram.com/BAC-CABIdentity.html"
+ },
+ {
+  "canonical": "Baer's Criterion",
+  "tier": "deep_cut",
+  "detail": "A module M over a unit ring R is injective iff every module homomorphism from an ideal of R to M can be extended to a homomorphism from R to M ",
+  "source": "https://mathworld.wolfram.com/BaersCriterion.html"
+ },
+ {
+  "canonical": "Ballieu's Theorem",
+  "tier": "deep_cut",
+  "detail": "Places the eigenvalues of a complex matrix in a specified closed disk ",
+  "source": "https://mathworld.wolfram.com/BallieusTheorem.html"
+ },
+ {
+  "canonical": "Beauzamy and Dégot's Identity",
+  "tier": "deep_cut",
+  "detail": "For P , Q , R , and S polynomials in n variables [P·Q,R·S]=sum_(i_1,...,i_n>=0)A/(i_1!...i_n!), (1)",
+  "source": "https://mathworld.wolfram.com/BeauzamyandDegotsIdentity.html"
+ },
+ {
+  "canonical": "Bernstein's Polynomial Theorem",
+  "tier": "deep_cut",
+  "detail": "If g(theta) is a trigonometric polynomial of degree m satisfying the condition |g(theta)| g^'(theta) Explore with Wolfram|Alpha WolframAlpha More things to",
+  "source": "https://mathworld.wolfram.com/BernsteinsPolynomialTheorem.html"
+ },
+ {
+  "canonical": "Binet-Cauchy Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The algebraic identity (sum_(i=1)^na_ic_i)(sum_(i=1)^nb_id_i)-(sum_(i=1)^na_id_i)(sum_(i=1)^nb_ic_i) =sum_(1 (1) Letting c_i=a_i",
+  "source": "https://mathworld.wolfram.com/Binet-CauchyIdentity.html"
+ },
+ {
+  "canonical": "Bioche's Theorem",
+  "tier": "deep_cut",
+  "detail": "If two complementary Plücker characteristics are equal, then each characteristic is equal to its complement except in four cases",
+  "source": "https://mathworld.wolfram.com/BiochesTheorem.html"
+ },
+ {
+  "canonical": "Bogomolov-Gieseker Inequality",
+  "tier": "deep_cut",
+  "detail": "A Bogomolov-Gieseker inequality bounds Chern classes of semistable sheaves by a discriminant inequality",
+  "source": "https://mathworld.wolfram.com/Bogomolov-GiesekerInequality.html"
+ },
+ {
+  "canonical": "Boolean Representation Theorem",
+  "tier": "deep_cut",
+  "detail": "Every Boolean algebra is isomorphic to the Boolean algebra of sets",
+  "source": "https://mathworld.wolfram.com/BooleanRepresentationTheorem.html"
+ },
+ {
+  "canonical": "Böttcher-Wenzel Inequality",
+  "tier": "deep_cut",
+  "detail": "The Böttcher-Wenzel inequality bounds the Frobenius norm of a matrix commutator ",
+  "source": "https://mathworld.wolfram.com/Bottcher-WenzelInequality.html"
+ },
+ {
+  "canonical": "B_p-Theorem",
+  "tier": "deep_cut",
+  "detail": "If O_(p^')(G)=1 and if x is a p -element of G , then L_(p^')(C_G(x))",
+  "source": "https://mathworld.wolfram.com/Bp-Theorem.html"
+ },
+ {
+  "canonical": "Brill-Noether Theorem",
+  "tier": "deep_cut",
+  "detail": "If the total group of the canonical series is divided into two parts, the difference between the number of points in each part and the double of the",
+  "source": "https://mathworld.wolfram.com/Brill-NoetherTheorem.html"
+ },
+ {
+  "canonical": "Butterfly Lemma",
+  "tier": "deep_cut",
+  "detail": ", given two normal subgroups G_1 and G_2 of a group, and two normal subgroups H_1 and H_2 of G_1 and G_2 respectively, H_1(G_1 intersection H_2) is normal in",
+  "source": "https://mathworld.wolfram.com/ButterflyLemma.html"
+ },
+ {
+  "canonical": "Canonical Bundle Formula",
+  "tier": "deep_cut",
+  "detail": "The canonical bundle formula expresses the adjoint divisor of a log-trivial fibration in terms of canonical, discriminant, and moduli data on its base",
+  "source": "https://mathworld.wolfram.com/CanonicalBundleFormula.html"
+ },
+ {
+  "canonical": "Cauchy's Determinant Theorem",
+  "tier": "deep_cut",
+  "detail": "Any row r and column s of a determinant being selected, if the element common to them be multiplied by its cofactor in the determinant ",
+  "source": "https://mathworld.wolfram.com/CauchysDeterminantTheorem.html"
+ },
+ {
+  "canonical": "Cayley's Group Theorem",
+  "tier": "deep_cut",
+  "detail": "Every finite group of order n can be represented as a permutation group on n letters, as first proved by Cayley in 1878 (Rotman 1995)",
+  "source": "https://mathworld.wolfram.com/CayleysGroupTheorem.html"
+ },
+ {
+  "canonical": "Chasles's Contact Theorem",
+  "tier": "deep_cut",
+  "detail": "If a one-parameter family of curves has index N and class M , the number tangent to a curve of order n_1 and class m_1 in general position is m_1N+n_1M",
+  "source": "https://mathworld.wolfram.com/ChaslessContactTheorem.html"
+ },
+ {
+  "canonical": "Chevalley's Theorem",
+  "tier": "deep_cut",
+  "detail": "If f is a polynomial in F[x_1,...,x_n] , where F is a finite field of field characteristic p ",
+  "source": "https://mathworld.wolfram.com/ChevalleysTheorem.html"
+ },
+ {
+  "canonical": "Christoffel-Darboux Formula",
+  "tier": "deep_cut",
+  "detail": "The Christoffel-Darboux formula expresses a Christoffel-Darboux kernel using two consecutive orthogonal polynomials ",
+  "source": "https://mathworld.wolfram.com/Christoffel-DarbouxFormula.html"
+ },
+ {
+  "canonical": "Christoffel-Darboux Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The Christoffel-Darboux identity gives the Christoffel-Darboux kernel for a family with general normalization, for x!=y as",
+  "source": "https://mathworld.wolfram.com/Christoffel-DarbouxIdentity.html"
+ },
+ {
+  "canonical": "Christoffel Formula",
+  "tier": "deep_cut",
+  "detail": "The Christoffel formula expresses orthogonal polynomials for a modified distribution in terms of the original orthogonal polynomials ",
+  "source": "https://mathworld.wolfram.com/ChristoffelFormula.html"
+ },
+ {
+  "canonical": "Chrystal's Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Chrystal's identity is the algebraic identity",
+  "source": "https://mathworld.wolfram.com/ChrystalsIdentity.html"
+ },
+ {
+  "canonical": "Clifford's Curve Theorem",
+  "tier": "deep_cut",
+  "detail": "The dimension of a special series can never exceed half its order",
+  "source": "https://mathworld.wolfram.com/CliffordsCurveTheorem.html"
+ },
+ {
+  "canonical": "Composition Theorem",
+  "tier": "deep_cut",
+  "detail": ", given a quadratic form Q(x,y)=x^2+y^2, (1) Q(x,y)Q(x^',y^')=Q(xx^'-yy^',x^'y+xy^'), (2) since (x^2+y^2)(x^('2)+y^('2)) = (xx^'-yy^')^2+(xy^'+x^'y)^2 (3) =",
+  "source": "https://mathworld.wolfram.com/CompositionTheorem.html"
+ },
+ {
+  "canonical": "Crossed-Heinz Inequality",
+  "tier": "deep_cut",
+  "detail": "The crossed-Heinz inequality is Bourin's (2009) proposed matrix norm comparison ||A^tB^(1-t)+B^tA^(1-t)|| for positive semidefinite matrices A,B of the same",
+  "source": "https://mathworld.wolfram.com/Crossed-HeinzInequality.html"
+ },
+ {
+  "canonical": "Curl Theorem",
+  "tier": "deep_cut",
+  "detail": "A special case of Stokes' theorem in which F is a vector field and M is an oriented, compact embedded 2-manifold with boundary in R^3 ",
+  "source": "https://mathworld.wolfram.com/CurlTheorem.html"
+ },
+ {
+  "canonical": "Determinant Identities",
+  "tier": "deep_cut",
+  "detail": "Express determinants in alternative forms. One useful identity allows the following determinant to be expressed using vector operations, |x_1 y_1 z_1 1",
+  "source": "https://mathworld.wolfram.com/DeterminantIdentities.html"
+ },
+ {
+  "canonical": "Determinant Theorem",
+  "tier": "deep_cut",
+  "detail": ", given a square matrix M , the following are equivalent: 1",
+  "source": "https://mathworld.wolfram.com/DeterminantTheorem.html"
+ },
+ {
+  "canonical": "Diagram Lemma",
+  "tier": "deep_cut",
+  "detail": "Any lemma on commutative diagrams . It can give relations between maps (as in the five lemma ) or tell how to construct new diagrams from old ones (as in the",
+  "source": "https://mathworld.wolfram.com/DiagramLemma.html"
+ },
+ {
+  "canonical": "Dimensionality Theorem",
+  "tier": "deep_cut",
+  "detail": "For a finite group of h elements with an n_i th dimensional i th irreducible representation, sum_(i)n_i^2=h",
+  "source": "https://mathworld.wolfram.com/DimensionalityTheorem.html"
+ },
+ {
+  "canonical": "Eckart-Young Theorem",
+  "tier": "deep_cut",
+  "detail": "The best rank - k approximation to a matrix A in the Frobenius norm or spectral norm is obtained by truncating its singular value decomposition ",
+  "source": "https://mathworld.wolfram.com/Eckart-YoungTheorem.html"
+ },
+ {
+  "canonical": "Eigen Decomposition Theorem",
+  "tier": "deep_cut",
+  "detail": "Let P be a nonsingular matrix whose columns are eigenvectors of a given square matrix A ",
+  "source": "https://mathworld.wolfram.com/EigenDecompositionTheorem.html"
+ },
+ {
+  "canonical": "Eight Lemma",
+  "tier": "deep_cut",
+  "detail": "If, in the above commutative diagram of modules and module homomorphisms , the columns and two upper rows are exact sequences , then so is the bottom row",
+  "source": "https://mathworld.wolfram.com/EightLemma.html"
+ },
+ {
+  "canonical": "Erdős-Turán Theorem",
+  "tier": "deep_cut",
+  "detail": "For any integers a_i with 1 the proportion of permutations in the symmetric group S_n whose cyclic decompositions contain no cycles of lengths a_1 , a_2",
+  "source": "https://mathworld.wolfram.com/Erdos-TuranTheorem.html"
+ },
+ {
+  "canonical": "Ferrari's Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Ferrari's identity is the algebraic identity (a^2+2ac-2bc-b^2)^4+(b^2-2ab-2ac-c^2)^4+(c^2+2ab+2bc-a^2)^4 =2(a^2+b^2+c^2-ab+ac+bc)^4",
+  "source": "https://mathworld.wolfram.com/FerrarisIdentity.html"
+ },
+ {
+  "canonical": "Fifteen Theorem",
+  "tier": "deep_cut",
+  "detail": "If a positive definite quadratic form with integer matrix entries represents all natural numbers up to 15, then it represents all natural numbers",
+  "source": "https://mathworld.wolfram.com/FifteenTheorem.html"
+ },
+ {
+  "canonical": "First Group Isomorphism Theorem",
+  "tier": "deep_cut",
+  "detail": "If phi:G->H is a group homomorphism , then Ker(phi)⊴G and G/Ker(phi)=phi(G) ,",
+  "source": "https://mathworld.wolfram.com/FirstGroupIsomorphismTheorem.html"
+ },
+ {
+  "canonical": "First Multiplier Theorem",
+  "tier": "deep_cut",
+  "detail": "The first multiplier theorem supplies numerical multipliers for planar difference sets in Abelian groups ",
+  "source": "https://mathworld.wolfram.com/FirstMultiplierTheorem.html"
+ },
+ {
+  "canonical": "First Ring Isomorphism Theorem",
+  "tier": "deep_cut",
+  "detail": "The first ring isomorphism theorem identifies the quotient ring of a ring by the kernel of a ring homomorphism with its image . Let R be a ring",
+  "source": "https://mathworld.wolfram.com/FirstRingIsomorphismTheorem.html"
+ },
+ {
+  "canonical": "Ford's Theorem",
+  "tier": "deep_cut",
+  "detail": "Let a , b , and k be integers with k>=1 . For j=0 , 1, 2, let S_j=sum_(i=j (mod 3))(-1)^i(k; i)a^(k-i)b^i",
+  "source": "https://mathworld.wolfram.com/FordsTheorem.html"
+ },
+ {
+  "canonical": "Fourth Group Isomorphism Theorem",
+  "tier": "deep_cut",
+  "detail": "The fourth group isomorphism theorem, also called the lattice group isomorphism theorem, lets G be a group and let N⊴G ,",
+  "source": "https://mathworld.wolfram.com/FourthGroupIsomorphismTheorem.html"
+ },
+ {
+  "canonical": "Fourth Ring Isomorphism Theorem",
+  "tier": "deep_cut",
+  "detail": "The fourth ring isomorphism theorem gives a correspondence between subrings containing an ideal and subrings of the quotient ring . Let R be a ring",
+  "source": "https://mathworld.wolfram.com/FourthRingIsomorphismTheorem.html"
+ },
+ {
+  "canonical": "Frobenius-König Theorem",
+  "tier": "deep_cut",
+  "detail": "The permanent of an n×n integer matrix with all entries either 0 or 1 is 0 iff the matrix contains an r×s submatrix of 0s with r+s=n+1 ",
+  "source": "https://mathworld.wolfram.com/Frobenius-KoenigTheorem.html"
+ },
+ {
+  "canonical": "Fundamental Continuity Theorem",
+  "tier": "deep_cut",
+  "detail": ", given two univariate polynomials of the same order whose first p coefficients (but not the first p-1 ) are 0",
+  "source": "https://mathworld.wolfram.com/FundamentalContinuityTheorem.html"
+ },
+ {
+  "canonical": "Galois's Theorem",
+  "tier": "deep_cut",
+  "detail": "A polynomial equation over a field F of field characteristic zero is solvable by radicals iff the Galois group of its splitting field over F is a solvable",
+  "source": "https://mathworld.wolfram.com/GaloissTheorem.html"
+ },
+ {
+  "canonical": "Gauss's Cyclotomic Formula",
+  "tier": "deep_cut",
+  "detail": "Expresses a quotient of two p th powers in terms of homogeneous polynomials ",
+  "source": "https://mathworld.wolfram.com/GausssCyclotomicFormula.html"
+ },
+ {
+  "canonical": "Gauss's Double Point Theorem",
+  "tier": "deep_cut",
+  "detail": "If a sequence of double points is passed as a closed curve is traversed, each double point appears once in an even place and once in an odd place",
+  "source": "https://mathworld.wolfram.com/GausssDoublePointTheorem.html"
+ },
+ {
+  "canonical": "Gauss's Polynomial Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook For even h , 1-(1-x^h)/(1-x)+((1-x^h)(1-x^(h-1)))/((1-x)(1-x^2))-((1-x^h)(1-x^(h-1))(1-x^(h-2)))/((1-x)(1-x^2)(1-x^3))+..",
+  "source": "https://mathworld.wolfram.com/GausssPolynomialIdentity.html"
+ },
+ {
+  "canonical": "Gauss's Polynomial Theorem",
+  "tier": "deep_cut",
+  "detail": "An integer polynomial factors over the rational numbers iff it factors over the integers ",
+  "source": "https://mathworld.wolfram.com/GausssPolynomialTheorem.html"
+ },
+ {
+  "canonical": "Girko's Circular Law",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook GirkosLaw Let lambda be (possibly complex) eigenvalues of a set of random n×n real matrices with entries independent and taken from",
+  "source": "https://mathworld.wolfram.com/GirkosCircularLaw.html"
+ },
+ {
+  "canonical": "Global C(G;T) Theorem",
+  "tier": "deep_cut",
+  "detail": "If a Sylow 2- subgroup T of G lies in a unique maximal 2-local P of G , then P is a \"strongly embedded\" subgroup of G , and G is known",
+  "source": "https://mathworld.wolfram.com/GlobalCGTTheorem.html"
+ },
+ {
+  "canonical": "Glynn Formula",
+  "tier": "deep_cut",
+  "detail": "The Glynn formula expresses the permanent of a matrix as a sum over sign vectors ",
+  "source": "https://mathworld.wolfram.com/GlynnFormula.html"
+ },
+ {
+  "canonical": "Gram's Inequality",
+  "tier": "deep_cut",
+  "detail": "Let f_1(x) , ..., f_n(x) be real integrable functions over the closed interval [a,b] , then the determinant of their integrals satisfies |int_a^bf_1^2(x)dx",
+  "source": "https://mathworld.wolfram.com/GramsInequality.html"
+ },
+ {
+  "canonical": "Group Orthogonality Theorem",
+  "tier": "deep_cut",
+  "detail": "The group orthogonality theorem applies to a finite group G of group order h and pairwise inequivalent irreducible representations Gamma_i on complex vector",
+  "source": "https://mathworld.wolfram.com/GroupOrthogonalityTheorem.html"
+ },
+ {
+  "canonical": "Group Residue Theorem",
+  "tier": "deep_cut",
+  "detail": "If two groups are residual to a third, every group residual to one is residual to the other",
+  "source": "https://mathworld.wolfram.com/GroupResidueTheorem.html"
+ },
+ {
+  "canonical": "Grün's Lemma",
+  "tier": "deep_cut",
+  "detail": "If G is a perfect group , then the group center of the quotient group G/Z(G) , where Z(G) is the group center of G , is the trivial group ",
+  "source": "https://mathworld.wolfram.com/GruensLemma.html"
+ },
+ {
+  "canonical": "Hadamard's Theorem",
+  "tier": "deep_cut",
+  "detail": "Let |A| be an n×n determinant with complex (or real ) elements a_(ij) , then |A|!=0 if |a_(ii)|>sum_(j=1; j!=i)^n|a_(ij)|",
+  "source": "https://mathworld.wolfram.com/HadamardsTheorem.html"
+ },
+ {
+  "canonical": "Hadwiger's Principal Theorem",
+  "tier": "deep_cut",
+  "detail": "The vectors +/-a_1 , ..., +/-a_n in a three-space form a normalized eutactic star iff Tx=x for all x in the three-space",
+  "source": "https://mathworld.wolfram.com/HadwigersPrincipalTheorem.html"
+ },
+ {
+  "canonical": "Half-Bol Identity",
+  "tier": "deep_cut",
+  "detail": "The half-Bol identity has at least two different meanings in non-associative algebra",
+  "source": "https://mathworld.wolfram.com/Half-BolIdentity.html"
+ },
+ {
+  "canonical": "Hard Lefschetz Theorem",
+  "tier": "deep_cut",
+  "detail": "If X is a compact Kähler manifold of complex dimension n with Kähler class omega , then multiplication by omega^(n-k) gives an isomorphism",
+  "source": "https://mathworld.wolfram.com/HardLefschetzTheorem.html"
+ },
+ {
+  "canonical": "Harnack's Theorems",
+  "tier": "deep_cut",
+  "detail": "Bound and realize the numbers of components of real algebraic curves . Let s_i be the orders of singular points on a curve (Coolidge 1959, p",
+  "source": "https://mathworld.wolfram.com/HarnacksTheorems.html"
+ },
+ {
+  "canonical": "Highest Weight Theorem",
+  "tier": "deep_cut",
+  "detail": "A theorem proved by É. Cartan in 1913 which classifies the irreducible representations of complex semisimple Lie algebras ",
+  "source": "https://mathworld.wolfram.com/HighestWeightTheorem.html"
+ },
+ {
+  "canonical": "Hirschhorn 3-7-5 Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Let ad=bc , then Hirschhorn's 3-7-5 identity, inspired by the Ramanujan 6-10-8 identity , is given by",
+  "source": "https://mathworld.wolfram.com/Hirschhorn3-7-5Identity.html"
+ },
+ {
+  "canonical": "Horner's Rule",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Horner's rule is a method for evaluating a polynomial that reduces the number of multiplications and can improve numerical stability",
+  "source": "https://mathworld.wolfram.com/HornersRule.html"
+ },
+ {
+  "canonical": "Horn's Theorem",
+  "tier": "deep_cut",
+  "detail": "Let X={x_1>=x_2>=...>=x_n|x_i in R} (1) and Y={y_1>=y_2>=...>=y_n|y_i in R}",
+  "source": "https://mathworld.wolfram.com/HornsTheorem.html"
+ },
+ {
+  "canonical": "Humbert's Theorem",
+  "tier": "deep_cut",
+  "detail": "The necessary and sufficient condition that an algebraic curve has an algebraic involute is that the arc length is a two-valued algebraic function of the",
+  "source": "https://mathworld.wolfram.com/HumbertsTheorem.html"
+ },
+ {
+  "canonical": "Hurwitz-Radon Theorem",
+  "tier": "deep_cut",
+  "detail": "Determined the possible values of r and n for which there is an identity of the form (x_1^2+...+x_r^2)(y_1^2+...+y_r^2)=z_1^2+...+z_n^2",
+  "source": "https://mathworld.wolfram.com/Hurwitz-RadonTheorem.html"
+ },
+ {
+  "canonical": "Hurwitz's Automorphism Theorem",
+  "tier": "deep_cut",
+  "detail": "The automorphism group of a compact Riemann surface S of genus g>1 is a finite group whose group order satisfies the Hurwitz bound (Hurwitz 1893)",
+  "source": "https://mathworld.wolfram.com/HurwitzsAutomorphismTheorem.html"
+ },
+ {
+  "canonical": "Iwasawa's Theorem",
+  "tier": "deep_cut",
+  "detail": "Every finite-dimensional Lie algebra of characteristic p!=0 has a faithful finite-dimensional representation",
+  "source": "https://mathworld.wolfram.com/IwasawasTheorem.html"
+ },
+ {
+  "canonical": "Jacobi Identities",
+  "tier": "deep_cut",
+  "detail": "\"The\" Jacobi identity is a relationship [A,[B,C]]+[B,[C,A]]+[C,[A,B]]=0, (1) between three elements A , B , and C ,",
+  "source": "https://mathworld.wolfram.com/JacobiIdentities.html"
+ },
+ {
+  "canonical": "Jacobi's Determinant Identity",
+  "tier": "deep_cut",
+  "detail": "Relates a determinant to a complementary block of the matrix inverse . Let A be an n×n invertible matrix , partitioned as A = [B D",
+  "source": "https://mathworld.wolfram.com/JacobisDeterminantIdentity.html"
+ },
+ {
+  "canonical": "Jonquière's Theorem",
+  "tier": "deep_cut",
+  "detail": "For an algebraic curve, the total number of groups of a g_N^r consisting in a point of multiplicity k_1 , one of multiplicity k_2 , ..., one of multiplicity",
+  "source": "https://mathworld.wolfram.com/JonquieresTheorem.html"
+ },
+ {
+  "canonical": "Jordan Identity",
+  "tier": "deep_cut",
+  "detail": "The identity (xy)x^2=x(yx^2) satisfied by elements x and y in a Jordan algebra ",
+  "source": "https://mathworld.wolfram.com/JordanIdentity.html"
+ },
+ {
+  "canonical": "Jordan's Symmetric Group Theorem",
+  "tier": "deep_cut",
+  "detail": "A primitive subgroup of the symmetric group S_n is equal to either the alternating group A_n or S_n whenever it contains at least one permutation",
+  "source": "https://mathworld.wolfram.com/JordansSymmetricGroupTheorem.html"
+ },
+ {
+  "canonical": "Kac Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook KacFormula The Kac formula gives the expected number E_n of real roots of a random polynomial of degree n>=1 whose coefficients are",
+  "source": "https://mathworld.wolfram.com/KacFormula.html"
+ },
+ {
+  "canonical": "Krohn-Rhodes Theorem",
+  "tier": "deep_cut",
+  "detail": "Any finite semigroup is a divisor for an alternating wreath product of finite groups and semigroups ",
+  "source": "https://mathworld.wolfram.com/Krohn-RhodesTheorem.html"
+ },
+ {
+  "canonical": "Kronecker Basis Theorem",
+  "tier": "deep_cut",
+  "detail": "Every finitely generated Abelian group is isomorphic to the group direct sum of a finite number of groups, each of",
+  "source": "https://mathworld.wolfram.com/KroneckerBasisTheorem.html"
+ },
+ {
+  "canonical": "Kronecker Decomposition Theorem",
+  "tier": "deep_cut",
+  "detail": "Every finite Abelian group can be written as a group direct product of cyclic groups of prime power group orders ",
+  "source": "https://mathworld.wolfram.com/KroneckerDecompositionTheorem.html"
+ },
+ {
+  "canonical": "Kronecker's Polynomial Theorem",
+  "tier": "deep_cut",
+  "detail": "An algebraically soluble equation of odd prime degree which is irreducible in the natural field possesses either 1",
+  "source": "https://mathworld.wolfram.com/KroneckersPolynomialTheorem.html"
+ },
+ {
+  "canonical": "Lagrange's Group Theorem",
+  "tier": "deep_cut",
+  "detail": "For a group G , a subgroup H of G , and a subgroup K of H , (G:K)=(G:H)(H:K) ,",
+  "source": "https://mathworld.wolfram.com/LagrangesGroupTheorem.html"
+ },
+ {
+  "canonical": "Le Paige's Theorem",
+  "tier": "deep_cut",
+  "detail": "States the following. Let L_n be the n×n matrix for a positive integer n , whose (i,j) th entry is 1 if j divides i and 0 otherwise",
+  "source": "https://mathworld.wolfram.com/LePaigesTheorem.html"
+ },
+ {
+  "canonical": "Lebesgue Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The Lebesgue identity is the algebraic identity (a^2+b^2+c^2+d^2)^2=(a^2+b^2-c^2-d^2)^2+(2ac+2bd)^2+(2ad-2bc)^2 (Nagell 1951, pp",
+  "source": "https://mathworld.wolfram.com/LebesgueIdentity.html"
+ },
+ {
+  "canonical": "Lefschetz Theorem",
+  "tier": "deep_cut",
+  "detail": "Each double point assigned to an irreducible algebraic curve whose curve genus is nonnegative imposes exactly one condition",
+  "source": "https://mathworld.wolfram.com/LefschetzTheorem.html"
+ },
+ {
+  "canonical": "Linear Group Theorem",
+  "tier": "deep_cut",
+  "detail": "Any linear system of point-groups on a curve with only ordinary singularities may be cut by adjoint curves ",
+  "source": "https://mathworld.wolfram.com/LinearGroupTheorem.html"
+ },
+ {
+  "canonical": "Liouville Polynomial Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook A Liouville polynomial identity is given by",
+  "source": "https://mathworld.wolfram.com/LiouvillePolynomialIdentity.html"
+ },
+ {
+  "canonical": "L_p^'-Balance Theorem",
+  "tier": "deep_cut",
+  "detail": "If every component L of X/O_(p^')(X) satisfies the \"Schreler property,\" then L_(p^')(Y) for every p -local subgroup Y of X , where L_(p^') is the p -layer ",
+  "source": "https://mathworld.wolfram.com/Lp-BalanceTheorem.html"
+ },
+ {
+  "canonical": "Lukács Theorem",
+  "tier": "deep_cut",
+  "detail": "Let rho(x) be an m th degree polynomial which is nonnegative in [-1,1] . Then rho(x) can be represented in the form {[A(x)]^2+(1-x^2)[B(x)]^2 for m even",
+  "source": "https://mathworld.wolfram.com/LukacsTheorem.html"
+ },
+ {
+  "canonical": "Lyapunov's First Theorem",
+  "tier": "deep_cut",
+  "detail": "All the eigenvalues of an n×n real matrix A have negative real parts iff the Lyapunov equation A^TV+VA=-I has a symmetric positive definite matrix solution V",
+  "source": "https://mathworld.wolfram.com/LyapunovsFirstTheorem.html"
+ },
+ {
+  "canonical": "Lyapunov's Second Theorem",
+  "tier": "deep_cut",
+  "detail": "If all the eigenvalues of a real matrix A have negative real parts , then to an arbitrary negative definite quadratic form (x,Wx) with x=x(t) there",
+  "source": "https://mathworld.wolfram.com/LyapunovsSecondTheorem.html"
+ },
+ {
+  "canonical": "Mac Lane's Theorem",
+  "tier": "deep_cut",
+  "detail": "A theorem which treats constructions of fields of field characteristic p ",
+  "source": "https://mathworld.wolfram.com/MacLanesTheorem.html"
+ },
+ {
+  "canonical": "Maclaurin-Bézout Theorem",
+  "tier": "deep_cut",
+  "detail": "Two plane algebraic curves of degree n with no common component have n^2 intersections in the complex projective plane , counted with multiplicity ",
+  "source": "https://mathworld.wolfram.com/Maclaurin-BezoutTheorem.html"
+ },
+ {
+  "canonical": "Mahler-Lech Theorem",
+  "tier": "deep_cut",
+  "detail": "Let K be a field of field characteristic 0 (e.g., the rationals Q ) and let {u_n} be a sequence of elements of K",
+  "source": "https://mathworld.wolfram.com/Mahler-LechTheorem.html"
+ },
+ {
+  "canonical": "Maximal Tori Theorem",
+  "tier": "deep_cut",
+  "detail": "Every element of a group is conjugate to an element of a maximal torus",
+  "source": "https://mathworld.wolfram.com/MaximalToriTheorem.html"
+ },
+ {
+  "canonical": "McCoy's Theorem",
+  "tier": "deep_cut",
+  "detail": "If two square n×n matrices A and B are simultaneously upper triangularizable by similarity transforms, then there is an ordering a_1 , ..., a_n of the",
+  "source": "https://mathworld.wolfram.com/McCoysTheorem.html"
+ },
+ {
+  "canonical": "Mills-Robbins-Rumsey Determinant Formula",
+  "tier": "deep_cut",
+  "detail": "The Mills-Robbins-Rumsey determinant formula is given by det(i+j+mu; 2i-j)_(i,j=0)^(n-1)=2^(-n)product_(k=0)^(n-1)Delta_(2k)(2mu),",
+  "source": "https://mathworld.wolfram.com/Mills-Robbins-RumseyDeterminantFormula.html"
+ },
+ {
+  "canonical": "Minkowski's Lemma",
+  "tier": "deep_cut",
+  "detail": "Let R be the number ring of a number field K with extension field degree [K:Q]=n and 2s imaginary embeddings ",
+  "source": "https://mathworld.wolfram.com/MinkowskisLemma.html"
+ },
+ {
+  "canonical": "Mordell Discriminant Inequality",
+  "tier": "deep_cut",
+  "detail": "Mordell's discriminant inequality in the five-point case bounds the absolute value of the polynomial discriminant in terms of the squared moduli of the roots",
+  "source": "https://mathworld.wolfram.com/MordellDiscriminantInequality.html"
+ },
+ {
+  "canonical": "Moufang Identities",
+  "tier": "deep_cut",
+  "detail": "The Moufang identities state that for all x , y , a in an alternative algebra A , (xax)y = x[a(xy)] (1) y(xax) = [(yx)a]x (2) (xy)(ax) = x(ya)x (3) (Schafer",
+  "source": "https://mathworld.wolfram.com/MoufangIdentities.html"
+ },
+ {
+  "canonical": "Multiplicative Identity",
+  "tier": "deep_cut",
+  "detail": "In a set X equipped with a binary operation · called a product , the multiplicative identity is an element e such that e·x=x·e=x for all x in X ",
+  "source": "https://mathworld.wolfram.com/MultiplicativeIdentity.html"
+ },
+ {
+  "canonical": "Nine Associated Points Theorem",
+  "tier": "deep_cut",
+  "detail": "Any cubic curve passing through eight of the nine distinct intersection points of two given cubic curves also passes through the ninth",
+  "source": "https://mathworld.wolfram.com/NineAssociatedPointsTheorem.html"
+ },
+ {
+  "canonical": "Noether-Lasker Theorem",
+  "tier": "deep_cut",
+  "detail": "For a commutative Noetherian ring R and a nonzero left unital R -module M that is a finitely generated module , there is a finite set of submodules {N_i:1 1",
+  "source": "https://mathworld.wolfram.com/Noether-LaskerTheorem.html"
+ },
+ {
+  "canonical": "Noether's Fundamental Theorem",
+  "tier": "deep_cut",
+  "detail": "If two curves phi and psi of multiplicities r_i!=0 and s_i!=0 have only ordinary points or ordinary singular points and cusps in common, then every curve",
+  "source": "https://mathworld.wolfram.com/NoethersFundamentalTheorem.html"
+ },
+ {
+  "canonical": "Noether's Transformation Theorem",
+  "tier": "deep_cut",
+  "detail": "Any irreducible curve may be carried by a factorable Cremona transformation into one with none but ordinary singular points",
+  "source": "https://mathworld.wolfram.com/NoethersTransformationTheorem.html"
+ },
+ {
+  "canonical": "Parodi's Theorem",
+  "tier": "deep_cut",
+  "detail": "The eigenvalues lambda satisfying P(lambda)=0 , where P(lambda) is the characteristic polynomial , lie in the unions of the disks |z| |z+b_1| Explore with",
+  "source": "https://mathworld.wolfram.com/ParodisTheorem.html"
+ },
+ {
+  "canonical": "Peirce's Theorem",
+  "tier": "deep_cut",
+  "detail": "The only linear associative algebra in which the coordinates are real numbers and products vanish only if one factor is zero are the field of real numbers",
+  "source": "https://mathworld.wolfram.com/PeircesTheorem.html"
+ },
+ {
+  "canonical": "Perron's Theorem",
+  "tier": "deep_cut",
+  "detail": "If mu=(mu_1,mu_2,...,mu_n) is an arbitrary set of positive numbers, then all eigenvalues lambda of the n×n matrix a=a_(ij) lie on the disk |z|",
+  "source": "https://mathworld.wolfram.com/PerronsTheorem.html"
+ },
+ {
+  "canonical": "Polynomial Factor Theorem",
+  "tier": "deep_cut",
+  "detail": "If a polynomial P(x) has a root x=a , i.e., if P(a)=0 , then x-a is a factor of P(x) ",
+  "source": "https://mathworld.wolfram.com/PolynomialFactorTheorem.html"
+ },
+ {
+  "canonical": "Puiseux's Theorem",
+  "tier": "deep_cut",
+  "detail": "The local branches of a complex algebraic curve admit convergent Puiseux expansions ",
+  "source": "https://mathworld.wolfram.com/PuiseuxsTheorem.html"
+ },
+ {
+  "canonical": "Quarter Squares Rule",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The quarter squares rule is the algebraic identity ((a+b)/2)^2-((a-b)/2)^2=ab",
+  "source": "https://mathworld.wolfram.com/QuarterSquaresRule.html"
+ },
+ {
+  "canonical": "Quartic Formula",
+  "tier": "deep_cut",
+  "detail": "The quartic formula is a name sometimes given to one of the related explicit formulas for the four roots z_1 , ..., z_4 of an arbitrary quartic equation with",
+  "source": "https://mathworld.wolfram.com/QuarticFormula.html"
+ },
+ {
+  "canonical": "Quasithin Theorem",
+  "tier": "deep_cut",
+  "detail": "In the classical quasithin case of the quasithin theorem, if a group G does not have a \"strongly embedded\" subgroup , then G is a group of Lie-type in",
+  "source": "https://mathworld.wolfram.com/QuasithinTheorem.html"
+ },
+ {
+  "canonical": "Ramanujan 6-10-8 Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Let ad=bc , then 64[(a+b+c)^6+(b+c+d)^6-(c+d+a)^6-(d+a+b)^6+(a-d)^6-(b-c)^6][(a+b+c)^(10)+(b+c+d)^(10)-(c+d+a)^(10)-(d+a+b)^(10)+(a",
+  "source": "https://mathworld.wolfram.com/Ramanujan6-10-8Identity.html"
+ },
+ {
+  "canonical": "Ramanujan Cos/Cosh Identity",
+  "tier": "deep_cut",
+  "detail": "[1+2sum_(n=1)^infty(cos(ntheta))/(cosh(npi))]^(-2)+[1+2sum_(n=1)^infty(cosh(ntheta))/(cosh(npi))]^(-2)=(2Gamma^4(3/4))/pi for real theta with |theta|",
+  "source": "https://mathworld.wolfram.com/RamanujanCosCoshIdentity.html"
+ },
+ {
+  "canonical": "Reduction Theorem",
+  "tier": "deep_cut",
+  "detail": "If a fixed point is added to each group of a special complete series, then the resulting series is complete",
+  "source": "https://mathworld.wolfram.com/ReductionTheorem.html"
+ },
+ {
+  "canonical": "Riemann Curve Theorem",
+  "tier": "deep_cut",
+  "detail": "If two algebraic plane curves with only ordinary singular points and cusps are related such that the coordinates of a point on either are rational functions",
+  "source": "https://mathworld.wolfram.com/RiemannCurveTheorem.html"
+ },
+ {
+  "canonical": "Riemann's Integral Theorem",
+  "tier": "deep_cut",
+  "detail": "Associated with an irreducible curve of curve genus p , there are p linearly independent integrals of the first sort",
+  "source": "https://mathworld.wolfram.com/RiemannsIntegralTheorem.html"
+ },
+ {
+  "canonical": "Rosatti's Theorem",
+  "tier": "deep_cut",
+  "detail": "There is a one-to-one correspondence between the sets of equivalent correspondences (not of value 0) on an irreducible curve of curve genus p ",
+  "source": "https://mathworld.wolfram.com/RosattisTheorem.html"
+ },
+ {
+  "canonical": "Roth's Removal Rule",
+  "tier": "deep_cut",
+  "detail": "If the matrices A , X , B , and C satisfy AX-XB=C, then [I X; 0 I][A C; 0 B][I -X; 0 I]=[A 0; 0 B],",
+  "source": "https://mathworld.wolfram.com/RothsRemovalRule.html"
+ },
+ {
+  "canonical": "Ryser Formula",
+  "tier": "deep_cut",
+  "detail": "The Ryser formula expresses the permanent of an n×n matrix ,",
+  "source": "https://mathworld.wolfram.com/RyserFormula.html"
+ },
+ {
+  "canonical": "Samuelson's Formula",
+  "tier": "deep_cut",
+  "detail": "Is a recurrence relation for the characteristic polynomial of a square matrix that uses only addition , subtraction ",
+  "source": "https://mathworld.wolfram.com/SamuelsonsFormula.html"
+ },
+ {
+  "canonical": "Schönemann's Theorem",
+  "tier": "deep_cut",
+  "detail": "If the integral coefficients C_0 , C_1 , ..., C_(N-1) of the polynomial f(x)=C_0+C_1x+C_2x^2+...+C_(N-1)x^(N-1)+x^N are divisible by a prime number p , while",
+  "source": "https://mathworld.wolfram.com/SchoenemannsTheorem.html"
+ },
+ {
+  "canonical": "Schur's Inequalities",
+  "tier": "deep_cut",
+  "detail": "Bound sums involving eigenvalues of a matrix by sums involving its entries",
+  "source": "https://mathworld.wolfram.com/SchursInequalities.html"
+ },
+ {
+  "canonical": "Schur's Representation Lemma",
+  "tier": "deep_cut",
+  "detail": "If pi on V and pi^' on V^' are irreducible representations of a group G and E:V->V^' is a linear map such that pi^'(g)E=Epi(g) for all g in G , then E=0 or E",
+  "source": "https://mathworld.wolfram.com/SchursRepresentationLemma.html"
+ },
+ {
+  "canonical": "Schweins's Theorem",
+  "tier": "deep_cut",
+  "detail": "If we expand the determinant of a matrix A using determinant expansion by minors , first in terms of the minors of order r formed from any r rows, with their",
+  "source": "https://mathworld.wolfram.com/SchweinssTheorem.html"
+ },
+ {
+  "canonical": "Second Group Isomorphism Theorem",
+  "tier": "deep_cut",
+  "detail": "If G is a group with A,B subset= G , and A subset= N_G(B) , then (A intersection B)⊴A and AB/B=A/A intersection B ,",
+  "source": "https://mathworld.wolfram.com/SecondGroupIsomorphismTheorem.html"
+ },
+ {
+  "canonical": "Second Ring Isomorphism Theorem",
+  "tier": "deep_cut",
+  "detail": "Let R be a ring, let A be a subring, and let B be an ideal of R ",
+  "source": "https://mathworld.wolfram.com/SecondRingIsomorphismTheorem.html"
+ },
+ {
+  "canonical": "Signalizer Functor Theorem",
+  "tier": "deep_cut",
+  "detail": "Theta(G;A)= is an A -invariant solvable p^' -subgroup of G . Explore with Wolfram|Alpha WolframAlpha More things to try: 30 choose 18 Catalan number",
+  "source": "https://mathworld.wolfram.com/SignalizerFunctorTheorem.html"
+ },
+ {
+  "canonical": "Special Series Theorem",
+  "tier": "deep_cut",
+  "detail": "If the difference between the order and the dimension of a series is less than the curve genus , then the series is special",
+  "source": "https://mathworld.wolfram.com/SpecialSeriesTheorem.html"
+ },
+ {
+  "canonical": "Strassman's Theorem",
+  "tier": "deep_cut",
+  "detail": "A nonzero power series over a complete non-Archimedean valued field whose coefficients tend to zero has only finitely many zeros in its valuation ring ",
+  "source": "https://mathworld.wolfram.com/StrassmansTheorem.html"
+ },
+ {
+  "canonical": "Strongly Embedded Theorem",
+  "tier": "deep_cut",
+  "detail": "The strongly embedded theorem identifies all simple groups with a strongly 2-embedded subgroup ",
+  "source": "https://mathworld.wolfram.com/StronglyEmbeddedTheorem.html"
+ },
+ {
+  "canonical": "Study's Theorem",
+  "tier": "deep_cut",
+  "detail": "Given three curves phi_1 , phi_2 , phi_3 with the common group of ordinary points G (which may be empty), let their remaining groups of intersections g_(23)",
+  "source": "https://mathworld.wolfram.com/StudysTheorem.html"
+ },
+ {
+  "canonical": "Sturmian Separation Theorem",
+  "tier": "deep_cut",
+  "detail": "The Sturmian separation theorem states the following. Let A_r=a_(ij) be a sequence of N symmetric matrices of increasing order with i,j=1 , 2, ..., r and r=1",
+  "source": "https://mathworld.wolfram.com/SturmianSeparationTheorem.html"
+ },
+ {
+  "canonical": "Tartakowsky Theorem",
+  "tier": "deep_cut",
+  "detail": "A positive definite integral quadratic form in at least five variables represents every sufficiently large positive integer that it represents over the p",
+  "source": "https://mathworld.wolfram.com/TartakowskyTheorem.html"
+ },
+ {
+  "canonical": "Third Group Isomorphism Theorem",
+  "tier": "deep_cut",
+  "detail": "Let G be a group having normal subgroups H and K with H subset= K . Then K/H⊴G/H and (G/H)/(K/H)=G/K,",
+  "source": "https://mathworld.wolfram.com/ThirdGroupIsomorphismTheorem.html"
+ },
+ {
+  "canonical": "Third Ring Isomorphism Theorem",
+  "tier": "deep_cut",
+  "detail": "Let R be a ring, and let I and J be ideals of R with I subset= J . Then J/I is an ideal of R/I and (R/I)/(J/I)=R/J",
+  "source": "https://mathworld.wolfram.com/ThirdRingIsomorphismTheorem.html"
+ },
+ {
+  "canonical": "Tomihisa's Identity",
+  "tier": "deep_cut",
+  "detail": "Is the relation ax((fxb)x(gxc)) +bx((fxc)x(gxa)) +cx((fxa)x(gxb))=0 (1) for any five real three-dimensional vectors a , b , c , f , and g ,",
+  "source": "https://mathworld.wolfram.com/TomihisasIdentity.html"
+ },
+ {
+  "canonical": "Total Intersection Theorem",
+  "tier": "deep_cut",
+  "detail": "If one part of the total intersection group of a curve of order n with a curve of order n_1+n_2 constitutes the total intersection with a curve of order n_1",
+  "source": "https://mathworld.wolfram.com/TotalIntersectionTheorem.html"
+ },
+ {
+  "canonical": "Trinomial Identity",
+  "tier": "deep_cut",
+  "detail": "A trinomial identity is given by (x^2+axy+by^2)(t^2+atu+bu^2)=r^2+ars+bs^2, (1) where r = xt-byu (2) s = yt+xu+ayu",
+  "source": "https://mathworld.wolfram.com/TrinomialIdentity.html"
+ },
+ {
+  "canonical": "Umemura's Formula",
+  "tier": "deep_cut",
+  "detail": "Expresses the roots of an algebraic equation in terms of theta constants whose period matrix is obtained from Abelian integrals on a hyperelliptic curve",
+  "source": "https://mathworld.wolfram.com/UmemurasFormula.html"
+ },
+ {
+  "canonical": "Vector Transformation Law",
+  "tier": "deep_cut",
+  "detail": "The set of n quantities v_j are components of an n -dimensional vector v iff , under rotation , v_i^'=a_(ij)v_j (1) for i=1 , 2, ..., n ",
+  "source": "https://mathworld.wolfram.com/VectorTransformationLaw.html"
+ },
+ {
+  "canonical": "Wedderburn's Theorem",
+  "tier": "deep_cut",
+  "detail": "A finite division algebra is a field . Explore with Wolfram|Alpha WolframAlpha More things to try: 2x^2 - 3xy + 4y^2 + 6x - 3y - 4 = 0 gaussian blur monkey",
+  "source": "https://mathworld.wolfram.com/WedderburnsTheorem.html"
+ },
+ {
+  "canonical": "Weierstrass's Gap Theorem",
+  "tier": "deep_cut",
+  "detail": ", given a succession of nonsingular points which are on a nonhyperelliptic curve of curve genus p , but are not a group of the canonical series, the number",
+  "source": "https://mathworld.wolfram.com/WeierstrasssGapTheorem.html"
+ },
+ {
+  "canonical": "Weierstrass's Theorem",
+  "tier": "deep_cut",
+  "detail": "There are at least two theorems known as Weierstrass's theorem",
+  "source": "https://mathworld.wolfram.com/WeierstrasssTheorem.html"
+ },
+ {
+  "canonical": "Weyl Character Formula",
+  "tier": "deep_cut",
+  "detail": "The Weyl character formula gives the formal character of a finite-dimensional irreducible Lie algebra representation of a complex semisimple Lie algebra from",
+  "source": "https://mathworld.wolfram.com/WeylCharacterFormula.html"
+ },
+ {
+  "canonical": "Wielandt's Theorem",
+  "tier": "deep_cut",
+  "detail": "Let the n×n matrix A satisfy the conditions of the Perron-Frobenius theorem with spectral radius R>0 ",
+  "source": "https://mathworld.wolfram.com/WielandtsTheorem.html"
+ },
+ {
+  "canonical": "Wigner's Semicircle Law",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Wigner's semicircle law describes the limiting eigenvalue distribution of a large real symmetric matrix with independent centered",
+  "source": "https://mathworld.wolfram.com/WignersSemicircleLaw.html"
+ },
+ {
+  "canonical": "Woodbury Formula",
+  "tier": "deep_cut",
+  "detail": "The Woodbury formula, also called Woodbury's identity, (A+UV^T)^(-1)=A^(-1)-[A^(-1)U(I+V^TA^(-1)U)^(-1)V^TA^(-1)] is a formula that allows a perturbed matrix",
+  "source": "https://mathworld.wolfram.com/WoodburyFormula.html"
+ },
+ {
+  "canonical": "Zeuthen's Rule",
+  "tier": "deep_cut",
+  "detail": "On an algebraic curve , the sum of the number of coincidences at a noncuspidal point C is the sum of the orders of the infinitesimal distances from a nearby",
+  "source": "https://mathworld.wolfram.com/ZeuthensRule.html"
+ },
+ {
+  "canonical": "Zeuthen's Theorem",
+  "tier": "deep_cut",
+  "detail": "If there is a (nu,nu^') correspondence between two curves of curve genus p and p^' and the number of branch points properly counted are beta and beta^'",
+  "source": "https://mathworld.wolfram.com/ZeuthensTheorem.html"
+ },
+ {
+  "canonical": "von Dyck's Theorem",
+  "tier": "deep_cut",
+  "detail": "Gives a criterion for a surjective group homomorphism from a group defined by a group presentation (Dyck 1882; Rotman 1995, p",
+  "source": "https://mathworld.wolfram.com/vonDycksTheorem.html"
+ }
+]

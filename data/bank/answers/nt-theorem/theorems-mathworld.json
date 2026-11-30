@@ -1,0 +1,518 @@
+[
+ {
+  "canonical": "Artin's Reciprocity Theorem",
+  "tier": "deep_cut",
+  "detail": "Is a general reciprocity theorem that subsumes the previously known reciprocity theorems ",
+  "source": "https://mathworld.wolfram.com/ArtinsReciprocityTheorem.html"
+ },
+ {
+  "canonical": "BBP Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The BBP formula (named after Bailey-Borwein-Plouffe) is a formula for calculating pi discovered by Simon Plouffe in 1995",
+  "source": "https://mathworld.wolfram.com/BBPFormula.html"
+ },
+ {
+  "canonical": "Bauer's Theorem",
+  "tier": "deep_cut",
+  "detail": "Guarantees infinitely many prime divisors not congruent to 1 modulo m for an integer polynomial with a real root ",
+  "source": "https://mathworld.wolfram.com/BauersTheorem.html"
+ },
+ {
+  "canonical": "Benson's Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Benson's formula expresses the conditionally convergent lattice sum b_3(1) as an exponentially convergent series (Borwein and",
+  "source": "https://mathworld.wolfram.com/BensonsFormula.html"
+ },
+ {
+  "canonical": "Binet's Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Binet's formula expresses the n th Fibonacci number as a scaled difference of powers of the golden ratio phi and its algebraic",
+  "source": "https://mathworld.wolfram.com/BinetsFormula.html"
+ },
+ {
+  "canonical": "Biquadratic Reciprocity Theorem",
+  "tier": "deep_cut",
+  "detail": "The biquadratic reciprocity theorem relates quartic residue symbols for distinct Gaussian primes ",
+  "source": "https://mathworld.wolfram.com/BiquadraticReciprocityTheorem.html"
+ },
+ {
+  "canonical": "Bost's Slope Inequality",
+  "tier": "deep_cut",
+  "detail": "Bounds the maximal slope of a Hermitian vector bundle in terms of the maximal slope of a target bundle and the height of a linear injection between their",
+  "source": "https://mathworld.wolfram.com/BostsSlopeInequality.html"
+ },
+ {
+  "canonical": "Brent-Salamin Formula",
+  "tier": "deep_cut",
+  "detail": "The Brent-Salamin formula, also called the Gauss-Salamin formula or Salamin formula, is a formula that uses the arithmetic-geometric mean to compute pi ",
+  "source": "https://mathworld.wolfram.com/Brent-SalaminFormula.html"
+ },
+ {
+  "canonical": "Brown's Criterion",
+  "tier": "deep_cut",
+  "detail": "A sequence {nu_i} of nondecreasing positive integers is complete iff 1",
+  "source": "https://mathworld.wolfram.com/BrownsCriterion.html"
+ },
+ {
+  "canonical": "Cancellation Law",
+  "tier": "deep_cut",
+  "detail": "If bc=bd (mod a) and (b,a)=1 (i.e., a and b are relatively prime ), then c=d (mod a) ",
+  "source": "https://mathworld.wolfram.com/CancellationLaw.html"
+ },
+ {
+  "canonical": "Cassini's Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook For F_n the n th Fibonacci number , F_(n-1)F_(n+1)-F_n^2=(-1)^n",
+  "source": "https://mathworld.wolfram.com/CassinisIdentity.html"
+ },
+ {
+  "canonical": "Catalan's Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The name \"Catalan's identity\" is used for either of two identities",
+  "source": "https://mathworld.wolfram.com/CatalansIdentity.html"
+ },
+ {
+  "canonical": "Chi Inequality",
+  "tier": "deep_cut",
+  "detail": "The inequality (j+1)a_j+a_i>=(j+1)i, which is satisfied by all A -sequences ",
+  "source": "https://mathworld.wolfram.com/ChiInequality.html"
+ },
+ {
+  "canonical": "Coates-Wiles Theorem",
+  "tier": "deep_cut",
+  "detail": "In 1976, Coates and Wiles showed that elliptic curves with complex multiplication having an infinite number of solutions have L -functions",
+  "source": "https://mathworld.wolfram.com/Coates-WilesTheorem.html"
+ },
+ {
+  "canonical": "Compositeness Test",
+  "tier": "deep_cut",
+  "detail": "A compositeness test is a test which always identifies prime numbers correctly, but may incorrectly identify a composite number as a prime ",
+  "source": "https://mathworld.wolfram.com/CompositenessTest.html"
+ },
+ {
+  "canonical": "Cubic Reciprocity Theorem",
+  "tier": "deep_cut",
+  "detail": "A reciprocity theorem for the case n=3 solved by Gauss using \" integers \" of the form a+brho , when rho is a root of x^2+x+1=0 (i.e., rho equals -(-1)^(1/3)",
+  "source": "https://mathworld.wolfram.com/CubicReciprocityTheorem.html"
+ },
+ {
+  "canonical": "Division Lemma",
+  "tier": "deep_cut",
+  "detail": "When ac is divisible by a number b that is relatively prime to a , then c must be divisible by b ",
+  "source": "https://mathworld.wolfram.com/DivisionLemma.html"
+ },
+ {
+  "canonical": "Elliptic Curve Group Law",
+  "tier": "deep_cut",
+  "detail": "The elliptic curve group law is the addition operation on the K - rational points , including the single point at infinity , of an elliptic curve transformed",
+  "source": "https://mathworld.wolfram.com/EllipticCurveGroupLaw.html"
+ },
+ {
+  "canonical": "Euler's 6n+1 Theorem",
+  "tier": "deep_cut",
+  "detail": "Every prime of the form 6n+1 (i.e., 7, 13, 19, 31, 37, 43, 61, 67, ...,",
+  "source": "https://mathworld.wolfram.com/Eulers6nPlus1Theorem.html"
+ },
+ {
+  "canonical": "Euler's Machin-Like Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The Machin-like formula 1/4pi=cot^(-1)(2)+cot^(-1)(3)",
+  "source": "https://mathworld.wolfram.com/EulersMachin-LikeFormula.html"
+ },
+ {
+  "canonical": "Euler's Quadratic Residue Theorem",
+  "tier": "deep_cut",
+  "detail": "A number D that possesses no common divisor with a prime number p is either a quadratic residue or nonresidue of p , depending whether D^((p-1)/2) is",
+  "source": "https://mathworld.wolfram.com/EulersQuadraticResidueTheorem.html"
+ },
+ {
+  "canonical": "Euler's Rule",
+  "tier": "deep_cut",
+  "detail": "The numbers 2^npq and 2^nr are an amicable pair if the three integers p = 2^m(2^(n-m)+1)-1 (1) q = 2^n(2^(n-m)+1)-1 (2) r = 2^(n+m)(2^(n-m)+1)^2-1 (3) are",
+  "source": "https://mathworld.wolfram.com/EulersRule.html"
+ },
+ {
+  "canonical": "Euler's Totient Rule",
+  "tier": "deep_cut",
+  "detail": "The number of bases in which 1/p is a repeating decimal (actually, repeating b -ary) of length l is the same as the number of fractions 0/(p-1) , 1/(p-1)",
+  "source": "https://mathworld.wolfram.com/EulersTotientRule.html"
+ },
+ {
+  "canonical": "Explicit Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The so-called explicit formula psi(x)=x-sum_(rho)(x^rho)/rho-ln(2pi)-1/2ln(1-x^(-2)) gives an explicit relation between prime",
+  "source": "https://mathworld.wolfram.com/ExplicitFormula.html"
+ },
+ {
+  "canonical": "Fermat Compositeness Test",
+  "tier": "deep_cut",
+  "detail": "The compositeness test consisting of the application of Fermat's little theorem ",
+  "source": "https://mathworld.wolfram.com/FermatCompositenessTest.html"
+ },
+ {
+  "canonical": "Fermat Elliptic Curve Theorem",
+  "tier": "deep_cut",
+  "detail": "The only whole number solution to the Diophantine equation y^3=x^2+2 is y=3 , x=+/-5 ",
+  "source": "https://mathworld.wolfram.com/FermatEllipticCurveTheorem.html"
+ },
+ {
+  "canonical": "Fermat's 4n+1 Theorem",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Fermat's 4n+1 theorem, sometimes called Fermat's two-square theorem or simply \" Fermat's theorem ,\" states that a prime number p",
+  "source": "https://mathworld.wolfram.com/Fermats4nPlus1Theorem.html"
+ },
+ {
+  "canonical": "Fermat's Sandwich Theorem",
+  "tier": "deep_cut",
+  "detail": "26 is the only number sandwiched between a perfect square number ( 5^2=25 ) and a perfect cubic number ( 3^3=27 )",
+  "source": "https://mathworld.wolfram.com/FermatsSandwichTheorem.html"
+ },
+ {
+  "canonical": "Fibonacci Dual Theorem",
+  "tier": "deep_cut",
+  "detail": "The Fibonacci numbers form a complete sequence even when no two consecutive terms may both be omitted",
+  "source": "https://mathworld.wolfram.com/FibonacciDualTheorem.html"
+ },
+ {
+  "canonical": "Fractional Congruence",
+  "tier": "deep_cut",
+  "detail": "Congruences apply to fractions (i.e., rational numbers) as well as integers",
+  "source": "https://mathworld.wolfram.com/FractionalCongruence.html"
+ },
+ {
+  "canonical": "Functional Congruence",
+  "tier": "deep_cut",
+  "detail": "A functional congruence is a congruence of the form f(x)=g(x) (mod n),",
+  "source": "https://mathworld.wolfram.com/FunctionalCongruence.html"
+ },
+ {
+  "canonical": "Furstenberg-Sárközy Theorem",
+  "tier": "deep_cut",
+  "detail": "Every set of positive integers with positive upper natural density contains two distinct members whose difference is a square number ",
+  "source": "https://mathworld.wolfram.com/Furstenberg-SarkoezyTheorem.html"
+ },
+ {
+  "canonical": "Gauss's Criterion",
+  "tier": "deep_cut",
+  "detail": "Let p be an odd prime and b a positive integer not divisible by p ",
+  "source": "https://mathworld.wolfram.com/GausssCriterion.html"
+ },
+ {
+  "canonical": "Gauss's Machin-Like Formula",
+  "tier": "deep_cut",
+  "detail": "The Machin-like formula 1/4pi=12cot^(-1)18+8cot^(-1)57-5cot^(-1)239",
+  "source": "https://mathworld.wolfram.com/GausssMachin-LikeFormula.html"
+ },
+ {
+  "canonical": "Gelfond's Theorem",
+  "tier": "deep_cut",
+  "detail": "Any value of a^b is transcendental if 1",
+  "source": "https://mathworld.wolfram.com/GelfondsTheorem.html"
+ },
+ {
+  "canonical": "Gelin-Cesàro Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The identity F_n^4-F_(n-2)F_(n-1)F_(n+1)F_(n+2)=1, where F_n is a Fibonacci number ",
+  "source": "https://mathworld.wolfram.com/Gelin-CesaroIdentity.html"
+ },
+ {
+  "canonical": "Genus Theorem",
+  "tier": "deep_cut",
+  "detail": "The Diophantine equation x^2+y^2=p can be solved for p a prime iff p=1 (mod 4) or p=2 ",
+  "source": "https://mathworld.wolfram.com/GenusTheorem.html"
+ },
+ {
+  "canonical": "Golden Rule",
+  "tier": "deep_cut",
+  "detail": ", for any fraction , both numerator and denominator may be multiplied by the same number without changing the fraction's value",
+  "source": "https://mathworld.wolfram.com/GoldenRule.html"
+ },
+ {
+  "canonical": "Greatest Common Divisor Theorem",
+  "tier": "deep_cut",
+  "detail": "There are two different statements, each separately known as the greatest common divisor theorem",
+  "source": "https://mathworld.wolfram.com/GreatestCommonDivisorTheorem.html"
+ },
+ {
+  "canonical": "Gronwall's Theorem",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook GronwallsTheorem Let sigma(n) be the divisor function . Then limsup_(n->infty)(sigma(n))/(nlnlnn)=e^gamma,",
+  "source": "https://mathworld.wolfram.com/GronwallsTheorem.html"
+ },
+ {
+  "canonical": "Gross-Zagier Formula",
+  "tier": "deep_cut",
+  "detail": "The Gross-Zagier formula relates the first derivative at the central point s=1 of a Rankin L -series to the canonical height of a Heegner point ",
+  "source": "https://mathworld.wolfram.com/Gross-ZagierFormula.html"
+ },
+ {
+  "canonical": "Hasse's Resolution Modulus Theorem",
+  "tier": "deep_cut",
+  "detail": "The Jacobi symbol (a/y)=chi(y) as a number theoretic character can be extended to the Kronecker symbol (f(a)/y)=chi^*(y) so that chi^*(y)=chi(y) whenever",
+  "source": "https://mathworld.wolfram.com/HassesResolutionModulusTheorem.html"
+ },
+ {
+  "canonical": "Hermann's Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The Machin-like formula 1/4pi=2cot^(-1)(2)-cot^(-1)(7)",
+  "source": "https://mathworld.wolfram.com/HermannsFormula.html"
+ },
+ {
+  "canonical": "Hermite-Lindemann Theorem",
+  "tier": "deep_cut",
+  "detail": "Let alpha_i and A_i be algebraic numbers such that the A_i s differ from zero and the alpha_i s differ from each other",
+  "source": "https://mathworld.wolfram.com/Hermite-LindemannTheorem.html"
+ },
+ {
+  "canonical": "Hermite's Theorem",
+  "tier": "deep_cut",
+  "detail": "States that e is transcendental ",
+  "source": "https://mathworld.wolfram.com/HermitesTheorem.html"
+ },
+ {
+  "canonical": "Iseki's Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Iseki's formula gives a transformation law for the function Lambda(alpha,beta,z) defined below",
+  "source": "https://mathworld.wolfram.com/IsekisFormula.html"
+ },
+ {
+  "canonical": "Lagrange's Continued Fraction Theorem",
+  "tier": "deep_cut",
+  "detail": "The regular continued fraction of a real number is eventually periodic iff the number is a quadratic surd ",
+  "source": "https://mathworld.wolfram.com/LagrangesContinuedFractionTheorem.html"
+ },
+ {
+  "canonical": "Landau's Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Landau (1911) proved that for any fixed x>1 , sum_(0 as T->infty ,",
+  "source": "https://mathworld.wolfram.com/LandausFormula.html"
+ },
+ {
+  "canonical": "Landau's Oscillation Theorem",
+  "tier": "deep_cut",
+  "detail": "Relates the signs of the coefficients of a Dirichlet series to its singularities ",
+  "source": "https://mathworld.wolfram.com/LandausOscillationTheorem.html"
+ },
+ {
+  "canonical": "Langlands Reciprocity",
+  "tier": "deep_cut",
+  "detail": "The conjecture that the Artin L -function of any n -dimensional complex representation of the Galois group of a finite extension of the rational numbers Q is",
+  "source": "https://mathworld.wolfram.com/LanglandsReciprocity.html"
+ },
+ {
+  "canonical": "Lehmer's Formula",
+  "tier": "deep_cut",
+  "detail": "Is a formula for the prime counting function , pi(x) = |_x_|-sum_(i=1)^(a)|_x/(p_i)_|+sum_(1 (1)",
+  "source": "https://mathworld.wolfram.com/LehmersFormula.html"
+ },
+ {
+  "canonical": "Leudesdorf Theorem",
+  "tier": "deep_cut",
+  "detail": "Let t(m) denote the set of the phi(m) numbers less than and relatively prime to m ,",
+  "source": "https://mathworld.wolfram.com/LeudesdorfTheorem.html"
+ },
+ {
+  "canonical": "Liouville's Approximation Theorem",
+  "tier": "deep_cut",
+  "detail": "For any algebraic number x of degree n>2 , a rational approximation p/q to x must satisfy |x-p/q|>1/(q^n) for sufficiently large q ",
+  "source": "https://mathworld.wolfram.com/LiouvillesApproximationTheorem.html"
+ },
+ {
+  "canonical": "Machin's Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Machin's formula is given by 1/4pi=4cot^(-1)5-cot^(-1)239",
+  "source": "https://mathworld.wolfram.com/MachinsFormula.html"
+ },
+ {
+  "canonical": "Meissel's Formula",
+  "tier": "deep_cut",
+  "detail": "Is a modification of Legendre's formula for the prime counting function pi(x) . It starts with |_x_| = 1+sum_(1 (1)",
+  "source": "https://mathworld.wolfram.com/MeisselsFormula.html"
+ },
+ {
+  "canonical": "Mertens Second Theorem",
+  "tier": "deep_cut",
+  "detail": "The asymptotic form of the harmonic series for the sum of reciprocal primes is given by sum_(p",
+  "source": "https://mathworld.wolfram.com/MertensSecondTheorem.html"
+ },
+ {
+  "canonical": "Miller's Primality Test",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook Miller's primality test is a primality test for an odd number n>2 . Write n-1=2^sd ,",
+  "source": "https://mathworld.wolfram.com/MillersPrimalityTest.html"
+ },
+ {
+  "canonical": "Mills' Theorem",
+  "tier": "deep_cut",
+  "detail": "Mills (1947) proved the existence of a real constant A such that |_A^(3^n)_| (1) is prime for all integers n>=1 ,",
+  "source": "https://mathworld.wolfram.com/MillsTheorem.html"
+ },
+ {
+  "canonical": "Mirimanoff's Congruence",
+  "tier": "deep_cut",
+  "detail": "If the first case of Fermat's last theorem is false for the prime exponent p , then 3^(p-1)=1 (mod p^2) ",
+  "source": "https://mathworld.wolfram.com/MirimanoffsCongruence.html"
+ },
+ {
+  "canonical": "Morgado Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The name \"Morgado identity\" is used for any of several results",
+  "source": "https://mathworld.wolfram.com/MorgadoIdentity.html"
+ },
+ {
+  "canonical": "Octic Reciprocity Theorem",
+  "tier": "deep_cut",
+  "detail": "The reciprocity theorem for x^8=q (mod p)",
+  "source": "https://mathworld.wolfram.com/OcticReciprocityTheorem.html"
+ },
+ {
+  "canonical": "Pépin's Theorem",
+  "tier": "deep_cut",
+  "detail": "The Fermat number F_n is prime iff 3^(2^(2^n-1))=-1 (mod F_n)",
+  "source": "https://mathworld.wolfram.com/PepinsTheorem.html"
+ },
+ {
+  "canonical": "Pocklington's Criterion",
+  "tier": "deep_cut",
+  "detail": "Let p be an odd prime , k be an integer such that pk and 1 and N=2kp+1",
+  "source": "https://mathworld.wolfram.com/PocklingtonsCriterion.html"
+ },
+ {
+  "canonical": "Pocklington's Theorem",
+  "tier": "deep_cut",
+  "detail": "Let n-1=FR where F is the factored part of a number F=p_1^(a_1)...p_r^(a_r), (1)",
+  "source": "https://mathworld.wolfram.com/PocklingtonsTheorem.html"
+ },
+ {
+  "canonical": "Product Formula",
+  "tier": "deep_cut",
+  "detail": "The product formula for a nonzero rational number equates the product of its ordinary and p -adic absolute values to 1",
+  "source": "https://mathworld.wolfram.com/ProductFormula.html"
+ },
+ {
+  "canonical": "Rabin-Miller Strong Pseudoprime Test",
+  "tier": "deep_cut",
+  "detail": "The Rabin-Miller strong pseudoprime test is a probabilistic primality test based on the properties of strong pseudoprimes ",
+  "source": "https://mathworld.wolfram.com/Rabin-MillerStrongPseudoprimeTest.html"
+ },
+ {
+  "canonical": "Reciprocity Theorem",
+  "tier": "deep_cut",
+  "detail": "If there exists a rational integer x such that, when n , p , and q are positive integers , x^n=q (mod p), then q is the n -adic residue of p , i.e., q is an",
+  "source": "https://mathworld.wolfram.com/ReciprocityTheorem.html"
+ },
+ {
+  "canonical": "Rotkiewicz Theorem",
+  "tier": "deep_cut",
+  "detail": "If n>19 , there exists a Poulet number between n and n^2 . The theorem was proved in 1965",
+  "source": "https://mathworld.wolfram.com/RotkiewiczTheorem.html"
+ },
+ {
+  "canonical": "Saha-Sinha Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The Saha-Sinha formula is a parameterized series representation of pi given by",
+  "source": "https://mathworld.wolfram.com/Saha-SinhaFormula.html"
+ },
+ {
+  "canonical": "Schaar's Identity",
+  "tier": "deep_cut",
+  "detail": "A generalization of the Gaussian sum . For p and q of opposite parity (i.e., one is even and the other is odd ), Schaar's identity states",
+  "source": "https://mathworld.wolfram.com/SchaarsIdentity.html"
+ },
+ {
+  "canonical": "Schnirelmann's Theorem",
+  "tier": "deep_cut",
+  "detail": "There exists a positive integer s such that every sufficiently large integer is the sum of at most s primes ",
+  "source": "https://mathworld.wolfram.com/SchnirelmannsTheorem.html"
+ },
+ {
+  "canonical": "Selberg's Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook SelbergsFormula Selberg's formula gives an asymptotic estimate for a weighted sum over divisors involving the Möbius function ",
+  "source": "https://mathworld.wolfram.com/SelbergsFormula.html"
+ },
+ {
+  "canonical": "Shidlovskii Theorem",
+  "tier": "deep_cut",
+  "detail": "Let f_1(z) , ..., f_m(z) for m>=1 be a set of E-functions that (1) form a solution of the system of differential equations y_k^'=q_(k0)+sum_(j=1)^mq_(kj)y_j",
+  "source": "https://mathworld.wolfram.com/ShidlovskiiTheorem.html"
+ },
+ {
+  "canonical": "Sierpiński's Composite Number Theorem",
+  "tier": "deep_cut",
+  "detail": "As proved by Sierpiński (1960), there exist infinitely many positive odd numbers k such that k·2^n+1 is composite for every n>=1 ",
+  "source": "https://mathworld.wolfram.com/SierpinskisCompositeNumberTheorem.html"
+ },
+ {
+  "canonical": "Sierpiński's Prime Sequence Theorem",
+  "tier": "deep_cut",
+  "detail": "For any M , there exists a t^' such that the sequence n^2+t^', where n=1 , 2, ... contains at least M primes ",
+  "source": "https://mathworld.wolfram.com/SierpinskisPrimeSequenceTheorem.html"
+ },
+ {
+  "canonical": "Solvable Congruence",
+  "tier": "deep_cut",
+  "detail": "A solvable congruence is a congruence that has a solution",
+  "source": "https://mathworld.wolfram.com/SolvableCongruence.html"
+ },
+ {
+  "canonical": "Stern-Stolz Theorem",
+  "tier": "deep_cut",
+  "detail": "The Stern-Stolz theorem is a divergence criterion for a simple continued fraction whose partial denominators have a finite sum of absolute values ",
+  "source": "https://mathworld.wolfram.com/Stern-StolzTheorem.html"
+ },
+ {
+  "canonical": "Strassnitzky's Formula",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook The Machin-like formula 1/4pi=cot^(-1)2+cot^(-1)5+cot^(-1)8",
+  "source": "https://mathworld.wolfram.com/StrassnitzkysFormula.html"
+ },
+ {
+  "canonical": "Thue's Theorem",
+  "tier": "deep_cut",
+  "detail": "If n>1 , (a,n)=1 (i.e., a and n are relatively prime ), and m is the least integer >sqrt(n) , then there exist an x and y such that ay=+/-x (mod n),",
+  "source": "https://mathworld.wolfram.com/ThuesTheorem.html"
+ },
+ {
+  "canonical": "Trichotomy Law",
+  "tier": "deep_cut",
+  "detail": "Every real number is negative , 0, or positive . The law is sometimes stated as \"For arbitrary real numbers a and b , exactly one of the relations a a=b",
+  "source": "https://mathworld.wolfram.com/TrichotomyLaw.html"
+ },
+ {
+  "canonical": "Vandiver's Criteria",
+  "tier": "deep_cut",
+  "detail": "Let p be an irregular prime , and let P=rp+1 be a prime with P Also let t be an integer such that t^3≢1 (mod P )",
+  "source": "https://mathworld.wolfram.com/VandiversCriteria.html"
+ },
+ {
+  "canonical": "Vorobiev's Theorem",
+  "tier": "deep_cut",
+  "detail": "If F_l^2|F_k , then F_l|k , where F_n is a Fibonacci number and a|b means a divides b ",
+  "source": "https://mathworld.wolfram.com/VorobievsTheorem.html"
+ },
+ {
+  "canonical": "Ward's Primality Test",
+  "tier": "deep_cut",
+  "detail": "Let N be an odd integer , and assume there exists a Lucas sequence {U_n} with associated Sylvester cyclotomic numbers {Q_n} such that there is an n>sqrt(N)",
+  "source": "https://mathworld.wolfram.com/WardsPrimalityTest.html"
+ },
+ {
+  "canonical": "Willans' Formula",
+  "tier": "deep_cut",
+  "detail": "Is a prime-generating formula due to Willans (1964) that is defined as follows",
+  "source": "https://mathworld.wolfram.com/WillansFormula.html"
+ },
+ {
+  "canonical": "d'Ocagne's Identity",
+  "tier": "deep_cut",
+  "detail": "Download Wolfram Notebook D'Ocagne's identity is given by F_mF_(n+1)-F_nF_(m+1)=(-1)^nF_(m-n), where F_n is a Fibonacci number ",
+  "source": "https://mathworld.wolfram.com/dOcagnesIdentity.html"
+ },
+ {
+  "canonical": "van der Corput's Theorem",
+  "tier": "deep_cut",
+  "detail": "If for each positive integer h , the sequence {u_(n+h)-u_n} is uniformly distributed (mod 1), then the sequence {u_n} is uniformly distributed (mod 1)",
+  "source": "https://mathworld.wolfram.com/vanderCorputsTheorem.html"
+ }
+]

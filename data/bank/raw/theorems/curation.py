@@ -363,6 +363,245 @@ DETAIL.update({
     "Noether normalization lemma": "Every finitely generated algebra over a field is integral over a polynomial subring.",
 })
 
+# --- combinatorics pass ---
+EXCLUDE.update({
+    # algorithms / CS
+    "A* search algorithm": "algo", "Bellman–Ford algorithm": "algo", "Blossom algorithm": "algo",
+    "Cuthill–McKee algorithm": "algo", "Dijkstra's algorithm": "algo", "Elevator algorithm": "algo",
+    "Floyd–Warshall algorithm": "algo", "Gale–Shapley algorithm": "algo", "Garsia–Wachs algorithm": "algo",
+    "Heap's algorithm": "algo", "Hopcroft–Karp algorithm": "algo", "Hungarian algorithm": "algo",
+    "Hunt–Szymanski algorithm": "algo", "Johnson's algorithm": "algo", "K-way merge algorithm": "algo",
+    "Karger's algorithm": "algo", "Kernighan–Lin algorithm": "algo", "Knuth–Bendix completion algorithm": "algo",
+    "Kosaraju's algorithm": "algo", "Left–right planarity test": "algo", "Leiden algorithm": "algo",
+    "Lemke–Howson algorithm": "algo", "Loopless algorithm": "algo", "Maze generation algorithm": "algo",
+    "Merge algorithm": "algo", "Misra & Gries edge-coloring algorithm": "algo",
+    "Network simplex algorithm": "algo", "Paranoid algorithm": "algo",
+    "Path-based strong component algorithm": "algo", "Petkovšek's algorithm": "algo",
+    "Recursive largest first algorithm": "algo", "Reverse-search algorithm": "algo",
+    "Seidel's algorithm": "algo", "Sequence step algorithm": "algo", "SMAWK algorithm": "algo",
+    "Sorting algorithm": "algo", "Steinhaus–Johnson–Trotter algorithm": "algo",
+    "Stoer–Wagner algorithm": "algo", "Tarjan's strongly connected components algorithm": "algo",
+    "Tompkins–Paige algorithm": "algo", "Xulvi–Brunet–Sokolov algorithm": "algo",
+    "Schuette–Nesbitt formula": "gen-check",
+    # computational problems, not theorems
+    "1-vs-2 cycles problem": "gen", "100 prisoners problem": "gen", "Angel problem": "gen",
+    "Assignment problem": "gen", "Babai's problem": "gen", "Barycentric-sum problem": "gen",
+    "Betweenness problem": "gen", "Bipartite realization problem": "gen",
+    "Canadian traveller problem": "gen", "Capacitated arc routing problem": "gen",
+    "Chinese postman problem": "gen", "Clique problem": "gen", "Congruence lattice problem": "gen",
+    "Degree diameter problem": "gen", "Deterministic rendezvous problem": "gen",
+    "Digraph realization problem": "gen", "Dutch national flag problem": "gen",
+    "Earth–Moon problem": "gen", "Finite lattice representation problem": "gen",
+    "Forbidden subgraph problem": "gen", "Glove problem": "gen", "Graph isomorphism problem": "gen",
+    "Graph realization problem": "gen", "Graph sandwich problem": "gen",
+    "Hadamard's maximal determinant problem": "gen", "Hadwiger–Nelson problem": "gen",
+    "Hamiltonian path problem": "gen", "House allocation problem": "gen",
+    "Induced subgraph isomorphism problem": "gen", "Kirkman's schoolgirl problem": "gen-keep",
+    "Longest path problem": "gen", "Longest repeated substring problem": "gen",
+    "Maximum agreement subtree problem": "gen", "Maximum coverage problem": "gen",
+    "Maximum flow problem": "gen", "Metric k-center": "gen", "Mixed Chinese postman problem": "gen",
+    "Mutilated chessboard problem": "gen", "Necklace problem": "gen", "Newton–Pepys problem": "gen",
+    "Parity problem": "gen", "Pyjama problem": "gen", "Ruzsa–Szemerédi problem": "gen",
+    "Secretary problem": "gen", "Set cover problem": "gen", "Set TSP problem": "gen",
+    "Shortest path problem": "gen", "Social golfer problem": "gen", "Stable matching problem": "gen",
+    "Stable roommates problem": "gen", "Steiner travelling salesman problem": "gen",
+    "Steiner tree problem": "gen", "Subgraph isomorphism problem": "gen", "Suslin's problem": "gen",
+    "Three utilities problem": "gen", "Travelling salesman problem": "gen",
+    "Turán's brick factory problem": "gen", "Weapon-target assignment problem": "gen",
+    "Widest path problem": "gen", "Word problem": "gen", "Word problem for groups": "gen",
+    "Zero-sum problem": "gen", "Knight's tour": "gen", "Josephus problem": "gen-keep",
+    # objects / concepts
+    "Aztec diamond": "obj", "Chordal graph": "obj", "Equitable coloring": "obj", "Graph coloring": "obj",
+    "Identity matrix": "obj", "Planar graph": "obj", "Semi-Thue system": "obj",
+    "Spectral graph theory": "obj", "Squared triangular number": "obj", "Ultrafilter on a set": "obj",
+    "Using the Borsuk-Ulam theorem": "notthm", "Paley construction": "obj",
+    "Metcalfe's law": "field", "Reed's law": "field", "Absorption law": "obj",
+    "Bochner's theorem": "field", "Cantor–Bernstein theorem": "field",
+    # open conjectures
+    "1/3–2/3 conjecture": "conj", "Aanderaa–Karp–Rosenberg conjecture": "conj",
+    "Albertson conjecture": "conj", "Brouwer's conjecture": "conj", "Bunkbed conjecture": "conj",
+    "Cereceda's conjecture": "conj", "Dying percolation conjecture": "conj", "Dyson conjecture": "conj-keep",
+    "Erdős conjecture on arithmetic progressions": "conj", "Erdős sumset conjecture": "conj",
+    "Erdős–Faber–Lovász conjecture": "conj", "Erdős–Hajnal conjecture": "conj",
+    "Erdős–Turán conjecture on additive bases": "conj", "GNRS conjecture": "conj",
+    "Goldberg–Seymour conjecture": "conj", "Gyárfás–Sumner conjecture": "conj", "Hadwiger conjecture": "conj",
+    "Hedetniemi's conjecture": "conj", "Imbalance conjecture": "conj", "Kelmans–Seymour conjecture": "conj",
+    "Nivat's conjecture": "conj", "Read's conjecture": "conj", "Rudin's conjecture": "conj",
+    "Ryser's conjecture": "conj", "Ryser's conjecture on circulant Hadamard matrices": "conj",
+    "Sidorenko's conjecture": "conj", "Singmaster's conjecture": "conj", "Stanley–Wilf conjecture": "conj-keep",
+    "Toida's conjecture": "conj", "Union-closed sets conjecture": "conj", "Vizing's conjecture": "conj",
+    "Williamson conjecture": "conj", "Dinitz–Garg–Goemans conjecture": "conj",
+})
+
+# combinatorics promotions
+TIER.update({
+    "Max-flow min-cut theorem": "schooler", "Pólya enumeration theorem": "rare",
+    "Multinomial theorem": "schooler", "Binomial theorem": "schooler",
+    "Gale–Ryser theorem": "rare", "Perfect graph theorem": "rare", "Strong perfect graph theorem": "rare",
+    "Szemerédi regularity lemma": "rare", "Graph removal lemma": "rare", "Expander mixing lemma": "rare",
+    "Kruskal's tree theorem": "deep_cut", "Robertson–Seymour theorem": "rare",
+    "Fáry's theorem": "rare", "Frucht's theorem": "rare", "Grötzsch's theorem": "rare",
+    "Grinberg's theorem": "rare", "Hanani–Tutte theorem": "rare", "Fleischner's theorem": "rare",
+    "Sensitivity theorem": "rare", "Road coloring theorem": "deep_cut",
+    "Isolation lemma": "rare", "Cobham's theorem": "rare", "Fine and Wilf's theorem": "rare",
+    "Tutte–Berge formula": "rare", "Higman's lemma": "deep_cut", "Zorn's lemma": "schooler",
+    "Well-ordering principle": "schooler", "Teichmüller–Tukey lemma": "deep_cut",
+    "Szpilrajn extension theorem": "deep_cut", "Knaster–Tarski theorem": "rare",
+    "Lagrange inversion theorem": "rare", "Arctic circle theorem": "deep_cut",
+    "Baik–Deift–Johansson theorem": "deep_cut", "Möbius inversion formula": "inbank-nt-skip",
+    "Kőnig's lemma": "rare", "Dickson's lemma": "deep_cut", "Hobby–Rice theorem": "krillion",
+    "Li Shanlan identity": "krillion", "Sun's curious identity": "krillion",
+    "Star of David theorem": "deep_cut", "Theorem on friends and strangers": "deep_cut",
+})
+
+ALIASES.update({
+    "Max-flow min-cut theorem": ["Max flow min cut", "Ford-Fulkerson theorem", "Menger's flow theorem"],
+    "Pólya enumeration theorem": ["Polya enumeration", "Redfield-Pólya theorem", "Pólya's counting theorem"],
+    "Zorn's lemma": ["Zorn lemma"], "Perfect graph theorem": ["Lovász perfect graph theorem"],
+    "Strong perfect graph theorem": ["Chudnovsky-Robertson-Seymour-Thomas theorem", "SPGT"],
+    "Szemerédi regularity lemma": ["Regularity lemma", "Szemeredi regularity lemma"],
+    "Fáry's theorem": ["Fary's theorem", "Wagner-Fáry theorem"],
+    "Road coloring theorem": ["Trahtman's theorem"], "Tutte–Berge formula": ["Tutte-Berge theorem"],
+    "Kőnig's lemma": ["Kőnig's infinity lemma", "König's lemma"],
+    "Hobby–Rice theorem": ["Hobby-Rice necklace theorem"],
+    "Sensitivity theorem": ["Huang's sensitivity theorem"],
+})
+
+DETAIL.update({
+    "Max-flow min-cut theorem": "The maximum value of a flow in a network equals the minimum capacity of a cut.",
+    "Zorn's lemma": "A partially ordered set in which every chain has an upper bound contains a maximal element.",
+    "Kőnig's lemma": "Every infinite locally finite tree (finite branching) has an infinite path.",
+    "Fáry's theorem": "Every simple planar graph can be drawn with straight-line edges.",
+    "Frucht's theorem": "Every finite group is the automorphism group of some finite simple graph.",
+    "Grötzsch's theorem": "Every triangle-free planar graph is 3-colorable.",
+    "Sensitivity theorem": "Huang's theorem: the sensitivity of a Boolean function is at least the square root of its degree.",
+    "Szemerédi regularity lemma": "Every large graph can be partitioned into a bounded number of parts, almost all pairs epsilon-regular.",
+    "Expander mixing lemma": "In a d-regular expander with second eigenvalue lambda, edges between any two vertex sets are within lambda of random expectation.",
+    "Pólya enumeration theorem": "Counts orbits of colorings of an object under a symmetry group via its cycle index polynomial.",
+    "Cobham's theorem": "A sequence automatic in two multiplicatively independent bases is ultimately periodic.",
+    "Fine and Wilf's theorem": "A sequence with periods p and q agreeing on a block of length p+q-gcd(p,q) has period gcd(p,q).",
+    "Tutte–Berge formula": "The maximum matching size of a graph G is (n - max over S of (odd components of G-S minus |S|))/2... in defect form.",
+    "Kruskal's tree theorem": "Finite trees are well-quasi-ordered under topological embedding.",
+    "Robertson–Seymour theorem": "Finite graphs are well-quasi-ordered under the minor relation; every minor-closed property has finitely many forbidden minors.",
+})
+
+# --- number theory pass ---
+EXCLUDE.update({
+    "Möbius inversion formula": "inbank-nt", "Brahmagupta–Fibonacci identity": "inbank-nt",
+    # open conjectures (never proved)
+    "Agoh–Giuga conjecture": "conj", "Andrica's conjecture": "conj", "Bateman–Horn conjecture": "conj",
+    "Birch–Tate conjecture": "conj", "Brocard's conjecture": "conj", "Bunyakovsky conjecture": "conj",
+    "Carmichael's totient function conjecture": "conj", "Casas-Alvero conjecture": "conj",
+    "Collatz conjecture": "conj", "Cramér's conjecture": "conj", "Dickson's conjecture": "conj",
+    "Elliott–Halberstam conjecture": "conj", "Erdős–Straus conjecture": "conj",
+    "Feit–Thompson conjecture": "conj", "Firoozbakht's conjecture": "conj",
+    "Four exponentials conjecture": "conj", "Gilbreath's conjecture": "conj", "Gillies' conjecture": "conj",
+    "Goldbach's conjecture": "conj", "Goormaghtigh conjecture": "conj", "Grimm's conjecture": "conj",
+    "Grothendieck–Katz p-curvature conjecture": "conj", "Lander, Parkin, and Selfridge conjecture": "conj",
+    "Legendre's conjecture": "conj", "Lehmer's totient problem": "conj", "Lemoine's conjecture": "conj",
+    "Littlewood conjecture": "conj", "Local Langlands conjectures": "conj", "Lonely runner conjecture": "conj",
+    "Mahler's 3/2 problem": "conj", "Manin conjecture": "conj", "Mersenne conjectures": "conj",
+    "Mertens conjecture": "conj", "Montgomery's pair correlation conjecture": "conj",
+    "Newman's conjecture": "conj", "Oppermann's conjecture": "conj", "Polignac's conjecture": "conj",
+    "Goldbach's weak conjecture": "conj-keep", "Oppenheim conjecture": "conj-keep",
+    "Hilbert's eleventh problem": "gen", "Hilbert's tenth problem": "gen-keep",
+    # objects / generic articles / problems
+    "Algebraic number field": "obj", "Archimedes's cattle problem": "gen", "Auxiliary function": "obj",
+    "Brahmagupta's problem": "gen", "Constant problem": "gen", "Convergence problem": "gen",
+    "Diophantine approximation": "obj", "Divisor function": "obj", "Euler brick": "obj",
+    "Formula for primes": "gen", "Heegner point": "obj", "Hexagonal tortoise problem": "gen",
+    "Higher residuosity problem": "gen", "Hurwitz problem": "gen", "Large sieve": "obj",
+    "Ménage problem": "gen", "Minimum overlap problem": "gen", "Prouhet–Tarry–Escott problem": "gen",
+    "Quadratic residue": "obj", "Quadratic residuosity problem": "gen", "Primality test": "gen",
+    "Euclidean division": "obj", "Chebyshev's bias": "obj",
+    # algorithms
+    "Cipolla's algorithm": "algo", "Evdokimov's algorithm": "algo", "Itoh–Tsujii inversion algorithm": "algo",
+    "Jacobi–Perron algorithm": "algo", "Luhn algorithm": "algo", "Luhn mod n algorithm": "algo",
+    "Odlyzko–Schönhage algorithm": "algo", "Pocklington's algorithm": "algo",
+})
+
+# number theory promotions
+TIER.update({
+    "Euclid's theorem": "schooler", "Euclid's lemma": "schooler",
+    "Basel problem": "rare", "Lindemann–Weierstrass theorem": "rare", "Gelfond–Schneider theorem": "rare",
+    "Midy's theorem": "rare", "Euclid–Euler theorem": "schooler", "Euler's criterion": "schooler",
+    "Cubic reciprocity": "rare", "Quartic reciprocity": "rare", "Eisenstein reciprocity": "rare",
+    "Hasse–Minkowski theorem": "rare", "Hasse principle": "rare", "Hilbert's irreducibility theorem": "rare",
+    "Chebotarev density theorem": "rare", "Modularity theorem": "rare", "Goodstein's theorem": "rare",
+    "Jacobi triple product": "rare", "Fueter–Pólya theorem": "rare", "Lambek–Moser theorem": "rare",
+    "Moessner's theorem": "deep_cut", "Proizvolov's identity": "rare", "Degen's eight-square identity": "rare",
+    "Pfister's sixteen-square identity": "deep_cut", "Euler's four-square identity": "rare",
+    "Donalson's theorem": "krillion", "Vantieghems theorem": "krillion", "Lochs's theorem": "deep_cut",
+})
+
+ALIASES.update({
+    "Euclid's theorem": ["Infinitude of primes", "Euclid's theorem on primes"],
+    "Basel problem": ["Euler's Basel theorem", "Basel theorem"],
+    "Gelfond–Schneider theorem": ["Gelfond's theorem", "Hilbert's seventh problem theorem"],
+    "Modularity theorem": ["Taniyama-Shimura-Weil conjecture", "Taniyama-Shimura conjecture"],
+    "Lindemann–Weierstrass theorem": ["Lindemann-Weierstrass"],
+    "Chebotarev density theorem": ["Chebotarev's density theorem"],
+    "Goodstein's theorem": ["Goodstein sequence theorem"],
+    "Midy's theorem": ["Midy's theorem on repetends"],
+    "Euclid–Euler theorem": ["Euclid-Euler perfect number theorem"],
+    "Hasse–Minkowski theorem": ["Hasse-Minkowski", "Local-global principle for quadratic forms"],
+})
+
+DETAIL.update({
+    "Euclid's theorem": "There are infinitely many prime numbers.",
+    "Euclid's lemma": "If a prime divides a product, it divides one of the factors.",
+    "Basel problem": "Euler's result: the sum of the reciprocals of the squares is pi^2/6.",
+    "Gelfond–Schneider theorem": "If a is algebraic (not 0 or 1) and b is irrational algebraic, then a^b is transcendental.",
+    "Lindemann–Weierstrass theorem": "For distinct algebraic numbers a_i, the exponentials e^(a_i) are linearly independent over the algebraic numbers.",
+    "Euclid–Euler theorem": "Every even perfect number has the form 2^(p-1)(2^p - 1) with 2^p - 1 a Mersenne prime.",
+    "Midy's theorem": "For prime p and period-2k repetend of a/p, splitting the repetend in halves gives halves summing to all 9s.",
+    "Modularity theorem": "Every elliptic curve over the rationals is modular; the key ingredient of the proof of Fermat's Last Theorem.",
+    "Goodstein's theorem": "Every Goodstein sequence of hereditary base-changing eventually terminates at zero.",
+    "Hasse–Minkowski theorem": "A quadratic form over the rationals represents zero nontrivially iff it does so over every completion.",
+    "Chebotarev density theorem": "The splitting types of primes in a Galois extension occur with densities equal to conjugacy class proportions.",
+    "Fueter–Pólya theorem": "The Cantor pairing function is the essentially unique quadratic polynomial bijection from N^2 to N.",
+    "Lambek–Moser theorem": "The nth term of a sequence and of its complement are related by f(n) + n and F(n) + n inverse-type relations.",
+})
+
+# --- inequalities pass ---
+EXCLUDE.update({
+    "Morse theory": "obj", "Morse inequalities": "ok-check",
+    "Le Cam's theorem": "field", "Sanov's theorem": "field", "Hsu–Robbins–Erdős theorem": "field",
+    "Stein–Strömberg theorem": "field", "Trudinger's theorem": "field", "Saint-Venant's theorem": "field",
+    "Ring lemma": "obj-check",
+})
+TIER.update({
+    "Markov's inequality": "schooler", "Boole's inequality": "schooler", "Hoeffding's inequality": "schooler",
+    "Grönwall's inequality": "rare", "Sobolev inequality": "rare", "Kraft–McMillan inequality": "rare",
+    "Pinsker's inequality": "rare", "Poincaré inequality": "rare", "Fano's inequality": "rare",
+    "Bessel's inequality": "rare", "Hausdorff–Young inequality": "rare", "Khintchine inequality": "rare",
+    "Azuma's inequality": "rare", "McDiarmid's inequality": "rare", "Paley–Zygmund inequality": "rare",
+    "Fatou's lemma": "rare",
+    "Jordan's inequality": "rare", "Weierstrass product inequality": "deep_cut",
+    "Tupper's self-referential formula": "krillion", "Nosarzewska's inequality": "krillion",
+    "Pu's inequality": "krillion", "BRS-inequality": "krillion", "Loewner's torus inequality": "krillion",
+})
+ALIASES.update({
+    "Boole's inequality": ["Union bound", "Boole inequality"],
+    "Hoeffding's inequality": ["Hoeffding", "Hoeffding bound"],
+    "Grönwall's inequality": ["Gronwall's lemma", "Grönwall's lemma", "Gronwall inequality"],
+    "Markov's inequality": ["Markov inequality"],
+    "Fatou's lemma": ["Fatou lemma"],
+    "McDiarmid's inequality": ["Bounded differences inequality", "Azuma-Hoeffding"],
+    "Kraft–McMillan inequality": ["Kraft inequality", "Kraft's inequality"],
+    "Tupper's self-referential formula": ["Tupper's formula", "Tupper formula"],
+})
+DETAIL.update({
+    "Markov's inequality": "For a nonnegative random variable X and a > 0, P(X >= a) <= E[X]/a.",
+    "Boole's inequality": "The union bound: the probability of a union of events is at most the sum of their probabilities.",
+    "Hoeffding's inequality": "Bounds the tail probability of a sum of independent bounded random variables.",
+    "Grönwall's inequality": "A function bounded by the integral of itself times a constant grows at most exponentially.",
+    "Fatou's lemma": "The integral of the liminf of nonnegative measurable functions is at most the liminf of their integrals.",
+    "Jordan's inequality": "For x in [0, pi/2], 2x/pi <= sin x <= x.",
+    "Kraft–McMillan inequality": "A prefix-free binary code with lengths l_i exists iff the sum of 2^(-l_i) is at most 1.",
+    "Tupper's self-referential formula": "An inequality whose pixel plot, at one enormous y-offset, is the formula's own bitmap.",
+})
+
 # ---------- canonical-name overrides (keep disambiguators, fix names) ----------
 CANON_OVERRIDES = {
     "Midpoint theorem (conics)": "Midpoint Theorem (Conics)",

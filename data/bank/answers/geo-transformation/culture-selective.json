@@ -1,0 +1,103 @@
+[
+  {
+    "canonical": "Identity transformation",
+    "tier": "plankton",
+    "detail": "Transformation leaving every point fixed.",
+    "aliases": [
+      "identity map"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Euclidean isometry",
+    "tier": "schooler",
+    "detail": "Distance-preserving transformation of Euclidean space.",
+    "aliases": [
+      "isometry",
+      "rigid motion"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Direct isometry",
+    "tier": "rare",
+    "detail": "Orientation-preserving rigid motion such as a rotation or translation.",
+    "aliases": [
+      "orientation preserving isometry"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Opposite isometry",
+    "tier": "rare",
+    "detail": "Orientation-reversing rigid motion such as a reflection or glide reflection.",
+    "aliases": [
+      "orientation reversing isometry"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Dilation",
+    "tier": "schooler",
+    "detail": "Scaling from a center or about the origin, often used interchangeably with homothety in algebra.",
+    "aliases": [
+      "scaling transformation",
+      "dilatation"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Central projection",
+    "tier": "deep_cut",
+    "detail": "Projection through a fixed center from one plane or line onto another.",
+    "aliases": [
+      "perspective projection"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Parallel projection",
+    "tier": "deep_cut",
+    "detail": "Projection along parallel rays, preserving parallelism and ratios on parallel lines.",
+    "aliases": [
+      "affine projection"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Oblique projection",
+    "tier": "deep_cut",
+    "detail": "Parallel projection whose rays are not perpendicular to the image plane.",
+    "aliases": [],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Inversion in a sphere",
+    "tier": "deep_cut",
+    "detail": "Three-dimensional analogue of circle inversion with respect to a sphere.",
+    "aliases": [
+      "spherical inversion",
+      "sphere inversion"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Rotoreflection",
+    "tier": "deep_cut",
+    "detail": "Three-dimensional improper rotation composed of rotation and reflection in a perpendicular plane.",
+    "aliases": [
+      "improper rotation",
+      "rotation reflection"
+    ],
+    "source": "standard mathematical literature"
+  },
+  {
+    "canonical": "Screw displacement",
+    "tier": "deep_cut",
+    "detail": "Three-dimensional rigid motion combining rotation about an axis with translation along it.",
+    "aliases": [
+      "screw motion"
+    ],
+    "source": "standard mathematical literature"
+  }
+]

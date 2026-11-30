@@ -6,6 +6,18 @@
   "source": "https://en.wikipedia.org/wiki/2-factor_theorem"
  },
  {
+  "canonical": "Abel's Binomial Theorem",
+  "tier": "deep_cut",
+  "detail": "Abel's binomial theorem, is a mathematical identity involving sums of binomial coefficients",
+  "source": "https://en.wikipedia.org/wiki/Abel's_binomial_theorem"
+ },
+ {
+  "canonical": "Addition Principle",
+  "tier": "deep_cut",
+  "detail": "The addition principle or rule of sum is a basic counting principle",
+  "source": "https://en.wikipedia.org/wiki/Addition_principle"
+ },
+ {
   "canonical": "Ahlswede-Daykin Inequality",
   "tier": "deep_cut",
   "detail": "The Ahlswede–Daykin inequality (Ahlswede & Daykin 1978), also known as the four functions theorem (or inequality), is a correlation-type inequality for four…",
@@ -15,19 +27,40 @@
   ]
  },
  {
-  "canonical": "Aztec Diamond",
+  "canonical": "Ahlswede-Khachatrian Theorem",
   "tier": "deep_cut",
-  "detail": "In combinatorial mathematics, an Aztec diamond of order n consists of all squares of a square lattice whose centers (x,y) satisfy |x| + |y| ≤ n",
-  "source": "https://en.wikipedia.org/wiki/Aztec_diamond",
-  "aliases": [
-   "Aztec Diamond Theorem"
-  ]
+  "detail": "In extremal set theory, the Ahlswede–Khachatrian theorem generalizes the Erdős–Ko–Rado theorem to t-intersecting families",
+  "source": "https://en.wikipedia.org/wiki/Ahlswede–Khachatrian_theorem"
+ },
+ {
+  "canonical": "Ajtai-Komlós-Tusnády Theorem",
+  "tier": "deep_cut",
+  "detail": "The Ajtai–Komlós–Tusnády theorem (also known as the AKT optimal matching theorem) is a result in probabilistic combinatorics",
+  "source": "https://en.wikipedia.org/wiki/Ajtai–Komlós–Tusnády_theorem"
+ },
+ {
+  "canonical": "Algorithmic Lovász Local Lemma",
+  "tier": "deep_cut",
+  "detail": "In theoretical computer science, the algorithmic Lovász local lemma gives an algorithmic way of constructing objects that obey a system of constraints",
+  "source": "https://en.wikipedia.org/wiki/Algorithmic_Lovász_local_lemma"
+ },
+ {
+  "canonical": "Arctic Circle Theorem",
+  "tier": "deep_cut",
+  "detail": "The arctic circle theorem is a result in probability theory and combinatorics concerning random domino tilings of large Aztec diamonds",
+  "source": "https://en.wikipedia.org/wiki/Arctic_circle_theorem"
  },
  {
   "canonical": "Baik-Deift-Johansson Theorem",
   "tier": "deep_cut",
   "detail": "The Baik–Deift–Johansson theorem is a result from probabilistic combinatorics",
   "source": "https://en.wikipedia.org/wiki/Baik–Deift–Johansson_theorem"
+ },
+ {
+  "canonical": "Baker-Campbell-Hausdorff Formula",
+  "tier": "deep_cut",
+  "detail": "The Baker–Campbell–Hausdorff formula gives a value of Z that solves the equation eXeY=eZ for possibly noncommutative X and Y in the Lie algebra of a Lie group",
+  "source": "https://en.wikipedia.org/wiki/Baker–Campbell–Hausdorff_formula"
  },
  {
   "canonical": "Baranyai's Theorem",
@@ -42,6 +75,12 @@
   "source": "https://en.wikipedia.org/wiki/Beck–Fiala_theorem"
  },
  {
+  "canonical": "Bekić's Theorem",
+  "tier": "deep_cut",
+  "detail": "In computability theory, Bekić's theorem or Bekić's lemma is a theorem about fixed-points",
+  "source": "https://en.wikipedia.org/wiki/Bekić's_theorem"
+ },
+ {
   "canonical": "Berge's Theorem",
   "tier": "deep_cut",
   "detail": "A matching M in a graph G is maximum (contains the largest possible number of edges) if and only if there is no augmenting path (a path that starts and ends…",
@@ -51,10 +90,22 @@
   ]
  },
  {
+  "canonical": "Binomial Theorem",
+  "tier": "schooler",
+  "detail": "In elementary algebra, the binomial theorem (or binomial expansion) describes the algebraic expansion of powers of a binomial",
+  "source": "https://en.wikipedia.org/wiki/Binomial_theorem"
+ },
+ {
   "canonical": "Blow-Up Lemma",
   "tier": "deep_cut",
   "detail": "The blow-up lemma, proved by János Komlós, Gábor N. Sárközy, and Endre Szemerédi in 1997, is an important result in extremal graph theory, particularly within…",
   "source": "https://en.wikipedia.org/wiki/Blow-up_lemma"
+ },
+ {
+  "canonical": "Bochner's Theorem",
+  "tier": "deep_cut",
+  "detail": "Bochner's theorem is a characterization theorem of certain families of orthogonal polynomials as polynomial solutions to Sturm–Liouville problems",
+  "source": "https://en.wikipedia.org/wiki/Bochner's_theorem_(orthogonal_polynomials)"
  },
  {
   "canonical": "Bondy's Theorem",
@@ -67,6 +118,12 @@
   "tier": "deep_cut",
   "detail": "The Boolean Pythagorean triples problem is a problem from Ramsey theory about whether the positive integers can be colored red and blue so that no Pythagorean…",
   "source": "https://en.wikipedia.org/wiki/Boolean_Pythagorean_triples_problem"
+ },
+ {
+  "canonical": "Boolean Prime Ideal Theorem",
+  "tier": "deep_cut",
+  "detail": "Ideals in a Boolean algebra can be extended to prime ideals",
+  "source": "https://en.wikipedia.org/wiki/Boolean_prime_ideal_theorem"
  },
  {
   "canonical": "Bourbaki-Witt Theorem",
@@ -96,24 +153,39 @@
   "source": "https://en.wikipedia.org/wiki/Cantor's_isomorphism_theorem"
  },
  {
+  "canonical": "Carlson's Theorem",
+  "tier": "deep_cut",
+  "detail": "Carlson's theorem is a uniqueness theorem which was discovered by Fritz David Carlson",
+  "source": "https://en.wikipedia.org/wiki/Carlson's_theorem"
+ },
+ {
+  "canonical": "Carr-Madan Formula",
+  "tier": "deep_cut",
+  "detail": "The analytical solution of the European option price can be obtained once the explicit form of the characteristic function of log⁡ST,",
+  "source": "https://en.wikipedia.org/wiki/Carr–Madan_formula"
+ },
+ {
+  "canonical": "Cayley's Theorem",
+  "tier": "deep_cut",
+  "detail": "Every group G is isomorphic to a subgroup of a symmetric group",
+  "source": "https://en.wikipedia.org/wiki/Cayley's_theorem"
+ },
+ {
   "canonical": "Cederbaum's Maximum Flow Theorem",
   "tier": "deep_cut",
   "detail": "Cederbaum's theorem defines hypothetical analog electrical networks which will automatically produce a solution to the minimum s–t cut problem",
   "source": "https://en.wikipedia.org/wiki/Cederbaum's_maximum_flow_theorem"
  },
  {
-  "canonical": "Chordal Graph",
+  "canonical": "Clausen's Formula",
   "tier": "deep_cut",
-  "detail": "In the mathematical area of graph theory, a chordal graph is one",
-  "source": "https://en.wikipedia.org/wiki/Chordal_graph",
-  "aliases": [
-   "Dirac's Theorem on Chordal Graphs"
-  ]
+  "detail": "Found by Thomas Clausen (1828), expresses the square of a Gaussian hypergeometric series as a generalized hypergeometric series",
+  "source": "https://en.wikipedia.org/wiki/Clausen's_formula"
  },
  {
   "canonical": "Cobham's Theorem",
-  "tier": "deep_cut",
-  "detail": "Cobham's theorem is a theorem in combinatorics on words that has important connections with number theory, notably transcendental numbers, and automata theory",
+  "tier": "rare",
+  "detail": "A sequence automatic in two multiplicatively independent bases is ultimately periodic.",
   "source": "https://en.wikipedia.org/wiki/Cobham's_theorem"
  },
  {
@@ -135,10 +207,22 @@
   "source": "https://en.wikipedia.org/wiki/Courcelle's_theorem"
  },
  {
+  "canonical": "Crossing Number Inequality",
+  "tier": "deep_cut",
+  "detail": "In the mathematics of graph drawing, the crossing number inequality or crossing lemma gives a lower bound on the minimum number of edge crossings in a plane…",
+  "source": "https://en.wikipedia.org/wiki/Crossing_number_inequality"
+ },
+ {
   "canonical": "Dejean's Theorem",
   "tier": "deep_cut",
   "detail": "Dejean's theorem (formerly Dejean's conjecture) is a statement about repetitions in infinite strings of symbols",
   "source": "https://en.wikipedia.org/wiki/Dejean's_theorem"
+ },
+ {
+  "canonical": "Deletion-Contraction Formula",
+  "tier": "deep_cut",
+  "detail": "A deletion-contraction formula / recursion is any formula of the following recursive form: f(G)=f(G∖e)+f(G/e)",
+  "source": "https://en.wikipedia.org/wiki/Deletion–contraction_formula"
  },
  {
   "canonical": "Dickson's Lemma",
@@ -156,21 +240,30 @@
   ]
  },
  {
+  "canonical": "Dixon's Identity",
+  "tier": "deep_cut",
+  "detail": "Dixon's identity (or Dixon's theorem or Dixon's formula) is any of several different but closely related identities proved",
+  "source": "https://en.wikipedia.org/wiki/Dixon's_identity"
+ },
+ {
+  "canonical": "Dobiński's Formula",
+  "tier": "deep_cut",
+  "detail": "The nth Bell number Bn, the number of partitions of a set of size n, equals Bn=1e∑k=0∞knk!, where e denotes Euler's number",
+  "source": "https://en.wikipedia.org/wiki/Dobiński's_formula"
+ },
+ {
+  "canonical": "Dushnik-Miller Theorem",
+  "tier": "deep_cut",
+  "detail": "The Dushnik–Miller theorem is a result in order theory stating that every countably infinite linear order has a non-identity order embedding into itself",
+  "source": "https://en.wikipedia.org/wiki/Dushnik–Miller_theorem"
+ },
+ {
   "canonical": "Dyson Conjecture",
   "tier": "deep_cut",
   "detail": "The Dyson conjecture (Freeman Dyson 1962) is a conjecture about the constant term of certain Laurent polynomials, proved independently in 1962 by Wilson",
   "source": "https://en.wikipedia.org/wiki/Dyson_conjecture",
   "aliases": [
    "Zeilberger-Bressoud Theorem"
-  ]
- },
- {
-  "canonical": "Equitable Coloring",
-  "tier": "deep_cut",
-  "detail": "An equitable coloring is an assignment of colors to the vertices of an undirected graph, in such a way that No two adjacent vertices have the same color",
-  "source": "https://en.wikipedia.org/wiki/Equitable_coloring",
-  "aliases": [
-   "Hajnal-Szemerédi Theorem"
   ]
  },
  {
@@ -210,12 +303,6 @@
   "source": "https://en.wikipedia.org/wiki/Erdős–Rado_theorem"
  },
  {
-  "canonical": "Erdős-Tetali Theorem",
-  "tier": "deep_cut",
-  "detail": "The Erdős–Tetali theorem is an existence theorem concerning economical additive bases of every order",
-  "source": "https://en.wikipedia.org/wiki/Erdős–Tetali_theorem"
- },
- {
   "canonical": "Even Circuit Theorem",
   "tier": "deep_cut",
   "detail": "The even circuit theorem is a result of Paul Erdős",
@@ -223,19 +310,46 @@
  },
  {
   "canonical": "Expander Mixing Lemma",
-  "tier": "deep_cut",
-  "detail": "The edges of certain d-regular graphs are evenly distributed throughout the graph",
+  "tier": "rare",
+  "detail": "In a d-regular expander with second eigenvalue lambda, edges between any two vertex sets are within lambda of random expectation.",
   "source": "https://en.wikipedia.org/wiki/Expander_mixing_lemma"
  },
  {
-  "canonical": "Fine and Wilf's Theorem",
+  "canonical": "Exponential Formula",
   "tier": "deep_cut",
-  "detail": "Fine and Wilf's theorem is a fundamental result describing what happens when a long-enough word has two different periods (i.e., distances",
+  "detail": "The exponential generating function for structures on finite sets is the exponential of the exponential generating function for connected structures",
+  "source": "https://en.wikipedia.org/wiki/Exponential_formula"
+ },
+ {
+  "canonical": "Faà di Bruno's Formula",
+  "tier": "deep_cut",
+  "detail": "Faà di Bruno's formula is an identity in mathematics generalizing the chain rule to higher derivatives",
+  "source": "https://en.wikipedia.org/wiki/Faà_di_Bruno's_formula"
+ },
+ {
+  "canonical": "Fine and Wilf's Theorem",
+  "tier": "rare",
+  "detail": "A sequence with periods p and q agreeing on a block of length p+q-gcd(p,q) has period gcd(p,q).",
   "source": "https://en.wikipedia.org/wiki/Fine_and_Wilf's_theorem"
  },
  {
-  "canonical": "Fleischner's Theorem",
+  "canonical": "Fixed-Point Lemma for Normal Functions",
   "tier": "deep_cut",
+  "detail": "The fixed-point lemma for normal functions is a basic result in axiomatic set theory stating that any normal function has arbitrarily large fixed points (Levy…",
+  "source": "https://en.wikipedia.org/wiki/Fixed-point_lemma_for_normal_functions",
+  "aliases": [
+   "Fixed-Point Lemma"
+  ]
+ },
+ {
+  "canonical": "Fixed-Point Theorem",
+  "tier": "deep_cut",
+  "detail": "A fixed-point theorem is a result saying that a function F will have at least one fixed point (a point x",
+  "source": "https://en.wikipedia.org/wiki/Fixed-point_theorem"
+ },
+ {
+  "canonical": "Fleischner's Theorem",
+  "tier": "rare",
   "detail": "Fleischner's theorem gives a sufficient condition for a graph to contain a Hamiltonian cycle",
   "source": "https://en.wikipedia.org/wiki/Fleischner's_theorem"
  },
@@ -253,8 +367,8 @@
  },
  {
   "canonical": "Frucht's Theorem",
-  "tier": "deep_cut",
-  "detail": "Frucht's theorem is a result in algebraic graph theory, conjectured by Dénes Kőnig in 1936 and proved by Robert Frucht in 1939",
+  "tier": "rare",
+  "detail": "Every finite group is the automorphism group of some finite simple graph.",
   "source": "https://en.wikipedia.org/wiki/Frucht's_theorem"
  },
  {
@@ -265,13 +379,17 @@
  },
  {
   "canonical": "Fáry's Theorem",
-  "tier": "deep_cut",
-  "detail": "Any simple, planar graph can be drawn without crossings so that its edges are straight line segments",
-  "source": "https://en.wikipedia.org/wiki/Fáry's_theorem"
+  "tier": "rare",
+  "detail": "Every simple planar graph can be drawn with straight-line edges.",
+  "source": "https://en.wikipedia.org/wiki/Fáry's_theorem",
+  "aliases": [
+   "Fary's theorem",
+   "Wagner-Fáry theorem"
+  ]
  },
  {
   "canonical": "Gale-Ryser Theorem",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "The Gale–Ryser theorem is a result in graph theory and combinatorial matrix theory, two branches of combinatorics",
   "source": "https://en.wikipedia.org/wiki/Gale–Ryser_theorem"
  },
@@ -280,6 +398,12 @@
   "tier": "deep_cut",
   "detail": "The Gallai–Hasse–Roy–Vitaver theorem is a form of duality between the colorings of the vertices of a given undirected graph and the orientations of its edges",
   "source": "https://en.wikipedia.org/wiki/Gallai–Hasse–Roy–Vitaver_theorem"
+ },
+ {
+  "canonical": "Gamas's Theorem",
+  "tier": "deep_cut",
+  "detail": "Gamas's theorem is a result in multilinear algebra which states the necessary and sufficient conditions for a tensor symmetrized by an irreducible…",
+  "source": "https://en.wikipedia.org/wiki/Gamas's_theorem"
  },
  {
   "canonical": "Geiringer-Laman Theorem",
@@ -306,17 +430,8 @@
   "source": "https://en.wikipedia.org/wiki/Graham–Rothschild_theorem"
  },
  {
-  "canonical": "Graph Coloring",
-  "tier": "deep_cut",
-  "detail": "Graph coloring is a methodic assignment of labels traditionally called \"colors\" to elements of a graph",
-  "source": "https://en.wikipedia.org/wiki/Graph_coloring",
-  "aliases": [
-   "Mycielski's Theorem"
-  ]
- },
- {
   "canonical": "Graph Removal Lemma",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "When a graph contains few copies of a given subgraph, then all of the copies can be eliminated by removing a small number of edges",
   "source": "https://en.wikipedia.org/wiki/Graph_removal_lemma"
  },
@@ -328,15 +443,27 @@
  },
  {
   "canonical": "Grinberg's Theorem",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "Grinberg's theorem is a necessary condition for a planar graph to contain a Hamiltonian cycle, based on the lengths of its face cycles",
   "source": "https://en.wikipedia.org/wiki/Grinberg's_theorem"
  },
  {
   "canonical": "Grötzsch's Theorem",
-  "tier": "deep_cut",
-  "detail": "In the mathematical field of graph theory, Grötzsch's theorem is the statement that every triangle-free planar graph can be colored with only three colors",
+  "tier": "rare",
+  "detail": "Every triangle-free planar graph is 3-colorable.",
   "source": "https://en.wikipedia.org/wiki/Grötzsch's_theorem"
+ },
+ {
+  "canonical": "Hadwiger Conjecture",
+  "tier": "deep_cut",
+  "detail": "The Hadwiger conjecture states that if G is loopless and has no Kt minor then its chromatic number satisfies χ(G)<t",
+  "source": "https://en.wikipedia.org/wiki/Hadwiger_conjecture_(graph_theory)"
+ },
+ {
+  "canonical": "Hahn Embedding Theorem",
+  "tier": "deep_cut",
+  "detail": "Especially in the area of abstract algebra dealing with ordered structures on abelian groups, the Hahn embedding theorem gives a simple description of all…",
+  "source": "https://en.wikipedia.org/wiki/Hahn_embedding_theorem"
  },
  {
   "canonical": "Halin's Grid Theorem",
@@ -358,7 +485,7 @@
  },
  {
   "canonical": "Hanani-Tutte Theorem",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "In topological graph theory, the Hanani–Tutte theorem is a result on the parity of edge crossings in a graph drawing",
   "source": "https://en.wikipedia.org/wiki/Hanani–Tutte_theorem"
  },
@@ -378,10 +505,37 @@
   ]
  },
  {
+  "canonical": "Heine's Identity",
+  "tier": "deep_cut",
+  "detail": "Named after Eduard Heine, is a Fourier expansion of a reciprocal square root: 1z−cos⁡ψ=2π∑m=−∞∞Qm−12(z)eimψ,",
+  "source": "https://en.wikipedia.org/wiki/Heine's_identity"
+ },
+ {
   "canonical": "Higman's Lemma",
   "tier": "deep_cut",
   "detail": "The set Σ∗ of finite sequences over a finite alphabet Σ, as partially ordered by the subsequence relation, is a well partial order",
   "source": "https://en.wikipedia.org/wiki/Higman's_lemma"
+ },
+ {
+  "canonical": "Hobby-Rice Theorem",
+  "tier": "krillion",
+  "detail": "And in particular the necklace splitting problem, the Hobby–Rice theorem is a result that is useful in establishing the existence of certain solutions",
+  "source": "https://en.wikipedia.org/wiki/Hobby–Rice_theorem",
+  "aliases": [
+   "Hobby-Rice necklace theorem"
+  ]
+ },
+ {
+  "canonical": "Holland's Embedding Theorem",
+  "tier": "deep_cut",
+  "detail": "Holland's embedding theorem is a representation theorem in the theory of lattice-ordered groups",
+  "source": "https://en.wikipedia.org/wiki/Holland's_embedding_theorem"
+ },
+ {
+  "canonical": "Hypergeometric Identity",
+  "tier": "deep_cut",
+  "detail": "Hypergeometric identities are equalities involving sums over hypergeometric terms, i.e. the coefficients occurring in hypergeometric series",
+  "source": "https://en.wikipedia.org/wiki/Hypergeometric_identity"
  },
  {
   "canonical": "Hypergraph Removal Lemma",
@@ -390,10 +544,34 @@
   "source": "https://en.wikipedia.org/wiki/Hypergraph_removal_lemma"
  },
  {
+  "canonical": "Isolation Lemma",
+  "tier": "rare",
+  "detail": "In theoretical computer science, the term isolation lemma (or isolating lemma) refers to randomized algorithms that reduce the number of solutions",
+  "source": "https://en.wikipedia.org/wiki/Isolation_lemma"
+ },
+ {
+  "canonical": "Josephus Problem",
+  "tier": "deep_cut",
+  "detail": "In computer science and mathematics, the Josephus problem (or Josephus permutation) is a theoretical problem related to a certain counting-out game",
+  "source": "https://en.wikipedia.org/wiki/Josephus_problem"
+ },
+ {
+  "canonical": "Kahn-Kalai Conjecture",
+  "tier": "deep_cut",
+  "detail": "The Kahn–Kalai conjecture, also known as the expectation threshold conjecture or more recently the Park-Pham Theorem, was a conjecture in the field of graph…",
+  "source": "https://en.wikipedia.org/wiki/Kahn–Kalai_conjecture"
+ },
+ {
   "canonical": "Kelly's Lemma",
   "tier": "deep_cut",
   "detail": "For a stationary continuous-time Markov chain, a process defined as the time-reversed process has the same stationary distribution as the forward-time process",
   "source": "https://en.wikipedia.org/wiki/Kelly's_lemma"
+ },
+ {
+  "canonical": "Kirkman's Schoolgirl Problem",
+  "tier": "deep_cut",
+  "detail": "Kirkman's schoolgirl problem is a problem in combinatorics proposed by Thomas Penyngton Kirkman in 1850 as Query VI in The Lady's and Gentleman's Diary (pg.48)",
+  "source": "https://en.wikipedia.org/wiki/Kirkman's_schoolgirl_problem"
  },
  {
   "canonical": "Kleene Fixed-Point Theorem",
@@ -403,18 +581,9 @@
  },
  {
   "canonical": "Knaster-Tarski Theorem",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "In the mathematical areas of order and lattice theory, the Knaster–Tarski theorem, states the following: Let (L, ≤) be a complete lattice and let f : L → L",
   "source": "https://en.wikipedia.org/wiki/Knaster–Tarski_theorem"
- },
- {
-  "canonical": "Knight's Tour",
-  "tier": "deep_cut",
-  "detail": "A knight's tour is a sequence of moves of a knight on a chessboard such that the knight visits every square exactly once",
-  "source": "https://en.wikipedia.org/wiki/Knight's_tour",
-  "aliases": [
-   "Schwenk's Theorem"
-  ]
  },
  {
   "canonical": "Kotzig's Theorem",
@@ -425,7 +594,7 @@
  {
   "canonical": "Kruskal's Tree Theorem",
   "tier": "deep_cut",
-  "detail": "The set of finite trees over a well-quasi-ordered set of labels is itself well-quasi-ordered under homeomorphic embedding",
+  "detail": "Finite trees are well-quasi-ordered under topological embedding.",
   "source": "https://en.wikipedia.org/wiki/Kruskal's_tree_theorem"
  },
  {
@@ -436,9 +605,13 @@
  },
  {
   "canonical": "Kőnig's Lemma",
-  "tier": "deep_cut",
-  "detail": "Kőnig's lemma or Kőnig's infinity lemma is a theorem in graph theory due to the Hungarian mathematician Dénes Kőnig who published it in 1927",
-  "source": "https://en.wikipedia.org/wiki/Kőnig's_lemma"
+  "tier": "rare",
+  "detail": "Every infinite locally finite tree (finite branching) has an infinite path.",
+  "source": "https://en.wikipedia.org/wiki/Kőnig's_lemma",
+  "aliases": [
+   "Kőnig's infinity lemma",
+   "König's lemma"
+  ]
  },
  {
   "canonical": "Labelled Enumeration Theorem",
@@ -448,9 +621,27 @@
  },
  {
   "canonical": "Lagrange Inversion Theorem",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "Also known as the Lagrange–Bürmann formula, gives the Taylor series expansion of the inverse function of an analytic function",
   "source": "https://en.wikipedia.org/wiki/Lagrange_inversion_theorem"
+ },
+ {
+  "canonical": "Laver's Theorem",
+  "tier": "deep_cut",
+  "detail": "Order embeddability of countable total orders is a well-quasi-ordering",
+  "source": "https://en.wikipedia.org/wiki/Laver's_theorem"
+ },
+ {
+  "canonical": "Law of Trichotomy",
+  "tier": "deep_cut",
+  "detail": "Every real number is either positive, negative, or zero",
+  "source": "https://en.wikipedia.org/wiki/Law_of_trichotomy"
+ },
+ {
+  "canonical": "Left-Right Planarity Test",
+  "tier": "deep_cut",
+  "detail": "The left-right planarity test or de Fraysseix–Rosenstiehl planarity criterion is a characterization of planar graphs based on the properties",
+  "source": "https://en.wikipedia.org/wiki/Left-right_planarity_test"
  },
  {
   "canonical": "Leftover Hash Lemma",
@@ -459,16 +650,81 @@
   "source": "https://en.wikipedia.org/wiki/Leftover_hash_lemma"
  },
  {
+  "canonical": "Legendre's Formula",
+  "tier": "deep_cut",
+  "detail": "Legendre's formula gives an expression for the exponent of the largest power of a prime p that divides the factorial n!. It is named after Adrien-Marie Legendre",
+  "source": "https://en.wikipedia.org/wiki/Legendre's_formula"
+ },
+ {
+  "canonical": "Levi's Lemma",
+  "tier": "deep_cut",
+  "detail": "In theoretical computer science and mathematics, especially in the area of combinatorics on words, the Levi lemma states that, for all strings u, v, x and y…",
+  "source": "https://en.wikipedia.org/wiki/Levi's_lemma"
+ },
+ {
+  "canonical": "Li Shanlan Identity",
+  "tier": "krillion",
+  "detail": "The Li Shanlan identity (also called Li Shanlan's summation formula) is a certain combinatorial identity attributed to the nineteenth century Chinese…",
+  "source": "https://en.wikipedia.org/wiki/Li_Shanlan_identity"
+ },
+ {
   "canonical": "Littlewood-Offord Problem",
   "tier": "deep_cut",
   "detail": "In the mathematical field of combinatorial geometry, the Littlewood–Offord problem is the problem of determining the number of subsums of a set of vectors…",
   "source": "https://en.wikipedia.org/wiki/Littlewood–Offord_problem"
  },
  {
-  "canonical": "Max-Flow Min-Cut Theorem",
+  "canonical": "Lubell-Yamamoto-Meshalkin Inequality",
   "tier": "deep_cut",
-  "detail": "In a flow network, the maximum amount of flow passing from the source to the sink is equal to the total weight of the edges in a minimum cut, i.e.",
-  "source": "https://en.wikipedia.org/wiki/Max-flow_min-cut_theorem"
+  "detail": "In combinatorial mathematics, the Lubell–Yamamoto–Meshalkin inequality, more commonly known as the LYM inequality, is an inequality on the sizes of sets",
+  "source": "https://en.wikipedia.org/wiki/Lubell–Yamamoto–Meshalkin_inequality"
+ },
+ {
+  "canonical": "Lévy-Steinitz Theorem",
+  "tier": "deep_cut",
+  "detail": "The Lévy–Steinitz theorem identifies the set of values to which sums of rearrangements of an infinite series of vectors in Rn can converge",
+  "source": "https://en.wikipedia.org/wiki/Lévy–Steinitz_theorem"
+ },
+ {
+  "canonical": "Mac Lane's Planarity Criterion",
+  "tier": "deep_cut",
+  "detail": "Mac Lane's planarity criterion is a characterisation of planar graphs in terms of their cycle spaces, named after Saunders Mac Lane who published it in 1937",
+  "source": "https://en.wikipedia.org/wiki/Mac_Lane's_planarity_criterion"
+ },
+ {
+  "canonical": "Mahler's Theorem",
+  "tier": "deep_cut",
+  "detail": "Introduced by Kurt Mahler (1958), expresses any continuous p-adic function as an infinite series of certain special polynomials",
+  "source": "https://en.wikipedia.org/wiki/Mahler's_theorem"
+ },
+ {
+  "canonical": "Mantel Test",
+  "tier": "deep_cut",
+  "detail": "The Mantel test, is a statistical test of the correlation between two matrices",
+  "source": "https://en.wikipedia.org/wiki/Mantel_test"
+ },
+ {
+  "canonical": "Markowsky's Theorem",
+  "tier": "deep_cut",
+  "detail": "Markowsky's theorem states: every chain-complete poset is a dcpo",
+  "source": "https://en.wikipedia.org/wiki/Markowsky's_theorem"
+ },
+ {
+  "canonical": "Matsushima's Formula",
+  "tier": "deep_cut",
+  "detail": "Introduced by Matsushima (1967), is a formula for the Betti numbers of a quotient of a symmetric space G/H by a discrete group, in terms of unitary…",
+  "source": "https://en.wikipedia.org/wiki/Matsushima's_formula"
+ },
+ {
+  "canonical": "Max-Flow Min-Cut Theorem",
+  "tier": "schooler",
+  "detail": "The maximum value of a flow in a network equals the minimum capacity of a cut.",
+  "source": "https://en.wikipedia.org/wiki/Max-flow_min-cut_theorem",
+  "aliases": [
+   "Max flow min cut",
+   "Ford-Fulkerson theorem",
+   "Menger's flow theorem"
+  ]
  },
  {
   "canonical": "Milliken's Tree Theorem",
@@ -483,28 +739,49 @@
   "source": "https://en.wikipedia.org/wiki/Milliken–Taylor_theorem"
  },
  {
-  "canonical": "Mutilated Chessboard Problem",
+  "canonical": "Monotone Class Theorem",
   "tier": "deep_cut",
-  "detail": "The mutilated chessboard problem is a tiling puzzle posed by Max Black in 1946 that asks: Suppose a standard 8×8 chessboard (or checkerboard) has two…",
-  "source": "https://en.wikipedia.org/wiki/Mutilated_chessboard_problem",
-  "aliases": [
-   "Gomory's Theorem"
-  ]
+  "detail": "The monotone class theorem connects monotone classes and 𝜎-algebras",
+  "source": "https://en.wikipedia.org/wiki/Monotone_class_theorem"
  },
  {
-  "canonical": "Paley Construction",
+  "canonical": "Mostowski Collapse Lemma",
   "tier": "deep_cut",
-  "detail": "The Paley construction is a method for constructing Hadamard matrices using finite fields",
-  "source": "https://en.wikipedia.org/wiki/Paley_construction",
-  "aliases": [
-   "Paley's Theorem"
-  ]
+  "detail": "In mathematical logic, the Mostowski collapse lemma, also known as the Shepherdson–Mostowski collapse, is a theorem of set theory introduced by Andrzej…",
+  "source": "https://en.wikipedia.org/wiki/Mostowski_collapse_lemma"
+ },
+ {
+  "canonical": "Multinomial Theorem",
+  "tier": "schooler",
+  "detail": "The multinomial theorem describes how to expand a power of a sum in terms of powers of the terms in that sum",
+  "source": "https://en.wikipedia.org/wiki/Multinomial_theorem"
+ },
+ {
+  "canonical": "Multiplication Theorem",
+  "tier": "deep_cut",
+  "detail": "The multiplication theorem is a certain type of identity obeyed by many special functions related to the gamma function",
+  "source": "https://en.wikipedia.org/wiki/Multiplication_theorem"
+ },
+ {
+  "canonical": "Newman's Lemma",
+  "tier": "deep_cut",
+  "detail": "In theoretical computer science, specifically in term rewriting, Newman's lemma, also commonly called the diamond lemma, is a criterion to prove",
+  "source": "https://en.wikipedia.org/wiki/Newman's_lemma"
+ },
+ {
+  "canonical": "Pataraia's Theorem",
+  "tier": "deep_cut",
+  "detail": "Pataraia's theorem states each order-preserving map f:P→P for an inductive poset P admits a least fixed point,",
+  "source": "https://en.wikipedia.org/wiki/Pataraia's_theorem"
  },
  {
   "canonical": "Perfect Graph Theorem",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "An undirected graph is perfect if and only if its complement graph is also perfect",
-  "source": "https://en.wikipedia.org/wiki/Perfect_graph_theorem"
+  "source": "https://en.wikipedia.org/wiki/Perfect_graph_theorem",
+  "aliases": [
+   "Lovász perfect graph theorem"
+  ]
  },
  {
   "canonical": "Piling-Up Lemma",
@@ -513,25 +790,27 @@
   "source": "https://en.wikipedia.org/wiki/Piling-up_lemma"
  },
  {
-  "canonical": "Planar Graph",
-  "tier": "deep_cut",
-  "detail": "A planar graph is a graph that can be embedded in the plane, i.e., it can be drawn on the plane in such a way that its edges intersect only at their endpoints",
-  "source": "https://en.wikipedia.org/wiki/Planar_graph",
-  "aliases": [
-   "Kuratowski's Reduction Theorem"
-  ]
- },
- {
   "canonical": "Planar Separator Theorem",
   "tier": "deep_cut",
   "detail": "Any planar graph can be split into smaller pieces by removing a small number of vertices",
   "source": "https://en.wikipedia.org/wiki/Planar_separator_theorem"
  },
  {
-  "canonical": "Pólya Enumeration Theorem",
+  "canonical": "Plünnecke-Ruzsa Inequality",
   "tier": "deep_cut",
-  "detail": "The Pólya enumeration theorem, also known as the Redfield–Pólya theorem and Pólya counting, is a theorem in combinatorics that both follows from",
-  "source": "https://en.wikipedia.org/wiki/Pólya_enumeration_theorem"
+  "detail": "The Plünnecke–Ruzsa inequality is an inequality that bounds the size of various sumsets of a set B, given that there is another set A so that A+B is not much…",
+  "source": "https://en.wikipedia.org/wiki/Plünnecke–Ruzsa_inequality"
+ },
+ {
+  "canonical": "Pólya Enumeration Theorem",
+  "tier": "rare",
+  "detail": "Counts orbits of colorings of an object under a symmetry group via its cycle index polynomial.",
+  "source": "https://en.wikipedia.org/wiki/Pólya_enumeration_theorem",
+  "aliases": [
+   "Polya enumeration",
+   "Redfield-Pólya theorem",
+   "Pólya's counting theorem"
+  ]
  },
  {
   "canonical": "Pósa's Theorem",
@@ -540,16 +819,31 @@
   "source": "https://en.wikipedia.org/wiki/Pósa's_theorem"
  },
  {
+  "canonical": "Q-Vandermonde Identity",
+  "tier": "deep_cut",
+  "detail": "The q-Vandermonde identity is a q-analogue of the Chu–Vandermonde identity",
+  "source": "https://en.wikipedia.org/wiki/Q-Vandermonde_identity"
+ },
+ {
   "canonical": "Radon's Theorem",
   "tier": "rare",
   "detail": "Any d+2 points in R^d can be split into two disjoint subsets whose convex hulls intersect.",
   "source": "https://en.wikipedia.org/wiki/Radon's_theorem"
  },
  {
+  "canonical": "Riemann Series Theorem",
+  "tier": "deep_cut",
+  "detail": "If an infinite series of real numbers is conditionally convergent, then its terms can be arranged in a permutation so that the new series converges",
+  "source": "https://en.wikipedia.org/wiki/Riemann_series_theorem"
+ },
+ {
   "canonical": "Road Coloring Theorem",
   "tier": "deep_cut",
   "detail": "Known previously as the road coloring conjecture, deals with synchronized instructions",
-  "source": "https://en.wikipedia.org/wiki/Road_coloring_theorem"
+  "source": "https://en.wikipedia.org/wiki/Road_coloring_theorem",
+  "aliases": [
+   "Trahtman's theorem"
+  ]
  },
  {
   "canonical": "Robbins' Theorem",
@@ -559,9 +853,21 @@
  },
  {
   "canonical": "Robertson-Seymour Theorem",
-  "tier": "deep_cut",
-  "detail": "The undirected graphs, partially ordered by the graph minor relationship, form a well-quasi-ordering",
+  "tier": "rare",
+  "detail": "Finite graphs are well-quasi-ordered under the minor relation; every minor-closed property has finitely many forbidden minors.",
   "source": "https://en.wikipedia.org/wiki/Robertson–Seymour_theorem"
+ },
+ {
+  "canonical": "Rothe-Hagen Identity",
+  "tier": "deep_cut",
+  "detail": "The Rothe–Hagen identity is a mathematical identity valid for all complex numbers (x,y,z) except",
+  "source": "https://en.wikipedia.org/wiki/Rothe–Hagen_identity"
+ },
+ {
+  "canonical": "Ruzsa Triangle Inequality",
+  "tier": "deep_cut",
+  "detail": "Also known as the Ruzsa difference triangle inequality to differentiate it from some of its variants, bounds the size of the difference of two sets in terms…",
+  "source": "https://en.wikipedia.org/wiki/Ruzsa_triangle_inequality"
  },
  {
   "canonical": "Schnyder's Theorem",
@@ -570,27 +876,18 @@
   "source": "https://en.wikipedia.org/wiki/Schnyder's_theorem"
  },
  {
+  "canonical": "Schuette-Nesbitt Formula",
+  "tier": "deep_cut",
+  "detail": "The Schuette–Nesbitt formula is a generalization of the inclusion–exclusion principle",
+  "source": "https://en.wikipedia.org/wiki/Schuette–Nesbitt_formula"
+ },
+ {
   "canonical": "Sensitivity Theorem",
-  "tier": "deep_cut",
-  "detail": "The sensitivity of a Boolean function f:{0,1}n→{0,1} is at least the square root of its degree, thus settling a conjecture posed by Nisan and Szegedy in 1992",
-  "source": "https://en.wikipedia.org/wiki/Sensitivity_theorem"
- },
- {
-  "canonical": "Spectral Graph Theory",
-  "tier": "deep_cut",
-  "detail": "Spectral graph theory is the study of the properties of a graph in relationship to the characteristic polynomial, eigenvalues",
-  "source": "https://en.wikipedia.org/wiki/Spectral_graph_theory",
+  "tier": "rare",
+  "detail": "Huang's theorem: the sensitivity of a Boolean function is at least the square root of its degree.",
+  "source": "https://en.wikipedia.org/wiki/Sensitivity_theorem",
   "aliases": [
-   "Perlis Theorem"
-  ]
- },
- {
-  "canonical": "Squared Triangular Number",
-  "tier": "deep_cut",
-  "detail": "The sum of the first n cubes is the square of the nth triangular number",
-  "source": "https://en.wikipedia.org/wiki/Squared_triangular_number",
-  "aliases": [
-   "Nicomachus's Theorem"
+   "Huang's sensitivity theorem"
   ]
  },
  {
@@ -598,6 +895,12 @@
   "tier": "deep_cut",
   "detail": "A certain functional equation is satisfied by the integer-point generating function of a rational cone and the generating function of the cone's interior",
   "source": "https://en.wikipedia.org/wiki/Stanley's_reciprocity_theorem"
+ },
+ {
+  "canonical": "Stanley-Wilf Conjecture",
+  "tier": "deep_cut",
+  "detail": "The Stanley–Wilf conjecture, formulated independently by Richard P",
+  "source": "https://en.wikipedia.org/wiki/Stanley–Wilf_conjecture"
  },
  {
   "canonical": "Star of David Theorem",
@@ -616,9 +919,19 @@
  },
  {
   "canonical": "Strong Perfect Graph Theorem",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "The strong perfect graph theorem is a forbidden graph characterization of the perfect graphs as being exactly the graphs that have neither odd holes…",
-  "source": "https://en.wikipedia.org/wiki/Strong_perfect_graph_theorem"
+  "source": "https://en.wikipedia.org/wiki/Strong_perfect_graph_theorem",
+  "aliases": [
+   "Chudnovsky-Robertson-Seymour-Thomas theorem",
+   "SPGT"
+  ]
+ },
+ {
+  "canonical": "Sun's Curious Identity",
+  "tier": "krillion",
+  "detail": "Sun's curious identity is the following identity involving binomial coefficients, first established by Zhi-Wei Sun in 2002…",
+  "source": "https://en.wikipedia.org/wiki/Sun's_curious_identity"
  },
  {
   "canonical": "Symmetric Hypergraph Theorem",
@@ -628,9 +941,13 @@
  },
  {
   "canonical": "Szemerédi Regularity Lemma",
-  "tier": "deep_cut",
-  "detail": "A graph can be partitioned into a bounded number of parts so that the edges between parts are regular (in the sense defined below)",
-  "source": "https://en.wikipedia.org/wiki/Szemerédi_regularity_lemma"
+  "tier": "rare",
+  "detail": "Every large graph can be partitioned into a bounded number of parts, almost all pairs epsilon-regular.",
+  "source": "https://en.wikipedia.org/wiki/Szemerédi_regularity_lemma",
+  "aliases": [
+   "Regularity lemma",
+   "Szemeredi regularity lemma"
+  ]
  },
  {
   "canonical": "Szemerédi-Trotter Theorem",
@@ -645,10 +962,25 @@
   "source": "https://en.wikipedia.org/wiki/Szpilrajn_extension_theorem"
  },
  {
+  "canonical": "Teichmüller-Tukey Lemma",
+  "tier": "deep_cut",
+  "detail": "Every nonempty collection of finite character has a maximal element with respect to inclusion",
+  "source": "https://en.wikipedia.org/wiki/Teichmüller–Tukey_lemma",
+  "aliases": [
+   "Tukey's Lemma"
+  ]
+ },
+ {
   "canonical": "Theorem on Friends and Strangers",
   "tier": "deep_cut",
   "detail": "The theorem on friends and strangers is a mathematical theorem in an area of mathematics called Ramsey theory",
   "source": "https://en.wikipedia.org/wiki/Theorem_on_friends_and_strangers"
+ },
+ {
+  "canonical": "Topkis's Theorem",
+  "tier": "deep_cut",
+  "detail": "In mathematical economics, Topkis's theorem is a result that is useful for establishing comparative statics",
+  "source": "https://en.wikipedia.org/wiki/Topkis's_theorem"
  },
  {
   "canonical": "Tutte Homotopy Theorem",
@@ -660,21 +992,27 @@
   "canonical": "Tutte's Theorem on Hamiltonian Cycles",
   "tier": "deep_cut",
   "detail": "Every 4-vertex-connected planar graph has a Hamiltonian cycle",
-  "source": "https://en.wikipedia.org/wiki/Tutte's_theorem_on_Hamiltonian_cycles"
+  "source": "https://en.wikipedia.org/wiki/Tutte's_theorem_on_Hamiltonian_cycles",
+  "aliases": [
+   "Tutte's Theorem"
+  ]
  },
  {
   "canonical": "Tutte's Theorem on Perfect Matchings",
   "tier": "deep_cut",
   "detail": "In the mathematical discipline of graph theory, the Tutte theorem, is a characterization of finite undirected graphs with perfect matchings",
-  "source": "https://en.wikipedia.org/wiki/Tutte's_theorem_on_perfect_matchings"
+  "source": "https://en.wikipedia.org/wiki/Tutte's_theorem_on_perfect_matchings",
+  "aliases": [
+   "Tutte's Theorem"
+  ]
  },
  {
-  "canonical": "Ultrafilter on a Set",
-  "tier": "deep_cut",
-  "detail": "In the mathematical field of set theory, an ultrafilter on a set X is a maximal filter on the set X",
-  "source": "https://en.wikipedia.org/wiki/Ultrafilter_on_a_set",
+  "canonical": "Tutte-Berge Formula",
+  "tier": "rare",
+  "detail": "The maximum matching size of a graph G is (n - max over S of (odd components of G-S minus |S|))/2... in defect form.",
+  "source": "https://en.wikipedia.org/wiki/Tutte–Berge_formula",
   "aliases": [
-   "Ultrafilter Lemma"
+   "Tutte-Berge theorem"
   ]
  },
  {
@@ -682,6 +1020,12 @@
   "tier": "deep_cut",
   "detail": "Cyclic polytopes have the largest possible number of faces among all convex polytopes with a given dimension and number of vertices",
   "source": "https://en.wikipedia.org/wiki/Upper_bound_theorem"
+ },
+ {
+  "canonical": "Using the Borsuk-Ulam Theorem",
+  "tier": "deep_cut",
+  "detail": "Using the Borsuk–Ulam Theorem: Lectures on Topological Methods in Combinatorics and Geometry is a graduate-level mathematics textbook in topological…",
+  "source": "https://en.wikipedia.org/wiki/Using_the_Borsuk–Ulam_Theorem"
  },
  {
   "canonical": "Veblen's Theorem",
@@ -696,16 +1040,40 @@
   "source": "https://en.wikipedia.org/wiki/Wagner's_theorem"
  },
  {
+  "canonical": "Well-Ordering Principle",
+  "tier": "schooler",
+  "detail": "Every non-empty subset of nonnegative integers contains a least element",
+  "source": "https://en.wikipedia.org/wiki/Well-ordering_principle"
+ },
+ {
+  "canonical": "Whipple Formulae",
+  "tier": "deep_cut",
+  "detail": "Whipple's transformation for Legendre functions, arise from a general expression, concerning associated Legendre functions",
+  "source": "https://en.wikipedia.org/wiki/Whipple_formulae"
+ },
+ {
   "canonical": "Whitney's Planarity Criterion",
   "tier": "deep_cut",
   "detail": "Whitney's planarity criterion is a matroid-theoretic characterization of planar graphs, named after Hassler Whitney",
   "source": "https://en.wikipedia.org/wiki/Whitney's_planarity_criterion"
  },
  {
+  "canonical": "Word Problem",
+  "tier": "deep_cut",
+  "detail": "In computational mathematics, a word problem is the problem of deciding whether two given expressions are equivalent with respect to a set of rewriting…",
+  "source": "https://en.wikipedia.org/wiki/Word_problem_(mathematics)"
+ },
+ {
   "canonical": "XYZ Inequality",
   "tier": "deep_cut",
   "detail": "In combinatorial mathematics, the XYZ inequality, also called the Fishburn–Shepp inequality, is an inequality for the number of linear extensions of finite…",
   "source": "https://en.wikipedia.org/wiki/XYZ_inequality"
+ },
+ {
+  "canonical": "Xulvi-Brunet-Sokolov Algorithm",
+  "tier": "deep_cut",
+  "detail": "Xulvi-Brunet and Sokolov's algorithm generates networks with chosen degree correlations",
+  "source": "https://en.wikipedia.org/wiki/Xulvi-Brunet–Sokolov_algorithm"
  },
  {
   "canonical": "Yao's Test",
@@ -717,12 +1085,12 @@
   ]
  },
  {
-  "canonical": "Zero-Sum Problem",
-  "tier": "deep_cut",
-  "detail": "Zero-sum problems are certain kinds of combinatorial problems about the structure of a finite abelian group",
-  "source": "https://en.wikipedia.org/wiki/Zero-sum_problem",
+  "canonical": "Zorn's Lemma",
+  "tier": "schooler",
+  "detail": "A partially ordered set in which every chain has an upper bound contains a maximal element.",
+  "source": "https://en.wikipedia.org/wiki/Zorn's_lemma",
   "aliases": [
-   "Erdős-Ginzburg-Ziv Theorem"
+   "Zorn lemma"
   ]
  }
 ]
