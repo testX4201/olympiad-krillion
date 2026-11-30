@@ -21,7 +21,9 @@
       "tier": "plankton",
       "aliases": [
         "sum of digits rule",
-        "divisibility by 9"
+        "divisibility by 9",
+        "digit sum mod 3",
+        "rule of 3"
       ],
       "detail": "A number is divisible by 3 (or 9) iff the sum of its base-10 digits is."
     },
@@ -29,7 +31,9 @@
       "canonical": "Divisibility by 11",
       "tier": "plankton",
       "aliases": [
-        "alternating sum of digits"
+        "alternating sum of digits",
+        "alternating digit sum",
+        "rule of 11"
       ],
       "detail": "A number is divisible by 11 iff the alternating sum of its digits is divisible by 11."
     },
@@ -62,7 +66,8 @@
       "canonical": "Cross Multiplication",
       "tier": "plankton",
       "aliases": [
-        "cross-multiplying"
+        "cross-multiplying",
+        "cross multiply"
       ],
       "detail": "a/b = c/d ⇔ ad = bc."
     },
@@ -70,7 +75,8 @@
       "canonical": "Squaring Numbers Ending in 5",
       "tier": "too_clever",
       "aliases": [
-        "ending in 5 trick"
+        "ending in 5 trick",
+        "(10a+5)^2"
       ],
       "detail": "(10a + 5)² = 100a(a + 1) + 25 — e.g. 85² = (8×9)25 = 7225!"
     },
@@ -121,7 +127,8 @@
       "canonical": "Synthetic Division",
       "tier": "too_clever",
       "aliases": [
-        "horner's method"
+        "horner's method",
+        "horner scheme"
       ],
       "detail": "Compact tabular polynomial division by (x − c)."
     },
@@ -166,7 +173,9 @@
       "tier": "schooler",
       "aliases": [
         "ancient egyptian multiplication",
-        "binary exponentiation"
+        "binary exponentiation",
+        "egyptian multiplication",
+        "halving and doubling"
       ],
       "detail": "Halving one factor and doubling the other to multiply in binary."
     },
@@ -175,7 +184,8 @@
       "tier": "schooler",
       "aliases": [
         "gelosia multiplication",
-        "chinese grid multiplication"
+        "chinese grid multiplication",
+        "gelosia method"
       ],
       "detail": "Diagonal-sum grid method for multi-digit multiplication."
     },
@@ -200,7 +210,8 @@
       "canonical": "Karatsuba Multiplication",
       "tier": "rare",
       "aliases": [
-        "karatsuba trick"
+        "karatsuba trick",
+        "karatsuba algorithm"
       ],
       "detail": "Multiplying two n-digit numbers with only 3 half-size multiplications instead of 4!"
     },
@@ -279,9 +290,139 @@
       "tier": "plankton",
       "aliases": [
         "11s trick",
-        "multiply by 11"
+        "multiply by 11",
+        "11 multiplication trick"
       ],
       "detail": "Insert the sum of digits in the middle: 35 × 11 = 3(3+5)5 = 385!"
+    },
+    {
+      "canonical": "Divisibility by 2",
+      "tier": "plankton",
+      "aliases": [
+        "even last digit",
+        "rule of 2"
+      ],
+      "detail": "Last digit is 0, 2, 4, 6, or 8."
+    },
+    {
+      "canonical": "Divisibility by 4",
+      "tier": "plankton",
+      "aliases": [
+        "last two digits mod 4",
+        "rule of 4"
+      ],
+      "detail": "Number formed by the last two digits is divisible by 4."
+    },
+    {
+      "canonical": "Divisibility by 5",
+      "tier": "plankton",
+      "aliases": [
+        "ends in 0 or 5",
+        "rule of 5"
+      ],
+      "detail": "Last digit is 0 or 5."
+    },
+    {
+      "canonical": "Divisibility by 6",
+      "tier": "plankton",
+      "aliases": [
+        "rule of 6"
+      ],
+      "detail": "Divisible by both 2 and 3."
+    },
+    {
+      "canonical": "Divisibility by 7",
+      "tier": "too_clever",
+      "aliases": [
+        "rule of 7",
+        "double last digit"
+      ],
+      "detail": "Subtract twice the last digit from the truncated prefix (or use alternating 3-digit blocks mod 1001!)."
+    },
+    {
+      "canonical": "Divisibility by 8",
+      "tier": "plankton",
+      "aliases": [
+        "last three digits mod 8",
+        "rule of 8"
+      ],
+      "detail": "Last three digits form a multiple of 8."
+    },
+    {
+      "canonical": "Divisibility by 10",
+      "tier": "plankton",
+      "aliases": [
+        "ends in 0",
+        "rule of 10"
+      ],
+      "detail": "Last digit is 0."
+    },
+    {
+      "canonical": "Divisibility by 12",
+      "tier": "plankton",
+      "aliases": [
+        "rule of 12"
+      ],
+      "detail": "Divisible by both 3 and 4."
+    },
+    {
+      "canonical": "Divisibility by 25",
+      "tier": "plankton",
+      "aliases": [
+        "ends in 00 25 50 75"
+      ],
+      "detail": "Last two digits are 00, 25, 50, or 75."
+    },
+    {
+      "canonical": "Difference of Squares Trick",
+      "tier": "plankton",
+      "aliases": [
+        "(a+b)(a-b) mental math"
+      ],
+      "detail": "Multiply 47 × 53 as 50² − 3² = 2491 in one second!"
+    },
+    {
+      "canonical": "Gauss Pairing Trick",
+      "tier": "plankton",
+      "aliases": [
+        "pairing first and last",
+        "gauss pairing"
+      ],
+      "detail": "Pair 1 + 100, 2 + 99, … to sum arithmetic series instantly!"
+    },
+    {
+      "canonical": "Units Digit Cycle",
+      "tier": "too_clever",
+      "aliases": [
+        "last digit cycle",
+        "last digit mod 10"
+      ],
+      "detail": "Powers a^n repeat their last digit every 1, 2, or 4 steps!"
+    },
+    {
+      "canonical": "Euclidean Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "repeated subtraction gcd"
+      ],
+      "detail": "gcd(a, b) = gcd(b, a mod b)."
+    },
+    {
+      "canonical": "Divisibility by 37",
+      "tier": "rare",
+      "aliases": [
+        "rule of 37",
+        "999 trick"
+      ],
+      "detail": "37 × 27 = 999 ⇒ sum 3-digit blocks to test divisibility by 27 and 37!"
+    },
+    {
+      "canonical": "Doomsday Algorithm",
+      "tier": "krillion",
+      "aliases": [
+        "conway doomsday rule"
+      ],
+      "detail": "John Conway's mental-math algorithm for finding the day of the week of ANY date in seconds!"
     }
   ]
 }

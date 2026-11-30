@@ -73,5 +73,23 @@
     ],
     "detail": "Meme configuration contributed by i3435 in Evan Chen's 'Lemmas in AoPS Geometry'.",
     "source": "https://web.evanchen.cc/handouts/GeoSlang/GeoSlang.pdf"
+  },
+  {
+    "canonical": "Ptolemy's Theorem",
+    "tier": "plankton",
+    "aliases": [
+      "ptolemy"
+    ],
+    "detail": "In a cyclic quadrilateral ABCD, AC · BD = AB · CD + BC · DA.",
+    "source": "https://artofproblemsolving.com/wiki/index.php/Ptolemy%27s_Theorem"
+  },
+  {
+    "canonical": "Angle Bisector Theorem",
+    "tier": "plankton",
+    "aliases": [
+      "internal angle bisector theorem"
+    ],
+    "detail": "An angle bisector divides the opposite side in the ratio of the adjacent sides AB/AC = BD/DC.",
+    "source": "https://artofproblemsolving.com/wiki/index.php/Angle_Bisector_Theorem"
   }
 ]

@@ -42,7 +42,8 @@
       "detail": "A fully occupied infinite hotel can still accommodate infinitely many new guests.",
       "aliases": [
         "Hilbert's paradox of the Grand Hotel",
-        "Grand Hotel"
+        "Grand Hotel",
+        "infinite hotel"
       ]
     },
     {
@@ -59,7 +60,8 @@
       "detail": "Achilles and the tortoise: infinitely many subdivisions can have finite sum.",
       "aliases": [
         "Zeno",
-        "Achilles and the tortoise"
+        "Achilles and the tortoise",
+        "dichotomy paradox"
       ]
     },
     {
@@ -67,7 +69,8 @@
       "tier": "schooler",
       "detail": "A trend appearing in every group reverses when the groups are combined.",
       "aliases": [
-        "Simpson"
+        "Simpson",
+        "yule-simpson effect"
       ]
     },
     {
@@ -99,7 +102,8 @@
       "tier": "rare",
       "detail": "Random chord of a circle has probability 1/2, 1/3, or 1/4 depending on the distribution.",
       "aliases": [
-        "Bertrand"
+        "Bertrand",
+        "bertrand chord paradox"
       ]
     },
     {
@@ -107,7 +111,8 @@
       "tier": "rare",
       "detail": "Adding a fast road to a traffic network can increase travel time for everyone.",
       "aliases": [
-        "Braess"
+        "Braess",
+        "braess paradox"
       ]
     },
     {
@@ -116,7 +121,8 @@
       "detail": "Naive expected-value calculation seems to say you should always switch envelopes.",
       "aliases": [
         "Two envelopes",
-        "Two envelopes problem"
+        "Two envelopes problem",
+        "exchange paradox"
       ]
     },
     {
@@ -124,7 +130,8 @@
       "tier": "rare",
       "detail": "Decision theory puzzle involving a near-perfect predictor and two boxes.",
       "aliases": [
-        "Newcomb"
+        "Newcomb",
+        "newcomb's problem"
       ]
     },
     {
@@ -132,7 +139,8 @@
       "tier": "deep_cut",
       "detail": "Alternating between two losing games can produce a winning strategy.",
       "aliases": [
-        "Parrondo"
+        "Parrondo",
+        "two losing games make a winning game"
       ]
     },
     {
@@ -148,7 +156,8 @@
       "tier": "deep_cut",
       "detail": "Two cubics intersect in 9 points, yet 9 points uniquely determine a cubic.",
       "aliases": [
-        "Cramer"
+        "Cramer",
+        "euler-cramer paradox"
       ]
     },
     {
@@ -162,14 +171,18 @@
     {
       "canonical": "Coastline Paradox",
       "tier": "deep_cut",
-      "detail": "Measured length of a fractal coastline diverges as the ruler shrinks."
+      "detail": "Measured length of a fractal coastline diverges as the ruler shrinks.",
+      "aliases": [
+        "mandelbrot coastline"
+      ]
     },
     {
       "canonical": "Skolem's Paradox",
       "tier": "krillion",
       "detail": "Every consistent first-order set theory has a countable model despite proving uncountable sets exist.",
       "aliases": [
-        "Skolem"
+        "Skolem",
+        "lowenheim-skolem paradox"
       ]
     },
     {
@@ -199,7 +212,11 @@
     {
       "canonical": "Liar Paradox",
       "tier": "plankton",
-      "detail": "'This statement is false' — self-referential truth paradox."
+      "detail": "'This statement is false' — self-referential truth paradox.",
+      "aliases": [
+        "epimenides paradox",
+        "this sentence is false"
+      ]
     },
     {
       "canonical": "Sleeping Beauty Problem",
@@ -211,9 +228,108 @@
       "tier": "rare",
       "aliases": [
         "unexpected hanging",
-        "surprise examination paradox"
+        "surprise examination paradox",
+        "surprise test paradox"
       ],
       "detail": "Backward-induction paradox about a surprise exam/hanging that cannot happen on Friday, yet still surprises."
+    },
+    {
+      "canonical": "Monty Hall Paradox",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Switching doors doubles your win probability from 1/3 to 2/3."
+    },
+    {
+      "canonical": "Friendship Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "friends have more friends"
+      ],
+      "detail": "In any graph, your friends have on average more friends than you do (Cauchy-Schwarz / ∑ d² ≥ (∑ d)²/n)!"
+    },
+    {
+      "canonical": "Boy or Girl Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "two child problem",
+        "tuesday birthday problem"
+      ],
+      "detail": "Exact conditioning changes the probability from 1/2 to 1/3 (or 13/27 if born on Tuesday!)."
+    },
+    {
+      "canonical": "Potato Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "99 percent water potato"
+      ],
+      "detail": "100 lb of 99%-water potatoes drying to 98% water weighs ONLY 50 lb!"
+    },
+    {
+      "canonical": "Missing Square Puzzle",
+      "tier": "plankton",
+      "aliases": [
+        "curry's paradox",
+        "64 = 65 paradox"
+      ],
+      "detail": "Rearranging triangle pieces seems to create a 1×1 hole — the 'hypotenuse' is actually bent!"
+    },
+    {
+      "canonical": "All Horses Are the Same Color",
+      "tier": "too_clever",
+      "aliases": [
+        "horse paradox",
+        "polya horse induction"
+      ],
+      "detail": "Classic induction fallacy where the n = 1 → n = 2 step has zero overlap!"
+    },
+    {
+      "canonical": "All Triangles Are Isosceles",
+      "tier": "schooler",
+      "aliases": [
+        "isosceles triangle fallacy"
+      ],
+      "detail": "Lewis Carroll's geometric proof fallacy hiding an intersection point that actually lies outside the triangle!"
+    },
+    {
+      "canonical": "1 = 2 Fallacy",
+      "tier": "plankton",
+      "aliases": [
+        "division by zero fallacy",
+        "0 = 1 fallacy"
+      ],
+      "detail": "Canceling (a − b) when a = b secretly divides by zero."
+    },
+    {
+      "canonical": "Galileo's Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "squares and integers bijection"
+      ],
+      "detail": "There are just as many perfect squares as positive integers, even though squares are a tiny subset!"
+    },
+    {
+      "canonical": "Inspection Paradox",
+      "tier": "rare",
+      "aliases": [
+        "waiting time paradox",
+        "bus paradox"
+      ],
+      "detail": "Arriving at a random time makes you disproportionately likely to land in a LONGER interval!"
+    },
+    {
+      "canonical": "Condorcet Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "voting paradox",
+        "arrow's paradox"
+      ],
+      "detail": "Majority preferences can cycle A > B > C > A even when every voter is completely rational!"
+    },
+    {
+      "canonical": "Smale's Paradox",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "A sphere in R³ can be smoothly turned inside-out without creasing or pinching!"
     }
   ]
 }

@@ -22,18 +22,26 @@
       "tier": "plankton",
       "detail": "Probability-weighted average E[X] of a random variable.",
       "aliases": [
-        "Expectation"
+        "Expectation",
+        "mean"
       ]
     },
     {
       "canonical": "Variance",
       "tier": "plankton",
-      "detail": "Var(X) = E[(X - mu)^2] = E[X^2] - E[X]^2."
+      "detail": "Var(X) = E[(X - mu)^2] = E[X^2] - E[X]^2.",
+      "aliases": [
+        "var(x)"
+      ]
     },
     {
       "canonical": "Standard Deviation",
       "tier": "plankton",
-      "detail": "Square root of variance, sigma."
+      "detail": "Square root of variance, sigma.",
+      "aliases": [
+        "sigma",
+        "std dev"
+      ]
     },
     {
       "canonical": "Linearity of Expectation",
@@ -61,7 +69,10 @@
     {
       "canonical": "Conditional Probability",
       "tier": "too_clever",
-      "detail": "P(A | B) = P(A and B) / P(B)."
+      "detail": "P(A | B) = P(A and B) / P(B).",
+      "aliases": [
+        "p(a|b)"
+      ]
     },
     {
       "canonical": "Law of Total Probability",
@@ -71,22 +82,35 @@
     {
       "canonical": "Markov Chain",
       "tier": "schooler",
-      "detail": "Memoryless stochastic process where next state depends only on current state."
+      "detail": "Memoryless stochastic process where next state depends only on current state.",
+      "aliases": [
+        "markov process",
+        "transition matrix"
+      ]
     },
     {
       "canonical": "Random Walk",
       "tier": "schooler",
-      "detail": "Successive random steps on Z, Z^d, or a graph."
+      "detail": "Successive random steps on Z, Z^d, or a graph.",
+      "aliases": [
+        "drunkard's walk"
+      ]
     },
     {
       "canonical": "Markov's Inequality",
       "tier": "schooler",
-      "detail": "P(X >= a) <= E[X]/a for nonnegative X."
+      "detail": "P(X >= a) <= E[X]/a for nonnegative X.",
+      "aliases": [
+        "markov bound"
+      ]
     },
     {
       "canonical": "Chebyshev's Inequality",
       "tier": "schooler",
-      "detail": "P(|X - mu| >= k sigma) <= 1/k^2."
+      "detail": "P(|X - mu| >= k sigma) <= 1/k^2.",
+      "aliases": [
+        "chebyshev bound"
+      ]
     },
     {
       "canonical": "Coupon Collector's Problem",
@@ -101,7 +125,10 @@
     {
       "canonical": "Gambler's Ruin",
       "tier": "rare",
-      "detail": "Hitting probabilities for a 1D random walk with absorbing barriers."
+      "detail": "Hitting probabilities for a 1D random walk with absorbing barriers.",
+      "aliases": [
+        "absorption probability"
+      ]
     },
     {
       "canonical": "Chernoff Bound",
@@ -111,12 +138,19 @@
     {
       "canonical": "Covariance",
       "tier": "rare",
-      "detail": "Cov(X, Y) = E[(X - E[X])(Y - E[Y])]."
+      "detail": "Cov(X, Y) = E[(X - E[X])(Y - E[Y])].",
+      "aliases": [
+        "correlation",
+        "pearson correlation"
+      ]
     },
     {
       "canonical": "Borel-Cantelli Lemma",
       "tier": "deep_cut",
-      "detail": "If sum P(A_n) < infinity, then infinitely many A_n occur with probability 0."
+      "detail": "If sum P(A_n) < infinity, then infinitely many A_n occur with probability 0.",
+      "aliases": [
+        "zero-one law"
+      ]
     },
     {
       "canonical": "Optional Stopping Theorem",
@@ -177,6 +211,122 @@
         "homogeneous poisson process"
       ],
       "detail": "Continuous-time counting process with independent exponentially distributed inter-arrival times."
+    },
+    {
+      "canonical": "Sample Space",
+      "tier": "plankton",
+      "aliases": [
+        "outcome space"
+      ],
+      "detail": "Set Ω of all possible outcomes of a random experiment."
+    },
+    {
+      "canonical": "Independent Events",
+      "tier": "plankton",
+      "aliases": [
+        "independence"
+      ],
+      "detail": "P(A ∩ B) = P(A) P(B)."
+    },
+    {
+      "canonical": "Mutually Exclusive",
+      "tier": "plankton",
+      "aliases": [
+        "disjoint events"
+      ],
+      "detail": "Events that cannot both happen: P(A ∩ B) = 0."
+    },
+    {
+      "canonical": "Random Variable",
+      "tier": "plankton",
+      "aliases": [
+        "discrete random variable",
+        "continuous random variable"
+      ],
+      "detail": "Numerical function defined on a sample space."
+    },
+    {
+      "canonical": "Normal Distribution",
+      "tier": "plankton",
+      "aliases": [
+        "gaussian distribution",
+        "bell curve"
+      ],
+      "detail": "Symmetric continuous bell curve governed by μ and σ."
+    },
+    {
+      "canonical": "Binomial Distribution",
+      "tier": "plankton",
+      "aliases": [
+        "bernoulli trials"
+      ],
+      "detail": "Number of successes in n independent coin flips of probability p."
+    },
+    {
+      "canonical": "Geometric Distribution",
+      "tier": "too_clever",
+      "aliases": [
+        "waiting time distribution"
+      ],
+      "detail": "Number of independent trials until the first success (mean 1/p)."
+    },
+    {
+      "canonical": "Poisson Distribution",
+      "tier": "too_clever",
+      "aliases": [
+        "poisson"
+      ],
+      "detail": "Rare-event count distribution P(X = k) = e^{−λ} λ^k / k!."
+    },
+    {
+      "canonical": "Uniform Distribution",
+      "tier": "plankton",
+      "aliases": [
+        "equally likely"
+      ],
+      "detail": "All outcomes in an interval or finite set have equal probability."
+    },
+    {
+      "canonical": "Indicator Variable",
+      "tier": "too_clever",
+      "aliases": [
+        "indicator random variable"
+      ],
+      "detail": "0-1 variable turning counting problems into effortless expected-value sums!"
+    },
+    {
+      "canonical": "Memoryless Property",
+      "tier": "schooler",
+      "aliases": [
+        "lack of memory"
+      ],
+      "detail": "P(X > s + t | X > s) = P(X > t) — unique to Geometric and Exponential distributions!"
+    },
+    {
+      "canonical": "Coupon Collector Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "coupon collector"
+      ],
+      "detail": "Expected draws to collect all n distinct coupons is n H_n ≈ n ln n!"
+    },
+    {
+      "canonical": "Probability Generating Function",
+      "tier": "schooler",
+      "aliases": [
+        "pgf",
+        "moment generating function"
+      ],
+      "detail": "G(x) = ∑ P(X = k) x^k — derivatives at 1 give mean and variance!"
+    },
+    {
+      "canonical": "Confidence Interval",
+      "tier": "plankton",
+      "aliases": [
+        "margin of error",
+        "p-value"
+      ],
+      "detail": "Range of plausible parameter values inferred from a sample."
     }
   ]
 }

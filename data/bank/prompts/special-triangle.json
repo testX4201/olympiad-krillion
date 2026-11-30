@@ -161,7 +161,8 @@
       "canonical": "Cevian Triangle",
       "tier": "schooler",
       "aliases": [
-        "cevian"
+        "cevian",
+        "cevian feet triangle"
       ],
       "detail": "Formed by intersecting AP, BP, CP with the opposite sidelines."
     },
@@ -194,7 +195,8 @@
       "canonical": "Spherical Triangle",
       "tier": "too_clever",
       "aliases": [
-        "great-circle triangle"
+        "great-circle triangle",
+        "geodesic triangle"
       ],
       "detail": "Formed by three great-circle arcs on a sphere — angle sum exceeds 180°!"
     },
@@ -210,7 +212,8 @@
       "canonical": "Reuleaux Triangle",
       "tier": "too_clever",
       "aliases": [
-        "curved constant-width triangle"
+        "curved constant-width triangle",
+        "curved triangle"
       ],
       "detail": "Curved triangle of constant width formed by three circular arcs."
     },
@@ -218,7 +221,8 @@
       "canonical": "Morley Triangle",
       "tier": "rare",
       "aliases": [
-        "morley equilateral triangle"
+        "morley equilateral triangle",
+        "morley's equilateral triangle"
       ],
       "detail": "Adjacent angle trisectors of ANY triangle always intersect in an equilateral triangle!"
     },
@@ -262,6 +266,36 @@
         "integral triangle"
       ],
       "detail": "All three side lengths are positive integers."
+    },
+    {
+      "canonical": "Brocard Triangle",
+      "tier": "deep_cut",
+      "aliases": [
+        "first brocard triangle"
+      ],
+      "detail": "Triangle formed by projections of the circumcenter O onto the Brocard lines — inscribed in the Brocard circle!"
+    },
+    {
+      "canonical": "Euler Triangle",
+      "tier": "krillion",
+      "aliases": [
+        "euler midpoint triangle"
+      ],
+      "detail": "Formed by the midpoints of HA, HB, HC — inscribed in the nine-point circle!"
+    },
+    {
+      "canonical": "Fuhrmann Triangle",
+      "tier": "krillion",
+      "aliases": [
+        "fuhrmann"
+      ],
+      "detail": "Reflections of the arc midpoints across the sides — circumscribed by the Fuhrmann circle (diameter = Nagel-orthocenter)!"
+    },
+    {
+      "canonical": "13-14-15 Triangle",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Most famous olympiad Heronian triangle — splits into 5-12-13 and 9-12-15 right triangles with area 84!"
     }
   ]
 }

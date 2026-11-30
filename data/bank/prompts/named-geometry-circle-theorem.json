@@ -16,7 +16,9 @@
       "canonical": "Thales's Theorem",
       "tier": "plankton",
       "aliases": [
-        "thales"
+        "thales",
+        "thales theorem",
+        "angle in a semicircle"
       ],
       "detail": "An angle inscribed in a semicircle is a right angle."
     },
@@ -24,7 +26,8 @@
       "canonical": "Inscribed Angle Theorem",
       "tier": "plankton",
       "aliases": [
-        "inscribed angle"
+        "inscribed angle",
+        "central angle theorem"
       ],
       "detail": "An inscribed angle is half the central angle subtending the same arc."
     },
@@ -44,7 +47,8 @@
       "canonical": "Ptolemy's Theorem",
       "tier": "plankton",
       "aliases": [
-        "ptolemy"
+        "ptolemy",
+        "ptolemy's inequality"
       ],
       "detail": "In a cyclic quadrilateral, AC · BD = AB · CD + AD · BC."
     },
@@ -61,7 +65,8 @@
       "tier": "too_clever",
       "aliases": [
         "radical axis",
-        "radical center"
+        "radical center",
+        "radical center theorem"
       ],
       "detail": "The three pairwise radical axes of three circles concur (or are parallel)."
     },
@@ -70,7 +75,9 @@
       "tier": "too_clever",
       "aliases": [
         "simson",
-        "wallace-simson"
+        "wallace-simson",
+        "simson line",
+        "wallace-simson theorem"
       ],
       "detail": "Feet of perpendiculars from P to a triangle's sides are collinear iff P lies on the circumcircle."
     },
@@ -88,7 +95,9 @@
       "tier": "too_clever",
       "aliases": [
         "miquel",
-        "miquel point"
+        "miquel point",
+        "miquel point theorem",
+        "pivot theorem"
       ],
       "detail": "Three circles through triangle vertices and side points concur at the Miquel point."
     },
@@ -97,7 +106,8 @@
       "tier": "too_clever",
       "aliases": [
         "brahmagupta",
-        "brahmagupta theorem"
+        "brahmagupta theorem",
+        "cyclic quadrilateral area"
       ],
       "detail": "Area of a cyclic quadrilateral is sqrt((s-a)(s-b)(s-c)(s-d))."
     },
@@ -113,7 +123,8 @@
       "canonical": "Feuerbach's Theorem",
       "tier": "schooler",
       "aliases": [
-        "feuerbach"
+        "feuerbach",
+        "nine-point tangency theorem"
       ],
       "detail": "The nine-point circle is tangent to the incircle and all three excircles."
     },
@@ -121,7 +132,8 @@
       "canonical": "Pitot's Theorem",
       "tier": "schooler",
       "aliases": [
-        "pitot"
+        "pitot",
+        "tangential quadrilateral theorem"
       ],
       "detail": "A quadrilateral has an incircle iff opposite side sums are equal: a + c = b + d."
     },
@@ -138,7 +150,8 @@
       "canonical": "Monge's Theorem",
       "tier": "schooler",
       "aliases": [
-        "monge"
+        "monge",
+        "three circles tangent theorem"
       ],
       "detail": "The three pairwise external homothety centers of three circles are collinear."
     },
@@ -154,7 +167,8 @@
       "canonical": "Casey's Theorem",
       "tier": "rare",
       "aliases": [
-        "casey"
+        "casey",
+        "generalized ptolemy"
       ],
       "detail": "Generalization of Ptolemy's Theorem to four circles tangent to a fifth circle."
     },
@@ -163,7 +177,8 @@
       "tier": "rare",
       "aliases": [
         "poncelet",
-        "poncelet closure"
+        "poncelet closure",
+        "poncelet closure theorem"
       ],
       "detail": "If one n-gon is inscribed in one circle/conic and circumscribed about another, infinitely many are."
     },
@@ -196,7 +211,8 @@
       "canonical": "Six Circles Theorem",
       "tier": "deep_cut",
       "aliases": [
-        "six circles"
+        "six circles",
+        "miquel's six circles theorem"
       ],
       "detail": "A chain of circles tangent to two triangle sides and each other closes with period 6."
     },
@@ -204,7 +220,8 @@
       "canonical": "Seven Circles Theorem",
       "tier": "deep_cut",
       "aliases": [
-        "seven circles"
+        "seven circles",
+        "evelyn money-coutts tyrrell"
       ],
       "detail": "Six circles tangent to a seventh and each other yield three concurrent main diagonals."
     },
@@ -212,7 +229,8 @@
       "canonical": "Clifford's Circle Theorems",
       "tier": "deep_cut",
       "aliases": [
-        "clifford circles"
+        "clifford circles",
+        "clifford chain"
       ],
       "detail": "Infinite hierarchy of concurrent circles and concyclic points built from n lines."
     },
@@ -221,7 +239,8 @@
       "tier": "deep_cut",
       "aliases": [
         "fuss",
-        "bicentric quadrilateral"
+        "bicentric quadrilateral",
+        "bicentric quadrilateral formula"
       ],
       "detail": "Relates R, r, and center distance d for a bicentric quadrilateral."
     },
@@ -229,7 +248,8 @@
       "canonical": "Steiner's Porism",
       "tier": "krillion",
       "aliases": [
-        "steiner chain"
+        "steiner chain",
+        "steiner chain theorem"
       ],
       "detail": "A closed chain of tangent circles between two non-intersecting circles can start anywhere."
     },
@@ -248,6 +268,80 @@
         "hart circle"
       ],
       "detail": "Generalization of Feuerbach's theorem to three circles (circular triangles)."
+    },
+    {
+      "canonical": "Opposite Angles of a Cyclic Quad",
+      "tier": "plankton",
+      "aliases": [
+        "cyclic quadrilateral theorem"
+      ],
+      "detail": "Opposite angles of a cyclic quadrilateral sum to 180°."
+    },
+    {
+      "canonical": "Incenter-Excenter Lemma",
+      "tier": "too_clever",
+      "aliases": [
+        "fact 5",
+        "trillium theorem"
+      ],
+      "detail": "Midpoint M of arc BC is equidistant from B, C, I, and I_A!"
+    },
+    {
+      "canonical": "Euler's Theorem (Geometry)",
+      "tier": "schooler",
+      "aliases": [
+        "euler's distance formula",
+        "oi^2 = r(r-2r)"
+      ],
+      "detail": "OI² = R(R − 2r) ⇒ R ≥ 2r for every triangle!"
+    },
+    {
+      "canonical": "Reim's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "reim theorem"
+      ],
+      "detail": "Two intersecting circles with lines through their intersections create parallel chords!"
+    },
+    {
+      "canonical": "Pascal's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "pascal's hexagram"
+      ],
+      "detail": "Opposite sides of a cyclic hexagon intersect in 3 collinear points!"
+    },
+    {
+      "canonical": "Brianchon's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "brianchon"
+      ],
+      "detail": "Projective dual of Pascal: main diagonals of a circumscribed hexagon concur!"
+    },
+    {
+      "canonical": "Descartes's Circle Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "kissing circles theorem"
+      ],
+      "detail": "Four mutually tangent circles satisfy (k_1 + k_2 + k_3 + k_4)² = 2(k_1² + k_2² + k_3² + k_4²)!"
+    },
+    {
+      "canonical": "Brokard's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "brocard's theorem"
+      ],
+      "detail": "Orthocenter of the diagonal triangle of a cyclic quad is the circumcenter O!"
+    },
+    {
+      "canonical": "Archimedes's Broken Chord Theorem",
+      "tier": "rare",
+      "aliases": [
+        "broken chord theorem"
+      ],
+      "detail": "Foot of perpendicular from arc midpoint M onto the longer leg of a broken chord bisects the total length!"
     }
   ]
 }

@@ -36,7 +36,8 @@
       "canonical": "Triangle Inequality",
       "tier": "plankton",
       "aliases": [
-        "triangle"
+        "triangle",
+        "|a+b| <= |a|+|b|"
       ],
       "detail": "|x + y| ≤ |x| + |y| (and side-length bounds in a triangle)."
     },
@@ -74,7 +75,8 @@
       "tier": "too_clever",
       "aliases": [
         "jensen",
-        "jensens"
+        "jensens",
+        "convexity"
       ],
       "detail": "For convex f, average of f(x_i) ≥ f(average of x_i)."
     },
@@ -134,7 +136,8 @@
       "canonical": "Bernoulli's Inequality",
       "tier": "schooler",
       "aliases": [
-        "bernoulli"
+        "bernoulli",
+        "(1+x)^n >= 1+nx"
       ],
       "detail": "(1 + x)^r ≥ 1 + rx for x ≥ -1 and r ≥ 1 (or r ≤ 0)."
     },
@@ -142,7 +145,9 @@
       "canonical": "Ravi Substitution",
       "tier": "schooler",
       "aliases": [
-        "ravi"
+        "ravi",
+        "ravi sub",
+        "a=y+z b=z+x c=x+y"
       ],
       "detail": "Setting a = y+z, b = z+x, c = x+y to eliminate triangle-inequality constraints."
     },
@@ -150,7 +155,8 @@
       "canonical": "Tangent Line Trick",
       "tier": "schooler",
       "aliases": [
-        "tangent line"
+        "tangent line",
+        "tangent line method"
       ],
       "detail": "Bounding f(x) ≥ mx + b at the equality point to decouple a cyclic sum."
     },
@@ -159,7 +165,8 @@
       "tier": "rare",
       "aliases": [
         "mixing variables",
-        "mv"
+        "mv",
+        "move variables together"
       ],
       "detail": "Replacing two variables by a closer pair while preserving the constraint and moving the sum monotonically."
     },
@@ -177,7 +184,8 @@
       "tier": "rare",
       "aliases": [
         "normalization",
-        "homogenizing"
+        "homogenizing",
+        "homogenize"
       ],
       "detail": "Using a constraint like abc = 1 or a+b+c = 3 to make all terms the same degree."
     },
@@ -193,7 +201,8 @@
       "canonical": "pqr Method",
       "tier": "rare",
       "aliases": [
-        "pqr"
+        "pqr",
+        "elementary symmetric polynomials"
       ],
       "detail": "Expressing 3-variable symmetric inequalities in p = a+b+c, q = ab+bc+ca, r = abc."
     },
@@ -202,7 +211,8 @@
       "tier": "deep_cut",
       "aliases": [
         "uvw",
-        "equal variable theorem"
+        "equal variable theorem",
+        "uvw theorem"
       ],
       "detail": "Using u, v, w symmetric sums to reduce 3-variable inequalities to two equal variables or a zero."
     },
@@ -255,6 +265,70 @@
         "brute force expansion"
       ],
       "detail": "Ordering a ≤ b ≤ c, setting b = a+u, c = a+u+v, and checking all coefficients are nonnegative."
+    },
+    {
+      "canonical": "Completing the Square",
+      "tier": "plankton",
+      "aliases": [
+        "trivial inequality"
+      ],
+      "detail": "Every real square is ≥ 0 — rewriting a difference as a sum of squares!"
+    },
+    {
+      "canonical": "Chebyshev's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "chebyshev sum inequality"
+      ],
+      "detail": "Sorted sequences satisfy n ∑ a_i b_i ≥ (∑ a_i)(∑ b_i)."
+    },
+    {
+      "canonical": "Symmetric Substitution",
+      "tier": "schooler",
+      "aliases": [
+        "abc = 1 substitution",
+        "a = x/y"
+      ],
+      "detail": "When abc = 1, set a = x/y, b = y/z, c = z/x to destroy the constraint!"
+    },
+    {
+      "canonical": "Trigonometric Substitution",
+      "tier": "schooler",
+      "aliases": [
+        "trig sub",
+        "tan substitution"
+      ],
+      "detail": "When xy + yz + zx = 1, set x = tan(A/2), y = tan(B/2), z = tan(C/2)!"
+    },
+    {
+      "canonical": "Discriminant Method",
+      "tier": "too_clever",
+      "aliases": [
+        "quadratic discriminant"
+      ],
+      "detail": "View a quadratic in one variable and prove Δ ≤ 0!"
+    },
+    {
+      "canonical": "Telescoping Bound",
+      "tier": "too_clever",
+      "aliases": [
+        "telescoping"
+      ],
+      "detail": "Bound each term a_k by b_k − b_{k+1} so the entire sum collapses!"
+    },
+    {
+      "canonical": "Vasc's EV Theorem",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Vasile Cirtoaje's theorem reducing n-variable constrained extrema to at most 2 distinct variable values!"
+    },
+    {
+      "canonical": "Suranyi / Turkevici Inequality",
+      "tier": "krillion",
+      "aliases": [
+        "vasc's lcf theorem"
+      ],
+      "detail": "Deep symmetric polynomial inequality tools from Vasile Cirtoaje's Algebraic Inequalities!"
     }
   ]
 }

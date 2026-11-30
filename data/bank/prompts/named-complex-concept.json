@@ -13,7 +13,8 @@
       "tier": "plankton",
       "detail": "z bar = a - bi reflecting across the real axis.",
       "aliases": [
-        "Conjugate"
+        "Conjugate",
+        "z bar"
       ]
     },
     {
@@ -21,21 +22,27 @@
       "tier": "plankton",
       "detail": "|a + bi| = sqrt(a^2 + b^2).",
       "aliases": [
-        "Absolute value"
+        "Absolute value",
+        "|z|",
+        "magnitude"
       ]
     },
     {
       "canonical": "Argument",
       "tier": "plankton",
       "detail": "Angle arg(z) measured counterclockwise from the positive real axis.",
-      "aliases": []
+      "aliases": [
+        "arg(z)",
+        "phase angle"
+      ]
     },
     {
       "canonical": "Imaginary Unit",
       "tier": "plankton",
       "detail": "i satisfying i^2 = -1.",
       "aliases": [
-        "i"
+        "i",
+        "sqrt(-1)"
       ]
     },
     {
@@ -43,7 +50,8 @@
       "tier": "too_clever",
       "detail": "Complex solutions to z^n = 1 forming a regular n-gon on the unit circle.",
       "aliases": [
-        "nth roots of unity"
+        "nth roots of unity",
+        "primitive root of unity"
       ]
     },
     {
@@ -51,7 +59,10 @@
       "tier": "too_clever",
       "detail": "z = r(cos theta + i sin theta) = r e^{i theta}.",
       "aliases": [
-        "cis"
+        "cis",
+        "trigonometric form",
+        "cis form",
+        "exponential form"
       ]
     },
     {
@@ -59,7 +70,8 @@
       "tier": "too_clever",
       "detail": "Geometric representation of complex numbers in the 2D plane.",
       "aliases": [
-        "Complex plane"
+        "Complex plane",
+        "gaussian plane"
       ]
     },
     {
@@ -75,21 +87,28 @@
       "tier": "schooler",
       "detail": "f(z) = (az + b)/(cz + d) mapping circles and lines to circles and lines.",
       "aliases": [
-        "Linear fractional transformation"
+        "Linear fractional transformation",
+        "fractional linear transformation",
+        "mobius map"
       ]
     },
     {
       "canonical": "Riemann Sphere",
       "tier": "schooler",
       "detail": "Extended complex plane C U {infinity} identified with S^2.",
-      "aliases": []
+      "aliases": [
+        "extended complex plane",
+        "point at infinity"
+      ]
     },
     {
       "canonical": "Cauchy-Riemann Equations",
       "tier": "schooler",
       "detail": "u_x = v_y and u_y = -v_x characterizing holomorphic functions.",
       "aliases": [
-        "Cauchy-Riemann"
+        "Cauchy-Riemann",
+        "holomorphic",
+        "analytic function"
       ]
     },
     {
@@ -103,7 +122,9 @@
       "tier": "schooler",
       "detail": "Evaluates closed contour integrals as 2 pi i times the sum of enclosed residues.",
       "aliases": [
-        "Cauchy's residue theorem"
+        "Cauchy's residue theorem",
+        "cauchy integral formula",
+        "contour integration"
       ]
     },
     {
@@ -148,7 +169,9 @@
       "canonical": "Rouché's Theorem",
       "tier": "deep_cut",
       "detail": "Counts zeros inside a contour by comparing |f| and |g| on the boundary.",
-      "aliases": []
+      "aliases": [
+        "dog walking theorem"
+      ]
     },
     {
       "canonical": "Analytic Continuation",
@@ -186,21 +209,27 @@
       "canonical": "Euler's Formula",
       "tier": "plankton",
       "detail": "e^{i theta} = cos theta + i sin theta (and e^{i pi} + 1 = 0).",
-      "aliases": []
+      "aliases": [
+        "euler's identity",
+        "e^(i pi) + 1 = 0"
+      ]
     },
     {
       "canonical": "De Moivre's Theorem",
       "tier": "too_clever",
       "detail": "(cos theta + i sin theta)^n = cos(n theta) + i sin(n theta).",
       "aliases": [
-        "De Moivre's formula"
+        "De Moivre's formula",
+        "de moivre"
       ]
     },
     {
       "canonical": "Triangle Inequality",
       "tier": "plankton",
       "detail": "|z + w| <= |z| + |w| in the complex plane.",
-      "aliases": []
+      "aliases": [
+        "|z + w| <= |z| + |w|"
+      ]
     },
     {
       "canonical": "Cauchy's Integral Theorem",
@@ -218,6 +247,109 @@
         "cauchy's argument principle"
       ],
       "detail": "Winding number of f(z) around 0 equals zeros minus poles inside the contour."
+    },
+    {
+      "canonical": "Real Part",
+      "tier": "plankton",
+      "aliases": [
+        "re(z)"
+      ],
+      "detail": "Re(z) = (z + z̄)/2."
+    },
+    {
+      "canonical": "Imaginary Part",
+      "tier": "plankton",
+      "aliases": [
+        "im(z)"
+      ],
+      "detail": "Im(z) = (z − z̄)/(2i)."
+    },
+    {
+      "canonical": "Unit Circle",
+      "tier": "plankton",
+      "aliases": [
+        "|z| = 1"
+      ],
+      "detail": "On the unit circle, z̄ = 1/z — the superpower behind olympiad complex bash!"
+    },
+    {
+      "canonical": "Conjugate Root Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "complex conjugate roots"
+      ],
+      "detail": "Non-real roots of real polynomials come in conjugate pairs z and z̄."
+    },
+    {
+      "canonical": "Gaussian Integer",
+      "tier": "too_clever",
+      "aliases": [
+        "z[i]",
+        "gaussian primes"
+      ],
+      "detail": "Complex numbers a + bi with integer a, b — forms a unique factorization domain!"
+    },
+    {
+      "canonical": "Parallelogram Law",
+      "tier": "too_clever",
+      "aliases": [
+        "|z+w|^2 + |z-w|^2 = 2(|z|^2+|w|^2)"
+      ],
+      "detail": "|z + w|² + |z − w|² = 2(|z|² + |w|²)."
+    },
+    {
+      "canonical": "Complex Bash",
+      "tier": "schooler",
+      "aliases": [
+        "unit circle bash"
+      ],
+      "detail": "Put (ABC) on the unit circle: orthocenter is a + b + c, nine-point center is (a+b+c)/2!"
+    },
+    {
+      "canonical": "Mandelbrot Set",
+      "tier": "too_clever",
+      "aliases": [
+        "julia set"
+      ],
+      "detail": "Parameters c ∈ C where z_{n+1} = z_n² + c stays bounded!"
+    },
+    {
+      "canonical": "Complex Cross-Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "concyclic criterion"
+      ],
+      "detail": "Four points a, b, c, d are concyclic or collinear iff (a−c)(b−d)/((a−d)(b−c)) is REAL!"
+    },
+    {
+      "canonical": "Quaternion",
+      "tier": "too_clever",
+      "aliases": [
+        "hamilton quaternions"
+      ],
+      "detail": "4D non-commutative extension a + bi + cj + dk with i² = j² = k² = ijk = −1."
+    },
+    {
+      "canonical": "Spiral Similarity",
+      "tier": "schooler",
+      "aliases": [
+        "complex multiplication rotation"
+      ],
+      "detail": "Multiplying by r e^{iθ} simultaneously rotates by θ and scales by r!"
+    },
+    {
+      "canonical": "Eisenstein Integer",
+      "tier": "rare",
+      "aliases": [
+        "z[omega]"
+      ],
+      "detail": "a + bω where ω = e^{2πi/3} — triangular lattice UFD that proves Fermat's Last Theorem for n = 3!"
+    },
+    {
+      "canonical": "Casorati-Weierstrass Theorem",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Near an essential singularity, a holomorphic function hits EVERY complex value (except at most one!) infinitely often!"
     }
   ]
 }

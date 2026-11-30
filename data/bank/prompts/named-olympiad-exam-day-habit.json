@@ -73,7 +73,8 @@
       "aliases": [
         "watch",
         "clock",
-        "time management"
+        "time management",
+        "timer"
       ],
       "detail": "Track your 4.5 hours (smartwatches are strictly banned!)."
     },
@@ -118,7 +119,8 @@
       "tier": "plankton",
       "aliases": [
         "check for silly mistakes",
-        "silly check"
+        "silly check",
+        "check work"
       ],
       "detail": "Plug simple numbers into your final formula to catch sign or factor-of-2 errors!"
     },
@@ -153,7 +155,8 @@
       "canonical": "Re-read the Problem Statement",
       "tier": "plankton",
       "aliases": [
-        "reread the problem"
+        "reread the problem",
+        "read twice"
       ],
       "detail": "Saves you from proving the wrong theorem because you missed 'distinct' or 'positive'!"
     },
