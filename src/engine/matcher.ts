@@ -393,8 +393,8 @@ function matchImoslCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup
 /** Parse an IMO/USAMO-style problem code: "2011 P6", "2011/6", "IMO 2011 #6". */
 export function parseProbCode(rawInput: string): { year: number; num: number } | null {
   let t = rawInput.trim().toUpperCase();
-  t = t.replace(/\b(IMO|USAMO|USAJMO|JMO|PROBLEM)\b/g, ' ');
-  t = t.replace(/[\s#/]+/g, ' ').replace(/\s+/g, ' ').trim();
+  t = t.replace(/(?:USAMO|USAJMO|JMO|IMO|PROBLEM)/g, ' ');
+  t = t.replace(/[\s#/.\-–—]+/g, ' ').replace(/\s+/g, ' ').trim();
   // patterns: "2011 P6", "2011 6", "P6 2011", "6 2011"
   let m = t.match(/^(\d{4})\s*P?\s*(\d)$/);
   if (!m) m = t.match(/^P?\s*(\d)\s+(\d{4})$/);

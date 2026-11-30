@@ -657,6 +657,9 @@ describe('number mode', () => {
     expect(matchAnswer(p, 'The Pigeonhole Principle').status).toBe('accepted');
     expect(matchAnswer(p, "Euler's thm").status).toBe('accepted');
     expect(matchAnswer(p, 'eulers theorem').status).toBe('accepted');
+    expect(parseProbCode('2011.2')).toEqual({ year: 2011, num: 2 });
+    expect(parseProbCode('imo2011p2')).toEqual({ year: 2011, num: 2 });
+    expect(parseProbCode('usamo2014p3')).toEqual({ year: 2014, num: 3 });
   });
 
   it('uses prompt-accurate rejection hints for non-prime USAMO and non-killer IMO prompts', () => {
