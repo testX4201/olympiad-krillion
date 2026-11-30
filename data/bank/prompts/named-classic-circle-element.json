@@ -1,0 +1,277 @@
+{
+  "id": "named-classic-circle-element",
+  "title": "Name a classic part, region, or line associated with a circle",
+  "scopeNote": "Core circle vocabulary (e.g. Radius, Diameter, Chord, Arc, Tangent, Secant, Sector, Segment, Annulus, Semicircle, Common Tangent, Radical Axis, Lune).",
+  "placeholder": "e.g. Radius, Diameter, Chord, Arc, Tangent, Secant, Sector, Annulus...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Center",
+      "tier": "plankton",
+      "aliases": [
+        "circle center"
+      ],
+      "detail": "Point equidistant from every point on the circle."
+    },
+    {
+      "canonical": "Radius",
+      "tier": "plankton",
+      "aliases": [
+        "radii"
+      ],
+      "detail": "Segment from the center to any point on the circle."
+    },
+    {
+      "canonical": "Diameter",
+      "tier": "plankton",
+      "aliases": [
+        "longest chord"
+      ],
+      "detail": "Chord passing through the center (length 2r — subtends a 90° angle everywhere on the circle!)."
+    },
+    {
+      "canonical": "Circumference",
+      "tier": "plankton",
+      "aliases": [
+        "perimeter of circle",
+        "2 pi r"
+      ],
+      "detail": "Total boundary length 2πr = πd."
+    },
+    {
+      "canonical": "Chord",
+      "tier": "plankton",
+      "aliases": [
+        "circle chord"
+      ],
+      "detail": "Line segment whose endpoints both lie on the circle (perpendicular bisector passes through center!)."
+    },
+    {
+      "canonical": "Arc",
+      "tier": "plankton",
+      "aliases": [
+        "minor arc",
+        "major arc",
+        "circular arc"
+      ],
+      "detail": "Connected piece of a circle's circumference."
+    },
+    {
+      "canonical": "Semicircle",
+      "tier": "plankton",
+      "aliases": [
+        "half circle"
+      ],
+      "detail": "Exact half of a circle cut by a diameter (180° arc)."
+    },
+    {
+      "canonical": "Secant",
+      "tier": "plankton",
+      "aliases": [
+        "secant line"
+      ],
+      "detail": "Line intersecting a circle at two distinct points."
+    },
+    {
+      "canonical": "Tangent",
+      "tier": "plankton",
+      "aliases": [
+        "tangent line",
+        "point of tangency"
+      ],
+      "detail": "Line touching a circle at exactly one point, perpendicular to the radius there!"
+    },
+    {
+      "canonical": "Sector",
+      "tier": "plankton",
+      "aliases": [
+        "circular sector",
+        "pizza slice"
+      ],
+      "detail": "Pie-slice region bounded by two radii and an arc (area ½ r² θ)!"
+    },
+    {
+      "canonical": "Segment",
+      "tier": "plankton",
+      "aliases": [
+        "circular segment"
+      ],
+      "detail": "Region cut off between a chord and its arc."
+    },
+    {
+      "canonical": "Annulus",
+      "tier": "too_clever",
+      "aliases": [
+        "ring",
+        "washer"
+      ],
+      "detail": "Flat ring region between two concentric circles (area π(R² − r²))!"
+    },
+    {
+      "canonical": "Central Angle",
+      "tier": "plankton",
+      "aliases": [
+        "inscribed angle"
+      ],
+      "detail": "Angle with vertex at the center (twice the inscribed angle on the same arc!)."
+    },
+    {
+      "canonical": "Quadrant",
+      "tier": "plankton",
+      "aliases": [
+        "quarter circle"
+      ],
+      "detail": "One-quarter of a circle (90° sector)."
+    },
+    {
+      "canonical": "Concentric Circles",
+      "tier": "plankton",
+      "aliases": [
+        "concentric"
+      ],
+      "detail": "Circles sharing the exact same center with different radii."
+    },
+    {
+      "canonical": "Tangent Circles",
+      "tier": "plankton",
+      "aliases": [
+        "internally tangent",
+        "externally tangent"
+      ],
+      "detail": "Two circles touching at a single point (centers and tangency point are ALWAYS collinear!)."
+    },
+    {
+      "canonical": "Common Tangent",
+      "tier": "too_clever",
+      "aliases": [
+        "direct common tangent",
+        "transverse common tangent",
+        "internal tangent",
+        "external tangent"
+      ],
+      "detail": "Line simultaneously tangent to two circles (up to 4 common tangents!)."
+    },
+    {
+      "canonical": "Radical Axis",
+      "tier": "too_clever",
+      "aliases": [
+        "radical line"
+      ],
+      "detail": "Line of points having equal power to two circles (passes through their intersection points when they meet!)."
+    },
+    {
+      "canonical": "Common Chord",
+      "tier": "plankton",
+      "aliases": [
+        "intersection chord"
+      ],
+      "detail": "Segment joining the two intersection points of two overlapping circles — perpendicular to the line of centers!"
+    },
+    {
+      "canonical": "Power of a Point",
+      "tier": "too_clever",
+      "aliases": [
+        "d^2 - r^2"
+      ],
+      "detail": "PO² − r² — equals the product of signed distances along ANY line through P hitting the circle!"
+    },
+    {
+      "canonical": "Polar Line",
+      "tier": "schooler",
+      "aliases": [
+        "pole",
+        "pole and polar"
+      ],
+      "detail": "Line joining the two tangency points from an external pole P — obeys La Hire's duality!"
+    },
+    {
+      "canonical": "Lune",
+      "tier": "schooler",
+      "aliases": [
+        "hippocrates lune",
+        "crescent"
+      ],
+      "detail": "Crescent region between two circular arcs — Hippocrates squared the lune in 440 BCE!"
+    },
+    {
+      "canonical": "Arbelos",
+      "tier": "schooler",
+      "aliases": [
+        "shoemaker's knife"
+      ],
+      "detail": "Region bounded by three mutually tangent semicircles — Archimedes's twin circles inside it have EQUAL radii!"
+    },
+    {
+      "canonical": "Sagitta",
+      "tier": "rare",
+      "aliases": [
+        "versine height",
+        "arc height"
+      ],
+      "detail": "Perpendicular height from the midpoint of a chord to the midpoint of its arc!"
+    },
+    {
+      "canonical": "Orthogonal Circle",
+      "tier": "schooler",
+      "aliases": [
+        "orthogonal circles"
+      ],
+      "detail": "Circle meeting another circle at 90° (preserved under inversion!)."
+    },
+    {
+      "canonical": "Inversion Circle",
+      "tier": "schooler",
+      "aliases": [
+        "circle of inversion"
+      ],
+      "detail": "Fixed circle ω of radius R mapping every point P to P' on ray OP with OP · OP' = R²!"
+    },
+    {
+      "canonical": "Homothetic Center",
+      "tier": "schooler",
+      "aliases": [
+        "center of similitude",
+        "exsimilicenter",
+        "insimilicenter"
+      ],
+      "detail": "Intersection of the external (or internal) common tangents of two circles!"
+    },
+    {
+      "canonical": "Coaxal Pencil",
+      "tier": "rare",
+      "aliases": [
+        "coaxal circles",
+        "limiting points",
+        "poncelet points"
+      ],
+      "detail": "Family of circles all sharing the EXACT same radical axis!"
+    },
+    {
+      "canonical": "Curvature",
+      "tier": "too_clever",
+      "aliases": [
+        "1/r",
+        "bend"
+      ],
+      "detail": "κ = 1/r — stars in Descartes's Four-Circle Kissing Theorem (∑ κ_i)² = 2 ∑ κ_i²!"
+    },
+    {
+      "canonical": "Salinon",
+      "tier": "deep_cut",
+      "aliases": [
+        "archimedes salt cellar"
+      ],
+      "detail": "Archimedes's symmetric 4-semicircle figure whose area equals the circle on its vertical axis of symmetry!"
+    },
+    {
+      "canonical": "Mixtilinear Circle",
+      "tier": "krillion",
+      "aliases": [
+        "mixtilinear incircle"
+      ],
+      "detail": "Circle tangent to two sides of a triangle AND internally tangent to its circumcircle!"
+    }
+  ]
+}

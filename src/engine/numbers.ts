@@ -1863,4 +1863,42 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `13^${k} = ${n}.`);
     },
   },
+
+  cullen: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 3n) return no('Cullen numbers k·2^k + 1 (k ≥ 1) start at 3 (3, 9, 25, 65, 161, 385, …).');
+      const m = n - 1n;
+      let k = 1n;
+      while (k <= 120n) {
+        const val = k * (1n << k);
+        if (val === m) {
+          const tier: Tier = k <= 5n ? 'plankton' : k <= 8n ? 'too_clever' : k <= 14n ? 'schooler' : k <= 22n ? 'rare' : k <= 40n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${k} × 2^${k} + 1 (Cullen C_${k}).`);
+        }
+        if (val > m) break;
+        k++;
+      }
+      return no(`${n} is not a Cullen number k·2^k + 1.`);
+    },
+  },
+
+  woodall: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Woodall numbers k·2^k − 1 (k ≥ 1) start at 1 (1, 7, 23, 63, 159, 383, …).');
+      const m = n + 1n;
+      let k = 1n;
+      while (k <= 120n) {
+        const val = k * (1n << k);
+        if (val === m) {
+          const tier: Tier = k <= 5n ? 'plankton' : k <= 8n ? 'too_clever' : k <= 14n ? 'schooler' : k <= 22n ? 'rare' : k <= 40n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${k} × 2^${k} − 1 (Woodall W_${k}).`);
+        }
+        if (val > m) break;
+        k++;
+      }
+      return no(`${n} is not a Woodall number k·2^k − 1.`);
+    },
+  },
 };

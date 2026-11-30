@@ -466,5 +466,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('centered_heptagonal'), '107').status).toBe('rejected');
     expect(matchAnswer(numPrompt('power_of_thirteen'), '2197').status).toBe('accepted');
     expect(matchAnswer(numPrompt('power_of_thirteen'), '2198').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('cullen'), '161').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('cullen'), '162').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('woodall'), '383').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('woodall'), '384').status).toBe('rejected');
   });
 });
