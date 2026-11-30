@@ -1,0 +1,282 @@
+{
+  "id": "named-classic-geometry-criterion",
+  "title": "Name a classic triangle congruence, similarity, or geometric criterion",
+  "scopeNote": "Core proof criteria in geometry (e.g. SSS, SAS, ASA, AAS, HL/RHS, AA Similarity, Cyclic Quad Criterion, Ceva's Converse, Menelaus's Converse).",
+  "placeholder": "e.g. SSS, SAS, ASA, AAS, HL, AA Similarity, Ceva's Converse...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "SSS",
+      "tier": "plankton",
+      "aliases": [
+        "side-side-side",
+        "sss congruence",
+        "sss similarity"
+      ],
+      "detail": "Three equal (or proportional) pairs of sides force congruence (or similarity)!"
+    },
+    {
+      "canonical": "SAS",
+      "tier": "plankton",
+      "aliases": [
+        "side-angle-side",
+        "sas congruence",
+        "sas similarity"
+      ],
+      "detail": "Two pairs of equal (or proportional) sides and the INCLUDED angle!"
+    },
+    {
+      "canonical": "ASA",
+      "tier": "plankton",
+      "aliases": [
+        "angle-side-angle",
+        "asa congruence"
+      ],
+      "detail": "Two angles and the included side uniquely determine a triangle."
+    },
+    {
+      "canonical": "AAS",
+      "tier": "plankton",
+      "aliases": [
+        "angle-angle-side",
+        "saa",
+        "aas congruence"
+      ],
+      "detail": "Two angles and a non-included side uniquely determine a triangle."
+    },
+    {
+      "canonical": "HL",
+      "tier": "plankton",
+      "aliases": [
+        "hypotenuse-leg",
+        "rhs",
+        "right-hypotenuse-side"
+      ],
+      "detail": "Right angle + hypotenuse + one leg forces right-triangle congruence!"
+    },
+    {
+      "canonical": "AA Similarity",
+      "tier": "plankton",
+      "aliases": [
+        "aa",
+        "aaa",
+        "angle-angle",
+        "angle-angle-angle"
+      ],
+      "detail": "Two equal angles immediately force two triangles to be similar!"
+    },
+    {
+      "canonical": "SSA Ambiguous Case",
+      "tier": "plankton",
+      "aliases": [
+        "ssa",
+        "ass",
+        "ambiguous case"
+      ],
+      "detail": "Two sides and a non-included angle can produce 0, 1, or 2 triangles (unique if the opposite side is ≥ the adjacent side!)."
+    },
+    {
+      "canonical": "Triangle Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "a + b > c"
+      ],
+      "detail": "Three positive lengths form a non-degenerate triangle iff the sum of any two exceeds the third!"
+    },
+    {
+      "canonical": "Pythagorean Converse",
+      "tier": "plankton",
+      "aliases": [
+        "converse of pythagoras"
+      ],
+      "detail": "a² + b² = c² guarantees a 90° angle opposite c!"
+    },
+    {
+      "canonical": "Opposite Angles Sum to 180",
+      "tier": "plankton",
+      "aliases": [
+        "cyclic quadrilateral criterion",
+        "supplementary opposite angles"
+      ],
+      "detail": "A convex quadrilateral is cyclic iff ∠A + ∠C = 180°!"
+    },
+    {
+      "canonical": "Equal Inscribed Angles",
+      "tier": "plankton",
+      "aliases": [
+        "same-side inscribed angles",
+        "bow-tie cyclic criterion"
+      ],
+      "detail": "∠ACB = ∠ADB on the same side of AB forces A, B, C, D to be concyclic!"
+    },
+    {
+      "canonical": "Alternate Interior Angles",
+      "tier": "plankton",
+      "aliases": [
+        "z-angles",
+        "parallel lines criterion"
+      ],
+      "detail": "Equal alternate interior angles prove two lines are parallel!"
+    },
+    {
+      "canonical": "Corresponding Angles",
+      "tier": "plankton",
+      "aliases": [
+        "f-angles"
+      ],
+      "detail": "Equal corresponding angles prove two lines are parallel!"
+    },
+    {
+      "canonical": "Co-Interior Angles",
+      "tier": "plankton",
+      "aliases": [
+        "consecutive interior angles",
+        "same-side interior angles"
+      ],
+      "detail": "Supplementary co-interior angles (summing to 180°) prove two lines are parallel!"
+    },
+    {
+      "canonical": "Power of a Point Converse",
+      "tier": "too_clever",
+      "aliases": [
+        "pop converse",
+        "pa pb = pc pd"
+      ],
+      "detail": "PA · PB = PC · PD (with proper orientation!) proves A, B, C, D lie on a common circle!"
+    },
+    {
+      "canonical": "Tangent-Chord Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "alternate segment theorem",
+        "tangent-chord converse"
+      ],
+      "detail": "Line AT is tangent to (ABC) iff ∠TAB = ∠ACB!"
+    },
+    {
+      "canonical": "Ceva's Converse",
+      "tier": "too_clever",
+      "aliases": [
+        "trig ceva converse",
+        "concurrency criterion"
+      ],
+      "detail": "Product of directed side ratios = 1 proves three cevians concur (or are parallel)!"
+    },
+    {
+      "canonical": "Menelaus's Converse",
+      "tier": "too_clever",
+      "aliases": [
+        "collinearity criterion"
+      ],
+      "detail": "Product of directed ratios = −1 proves three points on the sidelines are collinear!"
+    },
+    {
+      "canonical": "Ptolemy's Converse",
+      "tier": "schooler",
+      "aliases": [
+        "ptolemy equality"
+      ],
+      "detail": "AC · BD = AB · CD + BC · DA holds with EQUALITY iff ABCD is cyclic!"
+    },
+    {
+      "canonical": "Thales Converse",
+      "tier": "plankton",
+      "aliases": [
+        "90 degree inscribed angle"
+      ],
+      "detail": "∠APB = 90° proves P lies on the circle with diameter AB!"
+    },
+    {
+      "canonical": "Perpendicular Bisector Criterion",
+      "tier": "plankton",
+      "aliases": [
+        "equidistant from endpoints"
+      ],
+      "detail": "PA = PB proves P lies on the perpendicular bisector of AB!"
+    },
+    {
+      "canonical": "Angle Bisector Converse",
+      "tier": "plankton",
+      "aliases": [
+        "equidistant from sides"
+      ],
+      "detail": "Equidistant from two rays proves P lies on their angle bisector!"
+    },
+    {
+      "canonical": "Midsegment Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "midpoint theorem"
+      ],
+      "detail": "Segment joining midpoints of two triangle sides is parallel to and half the third side!"
+    },
+    {
+      "canonical": "Radical Axis Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "radical center concurrency"
+      ],
+      "detail": "Pairwise radical axes of 3 circles with non-collinear centers ALWAYS concur!"
+    },
+    {
+      "canonical": "Pitot's Converse",
+      "tier": "schooler",
+      "aliases": [
+        "a + c = b + d",
+        "tangential quad criterion"
+      ],
+      "detail": "A convex quad has an incircle iff opposite side sums are equal: a + c = b + d!"
+    },
+    {
+      "canonical": "Perpendicularity Criterion",
+      "tier": "too_clever",
+      "aliases": [
+        "pa^2 - pb^2 = qa^2 - qb^2",
+        "carnot perpendicularity"
+      ],
+      "detail": "PQ ⊥ AB iff PA² − PB² = QA² − QB²!"
+    },
+    {
+      "canonical": "Pascal's Converse",
+      "tier": "rare",
+      "aliases": [
+        "braikenridge-maclaurin"
+      ],
+      "detail": "Collinearity of opposite-side intersections proves 6 points lie on a common conic!"
+    },
+    {
+      "canonical": "Desargues's Converse",
+      "tier": "rare",
+      "aliases": [
+        "perspective from a line"
+      ],
+      "detail": "Two triangles perspective from a line are perspective from a point!"
+    },
+    {
+      "canonical": "Spiral Similarity Criterion",
+      "tier": "schooler",
+      "aliases": [
+        "miquel point criterion"
+      ],
+      "detail": "The unique spiral similarity mapping AB to CD has center at the Miquel point of AB and CD!"
+    },
+    {
+      "canonical": "Steiner's Porism / Poncelet Criterion",
+      "tier": "deep_cut",
+      "aliases": [
+        "poncelet closure criterion"
+      ],
+      "detail": "If ONE polygon closes between two conics, then EVERY starting point closes!"
+    },
+    {
+      "canonical": "Cayley-Bacharach Criterion",
+      "tier": "krillion",
+      "aliases": [
+        "9th point criterion"
+      ],
+      "detail": "Any cubic passing through 8 of the 9 intersection points of two cubics MUST pass through the 9th!"
+    }
+  ]
+}

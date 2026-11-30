@@ -446,5 +446,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('nonagonal'), '112').status).toBe('rejected');
     expect(matchAnswer(numPrompt('decagonal'), '126').status).toBe('accepted');
     expect(matchAnswer(numPrompt('decagonal'), '127').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('octahedral'), '146').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('octahedral'), '147').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_twelve'), '20736').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_twelve'), '20735').status).toBe('rejected');
   });
 });

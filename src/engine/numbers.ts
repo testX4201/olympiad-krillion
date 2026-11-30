@@ -1727,4 +1727,38 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = 4×${k}² − 3×${k} (decagonal #${k}).`);
     },
   },
+
+  octahedral: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Octahedral numbers k(2k² + 1)/3 start at 1 (1, 6, 19, 44, 85, 146, …).');
+      const target = 3n * n;
+      let lo = 1n, hi = 1n;
+      while (hi * (2n * hi * hi + 1n) < target) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const val = mid * (2n * mid * mid + 1n);
+        if (val === target) {
+          const tier: Tier = mid <= 5n ? 'plankton' : mid <= 10n ? 'too_clever' : mid <= 25n ? 'schooler' : mid <= 75n ? 'rare' : mid <= 300n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}(2×${mid}² + 1)/3 (octahedral #${mid}).`);
+        }
+        if (val < target) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} is not an octahedral number k(2k² + 1)/3.`);
+    },
+  },
+
+  power_of_twelve: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 12 start at 12^0 = 1 (1, 12, 144, 1728, 20736, …).');
+      let x = n, k = 0n;
+      while (x % 12n === 0n) { x /= 12n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 12.`);
+      const note = k === 1n ? ' (a dozen!)' : k === 2n ? ' (a gross!)' : k === 3n ? ' (a great gross!)' : '';
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 5n ? 'too_clever' : k <= 8n ? 'schooler' : k <= 12n ? 'rare' : k <= 20n ? 'deep_cut' : 'krillion';
+      return yes(tier, `12^${k} = ${n}${note}.`);
+    },
+  },
 };

@@ -1,0 +1,277 @@
+{
+  "id": "named-classic-conic-3d-feature",
+  "title": "Name a classic feature, part, or parameter of a conic section or 3D solid",
+  "scopeNote": "Core geometric vocabulary (e.g. Focus, Directrix, Eccentricity, Asymptote, Major Axis, Latus Rectum, Face, Edge, Dihedral Angle, Space Diagonal, Net).",
+  "placeholder": "e.g. Focus, Directrix, Eccentricity, Asymptote, Face, Edge, Dihedral Angle...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Focus",
+      "tier": "plankton",
+      "aliases": [
+        "foci",
+        "focal point"
+      ],
+      "detail": "Special point(s) defining a parabola, ellipse, or hyperbola (where light rays converge!)."
+    },
+    {
+      "canonical": "Directrix",
+      "tier": "plankton",
+      "aliases": [
+        "directrices"
+      ],
+      "detail": "Fixed line such that PF / d(P, ℓ) = eccentricity e for every point P on the conic!"
+    },
+    {
+      "canonical": "Eccentricity",
+      "tier": "plankton",
+      "aliases": [
+        "e = c/a"
+      ],
+      "detail": "e = 0 circle, 0 < e < 1 ellipse, e = 1 parabola, e > 1 hyperbola!"
+    },
+    {
+      "canonical": "Vertex",
+      "tier": "plankton",
+      "aliases": [
+        "vertices"
+      ],
+      "detail": "Extreme turning point of a conic or corner point of a polyhedron."
+    },
+    {
+      "canonical": "Major Axis",
+      "tier": "plankton",
+      "aliases": [
+        "semi-major axis",
+        "transverse axis"
+      ],
+      "detail": "Longest diameter of an ellipse (length 2a) passing through both foci!"
+    },
+    {
+      "canonical": "Minor Axis",
+      "tier": "plankton",
+      "aliases": [
+        "semi-minor axis",
+        "conjugate axis"
+      ],
+      "detail": "Shortest diameter of an ellipse (length 2b), perpendicular to the major axis."
+    },
+    {
+      "canonical": "Asymptote",
+      "tier": "plankton",
+      "aliases": [
+        "asymptotes"
+      ],
+      "detail": "Straight line y = ±(b/a)x approached arbitrarily closely by the branches of a hyperbola!"
+    },
+    {
+      "canonical": "Latus Rectum",
+      "tier": "too_clever",
+      "aliases": [
+        "semi-latus rectum",
+        "focal chord"
+      ],
+      "detail": "Chord through the focus perpendicular to the major axis (length 2b²/a for ellipse, 4p for parabola)!"
+    },
+    {
+      "canonical": "Axis of Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "principal axis"
+      ],
+      "detail": "Line dividing a conic into two mirror-image halves."
+    },
+    {
+      "canonical": "Center",
+      "tier": "plankton",
+      "aliases": [
+        "center of symmetry"
+      ],
+      "detail": "Midpoint of the two foci of an ellipse or hyperbola."
+    },
+    {
+      "canonical": "Face",
+      "tier": "plankton",
+      "aliases": [
+        "faces",
+        "lateral face"
+      ],
+      "detail": "Flat polygonal 2D boundary of a 3D polyhedron."
+    },
+    {
+      "canonical": "Edge",
+      "tier": "plankton",
+      "aliases": [
+        "edges",
+        "lateral edge"
+      ],
+      "detail": "Line segment where two faces of a polyhedron meet."
+    },
+    {
+      "canonical": "Dihedral Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "angle between two planes"
+      ],
+      "detail": "Interior angle between two adjacent faces of a 3D polyhedron!"
+    },
+    {
+      "canonical": "Solid Angle",
+      "tier": "schooler",
+      "aliases": [
+        "steradian"
+      ],
+      "detail": "3D analogue of a 2D angle — a full sphere subtends 4π steradians!"
+    },
+    {
+      "canonical": "Space Diagonal",
+      "tier": "plankton",
+      "aliases": [
+        "body diagonal",
+        "main diagonal"
+      ],
+      "detail": "Segment connecting two opposite vertices through the interior of a 3D solid (√3 s in a cube!)."
+    },
+    {
+      "canonical": "Face Diagonal",
+      "tier": "plankton",
+      "aliases": [
+        "diagonal of a face"
+      ],
+      "detail": "Diagonal lying flat inside a single face (√2 s in a cube)."
+    },
+    {
+      "canonical": "Slant Height",
+      "tier": "plankton",
+      "aliases": [
+        "apothegm",
+        "lateral height"
+      ],
+      "detail": "Distance from the apex down the sloped face of a cone or pyramid."
+    },
+    {
+      "canonical": "Apex",
+      "tier": "plankton",
+      "aliases": [
+        "base",
+        "altitude"
+      ],
+      "detail": "Top vertex of a cone or pyramid opposite its base."
+    },
+    {
+      "canonical": "Cross Section",
+      "tier": "plankton",
+      "aliases": [
+        "plane section",
+        "cavalieri slice"
+      ],
+      "detail": "2D intersection of a 3D solid with a cutting plane (e.g. a regular hexagon sliced through a cube!)!"
+    },
+    {
+      "canonical": "Net",
+      "tier": "plankton",
+      "aliases": [
+        "polyhedron net",
+        "unfolding"
+      ],
+      "detail": "Flat 2D pattern of polygons that folds up into a 3D polyhedron (a cube has 11 distinct nets!)!"
+    },
+    {
+      "canonical": "Surface Area",
+      "tier": "plankton",
+      "aliases": [
+        "lateral surface area",
+        "volume"
+      ],
+      "detail": "Total area of all outer faces (and enclosed 3D space)."
+    },
+    {
+      "canonical": "Euler Characteristic",
+      "tier": "too_clever",
+      "aliases": [
+        "v - e + f = 2",
+        "euler's polyhedron formula"
+      ],
+      "detail": "V − E + F = 2 for EVERY convex polyhedron (and 2 − 2g for genus-g surfaces!)!"
+    },
+    {
+      "canonical": "Dual Polyhedron",
+      "tier": "too_clever",
+      "aliases": [
+        "dual solid"
+      ],
+      "detail": "Swap faces and vertices: Cube ↔ Octahedron, Dodecahedron ↔ Icosahedron, Tetrahedron ↔ Self!"
+    },
+    {
+      "canonical": "Reflective Property",
+      "tier": "too_clever",
+      "aliases": [
+        "optical property",
+        "isogonal tangent property"
+      ],
+      "detail": "A ray from one focus of an ellipse reflects directly to the other focus (whispering gallery!)!"
+    },
+    {
+      "canonical": "Circumradius",
+      "tier": "plankton",
+      "aliases": [
+        "inradius",
+        "circumsphere",
+        "insphere",
+        "midsphere"
+      ],
+      "detail": "Radii of the spheres passing through all vertices, tangent to all faces, or tangent to all edges!"
+    },
+    {
+      "canonical": "Dandelin Sphere",
+      "tier": "schooler",
+      "aliases": [
+        "dandelin spheres"
+      ],
+      "detail": "Spheres tangent to both a cone and a slicing plane, touching the plane at the EXACT foci of the conic!"
+    },
+    {
+      "canonical": "Tangent Plane",
+      "tier": "plankton",
+      "aliases": [
+        "normal vector"
+      ],
+      "detail": "Plane touching a smooth 3D surface at a single point with perpendicular normal vector."
+    },
+    {
+      "canonical": "Vertex Figure",
+      "tier": "schooler",
+      "aliases": [
+        "schlafli symbol"
+      ],
+      "detail": "Cross-section sliced off around a single vertex — defines regular solids via Schläfli symbol {p, q}!"
+    },
+    {
+      "canonical": "Angular Defect",
+      "tier": "rare",
+      "aliases": [
+        "descartes's theorem",
+        "total angular defect"
+      ],
+      "detail": "2π minus the sum of face angles at a vertex — sums to EXACTLY 4π across every convex polyhedron (Descartes)!"
+    },
+    {
+      "canonical": "Dehn Invariant",
+      "tier": "deep_cut",
+      "aliases": [
+        "hilbert's third problem"
+      ],
+      "detail": "Tensor-product invariant of edge lengths & dihedral angles proving a regular tetrahedron CANNOT be scissor-cut into a cube!"
+    },
+    {
+      "canonical": "Monge Point",
+      "tier": "krillion",
+      "aliases": [
+        "tetrahedron orthocenter analogue"
+      ],
+      "detail": "Common intersection of all 6 planes through an edge midpoint perpendicular to the opposite edge of ANY tetrahedron!"
+    }
+  ]
+}
