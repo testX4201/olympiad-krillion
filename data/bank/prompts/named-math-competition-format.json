@@ -1,0 +1,252 @@
+{
+  "id": "named-math-competition-format",
+  "title": "Name a math competition round, format, or scoring style",
+  "scopeNote": "Classic contest formats & rounds from IMO, AMC/AIME, MATHCOUNTS, ARML, HMMT, and Tournament of Towns.",
+  "placeholder": "e.g. Guts Round, Countdown Round, Power Round, Relay...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Multiple Choice",
+      "tier": "plankton",
+      "aliases": [
+        "mcq",
+        "multiple choice round"
+      ],
+      "detail": "AMC 8/10/12 format (5 choices, +6 correct, +1.5 blank, 0 wrong)."
+    },
+    {
+      "canonical": "Short Answer",
+      "tier": "plankton",
+      "aliases": [
+        "integer answer",
+        "aime format"
+      ],
+      "detail": "AIME/HMMT style requiring an exact integer or simplified expression."
+    },
+    {
+      "canonical": "Proof Olympiad",
+      "tier": "plankton",
+      "aliases": [
+        "proof round",
+        "imo format",
+        "essay proof"
+      ],
+      "detail": "IMO/USAMO format: 3 proofs in 4.5 hours per day, 7 points each (42 max)."
+    },
+    {
+      "canonical": "Team Round",
+      "tier": "plankton",
+      "aliases": [
+        "team test"
+      ],
+      "detail": "Collaborative round where teammates divide and check problems together."
+    },
+    {
+      "canonical": "Individual Round",
+      "tier": "plankton",
+      "aliases": [
+        "individual test"
+      ],
+      "detail": "Solo written round forming the backbone of most math tournaments."
+    },
+    {
+      "canonical": "Countdown Round",
+      "tier": "too_clever",
+      "aliases": [
+        "countdown",
+        "buzzer round"
+      ],
+      "detail": "Head-to-head 45-second speed buzzer showdown made iconic by MATHCOUNTS."
+    },
+    {
+      "canonical": "Sprint Round",
+      "tier": "too_clever",
+      "aliases": [
+        "sprint"
+      ],
+      "detail": "MATHCOUNTS 30-problem, 40-minute no-calculator speed round."
+    },
+    {
+      "canonical": "Target Round",
+      "tier": "too_clever",
+      "aliases": [
+        "target"
+      ],
+      "detail": "MATHCOUNTS 4 pairs of 6-minute calculator problems."
+    },
+    {
+      "canonical": "Guts Round",
+      "tier": "too_clever",
+      "aliases": [
+        "guts"
+      ],
+      "detail": "HMMT/PUMaC live-scoreboard relay of problem sets ending in an estimation set."
+    },
+    {
+      "canonical": "Power Round",
+      "tier": "too_clever",
+      "aliases": [
+        "power question",
+        "power"
+      ],
+      "detail": "ARML/PUMaC/BMT multi-part guided proof exploration on a single unified topic."
+    },
+    {
+      "canonical": "Relay Round",
+      "tier": "schooler",
+      "aliases": [
+        "relay",
+        "math relay"
+      ],
+      "detail": "ARML classic where each teammate's answer (TNYWR) feeds into the next problem."
+    },
+    {
+      "canonical": "Theme Round",
+      "tier": "schooler",
+      "aliases": [
+        "theme test"
+      ],
+      "detail": "HMMT February round whose problems weave around a whimsical narrative theme."
+    },
+    {
+      "canonical": "Integration Bee",
+      "tier": "schooler",
+      "aliases": [
+        "mit integration bee"
+      ],
+      "detail": "MIT-born bracket tournament solving tricky indefinite integrals at the chalkboard."
+    },
+    {
+      "canonical": "Estimathon",
+      "tier": "schooler",
+      "aliases": [
+        "jane street estimathon",
+        "fermi estimation"
+      ],
+      "detail": "Jane Street team contest where you submit tight [low, high] confidence intervals."
+    },
+    {
+      "canonical": "Tiebreaker Round",
+      "tier": "schooler",
+      "aliases": [
+        "tiebreaker",
+        "sudden death"
+      ],
+      "detail": "Fast-paced extra round breaking tied top individual or team scores."
+    },
+    {
+      "canonical": "Take-Home Olympiad",
+      "tier": "schooler",
+      "aliases": [
+        "take-home",
+        "usamts format"
+      ],
+      "detail": "Multi-week proof exam (like USAMTS or OMO) encouraging deep exploration."
+    },
+    {
+      "canonical": "Team Selection Test",
+      "tier": "schooler",
+      "aliases": [
+        "tst",
+        "tstst"
+      ],
+      "detail": "National IMO-style proof exams selecting the 6-student IMO team."
+    },
+    {
+      "canonical": "Mock AIME",
+      "tier": "rare",
+      "aliases": [
+        "mock amc",
+        "mock imo",
+        "mock olympiad"
+      ],
+      "detail": "Community-written AoPS practice contest mimicking official exams."
+    },
+    {
+      "canonical": "Oral Olympiad",
+      "tier": "rare",
+      "aliases": [
+        "oral round",
+        "st petersburg oral"
+      ],
+      "detail": "Russian/Eastern European tradition where contestants present proofs aloud to graders."
+    },
+    {
+      "canonical": "Speed Round",
+      "tier": "rare",
+      "aliases": [
+        "lightning round",
+        "blitz round"
+      ],
+      "detail": "Ultra-fast accuracy round with 1–2 minutes per question."
+    },
+    {
+      "canonical": "Optimization Round",
+      "tier": "rare",
+      "aliases": [
+        "challenge round"
+      ],
+      "detail": "Open-ended scoring round (like HMMT Guts #36) rewarding the best valid construction."
+    },
+    {
+      "canonical": "Math Bowl",
+      "tier": "rare",
+      "aliases": [
+        "quiz bowl"
+      ],
+      "detail": "Head-to-head tossup/bonus buzzer team format."
+    },
+    {
+      "canonical": "IMO Coordination",
+      "tier": "deep_cut",
+      "aliases": [
+        "coordination"
+      ],
+      "detail": "Team leaders and local coordinators negotiate every partial-credit point from 0 to 7."
+    },
+    {
+      "canonical": "TNYWR",
+      "tier": "deep_cut",
+      "aliases": [
+        "the number you will receive"
+      ],
+      "detail": "ARML Relay catchphrase for the mystery number passed from the previous teammate."
+    },
+    {
+      "canonical": "Live Round",
+      "tier": "deep_cut",
+      "aliases": [
+        "live"
+      ],
+      "detail": "PUMaC/CMIMC real-time team round with dynamic scoring."
+    },
+    {
+      "canonical": "Mathematician's Duel",
+      "tier": "krillion",
+      "aliases": [
+        "math battle",
+        "matboi"
+      ],
+      "detail": "Classic Russian 'Matboi' team debate where teams challenge and critique each other's proofs!"
+    },
+    {
+      "canonical": "2-Day 6-Problem Format",
+      "tier": "krillion",
+      "aliases": [
+        "42 point scale",
+        "7 point scale"
+      ],
+      "detail": "The universal IMO grading standard since 1981: 6 problems × 7 points = 42."
+    },
+    {
+      "canonical": "Fermi Round",
+      "tier": "krillion",
+      "aliases": [
+        "fermi questions"
+      ],
+      "detail": "Order-of-magnitude estimation round named after Enrico Fermi."
+    }
+  ]
+}

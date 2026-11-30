@@ -1,0 +1,86 @@
+{
+  "id": "num-factorial",
+  "title": "Write down a factorial (n!)",
+  "scopeNote": "Any exact factorial value n! (1, 2, 6, 24, 120, 720, 5040, …). Larger factorials score higher.",
+  "placeholder": "e.g. 120, 720, 5040, 3628800...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "numberRule": "factorial",
+  "tierNotes": {
+    "plankton": "1! .. 5! (1..120)",
+    "too_clever": "6! .. 7! (720, 5040)",
+    "schooler": "8! .. 10! (40320..3628800)",
+    "rare": "11! .. 13!",
+    "deep_cut": "14! .. 17!",
+    "krillion": "18! and beyond"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "0! = 1! = 1."
+    },
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3! = 6."
+    },
+    {
+      "canonical": "24",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4! = 24."
+    },
+    {
+      "canonical": "120",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5! = 120."
+    },
+    {
+      "canonical": "720",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "6! = 720."
+    },
+    {
+      "canonical": "5040",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "7! = 5040 (Plato's ideal city population!)."
+    },
+    {
+      "canonical": "40320",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "8! = 40320."
+    },
+    {
+      "canonical": "3628800",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "10! = 3628800 (number of seconds in 6 weeks!)."
+    },
+    {
+      "canonical": "479001600",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "12! = 479001600."
+    },
+    {
+      "canonical": "87178291200",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "14! = 87178291200."
+    },
+    {
+      "canonical": "6402373705728000",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "18! = 6402373705728000."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "id": "named-classic-math-toy-or-model",
+  "title": "Name a classic physical math toy, puzzle, or geometric model",
+  "scopeNote": "Tangible math toys, mechanical puzzles, and famous geometric models (e.g. Rubik's Cube, Tangram, Möbius Strip, Gömböc).",
+  "placeholder": "e.g. Rubik's Cube, Tangram, Möbius Strip, Galton Board...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Rubik's Cube",
+      "tier": "plankton",
+      "aliases": [
+        "rubiks cube",
+        "magic cube",
+        "3x3"
+      ],
+      "detail": "Ernő Rubik's 1974 permutation-group puzzle with 4.3 × 10^19 states (God's number = 20)."
+    },
+    {
+      "canonical": "Tangram",
+      "tier": "plankton",
+      "aliases": [
+        "tangrams"
+      ],
+      "detail": "Ancient Chinese 7-piece dissection puzzle forming a square."
+    },
+    {
+      "canonical": "Möbius Strip",
+      "tier": "plankton",
+      "aliases": [
+        "mobius strip",
+        "mobius band"
+      ],
+      "detail": "One-sided, one-boundary non-orientable paper band."
+    },
+    {
+      "canonical": "Tower of Hanoi",
+      "tier": "plankton",
+      "aliases": [
+        "towers of hanoi"
+      ],
+      "detail": "3-peg wooden disk puzzle illustrating recursion and 2^n − 1."
+    },
+    {
+      "canonical": "Abacus",
+      "tier": "plankton",
+      "aliases": [
+        "soroban",
+        "suanpan"
+      ],
+      "detail": "Ancient bead-frame calculating instrument."
+    },
+    {
+      "canonical": "Klein Bottle",
+      "tier": "too_clever",
+      "aliases": [
+        "klein surface"
+      ],
+      "detail": "Closed non-orientable surface with no inside or outside, often blown in glass."
+    },
+    {
+      "canonical": "Spirograph",
+      "tier": "too_clever",
+      "aliases": [
+        "hypotrochoid"
+      ],
+      "detail": "Geared drawing toy tracing hypotrochoids and epitrochoids."
+    },
+    {
+      "canonical": "15-Puzzle",
+      "tier": "too_clever",
+      "aliases": [
+        "fifteen puzzle",
+        "sliding tile puzzle"
+      ],
+      "detail": "4×4 sliding tile puzzle famous for its even-permutation invariant."
+    },
+    {
+      "canonical": "Galton Board",
+      "tier": "too_clever",
+      "aliases": [
+        "bean machine",
+        "quincunx"
+      ],
+      "detail": "Pegboard dropping beads into a physical binomial/normal distribution."
+    },
+    {
+      "canonical": "Slide Rule",
+      "tier": "too_clever",
+      "aliases": [
+        "slipstick"
+      ],
+      "detail": "Logarithmic mechanical analog calculator used before electronic calculators."
+    },
+    {
+      "canonical": "Origami",
+      "tier": "too_clever",
+      "aliases": [
+        "paper folding",
+        "huzita-hatori"
+      ],
+      "detail": "Paper-folding geometry — strictly more powerful than compass and straightedge (can trisect angles!)."
+    },
+    {
+      "canonical": "Pentominoes",
+      "tier": "schooler",
+      "aliases": [
+        "pentomino"
+      ],
+      "detail": "The 12 five-square polyomino tiles that pack neatly into 6×10, 5×12, 4×15, and 3×20 rectangles."
+    },
+    {
+      "canonical": "Soma Cube",
+      "tier": "schooler",
+      "aliases": [
+        "soma"
+      ],
+      "detail": "Piet Hein's 7 polycube pieces assembling into a 3×3×3 cube."
+    },
+    {
+      "canonical": "Pyraminx",
+      "tier": "schooler",
+      "aliases": [
+        "tetrahedral rubik's cube"
+      ],
+      "detail": "Regular tetrahedral twisty puzzle."
+    },
+    {
+      "canonical": "Megaminx",
+      "tier": "schooler",
+      "aliases": [
+        "dodecahedral rubik's cube"
+      ],
+      "detail": "12-sided dodecahedral twisty puzzle."
+    },
+    {
+      "canonical": "Geoboard",
+      "tier": "schooler",
+      "aliases": [
+        "pegboard"
+      ],
+      "detail": "Grid of pegs with rubber bands — physical playground for Pick's Theorem!"
+    },
+    {
+      "canonical": "Reuleaux Triangle",
+      "tier": "schooler",
+      "aliases": [
+        "constant width roller"
+      ],
+      "detail": "Curved triangle of constant width that rolls smoothly between parallel planes."
+    },
+    {
+      "canonical": "Flexagon",
+      "tier": "rare",
+      "aliases": [
+        "hexaflexagon",
+        "trihexaflexagon"
+      ],
+      "detail": "Folded paper polygon that reveals hidden faces when flexed (popularized by Martin Gardner!)."
+    },
+    {
+      "canonical": "Zometool",
+      "tier": "rare",
+      "aliases": [
+        "zome"
+      ],
+      "detail": "Icosahedral-symmetry construction kit for building 4D polytope projections."
+    },
+    {
+      "canonical": "Gömböc",
+      "tier": "rare",
+      "aliases": [
+        "gomboc"
+      ],
+      "detail": "First known convex homogeneous 3D mono-monostatic body (1 stable, 1 unstable equilibrium)."
+    },
+    {
+      "canonical": "Penrose Tiles",
+      "tier": "rare",
+      "aliases": [
+        "kites and darts",
+        "penrose tiling"
+      ],
+      "detail": "Aperiodic 2-tile set with 5-fold rotational symmetry."
+    },
+    {
+      "canonical": "Tensegrity",
+      "tier": "rare",
+      "aliases": [
+        "tensegrity structure"
+      ],
+      "detail": "Floating compression struts suspended in pure tension."
+    },
+    {
+      "canonical": "Skewb",
+      "tier": "rare",
+      "aliases": [
+        "square-1"
+      ],
+      "detail": "Corner-turning twisty puzzle (and shape-shifting Square-1)."
+    },
+    {
+      "canonical": "Baguenaudier",
+      "tier": "deep_cut",
+      "aliases": [
+        "chinese rings"
+      ],
+      "detail": "Ancient linked-rings disentanglement puzzle governed by Gray code!"
+    },
+    {
+      "canonical": "Oloid",
+      "tier": "deep_cut",
+      "aliases": [
+        "sphericon"
+      ],
+      "detail": "Developable convex hull of two perpendicular interlocking circles that wobbles forward."
+    },
+    {
+      "canonical": "Meissner Tetrahedron",
+      "tier": "deep_cut",
+      "aliases": [
+        "meissner body"
+      ],
+      "detail": "3D body of constant width formed by rounding edges of a Reuleaux tetrahedron."
+    },
+    {
+      "canonical": "Stomachion",
+      "tier": "krillion",
+      "aliases": [
+        "ostomachion",
+        "archimedes puzzle"
+      ],
+      "detail": "Archimedes' 14-piece combinatorics puzzle (17,152 ways to form a square!)."
+    },
+    {
+      "canonical": "Eternity Puzzle",
+      "tier": "krillion",
+      "aliases": [
+        "eternity ii"
+      ],
+      "detail": "209-piece polydrafter tiling puzzle with a £1M prize solved in 2000."
+    },
+    {
+      "canonical": "Rattleback",
+      "tier": "krillion",
+      "aliases": [
+        "celt",
+        "anagyre"
+      ],
+      "detail": "Semi-ellipsoidal top that spontaneously reverses its spin direction!"
+    }
+  ]
+}

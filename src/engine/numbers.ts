@@ -861,4 +861,36 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `2^${k} = ${n}.`);
     },
   },
+
+  factorial: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Factorials start at 0! = 1! = 1.');
+      let cur = 1n, k = 1n;
+      while (cur < n) { k++; cur *= k; }
+      if (cur !== n) return no(`${n} is not a factorial n!.`);
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 7n ? 'too_clever' : k <= 10n ? 'schooler' : k <= 13n ? 'rare' : k <= 17n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${k}! = ${n}.`);
+    },
+  },
+
+  perfect_cube: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive perfect cubes start at 1³ = 1.');
+      let lo = 1n, hi = 1n;
+      while (hi * hi * hi < n) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const c = mid * mid * mid;
+        if (c === n) {
+          const tier: Tier = mid <= 5n ? 'plankton' : mid <= 10n ? 'too_clever' : mid <= 20n ? 'schooler' : mid <= 50n ? 'rare' : mid <= 120n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${mid}³ = ${n}.`);
+        }
+        if (c < n) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} is not a perfect cube n³.`);
+    },
+  },
 };
