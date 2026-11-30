@@ -271,6 +271,15 @@
         "eulerian circuits formula"
       ],
       "detail": "Counts Eulerian circuits in a directed graph via spanning arborescences × ∏ (deg(v) − 1)!"
+    },
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "dirichlet box principle",
+        "php"
+      ],
+      "detail": "Placing n + 1 pigeons into n holes forces at least one hole to hold ≥ 2 pigeons!"
     }
   ]
 }
