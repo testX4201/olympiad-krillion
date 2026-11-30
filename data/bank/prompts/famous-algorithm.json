@@ -230,6 +230,133 @@
         "lu factorization"
       ],
       "detail": "Factors a matrix into lower- and upper-triangular matrices for fast linear solving."
+    },
+    {
+      "canonical": "QuickSort",
+      "tier": "plankton",
+      "aliases": [
+        "quick sort"
+      ],
+      "detail": "Tony Hoare's O(n log n) average-time partition sort."
+    },
+    {
+      "canonical": "MergeSort",
+      "tier": "plankton",
+      "aliases": [
+        "merge sort"
+      ],
+      "detail": "Guaranteed O(n log n) divide-and-conquer stable sort."
+    },
+    {
+      "canonical": "Dynamic Programming",
+      "tier": "plankton",
+      "aliases": [
+        "dp",
+        "memoization"
+      ],
+      "detail": "Solving overlapping subproblems once and reusing cached results."
+    },
+    {
+      "canonical": "Binary Exponentiation",
+      "tier": "too_clever",
+      "aliases": [
+        "exponentiation by squaring",
+        "fast power"
+      ],
+      "detail": "Computing a^n mod m in O(log n) multiplications."
+    },
+    {
+      "canonical": "A* Search",
+      "tier": "too_clever",
+      "aliases": [
+        "a star",
+        "a* algorithm"
+      ],
+      "detail": "Heuristic-guided shortest-path search powering GPS and game AI."
+    },
+    {
+      "canonical": "Huffman Coding",
+      "tier": "schooler",
+      "aliases": [
+        "huffman algorithm"
+      ],
+      "detail": "Optimal prefix-free binary compression tree."
+    },
+    {
+      "canonical": "Gradient Descent",
+      "tier": "too_clever",
+      "aliases": [
+        "sgd",
+        "stochastic gradient descent"
+      ],
+      "detail": "Iterative first-order optimization stepping opposite the gradient."
+    },
+    {
+      "canonical": "Gram-Schmidt Process",
+      "tier": "schooler",
+      "aliases": [
+        "gram-schmidt"
+      ],
+      "detail": "Orthonormalizing any basis of an inner product space."
+    },
+    {
+      "canonical": "Knuth-Morris-Pratt",
+      "tier": "schooler",
+      "aliases": [
+        "kmp",
+        "kmp algorithm"
+      ],
+      "detail": "O(n + m) linear-time string pattern matching via prefix function."
+    },
+    {
+      "canonical": "Minimax Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "alpha-beta pruning",
+        "minimax"
+      ],
+      "detail": "Optimal zero-sum two-player game-tree search."
+    },
+    {
+      "canonical": "PageRank",
+      "tier": "too_clever",
+      "aliases": [
+        "google pagerank"
+      ],
+      "detail": "Markov-chain eigenvector centrality that launched Google."
+    },
+    {
+      "canonical": "Shor's Algorithm",
+      "tier": "too_clever",
+      "aliases": [
+        "shor's factoring algorithm"
+      ],
+      "detail": "Quantum polynomial-time integer factorization threatening RSA!"
+    },
+    {
+      "canonical": "Grover's Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "grover search"
+      ],
+      "detail": "O(√N) quantum unstructured search."
+    },
+    {
+      "canonical": "Tarjan's Algorithm",
+      "tier": "rare",
+      "aliases": [
+        "tarjan scc",
+        "kosaraju's algorithm"
+      ],
+      "detail": "Linear-time DFS algorithm for strongly connected components."
+    },
+    {
+      "canonical": "Bubble Sort",
+      "tier": "plankton",
+      "aliases": [
+        "bubblesort"
+      ],
+      "detail": "Classic O(n²) adjacent-swap sorting algorithm."
     }
   ]
 }

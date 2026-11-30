@@ -2265,4 +2265,40 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 21 positive divisors (and is a perfect square!).`);
     },
   },
+
+  square_plus_eight: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 9n) return no('Numbers of the form k² + 8 (k ≥ 1) start at 9 (9, 12, 17, 24, 33, 44, 57, …).');
+      const s = isqrt(n - 8n);
+      if (s * s !== n - 8n || s < 1n) return no(`${n} − 8 = ${n - 8n} is not a positive perfect square.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² + 8.`);
+    },
+  },
+
+  square_minus_eight: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Numbers of the form k² − 8 (k ≥ 3) start at 1 (1, 8, 17, 28, 41, 56, 73, …).');
+      const s = isqrt(n + 8n);
+      if (s * s !== n + 8n || s < 3n) return no(`${n} + 8 = ${n + 8n} is not a perfect square ≥ 9.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² − 8 (every odd prime factor is ≡ ±1 mod 8!).`);
+    },
+  },
+
+  twenty_eight_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 960n) return no('Smallest positive integer with 28 positive divisors is 960 = 2⁶ × 3 × 5.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 28) return no(`${n} has ${tau} positive divisors, not 28 (needs p²⁷, p¹³q, p⁶q³, or p⁶qr).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 3000n ? 'plankton' : n <= 15000n ? 'too_clever' : n <= 150000n ? 'schooler' : n <= 2000000n ? 'rare' : n <= 50000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 28 positive divisors.`);
+    },
+  },
 };

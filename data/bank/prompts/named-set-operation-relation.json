@@ -467,6 +467,14 @@
         "vacuously true"
       ],
       "detail": "False ⇒ Anything is TRUE — why every statement about elements of ∅ holds!"
+    },
+    {
+      "canonical": "Symmetric Relation",
+      "tier": "plankton",
+      "aliases": [
+        "symmetry relation"
+      ],
+      "detail": "aRb implies bRa for all a, b."
     }
   ]
 }
