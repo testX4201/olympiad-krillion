@@ -1,0 +1,181 @@
+{
+  "id": "named-mathematical-space",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named mathematical space or geometric domain",
+  "scopeNote": "Classic spaces across geometry, algebra, and analysis (Euclidean plane, complex plane, unit circle, Hilbert space, hyperbolic plane, projective plane, etc.).",
+  "placeholder": "e.g. Euclidean plane or Hilbert space",
+  "matchMode": "text",
+  "sourceLabel": "Geometry & Analysis",
+  "answers": [
+    {
+      "canonical": "Real Line",
+      "tier": "plankton",
+      "detail": "R: the one-dimensional continuum of real numbers.",
+      "aliases": [
+        "Number line"
+      ]
+    },
+    {
+      "canonical": "Euclidean Plane",
+      "tier": "plankton",
+      "detail": "R^2: standard flat 2D geometry.",
+      "aliases": [
+        "Cartesian plane",
+        "R^2"
+      ]
+    },
+    {
+      "canonical": "Euclidean Space",
+      "tier": "plankton",
+      "detail": "R^n: n-dimensional flat space with standard inner product.",
+      "aliases": [
+        "3D space",
+        "R^3"
+      ]
+    },
+    {
+      "canonical": "Complex Plane",
+      "tier": "plankton",
+      "detail": "C: 2D plane identifying a + bi with (a, b)."
+    },
+    {
+      "canonical": "Unit Circle",
+      "tier": "too_clever",
+      "detail": "S^1: points at distance 1 from the origin in R^2."
+    },
+    {
+      "canonical": "Unit Sphere",
+      "tier": "too_clever",
+      "detail": "S^2 (or S^n): points at distance 1 from the origin."
+    },
+    {
+      "canonical": "Unit Disk",
+      "tier": "too_clever",
+      "detail": "Points with |z| <= 1 in the complex plane."
+    },
+    {
+      "canonical": "Vector Space",
+      "tier": "too_clever",
+      "detail": "Linear space closed under vector addition and scalar multiplication."
+    },
+    {
+      "canonical": "Hilbert Space",
+      "tier": "schooler",
+      "detail": "Complete inner-product space generalizing Euclidean space to infinite dimensions."
+    },
+    {
+      "canonical": "Hyperbolic Plane",
+      "tier": "schooler",
+      "detail": "Non-Euclidean 2D geometry of constant curvature -1 (Poincaré disk / upper half-plane).",
+      "aliases": [
+        "Poincare disk"
+      ]
+    },
+    {
+      "canonical": "Projective Plane",
+      "tier": "schooler",
+      "detail": "Euclidean plane augmented with a line at infinity (every two lines meet).",
+      "aliases": [
+        "RP^2"
+      ]
+    },
+    {
+      "canonical": "Metric Space",
+      "tier": "schooler",
+      "detail": "Set equipped with a distance function d(x, y)."
+    },
+    {
+      "canonical": "Upper Half-Plane",
+      "tier": "schooler",
+      "detail": "{z in C : Im(z) > 0}: model of hyperbolic geometry and modular forms."
+    },
+    {
+      "canonical": "Integer Lattice",
+      "tier": "schooler",
+      "detail": "Z^n: grid of points with integer coordinates."
+    },
+    {
+      "canonical": "Banach Space",
+      "tier": "rare",
+      "detail": "Complete normed vector space."
+    },
+    {
+      "canonical": "Minkowski Spacetime",
+      "tier": "rare",
+      "detail": "4D flat spacetime of special relativity with signature (-,+,+,+).",
+      "aliases": [
+        "Minkowski space"
+      ]
+    },
+    {
+      "canonical": "Hamming Cube",
+      "tier": "rare",
+      "detail": "{0, 1}^n: vertices of the n-dimensional hypercube with Hamming distance.",
+      "aliases": [
+        "Hypercube"
+      ]
+    },
+    {
+      "canonical": "Torus",
+      "tier": "rare",
+      "detail": "R^n / Z^n: periodic flat quotient space S^1 x S^1."
+    },
+    {
+      "canonical": "Probability Space",
+      "tier": "rare",
+      "detail": "Measure triple (Omega, F, P) with P(Omega) = 1."
+    },
+    {
+      "canonical": "Lp Space",
+      "tier": "deep_cut",
+      "detail": "Banach space of functions with finite p-norm (int |f|^p)^{1/p}.",
+      "aliases": [
+        "L^p space"
+      ]
+    },
+    {
+      "canonical": "Configuration Space",
+      "tier": "deep_cut",
+      "detail": "Space of all valid positions of a mechanical system or n distinct points."
+    },
+    {
+      "canonical": "Grassmannian",
+      "tier": "deep_cut",
+      "detail": "Gr(k, n): manifold parameterizing all k-dimensional subspaces of an n-space."
+    },
+    {
+      "canonical": "Sobolev Space",
+      "tier": "deep_cut",
+      "detail": "Function space with weak derivatives in L^p, central to modern PDEs."
+    },
+    {
+      "canonical": "Moduli Space",
+      "tier": "krillion",
+      "detail": "Geometric space whose points classify algebraic/geometric objects (e.g. M_g)."
+    },
+    {
+      "canonical": "Teichmüller Space",
+      "tier": "krillion",
+      "detail": "Universal cover of the moduli space of Riemann surfaces.",
+      "aliases": [
+        "Teichmuller space"
+      ]
+    },
+    {
+      "canonical": "Wasserstein Space",
+      "tier": "krillion",
+      "detail": "Space of probability measures metrized by optimal transport."
+    },
+    {
+      "canonical": "Riemann Sphere",
+      "tier": "schooler",
+      "detail": "C union {infinity}: complex projective line CP^1."
+    },
+    {
+      "canonical": "Klein Bottle",
+      "tier": "too_clever",
+      "detail": "Non-orientable closed 2D surface with no inside or outside."
+    }
+  ]
+}

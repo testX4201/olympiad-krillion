@@ -1,0 +1,150 @@
+{
+  "id": "named-grid-lattice-config",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous mathematical table, grid, diagram, or configuration",
+  "scopeNote": "Combinatorial tables, grids, and incidence configurations (Pascal's triangle, magic square, Latin square, Venn diagram, Young tableau, Fano plane, etc.).",
+  "placeholder": "e.g. Pascal's triangle or Latin square",
+  "matchMode": "text",
+  "sourceLabel": "Combinatorics & Incidence Geometry",
+  "answers": [
+    {
+      "canonical": "Pascal's Triangle",
+      "tier": "plankton",
+      "detail": "Triangular array of binomial coefficients C(n, k)."
+    },
+    {
+      "canonical": "Magic Square",
+      "tier": "plankton",
+      "detail": "n x n grid where every row, column, and main diagonal has the same sum."
+    },
+    {
+      "canonical": "Venn Diagram",
+      "tier": "plankton",
+      "detail": "Overlapping circles showing all logical intersections of sets."
+    },
+    {
+      "canonical": "Sudoku",
+      "tier": "plankton",
+      "detail": "9x9 Latin square with 3x3 box constraints."
+    },
+    {
+      "canonical": "Truth Table",
+      "tier": "too_clever",
+      "detail": "Table listing all boolean inputs and resulting truth values."
+    },
+    {
+      "canonical": "Latin Square",
+      "tier": "too_clever",
+      "detail": "n x n array where each of n symbols appears once per row and column."
+    },
+    {
+      "canonical": "Multiplication Table",
+      "tier": "too_clever",
+      "detail": "Grid of products a x b (generalized by Cayley tables)."
+    },
+    {
+      "canonical": "Cayley Table",
+      "tier": "schooler",
+      "detail": "Group operation table for a finite group."
+    },
+    {
+      "canonical": "Young Tableau",
+      "tier": "schooler",
+      "detail": "Ferrers/Young diagram filled with increasing entries (RSK correspondence, hook length).",
+      "aliases": [
+        "Ferrers diagram",
+        "Young diagram"
+      ]
+    },
+    {
+      "canonical": "Ulam Spiral",
+      "tier": "schooler",
+      "detail": "Prime spiral revealing mysterious diagonal prime-rich lines."
+    },
+    {
+      "canonical": "Fano Plane",
+      "tier": "schooler",
+      "detail": "Smallest finite projective plane PG(2, 2): 7 points and 7 lines."
+    },
+    {
+      "canonical": "Aztec Diamond",
+      "tier": "rare",
+      "detail": "Diamond-shaped union of unit squares with 2^{n(n+1)/2} domino tilings (Arctic circle theorem)."
+    },
+    {
+      "canonical": "Hadamard Matrix",
+      "tier": "rare",
+      "detail": "Square +-1 matrix with mutually orthogonal rows."
+    },
+    {
+      "canonical": "Steiner Triple System",
+      "tier": "rare",
+      "detail": "3-element subsets covering every pair of points exactly once (exists iff n = 1, 3 mod 6)."
+    },
+    {
+      "canonical": "Graeco-Latin Square",
+      "tier": "rare",
+      "detail": "Pair of mutually orthogonal Latin squares (Euler's 36 officers problem).",
+      "aliases": [
+        "Orthogonal Latin squares"
+      ]
+    },
+    {
+      "canonical": "Pappus Configuration",
+      "tier": "rare",
+      "detail": "9 points and 9 lines (3 per line, 3 per point) from Pappus's hexagon theorem."
+    },
+    {
+      "canonical": "Desargues Configuration",
+      "tier": "deep_cut",
+      "detail": "10 points and 10 lines realizing Desargues's perspective triangle theorem."
+    },
+    {
+      "canonical": "Projective Plane",
+      "tier": "deep_cut",
+      "detail": "PG(2, q): q^2 + q + 1 points and lines where every two lines meet in a unique point."
+    },
+    {
+      "canonical": "De Bruijn Torus",
+      "tier": "deep_cut",
+      "detail": "2D array containing every m x n binary submatrix exactly once.",
+      "aliases": [
+        "De Bruijn sequence"
+      ]
+    },
+    {
+      "canonical": "Costas Array",
+      "tier": "deep_cut",
+      "detail": "Permutation matrix where all displacement vectors between 1s are distinct (radar/sonar)."
+    },
+    {
+      "canonical": "Lo Shu Square",
+      "tier": "deep_cut",
+      "detail": "Ancient Chinese 3x3 magic square with magic constant 15."
+    },
+    {
+      "canonical": "Block Design",
+      "tier": "krillion",
+      "detail": "BIBD / t-design generalizing Steiner systems and finite projective planes.",
+      "aliases": [
+        "BIBD"
+      ]
+    },
+    {
+      "canonical": "Cremona-Richmond Configuration",
+      "tier": "krillion",
+      "detail": "15 points and 15 lines (3 per line, 3 per point) with no triangles."
+    },
+    {
+      "canonical": "Kirkman Triple System",
+      "tier": "krillion",
+      "detail": "Resolvable Steiner triple system solving Kirkman's schoolgirl problem."
+    },
+    {
+      "canonical": "Adjacency Matrix",
+      "tier": "too_clever",
+      "detail": "n x n matrix recording edges between vertices of a graph."
+    }
+  ]
+}

@@ -304,5 +304,13 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('smith'), '667').status).toBe('rejected');
     expect(matchAnswer(numPrompt('achilles'), '72').status).toBe('accepted');
     expect(matchAnswer(numPrompt('achilles'), '36').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('palindrome'), '12321').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('palindrome'), '12345').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('repdigit'), '7777').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('repdigit'), '7787').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('centered_square'), '41').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('centered_square'), '42').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('automorphic'), '376').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('automorphic'), '377').status).toBe('rejected');
   });
 });

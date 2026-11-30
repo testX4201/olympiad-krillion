@@ -1,0 +1,155 @@
+{
+  "id": "named-chaos-dynamical-system",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a concept or famous system in chaos & dynamical systems",
+  "scopeNote": "Chaotic systems, attractors, and dynamics concepts (butterfly effect, Mandelbrot set, logistic map, Lorenz attractor, double pendulum, bifurcation, etc.).",
+  "placeholder": "e.g. Lorenz attractor or Logistic map",
+  "matchMode": "text",
+  "sourceLabel": "Dynamical Systems & Chaos",
+  "answers": [
+    {
+      "canonical": "Butterfly Effect",
+      "tier": "plankton",
+      "detail": "Sensitive dependence on initial conditions."
+    },
+    {
+      "canonical": "Mandelbrot Set",
+      "tier": "plankton",
+      "detail": "Parameters c in C where z -> z^2 + c stays bounded."
+    },
+    {
+      "canonical": "Double Pendulum",
+      "tier": "plankton",
+      "detail": "Simple 2-link mechanical system exhibiting dramatic chaos."
+    },
+    {
+      "canonical": "Three-Body Problem",
+      "tier": "plankton",
+      "detail": "Gravitational motion of three masses — famously non-integrable and chaotic."
+    },
+    {
+      "canonical": "Logistic Map",
+      "tier": "too_clever",
+      "detail": "x_{n+1} = r x_n (1 - x_n): canonical route to chaos via period doubling."
+    },
+    {
+      "canonical": "Lorenz Attractor",
+      "tier": "too_clever",
+      "detail": "Butterfly-shaped strange attractor from Edward Lorenz's 1963 convection ODEs.",
+      "aliases": [
+        "Lorenz system"
+      ]
+    },
+    {
+      "canonical": "Julia Set",
+      "tier": "too_clever",
+      "detail": "Fractal boundary between bounded and escaping orbits of z -> z^2 + c."
+    },
+    {
+      "canonical": "Fixed Point",
+      "tier": "too_clever",
+      "detail": "Point x with f(x) = x (equilibrium of a dynamical system).",
+      "aliases": [
+        "Equilibrium"
+      ]
+    },
+    {
+      "canonical": "Bifurcation",
+      "tier": "schooler",
+      "detail": "Qualitative change in dynamics as a parameter crosses a critical threshold."
+    },
+    {
+      "canonical": "Period Doubling",
+      "tier": "schooler",
+      "detail": "Cascade of bifurcations leading from periodic orbits to chaos."
+    },
+    {
+      "canonical": "Limit Cycle",
+      "tier": "schooler",
+      "detail": "Isolated closed periodic trajectory in phase space."
+    },
+    {
+      "canonical": "Strange Attractor",
+      "tier": "schooler",
+      "detail": "Fractal attracting set with chaotic dynamics on it."
+    },
+    {
+      "canonical": "Phase Space",
+      "tier": "schooler",
+      "detail": "Space of all possible states (positions and momenta) of a system."
+    },
+    {
+      "canonical": "Feigenbaum Constant",
+      "tier": "rare",
+      "detail": "Universal period-doubling ratio delta ≈ 4.6692016..."
+    },
+    {
+      "canonical": "Lyapunov Exponent",
+      "tier": "rare",
+      "detail": "Exponential rate of divergence of nearby trajectories (positive = chaos)."
+    },
+    {
+      "canonical": "Dynamical Billiards",
+      "tier": "rare",
+      "detail": "Point mass bouncing elastically inside a table (Bunimovich stadium, Sinai billiards).",
+      "aliases": [
+        "Billiards"
+      ]
+    },
+    {
+      "canonical": "Poincaré Map",
+      "tier": "rare",
+      "detail": "First-return map slicing a continuous flow on a transverse section.",
+      "aliases": [
+        "Poincare map"
+      ]
+    },
+    {
+      "canonical": "Tent Map",
+      "tier": "rare",
+      "detail": "Piecewise-linear chaotic map on [0, 1] conjugate to the r = 4 logistic map."
+    },
+    {
+      "canonical": "Hénon Map",
+      "tier": "deep_cut",
+      "detail": "2D quadratic area-contracting chaotic map with a banana-shaped attractor.",
+      "aliases": [
+        "Henon map"
+      ]
+    },
+    {
+      "canonical": "Arnold's Cat Map",
+      "tier": "deep_cut",
+      "detail": "(x, y) -> (2x + y, x + y) mod 1: chaotic area-preserving torus automorphism."
+    },
+    {
+      "canonical": "Baker's Map",
+      "tier": "deep_cut",
+      "detail": "Stretch-and-fold chaotic map modeling kneading dough."
+    },
+    {
+      "canonical": "KAM Theorem",
+      "tier": "deep_cut",
+      "detail": "Kolmogorov-Arnold-Moser theorem on survival of quasiperiodic tori under small perturbations."
+    },
+    {
+      "canonical": "Smale Horseshoe",
+      "tier": "krillion",
+      "detail": "Prototype geometric mechanism for chaos and symbolic dynamics."
+    },
+    {
+      "canonical": "Sharkovskii's Theorem",
+      "tier": "krillion",
+      "detail": "Period-3 implies chaos: total ordering of all natural numbers governing 1D periodic orbits."
+    },
+    {
+      "canonical": "Rössler Attractor",
+      "tier": "krillion",
+      "detail": "Minimal 3D continuous chaotic system with only one nonlinear term.",
+      "aliases": [
+        "Rossler attractor"
+      ]
+    }
+  ]
+}

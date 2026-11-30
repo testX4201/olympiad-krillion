@@ -660,4 +660,55 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${f.map(([p, e]) => `${p}^${e}`).join(' × ')} (powerful, not a perfect power).`);
     },
   },
+
+  palindrome: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive palindromes start at 1.');
+      const s = n.toString();
+      if (s !== [...s].reverse().join('')) return no(`${n} reads ${[...s].reverse().join('')} backwards.`);
+      const len = s.length;
+      const tier: Tier = len <= 2 ? 'plankton' : len === 3 ? 'too_clever' : len <= 5 ? 'schooler' : len <= 8 ? 'rare' : len <= 12 ? 'deep_cut' : 'krillion';
+      return yes(tier, `${len}-digit palindrome.`);
+    },
+  },
+
+  repdigit: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive repdigits start at 1.');
+      const s = n.toString();
+      if ([...s].some(ch => ch !== s[0])) return no(`${n} uses more than one distinct digit.`);
+      const len = s.length;
+      const tier: Tier = len <= 2 ? 'plankton' : len === 3 ? 'too_clever' : len <= 5 ? 'schooler' : len <= 8 ? 'rare' : len <= 12 ? 'deep_cut' : 'krillion';
+      return yes(tier, `${len} copies of the digit ${s[0]} (${s[0]} × (10^${len} − 1)/9).`);
+    },
+  },
+
+  centered_square: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Centered square numbers start at 1 (1, 5, 13, 25, 41, …).');
+      // n = k^2 + (k-1)^2 = 2k^2 - 2k + 1 => 2n - 1 = (2k - 1)^2
+      const d = 2n * n - 1n;
+      const r = isqrt(d);
+      if (r * r !== d || r % 2n === 0n) return no(`${n} is not a sum of two consecutive squares k² + (k − 1)².`);
+      const k = (r + 1n) / 2n;
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 7n ? 'too_clever' : k <= 15n ? 'schooler' : k <= 40n ? 'rare' : k <= 120n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${k}² + ${k - 1n}² (C_4(${k})).`);
+    },
+  },
+
+  automorphic: {
+    arity: 1, max: 10n ** 24n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive automorphic numbers start at 1 (1, 5, 6, 25, 76, 376, 625, …).');
+      const s = n.toString();
+      const sq = (n * n).toString();
+      if (!sq.endsWith(s)) return no(`${n}² = ${sq}, which does not end in ${s}.`);
+      const len = s.length;
+      const tier: Tier = len === 1 ? 'plankton' : len === 2 ? 'too_clever' : len === 3 ? 'schooler' : len === 4 ? 'rare' : len <= 6 ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n}² = ${sq}, ending in ${s} (mod 10^${len}).`);
+    },
+  },
 };
