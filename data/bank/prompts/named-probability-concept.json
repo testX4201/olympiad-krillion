@@ -1,0 +1,174 @@
+{
+  "id": "named-probability-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named theorem or concept in probability",
+  "scopeNote": "Core probability theorems, paradoxes, and tools (Bayes' theorem, Central Limit Theorem, Linearity of Expectation, Markov chain, Martingale, etc.).",
+  "placeholder": "e.g. Bayes' theorem or Linearity of expectation",
+  "matchMode": "text",
+  "sourceLabel": "Probability & Stochastic Processes",
+  "answers": [
+    {
+      "canonical": "Bayes' Theorem",
+      "tier": "plankton",
+      "detail": "P(A|B) = P(B|A) P(A) / P(B).",
+      "aliases": [
+        "Bayes' rule",
+        "Bayes"
+      ]
+    },
+    {
+      "canonical": "Expected Value",
+      "tier": "plankton",
+      "detail": "Probability-weighted average E[X] of a random variable.",
+      "aliases": [
+        "Expectation"
+      ]
+    },
+    {
+      "canonical": "Variance",
+      "tier": "plankton",
+      "detail": "Var(X) = E[(X - mu)^2] = E[X^2] - E[X]^2."
+    },
+    {
+      "canonical": "Standard Deviation",
+      "tier": "plankton",
+      "detail": "Square root of variance, sigma."
+    },
+    {
+      "canonical": "Linearity of Expectation",
+      "tier": "too_clever",
+      "detail": "E[X + Y] = E[X] + E[Y] even without independence — an olympiad superpower!"
+    },
+    {
+      "canonical": "Central Limit Theorem",
+      "tier": "too_clever",
+      "detail": "Normalized sums of i.i.d. finite-variance variables converge to a Gaussian.",
+      "aliases": [
+        "CLT"
+      ]
+    },
+    {
+      "canonical": "Law of Large Numbers",
+      "tier": "too_clever",
+      "detail": "Sample averages converge to the expected value as n -> infinity.",
+      "aliases": [
+        "LLN",
+        "Weak law of large numbers",
+        "Strong law of large numbers"
+      ]
+    },
+    {
+      "canonical": "Conditional Probability",
+      "tier": "too_clever",
+      "detail": "P(A | B) = P(A and B) / P(B)."
+    },
+    {
+      "canonical": "Law of Total Probability",
+      "tier": "schooler",
+      "detail": "P(A) = sum_i P(A | B_i) P(B_i) over a partition."
+    },
+    {
+      "canonical": "Markov Chain",
+      "tier": "schooler",
+      "detail": "Memoryless stochastic process where next state depends only on current state."
+    },
+    {
+      "canonical": "Random Walk",
+      "tier": "schooler",
+      "detail": "Successive random steps on Z, Z^d, or a graph."
+    },
+    {
+      "canonical": "Markov's Inequality",
+      "tier": "schooler",
+      "detail": "P(X >= a) <= E[X]/a for nonnegative X."
+    },
+    {
+      "canonical": "Chebyshev's Inequality",
+      "tier": "schooler",
+      "detail": "P(|X - mu| >= k sigma) <= 1/k^2."
+    },
+    {
+      "canonical": "Coupon Collector's Problem",
+      "tier": "schooler",
+      "detail": "Expected draws to collect all n distinct coupons is n H_n."
+    },
+    {
+      "canonical": "Martingale",
+      "tier": "rare",
+      "detail": "Fair-game process with E[X_{n+1} | F_n] = X_n."
+    },
+    {
+      "canonical": "Gambler's Ruin",
+      "tier": "rare",
+      "detail": "Hitting probabilities for a 1D random walk with absorbing barriers."
+    },
+    {
+      "canonical": "Chernoff Bound",
+      "tier": "rare",
+      "detail": "Exponentially decaying tail bound for sums of independent random variables."
+    },
+    {
+      "canonical": "Covariance",
+      "tier": "rare",
+      "detail": "Cov(X, Y) = E[(X - E[X])(Y - E[Y])]."
+    },
+    {
+      "canonical": "Borel-Cantelli Lemma",
+      "tier": "deep_cut",
+      "detail": "If sum P(A_n) < infinity, then infinitely many A_n occur with probability 0."
+    },
+    {
+      "canonical": "Optional Stopping Theorem",
+      "tier": "deep_cut",
+      "detail": "Expected value of a martingale at a bounded stopping time equals E[X_0]."
+    },
+    {
+      "canonical": "Hoeffding's Inequality",
+      "tier": "deep_cut",
+      "detail": "Concentration bound for sums of bounded independent random variables."
+    },
+    {
+      "canonical": "Azuma-Hoeffding Inequality",
+      "tier": "deep_cut",
+      "detail": "Concentration inequality for martingales with bounded differences.",
+      "aliases": [
+        "Azuma's inequality"
+      ]
+    },
+    {
+      "canonical": "Kolmogorov's Zero-One Law",
+      "tier": "krillion",
+      "detail": "Every tail event of independent random variables has probability 0 or 1.",
+      "aliases": [
+        "0-1 law"
+      ]
+    },
+    {
+      "canonical": "Lovász Local Lemma",
+      "tier": "krillion",
+      "detail": "Probabilistic method tool guaranteeing positive probability of avoiding all bad events.",
+      "aliases": [
+        "LLL"
+      ]
+    },
+    {
+      "canonical": "Talagrand's Inequality",
+      "tier": "krillion",
+      "detail": "Powerful concentration inequality on product probability spaces."
+    },
+    {
+      "canonical": "Birthday Paradox",
+      "tier": "plankton",
+      "detail": "23 people suffice for a >50% chance of a shared birthday.",
+      "aliases": [
+        "Birthday problem"
+      ]
+    },
+    {
+      "canonical": "Kolmogorov Extension Theorem",
+      "tier": "deep_cut",
+      "detail": "Guarantees existence of a stochastic process from consistent finite-dimensional distributions."
+    }
+  ]
+}

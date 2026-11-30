@@ -1,0 +1,146 @@
+{
+  "id": "named-plane-figure",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named 2D plane figure or polygon",
+  "scopeNote": "Named polygons, circles, and classical 2D regions (rhombus, trapezoid, kite, annulus, Reuleaux triangle, arbelos, etc.).",
+  "placeholder": "e.g. Trapezoid or Reuleaux triangle",
+  "matchMode": "text",
+  "sourceLabel": "Plane Geometry",
+  "answers": [
+    {
+      "canonical": "Triangle",
+      "tier": "plankton",
+      "detail": "Three-sided polygon."
+    },
+    {
+      "canonical": "Square",
+      "tier": "plankton",
+      "detail": "Regular quadrilateral."
+    },
+    {
+      "canonical": "Circle",
+      "tier": "plankton",
+      "detail": "Set of points equidistant from a center in the plane."
+    },
+    {
+      "canonical": "Rectangle",
+      "tier": "plankton",
+      "detail": "Quadrilateral with four right angles."
+    },
+    {
+      "canonical": "Parallelogram",
+      "tier": "plankton",
+      "detail": "Quadrilateral with two pairs of parallel sides."
+    },
+    {
+      "canonical": "Rhombus",
+      "tier": "too_clever",
+      "detail": "Quadrilateral with four equal sides."
+    },
+    {
+      "canonical": "Trapezoid",
+      "tier": "too_clever",
+      "detail": "Quadrilateral with at least one pair of parallel sides.",
+      "aliases": [
+        "Trapezium"
+      ]
+    },
+    {
+      "canonical": "Kite",
+      "tier": "too_clever",
+      "detail": "Quadrilateral with two pairs of adjacent equal sides."
+    },
+    {
+      "canonical": "Pentagon",
+      "tier": "too_clever",
+      "detail": "Five-sided polygon."
+    },
+    {
+      "canonical": "Hexagon",
+      "tier": "schooler",
+      "detail": "Six-sided polygon."
+    },
+    {
+      "canonical": "Octagon",
+      "tier": "schooler",
+      "detail": "Eight-sided polygon."
+    },
+    {
+      "canonical": "Ellipse",
+      "tier": "schooler",
+      "detail": "Locus of points with constant sum of distances to two foci."
+    },
+    {
+      "canonical": "Annulus",
+      "tier": "schooler",
+      "detail": "Ring-shaped region between two concentric circles."
+    },
+    {
+      "canonical": "Pentagram",
+      "tier": "schooler",
+      "detail": "Five-pointed regular star polygon {5/2}."
+    },
+    {
+      "canonical": "Reuleaux Triangle",
+      "tier": "rare",
+      "detail": "Simplest non-circular curve of constant width."
+    },
+    {
+      "canonical": "Arbelos",
+      "tier": "rare",
+      "detail": "Shoemaker's knife: region bounded by three mutually tangent semicircles."
+    },
+    {
+      "canonical": "Lune of Hippocrates",
+      "tier": "rare",
+      "detail": "Crescent bounded by two circular arcs whose area equals a right triangle.",
+      "aliases": [
+        "Lune"
+      ]
+    },
+    {
+      "canonical": "Cyclic Quadrilateral",
+      "tier": "rare",
+      "detail": "Quadrilateral whose four vertices lie on a common circle."
+    },
+    {
+      "canonical": "Tangential Quadrilateral",
+      "tier": "rare",
+      "detail": "Quadrilateral with an inscribed circle (Pitot's theorem)."
+    },
+    {
+      "canonical": "Salinon",
+      "tier": "deep_cut",
+      "detail": "Archimedes's salt-cellar figure bounded by four semicircles."
+    },
+    {
+      "canonical": "Bicentric Quadrilateral",
+      "tier": "deep_cut",
+      "detail": "Quadrilateral that is both cyclic and tangential (Fuss's theorem)."
+    },
+    {
+      "canonical": "Stadium",
+      "tier": "deep_cut",
+      "detail": "Rectangle capped with two semicircles (Bunimovich billiard)."
+    },
+    {
+      "canonical": "Apeirogon",
+      "tier": "krillion",
+      "detail": "Degenerate polygon with countably infinitely many sides."
+    },
+    {
+      "canonical": "Vesica Piscis",
+      "tier": "krillion",
+      "detail": "Lens formed by the intersection of two disks of radius r centered r apart."
+    },
+    {
+      "canonical": "Superellipse",
+      "tier": "krillion",
+      "detail": "Lamé curve |x/a|^n + |y/b|^n = 1 generalizing ellipses and rectangles.",
+      "aliases": [
+        "Squircle"
+      ]
+    }
+  ]
+}

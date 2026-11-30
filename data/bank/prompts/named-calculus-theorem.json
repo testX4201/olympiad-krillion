@@ -1,0 +1,185 @@
+{
+  "id": "named-calculus-theorem",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous calculus or real analysis theorem or rule",
+  "scopeNote": "Core calculus & analysis rules/theorems (Chain rule, Mean Value Theorem, L'Hôpital's rule, Fundamental Theorem of Calculus, Squeeze Theorem, etc.).",
+  "placeholder": "e.g. Mean Value Theorem or L'Hopital's rule",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "theorem",
+    "rule",
+    "formula"
+  ],
+  "sourceLabel": "Calculus & Real Analysis",
+  "answers": [
+    {
+      "canonical": "Fundamental Theorem of Calculus",
+      "tier": "plankton",
+      "detail": "Links differentiation and definite integration.",
+      "aliases": [
+        "FTC"
+      ]
+    },
+    {
+      "canonical": "Chain Rule",
+      "tier": "plankton",
+      "detail": "Derivative of a composite function: (f(g(x)))' = f'(g(x)) g'(x)."
+    },
+    {
+      "canonical": "Product Rule",
+      "tier": "plankton",
+      "detail": "(fg)' = f'g + fg' (Leibniz rule)."
+    },
+    {
+      "canonical": "Quotient Rule",
+      "tier": "plankton",
+      "detail": "(f/g)' = (f'g - fg') / g^2."
+    },
+    {
+      "canonical": "L'Hôpital's Rule",
+      "tier": "plankton",
+      "detail": "Evaluates 0/0 or inf/inf limits via derivatives.",
+      "aliases": [
+        "L'Hopital's rule",
+        "LHopital",
+        "L'Hopital"
+      ]
+    },
+    {
+      "canonical": "Mean Value Theorem",
+      "tier": "too_clever",
+      "detail": "f'(c) = (f(b) - f(a)) / (b - a) for some c in (a, b).",
+      "aliases": [
+        "MVT"
+      ]
+    },
+    {
+      "canonical": "Intermediate Value Theorem",
+      "tier": "too_clever",
+      "detail": "A continuous function takes every value between f(a) and f(b).",
+      "aliases": [
+        "IVT"
+      ]
+    },
+    {
+      "canonical": "Rolle's Theorem",
+      "tier": "too_clever",
+      "detail": "If f(a) = f(b) for differentiable f, then f'(c) = 0 for some c in (a, b)."
+    },
+    {
+      "canonical": "Squeeze Theorem",
+      "tier": "too_clever",
+      "detail": "Sandwich theorem for limits trapped between two functions with equal limit.",
+      "aliases": [
+        "Sandwich theorem"
+      ]
+    },
+    {
+      "canonical": "Integration by Parts",
+      "tier": "schooler",
+      "detail": "int u dv = uv - int v du."
+    },
+    {
+      "canonical": "Taylor's Theorem",
+      "tier": "schooler",
+      "detail": "Approximates smooth functions by Taylor polynomials with remainder.",
+      "aliases": [
+        "Taylor series"
+      ]
+    },
+    {
+      "canonical": "Extreme Value Theorem",
+      "tier": "schooler",
+      "detail": "A continuous function on a compact interval attains its max and min.",
+      "aliases": [
+        "EVT"
+      ]
+    },
+    {
+      "canonical": "Bolzano-Weierstrass Theorem",
+      "tier": "schooler",
+      "detail": "Every bounded sequence in R^n has a convergent subsequence.",
+      "aliases": [
+        "Bolzano-Weierstrass"
+      ]
+    },
+    {
+      "canonical": "Green's Theorem",
+      "tier": "schooler",
+      "detail": "Relates a line integral around a closed curve to a double integral over its interior."
+    },
+    {
+      "canonical": "Stokes' Theorem",
+      "tier": "rare",
+      "detail": "Generalizes Green's theorem to surfaces in R^3 and differential forms."
+    },
+    {
+      "canonical": "Divergence Theorem",
+      "tier": "rare",
+      "detail": "Gauss-Ostrogradsky theorem relating flux through a closed surface to volume divergence.",
+      "aliases": [
+        "Gauss's theorem"
+      ]
+    },
+    {
+      "canonical": "Leibniz Integral Rule",
+      "tier": "rare",
+      "detail": "Differentiation under the integral sign (Feynman's trick).",
+      "aliases": [
+        "Feynman's trick"
+      ]
+    },
+    {
+      "canonical": "Fubini's Theorem",
+      "tier": "rare",
+      "detail": "Justifies swapping the order of integration in a double integral."
+    },
+    {
+      "canonical": "Heine-Borel Theorem",
+      "tier": "rare",
+      "detail": "Subsets of R^n are compact iff they are closed and bounded."
+    },
+    {
+      "canonical": "Monotone Convergence Theorem",
+      "tier": "deep_cut",
+      "detail": "Bounded monotone sequences converge (and Lebesgue integral version)."
+    },
+    {
+      "canonical": "Dominated Convergence Theorem",
+      "tier": "deep_cut",
+      "detail": "Lebesgue's theorem justifying passing limits inside integrals.",
+      "aliases": [
+        "DCT"
+      ]
+    },
+    {
+      "canonical": "Inverse Function Theorem",
+      "tier": "deep_cut",
+      "detail": "Nonzero Jacobian guarantees a smooth local inverse."
+    },
+    {
+      "canonical": "Implicit Function Theorem",
+      "tier": "deep_cut",
+      "detail": "Solves F(x, y) = 0 locally for y = g(x) when dF/dy is invertible."
+    },
+    {
+      "canonical": "Arzelà-Ascoli Theorem",
+      "tier": "krillion",
+      "detail": "Characterizes precompact subsets of continuous functions via equicontinuity.",
+      "aliases": [
+        "Arzela-Ascoli"
+      ]
+    },
+    {
+      "canonical": "Stone-Weierstrass Theorem",
+      "tier": "krillion",
+      "detail": "Polynomials (and separating subalgebras) are dense in C(K)."
+    },
+    {
+      "canonical": "Darboux's Theorem",
+      "tier": "krillion",
+      "detail": "Every derivative has the intermediate value property, even if discontinuous."
+    }
+  ]
+}

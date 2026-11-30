@@ -1,0 +1,156 @@
+{
+  "id": "named-math-game",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a classic mathematical or combinatorial game",
+  "scopeNote": "Games studied in combinatorial game theory or classic math puzzles/board games (Nim, Hex, Chomp, Sprouts, Go, Chess, etc.).",
+  "placeholder": "e.g. Nim or Hex",
+  "matchMode": "text",
+  "sourceLabel": "Combinatorial Game Theory",
+  "answers": [
+    {
+      "canonical": "Nim",
+      "tier": "plankton",
+      "detail": "Foundation of impartial game theory (Sprague-Grundy theorem)."
+    },
+    {
+      "canonical": "Chess",
+      "tier": "plankton",
+      "detail": "Classic two-player perfect-information strategy game."
+    },
+    {
+      "canonical": "Tic-Tac-Toe",
+      "tier": "plankton",
+      "detail": "3x3 draw game (noughts and crosses).",
+      "aliases": [
+        "Noughts and crosses"
+      ]
+    },
+    {
+      "canonical": "Go",
+      "tier": "plankton",
+      "detail": "Ancient territory game that inspired Conway's surreal numbers."
+    },
+    {
+      "canonical": "Hex",
+      "tier": "too_clever",
+      "detail": "Connection game on a rhombic hex board; first player wins by strategy stealing."
+    },
+    {
+      "canonical": "Dots and Boxes",
+      "tier": "too_clever",
+      "detail": "Classic pencil-and-paper loony endgame game analyzed in Winning Ways."
+    },
+    {
+      "canonical": "Connect Four",
+      "tier": "too_clever",
+      "detail": "7x6 vertical four-in-a-row, solved as a first-player win (1988)."
+    },
+    {
+      "canonical": "Chomp",
+      "tier": "schooler",
+      "detail": "Chocolate-bar grid game; first player wins non-constructively by strategy stealing."
+    },
+    {
+      "canonical": "Sprouts",
+      "tier": "schooler",
+      "detail": "John Conway & Michael Paterson's topological pencil-and-paper game."
+    },
+    {
+      "canonical": "Hackenbush",
+      "tier": "schooler",
+      "detail": "Graph-chopping game modeling dyadic rationals and surreal numbers."
+    },
+    {
+      "canonical": "Wythoff's Game",
+      "tier": "schooler",
+      "detail": "Two-pile Nim variant whose losing positions follow the golden ratio.",
+      "aliases": [
+        "Wythoff Nim"
+      ]
+    },
+    {
+      "canonical": "Checkers",
+      "tier": "schooler",
+      "detail": "8x8 draughts, weakly solved as a draw by Chinook (2007).",
+      "aliases": [
+        "Draughts"
+      ]
+    },
+    {
+      "canonical": "Mancala",
+      "tier": "schooler",
+      "detail": "Count-and-capture pit-and-pebble game family.",
+      "aliases": [
+        "Kalah"
+      ]
+    },
+    {
+      "canonical": "Domineering",
+      "tier": "rare",
+      "detail": "Partizan grid game of placing horizontal vs vertical dominoes.",
+      "aliases": [
+        "Crosscram"
+      ]
+    },
+    {
+      "canonical": "Kayles",
+      "tier": "rare",
+      "detail": "Bowling-pin impartial game with periodic nim-values."
+    },
+    {
+      "canonical": "Bridg-It",
+      "tier": "rare",
+      "detail": "David Gale's connection game solved explicitly via spanning trees.",
+      "aliases": [
+        "Gale"
+      ]
+    },
+    {
+      "canonical": "Misère Nim",
+      "tier": "rare",
+      "detail": "Last player to move loses; same strategy as Nim except near the end.",
+      "aliases": [
+        "Misere Nim"
+      ]
+    },
+    {
+      "canonical": "Sylver Coinage",
+      "tier": "deep_cut",
+      "detail": "Conway's number-theory game of naming positive integers not expressible as sums."
+    },
+    {
+      "canonical": "Toads and Frogs",
+      "tier": "deep_cut",
+      "detail": "Conway's 1D sliding/jumping game producing fractional game values."
+    },
+    {
+      "canonical": "Phutball",
+      "tier": "deep_cut",
+      "detail": "Conway's Philosopher's Football; checking a 1-move win is NP-complete."
+    },
+    {
+      "canonical": "Maker-Breaker Game",
+      "tier": "deep_cut",
+      "detail": "Positional game on a hypergraph (Erdős-Selfridge theorem)."
+    },
+    {
+      "canonical": "Cops and Robbers",
+      "tier": "krillion",
+      "detail": "Pursuit-evasion graph game defining the cop number of a graph."
+    },
+    {
+      "canonical": "Rengo Kriegspiel",
+      "tier": "krillion",
+      "detail": "Hidden-information Go variant; or Kriegspiel chess."
+    },
+    {
+      "canonical": "Turning Turtles",
+      "tier": "krillion",
+      "detail": "Coin-flipping impartial game equivalent to Nim heaps.",
+      "aliases": [
+        "Mock Turtles"
+      ]
+    }
+  ]
+}

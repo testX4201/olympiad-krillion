@@ -1,0 +1,102 @@
+{
+  "id": "num-lucas",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a Lucas number",
+  "scopeNote": "Members of the Lucas sequence L(0)=2, L(1)=1, L(n)=L(n-1)+L(n-2): 2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 123, ...",
+  "placeholder": "e.g. 11 or 123",
+  "matchMode": "number",
+  "rule": "lucas",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "L(0)..L(5)",
+    "too_clever": "L(6)..L(8)",
+    "schooler": "L(9)..L(12)",
+    "rare": "L(13)..L(18)",
+    "deep_cut": "L(19)..L(28)",
+    "krillion": "L(29)+"
+  },
+  "sourceLabel": "Number Theory (verified live)",
+  "answers": [
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "detail": "L(0)"
+    },
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "L(1)"
+    },
+    {
+      "canonical": "3",
+      "tier": "plankton",
+      "detail": "L(2)"
+    },
+    {
+      "canonical": "4",
+      "tier": "plankton",
+      "detail": "L(3)"
+    },
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "detail": "L(4)"
+    },
+    {
+      "canonical": "11",
+      "tier": "plankton",
+      "detail": "L(5)"
+    },
+    {
+      "canonical": "18",
+      "tier": "too_clever",
+      "detail": "L(6)"
+    },
+    {
+      "canonical": "29",
+      "tier": "too_clever",
+      "detail": "L(7)"
+    },
+    {
+      "canonical": "47",
+      "tier": "too_clever",
+      "detail": "L(8)"
+    },
+    {
+      "canonical": "76",
+      "tier": "schooler",
+      "detail": "L(9)"
+    },
+    {
+      "canonical": "123",
+      "tier": "schooler",
+      "detail": "L(10)"
+    },
+    {
+      "canonical": "322",
+      "tier": "schooler",
+      "detail": "L(12)"
+    },
+    {
+      "canonical": "521",
+      "tier": "rare",
+      "detail": "L(13)"
+    },
+    {
+      "canonical": "5778",
+      "tier": "rare",
+      "detail": "L(18)"
+    },
+    {
+      "canonical": "9349",
+      "tier": "deep_cut",
+      "detail": "L(19)"
+    },
+    {
+      "canonical": "1149851",
+      "tier": "krillion",
+      "detail": "L(29)"
+    }
+  ]
+}

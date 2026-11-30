@@ -467,4 +467,133 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return no(`${n} is not a Catalan number.`);
     },
   },
+
+  palindromic_square: {
+    arity: 1, max: 10n ** 24n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive palindromic squares start at 1.');
+      const s = n.toString();
+      if (s !== [...s].reverse().join('')) return no(`${n} does not read the same backwards.`);
+      const r = isqrt(n);
+      if (r * r !== n) return no(`${n} is a palindrome, but not a perfect square (${r}² = ${r * r}).`);
+      const tier: Tier = n <= 9n ? 'plankton' : n <= 676n ? 'too_clever' : n <= 15000n ? 'schooler' : n <= 1000000n ? 'rare' : n <= 10n ** 9n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${r}², and ${n} is a palindrome.`);
+    },
+  },
+
+  pentagonal: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Pentagonal numbers start at 1 (1, 5, 12, 22, 35, …).');
+      const d = 24n * n + 1n;
+      const r = isqrt(d);
+      if (r * r !== d || (r + 1n) % 6n !== 0n) return no(`${n} is not of the form k(3k − 1)/2.`);
+      const k = (r + 1n) / 6n;
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 7n ? 'too_clever' : k <= 15n ? 'schooler' : k <= 40n ? 'rare' : k <= 120n ? 'deep_cut' : 'krillion';
+      return yes(tier, `P(${k}) = ${k}(3×${k} − 1)/2 = ${n}.`);
+    },
+  },
+
+  prime_power: {
+    arity: 1, max: 10n ** 15n,
+    judge: ([n]) => {
+      if (n < 4n) return no('Prime powers p^k (k ≥ 2) start at 4 = 2².');
+      const f = factorize(n);
+      if (f.length !== 1 || f[0][1] < 2) {
+        return no(f.length === 1 ? `${n} is prime (exponent 1); need p^k with k ≥ 2.` : `${n} has ${f.length} distinct prime factors.`);
+      }
+      const [p, k] = f[0];
+      const tier: Tier = n <= 16n ? 'plankton' : (p === 2 || p === 3) && n <= 128n ? 'too_clever' : n <= 1000n ? 'schooler' : n <= 100000n ? 'rare' : n <= 1000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${p}^${k}.`);
+    },
+  },
+
+  sphenic: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 30n) return no('Sphenic numbers (products of 3 distinct primes) start at 30 = 2 × 3 × 5.');
+      const f = factorize(n);
+      if (f.length !== 3 || f.some(([, e]) => e !== 1)) {
+        return no(`${n} is not a product of three distinct primes.`);
+      }
+      const [p, q, r] = f.map(([x]) => x);
+      const tier: Tier = n <= 70n ? 'plankton' : n <= 130n ? 'too_clever' : n <= 500n ? 'schooler' : n <= 5000n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${p} × ${q} × ${r}.`);
+    },
+  },
+
+  happy: {
+    arity: 1, max: 10n ** 18n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Happy numbers are positive integers.');
+      const seen = new Set<bigint>();
+      let cur = n;
+      let steps = 0;
+      while (cur !== 1n && !seen.has(cur)) {
+        seen.add(cur);
+        let next = 0n;
+        for (const ch of cur.toString()) {
+          const d = BigInt(ch);
+          next += d * d;
+        }
+        cur = next;
+        steps++;
+      }
+      if (cur !== 1n) return no(`${n} enters the unhappy cycle containing ${cur}.`);
+      const tier: Tier = n <= 13n ? 'plankton' : n <= 32n ? 'too_clever' : n <= 100n ? 'schooler' : n <= 1000n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} reaches 1 in ${steps} step${steps === 1 ? '' : 's'} of summing squared digits.`);
+    },
+  },
+
+  lucas: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Lucas numbers are 2, 1, 3, 4, 7, 11, 18, 29, …');
+      let a = 2n, b = 1n;
+      if (n === 2n) return yes('plankton', 'L(0) = 2.');
+      if (n === 1n) return yes('plankton', 'L(1) = 1.');
+      for (let k = 2; k <= 150; k++) {
+        const c = a + b;
+        if (c === n) {
+          const tier: Tier = k <= 5 ? 'plankton' : k <= 8 ? 'too_clever' : k <= 12 ? 'schooler' : k <= 18 ? 'rare' : k <= 28 ? 'deep_cut' : 'krillion';
+          return yes(tier, `L(${k}) = ${n}.`);
+        }
+        if (c > n) break;
+        a = b; b = c;
+      }
+      return no(`${n} is not a Lucas number.`);
+    },
+  },
+
+  pronic: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Positive pronic (oblong) numbers start at 2 = 1 × 2.');
+      const k = isqrt(n);
+      if (k * (k + 1n) !== n) return no(`${n} is not of the form k(k + 1).`);
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 10n ? 'too_clever' : k <= 25n ? 'schooler' : k <= 100n ? 'rare' : k <= 1000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${k} × ${k + 1n}.`);
+    },
+  },
+
+  tetrahedral: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Tetrahedral numbers start at 1 (1, 4, 10, 20, 35, …).');
+      // Binary search k such that k(k+1)(k+2)/6 == n
+      let lo = 1n, hi = 1n;
+      while (hi * (hi + 1n) * (hi + 2n) / 6n < n) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const val = mid * (mid + 1n) * (mid + 2n) / 6n;
+        if (val === n) {
+          const tier: Tier = mid <= 4n ? 'plankton' : mid <= 7n ? 'too_clever' : mid <= 12n ? 'schooler' : mid <= 25n ? 'rare' : mid <= 80n ? 'deep_cut' : 'krillion';
+          return yes(tier, `Te(${mid}) = C(${mid + 2n}, 3) = ${n}.`);
+        }
+        if (val < n) lo = mid + 1n;
+        else hi = mid - 1n;
+      }
+      return no(`${n} is not a tetrahedral number C(k + 2, 3).`);
+    },
+  },
 };

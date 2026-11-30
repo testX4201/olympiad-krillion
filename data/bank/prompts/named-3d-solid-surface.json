@@ -1,0 +1,153 @@
+{
+  "id": "named-3d-solid-surface",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named 3D solid or mathematical surface",
+  "scopeNote": "Classic 3D shapes, quadric surfaces, and topological surfaces (sphere, torus, cone, Möbius strip, Klein bottle, hyperboloid, etc.).",
+  "placeholder": "e.g. Torus or Möbius strip",
+  "matchMode": "text",
+  "sourceLabel": "3D Geometry & Topology",
+  "answers": [
+    {
+      "canonical": "Sphere",
+      "tier": "plankton",
+      "detail": "Set of points at fixed distance from a center in R^3."
+    },
+    {
+      "canonical": "Cube",
+      "tier": "plankton",
+      "detail": "Regular hexahedron with 6 square faces."
+    },
+    {
+      "canonical": "Cylinder",
+      "tier": "plankton",
+      "detail": "Surface swept by a line moving parallel to itself along a circle."
+    },
+    {
+      "canonical": "Cone",
+      "tier": "plankton",
+      "detail": "Surface joining a circular base to a single apex."
+    },
+    {
+      "canonical": "Torus",
+      "tier": "plankton",
+      "detail": "Donut-shaped surface of revolution S^1 x S^1."
+    },
+    {
+      "canonical": "Pyramid",
+      "tier": "too_clever",
+      "detail": "Polyhedron formed by connecting a polygonal base to an apex."
+    },
+    {
+      "canonical": "Prism",
+      "tier": "too_clever",
+      "detail": "Polyhedron with two congruent parallel polygonal bases."
+    },
+    {
+      "canonical": "Möbius Strip",
+      "tier": "too_clever",
+      "detail": "Non-orientable surface with one side and one boundary.",
+      "aliases": [
+        "Mobius strip",
+        "Mobius band"
+      ]
+    },
+    {
+      "canonical": "Klein Bottle",
+      "tier": "too_clever",
+      "detail": "Closed non-orientable surface with no inside or outside."
+    },
+    {
+      "canonical": "Ellipsoid",
+      "tier": "schooler",
+      "detail": "3D analog of an ellipse: x^2/a^2 + y^2/b^2 + z^2/c^2 = 1."
+    },
+    {
+      "canonical": "Paraboloid",
+      "tier": "schooler",
+      "detail": "Elliptic or hyperbolic quadric surface (satellite dish / saddle).",
+      "aliases": [
+        "Hyperbolic paraboloid",
+        "Elliptic paraboloid"
+      ]
+    },
+    {
+      "canonical": "Hyperboloid",
+      "tier": "schooler",
+      "detail": "Ruled quadric surface of one or two sheets."
+    },
+    {
+      "canonical": "Hemisphere",
+      "tier": "schooler",
+      "detail": "Half of a sphere cut by a plane through its center."
+    },
+    {
+      "canonical": "Frustum",
+      "tier": "schooler",
+      "detail": "Portion of a cone or pyramid between two parallel planes."
+    },
+    {
+      "canonical": "Catenoid",
+      "tier": "rare",
+      "detail": "Minimal surface obtained by rotating a catenary about an axis."
+    },
+    {
+      "canonical": "Helicoid",
+      "tier": "rare",
+      "detail": "Minimal ruled surface shaped like a spiral staircase / screw."
+    },
+    {
+      "canonical": "Gabriel's Horn",
+      "tier": "rare",
+      "detail": "Torricelli's trumpet: finite volume pi but infinite surface area.",
+      "aliases": [
+        "Torricelli's trumpet"
+      ]
+    },
+    {
+      "canonical": "Pseudosphere",
+      "tier": "rare",
+      "detail": "Surface of constant negative Gaussian curvature (tractroid)."
+    },
+    {
+      "canonical": "Real Projective Plane",
+      "tier": "deep_cut",
+      "detail": "RP^2: non-orientable surface formed by identifying antipodal points on S^2.",
+      "aliases": [
+        "RP^2",
+        "Boy's surface"
+      ]
+    },
+    {
+      "canonical": "Gömböc",
+      "tier": "deep_cut",
+      "detail": "Convex homogeneous 3D body with exactly one stable and one unstable equilibrium.",
+      "aliases": [
+        "Gomboc"
+      ]
+    },
+    {
+      "canonical": "Oloid",
+      "tier": "deep_cut",
+      "detail": "Convex hull of two perpendicular interlocking circles of equal radius."
+    },
+    {
+      "canonical": "Enneper Surface",
+      "tier": "krillion",
+      "detail": "Self-intersecting algebraic minimal surface discovered in 1864."
+    },
+    {
+      "canonical": "Costa's Minimal Surface",
+      "tier": "krillion",
+      "detail": "First complete embedded minimal surface of finite topology with genus 1 (1982)."
+    },
+    {
+      "canonical": "Roman Surface",
+      "tier": "krillion",
+      "detail": "Steiner's self-intersecting quartic immersion of RP^2 in R^3.",
+      "aliases": [
+        "Steiner's Roman surface"
+      ]
+    }
+  ]
+}

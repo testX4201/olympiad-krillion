@@ -1,0 +1,82 @@
+{
+  "id": "num-palindromic-square",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a palindromic perfect square",
+  "scopeNote": "A positive integer n = k^2 whose base-10 digits read the same forwards and backwards (1, 4, 9, 121, 484, 676, 10201, ...).",
+  "placeholder": "e.g. 121 or 10201",
+  "matchMode": "number",
+  "rule": "palindromic_square",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "1-digit (1, 4, 9)",
+    "too_clever": "3-digit (121, 484, 676)",
+    "schooler": "5-digit up to 14641",
+    "rare": "up to 10^6",
+    "deep_cut": "up to 10^9",
+    "krillion": "over 10^9 (e.g. 111111^2)"
+  },
+  "sourceLabel": "Number Theory (verified live)",
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "1^2"
+    },
+    {
+      "canonical": "4",
+      "tier": "plankton",
+      "detail": "2^2"
+    },
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "detail": "3^2"
+    },
+    {
+      "canonical": "121",
+      "tier": "too_clever",
+      "detail": "11^2"
+    },
+    {
+      "canonical": "484",
+      "tier": "too_clever",
+      "detail": "22^2"
+    },
+    {
+      "canonical": "676",
+      "tier": "too_clever",
+      "detail": "26^2"
+    },
+    {
+      "canonical": "10201",
+      "tier": "schooler",
+      "detail": "101^2"
+    },
+    {
+      "canonical": "12321",
+      "tier": "schooler",
+      "detail": "111^2"
+    },
+    {
+      "canonical": "40804",
+      "tier": "rare",
+      "detail": "202^2"
+    },
+    {
+      "canonical": "69696",
+      "tier": "rare",
+      "detail": "264^2"
+    },
+    {
+      "canonical": "1234321",
+      "tier": "deep_cut",
+      "detail": "1111^2"
+    },
+    {
+      "canonical": "12345654321",
+      "tier": "krillion",
+      "detail": "111111^2"
+    }
+  ]
+}

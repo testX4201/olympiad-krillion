@@ -1,0 +1,82 @@
+{
+  "id": "num-pentagonal",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a pentagonal number",
+  "scopeNote": "Numbers of the form k(3k - 1)/2 (1, 5, 12, 22, 35, 51, 70, ...).",
+  "placeholder": "e.g. 12 or 35",
+  "matchMode": "number",
+  "rule": "pentagonal",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k <= 4",
+    "too_clever": "k = 5..7",
+    "schooler": "k = 8..15",
+    "rare": "k = 16..40",
+    "deep_cut": "k = 41..120",
+    "krillion": "k > 120"
+  },
+  "sourceLabel": "Number Theory (verified live)",
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "P(1)"
+    },
+    {
+      "canonical": "5",
+      "tier": "plankton",
+      "detail": "P(2)"
+    },
+    {
+      "canonical": "12",
+      "tier": "plankton",
+      "detail": "P(3)"
+    },
+    {
+      "canonical": "22",
+      "tier": "plankton",
+      "detail": "P(4)"
+    },
+    {
+      "canonical": "35",
+      "tier": "too_clever",
+      "detail": "P(5)"
+    },
+    {
+      "canonical": "51",
+      "tier": "too_clever",
+      "detail": "P(6)"
+    },
+    {
+      "canonical": "70",
+      "tier": "too_clever",
+      "detail": "P(7)"
+    },
+    {
+      "canonical": "92",
+      "tier": "schooler",
+      "detail": "P(8)"
+    },
+    {
+      "canonical": "145",
+      "tier": "schooler",
+      "detail": "P(10)"
+    },
+    {
+      "canonical": "590",
+      "tier": "rare",
+      "detail": "P(20)"
+    },
+    {
+      "canonical": "14850",
+      "tier": "deep_cut",
+      "detail": "P(100)"
+    },
+    {
+      "canonical": "149950",
+      "tier": "krillion",
+      "detail": "P(317)"
+    }
+  ]
+}
