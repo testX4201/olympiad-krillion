@@ -608,5 +608,11 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('pow2_minus_three'), '30').status).toBe('rejected');
     expect(matchAnswer(numPrompt('one_hundred_twenty_divisors'), '55440').status).toBe('accepted');
     expect(matchAnswer(numPrompt('one_hundred_twenty_divisors'), '55441').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('pow2_plus_five'), '13').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('pow2_plus_five'), '14').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('pow2_minus_five'), '11').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('pow2_minus_five'), '12').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('one_hundred_twenty_eight_divisors'), '83160').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('one_hundred_twenty_eight_divisors'), '83161').status).toBe('rejected');
   });
 });

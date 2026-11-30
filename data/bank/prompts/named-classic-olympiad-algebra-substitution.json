@@ -41,7 +41,8 @@
       "aliases": [
         "a = x/y b = y/z c = z/x",
         "cyclic ratio substitution",
-        "x/y y/z z/x"
+        "x/y y/z z/x",
+        "ratio substitution a=x/y"
       ],
       "detail": "When abc = 1, set a = x/y, b = y/z, c = z/x to eliminate the constraint completely!"
     },
@@ -109,7 +110,8 @@
       "aliases": [
         "u = x + 1/x",
         "palindromic substitution",
-        "symmetric polynomial sub"
+        "symmetric polynomial sub",
+        "u=x+1/x substitution"
       ],
       "detail": "u = x + 1/x slashes the degree of any palindromic polynomial in HALF!"
     },
@@ -128,7 +130,8 @@
       "aliases": [
         "pqr method",
         "uvw method",
-        "elementary symmetric substitution"
+        "elementary symmetric substitution",
+        "pqr/uvw method"
       ],
       "detail": "Rewriting 3-variable symmetric inequalities in p = a+b+c, q = ab+bc+ca, r = abc!"
     },

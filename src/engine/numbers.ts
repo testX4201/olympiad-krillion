@@ -2878,4 +2878,42 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 120 positive divisors.`);
     },
   },
+
+  pow2_plus_five: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 7n) return no('Numbers of the form 2ᵏ + 5 (k ≥ 1) start at 7 (7, 9, 13, 21, 37, 69, 133, …).');
+      const m = n - 5n;
+      if (m < 2n || (m & (m - 1n)) !== 0n) return no(`${n} − 5 = ${m} is not a power of 2 (≥ 2).`);
+      const k = BigInt(m.toString(2).length - 1);
+      const tier: Tier = k <= 6n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 20n ? 'schooler' : k <= 35n ? 'rare' : k <= 60n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 2^${k} + 5.`);
+    },
+  },
+
+  pow2_minus_five: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 3n) return no('Numbers of the form 2ᵏ − 5 (k ≥ 3) start at 3 (3, 11, 27, 59, 123, 251, 507, …).');
+      const m = n + 5n;
+      if (m < 8n || (m & (m - 1n)) !== 0n) return no(`${n} + 5 = ${m} is not a power of 2 (≥ 8).`);
+      const k = BigInt(m.toString(2).length - 1);
+      const tier: Tier = k <= 6n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 20n ? 'schooler' : k <= 35n ? 'rare' : k <= 60n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 2^${k} − 5.`);
+    },
+  },
+
+  one_hundred_twenty_eight_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 83160n) return no('Smallest positive integer with 128 positive divisors is 83160 = 2³ × 3³ × 5 × 7 × 11.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 128) return no(`${n} has ${tau} positive divisors, not 128.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 200000n ? 'plankton' : n <= 800000n ? 'too_clever' : n <= 8000000n ? 'schooler' : n <= 80000000n ? 'rare' : n <= 1000000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 128 positive divisors.`);
+    },
+  },
 };
