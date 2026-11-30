@@ -302,6 +302,15 @@
         "zero function"
       ],
       "detail": "Always verify whether f(x) ≡ 0 is a valid (or excluded!) solution to a functional equation!"
+    },
+    {
+      "canonical": "Plug In Boundary Values (0, 1, −1, ∞)",
+      "tier": "plankton",
+      "aliases": [
+        "plug in boundary values",
+        "boundary values"
+      ],
+      "detail": "Testing extreme or boundary inputs immediately catches off-by-one and sign errors!"
     }
   ]
 }

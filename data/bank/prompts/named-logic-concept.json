@@ -49,7 +49,9 @@
       "tier": "too_clever",
       "detail": "not(A and B) = (not A) or (not B), and dual.",
       "aliases": [
-        "De Morgan"
+        "De Morgan",
+        "demorgans",
+        "demorgan"
       ]
     },
     {
@@ -256,6 +258,14 @@
         "peirce law"
       ],
       "detail": "((P → Q) → P) → P — valid in classical logic, unprovable in intuitionistic logic!"
+    },
+    {
+      "canonical": "Double Negation Elimination (¬¬P ⇔ P)",
+      "tier": "plankton",
+      "aliases": [
+        "double negation"
+      ],
+      "detail": "Classical logic rule that 'not not P' is equivalent to P (rejected in intuitionistic logic!)!"
     }
   ],
   "stripSuffixes": [

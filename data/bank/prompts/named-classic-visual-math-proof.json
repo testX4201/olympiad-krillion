@@ -401,6 +401,15 @@
       "canonical": "Difference of Squares Rectangle Proof",
       "tier": "plankton",
       "detail": "Cutting a b × b corner out of an a × a square and rearranging into (a + b) × (a − b)!"
+    },
+    {
+      "canonical": "Binomial Theorem ((a+b)² / (a+b)³ Dissection)",
+      "tier": "plankton",
+      "aliases": [
+        "binomial theorem",
+        "(a+b)^2 visual proof"
+      ],
+      "detail": "Splitting a square into a², b², and two ab rectangles (or a cube into 8 pieces for (a+b)³)!"
     }
   ],
   "stripSuffixes": [

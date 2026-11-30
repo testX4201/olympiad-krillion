@@ -168,6 +168,14 @@
       "canonical": "French Curve",
       "tier": "schooler",
       "detail": "Curved drafting template for smooth non-circular curves."
+    },
+    {
+      "canonical": "Soroban (Japanese Abacus)",
+      "tier": "too_clever",
+      "aliases": [
+        "soroban"
+      ],
+      "detail": "Japanese base-10 1:4 bead abacus famed for blazing-fast mental-arithmetic (anzan) training!"
     }
   ]
 }

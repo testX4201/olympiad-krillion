@@ -67,9 +67,19 @@ function buildCandidates(prompt: Prompt): Candidate[] {
     for (const f of forms) {
       const variants = new Set<string>();
       variants.add(f);
-      // possessive-agnostic & leading-"the"-agnostic variants for text mode
+      // possessive-agnostic, apostrophe-omitted, parenthetical-free & leading-"the"-agnostic variants for text mode
       const noPoss = f.replace(/['’]s\b/gi, '');
       if (noPoss !== f) variants.add(noPoss);
+      const noApos = f.replace(/['’]s\b/gi, 's');
+      if (noApos !== f) variants.add(noApos);
+      const noParen = f.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+      if (noParen !== f && noParen.length >= 4) {
+        variants.add(noParen);
+        const npNoPoss = noParen.replace(/['’]s\b/gi, '');
+        if (npNoPoss !== noParen) variants.add(npNoPoss);
+        const npNoApos = noParen.replace(/['’]s\b/gi, 's');
+        if (npNoApos !== noParen) variants.add(npNoApos);
+      }
       const noThe = f.replace(/^the\s+/i, '');
       if (noThe !== f && noThe.length >= 3) variants.add(noThe);
       // suffix-stripped variants for text mode
@@ -173,7 +183,9 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bapprox\b/gi, 'approximation')
     .replace(/\bpts\b/gi, 'points')
     .replace(/\bpt\b/gi, 'point')
-    .replace(/\binterp\b/gi, 'interpolation');
+    .replace(/\binterp\b/gi, 'interpolation')
+    .replace(/\bprob\b/gi, 'probability')
+    .replace(/\bperp\b/gi, 'perpendicular');
   const altIn = normalizeText(expandedRaw);
   // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the normalized
   for (const c of cands) {

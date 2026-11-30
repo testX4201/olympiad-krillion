@@ -15,7 +15,8 @@
         "dividing by zero",
         "canceling zero",
         "canceling variables",
-        "1=2 algebraic proof"
+        "1=2 algebraic proof",
+        "cancelling terms in fractions"
       ],
       "detail": "The classic fake proof of 1 = 2 by quietly dividing by (a − b) when a = b!"
     },
@@ -24,7 +25,8 @@
       "tier": "plankton",
       "aliases": [
         "(a+b)^2 = a^2 + b^2",
-        "linearizing powers"
+        "linearizing powers",
+        "a^2=b^2 implies a=b"
       ],
       "detail": "Forgetting the 2ab cross-term in (a + b)² (ironically TRUE modulo a prime p!)."
     },
@@ -42,7 +44,8 @@
       "tier": "plankton",
       "aliases": [
         "sqrt(x^2) = x",
-        "missing negative root"
+        "missing negative root",
+        "sqrt(x^2)=x missing abs value"
       ],
       "detail": "Writing √(x²) = x instead of |x| — classic fake-solve trap!"
     },
@@ -60,7 +63,8 @@
       "aliases": [
         "broken induction",
         "horse paradox",
-        "invalid induction proof"
+        "invalid induction proof",
+        "all horses same color"
       ],
       "detail": "Pólya's famous fake induction proof — the overlap step silently breaks at n = 1 → n = 2!"
     },
@@ -69,7 +73,8 @@
       "tier": "too_clever",
       "aliases": [
         "fake geometry proof",
-        "misdrawn diagram fallacy"
+        "misdrawn diagram fallacy",
+        "all triangles are isosceles fake proof"
       ],
       "detail": "Classic geometry fallacy caused by drawing the angle bisector & perpendicular bisector intersecting INSIDE instead of OUTSIDE the triangle!"
     },
@@ -364,6 +369,20 @@
         "dividing by a variable that could be zero"
       ],
       "detail": "Dividing both sides of x(x − 1) = 0 by x silently loses the root x = 0!"
+    },
+    {
+      "canonical": "Grandi's Series (1 − 1 + 1 − 1 + … = 1/2)",
+      "tier": "too_clever",
+      "aliases": [
+        "grandi series 1-1+1-1=1/2",
+        "grandi's series"
+      ],
+      "detail": "Grouping a divergent alternating series carelessly to 'prove' 0 = 1 = 1/2!"
+    },
+    {
+      "canonical": "a² = b² Implies a = b",
+      "tier": "plankton",
+      "detail": "Forgetting the negative root a = −b when taking square roots of both sides!"
     }
   ],
   "stripSuffixes": [

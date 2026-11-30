@@ -272,6 +272,15 @@
         "cylinder volume"
       ],
       "detail": "V = πr²h."
+    },
+    {
+      "canonical": "Haversine Formula (Great-Circle Distance)",
+      "tier": "schooler",
+      "aliases": [
+        "haversine formula",
+        "haversine"
+      ],
+      "detail": "Computes shortest distance between two points on a sphere from their latitudes and longitudes!"
     }
   ],
   "stripSuffixes": [

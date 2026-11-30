@@ -656,6 +656,7 @@ describe('number mode', () => {
     expect(matchAnswer(p, "The Euler's Theorem").status).toBe('accepted');
     expect(matchAnswer(p, 'The Pigeonhole Principle').status).toBe('accepted');
     expect(matchAnswer(p, "Euler's thm").status).toBe('accepted');
+    expect(matchAnswer(p, 'eulers theorem').status).toBe('accepted');
   });
 
   it('uses prompt-accurate rejection hints for non-prime USAMO and non-killer IMO prompts', () => {
