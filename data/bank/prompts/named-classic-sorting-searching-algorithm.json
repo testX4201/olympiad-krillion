@@ -1,0 +1,259 @@
+{
+  "id": "named-classic-sorting-searching-algorithm",
+  "title": "Name a classic sorting or searching algorithm",
+  "scopeNote": "Core algorithms from discrete math & CS (e.g. Binary Search, Merge Sort, Quicksort, Bubble Sort, Insertion Sort, Heapsort, Radix Sort, Two Pointers).",
+  "placeholder": "e.g. Binary Search, Merge Sort, Quicksort, Bubble Sort, Insertion Sort...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Binary Search",
+      "tier": "plankton",
+      "aliases": [
+        "bisection search"
+      ],
+      "detail": "Halve the sorted search interval each step — O(log n) lookup!"
+    },
+    {
+      "canonical": "Linear Search",
+      "tier": "plankton",
+      "aliases": [
+        "sequential search"
+      ],
+      "detail": "Scan elements one by one in O(n) time."
+    },
+    {
+      "canonical": "Ternary Search",
+      "tier": "too_clever",
+      "aliases": [
+        "unimodal search"
+      ],
+      "detail": "Finds the maximum or minimum of a unimodal function in O(log n) evaluations!"
+    },
+    {
+      "canonical": "Bubble Sort",
+      "tier": "plankton",
+      "aliases": [
+        "sinking sort"
+      ],
+      "detail": "Repeatedly swap adjacent out-of-order elements — O(n²)."
+    },
+    {
+      "canonical": "Insertion Sort",
+      "tier": "plankton",
+      "aliases": [
+        "card sort"
+      ],
+      "detail": "Insert each element into its spot in the sorted prefix — fast on nearly-sorted arrays!"
+    },
+    {
+      "canonical": "Selection Sort",
+      "tier": "plankton",
+      "aliases": [
+        "min-selection sort"
+      ],
+      "detail": "Repeatedly pick the smallest remaining element and swap it to the front."
+    },
+    {
+      "canonical": "Merge Sort",
+      "tier": "plankton",
+      "aliases": [
+        "mergesort"
+      ],
+      "detail": "Divide-and-conquer stable O(n log n) sort (also counts array inversions!)."
+    },
+    {
+      "canonical": "Quicksort",
+      "tier": "plankton",
+      "aliases": [
+        "quick sort",
+        "hoare sort"
+      ],
+      "detail": "Tony Hoare's partition-around-pivot sort — expected O(n log n) in-place!"
+    },
+    {
+      "canonical": "Heapsort",
+      "tier": "plankton",
+      "aliases": [
+        "heap sort"
+      ],
+      "detail": "In-place O(n log n) sort using a binary heap."
+    },
+    {
+      "canonical": "Counting Sort",
+      "tier": "too_clever",
+      "aliases": [
+        "frequency sort"
+      ],
+      "detail": "Non-comparison O(n + k) integer sort tallying occurrences in buckets!"
+    },
+    {
+      "canonical": "Radix Sort",
+      "tier": "too_clever",
+      "aliases": [
+        "digit sort"
+      ],
+      "detail": "Non-comparison digit-by-digit sort breaking the Ω(n log n) comparison barrier!"
+    },
+    {
+      "canonical": "Bucket Sort",
+      "tier": "too_clever",
+      "aliases": [
+        "bin sort"
+      ],
+      "detail": "Distribute elements into uniform buckets and sort each bucket."
+    },
+    {
+      "canonical": "Timsort",
+      "tier": "too_clever",
+      "aliases": [
+        "tim sort"
+      ],
+      "detail": "Tim Peters's hybrid Merge+Insertion sort powering Python's sort() and Java's Arrays.sort()!"
+    },
+    {
+      "canonical": "Shellsort",
+      "tier": "schooler",
+      "aliases": [
+        "shell sort",
+        "diminishing increment sort"
+      ],
+      "detail": "Gap-generalized Insertion Sort shrinking gaps down to 1."
+    },
+    {
+      "canonical": "Introsort",
+      "tier": "schooler",
+      "aliases": [
+        "introspective sort"
+      ],
+      "detail": "Quicksort + Heapsort + Insertion Sort hybrid powering C++ std::sort!"
+    },
+    {
+      "canonical": "Quickselect",
+      "tier": "too_clever",
+      "aliases": [
+        "hoare's selection algorithm",
+        "median of medians"
+      ],
+      "detail": "Finds the k-th smallest element in O(n) expected time without sorting the whole array!"
+    },
+    {
+      "canonical": "Two Pointers",
+      "tier": "plankton",
+      "aliases": [
+        "sliding window",
+        "meet in the middle"
+      ],
+      "detail": "Sweep two indices across a sorted array in O(n) to find pairs or subarrays!"
+    },
+    {
+      "canonical": "BogoSort",
+      "tier": "plankton",
+      "aliases": [
+        "monkey sort",
+        "permutation sort",
+        "stupid sort"
+      ],
+      "detail": "Randomly shuffle the array until it happens to be sorted — O((n+1)!) expected time!"
+    },
+    {
+      "canonical": "Cocktail Shaker Sort",
+      "tier": "schooler",
+      "aliases": [
+        "bidirectional bubble sort",
+        "shaker sort"
+      ],
+      "detail": "Bubble Sort alternating left-to-right and right-to-left passes."
+    },
+    {
+      "canonical": "Comb Sort",
+      "tier": "schooler",
+      "aliases": [
+        "gap bubble sort"
+      ],
+      "detail": "Bubble Sort eliminating 'turtles' using shrink factor 1.3."
+    },
+    {
+      "canonical": "Exponential Search",
+      "tier": "schooler",
+      "aliases": [
+        "galloping search"
+      ],
+      "detail": "Double the index 1, 2, 4, 8, … to bound the target in an unbounded sorted array, then binary search!"
+    },
+    {
+      "canonical": "Interpolation Search",
+      "tier": "schooler",
+      "aliases": [
+        "phonebook search"
+      ],
+      "detail": "O(log log n) search on uniformly distributed sorted data by estimating target position!"
+    },
+    {
+      "canonical": "Patience Sorting",
+      "tier": "schooler",
+      "aliases": [
+        "lis patience sort"
+      ],
+      "detail": "Card-pile greedy algorithm whose final number of piles equals the Longest Increasing Subsequence length!"
+    },
+    {
+      "canonical": "Pancake Sorting",
+      "tier": "schooler",
+      "aliases": [
+        "prefix reversal sort"
+      ],
+      "detail": "Sort a stack of pancakes using ONLY prefix flips — Bill Gates's famous 1979 discrete-math paper!"
+    },
+    {
+      "canonical": "Bitonic Sort",
+      "tier": "rare",
+      "aliases": [
+        "sorting network",
+        "batcher odd-even mergesort"
+      ],
+      "detail": "Parallel O(log² n)-depth comparison network ideal for GPUs!"
+    },
+    {
+      "canonical": "Sleep Sort",
+      "tier": "too_clever",
+      "aliases": [
+        "timer sort"
+      ],
+      "detail": "Meme sorting algorithm: spawn a thread for each x that sleeps x seconds and prints x!"
+    },
+    {
+      "canonical": "Stooge Sort",
+      "tier": "rare",
+      "aliases": [
+        "two-thirds recursive sort"
+      ],
+      "detail": "Hilariously slow O(n^{2.71}) recursive sort sorting first 2/3, last 2/3, then first 2/3 again!"
+    },
+    {
+      "canonical": "Cycle Sort",
+      "tier": "deep_cut",
+      "aliases": [
+        "minimum writes sort"
+      ],
+      "detail": "In-place sort achieving the theoretical MINIMUM number of memory writes!"
+    },
+    {
+      "canonical": "Gnome Sort",
+      "tier": "rare",
+      "aliases": [
+        "stupid gnome sort"
+      ],
+      "detail": "Single-loop Insertion Sort stepping forward when ordered and backward when swapping."
+    },
+    {
+      "canonical": "Ford-Johnson Algorithm",
+      "tier": "krillion",
+      "aliases": [
+        "merge-insertion sort"
+      ],
+      "detail": "Uses Jacobsthal numbers to come tantalizingly close to the information-theoretic log₂(n!) comparison lower bound!"
+    }
+  ]
+}

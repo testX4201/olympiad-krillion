@@ -1701,4 +1701,30 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = 6×${k}×${k - 1n} + 1 (star number #${k}).`);
     },
   },
+
+  nonagonal: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Nonagonal (9-gonal) numbers k(7k−5)/2 start at 1 (1, 9, 24, 46, 75, 111, …).');
+      const d = 56n * n + 25n;
+      const r = isqrt(d);
+      if (r * r !== d || (r + 5n) % 14n !== 0n) return no(`${n} is not a nonagonal number k(7k−5)/2.`);
+      const k = (r + 5n) / 14n;
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 30n ? 'schooler' : k <= 100n ? 'rare' : k <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${k}(7×${k} − 5)/2 (nonagonal #${k}).`);
+    },
+  },
+
+  decagonal: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Decagonal (10-gonal) numbers 4k² − 3k start at 1 (1, 10, 27, 52, 85, 126, …).');
+      const d = 16n * n + 9n;
+      const r = isqrt(d);
+      if (r * r !== d || (r + 3n) % 8n !== 0n) return no(`${n} is not a decagonal number 4k² − 3k.`);
+      const k = (r + 3n) / 8n;
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 30n ? 'schooler' : k <= 100n ? 'rare' : k <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 4×${k}² − 3×${k} (decagonal #${k}).`);
+    },
+  },
 };

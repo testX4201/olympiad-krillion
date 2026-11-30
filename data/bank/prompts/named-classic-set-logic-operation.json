@@ -1,0 +1,300 @@
+{
+  "id": "named-classic-set-logic-operation",
+  "title": "Name a classic set theory or formal logic operation, connective, or concept",
+  "scopeNote": "Core foundations of mathematical proofs (e.g. Union, Intersection, Power Set, Complement, Contrapositive, Quantifier, De Morgan's Laws, Axiom of Choice).",
+  "placeholder": "e.g. Union, Intersection, Complement, Power Set, Contrapositive, Modus Ponens...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Union",
+      "tier": "plankton",
+      "aliases": [
+        "set union",
+        "cup"
+      ],
+      "detail": "A ∪ B — elements in A or B (or both)."
+    },
+    {
+      "canonical": "Intersection",
+      "tier": "plankton",
+      "aliases": [
+        "set intersection",
+        "cap"
+      ],
+      "detail": "A ∩ B — elements in BOTH A and B."
+    },
+    {
+      "canonical": "Complement",
+      "tier": "plankton",
+      "aliases": [
+        "set complement"
+      ],
+      "detail": "Aᶜ — everything outside A."
+    },
+    {
+      "canonical": "Set Difference",
+      "tier": "plankton",
+      "aliases": [
+        "relative complement",
+        "a minus b"
+      ],
+      "detail": "A \\ B — elements in A that are NOT in B."
+    },
+    {
+      "canonical": "Symmetric Difference",
+      "tier": "too_clever",
+      "aliases": [
+        "a delta b",
+        "set xor"
+      ],
+      "detail": "A Δ B = (A \\ B) ∪ (B \\ A) — elements in exactly ONE of A or B!"
+    },
+    {
+      "canonical": "Cartesian Product",
+      "tier": "plankton",
+      "aliases": [
+        "ordered pairs",
+        "a cross b"
+      ],
+      "detail": "A × B = {(a, b) : a ∈ A, b ∈ B}."
+    },
+    {
+      "canonical": "Power Set",
+      "tier": "plankton",
+      "aliases": [
+        "set of all subsets",
+        "2^s"
+      ],
+      "detail": "P(S) — set of all 2^{|S|} subsets of S (strictly larger cardinality by Cantor's Theorem!)."
+    },
+    {
+      "canonical": "Subset",
+      "tier": "plankton",
+      "aliases": [
+        "proper subset",
+        "superset"
+      ],
+      "detail": "A ⊆ B — every element of A belongs to B."
+    },
+    {
+      "canonical": "Empty Set",
+      "tier": "plankton",
+      "aliases": [
+        "null set"
+      ],
+      "detail": "∅ = {} — the unique set with zero elements (subset of every set!)."
+    },
+    {
+      "canonical": "Disjoint Sets",
+      "tier": "plankton",
+      "aliases": [
+        "mutually exclusive",
+        "partition"
+      ],
+      "detail": "A ∩ B = ∅ — no elements in common."
+    },
+    {
+      "canonical": "Cardinality",
+      "tier": "plankton",
+      "aliases": [
+        "size of a set",
+        "countable",
+        "uncountable"
+      ],
+      "detail": "|S| — number of elements (measured via bijections for infinite sets!)."
+    },
+    {
+      "canonical": "Conjunction",
+      "tier": "plankton",
+      "aliases": [
+        "and",
+        "logical and"
+      ],
+      "detail": "P ∧ Q — true iff both P and Q are true."
+    },
+    {
+      "canonical": "Disjunction",
+      "tier": "plankton",
+      "aliases": [
+        "or",
+        "logical or"
+      ],
+      "detail": "P ∨ Q — true iff at least one of P or Q is true."
+    },
+    {
+      "canonical": "Negation",
+      "tier": "plankton",
+      "aliases": [
+        "not",
+        "logical not"
+      ],
+      "detail": "¬P — flips true and false."
+    },
+    {
+      "canonical": "Exclusive OR",
+      "tier": "plankton",
+      "aliases": [
+        "xor"
+      ],
+      "detail": "P ⊕ Q — true iff EXACTLY one of P, Q is true."
+    },
+    {
+      "canonical": "Implication",
+      "tier": "plankton",
+      "aliases": [
+        "conditional",
+        "if-then",
+        "implies"
+      ],
+      "detail": "P ⇒ Q — false ONLY when P is true and Q is false!"
+    },
+    {
+      "canonical": "Biconditional",
+      "tier": "plankton",
+      "aliases": [
+        "if and only if",
+        "iff",
+        "logical equivalence"
+      ],
+      "detail": "P ⇔ Q — both P ⇒ Q and Q ⇒ P hold!"
+    },
+    {
+      "canonical": "Contrapositive",
+      "tier": "plankton",
+      "aliases": [
+        "not q implies not p"
+      ],
+      "detail": "¬Q ⇒ ¬P — ALWAYS logically equivalent to P ⇒ Q!"
+    },
+    {
+      "canonical": "Converse",
+      "tier": "plankton",
+      "aliases": [
+        "q implies p",
+        "inverse"
+      ],
+      "detail": "Q ⇒ P — NOT automatically equivalent to P ⇒ Q!"
+    },
+    {
+      "canonical": "Universal Quantifier",
+      "tier": "plankton",
+      "aliases": [
+        "for all",
+        "forall"
+      ],
+      "detail": "∀x — holds for EVERY element x in the domain."
+    },
+    {
+      "canonical": "Existential Quantifier",
+      "tier": "plankton",
+      "aliases": [
+        "there exists",
+        "exists"
+      ],
+      "detail": "∃x — holds for AT LEAST ONE element x."
+    },
+    {
+      "canonical": "Tautology",
+      "tier": "plankton",
+      "aliases": [
+        "always true"
+      ],
+      "detail": "Logical formula true under EVERY truth assignment (like P ∨ ¬P!)."
+    },
+    {
+      "canonical": "Truth Table",
+      "tier": "plankton",
+      "aliases": [
+        "boolean table"
+      ],
+      "detail": "Exhaustive table listing truth values for every input combination."
+    },
+    {
+      "canonical": "De Morgan's Laws",
+      "tier": "plankton",
+      "aliases": [
+        "de morgan"
+      ],
+      "detail": "¬(P ∧ Q) ⇔ (¬P ∨ ¬Q) and (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ!"
+    },
+    {
+      "canonical": "Modus Ponens",
+      "tier": "too_clever",
+      "aliases": [
+        "affirming the antecedent"
+      ],
+      "detail": "From P and (P ⇒ Q), deduce Q!"
+    },
+    {
+      "canonical": "Modus Tollens",
+      "tier": "too_clever",
+      "aliases": [
+        "denying the consequent"
+      ],
+      "detail": "From ¬Q and (P ⇒ Q), deduce ¬P!"
+    },
+    {
+      "canonical": "Law of Excluded Middle",
+      "tier": "too_clever",
+      "aliases": [
+        "p or not p"
+      ],
+      "detail": "Every proposition is either true or false (rejected by intuitionistic logic!)."
+    },
+    {
+      "canonical": "Axiom of Choice",
+      "tier": "too_clever",
+      "aliases": [
+        "ac",
+        "zfc"
+      ],
+      "detail": "Any collection of nonempty sets admits a choice function — equivalent to Zorn's Lemma and Well-Ordering!"
+    },
+    {
+      "canonical": "Zorn's Lemma",
+      "tier": "rare",
+      "aliases": [
+        "maximal element lemma"
+      ],
+      "detail": "If every chain in a poset has an upper bound, the poset has a maximal element!"
+    },
+    {
+      "canonical": "NAND / Sheffer Stroke",
+      "tier": "schooler",
+      "aliases": [
+        "nand",
+        "nor",
+        "functionally complete"
+      ],
+      "detail": "A SINGLE connective (NAND or NOR) can build EVERY boolean function!"
+    },
+    {
+      "canonical": "Vacuous Truth",
+      "tier": "too_clever",
+      "aliases": [
+        "vacuously true"
+      ],
+      "detail": "False ⇒ Anything is TRUE — why every statement about elements of ∅ holds!"
+    },
+    {
+      "canonical": "Continuum Hypothesis",
+      "tier": "deep_cut",
+      "aliases": [
+        "ch",
+        "aleph-null",
+        "aleph-one"
+      ],
+      "detail": "No cardinality lies strictly between ℕ and ℝ — proven INDEPENDENT of ZFC (Gödel & Cohen)!"
+    },
+    {
+      "canonical": "Ultrafilter",
+      "tier": "krillion",
+      "aliases": [
+        "non-principal ultrafilter"
+      ],
+      "detail": "Maximal consistent family of 'large' subsets of a set — powers Arrow's Impossibility Theorem and nonstandard analysis!"
+    }
+  ]
+}

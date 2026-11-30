@@ -442,5 +442,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('centered_pentagonal'), '107').status).toBe('rejected');
     expect(matchAnswer(numPrompt('star_number'), '121').status).toBe('accepted');
     expect(matchAnswer(numPrompt('star_number'), '122').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('nonagonal'), '111').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('nonagonal'), '112').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('decagonal'), '126').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('decagonal'), '127').status).toBe('rejected');
   });
 });
