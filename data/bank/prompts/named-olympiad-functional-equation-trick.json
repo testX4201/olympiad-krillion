@@ -31,7 +31,8 @@
       "tier": "plankton",
       "aliases": [
         "set x = y",
-        "x = y"
+        "x = y",
+        "set x equal y"
       ],
       "detail": "Collapse a 2-variable FE into a 1-variable relation P(x, x)!"
     },
@@ -96,7 +97,8 @@
       "tier": "too_clever",
       "aliases": [
         "f(a) = a",
-        "fixed point"
+        "fixed point",
+        "look for fixed points"
       ],
       "detail": "Locate a point satisfying f(a) = a to anchor substitutions."
     },
@@ -113,7 +115,8 @@
       "canonical": "Involution",
       "tier": "too_clever",
       "aliases": [
-        "f(f(x)) = x"
+        "f(f(x)) = x",
+        "check involution"
       ],
       "detail": "f(f(x)) = x instantly proves f is BOTH injective and surjective!"
     },
@@ -131,7 +134,8 @@
       "aliases": [
         "increasing",
         "decreasing",
-        "monotonic"
+        "monotonic",
+        "use monotonicity"
       ],
       "detail": "Proving f is monotone kills pathological Hamel-basis solutions of Cauchy's FE!"
     },
@@ -158,7 +162,8 @@
       "tier": "too_clever",
       "aliases": [
         "nested substitution",
-        "iterate f"
+        "iterate f",
+        "iterate the equation"
       ],
       "detail": "Substitute y = f(x) to match nested terms like f(x + f(y))!"
     },
@@ -272,6 +277,16 @@
         "f(x+y) = g(x) + h(y)"
       ],
       "detail": "Three-function generalization f(x + y) = g(x) + h(y) reduces cleanly to Cauchy's FE!"
+    },
+    {
+      "canonical": "Plug in One",
+      "tier": "plankton",
+      "aliases": [
+        "x = 1",
+        "set x = y = 1",
+        "plug in 1"
+      ],
+      "detail": "Essential first move for multiplicative or positive-real functional equations!"
     }
   ]
 }

@@ -73,7 +73,8 @@
       "canonical": "Polynomials",
       "tier": "plankton",
       "aliases": [
-        "polynomial problem"
+        "polynomial problem",
+        "polynomial equation"
       ],
       "detail": "Integer-valued polynomials, roots, irreducibility, and divisibility a − b | P(a) − P(b)."
     },
@@ -136,7 +137,8 @@
       "tier": "too_clever",
       "aliases": [
         "counting two ways",
-        "pigeonhole"
+        "pigeonhole",
+        "pigeonhole principle"
       ],
       "detail": "Counting incidences or pairs in two ways to force a desired substructure!"
     },
