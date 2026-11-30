@@ -288,6 +288,22 @@
         "riesz-markov-kakutani"
       ],
       "detail": "Every continuous linear functional on a Hilbert space is uniquely given by inner product ⟨·, v⟩!"
+    },
+    {
+      "canonical": "Sequential Compactness",
+      "tier": "too_clever",
+      "aliases": [
+        "sequentially compact"
+      ],
+      "detail": "Every sequence has a convergent subsequence in the set (equivalent to compactness in every metric space!)!"
+    },
+    {
+      "canonical": "Total Boundedness",
+      "tier": "schooler",
+      "aliases": [
+        "totally bounded"
+      ],
+      "detail": "For every ε > 0, the set can be covered by FINITELY many ε-balls (complete + totally bounded ⇔ compact!)!"
     }
   ]
 }

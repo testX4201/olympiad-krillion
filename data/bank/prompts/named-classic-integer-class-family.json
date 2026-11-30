@@ -289,6 +289,24 @@
         "giuga pseudoprime"
       ],
       "detail": "Composite n where p | (n/p − 1) for every prime factor p | n (30, 858, 1722, …)!"
+    },
+    {
+      "canonical": "Pentagonal Number",
+      "tier": "plankton",
+      "aliases": [
+        "pentagonal numbers",
+        "n(3n-1)/2"
+      ],
+      "detail": "1, 5, 12, 22, 35, 51, … — generalized pentagonal numbers drive Euler's Partition Theorem!"
+    },
+    {
+      "canonical": "Hexagonal Number",
+      "tier": "plankton",
+      "aliases": [
+        "hexagonal numbers",
+        "n(2n-1)"
+      ],
+      "detail": "1, 6, 15, 28, 45, 66, … — every even perfect number is hexagonal!"
     }
   ]
 }
