@@ -1,0 +1,202 @@
+{
+  "id": "named-olympiad-nt-technique",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name an olympiad number theory technique or tool",
+  "scopeNote": "Go-to olympiad NT tools (modular arithmetic, FLT, CRT, LTE, Vieta jumping, infinite descent, order mod n, quadratic reciprocity, Zsigmondy, p-adic valuation, etc.).",
+  "placeholder": "e.g. Lifting the exponent or Infinite descent",
+  "matchMode": "text",
+  "sourceLabel": "Olympiad Number Theory",
+  "answers": [
+    {
+      "canonical": "Modular Arithmetic",
+      "tier": "plankton",
+      "detail": "Working with remainders modulo m (especially mod 2, 3, 4, 8, 9).",
+      "aliases": [
+        "Mods",
+        "Congruences"
+      ]
+    },
+    {
+      "canonical": "Prime Factorization",
+      "tier": "plankton",
+      "detail": "Unique decomposition into prime powers (Fundamental Theorem of Arithmetic)."
+    },
+    {
+      "canonical": "Euclidean Algorithm",
+      "tier": "plankton",
+      "detail": "gcd(a, b) = gcd(b, a mod b)."
+    },
+    {
+      "canonical": "Parity",
+      "tier": "plankton",
+      "detail": "Even/odd analysis mod 2."
+    },
+    {
+      "canonical": "Fermat's Little Theorem",
+      "tier": "too_clever",
+      "detail": "a^{p-1} ≡ 1 (mod p) for prime p not dividing a.",
+      "aliases": [
+        "FLT"
+      ]
+    },
+    {
+      "canonical": "Chinese Remainder Theorem",
+      "tier": "too_clever",
+      "detail": "Solving simultaneous congruences with pairwise coprime moduli.",
+      "aliases": [
+        "CRT"
+      ]
+    },
+    {
+      "canonical": "Infinite Descent",
+      "tier": "too_clever",
+      "detail": "Fermat's minimal-solution contradiction method."
+    },
+    {
+      "canonical": "Bounding",
+      "tier": "too_clever",
+      "detail": "Squeezing an integer between two consecutive squares/powers.",
+      "aliases": [
+        "Squeezing"
+      ]
+    },
+    {
+      "canonical": "Lifting the Exponent",
+      "tier": "schooler",
+      "detail": "LTE lemma computing v_p(x^n +- y^n) cleanly.",
+      "aliases": [
+        "LTE",
+        "LTE lemma"
+      ]
+    },
+    {
+      "canonical": "Euler's Totient Theorem",
+      "tier": "schooler",
+      "detail": "a^{phi(n)} ≡ 1 (mod n) for gcd(a, n) = 1.",
+      "aliases": [
+        "Euler's theorem"
+      ]
+    },
+    {
+      "canonical": "Vieta Jumping",
+      "tier": "schooler",
+      "detail": "Generating a smaller solution to a quadratic Diophantine equation via Vieta's formulas."
+    },
+    {
+      "canonical": "Order of an Element",
+      "tier": "schooler",
+      "detail": "Smallest k > 0 with a^k ≡ 1 (mod n); divides any exponent m with a^m ≡ 1.",
+      "aliases": [
+        "Multiplicative order",
+        "Orders",
+        "Order mod n",
+        "Order mod p"
+      ]
+    },
+    {
+      "canonical": "p-adic Valuation",
+      "tier": "schooler",
+      "detail": "Tracking v_p(n), the highest power of prime p dividing n.",
+      "aliases": [
+        "Valuation",
+        "v_p"
+      ]
+    },
+    {
+      "canonical": "Bézout's Identity",
+      "tier": "schooler",
+      "detail": "ax + by = gcd(a, b) has integer solutions.",
+      "aliases": [
+        "Bezout's identity"
+      ]
+    },
+    {
+      "canonical": "Legendre's Formula",
+      "tier": "schooler",
+      "detail": "v_p(n!) = sum floor(n / p^k)."
+    },
+    {
+      "canonical": "Quadratic Reciprocity",
+      "tier": "rare",
+      "detail": "Law relating Legendre symbols (p/q) and (q/p) for odd primes.",
+      "aliases": [
+        "QR"
+      ]
+    },
+    {
+      "canonical": "Primitive Roots",
+      "tier": "rare",
+      "detail": "Generators of (Z/pZ)* turning multiplication into addition mod p - 1.",
+      "aliases": [
+        "Primitive root"
+      ]
+    },
+    {
+      "canonical": "Wilson's Theorem",
+      "tier": "rare",
+      "detail": "(p - 1)! ≡ -1 (mod p) iff p is prime."
+    },
+    {
+      "canonical": "Zsigmondy's Theorem",
+      "tier": "rare",
+      "detail": "Existence of a primitive prime divisor of a^n - b^n (except 2^6 - 1 and n=2 powers of 2).",
+      "aliases": [
+        "Zsigmondy"
+      ]
+    },
+    {
+      "canonical": "Hensel's Lemma",
+      "tier": "rare",
+      "detail": "Lifting a polynomial root mod p to mod p^k."
+    },
+    {
+      "canonical": "Lucas's Theorem",
+      "tier": "deep_cut",
+      "detail": "C(m, n) mod p from base-p digit expansions."
+    },
+    {
+      "canonical": "Thue's Lemma",
+      "tier": "deep_cut",
+      "detail": "Pigeonhole existence of small x, y with ax ≡ +-y (mod m) and |x|, |y| <= sqrt(m)."
+    },
+    {
+      "canonical": "Pell Equation",
+      "tier": "deep_cut",
+      "detail": "x^2 - Dy^2 = 1 solved via continued fractions, giving infinitely many solutions."
+    },
+    {
+      "canonical": "Cyclotomic Polynomials",
+      "tier": "deep_cut",
+      "detail": "Factoring x^n - 1 = prod Phi_d(x) and prime divisors of Phi_n(a) being 1 mod n."
+    },
+    {
+      "canonical": "Kummer's Theorem",
+      "tier": "krillion",
+      "detail": "v_p(C(m+n, m)) equals the number of carries adding m and n in base p."
+    },
+    {
+      "canonical": "Dirichlet's Theorem on Primes",
+      "tier": "krillion",
+      "detail": "Infinitely many primes in any coprime arithmetic progression a + kd."
+    },
+    {
+      "canonical": "Chebotarev Density Theorem",
+      "tier": "krillion",
+      "detail": "Analytic generalization of Frobenius / primes splitting in polynomial extensions."
+    },
+    {
+      "canonical": "Divisibility",
+      "tier": "plankton",
+      "detail": "Basic divisibility rules and factor analysis."
+    },
+    {
+      "canonical": "Greatest Common Divisor",
+      "tier": "plankton",
+      "detail": "gcd(a, b) properties and coprimality reductions.",
+      "aliases": [
+        "GCD"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "named-olympiad-combo-technique",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name an olympiad combinatorics technique or strategy",
+  "scopeNote": "Core olympiad combo proof techniques (invariant, monovariant, coloring, extremal principle, induction, double counting, probabilistic method, Hall's theorem, etc.).",
+  "placeholder": "e.g. Invariant or Extremal principle",
+  "matchMode": "text",
+  "sourceLabel": "Olympiad Combinatorics",
+  "answers": [
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "detail": "Dirichlet's box principle.",
+      "aliases": [
+        "PHP"
+      ]
+    },
+    {
+      "canonical": "Mathematical Induction",
+      "tier": "plankton",
+      "detail": "Base case + inductive step P(n) => P(n+1).",
+      "aliases": [
+        "Induction",
+        "Strong induction"
+      ]
+    },
+    {
+      "canonical": "Coloring",
+      "tier": "plankton",
+      "detail": "Chessboard / modular / periodic coloring to obstruct tilings or moves.",
+      "aliases": [
+        "Checkerboard coloring"
+      ]
+    },
+    {
+      "canonical": "Parity",
+      "tier": "plankton",
+      "detail": "Even/odd invariant arguments."
+    },
+    {
+      "canonical": "Invariant",
+      "tier": "too_clever",
+      "detail": "Quantity unchanged by every legal move, proving a target state is unreachable.",
+      "aliases": [
+        "Invariants"
+      ]
+    },
+    {
+      "canonical": "Monovariant",
+      "tier": "too_clever",
+      "detail": "Quantity that strictly increases or decreases every move, proving termination.",
+      "aliases": [
+        "Semi-invariant",
+        "Monovariants"
+      ]
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "too_clever",
+      "detail": "Consider the smallest, largest, or closest object to force a contradiction or structure."
+    },
+    {
+      "canonical": "Double Counting",
+      "tier": "too_clever",
+      "detail": "Counting a bipartite incidence relation from both sides."
+    },
+    {
+      "canonical": "Greedy Algorithm",
+      "tier": "schooler",
+      "detail": "Iteratively choosing the locally optimal step to construct a valid configuration.",
+      "aliases": [
+        "Greedy"
+      ]
+    },
+    {
+      "canonical": "Graph Modeling",
+      "tier": "schooler",
+      "detail": "Translating relationships into vertices and edges.",
+      "aliases": [
+        "Graph theory"
+      ]
+    },
+    {
+      "canonical": "Bijection",
+      "tier": "schooler",
+      "detail": "1-to-1 correspondence between two combinatorial sets."
+    },
+    {
+      "canonical": "Probabilistic Method",
+      "tier": "schooler",
+      "detail": "Erdős's method: show a random object has positive probability or expectation >= k.",
+      "aliases": [
+        "Linearity of expectation"
+      ]
+    },
+    {
+      "canonical": "Strategy Stealing",
+      "tier": "schooler",
+      "detail": "Assuming the second player has a winning strategy and copying it after a dummy move."
+    },
+    {
+      "canonical": "Pairing Strategy",
+      "tier": "schooler",
+      "detail": "Partitioning board cells into pairs so Player 2 mirrors Player 1.",
+      "aliases": [
+        "Tweedledum-Tweedledee",
+        "Symmetry strategy"
+      ]
+    },
+    {
+      "canonical": "Generating Functions",
+      "tier": "rare",
+      "detail": "Turning combinatorial structures into formal power series."
+    },
+    {
+      "canonical": "Smoothing",
+      "tier": "rare",
+      "detail": "Local-improvement shifts preserving constraints until reaching an extremal configuration."
+    },
+    {
+      "canonical": "Hall's Marriage Theorem",
+      "tier": "rare",
+      "detail": "Perfect matching condition |N(S)| >= |S| for every subset S.",
+      "aliases": [
+        "Hall's theorem"
+      ]
+    },
+    {
+      "canonical": "Linear Algebra Method",
+      "tier": "rare",
+      "detail": "Proving combinatorial bounds via vector-space dimension and rank (Oddtown / Fisher's inequality)."
+    },
+    {
+      "canonical": "Polynomial Method",
+      "tier": "deep_cut",
+      "detail": "Combinatorial Nullstellensatz / Alon's polynomial method.",
+      "aliases": [
+        "Combinatorial Nullstellensatz"
+      ]
+    },
+    {
+      "canonical": "Lovász Local Lemma",
+      "tier": "deep_cut",
+      "detail": "Proving simultaneous avoidance of mostly-independent bad events.",
+      "aliases": [
+        "LLL"
+      ]
+    },
+    {
+      "canonical": "Sperner's Lemma",
+      "tier": "deep_cut",
+      "detail": "Triangulation coloring parity guaranteeing a rainbow simplex."
+    },
+    {
+      "canonical": "Dilworth's Theorem",
+      "tier": "deep_cut",
+      "detail": "Minimum chain cover equals maximum antichain size in any poset."
+    },
+    {
+      "canonical": "Borsuk-Ulam Method",
+      "tier": "krillion",
+      "detail": "Topological combinatorics (necklace splitting, Kneser graph chromatic number)."
+    },
+    {
+      "canonical": "Regularity Lemma",
+      "tier": "krillion",
+      "detail": "Szemerédi's decomposition of huge dense graphs into pseudorandom bipartite pairs."
+    },
+    {
+      "canonical": "Entropy Method",
+      "tier": "krillion",
+      "detail": "Shannon entropy / Shearer's inequality for combinatorial counting bounds."
+    },
+    {
+      "canonical": "Constructive Proof",
+      "tier": "too_clever",
+      "detail": "Explicitly building a valid configuration or example.",
+      "aliases": [
+        "Construction"
+      ]
+    }
+  ]
+}

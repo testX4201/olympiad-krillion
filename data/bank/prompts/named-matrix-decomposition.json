@@ -1,0 +1,192 @@
+{
+  "id": "named-matrix-decomposition",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a matrix decomposition or canonical form",
+  "scopeNote": "Matrix factorizations and normal forms (LU, QR, SVD, Cholesky, eigendecomposition, Jordan normal form, Schur, RREF, Smith normal form, etc.).",
+  "placeholder": "e.g. SVD or Jordan normal form",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "decomposition",
+    "factorization",
+    "form"
+  ],
+  "sourceLabel": "Linear Algebra",
+  "answers": [
+    {
+      "canonical": "LU Decomposition",
+      "tier": "plankton",
+      "detail": "Factors A = LU into lower and upper triangular matrices (Gaussian elimination).",
+      "aliases": [
+        "LU",
+        "LUP decomposition"
+      ]
+    },
+    {
+      "canonical": "QR Decomposition",
+      "tier": "plankton",
+      "detail": "Factors A = QR into orthogonal Q and upper triangular R (Gram-Schmidt / Householder).",
+      "aliases": [
+        "QR"
+      ]
+    },
+    {
+      "canonical": "Singular Value Decomposition",
+      "tier": "plankton",
+      "detail": "A = U Sigma V^T: universal factorization for any m x n matrix.",
+      "aliases": [
+        "SVD"
+      ]
+    },
+    {
+      "canonical": "Eigendecomposition",
+      "tier": "plankton",
+      "detail": "A = P D P^{-1} for diagonalizable matrices.",
+      "aliases": [
+        "Spectral decomposition",
+        "Diagonalization"
+      ]
+    },
+    {
+      "canonical": "Row Echelon Form",
+      "tier": "too_clever",
+      "detail": "REF / RREF produced by Gaussian elimination.",
+      "aliases": [
+        "RREF",
+        "Reduced row echelon form"
+      ]
+    },
+    {
+      "canonical": "Cholesky Decomposition",
+      "tier": "too_clever",
+      "detail": "A = L L^T for symmetric positive-definite matrices (2x faster than LU).",
+      "aliases": [
+        "Cholesky"
+      ]
+    },
+    {
+      "canonical": "Jordan Normal Form",
+      "tier": "too_clever",
+      "detail": "Almost-diagonal canonical form over C capturing generalized eigenvectors.",
+      "aliases": [
+        "Jordan canonical form",
+        "JNF"
+      ]
+    },
+    {
+      "canonical": "Gram-Schmidt Process",
+      "tier": "schooler",
+      "detail": "Orthogonalizing a basis to produce QR.",
+      "aliases": [
+        "Gram-Schmidt"
+      ]
+    },
+    {
+      "canonical": "Schur Decomposition",
+      "tier": "schooler",
+      "detail": "Every complex square matrix is unitarily similar to an upper triangular matrix A = Q U Q*.",
+      "aliases": [
+        "Schur"
+      ]
+    },
+    {
+      "canonical": "Polar Decomposition",
+      "tier": "schooler",
+      "detail": "A = U P: matrix analog of z = r e^{i theta} (rotation times positive stretch).",
+      "aliases": [
+        "Polar"
+      ]
+    },
+    {
+      "canonical": "LDU Decomposition",
+      "tier": "schooler",
+      "detail": "Unit lower triangular L, diagonal D, unit upper triangular U.",
+      "aliases": [
+        "LDU",
+        "LDL",
+        "LDL^T decomposition",
+        "LDLT"
+      ]
+    },
+    {
+      "canonical": "Rank Factorization",
+      "tier": "schooler",
+      "detail": "A = C F where C has full column rank r and F has full row rank r."
+    },
+    {
+      "canonical": "Block Diagonal Form",
+      "tier": "schooler",
+      "detail": "Direct sum of smaller square blocks along the diagonal."
+    },
+    {
+      "canonical": "Rational Canonical Form",
+      "tier": "rare",
+      "detail": "Frobenius normal form using companion matrices, valid over any field.",
+      "aliases": [
+        "Frobenius normal form"
+      ]
+    },
+    {
+      "canonical": "Smith Normal Form",
+      "tier": "rare",
+      "detail": "Diagonal integer/PID matrix form classifying finitely generated modules over PIDs.",
+      "aliases": [
+        "Smith"
+      ]
+    },
+    {
+      "canonical": "Hessenberg Form",
+      "tier": "rare",
+      "detail": "Almost-triangular matrix (zero below first subdiagonal), key preprocessing step for QR eigenvalues.",
+      "aliases": [
+        "Hessenberg"
+      ]
+    },
+    {
+      "canonical": "Hermite Normal Form",
+      "tier": "rare",
+      "detail": "Integer-matrix analog of reduced row echelon form used in lattices.",
+      "aliases": [
+        "HNF"
+      ]
+    },
+    {
+      "canonical": "Companion Matrix",
+      "tier": "rare",
+      "detail": "Matrix whose characteristic polynomial is a given monic polynomial."
+    },
+    {
+      "canonical": "Bidiagonalization",
+      "tier": "deep_cut",
+      "detail": "Golub-Kahan reduction to bidiagonal form as the first step of SVD."
+    },
+    {
+      "canonical": "Tridiagonalization",
+      "tier": "deep_cut",
+      "detail": "Householder/Lanczos reduction of a symmetric matrix to tridiagonal form."
+    },
+    {
+      "canonical": "Takagi Factorization",
+      "tier": "deep_cut",
+      "detail": "A = U D U^T for complex symmetric matrices."
+    },
+    {
+      "canonical": "Bruhat Decomposition",
+      "tier": "krillion",
+      "detail": "G = union B w B decomposing reductive algebraic groups over Weyl group elements."
+    },
+    {
+      "canonical": "Iwasawa Decomposition",
+      "tier": "krillion",
+      "detail": "G = K A N generalizing Gram-Schmidt / QR to semisimple Lie groups."
+    },
+    {
+      "canonical": "CUR Decomposition",
+      "tier": "krillion",
+      "detail": "Low-rank approximation using actual columns C and rows R of the data matrix.",
+      "aliases": [
+        "CUR"
+      ]
+    }
+  ]
+}

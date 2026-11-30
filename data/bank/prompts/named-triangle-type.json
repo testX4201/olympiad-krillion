@@ -1,0 +1,166 @@
+{
+  "id": "named-triangle-type",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a special or named type of triangle",
+  "scopeNote": "Triangles classified by sides, angles, or geometric constructions (equilateral, isosceles, right, 30-60-90, Heronian, medial, orthic, pedal, Morley, Napoleon, etc.).",
+  "placeholder": "e.g. Equilateral triangle or Orthic triangle",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "triangle"
+  ],
+  "sourceLabel": "Triangle Geometry",
+  "answers": [
+    {
+      "canonical": "Equilateral Triangle",
+      "tier": "plankton",
+      "detail": "All three sides equal and all angles 60°."
+    },
+    {
+      "canonical": "Isosceles Triangle",
+      "tier": "plankton",
+      "detail": "At least two equal sides and equal base angles."
+    },
+    {
+      "canonical": "Scalene Triangle",
+      "tier": "plankton",
+      "detail": "All three sides have different lengths."
+    },
+    {
+      "canonical": "Right Triangle",
+      "tier": "plankton",
+      "detail": "Contains a 90° right angle (a^2 + b^2 = c^2).",
+      "aliases": [
+        "Right-angled triangle"
+      ]
+    },
+    {
+      "canonical": "Acute Triangle",
+      "tier": "plankton",
+      "detail": "All three angles strictly less than 90°."
+    },
+    {
+      "canonical": "Obtuse Triangle",
+      "tier": "plankton",
+      "detail": "Contains one angle strictly greater than 90°."
+    },
+    {
+      "canonical": "30-60-90 Triangle",
+      "tier": "too_clever",
+      "detail": "Half of an equilateral triangle with side ratios 1 : sqrt(3) : 2."
+    },
+    {
+      "canonical": "45-45-90 Triangle",
+      "tier": "too_clever",
+      "detail": "Isosceles right triangle with side ratios 1 : 1 : sqrt(2).",
+      "aliases": [
+        "Isosceles right triangle"
+      ]
+    },
+    {
+      "canonical": "Pythagorean Triangle",
+      "tier": "too_clever",
+      "detail": "Right triangle with integer side lengths (e.g. 3-4-5, 5-12-13).",
+      "aliases": [
+        "3-4-5 triangle"
+      ]
+    },
+    {
+      "canonical": "Medial Triangle",
+      "tier": "schooler",
+      "detail": "Triangle formed by the three side midpoints (homothetic to ABC by -1/2).",
+      "aliases": [
+        "Midpoint triangle"
+      ]
+    },
+    {
+      "canonical": "Orthic Triangle",
+      "tier": "schooler",
+      "detail": "Triangle formed by the feet of the three altitudes (its incenter is H!)."
+    },
+    {
+      "canonical": "Pedal Triangle",
+      "tier": "schooler",
+      "detail": "Triangle formed by the feet of perpendiculars from a point P to the sidelines."
+    },
+    {
+      "canonical": "Golden Triangle",
+      "tier": "schooler",
+      "detail": "Isosceles 72°-72°-36° triangle with leg-to-base ratio phi."
+    },
+    {
+      "canonical": "Heronian Triangle",
+      "tier": "schooler",
+      "detail": "Triangle with integer side lengths AND integer area (e.g. 13-14-15)."
+    },
+    {
+      "canonical": "Intouch Triangle",
+      "tier": "rare",
+      "detail": "Triangle formed by the three incircle tangency points.",
+      "aliases": [
+        "Contact triangle",
+        "Gergonne triangle"
+      ]
+    },
+    {
+      "canonical": "Tangential Triangle",
+      "tier": "rare",
+      "detail": "Triangle formed by the tangents to the circumcircle at A, B, C."
+    },
+    {
+      "canonical": "Cevian Triangle",
+      "tier": "rare",
+      "detail": "Triangle formed by the intersections of AP, BP, CP with the opposite sidelines."
+    },
+    {
+      "canonical": "Anticomplementary Triangle",
+      "tier": "rare",
+      "detail": "Triangle formed by lines through A, B, C parallel to the opposite sides (homothetic by -2)."
+    },
+    {
+      "canonical": "Napoleon Triangle",
+      "tier": "rare",
+      "detail": "Equilateral triangle formed by centers of equilateral triangles erected on the sides of ABC."
+    },
+    {
+      "canonical": "Morley Triangle",
+      "tier": "rare",
+      "detail": "Equilateral triangle formed by intersections of adjacent angle trisectors!"
+    },
+    {
+      "canonical": "Extouch Triangle",
+      "tier": "deep_cut",
+      "detail": "Triangle formed by the three excircle tangency points (Nagel point!)."
+    },
+    {
+      "canonical": "Kepler Triangle",
+      "tier": "deep_cut",
+      "detail": "Right triangle whose sides are in geometric progression 1 : sqrt(phi) : phi."
+    },
+    {
+      "canonical": "Reuleaux Triangle",
+      "tier": "deep_cut",
+      "detail": "Constant-width curved triangle formed by three circular arcs."
+    },
+    {
+      "canonical": "Euler Triangle",
+      "tier": "deep_cut",
+      "detail": "Triangle formed by the midpoints of AH, BH, CH (congruent to the medial triangle)."
+    },
+    {
+      "canonical": "Excentral Triangle",
+      "tier": "krillion",
+      "detail": "Triangle I_a I_b I_c formed by the three excenters (its orthocenter is I!)."
+    },
+    {
+      "canonical": "Golden Gnomon",
+      "tier": "krillion",
+      "detail": "Obtuse 36°-36°-108° isosceles triangle with base-to-leg ratio phi."
+    },
+    {
+      "canonical": "Automedian Triangle",
+      "tier": "krillion",
+      "detail": "Triangle whose medians are proportional to its sides (2b^2 = a^2 + c^2)."
+    }
+  ]
+}

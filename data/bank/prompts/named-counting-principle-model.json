@@ -1,0 +1,195 @@
+{
+  "id": "named-counting-principle-model",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a counting principle, combinatorial model, or enumeration method",
+  "scopeNote": "Core counting tools in combinatorics (pigeonhole, inclusion-exclusion, stars and bars, bijection, double counting, Burnside's lemma, derangements, etc.).",
+  "placeholder": "e.g. Stars and bars or Double counting",
+  "matchMode": "text",
+  "sourceLabel": "Enumerative Combinatorics",
+  "answers": [
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "detail": "n+1 pigeons in n holes guarantees a hole with >= 2 pigeons.",
+      "aliases": [
+        "PHP",
+        "Dirichlet's box principle",
+        "Pigeonhole"
+      ]
+    },
+    {
+      "canonical": "Inclusion-Exclusion Principle",
+      "tier": "plankton",
+      "detail": "|A u B u C| = sum |A_i| - sum |A_i n A_j| + ...",
+      "aliases": [
+        "PIE",
+        "Inclusion-exclusion"
+      ]
+    },
+    {
+      "canonical": "Multiplication Rule",
+      "tier": "plankton",
+      "detail": "Independent choices multiply: m x n outcomes.",
+      "aliases": [
+        "Rule of product"
+      ]
+    },
+    {
+      "canonical": "Addition Rule",
+      "tier": "plankton",
+      "detail": "Mutually exclusive choices add: m + n outcomes.",
+      "aliases": [
+        "Rule of sum"
+      ]
+    },
+    {
+      "canonical": "Stars and Bars",
+      "tier": "too_clever",
+      "detail": "C(n + k - 1, k - 1) nonnegative integer solutions to x_1 + ... + x_k = n.",
+      "aliases": [
+        "Balls and urns"
+      ]
+    },
+    {
+      "canonical": "Double Counting",
+      "tier": "too_clever",
+      "detail": "Counting the same set of pairs in two ways to prove an identity.",
+      "aliases": [
+        "Counting in two ways"
+      ]
+    },
+    {
+      "canonical": "Bijection",
+      "tier": "too_clever",
+      "detail": "Establishing a 1-to-1 correspondence between two finite sets.",
+      "aliases": [
+        "Bijective proof",
+        "Bijection principle"
+      ]
+    },
+    {
+      "canonical": "Complementary Counting",
+      "tier": "too_clever",
+      "detail": "Count the complement and subtract from the total."
+    },
+    {
+      "canonical": "Casework",
+      "tier": "schooler",
+      "detail": "Partitioning into disjoint exhaustive cases."
+    },
+    {
+      "canonical": "Circular Permutation",
+      "tier": "schooler",
+      "detail": "(n - 1)! ways to seat n people around a round table."
+    },
+    {
+      "canonical": "Derangement",
+      "tier": "schooler",
+      "detail": "Permutations with no fixed points: !n ≈ n!/e.",
+      "aliases": [
+        "Derangements"
+      ]
+    },
+    {
+      "canonical": "Multinomial Theorem",
+      "tier": "schooler",
+      "detail": "Counting anagrams / expanding (x_1 + ... + x_k)^n.",
+      "aliases": [
+        "Multinomial coefficient"
+      ]
+    },
+    {
+      "canonical": "Lattice Paths",
+      "tier": "schooler",
+      "detail": "Grid walks from (0,0) to (m,n) counted by C(m+n, m).",
+      "aliases": [
+        "Grid paths"
+      ]
+    },
+    {
+      "canonical": "Generating Functions",
+      "tier": "schooler",
+      "detail": "Encoding counts as power-series coefficients.",
+      "aliases": [
+        "Generating function"
+      ]
+    },
+    {
+      "canonical": "Recursion",
+      "tier": "schooler",
+      "detail": "Setting up a recurrence relation by conditioning on the first/last step.",
+      "aliases": [
+        "Recurrence"
+      ]
+    },
+    {
+      "canonical": "Burnside's Lemma",
+      "tier": "rare",
+      "detail": "Counting orbits under a group action by averaging fixed points.",
+      "aliases": [
+        "Cauchy-Frobenius lemma"
+      ]
+    },
+    {
+      "canonical": "Catalan Counting",
+      "tier": "rare",
+      "detail": "Dyck paths, valid parentheses, and triangulations counted by C_n = C(2n,n)/(n+1).",
+      "aliases": [
+        "Dyck paths"
+      ]
+    },
+    {
+      "canonical": "Reflection Principle",
+      "tier": "rare",
+      "detail": "André's mirror trick for counting non-crossing lattice paths / ballot numbers.",
+      "aliases": [
+        "Andre's reflection principle"
+      ]
+    },
+    {
+      "canonical": "Pólya Enumeration Theorem",
+      "tier": "rare",
+      "detail": "Weighted cycle-index counting of necklaces and colorings up to symmetry.",
+      "aliases": [
+        "Polya enumeration"
+      ]
+    },
+    {
+      "canonical": "Twelvefold Way",
+      "tier": "deep_cut",
+      "detail": "Gian-Carlo Rota's 12-case classification of placing balls into boxes."
+    },
+    {
+      "canonical": "Hook Length Formula",
+      "tier": "deep_cut",
+      "detail": "Counts standard Young tableaux of shape lambda as n! / prod h(box)."
+    },
+    {
+      "canonical": "Cycle Lemma",
+      "tier": "deep_cut",
+      "detail": "Raney's lemma proving ballot numbers and Catalan counts by cyclic shifts.",
+      "aliases": [
+        "Raney's lemma"
+      ]
+    },
+    {
+      "canonical": "LGV Lemma",
+      "tier": "krillion",
+      "detail": "Lindström-Gessel-Viennot determinant formula for non-intersecting lattice paths."
+    },
+    {
+      "canonical": "Involution Principle",
+      "tier": "krillion",
+      "detail": "Garsia-Milne sign-reversing involution proving alternating-sum identities.",
+      "aliases": [
+        "Sign-reversing involution"
+      ]
+    },
+    {
+      "canonical": "Matrix-Tree Theorem",
+      "tier": "krillion",
+      "detail": "Kirchhoff's determinant formula counting spanning trees of any graph."
+    }
+  ]
+}

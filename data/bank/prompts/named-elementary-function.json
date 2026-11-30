@@ -1,0 +1,252 @@
+{
+  "id": "named-elementary-function",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name an elementary or standard mathematical function",
+  "scopeNote": "Standard functions from school math through calculus (polynomial, exponential, logarithm, sine, cosine, tangent, absolute value, floor, ceiling, sinh, gamma, etc.).",
+  "placeholder": "e.g. Sine, Logarithm, or Floor function",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "function"
+  ],
+  "sourceLabel": "Functions & Calculus",
+  "answers": [
+    {
+      "canonical": "Sine",
+      "tier": "plankton",
+      "detail": "sin(x): odd periodic trigonometric wave.",
+      "aliases": [
+        "sin"
+      ]
+    },
+    {
+      "canonical": "Cosine",
+      "tier": "plankton",
+      "detail": "cos(x): even periodic trigonometric wave.",
+      "aliases": [
+        "cos"
+      ]
+    },
+    {
+      "canonical": "Tangent",
+      "tier": "plankton",
+      "detail": "tan(x) = sin(x) / cos(x).",
+      "aliases": [
+        "tan"
+      ]
+    },
+    {
+      "canonical": "Exponential",
+      "tier": "plankton",
+      "detail": "e^x (or a^x): unique function equal to its own derivative.",
+      "aliases": [
+        "Exponential function",
+        "exp"
+      ]
+    },
+    {
+      "canonical": "Logarithm",
+      "tier": "plankton",
+      "detail": "log(x) / ln(x): inverse of the exponential function.",
+      "aliases": [
+        "Natural logarithm",
+        "ln",
+        "log"
+      ]
+    },
+    {
+      "canonical": "Linear",
+      "tier": "plankton",
+      "detail": "f(x) = mx + b."
+    },
+    {
+      "canonical": "Quadratic",
+      "tier": "plankton",
+      "detail": "f(x) = ax^2 + bx + c: parabola."
+    },
+    {
+      "canonical": "Polynomial",
+      "tier": "too_clever",
+      "detail": "Finite sum of nonnegative integer powers a_n x^n + ... + a_0."
+    },
+    {
+      "canonical": "Absolute Value",
+      "tier": "too_clever",
+      "detail": "|x|: distance from 0 on the real line."
+    },
+    {
+      "canonical": "Square Root",
+      "tier": "too_clever",
+      "detail": "sqrt(x): inverse of x^2 on [0, infinity)."
+    },
+    {
+      "canonical": "Floor",
+      "tier": "too_clever",
+      "detail": "floor(x): greatest integer <= x.",
+      "aliases": [
+        "Greatest integer function"
+      ]
+    },
+    {
+      "canonical": "Ceiling",
+      "tier": "too_clever",
+      "detail": "ceil(x): least integer >= x."
+    },
+    {
+      "canonical": "Cubic",
+      "tier": "schooler",
+      "detail": "Degree-3 polynomial ax^3 + bx^2 + cx + d."
+    },
+    {
+      "canonical": "Secant",
+      "tier": "schooler",
+      "detail": "sec(x) = 1 / cos(x).",
+      "aliases": [
+        "sec"
+      ]
+    },
+    {
+      "canonical": "Cosecant",
+      "tier": "schooler",
+      "detail": "csc(x) = 1 / sin(x).",
+      "aliases": [
+        "csc"
+      ]
+    },
+    {
+      "canonical": "Cotangent",
+      "tier": "schooler",
+      "detail": "cot(x) = cos(x) / sin(x).",
+      "aliases": [
+        "cot"
+      ]
+    },
+    {
+      "canonical": "Arcsine",
+      "tier": "schooler",
+      "detail": "arcsin(x) = sin^{-1}(x).",
+      "aliases": [
+        "arcsin"
+      ]
+    },
+    {
+      "canonical": "Arccosine",
+      "tier": "schooler",
+      "detail": "arccos(x) = cos^{-1}(x).",
+      "aliases": [
+        "arccos"
+      ]
+    },
+    {
+      "canonical": "Arctangent",
+      "tier": "schooler",
+      "detail": "arctan(x) = tan^{-1}(x).",
+      "aliases": [
+        "arctan"
+      ]
+    },
+    {
+      "canonical": "Reciprocal",
+      "tier": "schooler",
+      "detail": "f(x) = 1/x: standard hyperbola."
+    },
+    {
+      "canonical": "Rational Function",
+      "tier": "schooler",
+      "detail": "Ratio P(x)/Q(x) of two polynomials."
+    },
+    {
+      "canonical": "Hyperbolic Sine",
+      "tier": "rare",
+      "detail": "sinh(x) = (e^x - e^{-x})/2.",
+      "aliases": [
+        "sinh"
+      ]
+    },
+    {
+      "canonical": "Hyperbolic Cosine",
+      "tier": "rare",
+      "detail": "cosh(x) = (e^x + e^{-x})/2: catenary curve.",
+      "aliases": [
+        "cosh"
+      ]
+    },
+    {
+      "canonical": "Hyperbolic Tangent",
+      "tier": "rare",
+      "detail": "tanh(x) = sinh(x) / cosh(x).",
+      "aliases": [
+        "tanh"
+      ]
+    },
+    {
+      "canonical": "Signum",
+      "tier": "rare",
+      "detail": "sgn(x): -1, 0, or +1 according to the sign of x.",
+      "aliases": [
+        "Sign function",
+        "sgn"
+      ]
+    },
+    {
+      "canonical": "Sigmoid",
+      "tier": "rare",
+      "detail": "Logistic function 1 / (1 + e^{-x}).",
+      "aliases": [
+        "Logistic function"
+      ]
+    },
+    {
+      "canonical": "Gaussian",
+      "tier": "rare",
+      "detail": "Bell curve e^{-x^2}.",
+      "aliases": [
+        "Bell curve"
+      ]
+    },
+    {
+      "canonical": "Fractional Part",
+      "tier": "deep_cut",
+      "detail": "{x} = x - floor(x) in [0, 1)."
+    },
+    {
+      "canonical": "Heaviside Step",
+      "tier": "deep_cut",
+      "detail": "Unit step function: 0 for x < 0, 1 for x >= 0.",
+      "aliases": [
+        "Step function"
+      ]
+    },
+    {
+      "canonical": "Gamma",
+      "tier": "deep_cut",
+      "detail": "Gamma(z): analytic continuation of (n - 1)! to complex numbers."
+    },
+    {
+      "canonical": "Error Function",
+      "tier": "deep_cut",
+      "detail": "erf(x) = (2/sqrt(pi)) int_0^x e^{-t^2} dt.",
+      "aliases": [
+        "erf"
+      ]
+    },
+    {
+      "canonical": "Lambert W",
+      "tier": "krillion",
+      "detail": "Product logarithm: inverse of w e^w = z.",
+      "aliases": [
+        "Product log"
+      ]
+    },
+    {
+      "canonical": "Bessel Function",
+      "tier": "krillion",
+      "detail": "Cylindrical wave solutions to Bessel's differential equation."
+    },
+    {
+      "canonical": "Riemann Zeta",
+      "tier": "krillion",
+      "detail": "zeta(s) = sum 1/n^s analytically continued to C \\ {1}."
+    }
+  ]
+}

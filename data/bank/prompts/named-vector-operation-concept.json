@@ -1,0 +1,184 @@
+{
+  "id": "named-vector-operation-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a vector operation or vector-calculus concept",
+  "scopeNote": "Vectors in 2D/3D and vector calculus (dot product, cross product, magnitude, unit vector, projection, span, gradient, divergence, curl, etc.).",
+  "placeholder": "e.g. Dot product or Cross product",
+  "matchMode": "text",
+  "sourceLabel": "Vectors & Multivariable Calculus",
+  "answers": [
+    {
+      "canonical": "Dot Product",
+      "tier": "plankton",
+      "detail": "u · v = |u||v| cos(theta): scalar inner product.",
+      "aliases": [
+        "Scalar product",
+        "Inner product"
+      ]
+    },
+    {
+      "canonical": "Cross Product",
+      "tier": "plankton",
+      "detail": "u x v in R^3: perpendicular vector with length |u||v| sin(theta).",
+      "aliases": [
+        "Vector product"
+      ]
+    },
+    {
+      "canonical": "Magnitude",
+      "tier": "plankton",
+      "detail": "Euclidean length ||v|| = sqrt(v · v) of a vector.",
+      "aliases": [
+        "Norm",
+        "Length"
+      ]
+    },
+    {
+      "canonical": "Unit Vector",
+      "tier": "plankton",
+      "detail": "Vector of length 1 pointing in a given direction."
+    },
+    {
+      "canonical": "Vector Addition",
+      "tier": "plankton",
+      "detail": "Tip-to-tail / parallelogram addition u + v."
+    },
+    {
+      "canonical": "Scalar Multiplication",
+      "tier": "too_clever",
+      "detail": "Scaling a vector by a real number c v."
+    },
+    {
+      "canonical": "Projection",
+      "tier": "too_clever",
+      "detail": "Orthogonal shadow proj_v(u) = ((u · v) / (v · v)) v.",
+      "aliases": [
+        "Vector projection"
+      ]
+    },
+    {
+      "canonical": "Orthogonal Vectors",
+      "tier": "too_clever",
+      "detail": "Perpendicular vectors with u · v = 0.",
+      "aliases": [
+        "Orthogonality"
+      ]
+    },
+    {
+      "canonical": "Zero Vector",
+      "tier": "too_clever",
+      "detail": "Additive identity 0 with length 0 and no direction."
+    },
+    {
+      "canonical": "Gradient",
+      "tier": "schooler",
+      "detail": "nablaf: vector of partial derivatives pointing in the steepest ascent direction."
+    },
+    {
+      "canonical": "Divergence",
+      "tier": "schooler",
+      "detail": "nabla · F: scalar measure of local outward flux/source density."
+    },
+    {
+      "canonical": "Curl",
+      "tier": "schooler",
+      "detail": "nabla x F: vector measure of local infinitesimal rotation."
+    },
+    {
+      "canonical": "Scalar Triple Product",
+      "tier": "schooler",
+      "detail": "u · (v x w): signed volume of the parallelepiped spanned by u, v, w.",
+      "aliases": [
+        "Triple product"
+      ]
+    },
+    {
+      "canonical": "Linear Combination",
+      "tier": "schooler",
+      "detail": "Weighted sum c_1 v_1 + ... + c_k v_k."
+    },
+    {
+      "canonical": "Normalization",
+      "tier": "schooler",
+      "detail": "Dividing a nonzero vector by its norm: v / ||v||."
+    },
+    {
+      "canonical": "Directional Derivative",
+      "tier": "rare",
+      "detail": "Rate of change nabla f · u along a unit vector u."
+    },
+    {
+      "canonical": "Line Integral",
+      "tier": "rare",
+      "detail": "Work integral int_C F · dr along a curve C."
+    },
+    {
+      "canonical": "Surface Integral",
+      "tier": "rare",
+      "detail": "Flux integral iint_S F · dS across a surface S.",
+      "aliases": [
+        "Flux"
+      ]
+    },
+    {
+      "canonical": "Laplacian",
+      "tier": "rare",
+      "detail": "nabla^2 f = div(grad f): sum of second pure partial derivatives."
+    },
+    {
+      "canonical": "Jacobian",
+      "tier": "rare",
+      "detail": "Matrix / determinant of all first-order partial derivatives of a vector function."
+    },
+    {
+      "canonical": "Vector Triple Product",
+      "tier": "deep_cut",
+      "detail": "BAC-CAB rule: a x (b x c) = b(a · c) - c(a · b)."
+    },
+    {
+      "canonical": "Conservative Vector Field",
+      "tier": "deep_cut",
+      "detail": "Path-independent field F = nabla f with curl F = 0."
+    },
+    {
+      "canonical": "Outer Product",
+      "tier": "deep_cut",
+      "detail": "u v^T: rank-1 matrix formed from column vector u and row vector v^T."
+    },
+    {
+      "canonical": "Wedge Product",
+      "tier": "krillion",
+      "detail": "Antisymmetric exterior product u ^ v generalizing the cross product to any dimension.",
+      "aliases": [
+        "Exterior product"
+      ]
+    },
+    {
+      "canonical": "Hodge Star",
+      "tier": "krillion",
+      "detail": "Linear map duality between k-forms and (n - k)-forms."
+    },
+    {
+      "canonical": "Lie Derivative",
+      "tier": "krillion",
+      "detail": "Rate of change of a tensor/vector field along the flow of another vector field."
+    },
+    {
+      "canonical": "Span",
+      "tier": "schooler",
+      "detail": "Set of all linear combinations of a collection of vectors.",
+      "aliases": [
+        "Linear span"
+      ]
+    },
+    {
+      "canonical": "Stokes' Theorem",
+      "tier": "rare",
+      "detail": "Surface integral of curl F equals circulation of F around the boundary curve.",
+      "aliases": [
+        "Stokes theorem"
+      ]
+    }
+  ]
+}

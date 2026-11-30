@@ -1,0 +1,144 @@
+{
+  "id": "named-large-number-name",
+  "pack": "numbers",
+  "dailySlot": "culture",
+  "title": "Name a named large number",
+  "scopeNote": "Famous named big numbers from everyday powers of 10 to googology and math proofs (million, billion, googol, googolplex, Graham's number, TREE(3), Skewes's number, etc.).",
+  "placeholder": "e.g. Googol or Graham's number",
+  "matchMode": "text",
+  "sourceLabel": "Large Numbers & Googology",
+  "answers": [
+    {
+      "canonical": "Million",
+      "tier": "plankton",
+      "detail": "10^6."
+    },
+    {
+      "canonical": "Billion",
+      "tier": "plankton",
+      "detail": "10^9 (short scale)."
+    },
+    {
+      "canonical": "Trillion",
+      "tier": "plankton",
+      "detail": "10^12."
+    },
+    {
+      "canonical": "Googol",
+      "tier": "plankton",
+      "detail": "10^{100}, named by 9-year-old Milton Sirotta (1920)."
+    },
+    {
+      "canonical": "Googolplex",
+      "tier": "too_clever",
+      "detail": "10^{googol} = 10^{10^{100}}."
+    },
+    {
+      "canonical": "Quadrillion",
+      "tier": "too_clever",
+      "detail": "10^15."
+    },
+    {
+      "canonical": "Quintillion",
+      "tier": "too_clever",
+      "detail": "10^18."
+    },
+    {
+      "canonical": "Graham's Number",
+      "tier": "too_clever",
+      "detail": "Ronald Graham's legendary Ramsey-theory upper bound g_64 via Knuth up-arrows."
+    },
+    {
+      "canonical": "Avogadro's Number",
+      "tier": "schooler",
+      "detail": "~6.022 x 10^23: atoms/molecules per mole."
+    },
+    {
+      "canonical": "Centillion",
+      "tier": "schooler",
+      "detail": "10^{303} (short scale) or 10^{600} (long scale)."
+    },
+    {
+      "canonical": "TREE(3)",
+      "tier": "schooler",
+      "detail": "Harvey Friedman's Kruskal-tree-theorem monster dwarfing Graham's number."
+    },
+    {
+      "canonical": "Myriad",
+      "tier": "schooler",
+      "detail": "10,000 (ancient Greek myrias)."
+    },
+    {
+      "canonical": "Sextillion",
+      "tier": "schooler",
+      "detail": "10^21."
+    },
+    {
+      "canonical": "Decillion",
+      "tier": "schooler",
+      "detail": "10^33."
+    },
+    {
+      "canonical": "Skewes's Number",
+      "tier": "rare",
+      "detail": "First Skewes's number e^{e^{e^{79}}} ≈ 10^{10^{10^{34}}} for pi(x) > li(x)."
+    },
+    {
+      "canonical": "Shannon Number",
+      "tier": "rare",
+      "detail": "Claude Shannon's 10^{120} lower bound on chess game-tree complexity."
+    },
+    {
+      "canonical": "Eddington Number",
+      "tier": "rare",
+      "detail": "Arthur Eddington's ~10^{80} estimate of protons in the observable universe."
+    },
+    {
+      "canonical": "Rayo's Number",
+      "tier": "rare",
+      "detail": "Agustín Rayo's 2007 MIT big-number duel winner defined via first-order set theory."
+    },
+    {
+      "canonical": "Moser's Number",
+      "tier": "deep_cut",
+      "detail": "2 in a Mega-gon using Steinhaus-Moser polygon notation."
+    },
+    {
+      "canonical": "Mega",
+      "tier": "deep_cut",
+      "detail": "2 in a circle in Steinhaus-Moser notation (~10^{619} digits+ tower)."
+    },
+    {
+      "canonical": "Googolplexian",
+      "tier": "deep_cut",
+      "detail": "10^{googolplex}: googolplexplex.",
+      "aliases": [
+        "Googolplexplex"
+      ]
+    },
+    {
+      "canonical": "Busy Beaver",
+      "tier": "deep_cut",
+      "detail": "BB(n): uncomputable max-steps function outgrowing every computable function.",
+      "aliases": [
+        "BB(748)",
+        "Busy Beaver number"
+      ]
+    },
+    {
+      "canonical": "SSCG(3)",
+      "tier": "krillion",
+      "detail": "Friedman's Simple Subcubic Graph number, unimaginably larger than TREE(3)."
+    },
+    {
+      "canonical": "Loader's Number",
+      "tier": "krillion",
+      "detail": "Ralph Loader's 512-byte C program output (Bignum Bakeoff winner)."
+    },
+    {
+      "canonical": "BIG FOOT",
+      "tier": "krillion",
+      "detail": "Googology number using first-order oodle theory (later found ill-defined, famously sparking Rayo refinements)."
+    }
+  ]
+}
