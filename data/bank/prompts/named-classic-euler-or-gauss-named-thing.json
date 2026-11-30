@@ -34,7 +34,9 @@
       "aliases": [
         "euler's totient",
         "euler totient function",
-        "totient"
+        "totient",
+        "euler phi",
+        "euler's phi"
       ],
       "detail": "Counts positive integers up to n coprime to n!"
     },

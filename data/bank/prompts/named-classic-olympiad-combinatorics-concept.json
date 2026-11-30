@@ -82,7 +82,8 @@
       "aliases": [
         "ogf",
         "egf",
-        "formal power series"
+        "formal power series",
+        "generating function"
       ],
       "detail": "Encoding a sequence as coefficients of ∑ a_n x^n."
     },

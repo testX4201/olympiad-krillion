@@ -213,7 +213,10 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bthru\b/gi, 'through')
     .replace(/\buniv\b/gi, 'university')
     .replace(/\bcrit\b/gi, 'criterion')
-    .replace(/\bdbl\b/gi, 'double');
+    .replace(/\bdbl\b/gi, 'double')
+    .replace(/\bchar\b/gi, 'characteristic')
+    .replace(/\bmech\b/gi, 'mechanism')
+    .replace(/\bgen\b/gi, 'generating');
   const altIn = normalizeText(expandedRaw);
   const altInProb = /\bprob\b/i.test(rawInput) ? normalizeText(expandedRaw.replace(/\bprobability\b/gi, 'problem')) : '';
   // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the normalized
