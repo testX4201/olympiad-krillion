@@ -260,6 +260,325 @@
       "aliases": [
         "partial"
       ]
+    },
+    {
+      "canonical": "Product Sign",
+      "tier": "too_clever",
+      "aliases": [
+        "capital pi"
+      ],
+      "detail": "∏ — denotes a product over an index set."
+    },
+    {
+      "canonical": "Absolute Value",
+      "tier": "plankton",
+      "aliases": [
+        "modulus bars",
+        "|x|"
+      ],
+      "detail": "|x| — introduced by Karl Weierstrass in 1841."
+    },
+    {
+      "canonical": "Congruent",
+      "tier": "too_clever",
+      "aliases": [
+        "congruence sign",
+        "mod symbol"
+      ],
+      "detail": "≡ — introduced by Gauss in Disquisitiones Arithmeticae (1801)."
+    },
+    {
+      "canonical": "Divides",
+      "tier": "too_clever",
+      "aliases": [
+        "divisibility bar",
+        "vertical bar"
+      ],
+      "detail": "a | b means a divides b without remainder."
+    },
+    {
+      "canonical": "Floor",
+      "tier": "too_clever",
+      "aliases": [
+        "floor brackets",
+        "greatest integer"
+      ],
+      "detail": "⌊x⌋ — introduced by Kenneth Iverson in 1962!"
+    },
+    {
+      "canonical": "Ceiling",
+      "tier": "too_clever",
+      "aliases": [
+        "ceiling brackets",
+        "ceil"
+      ],
+      "detail": "⌈x⌉ — smallest integer ≥ x (also Iverson 1962)."
+    },
+    {
+      "canonical": "Element Of",
+      "tier": "too_clever",
+      "aliases": [
+        "membership",
+        "in symbol"
+      ],
+      "detail": "∈ — Peano's stylized Greek epsilon for set membership (1889)."
+    },
+    {
+      "canonical": "Subset",
+      "tier": "too_clever",
+      "aliases": [
+        "subset sign",
+        "contained in"
+      ],
+      "detail": "⊆ or ⊂ — denotes set inclusion."
+    },
+    {
+      "canonical": "Union",
+      "tier": "plankton",
+      "aliases": [
+        "cup",
+        "set union"
+      ],
+      "detail": "∪ — elements in at least one of the sets."
+    },
+    {
+      "canonical": "Intersection",
+      "tier": "plankton",
+      "aliases": [
+        "cap",
+        "set intersection"
+      ],
+      "detail": "∩ — elements common to both sets."
+    },
+    {
+      "canonical": "Empty Set",
+      "tier": "too_clever",
+      "aliases": [
+        "null set",
+        "slashed zero"
+      ],
+      "detail": "∅ — introduced by André Weil (Bourbaki) from the Norwegian letter Ø in 1939."
+    },
+    {
+      "canonical": "Implies",
+      "tier": "too_clever",
+      "aliases": [
+        "implication arrow",
+        "right double arrow"
+      ],
+      "detail": "⇒ — logical implication."
+    },
+    {
+      "canonical": "If and Only If",
+      "tier": "too_clever",
+      "aliases": [
+        "iff",
+        "biconditional",
+        "double arrow"
+      ],
+      "detail": "⇔ — logical equivalence."
+    },
+    {
+      "canonical": "Perpendicular",
+      "tier": "plankton",
+      "aliases": [
+        "orthogonal",
+        "perp"
+      ],
+      "detail": "⊥ — two lines meeting at a 90° angle."
+    },
+    {
+      "canonical": "Parallel",
+      "tier": "plankton",
+      "aliases": [
+        "parallel sign"
+      ],
+      "detail": "∥ — two coplanar lines that never intersect."
+    },
+    {
+      "canonical": "Q.E.D. Tombstone",
+      "tier": "schooler",
+      "aliases": [
+        "end of proof",
+        "q.e.d."
+      ],
+      "detail": "∎ or □ — introduced by Paul Halmos to mark the end of a proof!"
+    },
+    {
+      "canonical": "Proportional To",
+      "tier": "schooler",
+      "aliases": [
+        "proportional"
+      ],
+      "detail": "∝ — constant ratio between two quantities."
+    },
+    {
+      "canonical": "Direct Sum",
+      "tier": "rare",
+      "aliases": [
+        "oplus",
+        "xor symbol"
+      ],
+      "detail": "⊕ — direct sum in algebra or bitwise XOR in combinatorics/CS."
+    },
+    {
+      "canonical": "Tensor Product",
+      "tier": "rare",
+      "aliases": [
+        "otimes"
+      ],
+      "detail": "⊗ — bilinear product of vector spaces or modules."
+    },
+    {
+      "canonical": "Exact Divisibility",
+      "tier": "krillion",
+      "aliases": [
+        "p^k || n",
+        "double bar divides",
+        "parallel divides"
+      ],
+      "detail": "p^k ∥ n means p^k | n and p^{k+1} ∤ n — ubiquitous in olympiad number theory!"
+    },
+    {
+      "canonical": "Directed Angle",
+      "tier": "krillion",
+      "aliases": [
+        "directed angle sign",
+        "mod 180 angle"
+      ],
+      "detail": "∡(AB, CD) — angle modulo 180° that eliminates configuration issues in olympiad geometry!"
+    },
+    {
+      "canonical": "Floor Function",
+      "tier": "plankton",
+      "aliases": [
+        "greatest integer function"
+      ],
+      "detail": "⌊x⌋ — largest integer ≤ x."
+    },
+    {
+      "canonical": "Ceiling Function",
+      "tier": "plankton",
+      "aliases": [
+        "least integer function"
+      ],
+      "detail": "⌈x⌉ — smallest integer ≥ x."
+    },
+    {
+      "canonical": "Fractional Part",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "{x} = x − ⌊x⌋ ∈ [0, 1)."
+    },
+    {
+      "canonical": "Modulo",
+      "tier": "plankton",
+      "aliases": [
+        "congruence notation"
+      ],
+      "detail": "a ≡ b (mod m) — Gauss's modular arithmetic notation!"
+    },
+    {
+      "canonical": "Exponentiation",
+      "tier": "plankton",
+      "aliases": [
+        "power notation",
+        "superscript"
+      ],
+      "detail": "a^b."
+    },
+    {
+      "canonical": "Logarithm",
+      "tier": "plankton",
+      "aliases": [
+        "log",
+        "ln"
+      ],
+      "detail": "log_b(x) — inverse of exponentiation."
+    },
+    {
+      "canonical": "Scientific Notation",
+      "tier": "plankton",
+      "aliases": [
+        "standard form"
+      ],
+      "detail": "a × 10^n with 1 ≤ |a| < 10."
+    },
+    {
+      "canonical": "Interval Notation",
+      "tier": "plankton",
+      "aliases": [
+        "closed interval",
+        "open interval"
+      ],
+      "detail": "[a, b], (a, b), [a, ∞)."
+    },
+    {
+      "canonical": "Set-Builder Notation",
+      "tier": "plankton",
+      "aliases": [
+        "set comprehension"
+      ],
+      "detail": "{x ∈ S : P(x)}."
+    },
+    {
+      "canonical": "Function Composition",
+      "tier": "too_clever",
+      "aliases": [
+        "f o g",
+        "circle operator"
+      ],
+      "detail": "(f ∘ g)(x) = f(g(x))."
+    },
+    {
+      "canonical": "WLOG",
+      "tier": "too_clever",
+      "aliases": [
+        "without loss of generality"
+      ],
+      "detail": "Olympiad proof MVP — exploits symmetry to skip redundant cases!"
+    },
+    {
+      "canonical": "Continued Fraction",
+      "tier": "schooler",
+      "aliases": [
+        "[a0; a1, a2, ...]"
+      ],
+      "detail": "[a_0; a_1, a_2, …] — gives best rational approximations!"
+    },
+    {
+      "canonical": "p-adic Valuation",
+      "tier": "schooler",
+      "aliases": [
+        "v_p(n)",
+        "nu_p"
+      ],
+      "detail": "v_p(n) — exact exponent of prime p dividing n (backbone of LTE and Legendre's formula!)."
+    },
+    {
+      "canonical": "Cyclic Sum",
+      "tier": "schooler",
+      "aliases": [
+        "sum_cyc",
+        "sum_sym"
+      ],
+      "detail": "∑_{cyc} f(a, b, c) = f(a,b,c) + f(b,c,a) + f(c,a,b) — olympiad inequality shorthand!"
+    },
+    {
+      "canonical": "Einstein Summation",
+      "tier": "deep_cut",
+      "aliases": [
+        "einstein notation"
+      ],
+      "detail": "Implicitly sums over any index appearing once up and once down."
+    },
+    {
+      "canonical": "Conway Chained Arrow",
+      "tier": "krillion",
+      "aliases": [
+        "chained arrow notation"
+      ],
+      "detail": "a → b → c → d — vastly outgrows Knuth up-arrows!"
     }
   ]
 }

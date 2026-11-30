@@ -250,6 +250,111 @@
         "ini cambridge"
       ],
       "detail": "National mathematics research institute in Cambridge where Wiles announced his proof of FLT."
+    },
+    {
+      "canonical": "University of Toronto",
+      "tier": "plankton",
+      "aliases": [
+        "u of t",
+        "utoronto"
+      ],
+      "detail": "Home of the Fields Institute and Coxeter's geometry legacy!"
+    },
+    {
+      "canonical": "UNSW Sydney",
+      "tier": "too_clever",
+      "aliases": [
+        "unsw",
+        "university of new south wales"
+      ],
+      "detail": "Publisher of Parabola magazine and major Australian math olympiad hub!"
+    },
+    {
+      "canonical": "University of Melbourne",
+      "tier": "too_clever",
+      "aliases": [
+        "unimelb",
+        "melbourne"
+      ],
+      "detail": "Leading Australian math research & AMOC competition hub."
+    },
+    {
+      "canonical": "University of Sydney",
+      "tier": "too_clever",
+      "aliases": [
+        "usyd"
+      ],
+      "detail": "Home of Geordie Williamson and the Sydney Mathematical Research Institute (SMRI)!"
+    },
+    {
+      "canonical": "Columbia University",
+      "tier": "plankton",
+      "aliases": [
+        "columbia"
+      ],
+      "detail": "NYC math powerhouses (Courant Institute is #1 in applied math & PDEs!)."
+    },
+    {
+      "canonical": "Yale University",
+      "tier": "plankton",
+      "aliases": [
+        "yale",
+        "cornell",
+        "duke"
+      ],
+      "detail": "Hosts MMATHS / Duke Math Meet (DMM) and strong Putnam teams!"
+    },
+    {
+      "canonical": "National University of Singapore",
+      "tier": "too_clever",
+      "aliases": [
+        "nus"
+      ],
+      "detail": "Singapore's flagship IMO/SMO math university."
+    },
+    {
+      "canonical": "KAIST",
+      "tier": "schooler",
+      "aliases": [
+        "seoul national university",
+        "snu"
+      ],
+      "detail": "South Korea's premier STEM & math olympiad universities."
+    },
+    {
+      "canonical": "University of Tokyo",
+      "tier": "too_clever",
+      "aliases": [
+        "todai",
+        "kyoto university"
+      ],
+      "detail": "Japan's flagship mathematics universities (Kunihiko Kodaira, Heisuke Hironaka, Shinichi Mochizuki)."
+    },
+    {
+      "canonical": "Chennai Mathematical Institute",
+      "tier": "schooler",
+      "aliases": [
+        "isi",
+        "indian statistical institute"
+      ],
+      "detail": "India's elite undergraduate & graduate hubs for INMO/IMO medalists!"
+    },
+    {
+      "canonical": "Eötvös Loránd University",
+      "tier": "deep_cut",
+      "aliases": [
+        "elte"
+      ],
+      "detail": "Hungary's historic math university & Budapest Semesters in Mathematics (combinatorics mecca)!"
+    },
+    {
+      "canonical": "Steklov Mathematical Institute",
+      "tier": "krillion",
+      "aliases": [
+        "steklov",
+        "independent university of moscow"
+      ],
+      "detail": "Russia's iconic pure-math research institute (Moscow & St. Petersburg)!"
     }
   ]
 }

@@ -197,6 +197,121 @@
         "method of infinite descent"
       ],
       "detail": "Assume a minimal counterexample and construct a strictly smaller one."
+    },
+    {
+      "canonical": "Inclusion-Exclusion",
+      "tier": "plankton",
+      "aliases": [
+        "pie",
+        "principle of inclusion-exclusion"
+      ],
+      "detail": "Alternating sum over intersections — solves derangements, surjections, and Euler's φ(n)!"
+    },
+    {
+      "canonical": "Graph Theory Modeling",
+      "tier": "plankton",
+      "aliases": [
+        "model as a graph"
+      ],
+      "detail": "Turn people, cities, or pairs into vertices and edges to unlock handshaking, trees, and Hall's theorem!"
+    },
+    {
+      "canonical": "Recurrence Relations",
+      "tier": "plankton",
+      "aliases": [
+        "recurrence",
+        "recursion",
+        "dynamic programming"
+      ],
+      "detail": "Express a_n in terms of a_{n−1}, a_{n−2} by conditioning on the last step!"
+    },
+    {
+      "canonical": "Stars and Bars",
+      "tier": "plankton",
+      "aliases": [
+        "sticks and stones",
+        "balls and urns"
+      ],
+      "detail": "C(n + k − 1, k − 1) nonnegative integer solutions to x_1 + … + x_k = n!"
+    },
+    {
+      "canonical": "Turán's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "turan",
+        "mantel's theorem",
+        "extremal graph theory"
+      ],
+      "detail": "Exact maximum edges in a K_{r+1}-free graph!"
+    },
+    {
+      "canonical": "Ramsey Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "ramsey",
+        "monochromatic clique"
+      ],
+      "detail": "Complete disorder is impossible: every 2-coloring of K_6 forces a monochromatic triangle!"
+    },
+    {
+      "canonical": "Euler's Formula",
+      "tier": "plankton",
+      "aliases": [
+        "v - e + f = 2",
+        "planar graph bound"
+      ],
+      "detail": "V − E + F = 2 ⇒ every planar graph has E ≤ 3V − 6 and a vertex of degree ≤ 5!"
+    },
+    {
+      "canonical": "Involution / Pairing",
+      "tier": "too_clever",
+      "aliases": [
+        "sign-reversing involution",
+        "pairing"
+      ],
+      "detail": "Pair bad objects with opposite signs so only the fixed points survive!"
+    },
+    {
+      "canonical": "Weighting / Potential Weights",
+      "tier": "too_clever",
+      "aliases": [
+        "assigning weights",
+        "conway's soldiers weights"
+      ],
+      "detail": "Assign golden-ratio or powers-of-two weights to grid cells (like Conway's Soldiers!) to bound reachability!"
+    },
+    {
+      "canonical": "Smoothing / Shifting",
+      "tier": "schooler",
+      "aliases": [
+        "compression",
+        "steiner symmetrization"
+      ],
+      "detail": "Gradually push a set system or graph toward a simpler canonical shape without decreasing the target count!"
+    },
+    {
+      "canonical": "Alteration Method",
+      "tier": "rare",
+      "aliases": [
+        "deletion method"
+      ],
+      "detail": "Generate a random structure, then delete the few remaining flaws to get a clean deterministic example!"
+    },
+    {
+      "canonical": "Container Method",
+      "tier": "deep_cut",
+      "aliases": [
+        "hypergraph containers"
+      ],
+      "detail": "Balogh-Morris-Samotij / Saxton-Thomason method packing all independent sets into a small family of 'containers'!"
+    },
+    {
+      "canonical": "Flag Algebras",
+      "tier": "krillion",
+      "aliases": [
+        "razborov flag algebras"
+      ],
+      "detail": "Alexander Razborov's semidefinite-programming calculus for asymptotic extremal graph density bounds!"
     }
   ]
 }

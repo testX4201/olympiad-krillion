@@ -178,6 +178,115 @@
         "Euler circle",
         "Feuerbach circle"
       ]
+    },
+    {
+      "canonical": "Center",
+      "tier": "plankton",
+      "aliases": [
+        "circle center",
+        "center of circle"
+      ],
+      "detail": "Unique point equidistant from every point on the circle!"
+    },
+    {
+      "canonical": "Common External Tangent",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Tangent line keeping both circles on the SAME side!"
+    },
+    {
+      "canonical": "Common Internal Tangent",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Tangent line passing BETWEEN two non-overlapping circles!"
+    },
+    {
+      "canonical": "Tangent Circles",
+      "tier": "plankton",
+      "aliases": [
+        "externally tangent",
+        "internally tangent"
+      ],
+      "detail": "Kiss at a single point collinear with both centers!"
+    },
+    {
+      "canonical": "Power of a Point",
+      "tier": "plankton",
+      "aliases": [
+        "poap",
+        "d^2 - r^2"
+      ],
+      "detail": "d² − r² — equals PA · PB for EVERY secant through P (and PT² for a tangent)!"
+    },
+    {
+      "canonical": "Polar Line",
+      "tier": "too_clever",
+      "aliases": [
+        "pole and polar",
+        "chord of contact"
+      ],
+      "detail": "Line connecting the two tangency points from P (for external P) — dualizes points and lines via La Hire's Theorem!"
+    },
+    {
+      "canonical": "Center of Homothety",
+      "tier": "too_clever",
+      "aliases": [
+        "similitude center",
+        "external homothetic center",
+        "internal homothetic center"
+      ],
+      "detail": "Intersection of the common external (or internal) tangents of two circles!"
+    },
+    {
+      "canonical": "Sagitta",
+      "tier": "schooler",
+      "aliases": [
+        "versine height"
+      ],
+      "detail": "Perpendicular 'arrow' height from the midpoint of a chord to the peak of its arc!"
+    },
+    {
+      "canonical": "Lune",
+      "tier": "too_clever",
+      "aliases": [
+        "lune of hippocrates",
+        "crescent"
+      ],
+      "detail": "Crescent region bounded by two circular arcs — Hippocrates squared the lune 2,400 years ago!"
+    },
+    {
+      "canonical": "Cyclic Polygon",
+      "tier": "plankton",
+      "aliases": [
+        "inscribed polygon"
+      ],
+      "detail": "Polygon whose vertices ALL lie on a single circumcircle!"
+    },
+    {
+      "canonical": "Tangential Polygon",
+      "tier": "too_clever",
+      "aliases": [
+        "circumscribed polygon"
+      ],
+      "detail": "Polygon whose sides are ALL tangent to a single incircle!"
+    },
+    {
+      "canonical": "Diameter Subtended Right Angle",
+      "tier": "plankton",
+      "aliases": [
+        "thales semicircle"
+      ],
+      "detail": "Every point on a circle forms a 90° angle with the endpoints of any diameter!"
+    },
+    {
+      "canonical": "Coaxal Circle Pencil",
+      "tier": "deep_cut",
+      "aliases": [
+        "pencil of circles",
+        "limiting points",
+        "poncelet points"
+      ],
+      "detail": "1-parameter family of circles ALL sharing the exact same radical axis!"
     }
   ]
 }
