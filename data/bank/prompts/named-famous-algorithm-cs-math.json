@@ -178,7 +178,8 @@
       "canonical": "Miller-Rabin Primality Test",
       "tier": "schooler",
       "aliases": [
-        "miller-rabin"
+        "miller-rabin",
+        "miller-rabin test"
       ],
       "detail": "Fast randomized primality test used in real-world cryptography."
     },
@@ -331,6 +332,14 @@
         "tonelli-shanks"
       ],
       "detail": "Computes modular square roots x² ≡ n (mod p) in polynomial time."
+    },
+    {
+      "canonical": "Bubble Sort",
+      "tier": "plankton",
+      "aliases": [
+        "bubblesort"
+      ],
+      "detail": "Classic O(n²) adjacent-swap sorting algorithm."
     }
   ]
 }
