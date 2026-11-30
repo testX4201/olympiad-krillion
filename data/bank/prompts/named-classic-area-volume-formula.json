@@ -184,7 +184,8 @@
       "tier": "rare",
       "aliases": [
         "spherical excess",
-        "spherical triangle area"
+        "spherical triangle area",
+        "spherical excess formula"
       ],
       "detail": "Area of a spherical triangle on radius R is R²(A + B + C − π)."
     },
@@ -263,6 +264,14 @@
         "cauchy-crofton formula"
       ],
       "detail": "Computes curve length by averaging its number of intersections with random lines."
+    },
+    {
+      "canonical": "Volume of a Cylinder",
+      "tier": "plankton",
+      "aliases": [
+        "cylinder volume"
+      ],
+      "detail": "V = πr²h."
     }
   ]
 }
