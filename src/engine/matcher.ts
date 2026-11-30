@@ -171,6 +171,7 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/^the\s+/i, '')
     .replace(/\bthms\b/gi, 'theorems')
     .replace(/\bthm\b/gi, 'theorem')
+    .replace(/\bsq\b/gi, 'square')
     .replace(/\bineqs\b/gi, 'inequalities')
     .replace(/\bineq\b/gi, 'inequality')
     .replace(/\blem\b/gi, 'lemma')

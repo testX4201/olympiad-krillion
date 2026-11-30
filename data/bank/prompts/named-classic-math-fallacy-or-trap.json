@@ -18,7 +18,9 @@
         "1=2 algebraic proof",
         "cancelling terms in fractions",
         "a=b proof 1=2",
-        "1=2 proof"
+        "1=2 proof",
+        "0/0",
+        "cancel variables"
       ],
       "detail": "The classic fake proof of 1 = 2 by quietly dividing by (a − b) when a = b!"
     },

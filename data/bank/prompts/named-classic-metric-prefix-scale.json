@@ -287,6 +287,15 @@
         "d^5(99)"
       ],
       "detail": "Computable giant output by Ralph Loader's 512-character C program diagonalizing over the Calculus of Constructions!"
+    },
+    {
+      "canonical": "Richter Scale (Earthquake Magnitude)",
+      "tier": "plankton",
+      "aliases": [
+        "richter",
+        "richter scale"
+      ],
+      "detail": "Base-10 logarithmic seismic amplitude scale: +1 magnitude = 10× wave amplitude (~31.6× energy)!"
     }
   ],
   "stripSuffixes": [

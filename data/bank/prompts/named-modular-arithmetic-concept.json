@@ -77,7 +77,8 @@
       "aliases": [
         "Multiplicative order",
         "Order",
-        "order of an element"
+        "order of an element",
+        "order mod n"
       ]
     },
     {
@@ -209,6 +210,15 @@
         "law of quadratic reciprocity"
       ],
       "detail": "Gauss's Golden Theorem linking Legendre symbols (p/q) and (q/p)!"
+    },
+    {
+      "canonical": "Carmichael Function (λ(n))",
+      "tier": "schooler",
+      "aliases": [
+        "carmichael lambda",
+        "carmichael function"
+      ],
+      "detail": "Smallest positive m with a^m ≡ 1 (mod n) for all gcd(a, n) = 1!"
     }
   ],
   "stripSuffixes": [

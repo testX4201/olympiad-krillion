@@ -114,7 +114,8 @@
       "tier": "schooler",
       "aliases": [
         "minute of arc",
-        "moa"
+        "moa",
+        "arcmin"
       ],
       "detail": "1/60 of a degree."
     },
@@ -122,7 +123,8 @@
       "canonical": "Arcsecond",
       "tier": "schooler",
       "aliases": [
-        "second of arc"
+        "second of arc",
+        "arcsec"
       ],
       "detail": "1/3600 of a degree."
     },
