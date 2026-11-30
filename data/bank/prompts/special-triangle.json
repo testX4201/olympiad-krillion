@@ -1,0 +1,267 @@
+{
+  "id": "special-triangle",
+  "title": "Name a special type of triangle in geometry",
+  "scopeNote": "From Equilateral, Right, and 30-60-90 to Orthic, Medial, Intouch, Golden, Heronian, and Morley triangles.",
+  "placeholder": "e.g. Equilateral Triangle, Right Triangle, Orthic Triangle, Medial Triangle...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Equilateral Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "equilateral",
+        "regular triangle"
+      ],
+      "detail": "All three sides equal and all angles 60°."
+    },
+    {
+      "canonical": "Isosceles Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "isosceles"
+      ],
+      "detail": "At least two equal sides and equal base angles."
+    },
+    {
+      "canonical": "Scalene Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "scalene"
+      ],
+      "detail": "All three sides of distinct lengths."
+    },
+    {
+      "canonical": "Right Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "right-angled triangle",
+        "right angled triangle"
+      ],
+      "detail": "Contains a 90° angle — home of the Pythagorean theorem!"
+    },
+    {
+      "canonical": "Acute Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "acute-angled triangle"
+      ],
+      "detail": "All three interior angles strictly less than 90°."
+    },
+    {
+      "canonical": "Obtuse Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "obtuse-angled triangle"
+      ],
+      "detail": "Contains one angle strictly greater than 90°."
+    },
+    {
+      "canonical": "30-60-90 Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "half-equilateral triangle"
+      ],
+      "detail": "Sides in ratio 1 : √3 : 2."
+    },
+    {
+      "canonical": "45-45-90 Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "isosceles right triangle"
+      ],
+      "detail": "Sides in ratio 1 : 1 : √2."
+    },
+    {
+      "canonical": "3-4-5 Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "pythagorean triangle",
+        "egyptian triangle"
+      ],
+      "detail": "Smallest integer-sided right triangle."
+    },
+    {
+      "canonical": "Golden Triangle",
+      "tier": "too_clever",
+      "aliases": [
+        "36-72-72 triangle",
+        "sublime triangle"
+      ],
+      "detail": "Isosceles triangle with angles 36°-72°-72° and leg-to-base ratio φ = (1+√5)/2!"
+    },
+    {
+      "canonical": "Golden Gnomon",
+      "tier": "schooler",
+      "aliases": [
+        "36-36-108 triangle"
+      ],
+      "detail": "Obtuse isosceles triangle with angles 36°-36°-108° and base-to-leg ratio φ."
+    },
+    {
+      "canonical": "Medial Triangle",
+      "tier": "too_clever",
+      "aliases": [
+        "midpoint triangle",
+        "complementary triangle"
+      ],
+      "detail": "Formed by the three side midpoints — homothetic to ABC with ratio −1/2!"
+    },
+    {
+      "canonical": "Orthic Triangle",
+      "tier": "too_clever",
+      "aliases": [
+        "altitude feet triangle"
+      ],
+      "detail": "Formed by the feet of the three altitudes — minimizes perimeter of inscribed triangles (Fagnano)!"
+    },
+    {
+      "canonical": "Intouch Triangle",
+      "tier": "schooler",
+      "aliases": [
+        "contact triangle",
+        "gergonne triangle"
+      ],
+      "detail": "Formed by the three tangency points of the incircle with the sides."
+    },
+    {
+      "canonical": "Excentral Triangle",
+      "tier": "schooler",
+      "aliases": [
+        "tritangent triangle"
+      ],
+      "detail": "Formed by the three excenters I_A, I_B, I_C — ABC is its orthic triangle!"
+    },
+    {
+      "canonical": "Extouch Triangle",
+      "tier": "schooler",
+      "aliases": [
+        "nagel triangle"
+      ],
+      "detail": "Formed by the three excircle tangency points on sides BC, CA, AB."
+    },
+    {
+      "canonical": "Tangential Triangle",
+      "tier": "schooler",
+      "aliases": [
+        "circumtangential triangle"
+      ],
+      "detail": "Formed by the tangents to (ABC) at A, B, C — homothetic to the orthic triangle!"
+    },
+    {
+      "canonical": "Pedal Triangle",
+      "tier": "schooler",
+      "aliases": [
+        "projection triangle"
+      ],
+      "detail": "Formed by the feet of perpendiculars from a point P to the three sidelines."
+    },
+    {
+      "canonical": "Cevian Triangle",
+      "tier": "schooler",
+      "aliases": [
+        "cevian"
+      ],
+      "detail": "Formed by intersecting AP, BP, CP with the opposite sidelines."
+    },
+    {
+      "canonical": "Anticomplementary Triangle",
+      "tier": "schooler",
+      "aliases": [
+        "antimedial triangle"
+      ],
+      "detail": "Parallels through A, B, C to opposite sides — ABC is its medial triangle!"
+    },
+    {
+      "canonical": "Heronian Triangle",
+      "tier": "too_clever",
+      "aliases": [
+        "heron triangle"
+      ],
+      "detail": "Integer side lengths AND integer area (like 13-14-15 with area 84!)."
+    },
+    {
+      "canonical": "Degenerate Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "flat triangle",
+        "collinear triangle"
+      ],
+      "detail": "Three collinear vertices with area 0 (a + b = c)."
+    },
+    {
+      "canonical": "Spherical Triangle",
+      "tier": "too_clever",
+      "aliases": [
+        "great-circle triangle"
+      ],
+      "detail": "Formed by three great-circle arcs on a sphere — angle sum exceeds 180°!"
+    },
+    {
+      "canonical": "Hyperbolic Triangle",
+      "tier": "schooler",
+      "aliases": [
+        "ideal triangle"
+      ],
+      "detail": "Triangle in the hyperbolic plane — angle sum is strictly less than 180°!"
+    },
+    {
+      "canonical": "Reuleaux Triangle",
+      "tier": "too_clever",
+      "aliases": [
+        "curved constant-width triangle"
+      ],
+      "detail": "Curved triangle of constant width formed by three circular arcs."
+    },
+    {
+      "canonical": "Morley Triangle",
+      "tier": "rare",
+      "aliases": [
+        "morley equilateral triangle"
+      ],
+      "detail": "Adjacent angle trisectors of ANY triangle always intersect in an equilateral triangle!"
+    },
+    {
+      "canonical": "Napoleon Triangle",
+      "tier": "rare",
+      "aliases": [
+        "outer napoleon triangle",
+        "inner napoleon triangle"
+      ],
+      "detail": "Centers of equilateral triangles erected on the sides of any triangle form an equilateral triangle!"
+    },
+    {
+      "canonical": "Kepler Triangle",
+      "tier": "rare",
+      "aliases": [
+        "1 sqrt(phi) phi triangle"
+      ],
+      "detail": "Unique right triangle whose sides form a geometric progression 1 : √φ : φ."
+    },
+    {
+      "canonical": "Heptagonal Triangle",
+      "tier": "deep_cut",
+      "aliases": [
+        "pi/7 2pi/7 4pi/7 triangle"
+      ],
+      "detail": "Angles π/7, 2π/7, 4π/7 — vertices of a regular heptagon with astonishing trig identities!"
+    },
+    {
+      "canonical": "Automedian Triangle",
+      "tier": "krillion",
+      "aliases": [
+        "root-mean-square triangle"
+      ],
+      "detail": "Sides satisfy a² + c² = 2b², so its medians are proportional to its sides (e.g. 1-√7-√13 or 13-17-7? 1, 5, 7 -> 1²+7²=2·5²)!"
+    },
+    {
+      "canonical": "Integer Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "integral triangle"
+      ],
+      "detail": "All three side lengths are positive integers."
+    }
+  ]
+}

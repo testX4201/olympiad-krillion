@@ -1,0 +1,288 @@
+{
+  "id": "fe-common-solution",
+  "title": "Name a classic solution family to an olympiad functional equation",
+  "scopeNote": "Functions that show up as solutions to olympiad FEs (e.g. Linear f(x)=cx, Constant, Identity, Zero Function, Affine, Quadratic, Exponential, Floor, Involution).",
+  "placeholder": "e.g. Linear, Constant, Identity, Zero Function, Exponential...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Linear Function",
+      "tier": "plankton",
+      "aliases": [
+        "linear",
+        "f(x) = cx",
+        "f(x)=cx"
+      ],
+      "detail": "f(x) = cx — classic solution to Cauchy's FE f(x+y) = f(x) + f(y)."
+    },
+    {
+      "canonical": "Constant Function",
+      "tier": "plankton",
+      "aliases": [
+        "constant",
+        "f(x) = c",
+        "f(x)=c"
+      ],
+      "detail": "f(x) = c — always check constant solutions first on every olympiad FE!"
+    },
+    {
+      "canonical": "Zero Function",
+      "tier": "plankton",
+      "aliases": [
+        "zero",
+        "f(x) = 0",
+        "f(x)=0",
+        "trivial solution"
+      ],
+      "detail": "f(x) ≡ 0 — the #1 trap solution students forget to state!"
+    },
+    {
+      "canonical": "Identity Function",
+      "tier": "plankton",
+      "aliases": [
+        "identity",
+        "f(x) = x",
+        "f(x)=x"
+      ],
+      "detail": "f(x) = x — satisfies almost every symmetric FE."
+    },
+    {
+      "canonical": "Affine Function",
+      "tier": "too_clever",
+      "aliases": [
+        "affine",
+        "f(x) = ax + b",
+        "f(x) = x + c",
+        "shift"
+      ],
+      "detail": "f(x) = ax + b (solution to Jensen's FE f((x+y)/2) = (f(x)+f(y))/2)."
+    },
+    {
+      "canonical": "Negative Identity",
+      "tier": "plankton",
+      "aliases": [
+        "f(x) = -x",
+        "f(x)=-x",
+        "negation"
+      ],
+      "detail": "f(x) = −x — classic second branch when f(x)² = x²!"
+    },
+    {
+      "canonical": "Quadratic Function",
+      "tier": "plankton",
+      "aliases": [
+        "quadratic",
+        "f(x) = x^2",
+        "f(x) = cx^2"
+      ],
+      "detail": "f(x) = cx² — classic solution to the parallelogram law f(x+y) + f(x−y) = 2f(x) + 2f(y)!"
+    },
+    {
+      "canonical": "Exponential Function",
+      "tier": "plankton",
+      "aliases": [
+        "exponential",
+        "f(x) = a^x",
+        "f(x) = e^(cx)"
+      ],
+      "detail": "f(x) = a^x — solves f(x + y) = f(x) f(y)."
+    },
+    {
+      "canonical": "Logarithmic Function",
+      "tier": "plankton",
+      "aliases": [
+        "logarithm",
+        "f(x) = c log x",
+        "log"
+      ],
+      "detail": "f(x) = c log x — solves f(xy) = f(x) + f(y)."
+    },
+    {
+      "canonical": "Power Function",
+      "tier": "too_clever",
+      "aliases": [
+        "f(x) = x^c",
+        "monomial"
+      ],
+      "detail": "f(x) = x^c — solves multiplicative Cauchy FE f(xy) = f(x) f(y)."
+    },
+    {
+      "canonical": "Reciprocal Function",
+      "tier": "too_clever",
+      "aliases": [
+        "reciprocal",
+        "f(x) = c/x",
+        "f(x) = 1/x"
+      ],
+      "detail": "f(x) = c/x — classic involution on R\\{0}!"
+    },
+    {
+      "canonical": "Polynomial Function",
+      "tier": "plankton",
+      "aliases": [
+        "polynomial"
+      ],
+      "detail": "f(x) = ∑ a_k x^k."
+    },
+    {
+      "canonical": "Floor Function",
+      "tier": "too_clever",
+      "aliases": [
+        "floor",
+        "f(x) = floor(x)",
+        "greatest integer"
+      ],
+      "detail": "f(x) = ⌊x⌋ — star of IMO 2010 P1 and dozens of step-function FEs!"
+    },
+    {
+      "canonical": "Involution",
+      "tier": "schooler",
+      "aliases": [
+        "f(f(x)) = x",
+        "self-inverse",
+        "f(x) = c - x"
+      ],
+      "detail": "Any function satisfying f(f(x)) = x (like c − x or c/x)."
+    },
+    {
+      "canonical": "Periodic Function",
+      "tier": "too_clever",
+      "aliases": [
+        "periodic"
+      ],
+      "detail": "f(x + T) = f(x) — shows up in discrete and modular FEs."
+    },
+    {
+      "canonical": "Absolute Value",
+      "tier": "plankton",
+      "aliases": [
+        "f(x) = |x|"
+      ],
+      "detail": "f(x) = |x| — classic non-differentiable solution to multiplicative FEs."
+    },
+    {
+      "canonical": "Sign Function",
+      "tier": "too_clever",
+      "aliases": [
+        "sgn(x)",
+        "signum"
+      ],
+      "detail": "sgn(x) ∈ {−1, 0, 1} — solves f(xy) = f(x) f(y)."
+    },
+    {
+      "canonical": "Cosine Function",
+      "tier": "schooler",
+      "aliases": [
+        "cos(ax)",
+        "cosine"
+      ],
+      "detail": "f(x) = cos(ax) — classic solution to d'Alembert's FE f(x+y) + f(x−y) = 2f(x)f(y)!"
+    },
+    {
+      "canonical": "Hyperbolic Cosine",
+      "tier": "schooler",
+      "aliases": [
+        "cosh(ax)",
+        "cosh"
+      ],
+      "detail": "f(x) = cosh(ax) — the unbounded twin solution to d'Alembert's FE!"
+    },
+    {
+      "canonical": "Piecewise Function",
+      "tier": "too_clever",
+      "aliases": [
+        "piecewise constant",
+        "piecewise linear",
+        "step function"
+      ],
+      "detail": "Different formula on different intervals (e.g. f(x) = 0 for x ≤ c, x − c for x > c)."
+    },
+    {
+      "canonical": "Additive Function",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy additive"
+      ],
+      "detail": "Satisfies f(x + y) = f(x) + f(y) — linear on Q, wildly discontinuous on R without regularity!"
+    },
+    {
+      "canonical": "Multiplicative Function",
+      "tier": "schooler",
+      "aliases": [
+        "completely multiplicative"
+      ],
+      "detail": "Satisfies f(mn) = f(m) f(n) — completely determined by values at primes!"
+    },
+    {
+      "canonical": "Dirichlet Function",
+      "tier": "rare",
+      "aliases": [
+        "indicator of rationals"
+      ],
+      "detail": "1 on Q and 0 on R\\Q — classic pathological solution to periodic/shift FEs!"
+    },
+    {
+      "canonical": "Hamel Basis Solution",
+      "tier": "rare",
+      "aliases": [
+        "non-continuous cauchy solution",
+        "hamel basis"
+      ],
+      "detail": "Wildly discontinuous everywhere-dense additive function built via a Q-basis of R!"
+    },
+    {
+      "canonical": "Möbius Transformation",
+      "tier": "rare",
+      "aliases": [
+        "fractional linear transformation",
+        "(ax+b)/(cx+d)"
+      ],
+      "detail": "f(x) = (ax + b)/(cx + d) — preserves cross-ratios and solves projective FEs!"
+    },
+    {
+      "canonical": "p-adic Valuation",
+      "tier": "schooler",
+      "aliases": [
+        "v_p(n)"
+      ],
+      "detail": "f(n) = v_p(n) — completely additive on N: f(mn) = f(m) + f(n)!"
+    },
+    {
+      "canonical": "Max / Min Function",
+      "tier": "too_clever",
+      "aliases": [
+        "max(0, x)",
+        "relu"
+      ],
+      "detail": "f(x) = max(x, 0) or max(x, c) — pops up in tropical/max-plus FEs."
+    },
+    {
+      "canonical": "Sine Function",
+      "tier": "too_clever",
+      "aliases": [
+        "sin(ax)",
+        "sine"
+      ],
+      "detail": "Appears in trigonometric addition functional equations."
+    },
+    {
+      "canonical": "Thomae's Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "popcorn function",
+        "ruler function"
+      ],
+      "detail": "1/q at reduced p/q and 0 on irrationals — continuous at every irrational, discontinuous at every rational!"
+    },
+    {
+      "canonical": "Conway Base-13 Function",
+      "tier": "krillion",
+      "aliases": [
+        "conway base 13"
+      ],
+      "detail": "Takes EVERY real value on EVERY open interval — famous counterexample to the converse of IVT!"
+    }
+  ]
+}

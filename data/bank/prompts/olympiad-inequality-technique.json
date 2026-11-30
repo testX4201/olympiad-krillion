@@ -1,0 +1,272 @@
+{
+  "id": "olympiad-inequality-technique",
+  "title": "Name a classic technique or substitution for olympiad inequalities",
+  "scopeNote": "From AM-GM, Cauchy-Schwarz, and Ravi Substitution to Homogenization, Smoothing, Tangent Line, SOS, u-v-w, and Buffalo Way.",
+  "placeholder": "e.g. AM-GM, Cauchy-Schwarz, Ravi Substitution, Homogenization...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "AM-GM",
+      "tier": "plankton",
+      "aliases": [
+        "am-gm inequality",
+        "weighted am-gm"
+      ],
+      "detail": "(x_1 + … + x_n)/n ≥ (x_1 … x_n)^{1/n}."
+    },
+    {
+      "canonical": "Cauchy-Schwarz",
+      "tier": "plankton",
+      "aliases": [
+        "cauchy-schwarz inequality",
+        "cs"
+      ],
+      "detail": "(∑ a_i²)(∑ b_i²) ≥ (∑ a_i b_i)²."
+    },
+    {
+      "canonical": "Titu's Lemma",
+      "tier": "too_clever",
+      "aliases": [
+        "engel form",
+        "cauchy engel form"
+      ],
+      "detail": "∑ a_i²/b_i ≥ (∑ a_i)² / (∑ b_i)."
+    },
+    {
+      "canonical": "Jensen's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "jensen",
+        "convexity"
+      ],
+      "detail": "For convex f, average of f(x_i) ≥ f(average of x_i)."
+    },
+    {
+      "canonical": "Hölder's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "holder's inequality",
+        "holder"
+      ],
+      "detail": "Multi-bracket product bound crushing cyclic radical inequalities!"
+    },
+    {
+      "canonical": "Schur's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "schur"
+      ],
+      "detail": "∑ x^r(x − y)(x − z) ≥ 0 — degree-3/4 symmetric inequality workhorse!"
+    },
+    {
+      "canonical": "Muirhead's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "bunching",
+        "muirhead"
+      ],
+      "detail": "Symmetric sum [a] ≥ [b] whenever exponent vector a majorizes b."
+    },
+    {
+      "canonical": "Rearrangement Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "rearrangement"
+      ],
+      "detail": "Matching sorted order maximizes ∑ a_i b_i."
+    },
+    {
+      "canonical": "Chebyshev's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "chebyshev's sum inequality"
+      ],
+      "detail": "Same-sorted arrays satisfy n ∑ a_i b_i ≥ (∑ a_i)(∑ b_i)."
+    },
+    {
+      "canonical": "Power Mean Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "qm-am-gm-hm",
+        "power mean"
+      ],
+      "detail": "M_p(x) ≥ M_q(x) whenever p ≥ q."
+    },
+    {
+      "canonical": "Homogenization",
+      "tier": "too_clever",
+      "aliases": [
+        "homogenize"
+      ],
+      "detail": "Multiply terms by (a+b+c) or (abc)^{1/3} so every term has the same degree!"
+    },
+    {
+      "canonical": "Normalization",
+      "tier": "too_clever",
+      "aliases": [
+        "scaling",
+        "wlog a+b+c=1",
+        "wlog abc=1"
+      ],
+      "detail": "Scale homogeneous variables so a + b + c = 1 (or 3) or abc = 1."
+    },
+    {
+      "canonical": "Ravi Substitution",
+      "tier": "schooler",
+      "aliases": [
+        "ravi sub",
+        "a = y + z"
+      ],
+      "detail": "Substitute a = y + z, b = z + x, c = x + y to remove the triangle inequality constraint!"
+    },
+    {
+      "canonical": "Trigonometric Substitution",
+      "tier": "schooler",
+      "aliases": [
+        "trig sub",
+        "tan a + tan b + tan c"
+      ],
+      "detail": "Set a = tan A, b = tan B, c = tan C when a + b + c = abc (or ab + bc + ca = 1)!"
+    },
+    {
+      "canonical": "Tangent Line Method",
+      "tier": "schooler",
+      "aliases": [
+        "tangent line trick"
+      ],
+      "detail": "Prove f(x) ≥ mx + b tangent at the equality point, then sum over all variables!"
+    },
+    {
+      "canonical": "Smoothing",
+      "tier": "schooler",
+      "aliases": [
+        "mixing variables",
+        "sturm's method",
+        "mv"
+      ],
+      "detail": "Replace two variables by their mean (or push to boundary) while improving the objective!"
+    },
+    {
+      "canonical": "SOS Method",
+      "tier": "rare",
+      "aliases": [
+        "sum of squares"
+      ],
+      "detail": "Write LHS − RHS = S_a(b−c)² + S_b(c−a)² + S_c(a−b)² ≥ 0!"
+    },
+    {
+      "canonical": "u-v-w Method",
+      "tier": "rare",
+      "aliases": [
+        "uvw",
+        "uvw method"
+      ],
+      "detail": "Fix u = (a+b+c)/3 and v² = (ab+bc+ca)/3 — extrema occur when two variables are equal or one is 0!"
+    },
+    {
+      "canonical": "Karamata's Inequality",
+      "tier": "rare",
+      "aliases": [
+        "majorization",
+        "karamata"
+      ],
+      "detail": "If a majorizes b and f is convex, then ∑ f(a_i) ≥ ∑ f(b_i)!"
+    },
+    {
+      "canonical": "Completing the Square",
+      "tier": "plankton",
+      "aliases": [
+        "sum of squares trivial"
+      ],
+      "detail": "Rewrite LHS − RHS as a direct sum of squares ≥ 0!"
+    },
+    {
+      "canonical": "Clearing Denominators",
+      "tier": "plankton",
+      "aliases": [
+        "expanding",
+        "brute force expansion"
+      ],
+      "detail": "Multiply out denominators and expand into a polynomial to apply Schur or Muirhead."
+    },
+    {
+      "canonical": "WLOG Ordering",
+      "tier": "plankton",
+      "aliases": [
+        "assume a >= b >= c"
+      ],
+      "detail": "Exploit symmetry to sort variables a ≥ b ≥ c (or assume a is largest for cyclic)."
+    },
+    {
+      "canonical": "Ratio Substitution",
+      "tier": "too_clever",
+      "aliases": [
+        "a = x/y",
+        "x/y y/z z/x"
+      ],
+      "detail": "When abc = 1, substitute a = x/y, b = y/z, c = z/x to eliminate the constraint!"
+    },
+    {
+      "canonical": "pqr Method",
+      "tier": "rare",
+      "aliases": [
+        "pqr"
+      ],
+      "detail": "Express symmetric 3-variable inequalities in p = a+b+c, q = ab+bc+ca, r = abc + Schur!"
+    },
+    {
+      "canonical": "Isolated Fudging",
+      "tier": "rare",
+      "aliases": [
+        "fudging",
+        "local inequality"
+      ],
+      "detail": "Prove a single-term lower bound f(a, b, c) ≥ g(a) / ∑ g(x) that sums cleanly to 1!"
+    },
+    {
+      "canonical": "Bernoulli's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "(1+x)^n >= 1+nx"
+      ],
+      "detail": "(1 + x)^r ≥ 1 + rx for x > −1 and r ≥ 1 (or r ≤ 0)."
+    },
+    {
+      "canonical": "Discriminant Method",
+      "tier": "too_clever",
+      "aliases": [
+        "quadratic discriminant"
+      ],
+      "detail": "Treat LHS − RHS as a quadratic in one variable and show Δ ≤ 0!"
+    },
+    {
+      "canonical": "Calculus / Differentiation",
+      "tier": "plankton",
+      "aliases": [
+        "derivative",
+        "lagrange multipliers"
+      ],
+      "detail": "Differentiate a 1-variable reduction or use Lagrange multipliers."
+    },
+    {
+      "canonical": "Buffalo Way",
+      "tier": "deep_cut",
+      "aliases": [
+        "bw",
+        "sledgehammer expansion"
+      ],
+      "detail": "Set a = min, b = a + u, c = a + u + v (u, v ≥ 0) and expand — every coefficient turns out nonnegative!"
+    },
+    {
+      "canonical": "Vasc's Equal Variable Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "ev theorem",
+        "n-1 equal variables"
+      ],
+      "detail": "Vasile Cirtoaje's theorem pinning extrema of constrained symmetric inequalities to n − 1 equal variables!"
+    }
+  ]
+}
