@@ -542,5 +542,11 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('forty_divisors'), '1681').status).toBe('rejected');
     expect(matchAnswer(numPrompt('forty_eight_divisors'), '2520').status).toBe('accepted');
     expect(matchAnswer(numPrompt('forty_eight_divisors'), '2521').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_plus_ten'), '19').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_plus_ten'), '20').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_minus_ten'), '71').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_minus_ten'), '72').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sixty_divisors'), '5040').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sixty_divisors'), '5041').status).toBe('rejected');
   });
 });

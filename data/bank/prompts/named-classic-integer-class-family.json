@@ -1,0 +1,294 @@
+{
+  "id": "named-classic-integer-class-family",
+  "title": "Name a classic named class or family of positive integers in number theory",
+  "scopeNote": "Beloved families of integers (e.g. Prime Number, Composite Number, Perfect Square, Triangular Number, Fibonacci Number, Catalan Number, Mersenne Prime, Perfect Number, Twin Primes, Happy Number).",
+  "placeholder": "e.g. Prime Number, Perfect Square, Triangular Number, Fibonacci Number, Catalan Number, Perfect Number...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Prime Number",
+      "tier": "plankton",
+      "aliases": [
+        "primes",
+        "prime"
+      ],
+      "detail": "Integer > 1 divisible only by 1 and itself (2, 3, 5, 7, 11, …)!"
+    },
+    {
+      "canonical": "Composite Number",
+      "tier": "plankton",
+      "aliases": [
+        "composite"
+      ],
+      "detail": "Integer > 1 that is NOT prime (4, 6, 8, 9, 10, …)."
+    },
+    {
+      "canonical": "Even Number",
+      "tier": "plankton",
+      "aliases": [
+        "even",
+        "odd number",
+        "odd"
+      ],
+      "detail": "Divisible by 2 (2k) vs leaving remainder 1 mod 2 (2k + 1)."
+    },
+    {
+      "canonical": "Perfect Square",
+      "tier": "plankton",
+      "aliases": [
+        "square number",
+        "squares"
+      ],
+      "detail": "k² = 1, 4, 9, 16, 25, … — the ONLY numbers with an odd number of divisors!"
+    },
+    {
+      "canonical": "Perfect Cube",
+      "tier": "plankton",
+      "aliases": [
+        "cube number",
+        "cubes"
+      ],
+      "detail": "k³ = 1, 8, 27, 64, 125, …"
+    },
+    {
+      "canonical": "Triangular Number",
+      "tier": "plankton",
+      "aliases": [
+        "triangular numbers",
+        "n(n+1)/2"
+      ],
+      "detail": "1, 3, 6, 10, 15, 21, … = n(n + 1)/2."
+    },
+    {
+      "canonical": "Fibonacci Number",
+      "tier": "plankton",
+      "aliases": [
+        "fibonacci",
+        "fibonacci numbers"
+      ],
+      "detail": "1, 1, 2, 3, 5, 8, 13, 21, 34, …"
+    },
+    {
+      "canonical": "Lucas Number",
+      "tier": "too_clever",
+      "aliases": [
+        "lucas numbers"
+      ],
+      "detail": "2, 1, 3, 4, 7, 11, 18, 29, … — Fibonacci's twin sequence!"
+    },
+    {
+      "canonical": "Catalan Number",
+      "tier": "plankton",
+      "aliases": [
+        "catalan numbers",
+        "catalan"
+      ],
+      "detail": "1, 1, 2, 5, 14, 42, 132, … = C(2n, n)/(n + 1)!"
+    },
+    {
+      "canonical": "Factorial",
+      "tier": "plankton",
+      "aliases": [
+        "factorials",
+        "n!"
+      ],
+      "detail": "1, 2, 6, 24, 120, 720, 5040, …"
+    },
+    {
+      "canonical": "Power of Two",
+      "tier": "plankton",
+      "aliases": [
+        "powers of two",
+        "2^n"
+      ],
+      "detail": "1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, …"
+    },
+    {
+      "canonical": "Mersenne Prime",
+      "tier": "plankton",
+      "aliases": [
+        "mersenne number",
+        "2^p - 1"
+      ],
+      "detail": "Primes of the form 2^p − 1 (3, 7, 31, 127, 8191, …) — in 1-to-1 bijection with even perfect numbers!"
+    },
+    {
+      "canonical": "Fermat Number",
+      "tier": "plankton",
+      "aliases": [
+        "fermat prime",
+        "2^(2^n) + 1"
+      ],
+      "detail": "2^{2^n} + 1 (3, 5, 17, 257, 65537 — govern compass-and-straightedge constructible polygons!)!"
+    },
+    {
+      "canonical": "Perfect Number",
+      "tier": "plankton",
+      "aliases": [
+        "perfect numbers"
+      ],
+      "detail": "Equals the sum of its proper divisors: 6, 28, 496, 8128, …!"
+    },
+    {
+      "canonical": "Abundant Number",
+      "tier": "plankton",
+      "aliases": [
+        "abundant",
+        "deficient number"
+      ],
+      "detail": "Proper divisors sum to MORE than n (12, 18, 20, 24, …; smallest odd abundant is 945!)!"
+    },
+    {
+      "canonical": "Amicable Numbers",
+      "tier": "too_clever",
+      "aliases": [
+        "amicable pair",
+        "220 and 284"
+      ],
+      "detail": "Pairs where each equals the proper-divisor sum of the other (220 & 284)!"
+    },
+    {
+      "canonical": "Twin Primes",
+      "tier": "plankton",
+      "aliases": [
+        "twin prime"
+      ],
+      "detail": "Prime pairs separated by 2: (3, 5), (5, 7), (11, 13), (17, 19), (29, 31), …!"
+    },
+    {
+      "canonical": "Sophie Germain Prime",
+      "tier": "too_clever",
+      "aliases": [
+        "safe prime"
+      ],
+      "detail": "Prime p such that 2p + 1 is ALSO prime (2, 3, 5, 11, 23, 29, …)!"
+    },
+    {
+      "canonical": "Palindrome",
+      "tier": "plankton",
+      "aliases": [
+        "palindromic number"
+      ],
+      "detail": "Reads identically forward and backward (121, 1331, 12321, …)!"
+    },
+    {
+      "canonical": "Repunit",
+      "tier": "too_clever",
+      "aliases": [
+        "repdigit"
+      ],
+      "detail": "All 1's in base 10: 1, 11, 111, 1111, … = (10^k − 1)/9!"
+    },
+    {
+      "canonical": "Semiprime",
+      "tier": "too_clever",
+      "aliases": [
+        "biprime",
+        "product of two primes"
+      ],
+      "detail": "Product of exactly two primes (4, 6, 9, 10, 14, 15, … — backbone of RSA)!"
+    },
+    {
+      "canonical": "Square-Free Number",
+      "tier": "too_clever",
+      "aliases": [
+        "squarefree",
+        "square free"
+      ],
+      "detail": "Not divisible by ANY prime squared p² (density 6/π² ≈ 60.8%!)!"
+    },
+    {
+      "canonical": "Highly Composite Number",
+      "tier": "too_clever",
+      "aliases": [
+        "anti-prime",
+        "antiprime"
+      ],
+      "detail": "Strictly more divisors than EVERY smaller integer (1, 2, 4, 6, 12, 24, 36, 48, 60, 120, 360, 5040, …)!"
+    },
+    {
+      "canonical": "Carmichael Number",
+      "tier": "schooler",
+      "aliases": [
+        "absolute fermat pseudoprime",
+        "561"
+      ],
+      "detail": "Composite n that fools Fermat's Little Theorem for EVERY coprime base (561, 1105, 1729, …)!"
+    },
+    {
+      "canonical": "Happy Number",
+      "tier": "too_clever",
+      "aliases": [
+        "happy numbers"
+      ],
+      "detail": "Iterating sum-of-squared-digits reaches 1 (1, 7, 10, 13, 19, 23, …)!"
+    },
+    {
+      "canonical": "Harshad Number",
+      "tier": "too_clever",
+      "aliases": [
+        "niven number"
+      ],
+      "detail": "Divisible by the sum of its own base-10 digits (12, 18, 20, 21, 24, 27, …)!"
+    },
+    {
+      "canonical": "Armstrong Number",
+      "tier": "too_clever",
+      "aliases": [
+        "narcissistic number",
+        "pluperfect digital invariant"
+      ],
+      "detail": "d-digit number equal to the sum of the d-th powers of its digits (153 = 1³ + 5³ + 3³, 370, 371, 407)!"
+    },
+    {
+      "canonical": "Kaprekar Number",
+      "tier": "schooler",
+      "aliases": [
+        "kaprekar numbers"
+      ],
+      "detail": "Square splits into two pieces summing back to n (45² = 2025 → 20 + 25 = 45; 9, 45, 55, 99, 297, …)!"
+    },
+    {
+      "canonical": "Bell Number",
+      "tier": "too_clever",
+      "aliases": [
+        "bell numbers"
+      ],
+      "detail": "Number of set partitions of n elements: 1, 1, 2, 5, 15, 52, 203, …!"
+    },
+    {
+      "canonical": "Taxicab Number",
+      "tier": "too_clever",
+      "aliases": [
+        "ramanujan taxicab"
+      ],
+      "detail": "Smallest integer expressible as a sum of two positive cubes in n distinct ways (1729 for n = 2)!"
+    },
+    {
+      "canonical": "Smith Number",
+      "tier": "rare",
+      "aliases": [
+        "joke number"
+      ],
+      "detail": "Composite number whose digit sum equals the digit sum of its prime factors (4, 22, 27, 58, 4937775)!"
+    },
+    {
+      "canonical": "Achilles Number",
+      "tier": "deep_cut",
+      "aliases": [
+        "powerful non-power"
+      ],
+      "detail": "Powerful (every prime factor appears with exponent ≥ 2) yet NOT a perfect power (72, 108, 200, 288, …)!"
+    },
+    {
+      "canonical": "Giuga Number",
+      "tier": "krillion",
+      "aliases": [
+        "giuga pseudoprime"
+      ],
+      "detail": "Composite n where p | (n/p − 1) for every prime factor p | n (30, 858, 1722, …)!"
+    }
+  ]
+}

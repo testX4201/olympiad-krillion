@@ -2352,4 +2352,40 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 48 positive divisors.`);
     },
   },
+
+  square_plus_ten: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 11n) return no('Numbers of the form k² + 10 (k ≥ 1) start at 11 (11, 14, 19, 26, 35, 46, 59, …).');
+      const s = isqrt(n - 10n);
+      if (s * s !== n - 10n || s < 1n) return no(`${n} − 10 = ${n - 10n} is not a positive perfect square.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² + 10.`);
+    },
+  },
+
+  square_minus_ten: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 6n) return no('Numbers of the form k² − 10 (k ≥ 4) start at 6 (6, 15, 26, 39, 54, 71, …).');
+      const s = isqrt(n + 10n);
+      if (s * s !== n + 10n || s < 4n) return no(`${n} + 10 = ${n + 10n} is not a perfect square ≥ 16.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² − 10.`);
+    },
+  },
+
+  sixty_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 5040n) return no('Smallest positive integer with 60 positive divisors is 5040 = 7! = 2⁴ × 3² × 5 × 7 (Plato\'s number!).');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 60) return no(`${n} has ${tau} positive divisors, not 60.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 12000n ? 'plankton' : n <= 50000n ? 'too_clever' : n <= 500000n ? 'schooler' : n <= 5000000n ? 'rare' : n <= 100000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 60 positive divisors.`);
+    },
+  },
 };

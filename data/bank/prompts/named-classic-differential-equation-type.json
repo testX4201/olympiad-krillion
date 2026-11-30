@@ -139,7 +139,8 @@
       "canonical": "Bernoulli Differential Equation",
       "tier": "too_clever",
       "aliases": [
-        "bernoulli ode"
+        "bernoulli ode",
+        "bernoulli equation"
       ],
       "detail": "y' + P(x)y = Q(x)y^n — substitute v = y^{1−n} to make it linear!"
     },
