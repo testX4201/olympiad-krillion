@@ -152,7 +152,8 @@
       "canonical": "SOS Method",
       "tier": "rare",
       "aliases": [
-        "sum of squares"
+        "sum of squares",
+        "sos"
       ],
       "detail": "Write LHS − RHS = S_a(b−c)² + S_b(c−a)² + S_c(a−b)² ≥ 0!"
     },
@@ -161,7 +162,8 @@
       "tier": "rare",
       "aliases": [
         "uvw",
-        "uvw method"
+        "uvw method",
+        "u-v-w"
       ],
       "detail": "Fix u = (a+b+c)/3 and v² = (ab+bc+ca)/3 — extrema occur when two variables are equal or one is 0!"
     },

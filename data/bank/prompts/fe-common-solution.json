@@ -104,7 +104,8 @@
       "tier": "too_clever",
       "aliases": [
         "f(x) = x^c",
-        "monomial"
+        "monomial",
+        "power"
       ],
       "detail": "f(x) = x^c — solves multiplicative Cauchy FE f(xy) = f(x) f(y)."
     },

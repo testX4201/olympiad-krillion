@@ -40,7 +40,8 @@
       "tier": "plankton",
       "aliases": [
         "total product",
-        "product"
+        "product",
+        "sign invariant"
       ],
       "detail": "∏ a_i stays fixed under sign-flip pairs or reciprocal moves."
     },
@@ -67,7 +68,8 @@
       "tier": "too_clever",
       "aliases": [
         "sign of permutation",
-        "even odd permutation"
+        "even odd permutation",
+        "cycle parity"
       ],
       "detail": "Proves the 14-15 swap in the 15 Puzzle is impossible!"
     },
@@ -78,7 +80,8 @@
         "mod 3",
         "mod 4",
         "congruence invariant",
-        "remainder"
+        "remainder",
+        "modular invariant"
       ],
       "detail": "Keeping track of a sum or coloring mod 3, 4, or k."
     },
@@ -199,7 +202,8 @@
       "tier": "schooler",
       "aliases": [
         "lyapunov function",
-        "weight function"
+        "weight function",
+        "weighted sum"
       ],
       "detail": "Custom weighted sum Φ(state) designed to decrease on every move."
     },
@@ -296,6 +300,15 @@
         "dehn tensor invariant"
       ],
       "detail": "∑ l_i ⊗ θ_i — proved a regular tetrahedron CANNOT be scissor-dissected into a cube (Hilbert's 3rd Problem)!"
+    },
+    {
+      "canonical": "Monovariant",
+      "tier": "plankton",
+      "aliases": [
+        "semi-invariant",
+        "monotonic quantity"
+      ],
+      "detail": "Quantity that strictly increases or decreases on every step, proving termination!"
     }
   ]
 }
