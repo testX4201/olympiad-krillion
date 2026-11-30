@@ -198,6 +198,23 @@
       "tier": "schooler",
       "detail": "Ratio of odds of an event between two groups.",
       "aliases": []
+    },
+    {
+      "canonical": "Bayes Estimator",
+      "tier": "schooler",
+      "aliases": [
+        "bayesian estimator",
+        "map estimator"
+      ],
+      "detail": "Estimator minimizing posterior expected loss given a prior distribution!"
+    },
+    {
+      "canonical": "Correlation Coefficient",
+      "tier": "plankton",
+      "aliases": [
+        "pearson r"
+      ],
+      "detail": "Dimensionless r ∈ [−1, 1] measuring linear association between two variables!"
     }
   ]
 }

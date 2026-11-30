@@ -475,6 +475,23 @@
       "tier": "deep_cut",
       "detail": "Minimalist formal proof verifier and database of formalized proofs.",
       "aliases": []
+    },
+    {
+      "canonical": "Kalva (John Scholes's Archive)",
+      "tier": "too_clever",
+      "aliases": [
+        "kalva",
+        "john scholes"
+      ],
+      "detail": "Legendary pre-AoPS archive of IMO, Putnam, and national olympiad problems & solutions!"
+    },
+    {
+      "canonical": "MathLinks",
+      "tier": "too_clever",
+      "aliases": [
+        "mathlinks.ro"
+      ],
+      "detail": "The iconic European/international mirror of the AoPS olympiad community forums!"
     }
   ]
 }

@@ -296,6 +296,33 @@
         "reductio ad absurdum"
       ],
       "detail": "Assume the claim fails and derive an impossibility — often reveals what's actually blocking a counterexample!"
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "plankton",
+      "aliases": [
+        "extremal",
+        "minimal counterexample"
+      ],
+      "detail": "Consider the largest, smallest, or closest object in the setup!"
+    },
+    {
+      "canonical": "Invariants",
+      "tier": "plankton",
+      "aliases": [
+        "invariant",
+        "monovariant"
+      ],
+      "detail": "Find a quantity unchanged (or strictly monotone) under every legal move!"
+    },
+    {
+      "canonical": "Assume WLOG",
+      "tier": "plankton",
+      "aliases": [
+        "wlog",
+        "without loss of generality"
+      ],
+      "detail": "Exploit symmetry to order variables (e.g. a ≥ b ≥ c) or fix a coordinate!"
     }
   ]
 }

@@ -290,6 +290,42 @@
         "cyclic quad"
       ],
       "detail": "Opposite angles summing to 180° — the bread and butter of olympiad geometry."
+    },
+    {
+      "canonical": "Chinese Remainder Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "crt"
+      ],
+      "detail": "Solving simultaneous congruences modulo pairwise coprime moduli!"
+    },
+    {
+      "canonical": "Burnside's Lemma",
+      "tier": "too_clever",
+      "aliases": [
+        "burnside",
+        "polya enumeration"
+      ],
+      "detail": "Counting orbits under symmetry by averaging fixed points over the group!"
+    },
+    {
+      "canonical": "Fermat's Little Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "fermat little",
+        "flt",
+        "euler's theorem"
+      ],
+      "detail": "a^{p−1} ≡ 1 (mod p) for prime p ∤ a!"
+    },
+    {
+      "canonical": "Homothety",
+      "tier": "too_clever",
+      "aliases": [
+        "dilation",
+        "central similarity"
+      ],
+      "detail": "Uniform scaling from a center — classic tool for tangent circles & nine-point circles!"
     }
   ]
 }

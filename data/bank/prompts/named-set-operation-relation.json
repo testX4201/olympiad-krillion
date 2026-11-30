@@ -475,6 +475,16 @@
         "symmetry relation"
       ],
       "detail": "aRb implies bRa for all a, b."
+    },
+    {
+      "canonical": "Function (Mapping)",
+      "tier": "plankton",
+      "aliases": [
+        "function",
+        "map",
+        "mapping"
+      ],
+      "detail": "Relation assigning every domain element a unique codomain element!"
     }
   ]
 }

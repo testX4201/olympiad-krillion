@@ -482,6 +482,14 @@
         "bravais lattice"
       ],
       "detail": "There are EXACTLY 230 3D crystal symmetry groups classifying every mineral lattice in nature!"
+    },
+    {
+      "canonical": "p6m Wallpaper Group",
+      "tier": "deep_cut",
+      "aliases": [
+        "p6m"
+      ],
+      "detail": "Maximal 6-fold rotational + reflectional symmetry group of the regular triangular/hexagonal tiling!"
     }
   ]
 }

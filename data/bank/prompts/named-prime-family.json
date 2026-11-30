@@ -222,6 +222,14 @@
       "aliases": [
         "Chen"
       ]
+    },
+    {
+      "canonical": "Circular Prime",
+      "tier": "too_clever",
+      "aliases": [
+        "circular primes"
+      ],
+      "detail": "Prime that stays prime under every cyclic rotation of its digits (e.g. 197, 719, 971)!"
     }
   ]
 }

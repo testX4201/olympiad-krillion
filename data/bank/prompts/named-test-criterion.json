@@ -211,6 +211,12 @@
         "Pocklington test",
         "Pocklington-Lehmer test"
       ]
+    },
+    {
+      "canonical": "Miller-Rabin Primality Test",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Fast probabilistic strong-pseudoprime test used everywhere in cryptography!"
     }
   ]
 }
