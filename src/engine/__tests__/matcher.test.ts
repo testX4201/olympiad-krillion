@@ -626,6 +626,10 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('pow2_plus_seven'), '24').status).toBe('rejected');
     expect(matchAnswer(numPrompt('pow2_minus_seven'), '25').status).toBe('accepted');
     expect(matchAnswer(numPrompt('pow2_minus_seven'), '26').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('pow7_plus_one'), '344').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('pow7_plus_one'), '345').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('pow7_minus_one'), '342').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('pow7_minus_one'), '343').status).toBe('rejected');
   });
 
   it('accepts leading "the" and possessive apostrophe-s variations in text mode', () => {

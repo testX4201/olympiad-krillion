@@ -2988,4 +2988,28 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = 2^${k} − 7.`);
     },
   },
+
+  pow7_plus_one: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 8n) return no('Numbers of the form 7ᵏ + 1 (k ≥ 1) start at 8 (8, 50, 344, 2402, 16808, …).');
+      let m = n - 1n, k = 0n;
+      while (m % 7n === 0n) { m /= 7n; k++; }
+      if (m !== 1n || k < 1n) return no(`${n} − 1 = ${n - 1n} is not a positive power of 7.`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 6n ? 'too_clever' : k <= 10n ? 'schooler' : k <= 15n ? 'rare' : k <= 24n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 7^${k} + 1.`);
+    },
+  },
+
+  pow7_minus_one: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 6n) return no('Numbers of the form 7ᵏ − 1 (k ≥ 1) start at 6 (6, 48, 342, 2400, 16806, …).');
+      let m = n + 1n, k = 0n;
+      while (m % 7n === 0n) { m /= 7n; k++; }
+      if (m !== 1n || k < 1n) return no(`${n} + 1 = ${n + 1n} is not a positive power of 7.`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 6n ? 'too_clever' : k <= 10n ? 'schooler' : k <= 15n ? 'rare' : k <= 24n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 7^${k} − 1.`);
+    },
+  },
 };

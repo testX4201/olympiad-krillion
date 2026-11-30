@@ -49,7 +49,8 @@
       "tier": "plankton",
       "aliases": [
         "parabolic reflector",
-        "focus of a parabola"
+        "focus of a parabola",
+        "parabolic mirror"
       ],
       "detail": "Every ray parallel to the axis reflects through the single focus — satellite dishes & headlights!"
     },
@@ -58,7 +59,9 @@
       "tier": "plankton",
       "aliases": [
         "elliptical reflector",
-        "whispering gallery"
+        "whispering gallery",
+        "elliptic mirror",
+        "ellipse billiard property"
       ],
       "detail": "Every ray leaving one focus of an ellipse reflects directly into the other focus!"
     },
@@ -78,7 +81,8 @@
       "aliases": [
         "nephroid caustic",
         "cardioid caustic",
-        "coffee cup caustic"
+        "coffee cup caustic",
+        "caustic"
       ],
       "detail": "Bright envelope of reflected rays — the glowing heart/nephroid curve inside a coffee mug!"
     },
@@ -135,7 +139,8 @@
       "tier": "plankton",
       "aliases": [
         "double slit",
-        "double-slit interference"
+        "double-slit interference",
+        "young's double-slit interference"
       ],
       "detail": "Fringe spacing d sin θ = mλ demonstrating the wave nature of light (and electrons!)!"
     },
@@ -284,9 +289,28 @@
       "tier": "krillion",
       "aliases": [
         "poncelet billiard",
-        "billiard caustic invariance"
+        "billiard caustic invariance",
+        "elliptic mirror",
+        "ellipse billiard property"
       ],
       "detail": "Every elliptical billiard trajectory stays permanently tangent to a single confocal conic caustic!"
+    },
+    {
+      "canonical": "Hyperbolic Mirror",
+      "tier": "too_clever",
+      "aliases": [
+        "cassegrain reflector",
+        "hyperbolic reflector"
+      ],
+      "detail": "Secondary mirror of Cassegrain telescopes reflecting rays aimed at one focus into the other!"
+    },
+    {
+      "canonical": "Newton's Rings",
+      "tier": "too_clever",
+      "aliases": [
+        "newton rings"
+      ],
+      "detail": "Concentric thin-film interference rings whose radii grow as √k!"
     }
   ]
 }

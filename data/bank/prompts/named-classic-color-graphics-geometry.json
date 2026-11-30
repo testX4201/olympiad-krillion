@@ -1,0 +1,291 @@
+{
+  "id": "named-classic-color-graphics-geometry",
+  "title": "Name a classic computer graphics, color-space, or 3D-rendering math concept",
+  "scopeNote": "Color models, curves/splines, 3D transforms, ray tracing, shading, spatial trees, or procedural noise.",
+  "sourceLabel": "Curated graphics & 3D geometry bank",
+  "placeholder": "e.g. Bézier Curve",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Bézier Curve",
+      "tier": "plankton",
+      "aliases": [
+        "bezier curve",
+        "cubic bezier",
+        "de casteljau algorithm"
+      ],
+      "detail": "Parametric Bernstein-polynomial curve controlling every vector font and SVG path!"
+    },
+    {
+      "canonical": "B-Spline (NURBS)",
+      "tier": "too_clever",
+      "aliases": [
+        "b-spline",
+        "nurbs",
+        "catmull-rom spline"
+      ],
+      "detail": "Piecewise polynomial curves with local control used in CAD and 3D modeling!"
+    },
+    {
+      "canonical": "RGB Color Model",
+      "tier": "plankton",
+      "aliases": [
+        "rgb",
+        "srgb",
+        "hex color"
+      ],
+      "detail": "Additive 3D color cube [0, 255]³ mixing Red, Green, and Blue light!"
+    },
+    {
+      "canonical": "CMYK Color Model",
+      "tier": "plankton",
+      "aliases": [
+        "cmyk"
+      ],
+      "detail": "Subtractive print color model mixing Cyan, Magenta, Yellow, and Key (Black) ink!"
+    },
+    {
+      "canonical": "HSV / HSL Color Space",
+      "tier": "plankton",
+      "aliases": [
+        "hsv",
+        "hsl",
+        "color wheel"
+      ],
+      "detail": "Cylindrical coordinates (Hue angle, Saturation, Value/Lightness) of the RGB cube!"
+    },
+    {
+      "canonical": "Ray Tracing",
+      "tier": "plankton",
+      "aliases": [
+        "raytracing",
+        "ray casting"
+      ],
+      "detail": "Shooting geometric light rays from the camera through each pixel to intersect 3D scenes!"
+    },
+    {
+      "canonical": "Path Tracing",
+      "tier": "too_clever",
+      "aliases": [
+        "monte carlo path tracing",
+        "cycles"
+      ],
+      "detail": "Unbiased Monte Carlo integration of bouncing light paths (how our Mount Olympus backdrop was rendered!)!"
+    },
+    {
+      "canonical": "Rasterization",
+      "tier": "plankton",
+      "aliases": [
+        "scanline rendering",
+        "bresenham's line algorithm"
+      ],
+      "detail": "Projecting 3D triangles onto a 2D pixel grid via barycentric interpolation!"
+    },
+    {
+      "canonical": "Z-Buffer (Depth Buffer)",
+      "tier": "plankton",
+      "aliases": [
+        "z-buffer",
+        "depth buffer"
+      ],
+      "detail": "Per-pixel depth array resolving which 3D triangle lies in front!"
+    },
+    {
+      "canonical": "Perspective Projection",
+      "tier": "plankton",
+      "aliases": [
+        "camera frustum",
+        "projection matrix",
+        "vanishing point"
+      ],
+      "detail": "4×4 projective matrix dividing by depth z so distant objects shrink realistically!"
+    },
+    {
+      "canonical": "Homogeneous Coordinates",
+      "tier": "too_clever",
+      "aliases": [
+        "4x4 transformation matrix",
+        "projective coordinates"
+      ],
+      "detail": "Appending w = 1 so translation, rotation, scaling, and perspective are ALL 4×4 matrix multiplications!"
+    },
+    {
+      "canonical": "Quaternion Rotation (SLERP)",
+      "tier": "too_clever",
+      "aliases": [
+        "quaternion",
+        "quaternions",
+        "slerp"
+      ],
+      "detail": "Unit 4D quaternions rotating 3D objects smoothly with zero gimbal lock!"
+    },
+    {
+      "canonical": "Gimbal Lock",
+      "tier": "too_clever",
+      "aliases": [
+        "euler angle singularity"
+      ],
+      "detail": "Loss of one rotational degree of freedom when two Euler-angle axes align!"
+    },
+    {
+      "canonical": "Rotation Matrix",
+      "tier": "plankton",
+      "aliases": [
+        "so(3)",
+        "rodrigues rotation formula"
+      ],
+      "detail": "Orthogonal 3×3 matrix with det = +1 rotating vectors without stretching!"
+    },
+    {
+      "canonical": "Surface Normal Vector",
+      "tier": "plankton",
+      "aliases": [
+        "normal vector",
+        "normal mapping"
+      ],
+      "detail": "Unit vector perpendicular to a triangle (cross product of two edges) governing lighting!"
+    },
+    {
+      "canonical": "Lambertian (Dot-Product) Shading",
+      "tier": "too_clever",
+      "aliases": [
+        "lambertian shading",
+        "diffuse shading",
+        "n dot l"
+      ],
+      "detail": "Matte brightness proportional to max(0, N · L) — cosine of the light angle!"
+    },
+    {
+      "canonical": "Phong Shading",
+      "tier": "too_clever",
+      "aliases": [
+        "blinn-phong",
+        "specular highlight"
+      ],
+      "detail": "Ambient + diffuse + shiny specular reflection model with interpolated vertex normals!"
+    },
+    {
+      "canonical": "UV Mapping",
+      "tier": "plankton",
+      "aliases": [
+        "texture mapping",
+        "uv coordinates"
+      ],
+      "detail": "Unwrapping a 3D mesh onto a 2D (u, v) square to paint textures onto surfaces!"
+    },
+    {
+      "canonical": "Bounding Volume Hierarchy (BVH)",
+      "tier": "schooler",
+      "aliases": [
+        "bvh",
+        "aabb",
+        "bounding box"
+      ],
+      "detail": "Tree of axis-aligned bounding boxes cutting ray-triangle intersection from O(N) to O(log N)!"
+    },
+    {
+      "canonical": "Octree / Quadtree",
+      "tier": "too_clever",
+      "aliases": [
+        "octree",
+        "quadtree",
+        "kd-tree"
+      ],
+      "detail": "Recursive spatial subdivision into 8 octants (3D) or 4 quadrants (2D)!"
+    },
+    {
+      "canonical": "BSP Tree",
+      "tier": "schooler",
+      "aliases": [
+        "binary space partitioning"
+      ],
+      "detail": "Hyperplane-splitting tree that powered DOOM's real-time 3D visibility sorting!"
+    },
+    {
+      "canonical": "Anti-Aliasing (MSAA / Supersampling)",
+      "tier": "plankton",
+      "aliases": [
+        "anti-aliasing",
+        "antialiasing",
+        "msaa"
+      ],
+      "detail": "Sampling multiple sub-pixels to smooth jagged stair-step polygon edges!"
+    },
+    {
+      "canonical": "Perlin Noise (Simplex Noise)",
+      "tier": "too_clever",
+      "aliases": [
+        "perlin noise",
+        "simplex noise",
+        "procedural noise"
+      ],
+      "detail": "Ken Perlin's gradient noise generating realistic clouds, mountains, and terrain!"
+    },
+    {
+      "canonical": "Marching Cubes",
+      "tier": "schooler",
+      "aliases": [
+        "marching squares",
+        "isosurface extraction"
+      ],
+      "detail": "Algorithm turning a 3D scalar field f(x, y, z) = 0 into a clean triangle mesh!"
+    },
+    {
+      "canonical": "Signed Distance Field (SDF)",
+      "tier": "schooler",
+      "aliases": [
+        "sdf",
+        "ray marching",
+        "sphere tracing"
+      ],
+      "detail": "Function returning exact distance to the nearest surface — powers Shadertoy raymarching!"
+    },
+    {
+      "canonical": "Ambient Occlusion",
+      "tier": "too_clever",
+      "aliases": [
+        "ssao"
+      ],
+      "detail": "Soft dark shading in crevices where surrounding geometry blocks ambient sky light!"
+    },
+    {
+      "canonical": "CIE 1931 Chromaticity Diagram",
+      "tier": "rare",
+      "aliases": [
+        "cie xyz",
+        "cie lab",
+        "oklab"
+      ],
+      "detail": "Horseshoe-shaped perceptual color space mapping human cone responses!"
+    },
+    {
+      "canonical": "Rendering Equation (Kajiya)",
+      "tier": "rare",
+      "aliases": [
+        "kajiya rendering equation",
+        "brdf"
+      ],
+      "detail": "James Kajiya's 1986 integral equation describing exact conservation of light energy in a scene!"
+    },
+    {
+      "canonical": "Subdivision Surface (Catmull-Clark)",
+      "tier": "deep_cut",
+      "aliases": [
+        "catmull-clark",
+        "loop subdivision"
+      ],
+      "detail": "Iteratively refining a coarse polygon cage into a smooth C² Pixar-style 3D surface!"
+    },
+    {
+      "canonical": "Spherical Harmonics Lighting",
+      "tier": "krillion",
+      "aliases": [
+        "spherical harmonics",
+        "precomputed radiance transfer"
+      ],
+      "detail": "Orthonormal basis functions on the sphere compressing complex 360° sky illumination into ~9 coefficients!"
+    }
+  ]
+}
