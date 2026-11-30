@@ -752,6 +752,112 @@ add_prompt(dict(
     placeholder="e.g. China", matchMode="text",
     sourceLabel="IMO Official Mirror (1959\u20132025)", answers=tf_answers))
 
+# ---------------------------------------------------------------- host countries
+hctry = {}
+for t in editions:
+    c = t["country"]
+    hctry.setdefault(c, []).append(t["year"])
+hctry_sorted = sorted(hctry.items(), key=lambda kv: (-len(kv[1]), -max(kv[1])))
+hctry_answers = []
+for i, (cname, yrs) in enumerate(hctry_sorted):
+    yrs = sorted(yrs)
+    cnt = len(yrs)
+    aliases = list(COUNTRY_ALIASES.get(cname, []))
+    yrstr = ", ".join(map(str, yrs))
+    det = f"Hosted IMO {cnt} time{'s' if cnt != 1 else ''}: {yrstr}"
+    if cnt >= 4 or max(yrs) >= 2023: tier = "plankton"
+    elif cnt == 3 or max(yrs) >= 2018: tier = "too_clever"
+    elif cnt == 2 or max(yrs) >= 2005: tier = "schooler"
+    elif max(yrs) >= 1990: tier = "rare"
+    elif max(yrs) >= 1975: tier = "deep_cut"
+    else: tier = "krillion"
+    hctry_answers.append(dict(canonical=cname, tier=tier, detail=det, aliases=aliases))
+if hctry_answers and not any(a["tier"] == "krillion" for a in hctry_answers):
+    hctry_answers[-1]["tier"] = "krillion"
+add_prompt(dict(
+    id="imo-host-country", pack="imo_lore", dailySlot="imo_history",
+    title="Name a country that has hosted the IMO",
+    scopeNote="Countries that have hosted a completed IMO, 1959\u20132025.",
+    placeholder="e.g. Romania or Japan", matchMode="text",
+    sourceLabel="IMO Official Mirror (1959\u20132025)", answers=hctry_answers))
+
+# ---------------------------------------------------------------- team top 3
+t3 = {}
+for ys_, recs in ctry.items():
+    y = int(ys_)
+    for r in recs:
+        rk = r.get("rank")
+        if rk in (1, 2, 3):
+            e = t3.setdefault(r["country"], {"years": [], "code": r["code"]})
+            e["years"].append(y)
+t3_sorted = sorted(t3.items(), key=lambda kv: -len(kv[1]["years"]))
+t3_answers = []
+n3 = len(t3_sorted)
+for i, (cname, e) in enumerate(t3_sorted):
+    yrs = sorted(e["years"])
+    cnt = len(yrs)
+    aliases = list(COUNTRY_ALIASES.get(cname, [])) + [e["code"]]
+    yrstr = ", ".join(map(str, yrs)) if cnt <= 10 else f"{yrs[0]}\u2013{yrs[-1]} ({cnt} times)"
+    det = f"{cnt} top-3 team finish{'es' if cnt != 1 else ''}: {yrstr}"
+    if cnt >= 20: tier = "plankton"
+    elif cnt >= 12: tier = "too_clever"
+    elif cnt >= 5: tier = "schooler"
+    elif cnt >= 2: tier = "rare"
+    elif i < n3 - 2: tier = "deep_cut"
+    else: tier = "krillion"
+    t3_answers.append(dict(canonical=cname, tier=tier, detail=det, aliases=aliases))
+add_prompt(dict(
+    id="imo-team-top3", pack="imo_lore", dailySlot="imo_history",
+    title="Name a country that has finished in the top 3 overall at an IMO",
+    scopeNote="Countries with at least one top-3 unofficial team ranking at the IMO, 1959\u20132025.",
+    placeholder="e.g. Hungary or South Korea", matchMode="text",
+    sourceLabel="IMO Official Mirror (1959\u20132025)", answers=t3_answers))
+
+# ---------------------------------------------------------------- triple gold (3+ golds)
+tg_answers = []
+for pid, p in sorted(people.items(), key=lambda kv: (-kv[1]["g"], -kv[1]["years"][-1])):
+    if p["g"] < 3:
+        continue
+    det = medal_summary(p)
+    if p["g"] >= 5 or p["name"] in ("Zhuo Qun (Alex) Song", "Reid Barton"): tier = "plankton"
+    elif p["g"] == 4 or p["name"] in LEGENDS: tier = "too_clever"
+    elif p["years"][-1] >= 2015: tier = "schooler"
+    elif p["years"][-1] >= 1995: tier = "rare"
+    elif p["years"][-1] >= 1975: tier = "deep_cut"
+    else: tier = "krillion"
+    tg_answers.append(dict(canonical=p["name"], tier=tier, detail=det, aliases=person_aliases(p["name"])))
+if tg_answers and not any(a["tier"] == "krillion" for a in tg_answers):
+    tg_answers[-1]["tier"] = "krillion"
+add_prompt(dict(
+    id="imo-triple-gold", pack="imo_lore", dailySlot="imo_people",
+    title="Name a contestant who has won 3 or more IMO Gold Medals",
+    scopeNote="Contestants with at least three IMO gold medals (1959\u20132025).",
+    placeholder="e.g. Alex Song or Peter Scholze", matchMode="person",
+    sourceLabel="IMO Official Mirror (1959\u20132025)", answers=tg_answers))
+
+# ---------------------------------------------------------------- 4+ IMO medals (any color)
+fm_answers = []
+for pid, p in sorted(people.items(), key=lambda kv: (-(kv[1]["g"] + kv[1]["s"] + kv[1]["b"]), -kv[1]["years"][-1])):
+    tot = p["g"] + p["s"] + p["b"]
+    if tot < 4:
+        continue
+    det = medal_summary(p)
+    if tot >= 6 or p["name"] in ("Zhuo Qun (Alex) Song", "Christian Reiher", "Lisa Sauermann"): tier = "plankton"
+    elif tot == 5 or p["name"] in LEGENDS: tier = "too_clever"
+    elif p["years"][-1] >= 2015: tier = "schooler"
+    elif p["years"][-1] >= 1998: tier = "rare"
+    elif p["years"][-1] >= 1980: tier = "deep_cut"
+    else: tier = "krillion"
+    fm_answers.append(dict(canonical=p["name"], tier=tier, detail=det, aliases=person_aliases(p["name"])))
+if fm_answers and not any(a["tier"] == "krillion" for a in fm_answers):
+    fm_answers[-1]["tier"] = "krillion"
+add_prompt(dict(
+    id="imo-four-medals", pack="imo_lore", dailySlot="imo_people",
+    title="Name a contestant who has won 4 or more IMO medals (any color)",
+    scopeNote="Contestants with at least four IMO medals (Gold, Silver, or Bronze), 1959\u20132025.",
+    placeholder="e.g. Lisa Sauermann", matchMode="person",
+    sourceLabel="IMO Official Mirror (1959\u20132025)", answers=fm_answers))
+
 # ---------------------------------------------------------------- IMOSL cross-match with IMO
 imo_norms = {}
 for (y, num), r in imo_rows.items():

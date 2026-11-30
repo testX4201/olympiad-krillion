@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import type { ProblemLookup, Prompt, Tier } from '../types';
 import { matchAnswer } from '../matcher';
+import { DAILY_SLOT_ORDER } from '../daily';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '../../..');
@@ -11,17 +12,19 @@ const prompts: Prompt[] = JSON.parse(readFileSync(join(root, 'public/data/prompt
 const lookup: ProblemLookup = JSON.parse(readFileSync(join(root, 'public/data/problem_lookup.json'), 'utf-8'));
 
 const TIERS: Tier[] = ['plankton', 'too_clever', 'schooler', 'rare', 'deep_cut', 'krillion'];
+const VALID_SLOTS = new Set<string>(DAILY_SLOT_ORDER);
 
 describe('dataset integrity', () => {
-  it('has at least 36 prompts with unique ids', () => {
-    expect(prompts.length).toBeGreaterThanOrEqual(36);
+  it('has at least 100 prompts with unique ids', () => {
+    expect(prompts.length).toBeGreaterThanOrEqual(100);
     expect(new Set(prompts.map(p => p.id)).size).toBe(prompts.length);
   });
-  it('every prompt schema valid with answers and tier coverage', () => {
+  it('every prompt schema valid with answers, valid dailySlot, and tier coverage', () => {
     for (const p of prompts) {
       expect(p.id).toBeTruthy();
       expect(p.title).toBeTruthy();
       expect(p.scopeNote).toBeTruthy();
+      expect(VALID_SLOTS.has(p.dailySlot), `${p.id} has invalid dailySlot ${p.dailySlot}`).toBe(true);
       expect(p.answers.length).toBeGreaterThanOrEqual(10);
       const tiers = new Set(p.answers.map(a => a.tier));
       for (const t of TIERS) expect(tiers, `${p.id} missing tier ${t}`).toContain(t);
