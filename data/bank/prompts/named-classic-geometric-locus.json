@@ -261,6 +261,23 @@
         "locus of circumconic centers"
       ],
       "detail": "Famous triangle cubic locus passing through I, G, O, H, and the three excenters!"
+    },
+    {
+      "canonical": "Line",
+      "tier": "plankton",
+      "aliases": [
+        "straight line"
+      ],
+      "detail": "Locus of points collinear with two fixed points A and B."
+    },
+    {
+      "canonical": "Concentric Circles",
+      "tier": "plankton",
+      "aliases": [
+        "annulus",
+        "concentric circle"
+      ],
+      "detail": "Loci of points at varying fixed distances from a shared center O."
     }
   ]
 }

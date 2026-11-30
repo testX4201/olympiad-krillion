@@ -1,7 +1,7 @@
 {
   "id": "named-famous-number-in-math-culture",
   "title": "Name a famous integer in math or olympiad lore (by number or nickname)",
-  "scopeNote": "Iconic integers with stories (e.g. 1729 Taxicab Number, 6174 Kaprekar's Constant, 42 IMO Perfect Score, 57 Grothendieck Prime, 561 Carmichael, 142857).",
+  "scopeNote": "Type the number (e.g. 1729, 6174, 42, 57, 561, 142857) or its nickname (e.g. Taxicab Number, Kaprekar's Constant, Grothendieck Prime).",
   "placeholder": "e.g. 1729, 6174, 42, 57, 561, 142857...",
   "pack": "culture",
   "dailySlot": "culture",
@@ -12,7 +12,9 @@
       "tier": "plankton",
       "aliases": [
         "taxicab number",
-        "hardy-ramanujan number"
+        "hardy-ramanujan number",
+        "1729 taxicab",
+        "1729 taxicab number"
       ],
       "detail": "Smallest positive integer expressible as a sum of two positive cubes in TWO ways: 1³+12³ = 9³+10³!"
     },
@@ -21,7 +23,8 @@
       "tier": "plankton",
       "aliases": [
         "imo perfect score",
-        "answer to life the universe and everything"
+        "answer to life the universe and everything",
+        "42 imo perfect score"
       ],
       "detail": "Perfect score on the IMO (6 × 7 = 42) and Hitchhiker's Guide to the Galaxy!"
     },
@@ -30,7 +33,9 @@
       "tier": "plankton",
       "aliases": [
         "kaprekar's constant",
-        "kaprekar constant"
+        "kaprekar constant",
+        "6174 kaprekar",
+        "6174 kaprekar constant"
       ],
       "detail": "Every 4-digit number (not all equal digits) reaches 6174 in at most 7 steps of descending − ascending!"
     },
@@ -38,7 +43,8 @@
       "canonical": "57",
       "tier": "too_clever",
       "aliases": [
-        "grothendieck prime"
+        "grothendieck prime",
+        "57 grothendieck prime"
       ],
       "detail": "Infamous 'prime' Alexander Grothendieck named on the spot during a lecture (actually 3 × 19)!"
     },
@@ -55,7 +61,9 @@
       "canonical": "561",
       "tier": "too_clever",
       "aliases": [
-        "smallest carmichael number"
+        "smallest carmichael number",
+        "561 carmichael number",
+        "carmichael number"
       ],
       "detail": "3 × 11 × 17 — smallest composite number fooling Fermat's Little Theorem for every coprime base!"
     },
@@ -64,7 +72,9 @@
       "tier": "schooler",
       "aliases": [
         "largest heegner number",
-        "ramanujan constant 163"
+        "ramanujan constant 163",
+        "163 heegner number",
+        "heegner number"
       ],
       "detail": "Largest Heegner number — makes e^{π√163} = 262537412640768743.99999999999925… eerily close to an integer!"
     },
@@ -73,7 +83,8 @@
       "tier": "too_clever",
       "aliases": [
         "cyclic number",
-        "1/7 repeating block"
+        "1/7 repeating block",
+        "142857 cyclic number"
       ],
       "detail": "Multiply by 2, 3, 4, 5, or 6 and you get the EXACT same 6 digits cyclically permuted (×7 = 999999!)!"
     },
@@ -81,7 +92,8 @@
       "canonical": "1089",
       "tier": "plankton",
       "aliases": [
-        "1089 trick"
+        "1089 trick",
+        "1089 magic number"
       ],
       "detail": "Take any 3-digit number (a > c), subtract its reverse, add the result's reverse — ALWAYS 1089!"
     },
@@ -107,7 +119,8 @@
       "tier": "too_clever",
       "aliases": [
         "largest known fermat prime",
-        "f4"
+        "f4",
+        "65537 fermat prime"
       ],
       "detail": "2^{16} + 1 — largest known Fermat prime (and 65537-gon is constructible with compass & straightedge!)."
     },
@@ -297,6 +310,32 @@
         "monster group size"
       ],
       "detail": "Exact order (~8 × 10⁵³) of the largest sporadic finite simple group!"
+    },
+    {
+      "canonical": "220",
+      "tier": "too_clever",
+      "aliases": [
+        "220 amicable number",
+        "smallest amicable number"
+      ],
+      "detail": "Smaller half of the first amicable pair (220, 284): proper divisors of 220 sum to 284!"
+    },
+    {
+      "canonical": "284",
+      "tier": "too_clever",
+      "aliases": [
+        "284 amicable number"
+      ],
+      "detail": "Partner of 220 in the first amicable pair discovered by the Pythagoreans!"
+    },
+    {
+      "canonical": "495",
+      "tier": "too_clever",
+      "aliases": [
+        "495 kaprekar constant",
+        "3-digit kaprekar constant"
+      ],
+      "detail": "3-digit Kaprekar constant: every 3-digit number (not all equal digits) reaches 495 under descending − ascending!"
     }
   ]
 }
