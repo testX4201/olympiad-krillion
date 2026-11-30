@@ -1,0 +1,298 @@
+{
+  "id": "named-classic-geometry-part-or-angle",
+  "title": "Name a classic angle type, line relation, or circle part in geometry",
+  "scopeNote": "Everyday school & olympiad geometry vocabulary (e.g. Acute Angle, Vertical Angles, Inscribed Angle, Chord, Tangent, Perpendicular Bisector).",
+  "placeholder": "e.g. Acute Angle, Inscribed Angle, Chord, Tangent, Median...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Acute Angle",
+      "tier": "plankton",
+      "aliases": [
+        "acute"
+      ],
+      "detail": "Angle strictly between 0° and 90°."
+    },
+    {
+      "canonical": "Right Angle",
+      "tier": "plankton",
+      "aliases": [
+        "90 degree angle"
+      ],
+      "detail": "Exact 90° (π/2) angle."
+    },
+    {
+      "canonical": "Obtuse Angle",
+      "tier": "plankton",
+      "aliases": [
+        "obtuse"
+      ],
+      "detail": "Angle strictly between 90° and 180°."
+    },
+    {
+      "canonical": "Straight Angle",
+      "tier": "plankton",
+      "aliases": [
+        "180 degree angle"
+      ],
+      "detail": "Exact 180° (π) angle."
+    },
+    {
+      "canonical": "Reflex Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "reflex"
+      ],
+      "detail": "Angle strictly between 180° and 360°."
+    },
+    {
+      "canonical": "Complementary Angles",
+      "tier": "plankton",
+      "aliases": [
+        "complementary"
+      ],
+      "detail": "Two angles summing to 90°."
+    },
+    {
+      "canonical": "Supplementary Angles",
+      "tier": "plankton",
+      "aliases": [
+        "supplementary",
+        "linear pair"
+      ],
+      "detail": "Two angles summing to 180°."
+    },
+    {
+      "canonical": "Vertical Angles",
+      "tier": "plankton",
+      "aliases": [
+        "vertically opposite angles"
+      ],
+      "detail": "Opposite angles formed by two intersecting lines — always equal!"
+    },
+    {
+      "canonical": "Alternate Interior Angles",
+      "tier": "plankton",
+      "aliases": [
+        "alternate angles",
+        "z-angles"
+      ],
+      "detail": "Equal angles across a transversal cutting parallel lines."
+    },
+    {
+      "canonical": "Corresponding Angles",
+      "tier": "plankton",
+      "aliases": [
+        "f-angles"
+      ],
+      "detail": "Matching-corner angles formed by a transversal across parallel lines."
+    },
+    {
+      "canonical": "Inscribed Angle",
+      "tier": "plankton",
+      "aliases": [
+        "angle in a circle"
+      ],
+      "detail": "Vertex on the circle; measures half its intercepted arc!"
+    },
+    {
+      "canonical": "Central Angle",
+      "tier": "plankton",
+      "aliases": [
+        "angle at the center"
+      ],
+      "detail": "Vertex at the circle's center; equals its intercepted arc."
+    },
+    {
+      "canonical": "Exterior Angle",
+      "tier": "plankton",
+      "aliases": [
+        "external angle"
+      ],
+      "detail": "Equals the sum of the two remote interior angles of a triangle!"
+    },
+    {
+      "canonical": "Parallel Lines",
+      "tier": "plankton",
+      "aliases": [
+        "parallel"
+      ],
+      "detail": "Coplanar lines that never meet."
+    },
+    {
+      "canonical": "Perpendicular Lines",
+      "tier": "plankton",
+      "aliases": [
+        "perpendicular",
+        "normal"
+      ],
+      "detail": "Lines meeting at a 90° angle."
+    },
+    {
+      "canonical": "Skew Lines",
+      "tier": "too_clever",
+      "aliases": [
+        "skew"
+      ],
+      "detail": "Non-coplanar 3D lines that are neither parallel nor intersecting."
+    },
+    {
+      "canonical": "Transversal",
+      "tier": "plankton",
+      "aliases": [
+        "transversal line"
+      ],
+      "detail": "Line intersecting two or more other lines."
+    },
+    {
+      "canonical": "Chord",
+      "tier": "plankton",
+      "aliases": [
+        "circle chord"
+      ],
+      "detail": "Line segment connecting two points on a circle."
+    },
+    {
+      "canonical": "Diameter",
+      "tier": "plankton",
+      "aliases": [
+        "circle diameter"
+      ],
+      "detail": "Longest chord of a circle, passing through the center."
+    },
+    {
+      "canonical": "Radius",
+      "tier": "plankton",
+      "aliases": [
+        "circle radius"
+      ],
+      "detail": "Segment from the center to any point on the circle."
+    },
+    {
+      "canonical": "Tangent",
+      "tier": "plankton",
+      "aliases": [
+        "tangent line"
+      ],
+      "detail": "Line touching a circle at a single point, perpendicular to the radius there."
+    },
+    {
+      "canonical": "Secant",
+      "tier": "plankton",
+      "aliases": [
+        "secant line"
+      ],
+      "detail": "Line intersecting a circle in two distinct points."
+    },
+    {
+      "canonical": "Arc",
+      "tier": "plankton",
+      "aliases": [
+        "minor arc",
+        "major arc"
+      ],
+      "detail": "Connected portion of a circle's circumference."
+    },
+    {
+      "canonical": "Sector",
+      "tier": "plankton",
+      "aliases": [
+        "circular sector"
+      ],
+      "detail": "Pie-slice region bounded by two radii and an arc."
+    },
+    {
+      "canonical": "Circular Segment",
+      "tier": "too_clever",
+      "aliases": [
+        "segment of a circle"
+      ],
+      "detail": "Region bounded by a chord and its subtended arc."
+    },
+    {
+      "canonical": "Perpendicular Bisector",
+      "tier": "plankton",
+      "aliases": [
+        "mediatrix"
+      ],
+      "detail": "Locus of points equidistant from two endpoints A and B."
+    },
+    {
+      "canonical": "Angle Bisector",
+      "tier": "plankton",
+      "aliases": [
+        "internal bisector",
+        "external bisector"
+      ],
+      "detail": "Ray splitting an angle into two equal halves."
+    },
+    {
+      "canonical": "Median",
+      "tier": "plankton",
+      "aliases": [
+        "triangle median"
+      ],
+      "detail": "Segment from a vertex to the midpoint of the opposite side."
+    },
+    {
+      "canonical": "Altitude",
+      "tier": "plankton",
+      "aliases": [
+        "height"
+      ],
+      "detail": "Perpendicular from a vertex to the opposite sideline."
+    },
+    {
+      "canonical": "Midsegment",
+      "tier": "too_clever",
+      "aliases": [
+        "midline"
+      ],
+      "detail": "Segment joining midpoints of two sides — parallel to and half the third side!"
+    },
+    {
+      "canonical": "Apothem",
+      "tier": "schooler",
+      "aliases": [
+        "inradius of regular polygon"
+      ],
+      "detail": "Perpendicular distance from the center of a regular polygon to any side."
+    },
+    {
+      "canonical": "Dihedral Angle",
+      "tier": "schooler",
+      "aliases": [
+        "angle between planes"
+      ],
+      "detail": "Angle between two intersecting planes in 3D."
+    },
+    {
+      "canonical": "Solid Angle",
+      "tier": "rare",
+      "aliases": [
+        "steradian angle"
+      ],
+      "detail": "3D analogue of a planar angle, measured in steradians (a full sphere is 4π sr)."
+    },
+    {
+      "canonical": "Antiparallel Lines",
+      "tier": "deep_cut",
+      "aliases": [
+        "antiparallel"
+      ],
+      "detail": "Lines making reversed equal angles with two sides of an angle — endpoints are ALWAYS concyclic!"
+    },
+    {
+      "canonical": "Homothetic Center",
+      "tier": "krillion",
+      "aliases": [
+        "center of similitude",
+        "exsimilicenter",
+        "insimilicenter"
+      ],
+      "detail": "Intersection of common external (or internal) tangents to two circles."
+    }
+  ]
+}

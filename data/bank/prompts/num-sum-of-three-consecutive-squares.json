@@ -1,0 +1,93 @@
+{
+  "id": "num-sum-of-three-consecutive-squares",
+  "title": "Write down a sum of three consecutive positive squares (k−1)² + k² + (k+1)²",
+  "scopeNote": "Numbers equal to 3k² + 2 (k ≥ 2): 14, 29, 50, 77, 110, …, 365 = 10² + 11² + 12², … — always ≡ 2 (mod 3), so NEVER a perfect square!",
+  "placeholder": "e.g. 14, 29, 50, 77, 365...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "sum_of_three_consecutive_squares",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 5 (14, 29, 50, 77)",
+    "too_clever": "6 ≤ k ≤ 12 (110..434, including 365!)",
+    "schooler": "13 ≤ k ≤ 30",
+    "rare": "31 ≤ k ≤ 100",
+    "deep_cut": "101 ≤ k ≤ 500",
+    "krillion": "k > 500"
+  },
+  "answers": [
+    {
+      "canonical": "14",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1² + 2² + 3²."
+    },
+    {
+      "canonical": "29",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² + 3² + 4²."
+    },
+    {
+      "canonical": "50",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3² + 4² + 5²."
+    },
+    {
+      "canonical": "77",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4² + 5² + 6²."
+    },
+    {
+      "canonical": "110",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5² + 6² + 7²."
+    },
+    {
+      "canonical": "365",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "10² + 11² + 12² = 13² + 14² (days in a year!)."
+    },
+    {
+      "canonical": "1202",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "19² + 20² + 21²."
+    },
+    {
+      "canonical": "2702",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "29² + 30² + 31²."
+    },
+    {
+      "canonical": "7502",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "49² + 50² + 51²."
+    },
+    {
+      "canonical": "30002",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "99² + 100² + 101²."
+    },
+    {
+      "canonical": "120002",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "199² + 200² + 201²."
+    },
+    {
+      "canonical": "3000002",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "999² + 1000² + 1001²."
+    }
+  ]
+}

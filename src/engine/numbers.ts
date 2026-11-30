@@ -1246,4 +1246,31 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return no(`${n} is not of the form k³ + (k+1)³.`);
     },
   },
+
+  sum_of_three_consecutive_squares: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 14n) return no('Sums of three consecutive positive squares (k−1)² + k² + (k+1)² start at 1² + 2² + 3² = 14.');
+      if ((n - 2n) % 3n !== 0n) return no(`${n} is not ≡ 2 (mod 3), so it cannot equal 3k² + 2.`);
+      const k2 = (n - 2n) / 3n;
+      const k = isqrt(k2);
+      if (k * k !== k2 || k < 2n) return no(`(${n} − 2)/3 = ${k2} is not a perfect square k² (k ≥ 2).`);
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 30n ? 'schooler' : k <= 100n ? 'rare' : k <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${k - 1n}² + ${k}² + ${k + 1n}² = ${n}${k === 11n ? ' = 13² + 14² (days in a year!)' : ''}.`);
+    },
+  },
+
+  zuckerman: {
+    arity: 1, max: 10n ** 18n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Zuckerman numbers are positive integers divisible by the product of their digits.');
+      const s = n.toString();
+      if (s.includes('0')) return no(`${n} contains the digit 0, so its digit product is 0 (cannot divide ${n}).`);
+      let prod = 1n;
+      for (const ch of s) prod *= BigInt(ch.charCodeAt(0) - 48);
+      if (n % prod !== 0n) return no(`Digit product of ${n} is ${prod}, which does not divide ${n}.`);
+      const tier: Tier = n <= 36n ? 'plankton' : n <= 315n ? 'too_clever' : n <= 2000n ? 'schooler' : n <= 50000n ? 'rare' : n <= 1000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} is divisible by its digit product ${prod} (${n} / ${prod} = ${n / prod}).`);
+    },
+  },
 };

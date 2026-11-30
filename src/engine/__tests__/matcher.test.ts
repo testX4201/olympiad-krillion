@@ -380,5 +380,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('cube_minus_one'), '998').status).toBe('rejected');
     expect(matchAnswer(numPrompt('sum_of_two_consecutive_cubes'), '1729').status).toBe('accepted');
     expect(matchAnswer(numPrompt('sum_of_two_consecutive_cubes'), '1728').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sum_of_three_consecutive_squares'), '365').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sum_of_three_consecutive_squares'), '366').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('zuckerman'), '128').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('zuckerman'), '129').status).toBe('rejected');
   });
 });
