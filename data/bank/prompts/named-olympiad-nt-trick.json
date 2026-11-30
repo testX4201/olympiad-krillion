@@ -95,7 +95,8 @@
       "tier": "too_clever",
       "aliases": [
         "crt construction",
-        "build with crt"
+        "build with crt",
+        "chinese remainder theorem"
       ],
       "detail": "Construct numbers with prescribed prime factors at k consecutive shifts using CRT!"
     },

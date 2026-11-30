@@ -70,7 +70,8 @@
       "canonical": "Centroid Formula",
       "tier": "plankton",
       "aliases": [
-        "(a+b+c)/3"
+        "(a+b+c)/3",
+        "centroid (a+b+c)/3"
       ],
       "detail": "G = (A + B + C)/3 in Cartesian, complex, AND barycentric coordinates!"
     },
@@ -155,7 +156,8 @@
       "canonical": "Complex Collinearity Criterion",
       "tier": "schooler",
       "aliases": [
-        "chord equation z + ab zbar = a + b"
+        "chord equation z + ab zbar = a + b",
+        "complex unit circle formula"
       ],
       "detail": "Line through unit-circle points a and b has equation z + ab z̄ = a + b!"
     },
@@ -229,7 +231,8 @@
       "tier": "plankton",
       "aliases": [
         "multiply by i",
-        "(-y, x)"
+        "(-y, x)",
+        "rotation formula"
       ],
       "detail": "(x, y) ↦ (−y, x), or simply multiply by i in the complex plane!"
     },
