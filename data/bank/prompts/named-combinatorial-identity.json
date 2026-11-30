@@ -97,8 +97,7 @@
     {
       "canonical": "Handshaking Lemma",
       "tier": "schooler",
-      "detail": "Sum of vertex degrees in any graph equals 2|E|.",
-      "aliases": []
+      "detail": "Sum of vertex degrees in any graph equals 2|E|."
     },
     {
       "canonical": "Euler's Polyhedral Formula",
@@ -146,8 +145,7 @@
     {
       "canonical": "Möbius Inversion",
       "tier": "rare",
-      "detail": "g(n) = sum_{d|n} f(d) iff f(n) = sum_{d|n} mu(d) g(n/d).",
-      "aliases": []
+      "detail": "g(n) = sum_{d|n} f(d) iff f(n) = sum_{d|n} mu(d) g(n/d)."
     },
     {
       "canonical": "Hook Length Formula",
@@ -160,38 +158,32 @@
     {
       "canonical": "Dixon's Identity",
       "tier": "deep_cut",
-      "detail": "sum (-1)^k C(2n, n+k)^3 = (3n)! / (n!)^3.",
-      "aliases": []
+      "detail": "sum (-1)^k C(2n, n+k)^3 = (3n)! / (n!)^3."
     },
     {
       "canonical": "Euler's Pentagonal Number Theorem",
       "tier": "deep_cut",
-      "detail": "prod (1 - x^k) = sum (-1)^m x^{m(3m-1)/2}, giving the partition recurrence.",
-      "aliases": []
+      "detail": "prod (1 - x^k) = sum (-1)^m x^{m(3m-1)/2}, giving the partition recurrence."
     },
     {
       "canonical": "Stirling's Approximation",
       "tier": "deep_cut",
-      "detail": "n! ~ sqrt(2 pi n) (n/e)^n.",
-      "aliases": []
+      "detail": "n! ~ sqrt(2 pi n) (n/e)^n."
     },
     {
       "canonical": "Jacobi Triple Product",
       "tier": "krillion",
-      "detail": "Fundamental q-series identity linking infinite products and theta series.",
-      "aliases": []
+      "detail": "Fundamental q-series identity linking infinite products and theta series."
     },
     {
       "canonical": "Rogers-Ramanujan Identities",
       "tier": "krillion",
-      "detail": "Miraculous partition identities connecting mod-5 parts and gap-2 parts.",
-      "aliases": []
+      "detail": "Miraculous partition identities connecting mod-5 parts and gap-2 parts."
     },
     {
       "canonical": "MacMahon Master Theorem",
       "tier": "krillion",
-      "detail": "Generating-function identity relating permanent/determinant coefficients.",
-      "aliases": []
+      "detail": "Generating-function identity relating permanent/determinant coefficients."
     },
     {
       "canonical": "Stirling Numbers of the Second Kind",
@@ -214,7 +206,6 @@
     {
       "canonical": "Inclusion-Exclusion Principle",
       "tier": "plankton",
-      "aliases": [],
       "detail": "|⋃ A_i| = Σ |A_i| - Σ |A_i ∩ A_j| + ..."
     },
     {
@@ -377,7 +368,9 @@
       "tier": "plankton",
       "aliases": [
         "2^n",
-        "power set size"
+        "power set size",
+        "sum of binomial coefficients = 2^n",
+        "sum of row = 2^n"
       ],
       "detail": "∑_{k=0}^n C(n, k) = 2^n."
     },
@@ -440,13 +433,11 @@
     {
       "canonical": "Euler's Formula for Planar Graphs",
       "tier": "plankton",
-      "aliases": [],
       "detail": "V − E + F = 2 for every connected planar graph."
     },
     {
       "canonical": "Kirchhoff's Matrix-Tree Theorem",
       "tier": "rare",
-      "aliases": [],
       "detail": "Number of spanning trees of ANY graph equals any cofactor of its Laplacian matrix!"
     },
     {
@@ -674,6 +665,11 @@
         "stirling second kind"
       ],
       "detail": "S(n, k) = (1/k!) ∑ (−1)^{k−j} C(k, j) j^n counts partitions of n elements into k non-empty blocks!"
+    },
+    {
+      "canonical": "Sum of Binomial Coefficients: ∑ C(n, k) = 2ⁿ",
+      "tier": "plankton",
+      "detail": "Total number of subsets of an n-element set!"
     }
   ]
 }

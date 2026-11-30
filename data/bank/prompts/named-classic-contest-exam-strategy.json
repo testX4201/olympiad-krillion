@@ -344,6 +344,16 @@
       "tier": "plankton",
       "aliases": [],
       "detail": "Don't burn 2 hours on P2 when P1 is still unfinished — allocate time deliberately!"
+    },
+    {
+      "canonical": "Don't Get Stuck (Move On & Return)",
+      "tier": "plankton",
+      "aliases": [
+        "don't get stuck",
+        "dont get stuck",
+        "skip and return"
+      ],
+      "detail": "Golden contest rule: never burn 40 minutes on one stubborner problem while easy points sit untouched!"
     }
   ]
 }

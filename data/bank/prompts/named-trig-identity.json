@@ -362,6 +362,15 @@
         "exsecant"
       ],
       "detail": "versin θ = 1 − cos θ (and haversine = (1 − cos θ)/2, classic spherical navigation formula!)."
+    },
+    {
+      "canonical": "Reciprocal Identities (csc = 1/sin, sec = 1/cos, cot = 1/tan)",
+      "tier": "plankton",
+      "aliases": [
+        "reciprocal identities",
+        "reciprocal trig identities"
+      ],
+      "detail": "Defining cosecant, secant, and cotangent as reciprocals of sine, cosine, and tangent!"
     }
   ]
 }
