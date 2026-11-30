@@ -45,7 +45,8 @@
       "canonical": "Rational Function",
       "tier": "plankton",
       "aliases": [
-        "ratio of polynomials"
+        "ratio of polynomials",
+        "rational"
       ],
       "detail": "P(x) / Q(x)."
     },
@@ -64,7 +65,8 @@
       "aliases": [
         "logarithm",
         "natural log",
-        "ln"
+        "ln",
+        "logarithmic"
       ],
       "detail": "Inverse of exponentiation — turns multiplication into addition!"
     },
@@ -75,7 +77,8 @@
         "sine",
         "cosine",
         "tangent",
-        "trig function"
+        "trig function",
+        "trigonometric"
       ],
       "detail": "Periodic circular functions sin, cos, tan."
     },
@@ -93,7 +96,8 @@
       "tier": "plankton",
       "aliases": [
         "greatest integer function",
-        "step function"
+        "step function",
+        "floor"
       ],
       "detail": "⌊x⌋ — rounds down to the nearest integer."
     },
@@ -170,7 +174,8 @@
       "tier": "too_clever",
       "aliases": [
         "bell curve",
-        "e^(-x^2)"
+        "e^(-x^2)",
+        "gaussian"
       ],
       "detail": "e^{−x²} — iconic bell curve with ∫_{−∞}^∞ e^{−x²} dx = √π!"
     },

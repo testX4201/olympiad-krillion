@@ -277,6 +277,23 @@
         "signature of quadratic form"
       ],
       "detail": "The numbers of positive, negative, and zero eigenvalues of a symmetric bilinear form are invariant under ALL basis changes!"
+    },
+    {
+      "canonical": "Determinant",
+      "tier": "plankton",
+      "aliases": [
+        "det",
+        "matrix determinant"
+      ],
+      "detail": "Signed volume scaling factor of a linear transformation (0 iff singular)!"
+    },
+    {
+      "canonical": "Singular Value Decomposition",
+      "tier": "too_clever",
+      "aliases": [
+        "svd"
+      ],
+      "detail": "Factoring any matrix M = UΣVᵀ into orthogonal rotations and non-negative scaling!"
     }
   ]
 }

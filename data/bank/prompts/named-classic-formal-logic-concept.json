@@ -272,6 +272,15 @@
         "propositions as types"
       ],
       "detail": "Profound duality: logical propositions ARE computer types, and mathematical proofs ARE computer programs!"
+    },
+    {
+      "canonical": "De Morgan's Laws",
+      "tier": "plankton",
+      "aliases": [
+        "de morgan",
+        "demorgan's laws"
+      ],
+      "detail": "¬(A ∧ B) ≡ (¬A) ∨ (¬B) and ¬(A ∨ B) ≡ (¬A) ∧ (¬B)!"
     }
   ]
 }

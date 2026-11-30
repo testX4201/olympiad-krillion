@@ -119,7 +119,8 @@
       "tier": "too_clever",
       "aliases": [
         "enzyme kinetics",
-        "v_max [s]/(k_m + [s])"
+        "v_max [s]/(k_m + [s])",
+        "michaelis-menten"
       ],
       "detail": "Hyperbolic saturation curve v = V_max [S] / (K_m + [S]) for enzyme-catalyzed reactions!"
     },

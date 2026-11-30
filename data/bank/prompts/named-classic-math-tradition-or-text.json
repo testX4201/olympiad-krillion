@@ -276,6 +276,22 @@
         "al-tusi school"
       ],
       "detail": "13th-century Persian mathematical observatory led by Nasir al-Din al-Tusi — home of the Tusi couple!"
+    },
+    {
+      "canonical": "The Nine Chapters on the Mathematical Art",
+      "tier": "too_clever",
+      "aliases": [
+        "nine chapters"
+      ],
+      "detail": "Foundational Han-dynasty Chinese math classic featuring Gaussian elimination 1,500 years before Gauss!"
+    },
+    {
+      "canonical": "Al-Khwarizmi's Algebra",
+      "tier": "plankton",
+      "aliases": [
+        "kitab al-jabr"
+      ],
+      "detail": "Al-Khwarizmi's 9th-century treatise that literally gave 'algebra' its name!"
     }
   ]
 }

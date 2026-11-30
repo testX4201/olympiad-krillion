@@ -272,6 +272,69 @@
         "clearly trivial"
       ],
       "detail": "Writing 'it is easily seen that…' to hide a 3-page gap from the grader (never works at IMO Coordination!)."
+    },
+    {
+      "canonical": "Division by Zero (1 = 2 Proof)",
+      "tier": "plankton",
+      "aliases": [
+        "division by zero 1=2",
+        "1=2 fake proof"
+      ],
+      "detail": "Dividing both sides by (a − b) when a = b magically 'proves' 1 = 2!"
+    },
+    {
+      "canonical": "Staircase Paradox (π = 4)",
+      "tier": "plankton",
+      "aliases": [
+        "staircase paradox pi=4",
+        "pi=4 paradox"
+      ],
+      "detail": "Zigzagging around a circle keeps perimeter 4 even as the curve converges to the circle!"
+    },
+    {
+      "canonical": "Every Triangle Is Isosceles",
+      "tier": "too_clever",
+      "aliases": [
+        "every triangle is isosceles fake proof"
+      ],
+      "detail": "Classic diagram-deception fallacy where the angle bisector and perpendicular bisector actually meet OUTSIDE the triangle!"
+    },
+    {
+      "canonical": "√(x²) = x Trap",
+      "tier": "plankton",
+      "aliases": [
+        "sqrt(x^2)=x trap",
+        "forgetting absolute value"
+      ],
+      "detail": "√(x²) = |x|, NOT x — a classic sign-loss trap in algebra & olympiads!"
+    },
+    {
+      "canonical": "Missing Dollar Riddle",
+      "tier": "plankton",
+      "aliases": [
+        "missing dollar",
+        "missing dollar paradox"
+      ],
+      "detail": "Adding the bellboy's $2 to the $27 paid instead of subtracting it creates a fake '$1 missing'!"
+    },
+    {
+      "canonical": "L'Hôpital's Rule Misuse",
+      "tier": "too_clever",
+      "aliases": [
+        "l'hopital misuse",
+        "lhopital misuse",
+        "l'hospital misuse"
+      ],
+      "detail": "Applying L'Hôpital's Rule when the limit isn't 0/0 or ∞/∞ (or in circular proofs of sin x / x)!"
+    },
+    {
+      "canonical": "Extraneous Solutions from Squaring",
+      "tier": "plankton",
+      "aliases": [
+        "extraneous solutions",
+        "squaring both sides trap"
+      ],
+      "detail": "Squaring an equation can introduce ghost roots where the original RHS was negative!"
     }
   ]
 }

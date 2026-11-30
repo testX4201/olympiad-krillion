@@ -296,6 +296,29 @@
         "shechtman quasicrystal"
       ],
       "detail": "Dan Shechtman's Nobel-winning 5-fold non-periodic alloy crystals — 3D Penrose tilings made of real atoms!"
+    },
+    {
+      "canonical": "Golden Ratio in Art",
+      "tier": "plankton",
+      "aliases": [
+        "golden ratio",
+        "golden rectangle in art"
+      ],
+      "detail": "φ ≈ 1.618 proportions in Renaissance painting, architecture, and design!"
+    },
+    {
+      "canonical": "Islamic Geometric Patterns",
+      "tier": "too_clever",
+      "aliases": [
+        "islamic tiling"
+      ],
+      "detail": "Intricate star-polygon and girih-tile tessellations with rich wallpaper-group symmetry!"
+    },
+    {
+      "canonical": "Vitruvian Man Proportions",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Leonardo da Vinci's famous geometric study inscribing human proportions in a circle and square!"
     }
   ]
 }

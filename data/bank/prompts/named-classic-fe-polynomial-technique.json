@@ -507,6 +507,15 @@
         "plug in 1"
       ],
       "detail": "Essential first move for multiplicative or positive-real functional equations!"
+    },
+    {
+      "canonical": "Degree Comparison",
+      "tier": "plankton",
+      "aliases": [
+        "comparing degrees",
+        "degree bounding"
+      ],
+      "detail": "Matching the leading degrees of both sides of a polynomial equation to pin down deg P!"
     }
   ]
 }

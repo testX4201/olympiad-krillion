@@ -22,7 +22,8 @@
       "tier": "plankton",
       "aliases": [
         "connectivity",
-        "connected component"
+        "connected component",
+        "connectedness"
       ],
       "detail": "There is a path between every pair of vertices!"
     },
@@ -31,7 +32,8 @@
       "tier": "plankton",
       "aliases": [
         "2-colorable",
-        "two-colorable"
+        "two-colorable",
+        "bipartiteness"
       ],
       "detail": "Vertices split into two independent sets — equivalent to having NO odd cycles!"
     },
@@ -58,7 +60,8 @@
       "tier": "plankton",
       "aliases": [
         "k-regular",
-        "cubic graph"
+        "cubic graph",
+        "regularity"
       ],
       "detail": "Every vertex has the EXACT same degree k!"
     },
@@ -67,7 +70,8 @@
       "tier": "plankton",
       "aliases": [
         "eulerian circuit",
-        "eulerian path"
+        "eulerian path",
+        "eulerianness"
       ],
       "detail": "Has a closed walk visiting EVERY edge exactly once (iff connected and all degrees are EVEN!)."
     },
@@ -112,7 +116,8 @@
       "canonical": "Complete",
       "tier": "plankton",
       "aliases": [
-        "clique"
+        "clique",
+        "completeness"
       ],
       "detail": "Every pair of distinct vertices is joined by an edge."
     },

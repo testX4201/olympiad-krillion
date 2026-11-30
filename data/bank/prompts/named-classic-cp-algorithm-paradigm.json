@@ -274,6 +274,16 @@
         "lagrangian relaxation dp"
       ],
       "detail": "Binary search on a per-segment Lagrange penalty λ to drop an O(k) DP dimension down to O(n log C) (IOI 2016 Aliens!)!"
+    },
+    {
+      "canonical": "Disjoint Set Union (DSU)",
+      "tier": "plankton",
+      "aliases": [
+        "dsu",
+        "union-find",
+        "union find"
+      ],
+      "detail": "Near-O(1) amortized α(n) connected-component tracking with path compression & union by rank!"
     }
   ]
 }

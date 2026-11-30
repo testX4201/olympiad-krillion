@@ -310,6 +310,34 @@
         "explicit case split"
       ],
       "detail": "Explicitly state every degenerate case, configuration, and direction of 'iff' so your team leader can defend a full 7/7 at IMO Coordination!"
+    },
+    {
+      "canonical": "Look for Patterns",
+      "tier": "plankton",
+      "aliases": [
+        "pattern finding",
+        "small cases and patterns"
+      ],
+      "detail": "Computing n = 1, 2, 3, 4 by hand to spot the hidden formula or invariant!"
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "extremal",
+        "choose the extreme"
+      ],
+      "detail": "Pick the largest, smallest, or closest object in the configuration!"
+    },
+    {
+      "canonical": "Invariants & Monovariants",
+      "tier": "too_clever",
+      "aliases": [
+        "invariants",
+        "invariant",
+        "monovariant"
+      ],
+      "detail": "Track a quantity that stays constant (or strictly decreases) under every move!"
     }
   ]
 }

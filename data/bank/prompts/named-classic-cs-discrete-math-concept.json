@@ -295,6 +295,15 @@
         "3-coloring"
       ],
       "detail": "Assigning colors to vertices so adjacent vertices differ — 3-coloring is a classic NP-complete problem!"
+    },
+    {
+      "canonical": "Hall's Marriage Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "hall's marriage",
+        "hall marriage theorem"
+      ],
+      "detail": "A bipartite graph has a perfect matching iff every subset S has |N(S)| ≥ |S|!"
     }
   ]
 }

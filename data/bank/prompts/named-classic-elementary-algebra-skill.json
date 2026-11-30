@@ -284,6 +284,23 @@
         "tschirnhaus substitution"
       ],
       "detail": "Generalizes depressing a cubic to wipe out multiple intermediate terms of ANY degree-n polynomial!"
+    },
+    {
+      "canonical": "Clearing Denominators",
+      "tier": "plankton",
+      "aliases": [
+        "clear fractions"
+      ],
+      "detail": "Multiplying an equation through by the least common denominator to eliminate fractions!"
+    },
+    {
+      "canonical": "Taking Square Roots",
+      "tier": "plankton",
+      "aliases": [
+        "square root both sides",
+        "plus minus square root"
+      ],
+      "detail": "Solving x² = k via x = ±√k (don't forget the ±)!"
     }
   ]
 }

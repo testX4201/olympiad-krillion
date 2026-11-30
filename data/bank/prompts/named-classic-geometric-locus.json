@@ -278,6 +278,15 @@
         "concentric circle"
       ],
       "detail": "Loci of points at varying fixed distances from a shared center O."
+    },
+    {
+      "canonical": "Conic Section",
+      "tier": "plankton",
+      "aliases": [
+        "conic",
+        "conics"
+      ],
+      "detail": "Locus of points with constant eccentricity ratio PF/Pd = e (ellipse, parabola, hyperbola)!"
     }
   ]
 }

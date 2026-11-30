@@ -273,6 +273,15 @@
         "zeta transform on hypercube"
       ],
       "detail": "Computes ∑_{S ⊆ mask} A[S] for ALL 2^n masks simultaneously in O(n 2^n) instead of O(3^n)!"
+    },
+    {
+      "canonical": "Egg Dropping Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "egg dropping",
+        "two eggs 100 floors"
+      ],
+      "detail": "Minimize worst-case drops with k eggs and n floors via DP or binomial sums!"
     }
   ]
 }

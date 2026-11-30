@@ -274,6 +274,12 @@
         "php proof"
       ],
       "detail": "Proving existence of a collision or match by counting pigeons vs holes."
+    },
+    {
+      "canonical": "Cantor's Diagonal Argument",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Constructing a new element differing on the nth diagonal entry to prove uncountability!"
     }
   ]
 }
