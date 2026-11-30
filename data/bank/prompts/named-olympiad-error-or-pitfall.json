@@ -327,6 +327,23 @@
         "forgetting edge cases"
       ],
       "detail": "Collinear points, tangent circles, or zero denominators silently breaking a general argument!"
+    },
+    {
+      "canonical": "Off-by-One Induction (Missing Base Case n = 2)",
+      "tier": "plankton",
+      "aliases": [
+        "off-by-one induction",
+        "missing base case"
+      ],
+      "detail": "Classic 'all horses are the same color' bug where the step n = 1 → 2 fails!"
+    },
+    {
+      "canonical": "Non-Injective Substitution (Losing Solutions)",
+      "tier": "schooler",
+      "aliases": [
+        "non-injective substitution"
+      ],
+      "detail": "Substituting x = t² or sin θ without checking range/surjectivity or extraneous roots!"
     }
   ]
 }

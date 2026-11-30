@@ -294,6 +294,15 @@
         "goldberg-tarjan push-relabel algorithm"
       ],
       "detail": "Max-flow algorithm pushing excess preflow downhill along height-labeled vertices in O(V² √E)!"
+    },
+    {
+      "canonical": "Fleury's Algorithm (Eulerian Trail)",
+      "tier": "schooler",
+      "aliases": [
+        "fleury's algorithm",
+        "fleury algorithm"
+      ],
+      "detail": "Constructs an Eulerian circuit/trail by never crossing a bridge unless no other edge remains!"
     }
   ]
 }

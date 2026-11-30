@@ -328,6 +328,40 @@
         "lcm"
       ],
       "detail": "Greatest common divisor and least common multiple — computed in O(log n) by Euclid's algorithm!"
+    },
+    {
+      "canonical": "Order of an Integer Modulo n (ord_n(a))",
+      "tier": "too_clever",
+      "aliases": [
+        "order of an integer modulo n",
+        "multiplicative order"
+      ],
+      "detail": "Smallest positive k with a^k ≡ 1 (mod n) — always divides φ(n)!"
+    },
+    {
+      "canonical": "Carmichael Function (λ(n))",
+      "tier": "schooler",
+      "aliases": [
+        "carmichael function"
+      ],
+      "detail": "Exponent of (ℤ/nℤ)* — smallest m such that a^m ≡ 1 (mod n) for all coprime a!"
+    },
+    {
+      "canonical": "Primitive Root Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "primitive root theorem modulo prime powers"
+      ],
+      "detail": "(ℤ/nℤ)* is cyclic if and only if n ∈ {1, 2, 4, p^k, 2p^k} for an odd prime p!"
+    },
+    {
+      "canonical": "Fermat's Sum of Two Squares Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "sum of two squares theorem",
+        "fermat two squares"
+      ],
+      "detail": "An odd prime p = x² + y² if and only if p ≡ 1 (mod 4)!"
     }
   ],
   "stripSuffixes": [

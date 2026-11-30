@@ -273,6 +273,46 @@
         "painleve equations"
       ],
       "detail": "Six nonlinear 2nd-order ODEs whose movable singularities are ONLY poles — the nonlinear special functions of modern physics!"
+    },
+    {
+      "canonical": "Clairaut's Equation (y = xy' + f(y'))",
+      "tier": "rare",
+      "aliases": [
+        "clairaut's equation",
+        "clairaut equation"
+      ],
+      "detail": "First-order ODE whose general solution is a family of lines with a singular envelope solution!"
+    },
+    {
+      "canonical": "Sturm–Liouville Problem",
+      "tier": "schooler",
+      "aliases": [
+        "sturm-liouville problem",
+        "sturm liouville"
+      ],
+      "detail": "Self-adjoint second-order boundary-value eigenvalue problem yielding orthogonal eigenfunctions!"
+    },
+    {
+      "canonical": "Airy Equation (y'' − xy = 0)",
+      "tier": "rare",
+      "aliases": [
+        "airy equation"
+      ],
+      "detail": "Simplest turning-point ODE transitioning smoothly from oscillation (x < 0) to exponential decay (x > 0)!"
+    },
+    {
+      "canonical": "Method of Characteristics",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Reduces first-order PDEs to ODEs along characteristic curves!"
+    },
+    {
+      "canonical": "Telegrapher's Equation",
+      "tier": "rare",
+      "aliases": [
+        "telegraphers equation"
+      ],
+      "detail": "Damped wave PDE modeling voltage and current along electrical transmission lines!"
     }
   ],
   "stripSuffixes": [

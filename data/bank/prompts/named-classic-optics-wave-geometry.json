@@ -397,6 +397,41 @@
         "reflection principle"
       ],
       "detail": "Shortest path touching a line reflects the destination across the line!"
+    },
+    {
+      "canonical": "Heron's Reflection Principle",
+      "tier": "plankton",
+      "aliases": [
+        "heron reflection principle",
+        "heron's problem"
+      ],
+      "detail": "Light minimizes path length by making angle of incidence equal angle of reflection!"
+    },
+    {
+      "canonical": "Lloyd's Mirror",
+      "tier": "rare",
+      "aliases": [
+        "lloyds mirror"
+      ],
+      "detail": "Grazing-incidence mirror interferometer demonstrating the π phase shift upon reflection!"
+    },
+    {
+      "canonical": "Cornu Spiral (Euler / Fresnel Spiral)",
+      "tier": "rare",
+      "aliases": [
+        "cornu spiral",
+        "euler spiral"
+      ],
+      "detail": "Clothoid curve of Fresnel integrals (C(t), S(t)) visualizing knife-edge optical diffraction!"
+    },
+    {
+      "canonical": "Fagnano Billiard Orbit (Orthic Triangle)",
+      "tier": "deep_cut",
+      "aliases": [
+        "fagnano billiard orbit",
+        "fagnano orbit"
+      ],
+      "detail": "Periodic 3-bounce billiard trajectory in an acute triangle — the orthic triangle minimizes perimeter!"
     }
   ],
   "stripSuffixes": [

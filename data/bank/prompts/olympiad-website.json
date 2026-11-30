@@ -548,6 +548,25 @@
         "nrich.maths.org"
       ],
       "detail": "Cambridge's free library of rich problem-solving tasks and STEP/olympiad prep!"
+    },
+    {
+      "canonical": "Mathematics Stack Exchange (math.stackexchange.com)",
+      "tier": "plankton",
+      "aliases": [
+        "math stack exchange",
+        "mathematics stack exchange",
+        "math.se",
+        "mse"
+      ],
+      "detail": "Massive Q&A community for olympiad, undergraduate, and competition math!"
+    },
+    {
+      "canonical": "PlanetMath",
+      "tier": "rare",
+      "aliases": [
+        "planetmath.org"
+      ],
+      "detail": "Collaborative free math encyclopedia written in LaTeX by mathematicians!"
     }
   ]
 }

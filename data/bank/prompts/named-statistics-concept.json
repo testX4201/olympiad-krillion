@@ -2,7 +2,7 @@
   "id": "named-statistics-concept",
   "pack": "theorems",
   "dailySlot": "theory",
-  "title": "Name a statistics concept, test, or estimator",
+  "title": "Name a classic concept, summary statistic, test, or estimator in statistics",
   "scopeNote": "Core statistics terms, hypothesis tests, and metrics (mean, median, p-value, t-test, chi-squared test, linear regression, confidence interval, etc.).",
   "placeholder": "e.g. p-value or Chi-squared test",
   "matchMode": "text",
@@ -70,7 +70,11 @@
       "tier": "schooler",
       "detail": "Goodness-of-fit or independence test for categorical counts.",
       "aliases": [
-        "Chi-square test"
+        "Chi-square test",
+        "Chi-Square Test",
+        "chi-squared",
+        "goodness of fit",
+        "test of independence"
       ]
     },
     {
@@ -118,7 +122,10 @@
       "detail": "Choosing parameters maximizing the probability of the observed sample.",
       "aliases": [
         "MLE",
-        "Maximum likelihood"
+        "Maximum likelihood",
+        "Maximum Likelihood",
+        "mle",
+        "maximum likelihood estimation"
       ]
     },
     {
@@ -160,7 +167,10 @@
       "tier": "deep_cut",
       "detail": "AIC = 2k - 2 ln(L) balancing goodness-of-fit and model complexity.",
       "aliases": [
-        "AIC"
+        "AIC",
+        "Akaike Information Criterion (AIC)",
+        "akaike information criterion",
+        "aic"
       ]
     },
     {
@@ -235,6 +245,210 @@
         "var(x)"
       ],
       "detail": "Expected squared deviation E[(X − μ)²] = E[X²] − (E[X])² measuring spread!"
+    },
+    {
+      "canonical": "Range",
+      "tier": "plankton",
+      "aliases": [
+        "max minus min"
+      ],
+      "detail": "Difference between largest and smallest observations."
+    },
+    {
+      "canonical": "Quartile",
+      "tier": "plankton",
+      "aliases": [
+        "percentile",
+        "quantile",
+        "five-number summary"
+      ],
+      "detail": "Cut points dividing sorted data into four equal 25% quarters!"
+    },
+    {
+      "canonical": "Outlier",
+      "tier": "plankton",
+      "aliases": [
+        "anomaly",
+        "extreme value"
+      ],
+      "detail": "Observation lying unusually far from the bulk of the distribution."
+    },
+    {
+      "canonical": "Residual",
+      "tier": "plankton",
+      "aliases": [
+        "prediction error",
+        "observed minus predicted"
+      ],
+      "detail": "e_i = y_i − ŷ_i — difference between actual value and regression prediction!"
+    },
+    {
+      "canonical": "Significance Level",
+      "tier": "plankton",
+      "aliases": [
+        "alpha",
+        "0.05 threshold"
+      ],
+      "detail": "Pre-chosen cutoff α (often 0.05) below which we reject H_0!"
+    },
+    {
+      "canonical": "Type I Error",
+      "tier": "plankton",
+      "aliases": [
+        "false positive",
+        "alpha error"
+      ],
+      "detail": "Rejecting a TRUE null hypothesis (false alarm!)."
+    },
+    {
+      "canonical": "Type II Error",
+      "tier": "plankton",
+      "aliases": [
+        "false negative",
+        "beta error"
+      ],
+      "detail": "Failing to reject a FALSE null hypothesis (missed real effect!)."
+    },
+    {
+      "canonical": "Statistical Power",
+      "tier": "too_clever",
+      "aliases": [
+        "1 - beta",
+        "power of a test"
+      ],
+      "detail": "Probability 1 − β of correctly detecting a true effect!"
+    },
+    {
+      "canonical": "Degrees of Freedom",
+      "tier": "too_clever",
+      "aliases": [
+        "df",
+        "n - 1"
+      ],
+      "detail": "Number of independent free values left after imposing parameter constraints!"
+    },
+    {
+      "canonical": "Skewness",
+      "tier": "plankton",
+      "aliases": [
+        "right-skewed",
+        "left-skewed",
+        "kurtosis"
+      ],
+      "detail": "Asymmetry of a distribution's tails (pulls the mean away from the median!)."
+    },
+    {
+      "canonical": "Sampling Bias",
+      "tier": "plankton",
+      "aliases": [
+        "selection bias",
+        "convenience sample",
+        "random sampling"
+      ],
+      "detail": "Systematic distortion when a sample does not represent the target population!"
+    },
+    {
+      "canonical": "Bootstrapping",
+      "tier": "schooler",
+      "aliases": [
+        "bootstrap resampling"
+      ],
+      "detail": "Bradley Efron's computer-age method: resample your own data WITH replacement to estimate standard errors!"
+    },
+    {
+      "canonical": "Bonferroni Correction",
+      "tier": "schooler",
+      "aliases": [
+        "multiple testing correction",
+        "p-hacking fix"
+      ],
+      "detail": "Divide α by m when running m simultaneous tests so false positives don't explode!"
+    },
+    {
+      "canonical": "Bessel's Correction",
+      "tier": "rare",
+      "aliases": [
+        "divide by n - 1"
+      ],
+      "detail": "Dividing sample variance by n − 1 instead of n makes s² an UNBIASED estimator of σ²!"
+    },
+    {
+      "canonical": "Cramér-Rao Lower Bound",
+      "tier": "deep_cut",
+      "aliases": [
+        "fisher information bound"
+      ],
+      "detail": "Fundamental information-theoretic lower bound on the variance of ANY unbiased estimator!"
+    },
+    {
+      "canonical": "Welch's t-Test",
+      "tier": "too_clever",
+      "aliases": [
+        "welch t test",
+        "welchs t-test"
+      ],
+      "detail": "Unequal-variance two-sample t-test using the Welch–Satterthwaite degrees of freedom!"
+    },
+    {
+      "canonical": "Mann–Whitney U Test (Wilcoxon Rank-Sum)",
+      "tier": "schooler",
+      "aliases": [
+        "mann-whitney u test",
+        "mann whitney u test"
+      ],
+      "detail": "Non-parametric rank test comparing whether one distribution is stochastically greater than another!"
+    },
+    {
+      "canonical": "Kruskal–Wallis Test",
+      "tier": "schooler",
+      "aliases": [
+        "kruskal-wallis test",
+        "kruskal wallis test"
+      ],
+      "detail": "Non-parametric rank-based extension of Mann–Whitney U to three or more independent groups!"
+    },
+    {
+      "canonical": "Kolmogorov–Smirnov Test (KS Test)",
+      "tier": "schooler",
+      "aliases": [
+        "kolmogorov-smirnov test",
+        "ks test"
+      ],
+      "detail": "Non-parametric test using max |F_n(x) − F(x)| to compare empirical and reference CDFs!"
+    },
+    {
+      "canonical": "Shapiro–Wilk Test",
+      "tier": "schooler",
+      "aliases": [
+        "shapiro-wilk test"
+      ],
+      "detail": "High-power test for whether a sample comes from a normal distribution!"
+    },
+    {
+      "canonical": "Tukey's HSD (Honestly Significant Difference)",
+      "tier": "rare",
+      "aliases": [
+        "tukey's hsd",
+        "tukeys hsd"
+      ],
+      "detail": "Post-hoc pairwise comparison test controlling family-wise error rate after ANOVA!"
+    },
+    {
+      "canonical": "Levene's Test",
+      "tier": "rare",
+      "aliases": [
+        "levene test"
+      ],
+      "detail": "Robust test for equality of variances across groups using absolute deviations from the group center!"
+    },
+    {
+      "canonical": "Durbin–Watson Statistic",
+      "tier": "rare",
+      "aliases": [
+        "durbin-watson statistic",
+        "durbin watson"
+      ],
+      "detail": "Detects lag-1 autocorrelation in regression residuals (value near 2 means no autocorrelation)!"
     }
   ],
   "stripSuffixes": [

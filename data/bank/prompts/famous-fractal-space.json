@@ -234,6 +234,15 @@
       "tier": "krillion",
       "detail": "3D spherical-coordinate analog of the Mandelbrot set.",
       "aliases": []
+    },
+    {
+      "canonical": "Roman Surface (Steiner's Roman Surface)",
+      "tier": "deep_cut",
+      "aliases": [
+        "roman surface",
+        "steiner roman surface"
+      ],
+      "detail": "Self-intersecting immersion of the real projective plane ℝP² into ℝ³ with tetrahedral symmetry!"
     }
   ],
   "stripSuffixes": [

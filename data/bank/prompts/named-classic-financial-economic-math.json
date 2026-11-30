@@ -287,6 +287,64 @@
         "equivalent martingale measure"
       ],
       "detail": "Changes drift of Brownian motion into a risk-neutral martingale measure — mathematical backbone of quantitative finance!"
+    },
+    {
+      "canonical": "Binomial Options Pricing Model (Cox–Ross–Rubinstein)",
+      "tier": "schooler",
+      "aliases": [
+        "binomial options pricing model",
+        "binomial tree model"
+      ],
+      "detail": "Discrete-time lattice pricing options by backward induction — converges to Black–Scholes!"
+    },
+    {
+      "canonical": "Risk-Neutral Valuation",
+      "tier": "schooler",
+      "aliases": [
+        "risk-neutral pricing"
+      ],
+      "detail": "No-arbitrage pricing as discounted expected payoff under the unique martingale measure Q!"
+    },
+    {
+      "canonical": "Modigliani–Miller Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "modigliani-miller theorem",
+        "mm theorem"
+      ],
+      "detail": "In frictionless markets, a firm's total value is independent of its debt-to-equity capital structure!"
+    },
+    {
+      "canonical": "Fisher Equation (1 + i = (1 + r)(1 + π))",
+      "tier": "too_clever",
+      "aliases": [
+        "fisher equation"
+      ],
+      "detail": "Relates nominal interest rate i, real interest rate r, and inflation rate π!"
+    },
+    {
+      "canonical": "Gordon Growth Model (P = D₁ / (r − g))",
+      "tier": "too_clever",
+      "aliases": [
+        "gordon growth model",
+        "dividend discount model"
+      ],
+      "detail": "Geometric-series valuation of a stock whose dividends grow at constant rate g < r!"
+    },
+    {
+      "canonical": "Macaulay Duration",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Present-value weighted average time until a bond's cash flows are received!"
+    },
+    {
+      "canonical": "Bond Convexity",
+      "tier": "rare",
+      "aliases": [
+        "convexity (bond)",
+        "convexity"
+      ],
+      "detail": "Second derivative of bond price with respect to yield — captures curvature beyond duration!"
     }
   ],
   "stripSuffixes": [

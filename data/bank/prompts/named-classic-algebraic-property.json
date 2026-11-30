@@ -284,6 +284,21 @@
         "log-concavity"
       ],
       "detail": "a_k² ≥ a_{k−1} a_{k+1} — satisfied by binomial coefficients, Stirling numbers, and matroid f-vectors!"
+    },
+    {
+      "canonical": "Superadditive",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "f(x + y) ≥ f(x) + f(y) for all x, y in the domain!"
+    },
+    {
+      "canonical": "Trichotomous (Law of Trichotomy)",
+      "tier": "too_clever",
+      "aliases": [
+        "trichotomous",
+        "trichotomy"
+      ],
+      "detail": "For any two elements x, y, exactly one of x < y, x = y, or x > y holds!"
     }
   ]
 }

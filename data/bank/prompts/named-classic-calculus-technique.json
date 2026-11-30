@@ -265,6 +265,31 @@
         "mellin transform master theorem"
       ],
       "detail": "Reads off ∫_0^∞ x^{s−1} f(x) dx directly from the alternating Taylor coefficients of f!"
+    },
+    {
+      "canonical": "Reduction Formula (Recursive Integration by Parts)",
+      "tier": "too_clever",
+      "aliases": [
+        "reduction formula"
+      ],
+      "detail": "Expresses ∫ sin^n(x) dx or ∫ x^n e^x dx in terms of lower powers n − 1 or n − 2!"
+    },
+    {
+      "canonical": "Stolz–Cesàro Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "stolz-cesaro theorem",
+        "stolz cesaro"
+      ],
+      "detail": "Discrete L'Hôpital's rule for evaluating tricky sequence limits!"
+    },
+    {
+      "canonical": "Riemann Sum Limit Technique",
+      "tier": "too_clever",
+      "aliases": [
+        "riemann sum limit"
+      ],
+      "detail": "Converts (1/n) Σ f(k/n) into the definite integral ∫₀¹ f(x) dx!"
     }
   ],
   "stripSuffixes": [

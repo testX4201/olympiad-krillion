@@ -271,6 +271,36 @@
         "entangled multiprover interactive proofs"
       ],
       "detail": "2020 breakthrough: entangled quantum provers can verify ANY recursively enumerable problem — even the Halting Problem (disproving Connes' Embedding Conjecture!)!"
+    },
+    {
+      "canonical": "O(n^{1.585}) (Karatsuba Multiplication)",
+      "tier": "schooler",
+      "aliases": [
+        "o(n^1.585)",
+        "o(n^{1.585})",
+        "o(n^log2(3))"
+      ],
+      "detail": "Divide-and-conquer integer multiplication using 3 half-size products instead of 4: O(n^{log₂ 3})!"
+    },
+    {
+      "canonical": "O(n^{2.807}) (Strassen Matrix Multiplication)",
+      "tier": "schooler",
+      "aliases": [
+        "o(n^2.807)",
+        "o(n^{2.807})",
+        "o(n^log2(7))"
+      ],
+      "detail": "2×2 block matrix multiplication in 7 multiplications instead of 8: O(n^{log₂ 7})!"
+    },
+    {
+      "canonical": "O(2^{√n}) (Sub-Exponential Time)",
+      "tier": "rare",
+      "aliases": [
+        "o(2^{sqrt(n)})",
+        "o(2^sqrt(n))",
+        "subexponential"
+      ],
+      "detail": "Faster than any c^n exponential yet slower than polynomial — appears in planar graphs and integer factoring!"
     }
   ],
   "stripSuffixes": [

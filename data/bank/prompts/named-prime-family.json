@@ -230,6 +230,16 @@
         "circular primes"
       ],
       "detail": "Prime that stays prime under every cyclic rotation of its digits (e.g. 197, 719, 971)!"
+    },
+    {
+      "canonical": "Truncatable Prime (Left / Right Truncatable)",
+      "tier": "too_clever",
+      "aliases": [
+        "truncatable prime",
+        "left-truncatable prime",
+        "right-truncatable prime"
+      ],
+      "detail": "Prime that stays prime as you strip digits from the left or right (largest right-truncatable in base 10 is 73939133)!"
     }
   ]
 }

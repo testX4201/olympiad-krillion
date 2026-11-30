@@ -302,6 +302,32 @@
         "sos dp"
       ],
       "detail": "Computes F[mask] = Σ_{sub ⊆ mask} A[sub] for all 2^n bitmasks in O(n 2^n) time!"
+    },
+    {
+      "canonical": "Parallel Binary Search",
+      "tier": "rare",
+      "aliases": [
+        "pbs"
+      ],
+      "detail": "Answers Q offline threshold queries simultaneously in O((N + Q) log N) via a single divide-and-conquer pass!"
+    },
+    {
+      "canonical": "Slope Trick (Convex Piecewise-Linear DP)",
+      "tier": "rare",
+      "aliases": [
+        "slope trick"
+      ],
+      "detail": "Maintains breakpoints of a convex DP function in two priority queues for O(n log n) transitions!"
+    },
+    {
+      "canonical": "Rerooting Technique (Tree DP Rerooting)",
+      "tier": "schooler",
+      "aliases": [
+        "rerooting",
+        "rerooting technique",
+        "rerooting dp"
+      ],
+      "detail": "Computes tree DP for every node as root in O(n) via one bottom-up and one top-down DFS!"
     }
   ],
   "stripSuffixes": [

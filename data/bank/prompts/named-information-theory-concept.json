@@ -222,6 +222,64 @@
         "syndrome"
       ],
       "detail": "Linear-code decoding via parity-check syndrome H y^T = H e^T to locate the error pattern!"
+    },
+    {
+      "canonical": "Viterbi Algorithm",
+      "tier": "schooler",
+      "aliases": [
+        "viterbi decoding"
+      ],
+      "detail": "Dynamic programming algorithm finding the most likely hidden state sequence / convolutional code path!"
+    },
+    {
+      "canonical": "Burrows–Wheeler Transform (BWT)",
+      "tier": "schooler",
+      "aliases": [
+        "burrows-wheeler transform",
+        "bwt"
+      ],
+      "detail": "Reversible block-sorting permutation clustering repeated characters for bzip2 and DNA indexing!"
+    },
+    {
+      "canonical": "Reed–Muller Code",
+      "tier": "rare",
+      "aliases": [
+        "reed-muller code",
+        "reed muller"
+      ],
+      "detail": "Low-degree multivariate polynomial error-correcting codes used on NASA's Mariner 9 Mars mission!"
+    },
+    {
+      "canonical": "Berlekamp–Massey Algorithm",
+      "tier": "rare",
+      "aliases": [
+        "berlekamp-massey algorithm",
+        "berlekamp massey"
+      ],
+      "detail": "Finds the shortest linear recurrence (LFSR) generating a sequence in O(n²) — decodes BCH/Reed-Solomon codes!"
+    },
+    {
+      "canonical": "Gilbert–Varshamov Bound",
+      "tier": "rare",
+      "aliases": [
+        "gilbert-varshamov bound",
+        "gv bound"
+      ],
+      "detail": "Greedy sphere-packing lower bound guaranteeing existence of good error-correcting codes!"
+    },
+    {
+      "canonical": "Plotkin Bound",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Upper bound on code size when minimum Hamming distance exceeds half the block length!"
+    },
+    {
+      "canonical": "Elias Gamma Coding",
+      "tier": "rare",
+      "aliases": [
+        "elias gamma"
+      ],
+      "detail": "Universal prefix-free binary code for positive integers using 2⌊log₂ n⌋ + 1 bits!"
     }
   ],
   "stripSuffixes": [

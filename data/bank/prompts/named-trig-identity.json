@@ -398,6 +398,12 @@
         "napiers analogies"
       ],
       "detail": "Four half-angle identities relating sides and angles of any spherical triangle!"
+    },
+    {
+      "canonical": "Prosthaphaeresis Identities",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Sum-to-product trig formulas sin A + sin B = 2 sin((A+B)/2) cos((A−B)/2)!"
     }
   ]
 }
