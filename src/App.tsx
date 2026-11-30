@@ -134,7 +134,7 @@ export default function App() {
         setTimed={setRandomTimed}
         onBack={goHome}
         onPlaySingle={(p) => startDive([p], randomTimed, false, `Drill: ${p.title}`)}
-        onPlayPack={(pack, label) => startDive(getPackDive(prompts, pack), randomTimed, false, label)}
+        onPlayPack={(pack, label) => startDive(getRandomDive(getPackDive(prompts, pack), 7), randomTimed, false, label)}
       />
     );
   } else if (view.kind === 'play') {

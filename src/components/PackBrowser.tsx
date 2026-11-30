@@ -65,7 +65,7 @@ export default function PackBrowser({ prompts, stats, initialPack, timed, setTim
         </div>
         {filter && (
           <button className="btn btn-ink btn-sm" onClick={() => onPlayPack(filter, `${PACK_LABELS[filter] ?? filter} Pack`)}>
-            Play {PACK_LABELS[filter] ?? filter} Pack
+            Play 7 from {PACK_LABELS[filter] ?? filter}
           </button>
         )}
       </div>
