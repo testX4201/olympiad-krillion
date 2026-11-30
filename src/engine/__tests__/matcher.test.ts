@@ -424,5 +424,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('power_of_eight'), '16384').status).toBe('rejected');
     expect(matchAnswer(numPrompt('sum_of_three_powers_of_two'), '42').status).toBe('accepted');
     expect(matchAnswer(numPrompt('sum_of_three_powers_of_two'), '43').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_nine'), '59049').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_nine'), '19683').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('repunit'), '111111').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('repunit'), '111112').status).toBe('rejected');
   });
 });

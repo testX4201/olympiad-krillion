@@ -1579,4 +1579,29 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = 2^${a} + 2^${m} + 2^${c} (${b}₂).`);
     },
   },
+
+  power_of_nine: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 9 start at 9^0 = 1 (1, 9, 81, 729, 6561, …).');
+      let x = n, k = 0n;
+      while (x % 9n === 0n) { x /= 9n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 9.`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 6n ? 'too_clever' : k <= 9n ? 'schooler' : k <= 14n ? 'rare' : k <= 22n ? 'deep_cut' : 'krillion';
+      return yes(tier, `9^${k} = 3^${2n * k} = ${n}.`);
+    },
+  },
+
+  repunit: {
+    arity: 1, max: 10n ** 40n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Base-10 repunits R_k = (10^k − 1)/9 start at 1 (1, 11, 111, 1111, …).');
+      const s = n.toString();
+      if (s.split('').some(ch => ch !== '1')) return no(`${n} is not a base-10 repunit (all digits must be 1).`);
+      const k = s.length;
+      const repPrime = k === 2 || k === 19 || k === 23;
+      const tier: Tier = k <= 4 ? 'plankton' : k <= 8 ? 'too_clever' : k <= 14 ? 'schooler' : k <= 20 ? 'rare' : k <= 28 ? 'deep_cut' : 'krillion';
+      return yes(tier, `R_${k} = (10^${k} − 1)/9 (${k} ones${repPrime ? ' — repunit PRIME!' : ''}).`);
+    },
+  },
 };

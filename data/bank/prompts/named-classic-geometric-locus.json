@@ -1,0 +1,266 @@
+{
+  "id": "named-classic-geometric-locus",
+  "title": "Name a classic geometric locus (set of points satisfying a condition)",
+  "scopeNote": "Named loci from Circle, Perpendicular Bisector, and Angle Bisector to Ellipse, Parabola, Circle of Apollonius, Radical Axis, and Cycloid.",
+  "placeholder": "e.g. Circle, Perpendicular Bisector, Angle Bisector, Parabola, Circle of Apollonius...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Circle",
+      "tier": "plankton",
+      "aliases": [
+        "fixed distance from point"
+      ],
+      "detail": "Locus of points in the plane at a fixed distance r from center O."
+    },
+    {
+      "canonical": "Perpendicular Bisector",
+      "tier": "plankton",
+      "aliases": [
+        "mediatrix"
+      ],
+      "detail": "Locus of points equidistant from two fixed points A and B!"
+    },
+    {
+      "canonical": "Angle Bisector",
+      "tier": "plankton",
+      "aliases": [
+        "bisector"
+      ],
+      "detail": "Locus of points equidistant from two intersecting lines!"
+    },
+    {
+      "canonical": "Parallel Line",
+      "tier": "plankton",
+      "aliases": [
+        "parallel lines"
+      ],
+      "detail": "Locus of points at a fixed distance d from a given line."
+    },
+    {
+      "canonical": "Parabola",
+      "tier": "plankton",
+      "aliases": [
+        "equidistant from focus and directrix"
+      ],
+      "detail": "Locus of points equidistant from a fixed focus F and directrix line ℓ!"
+    },
+    {
+      "canonical": "Ellipse",
+      "tier": "plankton",
+      "aliases": [
+        "constant sum of distances"
+      ],
+      "detail": "Locus of points with constant SUM of distances PF_1 + PF_2 = 2a!"
+    },
+    {
+      "canonical": "Hyperbola",
+      "tier": "plankton",
+      "aliases": [
+        "constant difference of distances"
+      ],
+      "detail": "Locus of points with constant DIFFERENCE |PF_1 − PF_2| = 2a!"
+    },
+    {
+      "canonical": "Circle of Apollonius",
+      "tier": "too_clever",
+      "aliases": [
+        "apollonius circle",
+        "apollonian circle"
+      ],
+      "detail": "Locus of points with constant RATIO of distances PA / PB = k (k ≠ 1)!"
+    },
+    {
+      "canonical": "Radical Axis",
+      "tier": "too_clever",
+      "aliases": [
+        "power line"
+      ],
+      "detail": "Locus of points with EQUAL power (equal tangent lengths!) to two circles!"
+    },
+    {
+      "canonical": "Thales Circle",
+      "tier": "plankton",
+      "aliases": [
+        "semicircle locus",
+        "90 degree locus"
+      ],
+      "detail": "Locus of points P such that ∠APB = 90° is the circle with diameter AB!"
+    },
+    {
+      "canonical": "Inscribed Arc",
+      "tier": "too_clever",
+      "aliases": [
+        "constant angle locus",
+        "capable arc"
+      ],
+      "detail": "Locus of points seeing segment AB under a constant angle θ is two circular arcs!"
+    },
+    {
+      "canonical": "Sphere",
+      "tier": "plankton",
+      "aliases": [
+        "3d fixed distance"
+      ],
+      "detail": "Locus of 3D points at fixed distance r from center O."
+    },
+    {
+      "canonical": "Plane",
+      "tier": "plankton",
+      "aliases": [
+        "perpendicular bisecting plane"
+      ],
+      "detail": "Locus of 3D points equidistant from two fixed points A and B."
+    },
+    {
+      "canonical": "Cylinder",
+      "tier": "plankton",
+      "aliases": [
+        "circular cylinder"
+      ],
+      "detail": "Locus of 3D points at fixed distance r from a line."
+    },
+    {
+      "canonical": "Midline",
+      "tier": "plankton",
+      "aliases": [
+        "locus of midpoints"
+      ],
+      "detail": "Locus of midpoints of segments joining a fixed point to a line (or between two parallel lines)."
+    },
+    {
+      "canonical": "Cycloid",
+      "tier": "too_clever",
+      "aliases": [
+        "rolling wheel locus"
+      ],
+      "detail": "Locus of a point on the rim of a circle rolling along a straight line — brachistochrone AND tautochrone!"
+    },
+    {
+      "canonical": "Cardioid",
+      "tier": "too_clever",
+      "aliases": [
+        "heart curve"
+      ],
+      "detail": "Locus of a point on a circle rolling around an equal-sized fixed circle!"
+    },
+    {
+      "canonical": "Lemniscate of Bernoulli",
+      "tier": "schooler",
+      "aliases": [
+        "lemniscate",
+        "figure eight locus"
+      ],
+      "detail": "Locus of points whose PRODUCT of distances to (±a, 0) equals a²!"
+    },
+    {
+      "canonical": "Cassini Oval",
+      "tier": "schooler",
+      "aliases": [
+        "cassinian oval"
+      ],
+      "detail": "Locus of points with constant PRODUCT of distances PF_1 · PF_2 = c²!"
+    },
+    {
+      "canonical": "Involute",
+      "tier": "schooler",
+      "aliases": [
+        "unwinding string locus"
+      ],
+      "detail": "Locus traced by the taut end of a string unwinding from a curve."
+    },
+    {
+      "canonical": "Evolute",
+      "tier": "schooler",
+      "aliases": [
+        "locus of centers of curvature"
+      ],
+      "detail": "Locus of all centers of curvature of a smooth plane curve."
+    },
+    {
+      "canonical": "Pedal Curve",
+      "tier": "schooler",
+      "aliases": [
+        "locus of feet of perpendiculars"
+      ],
+      "detail": "Locus of feet of perpendiculars dropped from a fixed point onto all tangents of a curve!"
+    },
+    {
+      "canonical": "Orthoptic Circle",
+      "tier": "schooler",
+      "aliases": [
+        "director circle",
+        "monge circle"
+      ],
+      "detail": "Locus of points from which two tangents to an ellipse/hyperbola meet at 90°!"
+    },
+    {
+      "canonical": "Cissoid of Diocles",
+      "tier": "rare",
+      "aliases": [
+        "cissoid"
+      ],
+      "detail": "Classical Greek locus constructed to double the cube!"
+    },
+    {
+      "canonical": "Conchoid of Nicomedes",
+      "tier": "rare",
+      "aliases": [
+        "conchoid"
+      ],
+      "detail": "Classical Greek locus constructed to trisect any angle!"
+    },
+    {
+      "canonical": "Caustic",
+      "tier": "schooler",
+      "aliases": [
+        "catacaustic",
+        "coffee cup cardioid"
+      ],
+      "detail": "Envelope of light rays reflected by a curved mirror (the bright cusp inside a coffee mug!)."
+    },
+    {
+      "canonical": "Deltoid",
+      "tier": "rare",
+      "aliases": [
+        "steiner hypocycloid"
+      ],
+      "detail": "Envelope of all Simson lines of a triangle — 3-cusped hypocycloid!"
+    },
+    {
+      "canonical": "Astroid",
+      "tier": "schooler",
+      "aliases": [
+        "falling ladder envelope",
+        "4-cusped hypocycloid"
+      ],
+      "detail": "Envelope of a sliding ladder leaning against a wall: x^{2/3} + y^{2/3} = L^{2/3}!"
+    },
+    {
+      "canonical": "Limaçon of Pascal",
+      "tier": "rare",
+      "aliases": [
+        "limacon"
+      ],
+      "detail": "r = a + b cos θ — pedal curve of a circle with respect to any point!"
+    },
+    {
+      "canonical": "Neuberg Cubic",
+      "tier": "deep_cut",
+      "aliases": [
+        "locus of isogonal points"
+      ],
+      "detail": "Locus of points P such that P, its isogonal conjugate P*, and circumcenter O are collinear!"
+    },
+    {
+      "canonical": "Thomson Cubic",
+      "tier": "krillion",
+      "aliases": [
+        "locus of circumconic centers"
+      ],
+      "detail": "Famous triangle cubic locus passing through I, G, O, H, and the three excenters!"
+    }
+  ]
+}
