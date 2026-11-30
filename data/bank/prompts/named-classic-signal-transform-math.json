@@ -1,0 +1,268 @@
+{
+  "id": "named-classic-signal-transform-math",
+  "title": "Name a classic mathematical transform, filter, or signal-processing concept",
+  "scopeNote": "Transforms & signal math (e.g. Fourier Transform, FFT, Fourier Series, Laplace Transform, Z-Transform, Convolution, Nyquist-Shannon Sampling, Wavelet Transform, DCT, NTT, Kalman Filter, Dirac Delta, Parseval's Theorem).",
+  "placeholder": "e.g. Fourier Transform, FFT, Laplace Transform, Convolution, Nyquist-Shannon, Wavelet Transform, Kalman Filter...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Fourier Transform",
+      "tier": "plankton",
+      "aliases": [
+        "continuous fourier transform",
+        "ft"
+      ],
+      "detail": "Decomposes ANY time-domain signal into its pure frequency spectrum!"
+    },
+    {
+      "canonical": "Discrete Fourier Transform",
+      "tier": "plankton",
+      "aliases": [
+        "dft"
+      ],
+      "detail": "Evaluates a polynomial at all n-th roots of unity ω^k!"
+    },
+    {
+      "canonical": "Fast Fourier Transform",
+      "tier": "plankton",
+      "aliases": [
+        "fft",
+        "cooley-tukey"
+      ],
+      "detail": "Cooley-Tukey divide-and-conquer slashing DFT & polynomial multiplication from O(n²) down to O(n log n)!"
+    },
+    {
+      "canonical": "Fourier Series",
+      "tier": "plankton",
+      "aliases": [
+        "trigonometric series"
+      ],
+      "detail": "Represents any periodic function as an infinite sum of sines and cosines!"
+    },
+    {
+      "canonical": "Laplace Transform",
+      "tier": "plankton",
+      "aliases": [
+        "s-domain transform"
+      ],
+      "detail": "∫_0^∞ f(t) e^{−st} dt — turns differentiation into multiplying by s!"
+    },
+    {
+      "canonical": "Z-Transform",
+      "tier": "too_clever",
+      "aliases": [
+        "discrete laplace transform"
+      ],
+      "detail": "Discrete-time twin of Laplace Transform (literally a generating function in z⁻¹!)!"
+    },
+    {
+      "canonical": "Convolution",
+      "tier": "plankton",
+      "aliases": [
+        "discrete convolution",
+        "f * g"
+      ],
+      "detail": "(f * g)(t) = ∫ f(τ) g(t − τ) dτ — polynomial multiplication, blurring images, and summing independent random variables!"
+    },
+    {
+      "canonical": "Convolution Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "fourier convolution theorem"
+      ],
+      "detail": "Fourier Transform converts messy convolution into simple pointwise multiplication!"
+    },
+    {
+      "canonical": "Nyquist-Shannon Sampling Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "nyquist rate",
+        "sampling theorem",
+        "nyquist frequency",
+        "nyquist-shannon"
+      ],
+      "detail": "You can reconstruct a band-limited signal PERFECTLY if you sample at ≥ 2× its highest frequency!"
+    },
+    {
+      "canonical": "Aliasing",
+      "tier": "plankton",
+      "aliases": [
+        "wagon-wheel effect"
+      ],
+      "detail": "High frequencies impersonating lower frequencies when sampled below the Nyquist rate!"
+    },
+    {
+      "canonical": "Wavelet Transform",
+      "tier": "too_clever",
+      "aliases": [
+        "haar wavelet",
+        "daubechies wavelet",
+        "wavelets"
+      ],
+      "detail": "Localized time-AND-frequency basis (powers JPEG 2000 and gravitational-wave detection!)!"
+    },
+    {
+      "canonical": "Discrete Cosine Transform",
+      "tier": "too_clever",
+      "aliases": [
+        "dct"
+      ],
+      "detail": "Real-valued cosine sibling of DFT powering JPEG images and MP3/AAC audio compression!"
+    },
+    {
+      "canonical": "Number Theoretic Transform",
+      "tier": "too_clever",
+      "aliases": [
+        "ntt"
+      ],
+      "detail": "Exact zero-floating-point FFT modulo a prime like 998244353 = 119 × 2²³ + 1 — competitive programming legend!"
+    },
+    {
+      "canonical": "Walsh-Hadamard Transform",
+      "tier": "schooler",
+      "aliases": [
+        "fwht",
+        "xor convolution"
+      ],
+      "detail": "Fast O(n log n) transform for bitwise XOR, AND, and OR convolutions!"
+    },
+    {
+      "canonical": "Low-Pass Filter",
+      "tier": "plankton",
+      "aliases": [
+        "high-pass filter",
+        "band-pass filter"
+      ],
+      "detail": "Lets slow frequencies pass while attenuating high-frequency noise (or vice versa)!"
+    },
+    {
+      "canonical": "Kalman Filter",
+      "tier": "too_clever",
+      "aliases": [
+        "optimal state estimation"
+      ],
+      "detail": "Recursive Bayesian linear-Gaussian tracker — guided the Apollo spacecraft to the Moon!"
+    },
+    {
+      "canonical": "Dirac Delta Function",
+      "tier": "plankton",
+      "aliases": [
+        "unit impulse",
+        "impulse function"
+      ],
+      "detail": "Infinitely tall, zero-width spike with total area 1 — identity element of convolution!"
+    },
+    {
+      "canonical": "Heaviside Step Function",
+      "tier": "plankton",
+      "aliases": [
+        "unit step function"
+      ],
+      "detail": "0 for t < 0 and 1 for t ≥ 0 — antiderivative of the Dirac Delta!"
+    },
+    {
+      "canonical": "Impulse Response",
+      "tier": "too_clever",
+      "aliases": [
+        "transfer function",
+        "lti system"
+      ],
+      "detail": "A linear time-invariant system's response to a single Dirac impulse completely determines its output for EVERY input!"
+    },
+    {
+      "canonical": "Parseval's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "plancherel's theorem",
+        "energy conservation fourier"
+      ],
+      "detail": "Total signal energy ∫ |f(t)|² dt is IDENTICAL in time domain and frequency domain!"
+    },
+    {
+      "canonical": "Spectrogram",
+      "tier": "plankton",
+      "aliases": [
+        "short-time fourier transform",
+        "stft"
+      ],
+      "detail": "Sliding-window Fourier heatmap visualizing how audio frequencies evolve over time!"
+    },
+    {
+      "canonical": "Autocorrelation",
+      "tier": "too_clever",
+      "aliases": [
+        "cross-correlation"
+      ],
+      "detail": "Measures how strongly a signal correlates with a time-shifted copy of itself (finds hidden periodicity!)!"
+    },
+    {
+      "canonical": "Bode Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "frequency response plot"
+      ],
+      "detail": "Log-frequency magnitude and phase graph diagnosing filter resonance and control-system stability!"
+    },
+    {
+      "canonical": "Gibbs Phenomenon",
+      "tier": "too_clever",
+      "aliases": [
+        "fourier overshoot"
+      ],
+      "detail": "Persistent ~9% ringing overshoot of Fourier partial sums right next to any jump discontinuity!"
+    },
+    {
+      "canonical": "Uncertainty Principle (Signal)",
+      "tier": "too_clever",
+      "aliases": [
+        "time-frequency uncertainty",
+        "gabor limit"
+      ],
+      "detail": "A nonzero signal CANNOT be sharply localized in both time AND frequency simultaneously!"
+    },
+    {
+      "canonical": "Radon Transform",
+      "tier": "schooler",
+      "aliases": [
+        "ct scan transform",
+        "filtered backprojection"
+      ],
+      "detail": "Integrates a 2D function along all straight lines — inverting it creates medical CT scans!"
+    },
+    {
+      "canonical": "Hilbert Transform",
+      "tier": "schooler",
+      "aliases": [
+        "analytic signal"
+      ],
+      "detail": "Shifts every frequency component by 90° to extract instantaneous amplitude and phase!"
+    },
+    {
+      "canonical": "Mellin Transform",
+      "tier": "rare",
+      "aliases": [
+        "multiplicative fourier transform"
+      ],
+      "detail": "Scale-invariant transform ∫_0^∞ f(x) x^{s−1} dx connecting the Gamma and Riemann Zeta functions!"
+    },
+    {
+      "canonical": "Hankel Transform",
+      "tier": "deep_cut",
+      "aliases": [
+        "fourier-bessel transform"
+      ],
+      "detail": "Radially symmetric 2D Fourier Transform expressed with Bessel functions J_ν!"
+    },
+    {
+      "canonical": "Compressed Sensing",
+      "tier": "krillion",
+      "aliases": [
+        "l1 sparse recovery",
+        "candes-tao"
+      ],
+      "detail": "Candès-Romberg-Tao-Donoho breakthrough: reconstruct sparse signals EXACTLY far below the Nyquist rate via L¹ minimization!"
+    }
+  ]
+}

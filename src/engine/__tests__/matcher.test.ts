@@ -578,5 +578,11 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('fourth_power_minus_one'), '256').status).toBe('rejected');
     expect(matchAnswer(numPrompt('fifty_four_divisors'), '7200').status).toBe('accepted');
     expect(matchAnswer(numPrompt('fifty_four_divisors'), '7201').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('fourth_power_plus_two'), '83').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('fourth_power_plus_two'), '84').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('fourth_power_minus_two'), '79').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('fourth_power_minus_two'), '80').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sixty_four_divisors'), '7560').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sixty_four_divisors'), '7561').status).toBe('rejected');
   });
 });
