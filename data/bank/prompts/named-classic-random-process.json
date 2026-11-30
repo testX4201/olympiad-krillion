@@ -107,7 +107,8 @@
       "canonical": "Branching Process",
       "tier": "schooler",
       "aliases": [
-        "galton-watson process"
+        "galton-watson process",
+        "galton-watson branching process"
       ],
       "detail": "Models family-name or epidemic survival: dies out with probability 1 iff mean offspring μ ≤ 1!"
     },

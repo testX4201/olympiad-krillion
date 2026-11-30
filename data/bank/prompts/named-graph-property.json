@@ -254,6 +254,14 @@
       "tier": "deep_cut",
       "aliases": [],
       "detail": "Non-Hamiltonian graph where deleting ANY single vertex makes it Hamiltonian (smallest is the Petersen graph)!"
+    },
+    {
+      "canonical": "Block Graph (Clique Tree)",
+      "tier": "rare",
+      "aliases": [
+        "block graph"
+      ],
+      "detail": "Graph in which every biconnected component (block) is a complete clique!"
     }
   ],
   "stripSuffixes": [

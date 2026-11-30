@@ -308,6 +308,38 @@
         "odd days"
       ],
       "detail": "Counting days mod 7 across centuries (100 yrs = 5, 200 = 3, 300 = 1, 400 = 0 odd days)!"
+    },
+    {
+      "canonical": "Golden Number (Metonic Cycle Year)",
+      "tier": "rare",
+      "aliases": [
+        "golden number"
+      ],
+      "detail": "(Year mod 19) + 1 — indexes the 19-year lunar-solar Metonic cycle for Easter computus!"
+    },
+    {
+      "canonical": "Epact (Age of the Moon on Jan 1)",
+      "tier": "deep_cut",
+      "aliases": [
+        "epact"
+      ],
+      "detail": "Excess of the solar year over 12 lunar months (~11 days), used in Gregorian Easter tables!"
+    },
+    {
+      "canonical": "28-Year Solar Cycle",
+      "tier": "schooler",
+      "aliases": [
+        "solar cycle"
+      ],
+      "detail": "Julian calendar repeats exact day-of-week alignments every 4 × 7 = 28 years!"
+    },
+    {
+      "canonical": "Clock Angle Formula (|30H − 5.5M|)",
+      "tier": "plankton",
+      "aliases": [
+        "clock angle formula"
+      ],
+      "detail": "Instant angle in degrees between the hour and minute hands at H:M!"
     }
   ],
   "stripSuffixes": [

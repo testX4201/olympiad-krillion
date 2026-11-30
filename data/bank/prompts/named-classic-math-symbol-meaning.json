@@ -345,6 +345,49 @@
         "existential quantifier"
       ],
       "detail": "Peano's flipped E asserting at least one element satisfies a predicate!"
+    },
+    {
+      "canonical": "Congruent (≅ / ≡)",
+      "tier": "plankton",
+      "aliases": [
+        "congruent"
+      ],
+      "detail": "Geometric congruence (same shape and size) or modular congruence!"
+    },
+    {
+      "canonical": "Similar (~)",
+      "tier": "plankton",
+      "aliases": [
+        "similar"
+      ],
+      "detail": "Geometric similarity (same angles, proportional sides) or asymptotic equivalence!"
+    },
+    {
+      "canonical": "Contour Integral (∮)",
+      "tier": "too_clever",
+      "aliases": [
+        "contour integral",
+        "closed line integral"
+      ],
+      "detail": "Integral around a closed loop in vector calculus or complex analysis!"
+    },
+    {
+      "canonical": "Product (∏)",
+      "tier": "plankton",
+      "aliases": [
+        "product",
+        "capital pi"
+      ],
+      "detail": "Iterated multiplication operator Π_{i=1}^n a_i!"
+    },
+    {
+      "canonical": "QED / Tombstone (∎ / □)",
+      "tier": "plankton",
+      "aliases": [
+        "qed",
+        "halmos tombstone"
+      ],
+      "detail": "Quod erat demonstrandum — marks the triumphant end of a proof!"
     }
   ]
 }

@@ -419,6 +419,15 @@
         "fermat interior extrema"
       ],
       "detail": "At any differentiable interior local max or min, f'(x) = 0!"
+    },
+    {
+      "canonical": "Cauchy–Hadamard Theorem (Radius of Convergence)",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy-hadamard theorem",
+        "cauchy hadamard"
+      ],
+      "detail": "1/R = limsup |a_n|^{1/n} gives the exact radius of convergence of any power series!"
     }
   ]
 }

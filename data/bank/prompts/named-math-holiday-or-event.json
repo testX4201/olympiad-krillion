@@ -276,6 +276,23 @@
         "imo"
       ],
       "detail": "Annual July global championship for high-school math students from 100+ countries."
+    },
+    {
+      "canonical": "Gathering for Gardner (G4G)",
+      "tier": "schooler",
+      "aliases": [
+        "gathering for gardner",
+        "g4g"
+      ],
+      "detail": "Biennial Atlanta celebration of recreational math, puzzles, magic, and Martin Gardner's legacy!"
+    },
+    {
+      "canonical": "Global Math Week (Exploding Dots)",
+      "tier": "too_clever",
+      "aliases": [
+        "global math week"
+      ],
+      "detail": "Worldwide October celebration reaching millions of students across 170+ countries!"
     }
   ]
 }

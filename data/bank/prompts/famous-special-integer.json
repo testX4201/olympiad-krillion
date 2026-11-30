@@ -207,6 +207,30 @@
         "1089"
       ],
       "detail": "Take any 3-digit abc (a > c), compute d = abc − cba, then d + rev(d) ALWAYS equals 1089!"
+    },
+    {
+      "canonical": "145 (= 1! + 4! + 5!, Factorion)",
+      "tier": "too_clever",
+      "aliases": [
+        "145"
+      ],
+      "detail": "One of only four base-10 factorions equal to the sum of the factorials of their digits!"
+    },
+    {
+      "canonical": "40585 (= 4! + 0! + 5! + 8! + 5!, Largest Factorion)",
+      "tier": "rare",
+      "aliases": [
+        "40585"
+      ],
+      "detail": "The largest of the four base-10 factorions (1, 2, 145, 40585)!"
+    },
+    {
+      "canonical": "284 (Partner of 220, Smallest Amicable Pair)",
+      "tier": "too_clever",
+      "aliases": [
+        "284"
+      ],
+      "detail": "Proper divisors of 284 sum to 220, and proper divisors of 220 sum to 284!"
     }
   ]
 }

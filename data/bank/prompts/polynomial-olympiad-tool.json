@@ -296,6 +296,33 @@
         "cyclotomic factorization"
       ],
       "detail": "Factors x^n − 1 into irreducible cyclotomic polynomials Φ_d(x) over ℚ!"
+    },
+    {
+      "canonical": "Finite Difference Method (Δ^k P(n))",
+      "tier": "too_clever",
+      "aliases": [
+        "finite difference method",
+        "finite differences"
+      ],
+      "detail": "The d-th forward difference of a degree-d polynomial is constant equal to d! · a_d!"
+    },
+    {
+      "canonical": "Rolle's Theorem Root Interlacing",
+      "tier": "schooler",
+      "aliases": [
+        "rolle's theorem",
+        "root interlacing"
+      ],
+      "detail": "Between any two real roots of P(x) lies a real root of P'(x) — forces real-rootedness and caps root counts!"
+    },
+    {
+      "canonical": "Gauss's Lemma for Polynomials",
+      "tier": "too_clever",
+      "aliases": [
+        "gauss's lemma for polynomials",
+        "gauss lemma"
+      ],
+      "detail": "A primitive integer polynomial irreducible over ℤ is also irreducible over ℚ!"
     }
   ],
   "stripSuffixes": [

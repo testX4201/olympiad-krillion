@@ -320,6 +320,59 @@
         "river current problem"
       ],
       "detail": "Classic rate problem with speed v + c downstream and v − c upstream!"
+    },
+    {
+      "canonical": "Newton's Cows (Grazing Field Problem)",
+      "tier": "schooler",
+      "aliases": [
+        "newton's cows",
+        "newtons cows",
+        "grazing field problem"
+      ],
+      "detail": "Isaac Newton's classic grass-growing rate problem from 'Arithmetica Universalis'!"
+    },
+    {
+      "canonical": "Ferry Boat Problem",
+      "tier": "schooler",
+      "aliases": [
+        "two ferries problem"
+      ],
+      "detail": "Two ferries crossing a river meet 720 yards from one shore and 400 yards from the other — find the river width in one line!"
+    },
+    {
+      "canonical": "Ladder Around a Corner (Hallway Problem)",
+      "tier": "too_clever",
+      "aliases": [
+        "ladder around a corner"
+      ],
+      "detail": "Longest rigid ladder that turns a right-angle hallway of widths a and b: (a^{2/3} + b^{2/3})^{3/2}!"
+    },
+    {
+      "canonical": "Monkey and the Coconuts",
+      "tier": "schooler",
+      "aliases": [
+        "monkey and coconuts"
+      ],
+      "detail": "Five sailors divide a pile of coconuts overnight, each giving one extra to a monkey!"
+    },
+    {
+      "canonical": "Burning Ropes Time Measurement (45-Minute Fuse)",
+      "tier": "plankton",
+      "aliases": [
+        "burning ropes time measurement",
+        "burning ropes",
+        "two ropes 45 minutes"
+      ],
+      "detail": "Light rope A at both ends and rope B at one end to measure 45 minutes using non-uniform 1-hour ropes!"
+    },
+    {
+      "canonical": "Bridge Crossing at Night (Torch Problem)",
+      "tier": "plankton",
+      "aliases": [
+        "bridge crossing at night",
+        "bridge and torch problem"
+      ],
+      "detail": "Four people (1, 2, 5, 10 min) cross a dark bridge in 17 minutes — not 19!"
     }
   ],
   "stripSuffixes": [

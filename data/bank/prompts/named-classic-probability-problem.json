@@ -293,6 +293,15 @@
       "tier": "schooler",
       "aliases": [],
       "detail": "Estimating total population N from maximum observed serial number m: N̂ = m + m/k − 1!"
+    },
+    {
+      "canonical": "ABRACADABRA Problem (Martingale Typing Monkey)",
+      "tier": "schooler",
+      "aliases": [
+        "abracadabra problem",
+        "abracadabra"
+      ],
+      "detail": "Expected number of uniform random letters until spelling ABRACADABRA is 26¹¹ + 26⁴ + 26 — solved cleanly by optional stopping!"
     }
   ],
   "matchMode": "text",

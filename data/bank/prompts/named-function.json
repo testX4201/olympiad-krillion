@@ -482,6 +482,24 @@
         "first chebyshev function"
       ],
       "detail": "Prime-counting weight function — PNT is equivalent to θ(x) ~ x!"
+    },
+    {
+      "canonical": "Ramanujan Tau Function (τ(n))",
+      "tier": "rare",
+      "aliases": [
+        "ramanujan tau function",
+        "tau function"
+      ],
+      "detail": "Fourier coefficients of the discriminant modular form Δ(q) = q Π(1 − q^n)²⁴!"
+    },
+    {
+      "canonical": "Integer Partition Function (p(n))",
+      "tier": "plankton",
+      "aliases": [
+        "integer partition function",
+        "partition function"
+      ],
+      "detail": "Counts ways to write n as an unordered sum of positive integers — governed by Euler's pentagonal number theorem!"
     }
   ]
 }

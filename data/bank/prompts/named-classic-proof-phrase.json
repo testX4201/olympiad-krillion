@@ -276,6 +276,67 @@
         "vibes proof"
       ],
       "detail": "Skipping technical ε-δ or boundary details hoping the reader's intuition fills the gap!"
+    },
+    {
+      "canonical": "TFAE (The Following Are Equivalent)",
+      "tier": "plankton",
+      "aliases": [
+        "tfae",
+        "the following are equivalent"
+      ],
+      "detail": "Standard shorthand introducing a cycle of equivalent conditions (1) ⇒ (2) ⇒ … ⇒ (1)!"
+    },
+    {
+      "canonical": "NTS (Need To Show)",
+      "tier": "plankton",
+      "aliases": [
+        "nts",
+        "need to show"
+      ],
+      "detail": "Olympiad write-up abbreviation stating the next subgoal!"
+    },
+    {
+      "canonical": "STS (Suffices To Show)",
+      "tier": "plankton",
+      "aliases": [
+        "sts",
+        "suffices to show"
+      ],
+      "detail": "Olympiad write-up abbreviation for a clean reduction step!"
+    },
+    {
+      "canonical": "Contrapositive (¬Q ⇒ ¬P)",
+      "tier": "plankton",
+      "aliases": [
+        "contrapositive",
+        "by contrapositive"
+      ],
+      "detail": "Logically equivalent formulation of P ⇒ Q!"
+    },
+    {
+      "canonical": "Sufficiency (⇐ Direction)",
+      "tier": "plankton",
+      "aliases": [
+        "sufficiency"
+      ],
+      "detail": "Proving that the condition is enough to guarantee the conclusion!"
+    },
+    {
+      "canonical": "Necessity (⇒ Direction)",
+      "tier": "plankton",
+      "aliases": [
+        "necessity"
+      ],
+      "detail": "Proving that the condition must hold whenever the conclusion holds!"
+    },
+    {
+      "canonical": "Assume to the Contrary",
+      "tier": "plankton",
+      "aliases": [
+        "assume the contrary",
+        "for the sake of contradiction"
+      ],
+      "detail": "Opening line of every proof by contradiction!"
     }
   ]
 }
