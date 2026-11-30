@@ -108,7 +108,8 @@
       "aliases": [
         "order mod n",
         "ord_n(a)",
-        "order modulo n"
+        "order modulo n",
+        "order of element mod n"
       ],
       "detail": "Smallest positive k with a^k ≡ 1 (mod n) — always divides φ(n)!"
     },

@@ -220,7 +220,8 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bbin\b/gi, 'binary')
     .replace(/\bptrs\b/gi, 'pointers')
     .replace(/\bmin\b/gi, 'minimum')
-    .replace(/\bmax\b/gi, 'maximum');
+    .replace(/\bmax\b/gi, 'maximum')
+    .replace(/\bcal\b/gi, 'calendar');
   const altIn = normalizeText(expandedRaw);
   const altInProb = /\bprob\b/i.test(rawInput) ? normalizeText(expandedRaw.replace(/\bprobability\b/gi, 'problem')) : '';
   const colonPrefix = rawInput.includes(':') ? normalizeText(expandedRaw.split(':')[0]) : '';

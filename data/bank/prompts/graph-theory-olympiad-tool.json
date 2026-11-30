@@ -294,6 +294,15 @@
         "maximum matching"
       ],
       "detail": "Disjoint edge sets pairing vertices (Hall's Marriage, König's, Tutte's theorems)!"
+    },
+    {
+      "canonical": "Prüfer Code (Prüfer Sequence)",
+      "tier": "schooler",
+      "aliases": [
+        "prufer code",
+        "prufer sequence"
+      ],
+      "detail": "Bijection between labeled trees on n vertices and sequences of length n − 2 (proving Cayley's n^{n-2} formula)!"
     }
   ],
   "stripSuffixes": [

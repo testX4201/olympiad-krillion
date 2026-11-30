@@ -607,6 +607,16 @@
         "because"
       ],
       "detail": "Three-dot proof shorthand ∴ ('therefore') and ∵ ('because')!"
+    },
+    {
+      "canonical": "Gradient / Del / Nabla (∇)",
+      "tier": "plankton",
+      "aliases": [
+        "gradient",
+        "nabla",
+        "del"
+      ],
+      "detail": "Vector of partial derivatives pointing in the direction of steepest ascent!"
     }
   ]
 }

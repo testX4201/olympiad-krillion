@@ -371,6 +371,14 @@
         "silverman sequence"
       ],
       "detail": "A001462: 1, 2, 2, 3, 3, 4, 4, 4, 5, … — a(n) is the number of times n appears in the sequence!"
+    },
+    {
+      "canonical": "Eulerian Numbers",
+      "tier": "rare",
+      "aliases": [
+        "eulerian number"
+      ],
+      "detail": "A(n, k) counts permutations of {1..n} with exactly k ascents!"
     }
   ]
 }

@@ -217,6 +217,14 @@
       "tier": "too_clever",
       "aliases": [],
       "detail": "Fast probabilistic strong-pseudoprime test used everywhere in cryptography!"
+    },
+    {
+      "canonical": "Weierstrass M-Test",
+      "tier": "schooler",
+      "aliases": [
+        "weierstrass m test"
+      ],
+      "detail": "If |f_n(x)| ≤ M_n and Σ M_n < ∞, then Σ f_n(x) converges uniformly and absolutely!"
     }
   ]
 }

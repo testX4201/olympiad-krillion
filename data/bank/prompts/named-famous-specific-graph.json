@@ -337,6 +337,23 @@
       "tier": "plankton",
       "aliases": [],
       "detail": "Two vertex parts of sizes m and n with all mn edges between them!"
+    },
+    {
+      "canonical": "Desargues Graph (GP(10, 3))",
+      "tier": "rare",
+      "aliases": [
+        "desargues graph"
+      ],
+      "detail": "20-vertex 3-regular symmetric bipartite graph representing the Desargues configuration!"
+    },
+    {
+      "canonical": "Möbius-Kantor Graph (GP(8, 3))",
+      "tier": "deep_cut",
+      "aliases": [
+        "mobius-kantor graph",
+        "moebius-kantor graph"
+      ],
+      "detail": "16-vertex 3-regular symmetric graph of the Möbius-Kantor configuration!"
     }
   ],
   "stripSuffixes": [
