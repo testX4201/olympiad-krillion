@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ArrowLeft, Infinity as InfinityIcon, Timer } from 'lucide-react';
+import { ArrowLeft, Infinity as InfinityIcon, Search, Timer } from 'lucide-react';
 import type { Prompt } from '../engine/types';
 import { TIER_META } from '../engine/types';
 import type { KrillionStats } from '../engine/storage';
@@ -22,11 +22,31 @@ const PACK_LABELS: Record<string, string> = {
 
 export default function PackBrowser({ prompts, stats, initialPack, timed, setTimed, onPlaySingle, onPlayPack, onBack }: Props) {
   const [filter, setFilter] = useState<string | null>(initialPack);
+  const [query, setQuery] = useState('');
+
+  const packCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const p of prompts) {
+      const k = p.pack === 'theory' ? 'theorems' : p.pack;
+      counts[k] = (counts[k] ?? 0) + 1;
+    }
+    return counts;
+  }, [prompts]);
+
   const visible = useMemo(() => {
-    if (filter === 'theorems') return prompts.filter(p => p.pack === 'theorems' || p.pack === 'theory');
-    if (filter) return prompts.filter(p => p.pack === filter);
-    return prompts;
-  }, [prompts, filter]);
+    let list = prompts;
+    if (filter === 'theorems') list = list.filter(p => p.pack === 'theorems' || p.pack === 'theory');
+    else if (filter) list = list.filter(p => p.pack === filter);
+    const q = query.trim().toLowerCase();
+    if (q) {
+      list = list.filter(p =>
+        p.title.toLowerCase().includes(q) ||
+        p.scopeNote.toLowerCase().includes(q) ||
+        p.id.toLowerCase().includes(q)
+      );
+    }
+    return list;
+  }, [prompts, filter, query]);
 
   return (
     <div className="page">
@@ -36,7 +56,7 @@ export default function PackBrowser({ prompts, stats, initialPack, timed, setTim
       <div className="browser-controls">
         {Object.entries(PACK_LABELS).map(([pk, lbl]) => (
           <button key={pk} className={'filter-pill' + (filter === pk ? ' active' : '')} onClick={() => setFilter(filter === pk ? null : pk)}>
-            {lbl}
+            {lbl} <span className="pill-count">{packCounts[pk] ?? 0}</span>
           </button>
         ))}
         <div className="seg" style={{ marginLeft: 'auto' }}>
@@ -49,6 +69,20 @@ export default function PackBrowser({ prompts, stats, initialPack, timed, setTim
           </button>
         )}
       </div>
+      <div className="browser-search">
+        <Search size={14} strokeWidth={1.75} className="browser-search-icon" />
+        <input
+          type="text"
+          className="browser-search-input"
+          value={query}
+          onChange={e => setQuery(e.target.value)}
+          placeholder={`Search ${prompts.length} prompts (e.g. prime, triangle, IMO, game)…`}
+          aria-label="Search prompts"
+        />
+        {query && (
+          <button className="browser-search-clear" onClick={() => setQuery('')} aria-label="Clear search">×</button>
+        )}
+      </div>
       <div className="prompt-list">
         {visible.map(p => {
           const best = stats.bestTiers[p.id];
@@ -57,7 +91,7 @@ export default function PackBrowser({ prompts, stats, initialPack, timed, setTim
               <div className="prompt-row-main">
                 <div className="prompt-row-title"><MathText text={p.title} /></div>
                 <div className="prompt-row-sub">
-                  {p.answers.length.toLocaleString()} answers · {p.pack === 'theory' ? 'Theorems & Theory' : (PACK_LABELS[p.pack] ?? p.pack)}{p.featuredClassic ? ' · classic' : ''}
+                  {p.matchMode === 'number' ? '∞ answers' : `${p.answers.length.toLocaleString()} answers`} · {p.pack === 'theory' ? 'Theorems & Theory' : (PACK_LABELS[p.pack] ?? p.pack)}{p.featuredClassic ? ' · classic' : ''}
                 </div>
               </div>
               {best && <span className="best-stamp" data-tier={best}>{TIER_META[best].label}</span>}
@@ -65,6 +99,11 @@ export default function PackBrowser({ prompts, stats, initialPack, timed, setTim
             </div>
           );
         })}
+        {visible.length === 0 && (
+          <div className="card prompt-row" style={{ justifyContent: 'center', color: 'var(--ink-muted)' }}>
+            No prompts match "{query}".
+          </div>
+        )}
       </div>
     </div>
   );

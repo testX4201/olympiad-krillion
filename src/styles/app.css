@@ -600,7 +600,25 @@ a { color: inherit; }
 .ledger-detail { padding: 14px 0 4px 32px; }
 
 /* ============ PackBrowser ============ */
-.browser-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 16px 0 20px; }
+.browser-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 16px 0 12px; }
+.pill-count { opacity: 0.65; font-size: 11px; margin-left: 3px; font-family: var(--font-mono); }
+.browser-search {
+  position: relative; display: flex; align-items: center; margin-bottom: 16px;
+}
+.browser-search-icon {
+  position: absolute; left: 13px; color: var(--ink-muted); pointer-events: none;
+}
+.browser-search-input {
+  width: 100%; padding: 9px 34px 9px 36px; border-radius: 10px;
+  border: 1.5px solid var(--border); background: var(--panel); color: var(--ink);
+  backdrop-filter: blur(12px); font-size: 13.5px; outline: none; transition: border-color 0.13s;
+}
+.browser-search-input:focus { border-color: var(--ink-secondary); }
+.browser-search-clear {
+  position: absolute; right: 10px; background: none; border: none; color: var(--ink-muted);
+  font-size: 16px; line-height: 1; padding: 2px 6px; cursor: pointer;
+}
+.browser-search-clear:hover { color: var(--ink); }
 .filter-pill {
   border: 1.5px solid var(--border); background: var(--panel); color: var(--ink-secondary);
   backdrop-filter: blur(12px);
