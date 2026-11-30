@@ -242,7 +242,31 @@
         "shakes"
       ],
       "detail": "10 nanoseconds (nuclear physics unit, 'two shakes of a lamb's tail')."
+    },
+    {
+      "canonical": "Watt",
+      "tier": "too_clever",
+      "aliases": [
+        "w"
+      ],
+      "detail": "SI unit of power (1 J/s)."
+    },
+    {
+      "canonical": "Pascal",
+      "tier": "too_clever",
+      "aliases": [
+        "pa"
+      ],
+      "detail": "SI unit of pressure (1 N/m²)."
+    },
+    {
+      "canonical": "Weber",
+      "tier": "rare",
+      "aliases": [
+        "wb"
+      ],
+      "detail": "SI unit of magnetic flux."
     }
   ],
-  "matchMode": "fuzzy"
+  "matchMode": "text"
 }

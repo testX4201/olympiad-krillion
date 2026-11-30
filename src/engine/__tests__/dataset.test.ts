@@ -105,4 +105,14 @@ describe('end-to-end matches on real data', () => {
       }
     }
   });
+
+  it('every prompt has a valid matchMode and accepts its first canonical answer', () => {
+    const validModes = new Set(['text', 'person', 'problem', 'country', 'city', 'host_year', 'number', 'imosl_code', 'imo_code', 'usamo_code']);
+    for (const p of prompts) {
+      expect(validModes.has(p.matchMode), `${p.id} invalid matchMode ${p.matchMode}`).toBe(true);
+      const first = p.answers[0];
+      const r = matchAnswer(p, first.canonical, lookup);
+      expect(r?.status, `${p.id}: ${first.canonical}`).toBe('accepted');
+    }
+  });
 });

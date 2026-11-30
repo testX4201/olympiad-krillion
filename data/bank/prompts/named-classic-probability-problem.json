@@ -44,7 +44,8 @@
       "tier": "too_clever",
       "aliases": [
         "buffon needle",
-        "buffon's noodle"
+        "buffon's noodle",
+        "buffon's needle problem"
       ],
       "detail": "Dropping a needle on lined paper estimates π via 2L/(πd)."
     },
@@ -241,7 +242,16 @@
         "partial derangements"
       ],
       "detail": "Number of permutations of n elements with exactly k fixed points."
+    },
+    {
+      "canonical": "Bertrand's Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "bertrand paradox",
+        "random chord paradox"
+      ],
+      "detail": "Three natural ways to pick a random chord of a circle give probabilities 1/2, 1/3, and 1/4!"
     }
   ],
-  "matchMode": "fuzzy"
+  "matchMode": "text"
 }
