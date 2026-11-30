@@ -1,0 +1,193 @@
+{
+  "id": "named-symmetry-tiling",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a tiling, tessellation, or symmetry concept",
+  "scopeNote": "Plane tilings, symmetry groups, and geometric decomposition patterns (square tiling, Penrose tiling, wallpaper group, Voronoi diagram, etc.).",
+  "placeholder": "e.g. Penrose tiling or Wallpaper group",
+  "matchMode": "text",
+  "sourceLabel": "Discrete Geometry & Symmetry",
+  "answers": [
+    {
+      "canonical": "Square Tiling",
+      "tier": "plankton",
+      "detail": "Regular {4,4} grid tiling of the plane.",
+      "aliases": [
+        "Square grid"
+      ]
+    },
+    {
+      "canonical": "Hexagonal Tiling",
+      "tier": "plankton",
+      "detail": "Honeycomb {6,3} regular tiling of the plane.",
+      "aliases": [
+        "Honeycomb tiling"
+      ]
+    },
+    {
+      "canonical": "Triangular Tiling",
+      "tier": "plankton",
+      "detail": "Regular {3,6} tiling by equilateral triangles."
+    },
+    {
+      "canonical": "Reflection Symmetry",
+      "tier": "plankton",
+      "detail": "Mirror / bilateral symmetry across a line or plane.",
+      "aliases": [
+        "Reflection",
+        "Mirror symmetry",
+        "Line symmetry"
+      ]
+    },
+    {
+      "canonical": "Rotational Symmetry",
+      "tier": "plankton",
+      "detail": "Invariance under rotation by 2pi/n.",
+      "aliases": [
+        "Rotation"
+      ]
+    },
+    {
+      "canonical": "Tessellation",
+      "tier": "too_clever",
+      "detail": "Covering a plane with tiles with no gaps or overlaps.",
+      "aliases": [
+        "Tiling"
+      ]
+    },
+    {
+      "canonical": "Penrose Tiling",
+      "tier": "too_clever",
+      "detail": "Famous aperiodic tiling of the plane with 5-fold local symmetry (kites/darts or rhombs).",
+      "aliases": [
+        "Penrose"
+      ]
+    },
+    {
+      "canonical": "Translational Symmetry",
+      "tier": "too_clever",
+      "detail": "Invariance under shifting by a lattice vector.",
+      "aliases": [
+        "Translation"
+      ]
+    },
+    {
+      "canonical": "Glide Reflection",
+      "tier": "schooler",
+      "detail": "Reflection across a line combined with translation along it."
+    },
+    {
+      "canonical": "Wallpaper Group",
+      "tier": "schooler",
+      "detail": "One of the 17 symmetry groups of periodic 2D patterns.",
+      "aliases": [
+        "Plane symmetry group"
+      ]
+    },
+    {
+      "canonical": "Frieze Group",
+      "tier": "schooler",
+      "detail": "One of the 7 symmetry groups of repeating 1D strip patterns."
+    },
+    {
+      "canonical": "Voronoi Diagram",
+      "tier": "schooler",
+      "detail": "Partition of the plane into regions closest to each seed point.",
+      "aliases": [
+        "Voronoi tessellation"
+      ]
+    },
+    {
+      "canonical": "Delaunay Triangulation",
+      "tier": "schooler",
+      "detail": "Dual of the Voronoi diagram maximizing the minimum angle."
+    },
+    {
+      "canonical": "Point Group",
+      "tier": "rare",
+      "detail": "Isometry group fixing at least one point (cyclic C_n and dihedral D_n in 2D)."
+    },
+    {
+      "canonical": "Aperiodic Tiling",
+      "tier": "rare",
+      "detail": "Non-periodic tiling from a tile set that admits no periodic tiling at all."
+    },
+    {
+      "canonical": "Cairo Pentagonal Tiling",
+      "tier": "rare",
+      "detail": "Dual of the snub square tiling, famously used on Cairo streets.",
+      "aliases": [
+        "Cairo tiling"
+      ]
+    },
+    {
+      "canonical": "Domino Tiling",
+      "tier": "rare",
+      "detail": "Tiling of a grid region by 1x2 dominoes (Aztec diamond, Kasteleyn theorem)."
+    },
+    {
+      "canonical": "Wang Tiles",
+      "tier": "deep_cut",
+      "detail": "Unit squares with colored edges that must match; tiling decision is undecidable."
+    },
+    {
+      "canonical": "Einstein Monotile",
+      "tier": "deep_cut",
+      "detail": "The 'Hat' / 'Spectre' single aperiodic monotile discovered in 2023.",
+      "aliases": [
+        "Hat tile",
+        "Spectre tile",
+        "Aperiodic monotile"
+      ]
+    },
+    {
+      "canonical": "Truchet Tiles",
+      "tier": "deep_cut",
+      "detail": "Square tiles decorated with non-rotationally-symmetric arcs creating maze patterns."
+    },
+    {
+      "canonical": "Space Group",
+      "tier": "deep_cut",
+      "detail": "One of the 230 3D crystallographic symmetry groups.",
+      "aliases": [
+        "Fedorov group"
+      ]
+    },
+    {
+      "canonical": "Ammann-Beenker Tiling",
+      "tier": "krillion",
+      "detail": "Aperiodic octagonal tiling with 8-fold symmetry."
+    },
+    {
+      "canonical": "Pinwheel Tiling",
+      "tier": "krillion",
+      "detail": "Conway & Radin's aperiodic tiling whose tiles appear in infinitely many orientations."
+    },
+    {
+      "canonical": "Crystallographic Restriction",
+      "tier": "krillion",
+      "detail": "Periodic 2D/3D lattices can only have 1, 2, 3, 4, or 6-fold rotational symmetry."
+    },
+    {
+      "canonical": "Checkerboard",
+      "tier": "plankton",
+      "detail": "Alternating two-colored square grid tiling (classic olympiad invariant).",
+      "aliases": [
+        "Chessboard tiling"
+      ]
+    },
+    {
+      "canonical": "Symmetry Group",
+      "tier": "too_clever",
+      "detail": "Group of all isometries mapping a figure onto itself."
+    },
+    {
+      "canonical": "Archimedean Tiling",
+      "tier": "rare",
+      "detail": "One of the 8 semiregular vertex-transitive tilings by two or more regular polygons.",
+      "aliases": [
+        "Semiregular tiling"
+      ]
+    }
+  ]
+}

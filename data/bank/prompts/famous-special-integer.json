@@ -1,0 +1,169 @@
+{
+  "id": "famous-special-integer",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a famous specific integer known for a mathematical property",
+  "scopeNote": "Iconic integers with math lore (0, 1, 2, 6, 28, 42, 137, 163, 561, 1729, 6174, 65537, 142857, 10^9+7, etc.).",
+  "placeholder": "e.g. 1729 or 6174",
+  "matchMode": "text",
+  "sourceLabel": "Number Lore",
+  "answers": [
+    {
+      "canonical": "0",
+      "tier": "plankton",
+      "detail": "Additive identity; zero.",
+      "aliases": [
+        "Zero"
+      ]
+    },
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "Multiplicative identity; neither prime nor composite.",
+      "aliases": [
+        "One"
+      ]
+    },
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "detail": "The only even prime number.",
+      "aliases": [
+        "Two"
+      ]
+    },
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "detail": "Smallest perfect number (1 + 2 + 3 = 6 = 3!).",
+      "aliases": [
+        "Six"
+      ]
+    },
+    {
+      "canonical": "42",
+      "tier": "plankton",
+      "detail": "5th Catalan number, pronic 6x7, sum of three cubes (-80538738812075974)^3 + ..., and pop-math legend."
+    },
+    {
+      "canonical": "1729",
+      "tier": "too_clever",
+      "detail": "Hardy-Ramanujan taxicab number: smallest sum of two positive cubes in two ways (1^3+12^3 = 9^3+10^3).",
+      "aliases": [
+        "Taxicab number"
+      ]
+    },
+    {
+      "canonical": "28",
+      "tier": "too_clever",
+      "detail": "Second perfect number (1 + 2 + 4 + 7 + 14)."
+    },
+    {
+      "canonical": "6174",
+      "tier": "too_clever",
+      "detail": "Kaprekar's constant for 4-digit numbers."
+    },
+    {
+      "canonical": "561",
+      "tier": "schooler",
+      "detail": "Smallest Carmichael number (3 x 11 x 17)."
+    },
+    {
+      "canonical": "137",
+      "tier": "schooler",
+      "detail": "33rd prime; approximate inverse of the fine-structure constant."
+    },
+    {
+      "canonical": "142857",
+      "tier": "schooler",
+      "detail": "Most famous cyclic number (repeating digits of 1/7)."
+    },
+    {
+      "canonical": "2520",
+      "tier": "schooler",
+      "detail": "lcm(1, 2, ..., 10) — smallest number divisible by 1 through 10."
+    },
+    {
+      "canonical": "496",
+      "tier": "schooler",
+      "detail": "Third perfect number (2^4 * 31)."
+    },
+    {
+      "canonical": "8128",
+      "tier": "schooler",
+      "detail": "Fourth perfect number (2^6 * 127)."
+    },
+    {
+      "canonical": "163",
+      "tier": "rare",
+      "detail": "Largest Heegner number; e^(pi sqrt(163)) is shockingly close to an integer!"
+    },
+    {
+      "canonical": "65537",
+      "tier": "rare",
+      "detail": "Largest known Fermat prime (2^16 + 1); regular 65537-gon is constructible."
+    },
+    {
+      "canonical": "1000000007",
+      "tier": "rare",
+      "detail": "10^9 + 7 — competitive programming's favorite prime modulus.",
+      "aliases": [
+        "10^9+7",
+        "10^9 + 7"
+      ]
+    },
+    {
+      "canonical": "998244353",
+      "tier": "rare",
+      "detail": "119 * 2^23 + 1 — NTT-friendly prime modulus in competitive programming."
+    },
+    {
+      "canonical": "73",
+      "tier": "rare",
+      "detail": "Sheldon prime: 21st prime, mirror 37 is 12th prime, binary 1001001 palindrome."
+    },
+    {
+      "canonical": "495",
+      "tier": "rare",
+      "detail": "Kaprekar's constant for 3-digit numbers."
+    },
+    {
+      "canonical": "196883",
+      "tier": "deep_cut",
+      "detail": "Smallest nontrivial representation dimension of the Monster group (Monstrous Moonshine: 196884 = 196883 + 1).",
+      "aliases": [
+        "196884"
+      ]
+    },
+    {
+      "canonical": "5040",
+      "tier": "deep_cut",
+      "detail": "7! — Plato's ideal city population, superior highly composite number with 60 divisors."
+    },
+    {
+      "canonical": "41",
+      "tier": "deep_cut",
+      "detail": "Euler's prime-generating polynomial n^2 + n + 41 gives 40 consecutive primes."
+    },
+    {
+      "canonical": "1093",
+      "tier": "deep_cut",
+      "detail": "Smallest Wieferich prime (1093^2 divides 2^1092 - 1)."
+    },
+    {
+      "canonical": "341",
+      "tier": "krillion",
+      "detail": "Smallest Fermat pseudoprime to base 2 (11 x 31)."
+    },
+    {
+      "canonical": "641",
+      "tier": "krillion",
+      "detail": "Euler's factor of the 5th Fermat number F_5 = 2^32 + 1 = 641 x 6700417."
+    },
+    {
+      "canonical": "8191",
+      "tier": "krillion",
+      "detail": "5th Mersenne prime (2^13 - 1); Mersenne's 2^8191 - 1 is famously composite."
+    }
+  ]
+}

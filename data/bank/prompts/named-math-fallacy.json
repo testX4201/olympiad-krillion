@@ -1,0 +1,169 @@
+{
+  "id": "named-math-fallacy",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a classic mathematical fallacy, proof bug, or statistical bias",
+  "scopeNote": "Classic mistakes in proofs, algebra, logic, or probability (division by zero, circular reasoning, gambler's fallacy, Simpson's paradox, etc.).",
+  "placeholder": "e.g. Division by zero or Gambler's fallacy",
+  "matchMode": "text",
+  "sourceLabel": "Proof Pitfalls & Logic",
+  "answers": [
+    {
+      "canonical": "Division by Zero",
+      "tier": "plankton",
+      "detail": "Classic hidden step behind '1 = 2' fake proofs.",
+      "aliases": [
+        "Dividing by zero"
+      ]
+    },
+    {
+      "canonical": "Circular Reasoning",
+      "tier": "plankton",
+      "detail": "Assuming the conclusion inside the proof (begging the question).",
+      "aliases": [
+        "Begging the question"
+      ]
+    },
+    {
+      "canonical": "Gambler's Fallacy",
+      "tier": "plankton",
+      "detail": "Believing past independent trials make the opposite outcome 'due'."
+    },
+    {
+      "canonical": "Freshman's Dream",
+      "tier": "too_clever",
+      "detail": "Mistakenly writing (a + b)^n = a^n + b^n (only valid mod p!)."
+    },
+    {
+      "canonical": "Extraneous Root",
+      "tier": "too_clever",
+      "detail": "Spurious solution introduced by squaring both sides or multiplying by zero.",
+      "aliases": [
+        "Extraneous solution"
+      ]
+    },
+    {
+      "canonical": "Affirming the Consequent",
+      "tier": "too_clever",
+      "detail": "Confusing P => Q with its converse Q => P."
+    },
+    {
+      "canonical": "Survivorship Bias",
+      "tier": "too_clever",
+      "detail": "Drawing conclusions from only the cases that survived selection (Abraham Wald's bombers)."
+    },
+    {
+      "canonical": "Missing Base Case",
+      "tier": "schooler",
+      "detail": "Induction without a valid base case — or jumping from n=1 to n=2 (all horses are the same color)."
+    },
+    {
+      "canonical": "All Horses Are the Same Color",
+      "tier": "schooler",
+      "detail": "Famous faulty induction step that breaks between n = 1 and n = 2.",
+      "aliases": [
+        "Horse paradox"
+      ]
+    },
+    {
+      "canonical": "Simpson's Paradox",
+      "tier": "schooler",
+      "detail": "A trend appearing in every subgroup reverses when the groups are combined."
+    },
+    {
+      "canonical": "Base Rate Fallacy",
+      "tier": "schooler",
+      "detail": "Ignoring prior probabilities when interpreting conditional test results."
+    },
+    {
+      "canonical": "Denying the Antecedent",
+      "tier": "schooler",
+      "detail": "Inferring (not Q) from (P => Q) and (not P)."
+    },
+    {
+      "canonical": "Proof by Example",
+      "tier": "schooler",
+      "detail": "Checking a few small cases and claiming a universal theorem holds."
+    },
+    {
+      "canonical": "Proof by Picture",
+      "tier": "rare",
+      "detail": "Relying on a misleading diagram (like the 'all triangles are isosceles' fallacy)."
+    },
+    {
+      "canonical": "All Triangles Are Isosceles",
+      "tier": "rare",
+      "detail": "Classic Euclidean diagram fallacy where an exterior intersection is drawn inside."
+    },
+    {
+      "canonical": "Prosecutor's Fallacy",
+      "tier": "rare",
+      "detail": "Confusing P(evidence | innocent) with P(innocent | evidence)."
+    },
+    {
+      "canonical": "Berkson's Paradox",
+      "tier": "rare",
+      "detail": "Spurious negative correlation induced by conditioning on a collider."
+    },
+    {
+      "canonical": "Illegal Limit Swap",
+      "tier": "deep_cut",
+      "detail": "Exchanging limit/sum/integral without uniform convergence or dominated convergence."
+    },
+    {
+      "canonical": "Missing Square Puzzle",
+      "tier": "deep_cut",
+      "detail": "Dissection fallacy hiding a tiny area-1 parallelogram along near-collinear slopes (5/13 vs 3/8)."
+    },
+    {
+      "canonical": "Proof by Intimidation",
+      "tier": "deep_cut",
+      "detail": "Claiming a non-obvious step is 'trivial' or 'left as an exercise'.",
+      "aliases": [
+        "Triviality fallacy"
+      ]
+    },
+    {
+      "canonical": "Will Rogers Phenomenon",
+      "tier": "krillion",
+      "detail": "Moving an element between two sets raises the average of BOTH sets."
+    },
+    {
+      "canonical": "Texas Sharpshooter Fallacy",
+      "tier": "krillion",
+      "detail": "Clustering noise after the fact and treating it as statistically significant."
+    },
+    {
+      "canonical": "Ecological Fallacy",
+      "tier": "krillion",
+      "detail": "Inferring individual-level relationships from group-level aggregates."
+    },
+    {
+      "canonical": "False Dichotomy",
+      "tier": "plankton",
+      "detail": "Presenting two options as exhaustive when more exist.",
+      "aliases": [
+        "False dilemma"
+      ]
+    },
+    {
+      "canonical": "Confirmation Bias",
+      "tier": "plankton",
+      "detail": "Favoring evidence that confirms a preconceived belief."
+    },
+    {
+      "canonical": "Regression to the Mean",
+      "tier": "schooler",
+      "detail": "Mistaking natural bounce-back after extreme measurements for a causal effect."
+    },
+    {
+      "canonical": "Multiple Comparisons",
+      "tier": "rare",
+      "detail": "Testing many hypotheses without correction (Bonferroni / p-hacking).",
+      "aliases": [
+        "Look-elsewhere effect",
+        "Jelly beans fallacy"
+      ]
+    }
+  ]
+}

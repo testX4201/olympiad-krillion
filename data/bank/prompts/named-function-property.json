@@ -1,0 +1,182 @@
+{
+  "id": "named-function-property",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named property or class of functions",
+  "scopeNote": "Function properties used in olympiad algebra, functional equations, and analysis (injective, surjective, continuous, monotone, convex, periodic, etc.).",
+  "placeholder": "e.g. Injective or Convex",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "function",
+    "functions",
+    "map"
+  ],
+  "sourceLabel": "Algebra & Analysis",
+  "answers": [
+    {
+      "canonical": "Continuous",
+      "tier": "plankton",
+      "detail": "Small changes in input produce small changes in output.",
+      "aliases": [
+        "Continuity"
+      ]
+    },
+    {
+      "canonical": "Injective",
+      "tier": "plankton",
+      "detail": "One-to-one: f(x) = f(y) implies x = y.",
+      "aliases": [
+        "One-to-one",
+        "One to one"
+      ]
+    },
+    {
+      "canonical": "Surjective",
+      "tier": "plankton",
+      "detail": "Onto: every element of the codomain is hit.",
+      "aliases": [
+        "Onto"
+      ]
+    },
+    {
+      "canonical": "Bijective",
+      "tier": "plankton",
+      "detail": "Both injective and surjective (invertible).",
+      "aliases": [
+        "Bijection"
+      ]
+    },
+    {
+      "canonical": "Even",
+      "tier": "plankton",
+      "detail": "f(-x) = f(x) for all x."
+    },
+    {
+      "canonical": "Odd",
+      "tier": "plankton",
+      "detail": "f(-x) = -f(x) for all x."
+    },
+    {
+      "canonical": "Monotone",
+      "tier": "too_clever",
+      "detail": "Entirely non-decreasing or non-increasing.",
+      "aliases": [
+        "Monotonic",
+        "Increasing",
+        "Decreasing"
+      ]
+    },
+    {
+      "canonical": "Periodic",
+      "tier": "too_clever",
+      "detail": "f(x + T) = f(x) for some nonzero period T."
+    },
+    {
+      "canonical": "Differentiable",
+      "tier": "too_clever",
+      "detail": "Has a derivative at every point in its domain."
+    },
+    {
+      "canonical": "Convex",
+      "tier": "too_clever",
+      "detail": "f(tx + (1-t)y) <= t f(x) + (1-t) f(y); Jensen's inequality applies.",
+      "aliases": [
+        "Concave"
+      ]
+    },
+    {
+      "canonical": "Bounded",
+      "tier": "schooler",
+      "detail": "|f(x)| <= M for some constant M over the domain."
+    },
+    {
+      "canonical": "Linear",
+      "tier": "schooler",
+      "detail": "f(ax + by) = a f(x) + b f(y)."
+    },
+    {
+      "canonical": "Additive",
+      "tier": "schooler",
+      "detail": "Satisfies Cauchy's functional equation f(x + y) = f(x) + f(y)."
+    },
+    {
+      "canonical": "Multiplicative",
+      "tier": "schooler",
+      "detail": "f(mn) = f(m)f(n) (for coprime m, n in number theory).",
+      "aliases": [
+        "Completely multiplicative"
+      ]
+    },
+    {
+      "canonical": "Involution",
+      "tier": "schooler",
+      "detail": "Self-inverse function satisfying f(f(x)) = x."
+    },
+    {
+      "canonical": "Idempotent",
+      "tier": "rare",
+      "detail": "Satisfies f(f(x)) = f(x)."
+    },
+    {
+      "canonical": "Lipschitz",
+      "tier": "rare",
+      "detail": "|f(x) - f(y)| <= L |x - y| for a global constant L.",
+      "aliases": [
+        "Lipschitz continuous"
+      ]
+    },
+    {
+      "canonical": "Uniformly Continuous",
+      "tier": "rare",
+      "detail": "Delta depends only on epsilon, not on the point x."
+    },
+    {
+      "canonical": "Smooth",
+      "tier": "rare",
+      "detail": "Infinitely differentiable (C^infinity)."
+    },
+    {
+      "canonical": "Analytic",
+      "tier": "rare",
+      "detail": "Locally given by a convergent power series."
+    },
+    {
+      "canonical": "Holomorphic",
+      "tier": "deep_cut",
+      "detail": "Complex-differentiable on an open subset of C."
+    },
+    {
+      "canonical": "Harmonic",
+      "tier": "deep_cut",
+      "detail": "Twice continuously differentiable with Laplacian Delta f = 0."
+    },
+    {
+      "canonical": "Subadditive",
+      "tier": "deep_cut",
+      "detail": "f(x + y) <= f(x) + f(y) (Fekete's lemma)."
+    },
+    {
+      "canonical": "Homogeneous",
+      "tier": "deep_cut",
+      "detail": "f(tx) = t^k f(x) for degree k."
+    },
+    {
+      "canonical": "Hölder Continuous",
+      "tier": "krillion",
+      "detail": "|f(x) - f(y)| <= C |x - y|^alpha.",
+      "aliases": [
+        "Holder continuous"
+      ]
+    },
+    {
+      "canonical": "Measurable",
+      "tier": "krillion",
+      "detail": "Preimages of measurable sets are measurable."
+    },
+    {
+      "canonical": "Equicontinuous",
+      "tier": "krillion",
+      "detail": "Family of functions sharing a common modulus of continuity."
+    }
+  ]
+}

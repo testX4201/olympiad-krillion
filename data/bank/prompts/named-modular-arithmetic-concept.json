@@ -1,0 +1,203 @@
+{
+  "id": "named-modular-arithmetic-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a concept or tool in modular arithmetic & elementary NT",
+  "scopeNote": "Olympiad number theory tools (congruence, totient, primitive root, quadratic residue, Legendre symbol, Lifting the Exponent, etc.).",
+  "placeholder": "e.g. Primitive root or Quadratic residue",
+  "matchMode": "text",
+  "sourceLabel": "Olympiad Number Theory",
+  "answers": [
+    {
+      "canonical": "Congruence",
+      "tier": "plankton",
+      "detail": "a = b (mod m) meaning m divides a - b.",
+      "aliases": [
+        "Modulo"
+      ]
+    },
+    {
+      "canonical": "Greatest Common Divisor",
+      "tier": "plankton",
+      "detail": "Largest positive integer dividing both a and b.",
+      "aliases": [
+        "GCD"
+      ]
+    },
+    {
+      "canonical": "Least Common Multiple",
+      "tier": "plankton",
+      "detail": "Smallest positive common multiple of a and b.",
+      "aliases": [
+        "LCM"
+      ]
+    },
+    {
+      "canonical": "Modular Inverse",
+      "tier": "plankton",
+      "detail": "Integer x with ax = 1 (mod m), existing iff gcd(a, m) = 1.",
+      "aliases": [
+        "Multiplicative inverse"
+      ]
+    },
+    {
+      "canonical": "Euler's Totient Function",
+      "tier": "too_clever",
+      "detail": "phi(n): count of integers in 1..n coprime to n.",
+      "aliases": [
+        "Totient",
+        "Totient function",
+        "Phi function"
+      ]
+    },
+    {
+      "canonical": "Euclidean Algorithm",
+      "tier": "too_clever",
+      "detail": "Repeated division algorithm computing gcd(a, b)."
+    },
+    {
+      "canonical": "Quadratic Residue",
+      "tier": "too_clever",
+      "detail": "Integer congruent to a perfect square modulo m.",
+      "aliases": [
+        "QR"
+      ]
+    },
+    {
+      "canonical": "Primitive Root",
+      "tier": "too_clever",
+      "detail": "Generator g of the multiplicative group (Z/nZ)*."
+    },
+    {
+      "canonical": "Order Modulo n",
+      "tier": "schooler",
+      "detail": "Smallest positive k with a^k = 1 (mod n).",
+      "aliases": [
+        "Multiplicative order",
+        "Order"
+      ]
+    },
+    {
+      "canonical": "Legendre Symbol",
+      "tier": "schooler",
+      "detail": "(a/p) in {-1, 0, 1} recording whether a is a quadratic residue mod odd prime p."
+    },
+    {
+      "canonical": "Lifting the Exponent Lemma",
+      "tier": "schooler",
+      "detail": "Computes v_p(x^n - y^n) and v_p(x^n + y^n) — olympiad NT staple.",
+      "aliases": [
+        "LTE",
+        "Lifting the exponent"
+      ]
+    },
+    {
+      "canonical": "p-adic Valuation",
+      "tier": "schooler",
+      "detail": "v_p(n): highest exponent k such that p^k divides n.",
+      "aliases": [
+        "v_p"
+      ]
+    },
+    {
+      "canonical": "Residue Class",
+      "tier": "schooler",
+      "detail": "Equivalence class of integers with the same remainder modulo m."
+    },
+    {
+      "canonical": "Complete Residue System",
+      "tier": "schooler",
+      "detail": "Set of m integers representing every remainder mod m exactly once.",
+      "aliases": [
+        "CRS"
+      ]
+    },
+    {
+      "canonical": "Reduced Residue System",
+      "tier": "rare",
+      "detail": "Set of phi(m) integers representing every residue coprime to m.",
+      "aliases": [
+        "RRS"
+      ]
+    },
+    {
+      "canonical": "Jacobi Symbol",
+      "tier": "rare",
+      "detail": "Multiplicative generalization of the Legendre symbol to odd composite moduli."
+    },
+    {
+      "canonical": "Hensel's Lemma",
+      "tier": "rare",
+      "detail": "Lifts roots of a polynomial mod p to roots mod p^k."
+    },
+    {
+      "canonical": "Discrete Logarithm",
+      "tier": "rare",
+      "detail": "Finding k given g^k = h (mod p)."
+    },
+    {
+      "canonical": "Carmichael Function",
+      "tier": "deep_cut",
+      "detail": "lambda(n): exponent of the multiplicative group (Z/nZ)*."
+    },
+    {
+      "canonical": "Kronecker Symbol",
+      "tier": "deep_cut",
+      "detail": "Extension of the Jacobi symbol to all integers n."
+    },
+    {
+      "canonical": "Gauss Sum",
+      "tier": "deep_cut",
+      "detail": "Exponential sum linking quadratic characters and roots of unity."
+    },
+    {
+      "canonical": "Tonelli-Shanks Algorithm",
+      "tier": "krillion",
+      "detail": "Algorithm for computing square roots modulo a prime p."
+    },
+    {
+      "canonical": "Montgomery Multiplication",
+      "tier": "krillion",
+      "detail": "Fast modular multiplication avoiding explicit division by m."
+    },
+    {
+      "canonical": "Barrett Reduction",
+      "tier": "krillion",
+      "detail": "Precomputed-reciprocal fast modular reduction algorithm."
+    },
+    {
+      "canonical": "Fermat's Little Theorem",
+      "tier": "plankton",
+      "detail": "a^{p-1} = 1 (mod p) for prime p not dividing a.",
+      "aliases": [
+        "FLT"
+      ]
+    },
+    {
+      "canonical": "Chinese Remainder Theorem",
+      "tier": "plankton",
+      "detail": "Simultaneous congruences mod pairwise coprime moduli have a unique solution mod their product.",
+      "aliases": [
+        "CRT"
+      ]
+    },
+    {
+      "canonical": "Euler's Theorem",
+      "tier": "too_clever",
+      "detail": "a^{phi(n)} = 1 (mod n) whenever gcd(a, n) = 1.",
+      "aliases": [
+        "Euler's totient theorem"
+      ]
+    },
+    {
+      "canonical": "Wilson's Theorem",
+      "tier": "schooler",
+      "detail": "(p - 1)! = -1 (mod p) iff p is prime."
+    },
+    {
+      "canonical": "Euler's Criterion",
+      "tier": "schooler",
+      "detail": "a^{(p-1)/2} = (a/p) (mod p) for odd prime p."
+    }
+  ]
+}

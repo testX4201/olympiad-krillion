@@ -1,0 +1,186 @@
+{
+  "id": "named-linear-algebra-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a core linear algebra concept, decomposition, or theorem",
+  "scopeNote": "Matrix and vector-space fundamentals (determinant, eigenvalue, rank, Gram-Schmidt, SVD, Cayley-Hamilton, etc.).",
+  "placeholder": "e.g. Eigenvalue or Rank-Nullity Theorem",
+  "matchMode": "text",
+  "sourceLabel": "Linear Algebra",
+  "answers": [
+    {
+      "canonical": "Determinant",
+      "tier": "plankton",
+      "detail": "Scalar invariant det(A) measuring signed volume scaling and invertibility."
+    },
+    {
+      "canonical": "Eigenvalue",
+      "tier": "plankton",
+      "detail": "Scalar lambda with Av = lambda v for nonzero v."
+    },
+    {
+      "canonical": "Eigenvector",
+      "tier": "plankton",
+      "detail": "Nonzero vector scaled by a linear transformation: Av = lambda v."
+    },
+    {
+      "canonical": "Dot Product",
+      "tier": "plankton",
+      "detail": "Standard Euclidean inner product u . v = sum u_i v_i.",
+      "aliases": [
+        "Scalar product"
+      ]
+    },
+    {
+      "canonical": "Cross Product",
+      "tier": "plankton",
+      "detail": "3D vector product u x v perpendicular to both u and v."
+    },
+    {
+      "canonical": "Rank",
+      "tier": "too_clever",
+      "detail": "Dimension of the column space (equals row rank)."
+    },
+    {
+      "canonical": "Trace",
+      "tier": "too_clever",
+      "detail": "Sum of diagonal entries of a square matrix (equals sum of eigenvalues)."
+    },
+    {
+      "canonical": "Basis",
+      "tier": "too_clever",
+      "detail": "Linearly independent spanning set of a vector space."
+    },
+    {
+      "canonical": "Linear Independence",
+      "tier": "too_clever",
+      "detail": "No nontrivial linear combination equals the zero vector.",
+      "aliases": [
+        "Linearly independent"
+      ]
+    },
+    {
+      "canonical": "Gaussian Elimination",
+      "tier": "schooler",
+      "detail": "Row reduction algorithm for solving linear systems and finding inverses.",
+      "aliases": [
+        "Row reduction"
+      ]
+    },
+    {
+      "canonical": "Rank-Nullity Theorem",
+      "tier": "schooler",
+      "detail": "rank(A) + nullity(A) = n.",
+      "aliases": [
+        "Rank-nullity"
+      ]
+    },
+    {
+      "canonical": "Gram-Schmidt Process",
+      "tier": "schooler",
+      "detail": "Algorithm converting a basis into an orthonormal basis.",
+      "aliases": [
+        "Gram-Schmidt"
+      ]
+    },
+    {
+      "canonical": "Characteristic Polynomial",
+      "tier": "schooler",
+      "detail": "p(lambda) = det(lambda I - A), whose roots are the eigenvalues."
+    },
+    {
+      "canonical": "Inner Product",
+      "tier": "schooler",
+      "detail": "Bilinear/sesquilinear positive-definite pairing generalizing dot product."
+    },
+    {
+      "canonical": "Kernel",
+      "tier": "schooler",
+      "detail": "Null space: set of vectors mapped to 0.",
+      "aliases": [
+        "Null space",
+        "Nullspace"
+      ]
+    },
+    {
+      "canonical": "Singular Value Decomposition",
+      "tier": "rare",
+      "detail": "A = U Sigma V^T factorization of any rectangular matrix.",
+      "aliases": [
+        "SVD"
+      ]
+    },
+    {
+      "canonical": "Cayley-Hamilton Theorem",
+      "tier": "rare",
+      "detail": "Every square matrix satisfies its own characteristic polynomial.",
+      "aliases": [
+        "Cayley-Hamilton"
+      ]
+    },
+    {
+      "canonical": "LU Decomposition",
+      "tier": "rare",
+      "detail": "Factoring a matrix into lower and upper triangular matrices."
+    },
+    {
+      "canonical": "QR Decomposition",
+      "tier": "rare",
+      "detail": "Factoring a matrix into orthogonal Q and upper triangular R."
+    },
+    {
+      "canonical": "Spectral Theorem",
+      "tier": "rare",
+      "detail": "Symmetric / Hermitian matrices are orthogonally/unitarily diagonalizable."
+    },
+    {
+      "canonical": "Jordan Normal Form",
+      "tier": "deep_cut",
+      "detail": "Canonical block-triangular form of any complex matrix up to similarity.",
+      "aliases": [
+        "Jordan canonical form"
+      ]
+    },
+    {
+      "canonical": "Cholesky Decomposition",
+      "tier": "deep_cut",
+      "detail": "A = L L^T factorization for symmetric positive-definite matrices."
+    },
+    {
+      "canonical": "Perron-Frobenius Theorem",
+      "tier": "deep_cut",
+      "detail": "Positive matrices have a unique largest real eigenvalue with positive eigenvector.",
+      "aliases": [
+        "Perron-Frobenius"
+      ]
+    },
+    {
+      "canonical": "Sylvester's Law of Inertia",
+      "tier": "krillion",
+      "detail": "Number of positive, negative, and zero eigenvalues is invariant under congruence."
+    },
+    {
+      "canonical": "Schur Decomposition",
+      "tier": "krillion",
+      "detail": "Every complex square matrix is unitarily similar to an upper triangular matrix."
+    },
+    {
+      "canonical": "Courant-Fischer Theorem",
+      "tier": "krillion",
+      "detail": "Min-max variational characterization of eigenvalues of Hermitian matrices.",
+      "aliases": [
+        "Min-max theorem"
+      ]
+    },
+    {
+      "canonical": "Diagonalization",
+      "tier": "schooler",
+      "detail": "Writing A = P D P^{-1} with a basis of eigenvectors."
+    },
+    {
+      "canonical": "Minimal Polynomial",
+      "tier": "rare",
+      "detail": "Monic polynomial of smallest degree annihilating a matrix A."
+    }
+  ]
+}

@@ -1173,6 +1173,23 @@ imo_hunter("imo-sequence",
     "IMO problems (1959\u20132025) mentioning sequences. Format: e.g. '2018 P2'.",
     "e.g. 2018 P2", r"\bsequences?\b", r"sequences?")
 
+imosl_hunter("imosl-geo-midpoint",
+    "Name an IMO Shortlist Geometry problem with 'midpoint' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning midpoints. Format: e.g. '2019 G1'.",
+    "e.g. 2019 G1", "G", r"\bmidpoints?\b", r"midpoints?")
+imosl_hunter("imosl-geo-perpendicular",
+    "Name an IMO Shortlist Geometry problem with 'perpendicular' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning perpendicularity. Format: e.g. '2018 G1'.",
+    "e.g. 2018 G1", "G", r"\bperpendicular\b", r"perpendicular")
+imosl_hunter("imosl-alg-positive-reals",
+    "Name an IMO Shortlist Algebra problem about 'positive real numbers'",
+    "IMOSL 2006\u20132023 Algebra problems over positive real numbers. Format: e.g. '2017 A1'.",
+    "e.g. 2017 A1", "A", r"\bpositive real numbers?\b", r"positive real numbers?")
+imosl_hunter("imosl-combo-graph",
+    "Name an IMO Shortlist Combinatorics problem mentioning graphs or vertices",
+    "IMOSL 2006\u20132023 Combinatorics problems mentioning graphs, vertices, or edges. Format: e.g. '2016 C2'.",
+    "e.g. 2016 C2", "C", r"\b(graphs?|vertices|vertex|edges?)\b", r"graphs?|vertices|vertex|edges?")
+
 # ---------------------------------------------------------------- tier coverage enforcement for small factual sets
 def ensure_coverage(prompt, donor_pref=None):
     """Ensure all 6 tiers present by reassigning from populous tiers (deterministic)."""
