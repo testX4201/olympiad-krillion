@@ -2732,4 +2732,58 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 80 positive divisors.`);
     },
   },
+
+  fifth_power_plus_one: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Numbers of the form k⁵ + 1 (k ≥ 1) start at 2 (2, 33, 244, 1025, 3126, …).');
+      const m = n - 1n;
+      let lo = 1n, hi = 1n;
+      while (hi ** 5n < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const p = mid ** 5n;
+        if (p === m) {
+          const tier: Tier = mid <= 4n ? 'plankton' : mid <= 10n ? 'too_clever' : mid <= 25n ? 'schooler' : mid <= 80n ? 'rare' : mid <= 400n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}⁵ + 1.`);
+        }
+        if (p < m) lo = mid + 1n; else hi = mid - 1n;
+      }
+      return no(`${n} − 1 = ${m} is not a positive 5th power.`);
+    },
+  },
+
+  fifth_power_minus_one: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 31n) return no('Numbers of the form k⁵ − 1 (k ≥ 2) start at 31 (31, 242, 1023, 3124, 7775, …).');
+      const m = n + 1n;
+      let lo = 2n, hi = 2n;
+      while (hi ** 5n < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const p = mid ** 5n;
+        if (p === m) {
+          const tier: Tier = mid <= 4n ? 'plankton' : mid <= 10n ? 'too_clever' : mid <= 25n ? 'schooler' : mid <= 80n ? 'rare' : mid <= 400n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}⁵ − 1.`);
+        }
+        if (p < m) lo = mid + 1n; else hi = mid - 1n;
+      }
+      return no(`${n} + 1 = ${m} is not a 5th power ≥ 32.`);
+    },
+  },
+
+  ninety_six_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 27720n) return no('Smallest positive integer with 96 positive divisors is 27720 = lcm(1..12) = 2³ × 3² × 5 × 7 × 11.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 96) return no(`${n} has ${tau} positive divisors, not 96.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 60000n ? 'plankton' : n <= 300000n ? 'too_clever' : n <= 3000000n ? 'schooler' : n <= 30000000n ? 'rare' : n <= 500000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 96 positive divisors.`);
+    },
+  },
 };

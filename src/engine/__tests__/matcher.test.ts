@@ -590,5 +590,11 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('fourth_power_minus_three'), '14').status).toBe('rejected');
     expect(matchAnswer(numPrompt('eighty_divisors'), '15120').status).toBe('accepted');
     expect(matchAnswer(numPrompt('eighty_divisors'), '15121').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('fifth_power_plus_one'), '244').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('fifth_power_plus_one'), '245').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('fifth_power_minus_one'), '31').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('fifth_power_minus_one'), '32').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('ninety_six_divisors'), '27720').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('ninety_six_divisors'), '27721').status).toBe('rejected');
   });
 });

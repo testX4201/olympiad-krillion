@@ -189,6 +189,91 @@
       "aliases": [
         "Pascal's law"
       ]
+    },
+    {
+      "canonical": "Conservation of Angular Momentum",
+      "tier": "plankton",
+      "aliases": [
+        "angular momentum conservation"
+      ],
+      "detail": "L = r × p = Iω stays constant when net torque is zero (rotational symmetry!)!"
+    },
+    {
+      "canonical": "Second Law of Thermodynamics",
+      "tier": "plankton",
+      "aliases": [
+        "entropy law",
+        "law of entropy"
+      ],
+      "detail": "Total entropy of an isolated system never decreases: ΔS ≥ 0!"
+    },
+    {
+      "canonical": "Faraday's Law of Induction",
+      "tier": "too_clever",
+      "aliases": [
+        "lenz's law"
+      ],
+      "detail": "ℰ = −dΦ_B/dt — changing magnetic flux induces electric voltage (powers generators!)!"
+    },
+    {
+      "canonical": "Kirchhoff's Laws",
+      "tier": "plankton",
+      "aliases": [
+        "kirchhoff's current law",
+        "kirchhoff's voltage law",
+        "kcl",
+        "kvl"
+      ],
+      "detail": "Current in = current out at every node; voltage drops around every closed loop sum to 0!"
+    },
+    {
+      "canonical": "Pauli Exclusion Principle",
+      "tier": "plankton",
+      "aliases": [
+        "exclusion principle"
+      ],
+      "detail": "No two identical fermions can occupy the exact same quantum state (creates all of chemistry!)!"
+    },
+    {
+      "canonical": "Doppler Effect",
+      "tier": "plankton",
+      "aliases": [
+        "redshift"
+      ],
+      "detail": "Observed wave frequency shifts when source and observer move relative to each other!"
+    },
+    {
+      "canonical": "Hubble's Law",
+      "tier": "too_clever",
+      "aliases": [
+        "hubble-lemaitre law",
+        "v = h0 d"
+      ],
+      "detail": "Distant galaxies recede at speed v = H_0 d proportional to their distance!"
+    },
+    {
+      "canonical": "Equipartition Theorem",
+      "tier": "rare",
+      "aliases": [
+        "kt/2 per degree of freedom"
+      ],
+      "detail": "Every quadratic degree of freedom holds average thermal energy ½ k_B T!"
+    },
+    {
+      "canonical": "Liouville's Theorem (Physics)",
+      "tier": "deep_cut",
+      "aliases": [
+        "phase space volume conservation"
+      ],
+      "detail": "Hamiltonian time evolution preserves phase-space volume identically!"
+    },
+    {
+      "canonical": "CPT Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "cpt symmetry"
+      ],
+      "detail": "Every Lorentz-invariant local quantum field theory is strictly invariant under combined Charge, Parity, and Time reversal!"
     }
   ]
 }
