@@ -1,0 +1,13 @@
+[
+  {
+    "canonical": "Modular Arithmetic",
+    "tier": "plankton",
+    "aliases": [
+      "mod",
+      "congruences",
+      "working modulo n"
+    ],
+    "detail": "Reducing an integer problem modulo a well-chosen m to rule out solutions or find invariants.",
+    "source": "https://en.wikipedia.org/wiki/Modular_arithmetic"
+  }
+]
