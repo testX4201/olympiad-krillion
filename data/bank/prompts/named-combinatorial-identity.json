@@ -157,7 +157,11 @@
     {
       "canonical": "Stirling Numbers of the Second Kind",
       "tier": "schooler",
-      "detail": "S(n, k) counts partitions of an n-set into k nonempty subsets, with S(n,k) = k S(n-1,k) + S(n-1,k-1)."
+      "detail": "S(n, k) counts partitions of an n-set into k nonempty subsets, with S(n,k) = k S(n-1,k) + S(n-1,k-1).",
+      "aliases": [
+        "Stirling numbers",
+        "S(n,k)"
+      ]
     },
     {
       "canonical": "Bell Number Formula",

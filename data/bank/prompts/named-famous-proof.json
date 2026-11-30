@@ -138,7 +138,10 @@
     {
       "canonical": "Erdős's Proof of Bertrand's Postulate",
       "tier": "deep_cut",
-      "detail": "1932 elementary binomial-coefficient proof published when Erdős was 19."
+      "detail": "1932 elementary binomial-coefficient proof published when Erdős was 19.",
+      "aliases": [
+        "Bertrand's postulate proof"
+      ]
     },
     {
       "canonical": "Apéry's Proof of Irrationality of zeta(3)",
@@ -212,12 +215,20 @@
     {
       "canonical": "Euler's Proof of the Polyhedron Formula",
       "tier": "schooler",
-      "detail": "Cauchy/Euler planar-graph triangulation proof of V - E + F = 2."
+      "detail": "Cauchy/Euler planar-graph triangulation proof of V - E + F = 2.",
+      "aliases": [
+        "Polyhedron formula proof",
+        "Euler polyhedron proof"
+      ]
     },
     {
       "canonical": "Hales's Proof of the Kepler Conjecture",
       "tier": "deep_cut",
-      "detail": "1998 computer-verified proof (later Flyspeck-formalized in 2014) of optimal 3D sphere packing."
+      "detail": "1998 computer-verified proof (later Flyspeck-formalized in 2014) of optimal 3D sphere packing.",
+      "aliases": [
+        "Kepler conjecture proof",
+        "Hales's proof"
+      ]
     }
   ]
 }

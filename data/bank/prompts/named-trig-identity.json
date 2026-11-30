@@ -142,7 +142,11 @@
     {
       "canonical": "Lagrange's Trigonometric Identities",
       "tier": "deep_cut",
-      "detail": "Closed forms for sum_{k=1}^n cos(k theta) and sin(k theta) via Dirichlet kernel."
+      "detail": "Closed forms for sum_{k=1}^n cos(k theta) and sin(k theta) via Dirichlet kernel.",
+      "aliases": [
+        "Lagrange's trig identities",
+        "Lagrange trig identity"
+      ]
     },
     {
       "canonical": "Hermite's Cotangent Identity",

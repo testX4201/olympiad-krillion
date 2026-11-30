@@ -92,4 +92,17 @@ describe('end-to-end matches on real data', () => {
     expect(r.status).toBe('rejected');
     if (r.status === 'rejected') expect(r.hint).toContain('perfect scores');
   });
+  it('every computed number prompt sample is accepted with matching tier', () => {
+    const numPrompts = prompts.filter(p => p.matchMode === 'number');
+    expect(numPrompts.length).toBeGreaterThanOrEqual(25);
+    for (const p of numPrompts) {
+      for (const a of p.answers) {
+        const r = matchAnswer(p, a.canonical);
+        expect(r.status, `${p.id}: ${a.canonical}`).toBe('accepted');
+        if (r.status === 'accepted') {
+          expect(r.entry.tier, `${p.id}: ${a.canonical}`).toBe(a.tier);
+        }
+      }
+    }
+  });
 });

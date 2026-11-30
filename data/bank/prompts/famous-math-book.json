@@ -172,7 +172,11 @@
     {
       "canonical": "The Art and Craft of Problem Solving",
       "tier": "schooler",
-      "detail": "Paul Zeitz's classic guide to olympiad-style problem solving."
+      "detail": "Paul Zeitz's classic guide to olympiad-style problem solving.",
+      "aliases": [
+        "Art and Craft of Problem Solving",
+        "Zeitz"
+      ]
     },
     {
       "canonical": "The Cauchy-Schwarz Master Class",
@@ -192,7 +196,10 @@
     {
       "canonical": "Combinatorial Problems and Exercises",
       "tier": "rare",
-      "detail": "László Lovász's legendary combinatorics problem book."
+      "detail": "László Lovász's legendary combinatorics problem book.",
+      "aliases": [
+        "Lovasz Combinatorial Problems"
+      ]
     },
     {
       "canonical": "Algebraic Geometry (Hartshorne)",
@@ -214,7 +221,10 @@
     {
       "canonical": "Categories for the Working Mathematician",
       "tier": "deep_cut",
-      "detail": "Saunders Mac Lane's foundational textbook on category theory."
+      "detail": "Saunders Mac Lane's foundational textbook on category theory.",
+      "aliases": [
+        "Mac Lane Categories"
+      ]
     }
   ]
 }
