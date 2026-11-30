@@ -99,7 +99,8 @@
       "aliases": [
         "grundy number",
         "nimber",
-        "mex"
+        "mex",
+        "sprague-grundy"
       ],
       "detail": "EVERY finite impartial game under normal play is equivalent to a single Nim heap of size mex(options)!"
     },
