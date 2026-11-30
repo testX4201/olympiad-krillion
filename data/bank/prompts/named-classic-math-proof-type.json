@@ -1,0 +1,270 @@
+{
+  "id": "named-classic-math-proof-type",
+  "title": "Name a classic type or style of mathematical proof",
+  "scopeNote": "Proof methods and paradigms from Direct Proof and Contradiction to Bijective Proof, Proof Without Words, and Formalized Proof.",
+  "placeholder": "e.g. Direct Proof, Proof by Contradiction, Proof by Induction...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Direct Proof",
+      "tier": "plankton",
+      "aliases": [
+        "deductive proof"
+      ],
+      "detail": "Deriving the conclusion straight from axioms and hypotheses."
+    },
+    {
+      "canonical": "Proof by Contradiction",
+      "tier": "plankton",
+      "aliases": [
+        "reductio ad absurdum",
+        "indirect proof"
+      ],
+      "detail": "Assuming ¬P and deriving a logical contradiction."
+    },
+    {
+      "canonical": "Proof by Contrapositive",
+      "tier": "plankton",
+      "aliases": [
+        "contraposition"
+      ],
+      "detail": "Proving P ⇒ Q by proving ¬Q ⇒ ¬P."
+    },
+    {
+      "canonical": "Proof by Induction",
+      "tier": "plankton",
+      "aliases": [
+        "mathematical induction",
+        "induction"
+      ],
+      "detail": "Base case P(1) plus inductive step P(k) ⇒ P(k + 1)."
+    },
+    {
+      "canonical": "Strong Induction",
+      "tier": "too_clever",
+      "aliases": [
+        "complete induction",
+        "course-of-values induction"
+      ],
+      "detail": "Assuming P(1), …, P(k) to prove P(k + 1)."
+    },
+    {
+      "canonical": "Proof by Exhaustion",
+      "tier": "plankton",
+      "aliases": [
+        "casework",
+        "proof by cases",
+        "brute force proof"
+      ],
+      "detail": "Splitting into finitely many cases and checking every single one."
+    },
+    {
+      "canonical": "Proof by Counterexample",
+      "tier": "plankton",
+      "aliases": [
+        "disproof by counterexample"
+      ],
+      "detail": "Refuting a 'for all' statement with one concrete failing example."
+    },
+    {
+      "canonical": "Constructive Proof",
+      "tier": "too_clever",
+      "aliases": [
+        "proof by construction",
+        "explicit construction"
+      ],
+      "detail": "Proving existence by explicitly building the desired object."
+    },
+    {
+      "canonical": "Non-Constructive Proof",
+      "tier": "too_clever",
+      "aliases": [
+        "pure existence proof"
+      ],
+      "detail": "Proving an object exists (e.g. via PHP or probability) without exhibiting one!"
+    },
+    {
+      "canonical": "Proof by Infinite Descent",
+      "tier": "too_clever",
+      "aliases": [
+        "infinite descent",
+        "fermat descent"
+      ],
+      "detail": "Showing any positive integer solution yields a strictly smaller one — impossible!"
+    },
+    {
+      "canonical": "Bijective Proof",
+      "tier": "too_clever",
+      "aliases": [
+        "combinatorial proof",
+        "counting proof"
+      ],
+      "detail": "Proving an identity by matching two sets one-to-one."
+    },
+    {
+      "canonical": "Double Counting Proof",
+      "tier": "too_clever",
+      "aliases": [
+        "counting in two ways"
+      ],
+      "detail": "Proving A = B by showing both sides count the exact same set of objects."
+    },
+    {
+      "canonical": "Proof Without Words",
+      "tier": "too_clever",
+      "aliases": [
+        "visual proof",
+        "geometric proof"
+      ],
+      "detail": "A single crystal-clear diagram that makes a theorem immediately self-evident."
+    },
+    {
+      "canonical": "Probabilistic Proof",
+      "tier": "schooler",
+      "aliases": [
+        "probabilistic method"
+      ],
+      "detail": "Proving existence because a random object succeeds with probability > 0."
+    },
+    {
+      "canonical": "Diagonal Argument",
+      "tier": "schooler",
+      "aliases": [
+        "cantor's diagonalization",
+        "diagonalization"
+      ],
+      "detail": "Constructing an element differing from the n-th listed item in the n-th slot."
+    },
+    {
+      "canonical": "Structural Induction",
+      "tier": "schooler",
+      "aliases": [
+        "tree induction"
+      ],
+      "detail": "Induction over recursively built structures like trees, formulas, or graphs."
+    },
+    {
+      "canonical": "Extremal Proof",
+      "tier": "schooler",
+      "aliases": [
+        "minimal counterexample"
+      ],
+      "detail": "Choosing a smallest or largest configuration to force a contradiction."
+    },
+    {
+      "canonical": "Synthetic Proof",
+      "tier": "schooler",
+      "aliases": [
+        "pure geometry proof"
+      ],
+      "detail": "Coordinate-free Euclidean geometry proof using angles, circles, and transformations."
+    },
+    {
+      "canonical": "Analytic Proof",
+      "tier": "schooler",
+      "aliases": [
+        "coordinate proof",
+        "algebraic proof"
+      ],
+      "detail": "Translating geometry or number theory into coordinates, polynomials, or analysis."
+    },
+    {
+      "canonical": "Computer-Assisted Proof",
+      "tier": "too_clever",
+      "aliases": [
+        "computer proof",
+        "sat proof"
+      ],
+      "detail": "Proof relying on exhaustive machine verification (Four Color Theorem, Kepler Conjecture!)."
+    },
+    {
+      "canonical": "Formalized Proof",
+      "tier": "schooler",
+      "aliases": [
+        "machine-checked proof",
+        "lean proof"
+      ],
+      "detail": "Every single logical step kernel-verified in a proof assistant like Lean, Coq, or Isabelle."
+    },
+    {
+      "canonical": "Zero-Knowledge Proof",
+      "tier": "schooler",
+      "aliases": [
+        "zkp",
+        "zk proof"
+      ],
+      "detail": "Convincing a verifier a statement is true without revealing any secret witness!"
+    },
+    {
+      "canonical": "Transfinite Induction",
+      "tier": "rare",
+      "aliases": [
+        "ordinal induction"
+      ],
+      "detail": "Extending induction past ω to all well-ordered ordinals (base, successor, limit stages)."
+    },
+    {
+      "canonical": "Topological Proof",
+      "tier": "rare",
+      "aliases": [
+        "furstenberg proof",
+        "borsuk-ulam proof"
+      ],
+      "detail": "Using continuity, compactness, or topology to prove discrete theorems (e.g. Kneser's conjecture!)."
+    },
+    {
+      "canonical": "Backward Induction",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy induction",
+        "forward-backward induction"
+      ],
+      "detail": "Proving P(2^k) forward and stepping downward from n to n − 1 (Cauchy's AM-GM proof!)."
+    },
+    {
+      "canonical": "Interactive Proof",
+      "tier": "rare",
+      "aliases": [
+        "arthur-merlin proof",
+        "ip = pspace"
+      ],
+      "detail": "Randomized back-and-forth protocol between a prover and a polynomial-time verifier."
+    },
+    {
+      "canonical": "Probabilistically Checkable Proof",
+      "tier": "deep_cut",
+      "aliases": [
+        "pcp"
+      ],
+      "detail": "Proof format checkable with high confidence by reading only O(1) random bits!"
+    },
+    {
+      "canonical": "Proof by Zorn's Lemma",
+      "tier": "rare",
+      "aliases": [
+        "axiom of choice proof"
+      ],
+      "detail": "Extracting a maximal element in an infinite partially ordered set (e.g. Hamel basis)."
+    },
+    {
+      "canonical": "Compactness Proof",
+      "tier": "deep_cut",
+      "aliases": [
+        "de bruijn-erdos proof",
+        "konig's lemma proof"
+      ],
+      "detail": "Lifting a finite theorem to infinite structures via compactness or König's infinity lemma!"
+    },
+    {
+      "canonical": "Ultrafilter Proof",
+      "tier": "krillion",
+      "aliases": [
+        "nonstandard proof",
+        "glazer proof"
+      ],
+      "detail": "Using non-principal ultrafilters (e.g. Hindman's theorem or Arrow's theorem in 10 lines!)."
+    }
+  ]
+}

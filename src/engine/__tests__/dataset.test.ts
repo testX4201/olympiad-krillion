@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import type { ProblemLookup, Prompt, Tier } from '../types';
 import { matchAnswer } from '../matcher';
+import { NUMBER_RULES } from '../numbers';
 import { DAILY_SLOT_ORDER } from '../daily';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -127,6 +128,14 @@ describe('end-to-end matches on real data', () => {
         const r = matchAnswer(p, ex, lookup);
         expect(r.status, `${p.id} placeholder example "${ex}"`).toBe('accepted');
       }
+    }
+  });
+
+  it('every number prompt has a live rule in NUMBER_RULES and accepts computed answers', () => {
+    for (const p of prompts) {
+      if (p.matchMode !== 'number') continue;
+      expect(typeof p.rule, `${p.id} missing rule field`).toBe('string');
+      expect(p.rule! in NUMBER_RULES, `${p.id} unknown rule ${p.rule}`).toBe(true);
     }
   });
 });

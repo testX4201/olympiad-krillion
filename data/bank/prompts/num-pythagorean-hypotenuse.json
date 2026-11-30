@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "pythagorean_hypotenuse",
   "tierNotes": {
     "plankton": "c ≤ 25 (5, 10, 13, 15, 17, 20, 25)",
     "too_clever": "26 ≤ c ≤ 65 (29, 34, 37, 41, 50, 65)",
@@ -82,5 +81,7 @@
       "aliases": [],
       "detail": "Fermat prime ≡ 1 (mod 4)."
     }
-  ]
+  ],
+  "rule": "pythagorean_hypotenuse",
+  "expressions": true
 }

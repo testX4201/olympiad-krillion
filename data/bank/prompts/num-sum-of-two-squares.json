@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "sum_of_two_squares",
   "tierNotes": {
     "plankton": "n ≤ 20 (2, 5, 8, 10, 13, 17, 18, 20)",
     "too_clever": "21 ≤ n ≤ 65 (25, 29, 50, 65)",
@@ -82,5 +81,7 @@
       "aliases": [],
       "detail": "5·13·17 — expressible in 4 ways!"
     }
-  ]
+  ],
+  "rule": "sum_of_two_squares",
+  "expressions": true
 }

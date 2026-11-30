@@ -364,5 +364,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('product_of_three_consecutive'), '721').status).toBe('rejected');
     expect(matchAnswer(numPrompt('prime_1_mod_4'), '137').status).toBe('accepted');
     expect(matchAnswer(numPrompt('prime_1_mod_4'), '139').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('prime_3_mod_4'), '163').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('prime_3_mod_4'), '165').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_two_plus_one'), '65537').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_two_plus_one'), '65536').status).toBe('rejected');
   });
 });

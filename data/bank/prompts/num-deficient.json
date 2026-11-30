@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "deficient",
   "tierNotes": {
     "plankton": "n ≤ 10",
     "too_clever": "11 ≤ n ≤ 50",
@@ -82,5 +81,7 @@
       "aliases": [],
       "detail": "σ(21) = 32 < 42."
     }
-  ]
+  ],
+  "rule": "deficient",
+  "expressions": true
 }

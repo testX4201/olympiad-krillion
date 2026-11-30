@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "perfect_square",
   "tierNotes": {
     "plankton": "1² .. 10² (1..100)",
     "too_clever": "11² .. 25² (121..625)",
@@ -82,5 +81,7 @@
       "aliases": [],
       "detail": "11111² (palindromic repunit square!)."
     }
-  ]
+  ],
+  "rule": "perfect_square",
+  "expressions": true
 }

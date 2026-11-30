@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "power_of_three",
   "tierNotes": {
     "plankton": "3^0 .. 3^4 (1..81)",
     "too_clever": "3^5 .. 3^6 (243, 729)",
@@ -88,5 +87,7 @@
       "aliases": [],
       "detail": "3^19."
     }
-  ]
+  ],
+  "rule": "power_of_three",
+  "expressions": true
 }

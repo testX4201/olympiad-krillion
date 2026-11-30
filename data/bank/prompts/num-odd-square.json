@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "odd_square",
   "tierNotes": {
     "plankton": "1², 3², 5², 7², 9²",
     "too_clever": "11²..25² (121..625)",
@@ -82,5 +81,7 @@
       "aliases": [],
       "detail": "1001²."
     }
-  ]
+  ],
+  "rule": "odd_square",
+  "expressions": true
 }

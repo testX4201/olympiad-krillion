@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "pell",
   "tierNotes": {
     "plankton": "P_1..P_4 (1, 2, 5, 12)",
     "too_clever": "P_5..P_7 (29, 70, 169)",
@@ -88,5 +87,7 @@
       "aliases": [],
       "detail": "P_23 = 225058681."
     }
-  ]
+  ],
+  "rule": "pell",
+  "expressions": true
 }

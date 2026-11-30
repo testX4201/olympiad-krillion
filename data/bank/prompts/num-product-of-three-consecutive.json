@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "product_of_three_consecutive",
   "tierNotes": {
     "plankton": "m ≤ 4 (6, 24, 60, 120)",
     "too_clever": "5 ≤ m ≤ 10 (210, 336, 504, 720, 990, 1320)",
@@ -88,5 +87,7 @@
       "aliases": [],
       "detail": "50 × 51 × 52."
     }
-  ]
+  ],
+  "rule": "product_of_three_consecutive",
+  "expressions": true
 }

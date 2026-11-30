@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "sum_of_cubes",
   "tierNotes": {
     "plankton": "k ≤ 4 (1, 9, 36, 100)",
     "too_clever": "5 ≤ k ≤ 8 (225, 441, 784, 1296)",
@@ -88,5 +87,7 @@
       "aliases": [],
       "detail": "1³ + … + 101³ = 5151²."
     }
-  ]
+  ],
+  "rule": "sum_of_cubes",
+  "expressions": true
 }

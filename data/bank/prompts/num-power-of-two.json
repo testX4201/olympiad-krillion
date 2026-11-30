@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "power_of_two",
   "tierNotes": {
     "plankton": "2^0..2^6 (1..64)",
     "too_clever": "2^7..2^10 (128..1024)",
@@ -88,5 +87,7 @@
       "aliases": [],
       "detail": "2^64 (chessboard wheat-and-chessboard count + 1!)."
     }
-  ]
+  ],
+  "rule": "power_of_two",
+  "expressions": true
 }

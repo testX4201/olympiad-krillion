@@ -1101,4 +1101,29 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} is prime and ≡ 1 (mod 4) — uniquely a sum of two squares!`);
     },
   },
+
+  prime_3_mod_4: {
+    arity: 1, max: 10n ** 18n,
+    judge: ([n]) => {
+      if (n < 3n) return no('Primes ≡ 3 (mod 4) start at 3 (3, 7, 11, 19, 23, …).');
+      if (n % 4n !== 3n) return no(`${n} ≡ ${n % 4n} (mod 4), not 3 (mod 4).`);
+      if (!isPrime(n)) return no(`${n} ≡ 3 (mod 4), but ${n} is composite.`);
+      const tier: Tier = n <= 31n ? 'plankton' : n <= 83n ? 'too_clever' : n <= 400n ? 'schooler' : n <= 5000n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} is prime and ≡ 3 (mod 4) — stays prime in the Gaussian integers Z[i]!`);
+    },
+  },
+
+  power_of_two_plus_one: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Numbers of the form 2^k + 1 (k ≥ 0) start at 2 (2, 3, 5, 9, 17, 33, …).');
+      const m = n - 1n;
+      if ((m & (m - 1n)) !== 0n) return no(`${n} − 1 = ${m} is not a power of 2.`);
+      let k = 0n, x = m;
+      while (x > 1n) { x >>= 1n; k++; }
+      const prime = isPrime(n);
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 7n ? 'too_clever' : k <= 12n ? 'schooler' : k <= 18n ? 'rare' : k <= 28n ? 'deep_cut' : 'krillion';
+      return yes(tier, `2^${k} + 1 = ${n}${prime ? ' (Fermat prime!)' : ''}.`);
+    },
+  },
 };

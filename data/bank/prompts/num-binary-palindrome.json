@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "binary_palindrome",
   "tierNotes": {
     "plankton": "n ≤ 15 (1, 3, 5, 7, 9, 15)",
     "too_clever": "16 ≤ n ≤ 63 (17, 21, 27, 31, 33, …)",
@@ -82,5 +81,7 @@
       "aliases": [],
       "detail": "585 = 1001001001₂ — palindrome in BOTH base 10 and base 2!"
     }
-  ]
+  ],
+  "rule": "binary_palindrome",
+  "expressions": true
 }

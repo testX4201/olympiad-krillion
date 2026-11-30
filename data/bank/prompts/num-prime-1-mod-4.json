@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "prime_1_mod_4",
   "tierNotes": {
     "plankton": "5, 13, 17, 29, 37, 41",
     "too_clever": "53..113 (53, 61, 73, 89, 97, 101, 109, 113)",
@@ -82,5 +81,7 @@
       "aliases": [],
       "detail": "Prime ≡ 1 (mod 4) above 10⁶."
     }
-  ]
+  ],
+  "rule": "prime_1_mod_4",
+  "expressions": true
 }

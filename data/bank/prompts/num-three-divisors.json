@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "three_divisors",
   "tierNotes": {
     "plankton": "p ≤ 7 (4, 9, 25, 49)",
     "too_clever": "11 ≤ p ≤ 19 (121, 169, 289, 361)",
@@ -82,5 +81,7 @@
       "aliases": [],
       "detail": "1009²."
     }
-  ]
+  ],
+  "rule": "three_divisors",
+  "expressions": true
 }

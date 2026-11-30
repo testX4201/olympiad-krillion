@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "factorial",
   "tierNotes": {
     "plankton": "1! .. 5! (1..120)",
     "too_clever": "6! .. 7! (720, 5040)",
@@ -82,5 +81,7 @@
       "aliases": [],
       "detail": "18! = 6402373705728000."
     }
-  ]
+  ],
+  "rule": "factorial",
+  "expressions": true
 }

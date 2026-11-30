@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "square_minus_one",
   "tierNotes": {
     "plankton": "k ≤ 5 (3, 8, 15, 24)",
     "too_clever": "6 ≤ k ≤ 12 (35..143)",
@@ -82,5 +81,7 @@
       "aliases": [],
       "detail": "1000² − 1 = 999 × 1001."
     }
-  ]
+  ],
+  "rule": "square_minus_one",
+  "expressions": true
 }

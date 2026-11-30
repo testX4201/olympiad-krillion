@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "perfect_cube",
   "tierNotes": {
     "plankton": "1³ .. 5³ (1..125)",
     "too_clever": "6³ .. 10³ (216..1000)",
@@ -88,5 +87,7 @@
       "aliases": [],
       "detail": "123³."
     }
-  ]
+  ],
+  "rule": "perfect_cube",
+  "expressions": true
 }

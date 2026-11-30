@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "power_of_five",
   "tierNotes": {
     "plankton": "k ≤ 3 (1, 5, 25, 125)",
     "too_clever": "k = 4, 5 (625, 3125)",
@@ -88,5 +87,7 @@
       "aliases": [],
       "detail": "5^17."
     }
-  ]
+  ],
+  "rule": "power_of_five",
+  "expressions": true
 }

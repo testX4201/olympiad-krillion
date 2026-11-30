@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "not_sum_of_three_squares",
   "tierNotes": {
     "plankton": "7, 15, 23, 31",
     "too_clever": "other valid n ≤ 100 (e.g. 28, 60, 92)",
@@ -82,5 +81,7 @@
       "aliases": [],
       "detail": "4⁷ · 7."
     }
-  ]
+  ],
+  "rule": "not_sum_of_three_squares",
+  "expressions": true
 }

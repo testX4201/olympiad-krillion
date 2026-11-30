@@ -6,7 +6,6 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",
-  "numberRule": "four_divisors",
   "tierNotes": {
     "plankton": "n ≤ 15 (6, 8, 10, 14, 15)",
     "too_clever": "16 ≤ n ≤ 50 (21, 27, 35, …)",
@@ -88,5 +87,7 @@
       "aliases": [],
       "detail": "101 × 9901 (famous Olympiad factorization!)."
     }
-  ]
+  ],
+  "rule": "four_divisors",
+  "expressions": true
 }
