@@ -198,9 +198,9 @@ TIER = {
     "Pappus's centroid theorem": "rare", "Uniformization theorem": "rare",
     "Kepler conjecture": "rare", "Happy ending problem": "rare",
     "Qvist's theorem": "krillion", "Roberts's triangle theorem": "krillion",
-    "Gerbaldi's theorem": "krillion", "Lee Hwa Chung theorem": "krillion",
+    "Gerbaldi's theorem": "krillion", "Lee Hwa Chung theorem": "deep_cut",
     "Longuerre's theorem": "krillion", "Reuschle's theorem": "krillion",
-    "Murakami–Yano formula": "krillion", "Pestov–Ionin theorem": "krillion",
+    "Murakami–Yano formula": "deep_cut", "Pestov–Ionin theorem": "deep_cut",
 }
 
 # ---------- hand-written aliases ----------

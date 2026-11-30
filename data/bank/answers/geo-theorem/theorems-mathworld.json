@@ -55,9 +55,12 @@
  },
  {
   "canonical": "Bevan's Theorem",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "If I and O are the incenter and circumcenter of a reference triangle DeltaABC ",
-  "source": "https://mathworld.wolfram.com/BevansTheorem.html"
+  "source": "https://mathworld.wolfram.com/BevansTheorem.html",
+  "aliases": [
+   "Bevan theorem"
+  ]
  },
  {
   "canonical": "Bishop's Inequality",
@@ -76,6 +79,15 @@
   "tier": "deep_cut",
   "detail": "The number of \"prime\" boxes is always finite, where a set of boxes is prime if it cannot be built up from one or more given configurations of boxes",
   "source": "https://mathworld.wolfram.com/Box-PackingTheorem.html"
+ },
+ {
+  "canonical": "Carnot's Conic Theorem",
+  "tier": "deep_cut",
+  "detail": "If a conic cuts each side line of a triangle in two points, the product of the three ratios of signed segments on the sides equals 1.",
+  "source": "https://mathworld.wolfram.com/CarnotsConicTheorem.html",
+  "aliases": [
+   "Carnot's conic theorem"
+  ]
  },
  {
   "canonical": "Carnot's Perpendicularity Theorem",
@@ -307,14 +319,14 @@
  },
  {
   "canonical": "Heptagon Theorem",
-  "tier": "deep_cut",
+  "tier": "krillion",
   "detail": "Download Wolfram Notebook HeptagonTheorem Let H be a heptagon with seven vertices given in cyclic order inscribed in a conic ",
   "source": "https://mathworld.wolfram.com/HeptagonTheorem.html"
  },
  {
   "canonical": "Hoehn's Theorem",
   "tier": "deep_cut",
-  "detail": ", also called the Pratt-Kasapi theorem, is a geometric theorem related to the pentagram ",
+  "detail": "A cevian-type trigonometric identity for concurrent cevians in a triangle involving ratios of sines of angles.",
   "source": "https://mathworld.wolfram.com/HoehnsTheorem.html"
  },
  {
@@ -361,7 +373,7 @@
  },
  {
   "canonical": "Kűrschák's Theorem",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "The area of the dodecagon ( n=12 ) inscribed in a unit circle with R=1 is A=1/2nR^2sin((2pi)/n)=3",
   "source": "https://mathworld.wolfram.com/KurschaksTheorem.html"
  },
@@ -412,6 +424,15 @@
   "tier": "deep_cut",
   "detail": "The four planes determined by the four altitudes of a tetrahedron and the orthocenters of the corresponding faces pass through the Monge point of the",
   "source": "https://mathworld.wolfram.com/MannheimsTheorem.html"
+ },
+ {
+  "canonical": "Marion's Theorem",
+  "tier": "deep_cut",
+  "detail": "The central hexagon cut out by the cevians trisecting the sides of a triangle has area 1/10 of the triangle.",
+  "source": "https://mathworld.wolfram.com/MarionsTheorem.html",
+  "aliases": [
+   "Marion Walter's theorem"
+  ]
  },
  {
   "canonical": "Medial Triangle Locus Theorem",
@@ -510,6 +531,12 @@
   "source": "https://mathworld.wolfram.com/PoincareFormula.html"
  },
  {
+  "canonical": "Praying Eyes Theorem",
+  "tier": "krillion",
+  "detail": "Sangaku result: the two circles inscribed in the two arbelos-like regions formed by a chord in a circle are congruent.",
+  "source": "https://mathworld.wolfram.com/PrayingEyesTheorem.html"
+ },
+ {
   "canonical": "Prismatoid Theorem",
   "tier": "deep_cut",
   "detail": "The volume of a prismatoid is equal to the sum of the volumes of a pyramid , a wedge ",
@@ -522,8 +549,14 @@
   "source": "https://mathworld.wolfram.com/ProjectionTheorem.html"
  },
  {
+  "canonical": "Prosthaphaeresis Formulas",
+  "tier": "rare",
+  "detail": "The classical product-to-sum trigonometric identities turning products of sines and cosines into sums.",
+  "source": "https://mathworld.wolfram.com/ProsthaphaeresisFormulas.html"
+ },
+ {
   "canonical": "Purser's Theorem",
-  "tier": "deep_cut",
+  "tier": "krillion",
   "detail": "Let t , u , and v be the lengths of the tangents to a circle C from the vertices of a triangle with sides of lengths a , b ",
   "source": "https://mathworld.wolfram.com/PursersTheorem.html"
  },
@@ -637,9 +670,13 @@
  },
  {
   "canonical": "Steiner's Porism",
-  "tier": "deep_cut",
+  "tier": "rare",
   "detail": "Download Wolfram Notebook SteinersPorism If a Steiner chain is formed from one starting circle, then a Steiner chain is formed from any other starting circle",
-  "source": "https://mathworld.wolfram.com/SteinersPorism.html"
+  "source": "https://mathworld.wolfram.com/SteinersPorism.html",
+  "aliases": [
+   "Steiner's porism",
+   "Steiner chain theorem"
+  ]
  },
  {
   "canonical": "Steiner's Theorem",
@@ -715,7 +752,7 @@
  },
  {
   "canonical": "Weill's Theorem",
-  "tier": "deep_cut",
+  "tier": "krillion",
   "detail": ", given the incircle and circumcircle of a bicentric polygon of n sides, the centroid of the tangent points on the incircle is a fixed point W , known as the",
   "source": "https://mathworld.wolfram.com/WeillsTheorem.html"
  },
