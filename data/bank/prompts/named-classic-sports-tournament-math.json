@@ -41,7 +41,8 @@
       "aliases": [
         "single elimination",
         "knockout tournament",
-        "knockout bracket"
+        "knockout bracket",
+        "single-elimination tournament"
       ],
       "detail": "n players require EXACTLY n − 1 matches to crown a champion (classic invariant proof!)!"
     },
@@ -202,7 +203,8 @@
       "tier": "too_clever",
       "aliases": [
         "redei's theorem",
-        "tournament ranking"
+        "tournament ranking",
+        "tournament graph hamiltonian path (redei's theorem)"
       ],
       "detail": "Rédei's Theorem: every round-robin tournament admits a linear ranking where each beats the next!"
     },
@@ -285,6 +287,22 @@
         "tournament score sequence"
       ],
       "detail": "Exact characterization of valid win-count sequences in a round-robin: ∑_{i≤k} s_i ≥ C(k, 2)!"
+    },
+    {
+      "canonical": "Condorcet Winner in a Tournament",
+      "tier": "too_clever",
+      "aliases": [
+        "condorcet winner"
+      ],
+      "detail": "A player who beats every single other participant head-to-head (source vertex of the tournament graph)!"
+    },
+    {
+      "canonical": "Schulze Method",
+      "tier": "rare",
+      "aliases": [
+        "beatpath ranking"
+      ],
+      "detail": "Widest-path tournament ranking resolving rock-paper-scissors cycles!"
     }
   ]
 }

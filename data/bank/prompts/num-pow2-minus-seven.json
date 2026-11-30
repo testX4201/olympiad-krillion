@@ -1,0 +1,159 @@
+{
+  "id": "num-pow2-minus-seven",
+  "title": "Name a positive integer of the form 2^k − 7 (k ≥ 3, Ramanujan-Nagell family)",
+  "scopeNote": "Any integer 2^k − 7 for k ≥ 3 (1, 9, 25, 57, 121, 249, …). Only 1, 9, 25, 121, and 32761 are perfect squares!",
+  "sourceLabel": "Computed BigInt rule",
+  "placeholder": "e.g. 25",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "pow2_minus_seven",
+  "expressions": true,
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "2^3 − 7 = 1!"
+    },
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "detail": "2^4 − 7 = 9!"
+    },
+    {
+      "canonical": "25",
+      "tier": "plankton",
+      "detail": "2^5 − 7 = 25!"
+    },
+    {
+      "canonical": "57",
+      "tier": "plankton",
+      "detail": "2^6 − 7 = 57!"
+    },
+    {
+      "canonical": "121",
+      "tier": "plankton",
+      "detail": "2^7 − 7 = 121!"
+    },
+    {
+      "canonical": "249",
+      "tier": "too_clever",
+      "detail": "2^8 − 7 = 249!"
+    },
+    {
+      "canonical": "505",
+      "tier": "too_clever",
+      "detail": "2^9 − 7 = 505!"
+    },
+    {
+      "canonical": "1017",
+      "tier": "too_clever",
+      "detail": "2^10 − 7 = 1017!"
+    },
+    {
+      "canonical": "2041",
+      "tier": "too_clever",
+      "detail": "2^11 − 7 = 2041!"
+    },
+    {
+      "canonical": "4089",
+      "tier": "too_clever",
+      "detail": "2^12 − 7 = 4089!"
+    },
+    {
+      "canonical": "8185",
+      "tier": "too_clever",
+      "detail": "2^13 − 7 = 8185!"
+    },
+    {
+      "canonical": "16377",
+      "tier": "schooler",
+      "detail": "2^14 − 7 = 16377!"
+    },
+    {
+      "canonical": "32761",
+      "tier": "schooler",
+      "detail": "2^15 − 7 = 32761!"
+    },
+    {
+      "canonical": "65529",
+      "tier": "schooler",
+      "detail": "2^16 − 7 = 65529!"
+    },
+    {
+      "canonical": "131065",
+      "tier": "schooler",
+      "detail": "2^17 − 7 = 131065!"
+    },
+    {
+      "canonical": "262137",
+      "tier": "schooler",
+      "detail": "2^18 − 7 = 262137!"
+    },
+    {
+      "canonical": "524281",
+      "tier": "schooler",
+      "detail": "2^19 − 7 = 524281!"
+    },
+    {
+      "canonical": "1048569",
+      "tier": "rare",
+      "detail": "2^20 − 7 = 1048569!"
+    },
+    {
+      "canonical": "2097145",
+      "tier": "rare",
+      "detail": "2^21 − 7 = 2097145!"
+    },
+    {
+      "canonical": "4194297",
+      "tier": "rare",
+      "detail": "2^22 − 7 = 4194297!"
+    },
+    {
+      "canonical": "8388601",
+      "tier": "rare",
+      "detail": "2^23 − 7 = 8388601!"
+    },
+    {
+      "canonical": "16777209",
+      "tier": "rare",
+      "detail": "2^24 − 7 = 16777209!"
+    },
+    {
+      "canonical": "33554425",
+      "tier": "rare",
+      "detail": "2^25 − 7 = 33554425!"
+    },
+    {
+      "canonical": "67108857",
+      "tier": "deep_cut",
+      "detail": "2^26 − 7 = 67108857!"
+    },
+    {
+      "canonical": "134217721",
+      "tier": "deep_cut",
+      "detail": "2^27 − 7 = 134217721!"
+    },
+    {
+      "canonical": "268435449",
+      "tier": "deep_cut",
+      "detail": "2^28 − 7 = 268435449!"
+    },
+    {
+      "canonical": "536870905",
+      "tier": "deep_cut",
+      "detail": "2^29 − 7 = 536870905!"
+    },
+    {
+      "canonical": "1073741817",
+      "tier": "deep_cut",
+      "detail": "2^30 − 7 = 1073741817!"
+    },
+    {
+      "canonical": "2147483641",
+      "tier": "krillion",
+      "detail": "2^31 − 7 = 2147483641!"
+    }
+  ]
+}

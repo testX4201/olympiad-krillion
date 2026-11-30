@@ -1,0 +1,296 @@
+{
+  "id": "named-classic-euler-or-gauss-named-thing",
+  "title": "Name a theorem, formula, constant, or object named after Euler or Gauss",
+  "scopeNote": "Any well-known mathematical result, function, constant, or object bearing Euler's or Gauss's name.",
+  "sourceLabel": "Curated Euler & Gauss math bank",
+  "placeholder": "e.g. Euler's Identity",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Euler's Identity (e^{iπ} + 1 = 0)",
+      "tier": "plankton",
+      "aliases": [
+        "euler's identity",
+        "euler identity",
+        "e^(i pi) + 1 = 0"
+      ],
+      "detail": "Unites e, i, π, 1, and 0 in one jaw-dropping equation!"
+    },
+    {
+      "canonical": "Euler's Formula (V − E + F = 2)",
+      "tier": "plankton",
+      "aliases": [
+        "euler's polyhedron formula",
+        "v - e + f = 2",
+        "euler's formula"
+      ],
+      "detail": "Polyhedron/planar-graph invariant V − E + F = 2 AND complex exponential e^{ix} = cos x + i sin x!"
+    },
+    {
+      "canonical": "Euler's Totient Function φ(n)",
+      "tier": "plankton",
+      "aliases": [
+        "euler's totient",
+        "euler totient function",
+        "totient"
+      ],
+      "detail": "Counts positive integers up to n coprime to n!"
+    },
+    {
+      "canonical": "Euler's Theorem (a^{φ(n)} ≡ 1 mod n)",
+      "tier": "plankton",
+      "aliases": [
+        "euler's theorem",
+        "euler-fermat theorem"
+      ],
+      "detail": "Generalizes Fermat's Little Theorem to any composite modulus n!"
+    },
+    {
+      "canonical": "Euler Line",
+      "tier": "plankton",
+      "aliases": [
+        "euler's line"
+      ],
+      "detail": "Collinear line through O, G, N, and H of any non-equilateral triangle with HG = 2 GO!"
+    },
+    {
+      "canonical": "Euler's Number (e)",
+      "tier": "plankton",
+      "aliases": [
+        "euler constant e",
+        "e = 2.71828"
+      ],
+      "detail": "Base of the natural logarithm e = lim (1 + 1/n)^n ≈ 2.718281828…!"
+    },
+    {
+      "canonical": "Euler-Mascheroni Constant (γ)",
+      "tier": "too_clever",
+      "aliases": [
+        "euler-mascheroni",
+        "euler's gamma",
+        "0.5772"
+      ],
+      "detail": "γ = lim (H_n − ln n) ≈ 0.57721566… — STILL unknown whether γ is rational or irrational!"
+    },
+    {
+      "canonical": "Eulerian Path / Circuit",
+      "tier": "plankton",
+      "aliases": [
+        "eulerian path",
+        "eulerian circuit",
+        "eulerian cycle",
+        "eulerian graph"
+      ],
+      "detail": "Walk traversing every edge of a graph exactly once (Königsberg bridges, 1736)!"
+    },
+    {
+      "canonical": "Euler Characteristic (χ)",
+      "tier": "too_clever",
+      "aliases": [
+        "euler characteristic"
+      ],
+      "detail": "Topological invariant χ = V − E + F = 2 − 2g for a genus-g surface!"
+    },
+    {
+      "canonical": "Euler's Theorem in Geometry (OI² = R(R−2r))",
+      "tier": "too_clever",
+      "aliases": [
+        "euler's triangle formula",
+        "oi^2 = r(r-2r)",
+        "euler inequality r >= 2r"
+      ],
+      "detail": "Distance between circumcenter and incenter: OI² = R(R − 2r), implying R ≥ 2r!"
+    },
+    {
+      "canonical": "Euler Product Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "euler product"
+      ],
+      "detail": "∑ n^{−s} = ∏_p (1 − p^{−s})⁻¹ — analytic bridge between ζ(s) and the primes!"
+    },
+    {
+      "canonical": "Euler's Pentagonal Number Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "pentagonal number theorem"
+      ],
+      "detail": "∏ (1 − x^n) = ∑ (−1)^k x^{k(3k−1)/2} — astonishing partition recurrence!"
+    },
+    {
+      "canonical": "Euler's Method (ODEs)",
+      "tier": "plankton",
+      "aliases": [
+        "euler's method",
+        "euler method"
+      ],
+      "detail": "First-order numerical tangent-step integrator y_{n+1} = y_n + h f(x_n, y_n)!"
+    },
+    {
+      "canonical": "Euler-Lagrange Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "euler-lagrange"
+      ],
+      "detail": "Fundamental differential equation of the calculus of variations!"
+    },
+    {
+      "canonical": "Euler Brick",
+      "tier": "schooler",
+      "aliases": [
+        "perfect cuboid"
+      ],
+      "detail": "Rectangular box with integer edges and face diagonals (smallest: 44 × 117 × 240)!"
+    },
+    {
+      "canonical": "Gaussian Elimination",
+      "tier": "plankton",
+      "aliases": [
+        "gauss-jordan elimination",
+        "row reduction"
+      ],
+      "detail": "Algorithmic backbone of linear algebra solving Ax = b in O(n³)!"
+    },
+    {
+      "canonical": "Gaussian Distribution (Normal Curve)",
+      "tier": "plankton",
+      "aliases": [
+        "gaussian distribution",
+        "gaussian",
+        "gauss bell curve"
+      ],
+      "detail": "Bell curve (1/√(2πσ²)) e^{−(x−μ)²/(2σ²)} emerging from the Central Limit Theorem!"
+    },
+    {
+      "canonical": "Gaussian Integer (ℤ[i])",
+      "tier": "plankton",
+      "aliases": [
+        "gaussian integers",
+        "gaussian integer",
+        "gaussian prime"
+      ],
+      "detail": "Complex numbers a + bi with a, b ∈ ℤ — unique factorization proves Fermat's Two-Square Theorem!"
+    },
+    {
+      "canonical": "Gaussian Integral (∫ e^{−x²} dx = √π)",
+      "tier": "plankton",
+      "aliases": [
+        "gaussian integral",
+        "euler-poisson integral"
+      ],
+      "detail": "Squaring the integral and switching to polar coordinates yields √π!"
+    },
+    {
+      "canonical": "Gauss's Trick (1 + 2 + … + n)",
+      "tier": "plankton",
+      "aliases": [
+        "gauss sum 1 to 100",
+        "gauss's trick",
+        "gauss summation"
+      ],
+      "detail": "Young Gauss pairing 1+100, 2+99, …, 50+51 = 5050 in seconds!"
+    },
+    {
+      "canonical": "Gauss's Lemma",
+      "tier": "too_clever",
+      "aliases": [
+        "gauss lemma"
+      ],
+      "detail": "Both the primitive-polynomial factorization lemma AND the quadratic-residue sign lemma!"
+    },
+    {
+      "canonical": "Gauss's Law (Divergence Theorem)",
+      "tier": "plankton",
+      "aliases": [
+        "gauss's law",
+        "gauss divergence theorem",
+        "gauss-ostrogradsky"
+      ],
+      "detail": "Flux through a closed surface equals the volume integral of divergence (and enclosed charge/ε₀)!"
+    },
+    {
+      "canonical": "Gauss-Bonnet Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "gauss-bonnet"
+      ],
+      "detail": "Total Gaussian curvature ∫∫ K dA = 2π χ(S) — links local geometry to global topology!"
+    },
+    {
+      "canonical": "Gaussian Curvature",
+      "tier": "too_clever",
+      "aliases": [
+        "theorema egregium",
+        "gauss curvature"
+      ],
+      "detail": "Product κ₁κ₂ of principal curvatures — intrinsic to the surface (why you can't flatten a globe or pizza)!"
+    },
+    {
+      "canonical": "Gauss Sum",
+      "tier": "schooler",
+      "aliases": [
+        "quadratic gauss sum"
+      ],
+      "detail": "Character sum ∑ (a/p) ζ^a evaluating to √p or i√p — key to quadratic reciprocity!"
+    },
+    {
+      "canonical": "Gauss-Lucas Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "gauss-lucas"
+      ],
+      "detail": "All complex roots of P'(z) lie inside the convex hull of the roots of P(z)!"
+    },
+    {
+      "canonical": "Gauss-Wantzel Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "gauss-wantzel",
+        "constructible polygons"
+      ],
+      "detail": "A regular n-gon is compass-and-straightedge constructible iff n = 2^k times distinct Fermat primes!"
+    },
+    {
+      "canonical": "Gauss-Markov Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "gauss-markov"
+      ],
+      "detail": "Ordinary least squares is the Best Linear Unbiased Estimator (BLUE)!"
+    },
+    {
+      "canonical": "Gaussian Quadrature",
+      "tier": "rare",
+      "aliases": [
+        "gauss-legendre quadrature"
+      ],
+      "detail": "n-point numerical integration exact for all polynomials up to degree 2n − 1!"
+    },
+    {
+      "canonical": "Euler's Sum of Powers Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "euler conjecture"
+      ],
+      "detail": "Disproved in 1966 by Lander & Parkin's famous 2-sentence paper: 27⁵+84⁵+110⁵+133⁵ = 144⁵!"
+    },
+    {
+      "canonical": "Gauss's Circle Problem",
+      "tier": "deep_cut",
+      "aliases": [
+        "gauss circle problem"
+      ],
+      "detail": "Bounding the error |N(r) − πr²| in counting integer lattice points inside a circle of radius r!"
+    },
+    {
+      "canonical": "Euler-Maclaurin Formula",
+      "tier": "krillion",
+      "aliases": [
+        "euler-maclaurin"
+      ],
+      "detail": "Exact asymptotic bridge between discrete sums ∑ f(k) and continuous integrals ∫ f(x) dx via Bernoulli numbers!"
+    }
+  ]
+}

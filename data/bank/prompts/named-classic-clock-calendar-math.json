@@ -58,7 +58,8 @@
       "aliases": [
         "clock arithmetic",
         "mod 12",
-        "mod 7"
+        "mod 7",
+        "modular arithmetic modulo 12"
       ],
       "detail": "Wrapping around every 12 hours or 7 days — every student's first encounter with ℤ/nℤ!"
     },
@@ -66,7 +67,8 @@
       "canonical": "Gregorian Calendar",
       "tier": "plankton",
       "aliases": [
-        "gregorian"
+        "gregorian",
+        "gregorian calendar reform"
       ],
       "detail": "Pope Gregory XIII's 1582 reform dropping 10 days & fixing the 400-year leap-day cycle!"
     },
@@ -92,7 +94,8 @@
       "aliases": [
         "computus",
         "gauss easter algorithm",
-        "easter date"
+        "easter date",
+        "easter computus"
       ],
       "detail": "Gauss's modular arithmetic algorithm computing the date of Easter Sunday!"
     },
@@ -276,6 +279,15 @@
         "sunday letter"
       ],
       "detail": "Medieval A–G letter encoding the first Sunday of the year (and double letters for leap years)!"
+    },
+    {
+      "canonical": "Chinese Remainder Theorem for Calendar Cycles",
+      "tier": "too_clever",
+      "aliases": [
+        "crt calendar",
+        "chinese remainder calendar"
+      ],
+      "detail": "Finding when lunar, solar, and weekday cycles realign via simultaneous congruences!"
     }
   ]
 }

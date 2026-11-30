@@ -1,0 +1,285 @@
+{
+  "id": "named-classic-chaos-dynamical-system",
+  "title": "Name a classic chaos theory or dynamical systems concept",
+  "scopeNote": "Named attractors, iterated maps, bifurcations, cellular automata, or core chaos concepts.",
+  "sourceLabel": "Curated chaos & dynamical systems bank",
+  "placeholder": "e.g. Butterfly Effect",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Butterfly Effect",
+      "tier": "plankton",
+      "aliases": [
+        "sensitive dependence on initial conditions",
+        "sensitivity to initial conditions"
+      ],
+      "detail": "Edward Lorenz's poetic name for exponential divergence of nearby chaotic trajectories!"
+    },
+    {
+      "canonical": "Logistic Map",
+      "tier": "plankton",
+      "aliases": [
+        "x_{n+1} = r x_n (1 - x_n)"
+      ],
+      "detail": "Simple quadratic recurrence x_{n+1} = r x_n(1 − x_n) that cascades into chaos at r ≈ 3.57!"
+    },
+    {
+      "canonical": "Feigenbaum Constant (δ ≈ 4.669)",
+      "tier": "too_clever",
+      "aliases": [
+        "feigenbaum constant",
+        "feigenbaum delta",
+        "4.669"
+      ],
+      "detail": "Universal period-doubling bifurcation ratio δ ≈ 4.6692016… across all unimodal maps!"
+    },
+    {
+      "canonical": "Period Doubling",
+      "tier": "plankton",
+      "aliases": [
+        "period-doubling cascade",
+        "period doubling bifurcation"
+      ],
+      "detail": "Route to chaos where stable cycles split from period 1 → 2 → 4 → 8 → …!"
+    },
+    {
+      "canonical": "Bifurcation",
+      "tier": "plankton",
+      "aliases": [
+        "bifurcation diagram",
+        "pitchfork bifurcation",
+        "hopf bifurcation"
+      ],
+      "detail": "Sudden qualitative change in a system's long-term behavior as a parameter crosses a threshold!"
+    },
+    {
+      "canonical": "Lorenz Attractor",
+      "tier": "plankton",
+      "aliases": [
+        "lorenz system",
+        "lorenz butterfly"
+      ],
+      "detail": "Iconic butterfly-shaped 3D strange attractor from Lorenz's 1963 atmospheric convection ODEs!"
+    },
+    {
+      "canonical": "Strange Attractor",
+      "tier": "plankton",
+      "aliases": [
+        "fractal attractor"
+      ],
+      "detail": "Attractor with fractal dimension on which trajectories are bounded yet chaotic!"
+    },
+    {
+      "canonical": "Double Pendulum",
+      "tier": "plankton",
+      "aliases": [
+        "chaotic pendulum"
+      ],
+      "detail": "Simplest tabletop mechanical system displaying full deterministic chaos!"
+    },
+    {
+      "canonical": "Three-Body Problem",
+      "tier": "plankton",
+      "aliases": [
+        "3-body problem",
+        "poincare three body"
+      ],
+      "detail": "Poincaré's 1890 discovery that 3 gravitating bodies have no general closed-form solution and exhibit chaos!"
+    },
+    {
+      "canonical": "Fixed Point",
+      "tier": "plankton",
+      "aliases": [
+        "equilibrium point",
+        "attracting fixed point",
+        "repelling fixed point"
+      ],
+      "detail": "State x* with f(x*) = x* — stable when |f'(x*)| < 1!"
+    },
+    {
+      "canonical": "Limit Cycle",
+      "tier": "too_clever",
+      "aliases": [
+        "periodic orbit",
+        "closed orbit"
+      ],
+      "detail": "Isolated closed trajectory in phase space that nearby orbits spiral onto (or away from)!"
+    },
+    {
+      "canonical": "Phase Space",
+      "tier": "plankton",
+      "aliases": [
+        "state space",
+        "phase portrait"
+      ],
+      "detail": "Geometric space of all possible position-momentum states of a dynamical system!"
+    },
+    {
+      "canonical": "Lyapunov Exponent",
+      "tier": "too_clever",
+      "aliases": [
+        "lyapunov",
+        "maximal lyapunov exponent"
+      ],
+      "detail": "Average exponential separation rate λ of infinitesimally close trajectories (λ > 0 signals chaos)!"
+    },
+    {
+      "canonical": "Mandelbrot Set",
+      "tier": "plankton",
+      "aliases": [
+        "mandelbrot"
+      ],
+      "detail": "Set of complex c for which z_{n+1} = z_n² + c stays bounded starting at z_0 = 0!"
+    },
+    {
+      "canonical": "Julia Set",
+      "tier": "plankton",
+      "aliases": [
+        "filled julia set"
+      ],
+      "detail": "Fractal boundary between escaping and bounded orbits of a complex rational map!"
+    },
+    {
+      "canonical": "Poincaré Recurrence Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "poincare recurrence"
+      ],
+      "detail": "Volume-preserving bounded systems eventually return arbitrarily close to their starting state!"
+    },
+    {
+      "canonical": "Poincaré Map (Return Map)",
+      "tier": "schooler",
+      "aliases": [
+        "poincare map",
+        "poincare section"
+      ],
+      "detail": "Sampling a continuous orbit every time it pierces a lower-dimensional cross-section!"
+    },
+    {
+      "canonical": "Period Three Implies Chaos (Li-Yorke)",
+      "tier": "too_clever",
+      "aliases": [
+        "period three implies chaos",
+        "li-yorke theorem"
+      ],
+      "detail": "Any continuous interval map with a period-3 orbit has periodic orbits of EVERY positive integer period!"
+    },
+    {
+      "canonical": "Sharkovsky's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "sharkovsky ordering"
+      ],
+      "detail": "Complete total ordering of positive integers 3 ≻ 5 ≻ 7 ≻ … ≻ 2·3 ≻ … ≻ 4 ≻ 2 ≻ 1 governing interval map periods!"
+    },
+    {
+      "canonical": "Conway's Game of Life",
+      "tier": "plankton",
+      "aliases": [
+        "game of life",
+        "glider gun"
+      ],
+      "detail": "Turing-complete 2D cellular automaton with 4 simple neighbor rules!"
+    },
+    {
+      "canonical": "Cellular Automaton",
+      "tier": "plankton",
+      "aliases": [
+        "rule 110",
+        "rule 30",
+        "elementary cellular automaton"
+      ],
+      "detail": "Discrete grid of cells evolving by local rules (Wolfram's Rule 30 chaos & Rule 110 Turing completeness)!"
+    },
+    {
+      "canonical": "Ergodicity",
+      "tier": "too_clever",
+      "aliases": [
+        "ergodic theorem",
+        "birkhoff ergodic theorem"
+      ],
+      "detail": "Time averages along a single typical orbit equal space averages over the whole phase space!"
+    },
+    {
+      "canonical": "Tent Map",
+      "tier": "too_clever",
+      "aliases": [
+        "sawtooth map",
+        "doubling map"
+      ],
+      "detail": "Piecewise-linear triangular map topologically conjugate to the r = 4 logistic map!"
+    },
+    {
+      "canonical": "Smale Horseshoe Map",
+      "tier": "schooler",
+      "aliases": [
+        "horseshoe map",
+        "smale horseshoe"
+      ],
+      "detail": "Stretch-and-fold geometric prototype of chaotic Cantor-set dynamics!"
+    },
+    {
+      "canonical": "Baker's Map",
+      "tier": "schooler",
+      "aliases": [
+        "bakers map"
+      ],
+      "detail": "Kneading-dough area-preserving map modeling mixing and Bernoulli shifts!"
+    },
+    {
+      "canonical": "Arnold's Cat Map",
+      "tier": "schooler",
+      "aliases": [
+        "cat map"
+      ],
+      "detail": "Torus automorphism (x, y) ↦ (2x+y, x+y) mod 1 that scrambles and magically reassembles a cat image!"
+    },
+    {
+      "canonical": "Hénon Map",
+      "tier": "rare",
+      "aliases": [
+        "henon map",
+        "henon attractor"
+      ],
+      "detail": "Classic 2D discrete chaotic map (x, y) ↦ (1 − ax² + y, bx)!"
+    },
+    {
+      "canonical": "Rössler Attractor",
+      "tier": "rare",
+      "aliases": [
+        "rossler attractor",
+        "rossler system"
+      ],
+      "detail": "Single-scroll 3D chaotic ODE system simpler than Lorenz's!"
+    },
+    {
+      "canonical": "KAM Theory",
+      "tier": "deep_cut",
+      "aliases": [
+        "kolmogorov-arnold-moser",
+        "kam theorem"
+      ],
+      "detail": "Most quasiperiodic invariant tori survive small Hamiltonian perturbations!"
+    },
+    {
+      "canonical": "Poincaré-Bendixson Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "poincare-bendixson"
+      ],
+      "detail": "2D autonomous ODEs CANNOT be chaotic — bounded orbits must approach fixed points or limit cycles!"
+    },
+    {
+      "canonical": "Sinai Billiards",
+      "tier": "krillion",
+      "aliases": [
+        "dispersing billiards",
+        "yakov sinai"
+      ],
+      "detail": "Billiard table with a circular obstacle proving deterministic mixing and hyperbolicity!"
+    }
+  ]
+}

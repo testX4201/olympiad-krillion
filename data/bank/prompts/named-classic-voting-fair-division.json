@@ -200,7 +200,8 @@
       "tier": "too_clever",
       "aliases": [
         "envy-freeness",
-        "envy free"
+        "envy free",
+        "envy-free cake-cutting"
       ],
       "detail": "Every player values their own piece at least as highly as every other player's piece!"
     },
@@ -282,6 +283,24 @@
         "bounded envy-free cake cutting"
       ],
       "detail": "2016 breakthrough giving the first bounded discrete envy-free cake-cutting algorithm for ANY n players!"
+    },
+    {
+      "canonical": "Proportional Representation",
+      "tier": "plankton",
+      "aliases": [
+        "pr voting",
+        "party-list pr"
+      ],
+      "detail": "Multi-winner electoral systems matching legislative seat shares to vote shares!"
+    },
+    {
+      "canonical": "Sen's Paradox (Liberal Paradox)",
+      "tier": "schooler",
+      "aliases": [
+        "sen's paradox",
+        "impossibility of a paretian liberal"
+      ],
+      "detail": "Amartya Sen's theorem that minimal individual liberty conflicts with Pareto efficiency!"
     }
   ]
 }

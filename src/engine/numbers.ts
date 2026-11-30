@@ -2964,4 +2964,28 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = 5^${k} − 1.`);
     },
   },
+
+  pow2_plus_seven: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 9n) return no('Numbers of the form 2ᵏ + 7 (k ≥ 1) start at 9 (9, 11, 15, 23, 39, 71, 135, …).');
+      const m = n - 7n;
+      if (m < 2n || (m & (m - 1n)) !== 0n) return no(`${n} − 7 = ${m} is not a power of 2 (≥ 2).`);
+      const k = BigInt(m.toString(2).length - 1);
+      const tier: Tier = k <= 6n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 20n ? 'schooler' : k <= 35n ? 'rare' : k <= 60n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 2^${k} + 7.`);
+    },
+  },
+
+  pow2_minus_seven: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Numbers of the form 2ᵏ − 7 (k ≥ 3) start at 1 (1, 9, 25, 57, 121, 249, … — Ramanujan-Nagell!).');
+      const m = n + 7n;
+      if (m < 8n || (m & (m - 1n)) !== 0n) return no(`${n} + 7 = ${m} is not a power of 2 (≥ 8).`);
+      const k = BigInt(m.toString(2).length - 1);
+      const tier: Tier = k <= 6n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 20n ? 'schooler' : k <= 35n ? 'rare' : k <= 60n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = 2^${k} − 7.`);
+    },
+  },
 };
