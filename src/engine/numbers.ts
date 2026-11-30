@@ -1301,4 +1301,30 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${p}⁴ has exactly 5 positive divisors (1, ${p}, ${p * p}, ${p * p * p}, ${n}).`);
     },
   },
+
+  power_of_ten: {
+    arity: 1, max: 10n ** 40n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 10 start at 10^0 = 1 (1, 10, 100, 1000, …).');
+      const s = n.toString();
+      if (s[0] !== '1' || s.slice(1).split('').some(ch => ch !== '0')) {
+        return no(`${n} is not a power of 10.`);
+      }
+      const k = s.length - 1;
+      const tier: Tier = k <= 4 ? 'plankton' : k <= 7 ? 'too_clever' : k <= 12 ? 'schooler' : k <= 18 ? 'rare' : k <= 26 ? 'deep_cut' : 'krillion';
+      return yes(tier, `10^${k} = ${n}.`);
+    },
+  },
+
+  omega_two: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 6n) return no('Smallest positive integer with 2 distinct prime factors is 6 = 2 × 3.');
+      const f = factorize(n);
+      if (f.length !== 2) return no(`${n} has ${f.length} distinct prime factor${f.length === 1 ? '' : 's'}, not 2.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 30n ? 'plankton' : n <= 150n ? 'too_clever' : n <= 1000n ? 'schooler' : n <= 20000n ? 'rare' : n <= 500000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 2 distinct prime factors (${f[0][0]} and ${f[1][0]}).`);
+    },
+  },
 };

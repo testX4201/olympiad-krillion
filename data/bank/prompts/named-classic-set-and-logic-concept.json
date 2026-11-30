@@ -226,7 +226,8 @@
       "canonical": "Cantor's Diagonal Argument",
       "tier": "schooler",
       "aliases": [
-        "diagonalization"
+        "diagonalization",
+        "cantor's diagonal"
       ],
       "detail": "Constructs a real number differing from every listed number in its n-th digit!"
     },
@@ -294,6 +295,22 @@
         "ordinal induction"
       ],
       "detail": "Extends mathematical induction from natural numbers to arbitrary well-ordered sets and ordinals."
+    },
+    {
+      "canonical": "Bijection",
+      "tier": "plankton",
+      "aliases": [
+        "one-to-one correspondence"
+      ],
+      "detail": "Perfect pairing between two sets proving equal cardinality."
+    },
+    {
+      "canonical": "Modus Ponens",
+      "tier": "too_clever",
+      "aliases": [
+        "affirming the antecedent"
+      ],
+      "detail": "From P and (P ⇒ Q), infer Q."
     }
   ]
 }

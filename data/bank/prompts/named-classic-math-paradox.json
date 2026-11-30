@@ -1,0 +1,261 @@
+{
+  "id": "named-classic-math-paradox",
+  "title": "Name a classic math paradox, counterintuitive result, or fallacy",
+  "scopeNote": "Famous paradoxes and fallacies every math student loves (e.g. Birthday Paradox, Hilbert's Hotel, Banach-Tarski, Zeno's Paradox, Simpson's Paradox).",
+  "placeholder": "e.g. Birthday Paradox, Hilbert's Hotel, Zeno's Paradox, Banach-Tarski...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Birthday Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "birthday problem"
+      ],
+      "detail": "Only 23 people are needed for a >50% chance that two share a birthday!"
+    },
+    {
+      "canonical": "Monty Hall Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "monty hall problem",
+        "monty hall"
+      ],
+      "detail": "Switching doors doubles your win probability from 1/3 to 2/3."
+    },
+    {
+      "canonical": "Hilbert's Hotel",
+      "tier": "plankton",
+      "aliases": [
+        "hilbert's paradox of the grand hotel",
+        "infinite hotel"
+      ],
+      "detail": "A completely full countably infinite hotel can still accommodate infinitely many new guests!"
+    },
+    {
+      "canonical": "Zeno's Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "achilles and the tortoise",
+        "dichotomy paradox"
+      ],
+      "detail": "Infinitely many shrinking steps can still sum to a finite distance (1/2 + 1/4 + 1/8 + … = 1)!"
+    },
+    {
+      "canonical": "Russell's Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "barber paradox"
+      ],
+      "detail": "Does R = {S : S ∉ S} contain itself? Proved naive unrestricted comprehension inconsistent."
+    },
+    {
+      "canonical": "Banach-Tarski Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "banach tarski"
+      ],
+      "detail": "Using the Axiom of Choice, a solid ball can be cut into 5 pieces and reassembled into TWO identical balls!"
+    },
+    {
+      "canonical": "Simpson's Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "yule-simpson effect"
+      ],
+      "detail": "A trend present in every subgroup can REVERSE when the groups are combined!"
+    },
+    {
+      "canonical": "Gabriel's Horn",
+      "tier": "too_clever",
+      "aliases": [
+        "torricelli's trumpet"
+      ],
+      "detail": "Revolving y = 1/x (x ≥ 1) gives FINITE volume π but INFINITE surface area!"
+    },
+    {
+      "canonical": "St. Petersburg Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "saint petersburg paradox"
+      ],
+      "detail": "Coin-flip lottery with infinite expected payout, yet nobody pays much to play."
+    },
+    {
+      "canonical": "Bertrand's Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "bertrand chord paradox"
+      ],
+      "detail": "Probability that a random chord beats the inscribed triangle side can be 1/2, 1/3, or 1/4 depending on 'random'!"
+    },
+    {
+      "canonical": "Friendship Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "friends have more friends"
+      ],
+      "detail": "In any graph, your friends have on average more friends than you do (Cauchy-Schwarz / ∑ d² ≥ (∑ d)²/n)!"
+    },
+    {
+      "canonical": "Coastline Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "mandelbrot coastline"
+      ],
+      "detail": "A fractal coastline's measured length grows without bound as your ruler shrinks!"
+    },
+    {
+      "canonical": "Liar Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "epimenides paradox",
+        "this sentence is false"
+      ],
+      "detail": "'This statement is false' — inspired Gödel's incompleteness theorem!"
+    },
+    {
+      "canonical": "Braess's Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "braess paradox"
+      ],
+      "detail": "Adding a fast new road to a traffic network can make EVERY driver's commute slower!"
+    },
+    {
+      "canonical": "Two Envelopes Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "exchange paradox"
+      ],
+      "detail": "One envelope has twice the other — naive expectation says you should always switch!"
+    },
+    {
+      "canonical": "Boy or Girl Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "two child problem",
+        "tuesday birthday problem"
+      ],
+      "detail": "Exact conditioning changes the probability from 1/2 to 1/3 (or 13/27 if born on Tuesday!)."
+    },
+    {
+      "canonical": "Potato Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "99 percent water potato"
+      ],
+      "detail": "100 lb of 99%-water potatoes drying to 98% water weighs ONLY 50 lb!"
+    },
+    {
+      "canonical": "Missing Square Puzzle",
+      "tier": "plankton",
+      "aliases": [
+        "curry's paradox",
+        "64 = 65 paradox"
+      ],
+      "detail": "Rearranging triangle pieces seems to create a 1×1 hole — the 'hypotenuse' is actually bent!"
+    },
+    {
+      "canonical": "All Horses Are the Same Color",
+      "tier": "too_clever",
+      "aliases": [
+        "horse paradox",
+        "polya horse induction"
+      ],
+      "detail": "Classic induction fallacy where the n = 1 → n = 2 step has zero overlap!"
+    },
+    {
+      "canonical": "All Triangles Are Isosceles",
+      "tier": "schooler",
+      "aliases": [
+        "isosceles triangle fallacy"
+      ],
+      "detail": "Lewis Carroll's geometric proof fallacy hiding an intersection point that actually lies outside the triangle!"
+    },
+    {
+      "canonical": "1 = 2 Fallacy",
+      "tier": "plankton",
+      "aliases": [
+        "division by zero fallacy",
+        "0 = 1 fallacy"
+      ],
+      "detail": "Canceling (a − b) when a = b secretly divides by zero."
+    },
+    {
+      "canonical": "Galileo's Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "squares and integers bijection"
+      ],
+      "detail": "There are just as many perfect squares as positive integers, even though squares are a tiny subset!"
+    },
+    {
+      "canonical": "Unexpected Hanging Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "surprise test paradox"
+      ],
+      "detail": "Backward induction says the surprise exam can't happen any day — yet it still surprises everyone!"
+    },
+    {
+      "canonical": "Inspection Paradox",
+      "tier": "rare",
+      "aliases": [
+        "waiting time paradox",
+        "bus paradox"
+      ],
+      "detail": "Arriving at a random time makes you disproportionately likely to land in a LONGER interval!"
+    },
+    {
+      "canonical": "Condorcet Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "voting paradox",
+        "arrow's paradox"
+      ],
+      "detail": "Majority preferences can cycle A > B > C > A even when every voter is completely rational!"
+    },
+    {
+      "canonical": "Newcomb's Paradox",
+      "tier": "rare",
+      "aliases": [
+        "newcomb's problem"
+      ],
+      "detail": "Decision-theory clash between expected-value one-boxing and dominance two-boxing."
+    },
+    {
+      "canonical": "Parrondo's Paradox",
+      "tier": "rare",
+      "aliases": [
+        "two losing games make a winning game"
+      ],
+      "detail": "Alternating between two individually losing games can produce a strictly WINNING strategy!"
+    },
+    {
+      "canonical": "Cramer's Paradox",
+      "tier": "deep_cut",
+      "aliases": [
+        "euler-cramer paradox"
+      ],
+      "detail": "Two cubics meet in 9 points, yet 9 points supposedly determine a unique cubic!"
+    },
+    {
+      "canonical": "Skolem's Paradox",
+      "tier": "krillion",
+      "aliases": [
+        "lowenheim-skolem paradox"
+      ],
+      "detail": "First-order set theory has a COUNTABLE model that still proves uncountable sets exist!"
+    },
+    {
+      "canonical": "Smale's Paradox",
+      "tier": "deep_cut",
+      "aliases": [
+        "sphere eversion"
+      ],
+      "detail": "A sphere in R³ can be smoothly turned inside-out without creasing or pinching!"
+    }
+  ]
+}

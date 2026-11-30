@@ -388,5 +388,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('central_binomial'), '925').status).toBe('rejected');
     expect(matchAnswer(numPrompt('five_divisors'), '14641').status).toBe('accepted');
     expect(matchAnswer(numPrompt('five_divisors'), '256').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_ten'), '1000000').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_ten'), '1000001').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('omega_two'), '72').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('omega_two'), '30').status).toBe('rejected');
   });
 });
