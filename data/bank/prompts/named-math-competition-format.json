@@ -247,6 +247,15 @@
         "fermi questions"
       ],
       "detail": "Order-of-magnitude estimation round named after Enrico Fermi."
+    },
+    {
+      "canonical": "Free Response",
+      "tier": "plankton",
+      "aliases": [
+        "free response round",
+        "written response"
+      ],
+      "detail": "Open-ended written answer format without multiple-choice options."
     }
   ]
 }

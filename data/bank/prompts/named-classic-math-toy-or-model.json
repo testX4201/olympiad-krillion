@@ -249,6 +249,23 @@
         "anagyre"
       ],
       "detail": "Semi-ellipsoidal top that spontaneously reverses its spin direction!"
+    },
+    {
+      "canonical": "Platonic Solids",
+      "tier": "plankton",
+      "aliases": [
+        "platonic dice",
+        "polyhedral dice"
+      ],
+      "detail": "The 5 regular convex polyhedra (d4, d6, d8, d12, d20)."
+    },
+    {
+      "canonical": "Newton's Cradle",
+      "tier": "too_clever",
+      "aliases": [
+        "newtons cradle"
+      ],
+      "detail": "Swinging steel spheres demonstrating conservation of momentum and kinetic energy."
     }
   ]
 }
