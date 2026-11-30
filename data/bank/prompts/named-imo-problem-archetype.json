@@ -67,7 +67,8 @@
       "aliases": [
         "monovariant",
         "process termination",
-        "invariant problem"
+        "invariant problem",
+        "invariant method"
       ],
       "detail": "Board/chip process where an invariant or monovariant proves termination or impossibility."
     },
@@ -249,6 +250,42 @@
         "floor sequence"
       ],
       "detail": "Floor-function partitioning ⌊nα⌋ and ⌊nβ⌋ with 1/α + 1/β = 1."
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "plankton",
+      "aliases": [
+        "extremal problem",
+        "minimal counterexample"
+      ],
+      "detail": "Pick the largest, smallest, or closest object in a finite configuration to force a contradiction."
+    },
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "php",
+        "dirichlet box principle"
+      ],
+      "detail": "Classic olympiad existence proof: n + 1 pigeons in n holes."
+    },
+    {
+      "canonical": "Power of a Point",
+      "tier": "plankton",
+      "aliases": [
+        "pop",
+        "radical axis geometry"
+      ],
+      "detail": "Chord/secant/tangent product equalities and radical axes in circle geometry."
+    },
+    {
+      "canonical": "Modular Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "congruence nt",
+        "mod bash"
+      ],
+      "detail": "Solving divisibility and Diophantine problems via residues modulo m."
     }
   ]
 }

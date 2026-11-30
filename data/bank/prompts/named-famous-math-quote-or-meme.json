@@ -30,7 +30,8 @@
       "tier": "plankton",
       "aliases": [
         "qed",
-        "quod erat demonstrandum"
+        "quod erat demonstrandum",
+        "this completes the proof"
       ],
       "detail": "Latin for 'which was to be demonstrated' — triumphant finish to a proof."
     },
@@ -91,7 +92,8 @@
       "tier": "plankton",
       "aliases": [
         "suppose for the sake of contradiction",
-        "reductio ad absurdum"
+        "reductio ad absurdum",
+        "assume the contrary"
       ],
       "detail": "Assume the opposite and watch the universe explode."
     },
@@ -166,7 +168,8 @@
       "tier": "too_clever",
       "aliases": [
         "immediate consequence",
-        "omitted for brevity"
+        "omitted for brevity",
+        "it follows"
       ],
       "detail": "Textbook euphemism for a 40-minute detour."
     },
@@ -288,6 +291,14 @@
         "erdos my brain is open"
       ],
       "detail": "Paul Erdős's famous greeting upon arriving at a colleague's doorstep with a suitcase ready to prove theorems."
+    },
+    {
+      "canonical": "By Inspection",
+      "tier": "too_clever",
+      "aliases": [
+        "obvious by inspection"
+      ],
+      "detail": "Spotting x = 1, 2, 3 immediately without showing how you found it."
     }
   ]
 }
