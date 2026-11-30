@@ -1,0 +1,313 @@
+{
+  "id": "named-classic-matrix-or-linear-algebra-concept",
+  "title": "Name a classic matrix type or linear algebra concept",
+  "scopeNote": "Essential matrix types and linear algebra concepts (e.g. Determinant, Identity Matrix, Eigenvalue, Rank, Gaussian Elimination, Vandermonde Matrix).",
+  "placeholder": "e.g. Determinant, Identity Matrix, Eigenvalue, Rank, Transpose...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Determinant",
+      "tier": "plankton",
+      "aliases": [
+        "det"
+      ],
+      "detail": "Signed volume scaling factor det(A); nonzero iff A is invertible!"
+    },
+    {
+      "canonical": "Identity Matrix",
+      "tier": "plankton",
+      "aliases": [
+        "unit matrix"
+      ],
+      "detail": "Square matrix I with 1s on the main diagonal and 0s elsewhere."
+    },
+    {
+      "canonical": "Transpose",
+      "tier": "plankton",
+      "aliases": [
+        "transpose matrix",
+        "a^t"
+      ],
+      "detail": "Flipping a matrix across its main diagonal: (A^T)_{ij} = A_{ji}."
+    },
+    {
+      "canonical": "Inverse Matrix",
+      "tier": "plankton",
+      "aliases": [
+        "matrix inverse",
+        "invertible matrix",
+        "nonsingular matrix"
+      ],
+      "detail": "A⁻¹ satisfying A A⁻¹ = I."
+    },
+    {
+      "canonical": "Zero Matrix",
+      "tier": "plankton",
+      "aliases": [
+        "null matrix"
+      ],
+      "detail": "Matrix whose entries are all 0."
+    },
+    {
+      "canonical": "Diagonal Matrix",
+      "tier": "plankton",
+      "aliases": [
+        "diagonal"
+      ],
+      "detail": "Nonzero entries only on the main diagonal — trivial to raise to the n-th power!"
+    },
+    {
+      "canonical": "Triangular Matrix",
+      "tier": "plankton",
+      "aliases": [
+        "upper triangular",
+        "lower triangular"
+      ],
+      "detail": "Zeros above or below the diagonal — determinant is just the product of diagonal entries!"
+    },
+    {
+      "canonical": "Symmetric Matrix",
+      "tier": "plankton",
+      "aliases": [
+        "symmetric"
+      ],
+      "detail": "A^T = A — guaranteed real eigenvalues and orthogonal eigenvectors!"
+    },
+    {
+      "canonical": "Trace",
+      "tier": "too_clever",
+      "aliases": [
+        "tr(a)"
+      ],
+      "detail": "Sum of main diagonal entries — equals the sum of all eigenvalues and satisfies tr(AB) = tr(BA)!"
+    },
+    {
+      "canonical": "Eigenvalue",
+      "tier": "plankton",
+      "aliases": [
+        "characteristic value",
+        "eigenvalues"
+      ],
+      "detail": "Scalar λ with Av = λv for some nonzero eigenvector v."
+    },
+    {
+      "canonical": "Eigenvector",
+      "tier": "plankton",
+      "aliases": [
+        "characteristic vector",
+        "eigenvectors"
+      ],
+      "detail": "Nonzero vector whose direction is unchanged by A (Av = λv)."
+    },
+    {
+      "canonical": "Rank",
+      "tier": "plankton",
+      "aliases": [
+        "matrix rank"
+      ],
+      "detail": "Dimension of column space (= row space) — max number of linearly independent rows/columns."
+    },
+    {
+      "canonical": "Gaussian Elimination",
+      "tier": "plankton",
+      "aliases": [
+        "row reduction",
+        "gauss-jordan elimination"
+      ],
+      "detail": "Elementary row operations solving linear systems Ax = b."
+    },
+    {
+      "canonical": "Dot Product",
+      "tier": "plankton",
+      "aliases": [
+        "inner product",
+        "scalar product"
+      ],
+      "detail": "u · v = ∑ u_i v_i = |u||v| cos θ."
+    },
+    {
+      "canonical": "Cross Product",
+      "tier": "plankton",
+      "aliases": [
+        "vector product"
+      ],
+      "detail": "3D vector u × v perpendicular to both u and v with length |u||v| sin θ."
+    },
+    {
+      "canonical": "Basis",
+      "tier": "plankton",
+      "aliases": [
+        "orthonormal basis",
+        "standard basis"
+      ],
+      "detail": "Linearly independent spanning set of a vector space."
+    },
+    {
+      "canonical": "Dimension",
+      "tier": "plankton",
+      "aliases": [
+        "dim"
+      ],
+      "detail": "Number of vectors in every basis of a vector space."
+    },
+    {
+      "canonical": "Linear Independence",
+      "tier": "plankton",
+      "aliases": [
+        "linearly independent"
+      ],
+      "detail": "No vector in the set is a linear combination of the others."
+    },
+    {
+      "canonical": "Span",
+      "tier": "plankton",
+      "aliases": [
+        "linear span"
+      ],
+      "detail": "Set of all linear combinations of a collection of vectors."
+    },
+    {
+      "canonical": "Null Space",
+      "tier": "too_clever",
+      "aliases": [
+        "kernel",
+        "nullspace"
+      ],
+      "detail": "All vectors x with Ax = 0 (rank + nullity = n!)."
+    },
+    {
+      "canonical": "Orthogonal Matrix",
+      "tier": "too_clever",
+      "aliases": [
+        "orthonormal matrix",
+        "rotation matrix"
+      ],
+      "detail": "Q^T Q = I — preserves lengths and angles!"
+    },
+    {
+      "canonical": "Permutation Matrix",
+      "tier": "too_clever",
+      "aliases": [
+        "0-1 permutation matrix"
+      ],
+      "detail": "Exactly one 1 in every row and column — encodes a permutation!"
+    },
+    {
+      "canonical": "Skew-Symmetric Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "antisymmetric matrix"
+      ],
+      "detail": "A^T = −A (odd-order skew-symmetric matrices always have determinant 0!)."
+    },
+    {
+      "canonical": "Characteristic Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "det(a - lambda i)"
+      ],
+      "detail": "det(λI − A) — roots are the eigenvalues of A!"
+    },
+    {
+      "canonical": "Cramer's Rule",
+      "tier": "too_clever",
+      "aliases": [
+        "cramer rule"
+      ],
+      "detail": "Expresses each solution coordinate x_i = det(A_i)/det(A) as a ratio of determinants."
+    },
+    {
+      "canonical": "Cayley-Hamilton Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "cayley hamilton"
+      ],
+      "detail": "Every square matrix satisfies its own characteristic polynomial!"
+    },
+    {
+      "canonical": "Adjacency Matrix",
+      "tier": "too_clever",
+      "aliases": [
+        "graph matrix"
+      ],
+      "detail": "(A^k)_{ij} counts exact walks of length k from vertex i to vertex j!"
+    },
+    {
+      "canonical": "Markov Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "stochastic matrix",
+        "transition matrix"
+      ],
+      "detail": "Nonnegative columns/rows summing to 1 — powers model random walks!"
+    },
+    {
+      "canonical": "Vandermonde Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "vandermonde determinant"
+      ],
+      "detail": "V_{ij} = x_i^{j−1} with determinant ∏_{i<j} (x_j − x_i) — proves uniqueness of polynomial interpolation!"
+    },
+    {
+      "canonical": "Singular Value Decomposition",
+      "tier": "schooler",
+      "aliases": [
+        "svd"
+      ],
+      "detail": "Factors ANY m×n matrix as U Σ V^T."
+    },
+    {
+      "canonical": "Row Echelon Form",
+      "tier": "plankton",
+      "aliases": [
+        "rref",
+        "reduced row echelon form"
+      ],
+      "detail": "Staircase form of a matrix after Gaussian elimination."
+    },
+    {
+      "canonical": "Singular Matrix",
+      "tier": "plankton",
+      "aliases": [
+        "non-invertible matrix"
+      ],
+      "detail": "Square matrix with determinant 0 (no inverse)."
+    },
+    {
+      "canonical": "Positive Definite Matrix",
+      "tier": "rare",
+      "aliases": [
+        "positive semidefinite",
+        "gram matrix"
+      ],
+      "detail": "Symmetric matrix with x^T A x > 0 for all nonzero x (all eigenvalues > 0!)."
+    },
+    {
+      "canonical": "Jordan Normal Form",
+      "tier": "rare",
+      "aliases": [
+        "jordan canonical form"
+      ],
+      "detail": "Nearly diagonal block form achievable for every complex matrix!"
+    },
+    {
+      "canonical": "Circulant Matrix",
+      "tier": "deep_cut",
+      "aliases": [
+        "circulant"
+      ],
+      "detail": "Each row is a cyclic shift of the previous row — diagonalized by the Discrete Fourier Transform!"
+    },
+    {
+      "canonical": "Hadamard Matrix",
+      "tier": "krillion",
+      "aliases": [
+        "hadamard"
+      ],
+      "detail": "±1 matrix with mutually orthogonal rows — achieves maximal determinant n^{n/2}!"
+    }
+  ]
+}
