@@ -312,6 +312,34 @@
         "razborov flag algebras"
       ],
       "detail": "Alexander Razborov's semidefinite-programming calculus for asymptotic extremal graph density bounds!"
+    },
+    {
+      "canonical": "Proof by Contradiction",
+      "tier": "plankton",
+      "aliases": [
+        "contradiction",
+        "reductio ad absurdum"
+      ],
+      "detail": "Assume the opposite of what you want to prove and force an impossible clash!"
+    },
+    {
+      "canonical": "Symmetry Argument",
+      "tier": "plankton",
+      "aliases": [
+        "symmetry",
+        "pairing by symmetry"
+      ],
+      "detail": "Pair up states or copycat opponent moves to force exact cancellation or winning strategies!"
+    },
+    {
+      "canonical": "Casework / Partition into Cases",
+      "tier": "plankton",
+      "aliases": [
+        "partition into cases",
+        "case analysis",
+        "casework"
+      ],
+      "detail": "Split the counting space cleanly into disjoint exhaustive cases!"
     }
   ]
 }

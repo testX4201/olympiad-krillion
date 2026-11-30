@@ -86,7 +86,8 @@
       "tier": "schooler",
       "detail": "SOS: writing an inequality as S_a(b-c)^2 + S_b(c-a)^2 + S_c(a-b)^2 >= 0.",
       "aliases": [
-        "SOS"
+        "SOS",
+        "sos method"
       ]
     },
     {
@@ -167,7 +168,10 @@
     {
       "canonical": "SOS-Schur",
       "tier": "krillion",
-      "detail": "Combining Schur's inequality with SOS decomposition for degree-4+ symmetric inequalities."
+      "detail": "Combining Schur's inequality with SOS decomposition for degree-4+ symmetric inequalities.",
+      "aliases": [
+        "sos method"
+      ]
     },
     {
       "canonical": "AM-GM",
@@ -346,7 +350,9 @@
     {
       "canonical": "Sum of Squares (SOS)",
       "tier": "rare",
-      "aliases": [],
+      "aliases": [
+        "sos method"
+      ],
       "detail": "Rewriting a symmetric inequality as S_a(b-c)^2 + S_b(c-a)^2 + S_c(a-b)^2 ≥ 0."
     },
     {
