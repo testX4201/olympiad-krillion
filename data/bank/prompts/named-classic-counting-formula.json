@@ -1,0 +1,273 @@
+{
+  "id": "named-classic-counting-formula",
+  "title": "Name a classic counting formula, coefficient, or number triangle",
+  "scopeNote": "Core enumerative combinatorics tools from Factorials and Pascal's Triangle to Stirling Numbers, Burnside's Lemma, and Cayley's Formula.",
+  "placeholder": "e.g. Binomial Coefficient, Catalan Numbers, Stars and Bars...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Factorial",
+      "tier": "plankton",
+      "aliases": [
+        "n!",
+        "permutations"
+      ],
+      "detail": "n! counts permutations of n distinct objects."
+    },
+    {
+      "canonical": "Binomial Coefficient",
+      "tier": "plankton",
+      "aliases": [
+        "n choose k",
+        "combinations"
+      ],
+      "detail": "C(n, k) = n! / (k!(n − k)!) counts k-subsets of an n-set."
+    },
+    {
+      "canonical": "Pascal's Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "yang hui's triangle",
+        "binomial triangle"
+      ],
+      "detail": "Triangular array of binomial coefficients built by C(n, k) = C(n−1, k−1) + C(n−1, k)."
+    },
+    {
+      "canonical": "Stars and Bars",
+      "tier": "plankton",
+      "aliases": [
+        "balls and urns",
+        "hockey stick counting"
+      ],
+      "detail": "Number of nonnegative integer solutions to x_1 + … + x_k = n is C(n + k − 1, k − 1)."
+    },
+    {
+      "canonical": "Inclusion-Exclusion Principle",
+      "tier": "plankton",
+      "aliases": [
+        "pie",
+        "principle of inclusion-exclusion",
+        "inclusion-exclusion"
+      ],
+      "detail": "Alternating-sum formula for the size of a union of overlapping sets."
+    },
+    {
+      "canonical": "Catalan Numbers",
+      "tier": "too_clever",
+      "aliases": [
+        "catalan formula",
+        "c_n"
+      ],
+      "detail": "C_n = C(2n, n)/(n + 1) — counts balanced parentheses, binary trees, Dyck paths, and polygon triangulations!"
+    },
+    {
+      "canonical": "Derangements",
+      "tier": "too_clever",
+      "aliases": [
+        "subfactorial",
+        "!n",
+        "hat-check problem"
+      ],
+      "detail": "D_n = n! ∑ (−1)^k/k! ≈ n!/e counts permutations with no fixed points."
+    },
+    {
+      "canonical": "Multinomial Coefficient",
+      "tier": "too_clever",
+      "aliases": [
+        "multinomial theorem"
+      ],
+      "detail": "n! / (k_1! k_2! … k_m!) counts rearrangements of a multiset."
+    },
+    {
+      "canonical": "Fibonacci Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "fibonacci"
+      ],
+      "detail": "F_{n+1} counts domino tilings of a 2×n board and compositions into 1s and 2s."
+    },
+    {
+      "canonical": "Burnside's Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy-frobenius lemma",
+        "orbit-counting theorem"
+      ],
+      "detail": "Number of orbits under a group action equals the average number of fixed points."
+    },
+    {
+      "canonical": "Cayley's Formula",
+      "tier": "schooler",
+      "aliases": [
+        "cayley's tree formula",
+        "n^(n-2)"
+      ],
+      "detail": "There are exactly n^{n−2} labeled trees on n vertices (proved via Prüfer codes!)."
+    },
+    {
+      "canonical": "Stirling Numbers of the Second Kind",
+      "tier": "schooler",
+      "aliases": [
+        "stirling numbers",
+        "s(n,k)",
+        "stirling second kind"
+      ],
+      "detail": "S(n, k) counts partitions of an n-element set into k nonempty unlabeled subsets."
+    },
+    {
+      "canonical": "Stirling Numbers of the First Kind",
+      "tier": "schooler",
+      "aliases": [
+        "stirling first kind",
+        "cycle numbers"
+      ],
+      "detail": "c(n, k) counts permutations of n elements with exactly k disjoint cycles."
+    },
+    {
+      "canonical": "Bell Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "bell triangle"
+      ],
+      "detail": "B_n = ∑ S(n, k) counts all partitions of an n-element set (1, 1, 2, 5, 15, 52, …)."
+    },
+    {
+      "canonical": "Partition Function",
+      "tier": "schooler",
+      "aliases": [
+        "integer partitions",
+        "p(n)"
+      ],
+      "detail": "p(n) counts ways to write n as an unordered sum of positive integers."
+    },
+    {
+      "canonical": "Double Factorial",
+      "tier": "schooler",
+      "aliases": [
+        "semifactorial",
+        "n!!"
+      ],
+      "detail": "n!! = n(n − 2)(n − 4)…; (2n − 1)!! counts perfect matchings of K_{2n}!"
+    },
+    {
+      "canonical": "Falling Factorial",
+      "tier": "schooler",
+      "aliases": [
+        "falling power",
+        "p(n,k)"
+      ],
+      "detail": "n(n − 1)…(n − k + 1) counts injective functions from a k-set to an n-set."
+    },
+    {
+      "canonical": "Prüfer Code",
+      "tier": "schooler",
+      "aliases": [
+        "prufer sequence",
+        "prufer code"
+      ],
+      "detail": "Bijection between labeled trees on {1, …, n} and sequences in {1, …, n}^{n−2}."
+    },
+    {
+      "canonical": "Pólya Enumeration Theorem",
+      "tier": "rare",
+      "aliases": [
+        "polya counting",
+        "polya enumeration"
+      ],
+      "detail": "Cycle-index generalization of Burnside's lemma for weighted necklace/graph colorings."
+    },
+    {
+      "canonical": "Hook Length Formula",
+      "tier": "rare",
+      "aliases": [
+        "frame-robinson-thrall"
+      ],
+      "detail": "Counts standard Young tableaux of shape λ as n! / ∏ hook(x)."
+    },
+    {
+      "canonical": "Kirchhoff's Matrix-Tree Theorem",
+      "tier": "rare",
+      "aliases": [
+        "matrix-tree theorem"
+      ],
+      "detail": "Number of spanning trees of any graph equals any cofactor of its Laplacian matrix!"
+    },
+    {
+      "canonical": "Eulerian Numbers",
+      "tier": "rare",
+      "aliases": [
+        "eulerian triangle"
+      ],
+      "detail": "A(n, k) counts permutations of {1, …, n} with exactly k ascents."
+    },
+    {
+      "canonical": "Motzkin Numbers",
+      "tier": "rare",
+      "aliases": [
+        "motzkin paths"
+      ],
+      "detail": "Counts non-intersecting chords among n points on a circle (1, 1, 2, 4, 9, 21, 51, …)."
+    },
+    {
+      "canonical": "Gaussian Binomial Coefficient",
+      "tier": "deep_cut",
+      "aliases": [
+        "q-binomial coefficient",
+        "q-binomial"
+      ],
+      "detail": "Counts k-dimensional subspaces of F_q^n!"
+    },
+    {
+      "canonical": "Schröder Numbers",
+      "tier": "deep_cut",
+      "aliases": [
+        "schroder numbers",
+        "super-catalan"
+      ],
+      "detail": "Counts lattice paths from (0,0) to (n,n) with E, N, NE steps staying below y = x."
+    },
+    {
+      "canonical": "Delannoy Numbers",
+      "tier": "deep_cut",
+      "aliases": [
+        "delannoy array"
+      ],
+      "detail": "Counts lattice paths from (0,0) to (m,n) using E, N, and NE steps."
+    },
+    {
+      "canonical": "Narayana Numbers",
+      "tier": "deep_cut",
+      "aliases": [
+        "narayana triangle"
+      ],
+      "detail": "Refines Catalan numbers by counting Dyck paths of length 2n with exactly k peaks."
+    },
+    {
+      "canonical": "Lah Numbers",
+      "tier": "krillion",
+      "aliases": [
+        "lah triangle"
+      ],
+      "detail": "Counts partitions of an n-set into k nonempty linearly ordered lists (bridge between rising & falling factorials)."
+    },
+    {
+      "canonical": "Fuss-Catalan Numbers",
+      "tier": "krillion",
+      "aliases": [
+        "raney numbers"
+      ],
+      "detail": "C(pn + 1, n)/(pn + 1) — counts p-ary trees and dissections into (p+1)-gons!"
+    },
+    {
+      "canonical": "Lindström-Gessel-Viennot Lemma",
+      "tier": "krillion",
+      "aliases": [
+        "lgv lemma",
+        "gessel-viennot"
+      ],
+      "detail": "Determinant formula counting families of vertex-disjoint lattice paths!"
+    }
+  ]
+}

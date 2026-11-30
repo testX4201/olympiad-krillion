@@ -972,4 +972,28 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${bin}₂${both ? ' (palindrome in BOTH base 10 and base 2!)' : ''}.`);
     },
   },
+
+  power_of_five: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Powers of 5 start at 5^0 = 1.');
+      let x = n, k = 0n;
+      while (x % 5n === 0n) { x /= 5n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 5.`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 5n ? 'too_clever' : k <= 8n ? 'schooler' : k <= 12n ? 'rare' : k <= 16n ? 'deep_cut' : 'krillion';
+      return yes(tier, `5^${k} = ${n}.`);
+    },
+  },
+
+  square_minus_one: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 3n) return no('Positive numbers of the form k² − 1 (k ≥ 2) start at 3 (3, 8, 15, 24, 35, …).');
+      const m = n + 1n;
+      const r = isqrt(m);
+      if (r * r !== m) return no(`${n} + 1 = ${m} is not a perfect square.`);
+      const tier: Tier = r <= 5n ? 'plankton' : r <= 12n ? 'too_clever' : r <= 30n ? 'schooler' : r <= 100n ? 'rare' : r <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${r}² − 1 = (${r - 1n})(${r + 1n}).`);
+    },
+  },
 };

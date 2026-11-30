@@ -1,0 +1,92 @@
+{
+  "id": "num-power-of-five",
+  "title": "Write down a power of 5 (5^k)",
+  "scopeNote": "Any exact power of 5 (1, 5, 25, 125, 625, 3125, …). Larger powers earn higher tiers.",
+  "placeholder": "e.g. 25, 125, 625, 3125, 15625...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "numberRule": "power_of_five",
+  "tierNotes": {
+    "plankton": "k ≤ 3 (1, 5, 25, 125)",
+    "too_clever": "k = 4, 5 (625, 3125)",
+    "schooler": "6 ≤ k ≤ 8 (15625..390625)",
+    "rare": "9 ≤ k ≤ 12",
+    "deep_cut": "13 ≤ k ≤ 16",
+    "krillion": "k ≥ 17"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5^0."
+    },
+    {
+      "canonical": "25",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5^2."
+    },
+    {
+      "canonical": "125",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5^3."
+    },
+    {
+      "canonical": "625",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5^4."
+    },
+    {
+      "canonical": "3125",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5^5."
+    },
+    {
+      "canonical": "15625",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "5^6 = 25^3 = 125^2."
+    },
+    {
+      "canonical": "78125",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "5^7."
+    },
+    {
+      "canonical": "390625",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "5^8."
+    },
+    {
+      "canonical": "1953125",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "5^9."
+    },
+    {
+      "canonical": "9765625",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "5^10."
+    },
+    {
+      "canonical": "1220703125",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "5^13."
+    },
+    {
+      "canonical": "762939453125",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "5^17."
+    }
+  ]
+}

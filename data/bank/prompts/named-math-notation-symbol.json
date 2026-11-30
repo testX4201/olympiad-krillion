@@ -1,0 +1,357 @@
+{
+  "id": "named-math-notation-symbol",
+  "title": "Name a standard mathematical symbol or notation",
+  "scopeNote": "Everyday & olympiad math symbols from Plus and Sigma to Divides, Congruent, Floor, and Q.E.D.",
+  "placeholder": "e.g. Sigma, Infinity, Factorial, Floor...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Plus Sign",
+      "tier": "plankton",
+      "aliases": [
+        "plus",
+        "addition sign"
+      ],
+      "detail": "+ — first appeared in print in Johannes Widmann's 1489 arithmetic book."
+    },
+    {
+      "canonical": "Minus Sign",
+      "tier": "plankton",
+      "aliases": [
+        "minus",
+        "subtraction sign"
+      ],
+      "detail": "− — denotes subtraction or negation."
+    },
+    {
+      "canonical": "Equals Sign",
+      "tier": "plankton",
+      "aliases": [
+        "equals",
+        "equality sign"
+      ],
+      "detail": "= — invented by Robert Recorde in 1557 ('bicause noe 2 thynges can be moare equalle')."
+    },
+    {
+      "canonical": "Infinity",
+      "tier": "plankton",
+      "aliases": [
+        "infinity symbol",
+        "lemniscate"
+      ],
+      "detail": "∞ — introduced by John Wallis in 1655."
+    },
+    {
+      "canonical": "Square Root",
+      "tier": "plankton",
+      "aliases": [
+        "radical sign",
+        "radical",
+        "sqrt"
+      ],
+      "detail": "√ — evolved from the letter 'r' for radix."
+    },
+    {
+      "canonical": "Factorial",
+      "tier": "plankton",
+      "aliases": [
+        "exclamation mark",
+        "n!"
+      ],
+      "detail": "n! — introduced by Christian Kramp in 1808."
+    },
+    {
+      "canonical": "Sigma",
+      "tier": "plankton",
+      "aliases": [
+        "summation",
+        "summation sign",
+        "capital sigma"
+      ],
+      "detail": "∑ — introduced by Leonhard Euler in 1755 for finite and infinite sums."
+    },
+    {
+      "canonical": "Product Sign",
+      "tier": "too_clever",
+      "aliases": [
+        "capital pi",
+        "product notation"
+      ],
+      "detail": "∏ — denotes a product over an index set."
+    },
+    {
+      "canonical": "Integral Sign",
+      "tier": "plankton",
+      "aliases": [
+        "integral"
+      ],
+      "detail": "∫ — Leibniz's elongated 'S' for summa (1675)."
+    },
+    {
+      "canonical": "Absolute Value",
+      "tier": "plankton",
+      "aliases": [
+        "modulus bars",
+        "|x|"
+      ],
+      "detail": "|x| — introduced by Karl Weierstrass in 1841."
+    },
+    {
+      "canonical": "Congruent",
+      "tier": "too_clever",
+      "aliases": [
+        "congruence sign",
+        "triple bar",
+        "mod symbol"
+      ],
+      "detail": "≡ — introduced by Gauss in Disquisitiones Arithmeticae (1801)."
+    },
+    {
+      "canonical": "Divides",
+      "tier": "too_clever",
+      "aliases": [
+        "divisibility bar",
+        "vertical bar"
+      ],
+      "detail": "a | b means a divides b without remainder."
+    },
+    {
+      "canonical": "Floor",
+      "tier": "too_clever",
+      "aliases": [
+        "floor brackets",
+        "greatest integer"
+      ],
+      "detail": "⌊x⌋ — introduced by Kenneth Iverson in 1962!"
+    },
+    {
+      "canonical": "Ceiling",
+      "tier": "too_clever",
+      "aliases": [
+        "ceiling brackets",
+        "ceil"
+      ],
+      "detail": "⌈x⌉ — smallest integer ≥ x (also Iverson 1962)."
+    },
+    {
+      "canonical": "Element Of",
+      "tier": "too_clever",
+      "aliases": [
+        "membership",
+        "in symbol"
+      ],
+      "detail": "∈ — Peano's stylized Greek epsilon for set membership (1889)."
+    },
+    {
+      "canonical": "Subset",
+      "tier": "too_clever",
+      "aliases": [
+        "subset sign",
+        "contained in"
+      ],
+      "detail": "⊆ or ⊂ — denotes set inclusion."
+    },
+    {
+      "canonical": "Union",
+      "tier": "plankton",
+      "aliases": [
+        "cup",
+        "set union"
+      ],
+      "detail": "∪ — elements in at least one of the sets."
+    },
+    {
+      "canonical": "Intersection",
+      "tier": "plankton",
+      "aliases": [
+        "cap",
+        "set intersection"
+      ],
+      "detail": "∩ — elements common to both sets."
+    },
+    {
+      "canonical": "Empty Set",
+      "tier": "too_clever",
+      "aliases": [
+        "null set",
+        "slashed zero"
+      ],
+      "detail": "∅ — introduced by André Weil (Bourbaki) from the Norwegian letter Ø in 1939."
+    },
+    {
+      "canonical": "For All",
+      "tier": "too_clever",
+      "aliases": [
+        "universal quantifier",
+        "upside down a"
+      ],
+      "detail": "∀ — introduced by Gerhard Gentzen in 1935."
+    },
+    {
+      "canonical": "There Exists",
+      "tier": "too_clever",
+      "aliases": [
+        "existential quantifier",
+        "backwards e"
+      ],
+      "detail": "∃ — introduced by Giuseppe Peano in 1897."
+    },
+    {
+      "canonical": "Implies",
+      "tier": "too_clever",
+      "aliases": [
+        "implication arrow",
+        "right double arrow"
+      ],
+      "detail": "⇒ — logical implication."
+    },
+    {
+      "canonical": "If and Only If",
+      "tier": "too_clever",
+      "aliases": [
+        "iff",
+        "biconditional",
+        "double arrow"
+      ],
+      "detail": "⇔ — logical equivalence."
+    },
+    {
+      "canonical": "Perpendicular",
+      "tier": "plankton",
+      "aliases": [
+        "orthogonal",
+        "perp"
+      ],
+      "detail": "⊥ — two lines meeting at a 90° angle."
+    },
+    {
+      "canonical": "Parallel",
+      "tier": "plankton",
+      "aliases": [
+        "parallel sign"
+      ],
+      "detail": "∥ — two coplanar lines that never intersect."
+    },
+    {
+      "canonical": "Binomial Coefficient",
+      "tier": "too_clever",
+      "aliases": [
+        "n choose k",
+        "choose"
+      ],
+      "detail": "C(n, k) — number of k-element subsets of an n-element set."
+    },
+    {
+      "canonical": "Nabla",
+      "tier": "schooler",
+      "aliases": [
+        "del",
+        "gradient symbol"
+      ],
+      "detail": "∇ — Hamilton's inverted delta for gradient, divergence, and curl."
+    },
+    {
+      "canonical": "Partial Derivative",
+      "tier": "schooler",
+      "aliases": [
+        "del",
+        "curly d",
+        "jacobi d"
+      ],
+      "detail": "∂ — denotes partial differentiation or topological boundary."
+    },
+    {
+      "canonical": "Q.E.D. Tombstone",
+      "tier": "schooler",
+      "aliases": [
+        "qed",
+        "halmos symbol",
+        "tombstone",
+        "end of proof"
+      ],
+      "detail": "∎ or □ — introduced by Paul Halmos to mark the end of a proof!"
+    },
+    {
+      "canonical": "Proportional To",
+      "tier": "schooler",
+      "aliases": [
+        "proportional"
+      ],
+      "detail": "∝ — constant ratio between two quantities."
+    },
+    {
+      "canonical": "Direct Sum",
+      "tier": "rare",
+      "aliases": [
+        "oplus",
+        "xor symbol"
+      ],
+      "detail": "⊕ — direct sum in algebra or bitwise XOR in combinatorics/CS."
+    },
+    {
+      "canonical": "Tensor Product",
+      "tier": "rare",
+      "aliases": [
+        "otimes"
+      ],
+      "detail": "⊗ — bilinear product of vector spaces or modules."
+    },
+    {
+      "canonical": "Aleph",
+      "tier": "rare",
+      "aliases": [
+        "aleph null",
+        "aleph naught"
+      ],
+      "detail": "ℵ — Cantor's Hebrew letter for infinite cardinalities (ℵ_0, ℵ_1, …)."
+    },
+    {
+      "canonical": "Turnstile",
+      "tier": "deep_cut",
+      "aliases": [
+        "proves",
+        "entails",
+        "vdash"
+      ],
+      "detail": "⊢ (syntactic provability) and ⊨ (semantic entailment) in mathematical logic."
+    },
+    {
+      "canonical": "Knuth Up-Arrow",
+      "tier": "deep_cut",
+      "aliases": [
+        "up-arrow notation",
+        "arrow notation"
+      ],
+      "detail": "↑ — Knuth's notation for tetration, pentation, and Graham's number!"
+    },
+    {
+      "canonical": "Exact Divisibility",
+      "tier": "krillion",
+      "aliases": [
+        "p^k || n",
+        "double bar divides",
+        "parallel divides"
+      ],
+      "detail": "p^k ∥ n means p^k | n and p^{k+1} ∤ n — ubiquitous in olympiad number theory!"
+    },
+    {
+      "canonical": "Directed Angle",
+      "tier": "krillion",
+      "aliases": [
+        "directed angle sign",
+        "mod 180 angle"
+      ],
+      "detail": "∡(AB, CD) — angle modulo 180° that eliminates configuration issues in olympiad geometry!"
+    },
+    {
+      "canonical": "Legendre Symbol",
+      "tier": "krillion",
+      "aliases": [
+        "quadratic residue symbol"
+      ],
+      "detail": "(a/p) ∈ {−1, 0, 1} encoding whether a is a quadratic residue mod odd prime p."
+    }
+  ]
+}

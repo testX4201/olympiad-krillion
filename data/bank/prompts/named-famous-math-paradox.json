@@ -1,0 +1,277 @@
+{
+  "id": "named-famous-math-paradox",
+  "title": "Name a famous mathematical or logical paradox",
+  "scopeNote": "Classic paradoxes in logic, set theory, probability, geometry, and game theory (e.g. Russell's Paradox, Monty Hall, Banach-Tarski).",
+  "placeholder": "e.g. Russell's Paradox, Banach-Tarski, Birthday Paradox...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Russell's Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "russell paradox",
+        "set of all sets"
+      ],
+      "detail": "Does the set of all sets that do not contain themselves contain itself? (Shattered naive set theory in 1901!)"
+    },
+    {
+      "canonical": "Zeno's Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "achilles and the tortoise",
+        "zeno's dichotomy"
+      ],
+      "detail": "Infinitely many shrinking steps can still sum to a finite distance (convergent geometric series)."
+    },
+    {
+      "canonical": "Birthday Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "birthday problem"
+      ],
+      "detail": "Only 23 people are needed for a >50% chance that two share a birthday!"
+    },
+    {
+      "canonical": "Monty Hall Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "monty hall",
+        "monty hall problem"
+      ],
+      "detail": "Switching doors after the host reveals a goat doubles your win probability from 1/3 to 2/3!"
+    },
+    {
+      "canonical": "Banach-Tarski Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "banach tarski"
+      ],
+      "detail": "Using the Axiom of Choice, a solid 3D ball can be cut into 5 pieces and reassembled into two identical balls!"
+    },
+    {
+      "canonical": "Hilbert's Hotel",
+      "tier": "too_clever",
+      "aliases": [
+        "hilbert's paradox of the grand hotel",
+        "infinite hotel"
+      ],
+      "detail": "A fully booked hotel with countably many rooms can still accommodate infinitely many new guests!"
+    },
+    {
+      "canonical": "Simpson's Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "simpson paradox",
+        "yule-simpson effect"
+      ],
+      "detail": "A trend present in every subgroup reverses when the groups are combined."
+    },
+    {
+      "canonical": "Liar Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "epimenides paradox",
+        "this sentence is false"
+      ],
+      "detail": "'This statement is false' — inspired Gödel's incompleteness theorem and Tarski's undefinability theorem."
+    },
+    {
+      "canonical": "Barber Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "the barber paradox"
+      ],
+      "detail": "Russell's popularization: who shaves the barber who shaves everyone who does not shave himself?"
+    },
+    {
+      "canonical": "Gabriel's Horn",
+      "tier": "too_clever",
+      "aliases": [
+        "torricelli's trumpet",
+        "painter's paradox"
+      ],
+      "detail": "Rotating y = 1/x (x ≥ 1) gives finite volume π but infinite surface area!"
+    },
+    {
+      "canonical": "St. Petersburg Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "saint petersburg paradox"
+      ],
+      "detail": "A coin-flip lottery with infinite expected payout that nobody would pay $1000 to play."
+    },
+    {
+      "canonical": "Two Envelopes Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "exchange paradox"
+      ],
+      "detail": "Faulty expectation argument claiming you should always switch envelopes."
+    },
+    {
+      "canonical": "Bertrand's Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "bertrand chord paradox"
+      ],
+      "detail": "Three reasonable definitions of 'random chord of a circle' give probabilities 1/2, 1/3, and 1/4!"
+    },
+    {
+      "canonical": "Braess's Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "braess paradox"
+      ],
+      "detail": "Adding a fast road to a traffic network can make every commuter's Nash-equilibrium travel time worse!"
+    },
+    {
+      "canonical": "Friendship Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "your friends have more friends than you"
+      ],
+      "detail": "In any non-regular graph, the average degree of a vertex's neighbors exceeds the average degree (by Cauchy-Schwarz!)."
+    },
+    {
+      "canonical": "Unexpected Hanging Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "surprise examination paradox"
+      ],
+      "detail": "Backward-induction puzzle about a surprise test next week."
+    },
+    {
+      "canonical": "Galileo's Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "galileo squares paradox"
+      ],
+      "detail": "There are just as many perfect squares as positive integers, even though most integers aren't squares."
+    },
+    {
+      "canonical": "Coastline Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "richardson effect"
+      ],
+      "detail": "A fractal coastline's measured length diverges as your ruler shrinks."
+    },
+    {
+      "canonical": "Missing Square Puzzle",
+      "tier": "too_clever",
+      "aliases": [
+        "curry's paradox geometry",
+        "fibonacci dissection"
+      ],
+      "detail": "Rearranging pieces of a 13×5 triangle appears to create a 1×1 hole because 5/13 ≠ 3/8 ≠ 2/5!"
+    },
+    {
+      "canonical": "Potato Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "99 percent water paradox"
+      ],
+      "detail": "100 kg of 99%-water potatoes dried to 98% water weighs only 50 kg!"
+    },
+    {
+      "canonical": "Newcomb's Paradox",
+      "tier": "rare",
+      "aliases": [
+        "newcomb's problem"
+      ],
+      "detail": "Decision-theory clash between causal expected utility (two-boxing) and evidential utility (one-boxing)."
+    },
+    {
+      "canonical": "Parrondo's Paradox",
+      "tier": "rare",
+      "aliases": [
+        "parrondo's games"
+      ],
+      "detail": "Alternating two losing Markov games can produce a winning strategy!"
+    },
+    {
+      "canonical": "Sleeping Beauty Problem",
+      "tier": "rare",
+      "aliases": [
+        "sleeping beauty paradox"
+      ],
+      "detail": "1/3 vs 1/2 probability debate over self-locating beliefs."
+    },
+    {
+      "canonical": "Boy or Girl Paradox",
+      "tier": "rare",
+      "aliases": [
+        "two child problem",
+        "tuesday birthday problem"
+      ],
+      "detail": "Conditional probability subtlety: 'at least one boy' gives 1/3 for two boys, not 1/2!"
+    },
+    {
+      "canonical": "Cantor's Paradox",
+      "tier": "rare",
+      "aliases": [
+        "no universal set"
+      ],
+      "detail": "The power set of the set of all sets would have to be strictly larger than itself."
+    },
+    {
+      "canonical": "Berry Paradox",
+      "tier": "rare",
+      "aliases": [
+        "smallest undefinable number"
+      ],
+      "detail": "'The smallest positive integer not definable in fewer than twelve words' (11 words!)."
+    },
+    {
+      "canonical": "Smale's Paradox",
+      "tier": "deep_cut",
+      "aliases": [
+        "sphere eversion"
+      ],
+      "detail": "A 2-sphere in R³ can be smoothly turned inside-out without creasing or tearing (allowing self-intersections)!"
+    },
+    {
+      "canonical": "Inspector's Paradox",
+      "tier": "deep_cut",
+      "aliases": [
+        "waiting time paradox",
+        "bus paradox"
+      ],
+      "detail": "Randomly arriving at a bus stop lands you in a longer-than-average gap between buses!"
+    },
+    {
+      "canonical": "Cramer's Paradox",
+      "tier": "deep_cut",
+      "aliases": [
+        "euler-cramer paradox"
+      ],
+      "detail": "9 points determine a cubic curve, yet two cubics intersect in 9 points!"
+    },
+    {
+      "canonical": "Burali-Forti Paradox",
+      "tier": "krillion",
+      "aliases": [
+        "set of all ordinals"
+      ],
+      "detail": "First set-theoretic paradox (1897): the collection of all ordinal numbers cannot be a set."
+    },
+    {
+      "canonical": "Skolem's Paradox",
+      "tier": "krillion",
+      "aliases": [
+        "lowenheim-skolem paradox"
+      ],
+      "detail": "ZFC proves uncountable sets exist, yet if consistent it has a countable model!"
+    },
+    {
+      "canonical": "Grelling-Nelson Paradox",
+      "tier": "krillion",
+      "aliases": [
+        "heterological paradox"
+      ],
+      "detail": "Is the word 'heterological' (does not describe itself) heterological?"
+    }
+  ]
+}

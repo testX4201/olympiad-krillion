@@ -346,5 +346,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('three_divisors'), '16').status).toBe('rejected');
     expect(matchAnswer(numPrompt('binary_palindrome'), '585').status).toBe('accepted');
     expect(matchAnswer(numPrompt('binary_palindrome'), '10').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_five'), '15625').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_five'), '15626').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_minus_one'), '9999').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_minus_one'), '9998').status).toBe('rejected');
   });
 });
