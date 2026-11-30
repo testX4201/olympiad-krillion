@@ -1,0 +1,257 @@
+{
+  "id": "named-famous-graph-family",
+  "title": "Name a famous named graph or graph family in graph theory",
+  "scopeNote": "Classic graph families and individual named graphs (e.g. Complete graph, Tree, Petersen graph, Hypercube).",
+  "placeholder": "e.g. Complete graph, Petersen graph, Hypercube, Turán graph...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "graph"
+  ],
+  "answers": [
+    {
+      "canonical": "Complete Graph",
+      "tier": "plankton",
+      "aliases": [
+        "k_n",
+        "kn"
+      ],
+      "detail": "Every pair of the n vertices is connected by an edge."
+    },
+    {
+      "canonical": "Cycle Graph",
+      "tier": "plankton",
+      "aliases": [
+        "c_n",
+        "cn",
+        "cycle"
+      ],
+      "detail": "Single closed loop of n vertices and n edges."
+    },
+    {
+      "canonical": "Path Graph",
+      "tier": "plankton",
+      "aliases": [
+        "p_n",
+        "pn",
+        "path"
+      ],
+      "detail": "Linear chain of n vertices and n-1 edges."
+    },
+    {
+      "canonical": "Tree",
+      "tier": "plankton",
+      "aliases": [
+        "binary tree",
+        "forest"
+      ],
+      "detail": "Connected acyclic graph on n vertices with n-1 edges."
+    },
+    {
+      "canonical": "Bipartite Graph",
+      "tier": "plankton",
+      "aliases": [
+        "complete bipartite graph",
+        "k_m,n"
+      ],
+      "detail": "2-colorable graph with edges only between two disjoint vertex parts."
+    },
+    {
+      "canonical": "Star Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "s_n",
+        "k_1,n"
+      ],
+      "detail": "One central hub connected to n leaves."
+    },
+    {
+      "canonical": "Wheel Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "w_n"
+      ],
+      "detail": "Cycle C_n plus a universal central hub."
+    },
+    {
+      "canonical": "Hypercube Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "q_n",
+        "cube graph",
+        "hypercube"
+      ],
+      "detail": "2^n binary strings with edges between Hamming-distance-1 neighbors."
+    },
+    {
+      "canonical": "Petersen Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "petersen"
+      ],
+      "detail": "10-vertex, 15-edge 3-regular non-Hamiltonian graph — graph theory's favorite counterexample."
+    },
+    {
+      "canonical": "Utility Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "k_3,3",
+        "k33",
+        "three utilities"
+      ],
+      "detail": "K_{3,3} — one of Kuratowski's two forbidden non-planar minors (alongside K_5)."
+    },
+    {
+      "canonical": "Grid Graph",
+      "tier": "schooler",
+      "aliases": [
+        "lattice graph",
+        "mesh graph"
+      ],
+      "detail": "Cartesian product P_m □ P_n of two paths."
+    },
+    {
+      "canonical": "Ladder Graph",
+      "tier": "schooler",
+      "aliases": [
+        "prism graph"
+      ],
+      "detail": "Cartesian product P_n □ K_2 (or C_n □ K_2 for prism graphs)."
+    },
+    {
+      "canonical": "Turán Graph",
+      "tier": "schooler",
+      "aliases": [
+        "turan graph",
+        "t(n,r)"
+      ],
+      "detail": "Balanced complete r-partite graph maximizing edges with no K_{r+1}."
+    },
+    {
+      "canonical": "Platonic Graphs",
+      "tier": "schooler",
+      "aliases": [
+        "dodecahedral graph",
+        "icosahedral graph",
+        "octahedral graph"
+      ],
+      "detail": "Vertex-edge skeletons of the five Platonic solids."
+    },
+    {
+      "canonical": "Cayley Graph",
+      "tier": "schooler",
+      "aliases": [
+        "cayley"
+      ],
+      "detail": "Graph encoding a group G with respect to a generating set S."
+    },
+    {
+      "canonical": "Friendship Graph",
+      "tier": "schooler",
+      "aliases": [
+        "windmill graph",
+        "dutch windmill"
+      ],
+      "detail": "n triangles sharing a single common vertex (Friendship Theorem!)."
+    },
+    {
+      "canonical": "Kneser Graph",
+      "tier": "rare",
+      "aliases": [
+        "kneser",
+        "kg(n,k)"
+      ],
+      "detail": "k-subsets of [n] adjacent when disjoint (KG(5,2) is the Petersen graph!)."
+    },
+    {
+      "canonical": "De Bruijn Graph",
+      "tier": "rare",
+      "aliases": [
+        "de bruijn"
+      ],
+      "detail": "Directed graph of length-k words whose Eulerian cycles give de Bruijn sequences."
+    },
+    {
+      "canonical": "Paley Graph",
+      "tier": "rare",
+      "aliases": [
+        "paley"
+      ],
+      "detail": "Vertices F_q (q ≡ 1 mod 4) joined when their difference is a nonzero square — quasirandom!"
+    },
+    {
+      "canonical": "Caterpillar Tree",
+      "tier": "rare",
+      "aliases": [
+        "caterpillar"
+      ],
+      "detail": "Tree where every vertex is within distance 1 of a central spine path."
+    },
+    {
+      "canonical": "Moser Spindle",
+      "tier": "rare",
+      "aliases": [
+        "moser"
+      ],
+      "detail": "7-vertex unit-distance graph with chromatic number 4."
+    },
+    {
+      "canonical": "Heawood Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "heawood"
+      ],
+      "detail": "14-vertex 3-regular bipartite incidence graph of the Fano plane."
+    },
+    {
+      "canonical": "Grötzsch Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "grotzsch"
+      ],
+      "detail": "Smallest triangle-free graph with chromatic number 4 (11 vertices)."
+    },
+    {
+      "canonical": "Circulant Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "circulant"
+      ],
+      "detail": "Cayley graph of a cyclic group Z/nZ."
+    },
+    {
+      "canonical": "Johnson Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "johnson"
+      ],
+      "detail": "k-subsets of [n] adjacent when they intersect in k-1 elements."
+    },
+    {
+      "canonical": "Hoffman-Singleton Graph",
+      "tier": "krillion",
+      "aliases": [
+        "hoffman-singleton"
+      ],
+      "detail": "Unique 7-regular Moore graph of girth 5 (50 vertices, 175 edges)."
+    },
+    {
+      "canonical": "Clebsch Graph",
+      "tier": "krillion",
+      "aliases": [
+        "clebsch"
+      ],
+      "detail": "16-vertex 5-regular strongly regular graph — folded 5-cube."
+    },
+    {
+      "canonical": "Pappus Graph",
+      "tier": "krillion",
+      "aliases": [
+        "pappus",
+        "desargues graph"
+      ],
+      "detail": "18-vertex 3-regular bipartite Levi graph of the Pappus configuration."
+    }
+  ]
+}

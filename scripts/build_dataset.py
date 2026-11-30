@@ -892,51 +892,6 @@ def ensure_tier_spread_people(ans):
     if "too_clever" not in present and len(ans) >= 2:
         ans[1]["tier"] = "too_clever"
 
-country_gold_prompt("imo-us-gold",
-    "Name a USA IMO Gold Medalist",
-    "Contestants who won at least one IMO Gold Medal representing the United States (1974\u20132025).",
-    "e.g. Reid Barton or Luke Robitaille", {"USA"})
-country_gold_prompt("imo-china-gold",
-    "Name a China IMO Gold Medalist",
-    "Contestants who won at least one IMO Gold Medal representing China (1985\u20132025).",
-    "e.g. Wei Dongyi or Luo Wei", {"CHN"})
-country_gold_prompt("imo-uk-gold",
-    "Name a UK IMO Gold Medalist",
-    "Contestants who won at least one IMO Gold Medal representing the United Kingdom (1967\u20132025).",
-    "e.g. Timothy Gowers or Richard Borcherds", {"UNK"})
-country_gold_prompt("imo-australia-gold",
-    "Name an Australia IMO Gold Medalist",
-    "Contestants who won at least one IMO Gold Medal representing Australia (1981\u20132025).",
-    "e.g. Terence Tao or Alexander Gunning", {"AUS"})
-country_gold_prompt("imo-canada-gold",
-    "Name a Canada IMO Gold Medalist",
-    "Contestants who won at least one IMO Gold Medal representing Canada (1981\u20132025).",
-    "e.g. Alex Song or Jacob Tsimerman", {"CAN"})
-country_gold_prompt("imo-russia-gold",
-    "Name a Russia or USSR IMO Gold Medalist",
-    "Contestants who won at least one IMO Gold Medal representing Russia or the USSR (1959\u20132025).",
-    "e.g. Grigori Perelman or Stanislav Smirnov", {"RUS", "USS"})
-country_gold_prompt("imo-hungary-gold",
-    "Name a Hungary IMO Gold Medalist",
-    "Contestants who won at least one IMO Gold Medal representing Hungary (1959\u20132025).",
-    "e.g. László Lovász or Béla Bollobás", {"HUN"})
-country_gold_prompt("imo-romania-gold",
-    "Name a Romania IMO Gold Medalist",
-    "Contestants who won at least one IMO Gold Medal representing Romania (1959\u20132025).",
-    "e.g. Ciprian Manolescu", {"ROU"})
-country_gold_prompt("imo-korea-gold",
-    "Name a South Korea IMO Gold Medalist",
-    "Contestants who won at least one IMO Gold Medal representing South Korea (1988\u20132025).",
-    "e.g. Dongryul Kim", {"KOR"})
-country_gold_prompt("imo-vietnam-gold",
-    "Name a Vietnam IMO Gold Medalist",
-    "Contestants who won at least one IMO Gold Medal representing Vietnam (1974\u20132025).",
-    "e.g. Ngô Bảo Châu", {"VNM"})
-country_gold_prompt("imo-germany-gold",
-    "Name a Germany IMO Gold Medalist",
-    "Contestants who won at least one IMO Gold Medal representing Germany (1959\u20132025).",
-    "e.g. Peter Scholze or Lisa Sauermann", {"GER", "GDR"})
-
 # Recent IMO Gold Medalists (2020-2025)
 rec_g = []
 for _pid, p in sorted(people.items(), key=lambda kv: (-kv[1]["g"], -kv[1]["years"][-1])):

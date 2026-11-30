@@ -1,0 +1,277 @@
+{
+  "id": "named-famous-function",
+  "title": "Name a famous special function in mathematics",
+  "scopeNote": "Named functions beyond basic polynomials/trig (e.g. Gamma, Zeta, Lambert W, Cantor, Ackermann).",
+  "placeholder": "e.g. Gamma function, Riemann zeta, Lambert W, Ackermann...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "function"
+  ],
+  "answers": [
+    {
+      "canonical": "Gamma Function",
+      "tier": "plankton",
+      "aliases": [
+        "gamma",
+        "euler gamma function"
+      ],
+      "detail": "Smooth extension of factorial: Γ(n) = (n-1)! for positive integers n."
+    },
+    {
+      "canonical": "Riemann Zeta Function",
+      "tier": "plankton",
+      "aliases": [
+        "zeta",
+        "zeta function"
+      ],
+      "detail": "ζ(s) = Σ 1/n^s — encodes the distribution of prime numbers."
+    },
+    {
+      "canonical": "Error Function",
+      "tier": "plankton",
+      "aliases": [
+        "erf",
+        "gauss error function"
+      ],
+      "detail": "erf(x) = (2/√π) ∫_0^x e^{-t^2} dt — integral of the Gaussian bell curve."
+    },
+    {
+      "canonical": "Dirac Delta Function",
+      "tier": "plankton",
+      "aliases": [
+        "dirac delta",
+        "delta function"
+      ],
+      "detail": "Generalized unit-impulse distribution with total integral 1 concentrated at 0."
+    },
+    {
+      "canonical": "Sigmoid Function",
+      "tier": "plankton",
+      "aliases": [
+        "logistic function",
+        "sigmoid"
+      ],
+      "detail": "σ(x) = 1 / (1 + e^{-x}) — smooth S-curve mapping R to (0, 1)."
+    },
+    {
+      "canonical": "Beta Function",
+      "tier": "too_clever",
+      "aliases": [
+        "euler beta function",
+        "beta"
+      ],
+      "detail": "B(x, y) = ∫_0^1 t^{x-1}(1-t)^{y-1} dt = Γ(x)Γ(y)/Γ(x+y)."
+    },
+    {
+      "canonical": "Lambert W Function",
+      "tier": "too_clever",
+      "aliases": [
+        "lambert w",
+        "product logarithm"
+      ],
+      "detail": "Inverse of f(w) = w e^w; solves transcendental equations like x^x = c."
+    },
+    {
+      "canonical": "Heaviside Step Function",
+      "tier": "too_clever",
+      "aliases": [
+        "heaviside",
+        "unit step function"
+      ],
+      "detail": "0 for x < 0 and 1 for x ≥ 0; antiderivative of the Dirac delta."
+    },
+    {
+      "canonical": "Bessel Function",
+      "tier": "too_clever",
+      "aliases": [
+        "bessel"
+      ],
+      "detail": "Canonical solutions to cylindrical wave and drumhead vibration equations."
+    },
+    {
+      "canonical": "Sinc Function",
+      "tier": "too_clever",
+      "aliases": [
+        "sinc",
+        "sin(x)/x"
+      ],
+      "detail": "sinc(x) = sin(x)/x — Fourier transform of the rectangular pulse."
+    },
+    {
+      "canonical": "Ackermann Function",
+      "tier": "schooler",
+      "aliases": [
+        "ackermann"
+      ],
+      "detail": "Classic total computable function growing faster than any primitive recursive function."
+    },
+    {
+      "canonical": "Dirichlet Function",
+      "tier": "schooler",
+      "aliases": [
+        "dirichlet indicator"
+      ],
+      "detail": "1 on rationals and 0 on irrationals — discontinuous everywhere!"
+    },
+    {
+      "canonical": "Weierstrass Function",
+      "tier": "schooler",
+      "aliases": [
+        "weierstrass"
+      ],
+      "detail": "Famous fractal curve that is continuous everywhere but differentiable nowhere."
+    },
+    {
+      "canonical": "Cantor Function",
+      "tier": "schooler",
+      "aliases": [
+        "devil's staircase",
+        "cantor"
+      ],
+      "detail": "Continuous non-decreasing function from [0,1] to [0,1] with derivative 0 almost everywhere."
+    },
+    {
+      "canonical": "Thomae's Function",
+      "tier": "schooler",
+      "aliases": [
+        "popcorn function",
+        "raindrop function",
+        "thomae"
+      ],
+      "detail": "Continuous at every irrational and discontinuous at every rational!"
+    },
+    {
+      "canonical": "ReLU",
+      "tier": "schooler",
+      "aliases": [
+        "rectified linear unit",
+        "softmax"
+      ],
+      "detail": "max(0, x) — piecewise-linear activation function ubiquitous in neural networks."
+    },
+    {
+      "canonical": "Airy Function",
+      "tier": "rare",
+      "aliases": [
+        "airy"
+      ],
+      "detail": "Solutions to y'' - xy = 0 modeling optics near caustics and quantum tunneling."
+    },
+    {
+      "canonical": "Polylogarithm",
+      "tier": "rare",
+      "aliases": [
+        "dilogarithm",
+        "li_s(z)"
+      ],
+      "detail": "Li_s(z) = Σ z^k / k^s generalizing -ln(1-z) and ζ(s)."
+    },
+    {
+      "canonical": "Digamma Function",
+      "tier": "rare",
+      "aliases": [
+        "digamma",
+        "psi function"
+      ],
+      "detail": "Logarithmic derivative Γ'(z)/Γ(z) interpolating harmonic numbers."
+    },
+    {
+      "canonical": "Hypergeometric Function",
+      "tier": "rare",
+      "aliases": [
+        "hypergeometric",
+        "2f1"
+      ],
+      "detail": "Power series unifying almost all elementary and special functions."
+    },
+    {
+      "canonical": "Elliptic Integral",
+      "tier": "rare",
+      "aliases": [
+        "jacobi elliptic",
+        "weierstrass p"
+      ],
+      "detail": "Integrals arising from arc length of an ellipse and the nonlinear pendulum."
+    },
+    {
+      "canonical": "Minkowski Question-Mark Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "question mark function",
+        "minkowski ?(x)"
+      ],
+      "detail": "Maps quadratic irrationals to rationals and rationals to dyadic rationals."
+    },
+    {
+      "canonical": "Conway Base-13 Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "conway base 13"
+      ],
+      "detail": "Pathological function taking EVERY real value on every nonempty open interval!"
+    },
+    {
+      "canonical": "Blancmange Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "takagi function",
+        "takagi"
+      ],
+      "detail": "Self-similar continuous nowhere-differentiable triangle-wave sum."
+    },
+    {
+      "canonical": "Logarithmic Integral",
+      "tier": "deep_cut",
+      "aliases": [
+        "li(x)"
+      ],
+      "detail": "li(x) = ∫_0^x dt / ln t — the prime-counting approximation in the Prime Number Theorem."
+    },
+    {
+      "canonical": "Barnes G-Function",
+      "tier": "krillion",
+      "aliases": [
+        "barnes g",
+        "superfactorial"
+      ],
+      "detail": "Smooth extension of superfactorials: G(n+2) = 0! 1! ... n!."
+    },
+    {
+      "canonical": "Meijer G-Function",
+      "tier": "krillion",
+      "aliases": [
+        "meijer g"
+      ],
+      "detail": "Ultra-general contour integral subsuming nearly all named special functions."
+    },
+    {
+      "canonical": "Busy Beaver Function",
+      "tier": "krillion",
+      "aliases": [
+        "bb(n)",
+        "rado sigma"
+      ],
+      "detail": "Uncomputable function growing faster than every computable function."
+    },
+    {
+      "canonical": "Weierstrass Elliptic Function",
+      "tier": "rare",
+      "aliases": [
+        "weierstrass p",
+        "weierstrass elliptic"
+      ],
+      "detail": "Doubly periodic meromorphic function ℘(z) parameterizing elliptic curves."
+    },
+    {
+      "canonical": "Dirichlet Eta Function",
+      "tier": "rare",
+      "aliases": [
+        "dirichlet eta",
+        "alternating zeta"
+      ],
+      "detail": "η(s) = Σ (-1)^{n-1}/n^s = (1 - 2^{1-s}) ζ(s)."
+    }
+  ]
+}

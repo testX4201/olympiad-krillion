@@ -1,0 +1,285 @@
+{
+  "id": "named-math-proof-word",
+  "title": "Name a classic phrase, abbreviation, or Latin term used in math proofs",
+  "scopeNote": "Standard shorthand, structural labels, and Latin expressions used when writing proofs.",
+  "placeholder": "e.g. Q.E.D., WLOG, iff, TFAE, Contradiction...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "stripSuffixes": [],
+  "answers": [
+    {
+      "canonical": "Q.E.D.",
+      "tier": "plankton",
+      "aliases": [
+        "qed",
+        "quod erat demonstrandum",
+        "tombstone",
+        "halmos"
+      ],
+      "detail": "Quod erat demonstrandum — 'which was to be demonstrated' (end of proof)."
+    },
+    {
+      "canonical": "WLOG",
+      "tier": "plankton",
+      "aliases": [
+        "without loss of generality"
+      ],
+      "detail": "Without Loss of Generality — reduces symmetric cases to one representative case."
+    },
+    {
+      "canonical": "iff",
+      "tier": "plankton",
+      "aliases": [
+        "if and only if"
+      ],
+      "detail": "Logical biconditional (necessary and sufficient)."
+    },
+    {
+      "canonical": "Lemma",
+      "tier": "plankton",
+      "aliases": [
+        "claim"
+      ],
+      "detail": "Intermediate stepping-stone theorem proved on the way to the main result."
+    },
+    {
+      "canonical": "Corollary",
+      "tier": "plankton",
+      "aliases": [
+        "consequence"
+      ],
+      "detail": "Result that follows almost immediately from a theorem."
+    },
+    {
+      "canonical": "Contradiction",
+      "tier": "plankton",
+      "aliases": [
+        "proof by contradiction",
+        "reductio ad absurdum",
+        "absurd"
+      ],
+      "detail": "Deriving a false statement from assuming the negation of the claim."
+    },
+    {
+      "canonical": "WTS",
+      "tier": "too_clever",
+      "aliases": [
+        "want to show",
+        "need to show",
+        "nts",
+        "rtp",
+        "required to prove"
+      ],
+      "detail": "Want To Show — olympiad shorthand declaring the current proof goal."
+    },
+    {
+      "canonical": "s.t.",
+      "tier": "too_clever",
+      "aliases": [
+        "such that"
+      ],
+      "detail": "Shorthand for 'such that' in quantified statements."
+    },
+    {
+      "canonical": "TFAE",
+      "tier": "too_clever",
+      "aliases": [
+        "the following are equivalent"
+      ],
+      "detail": "The Following Are Equivalent — proves a cycle of implications (1)=>(2)=>(3)=>(1)."
+    },
+    {
+      "canonical": "Induction Hypothesis",
+      "tier": "too_clever",
+      "aliases": [
+        "ih",
+        "base case",
+        "inductive step"
+      ],
+      "detail": "The assumed P(k) step in a proof by mathematical induction."
+    },
+    {
+      "canonical": "Axiom",
+      "tier": "too_clever",
+      "aliases": [
+        "postulate"
+      ],
+      "detail": "Foundational statement accepted without proof."
+    },
+    {
+      "canonical": "Proposition",
+      "tier": "schooler",
+      "aliases": [
+        "theorem",
+        "remark",
+        "observation"
+      ],
+      "detail": "Proved mathematical statement of moderate standalone importance."
+    },
+    {
+      "canonical": "By Symmetry",
+      "tier": "schooler",
+      "aliases": [
+        "similarly",
+        "analogously"
+      ],
+      "detail": "Classic shortcut when remaining cases follow identically."
+    },
+    {
+      "canonical": "Trivially",
+      "tier": "schooler",
+      "aliases": [
+        "clearly",
+        "obviously",
+        "evidently"
+      ],
+      "detail": "Classic (often hazardous!) proof word asserting a step needs no explanation."
+    },
+    {
+      "canonical": "Left as an Exercise",
+      "tier": "schooler",
+      "aliases": [
+        "reader can check",
+        "left to the reader"
+      ],
+      "detail": "Notorious textbook/handout phrase skipping a routine (or secretly brutal) verification."
+    },
+    {
+      "canonical": "Counterexample",
+      "tier": "schooler",
+      "aliases": [
+        "disproof"
+      ],
+      "detail": "Single instance disproving a universal claim."
+    },
+    {
+      "canonical": "Modus Ponens",
+      "tier": "rare",
+      "aliases": [
+        "modus tollens"
+      ],
+      "detail": "From P and P => Q, deduce Q."
+    },
+    {
+      "canonical": "Mutatis Mutandis",
+      "tier": "rare",
+      "aliases": [
+        "with necessary changes"
+      ],
+      "detail": "Latin for 'the necessary changes having been made'."
+    },
+    {
+      "canonical": "A Priori",
+      "tier": "rare",
+      "aliases": [
+        "a posteriori"
+      ],
+      "detail": "Latin for 'from what comes before' (known before/independent of further analysis)."
+    },
+    {
+      "canonical": "Ergo",
+      "tier": "rare",
+      "aliases": [
+        "hence",
+        "thus",
+        "therefore"
+      ],
+      "detail": "Latin for 'therefore'."
+    },
+    {
+      "canonical": "Vacuously True",
+      "tier": "rare",
+      "aliases": [
+        "vacuous",
+        "vacuous truth"
+      ],
+      "detail": "Universal statement over an empty set — true because no counterexample exists."
+    },
+    {
+      "canonical": "Vice Versa",
+      "tier": "deep_cut",
+      "aliases": [
+        "conversely",
+        "converse"
+      ],
+      "detail": "Latin for 'the other way around'."
+    },
+    {
+      "canonical": "Q.E.F.",
+      "tier": "deep_cut",
+      "aliases": [
+        "qef",
+        "quod erat faciendum"
+      ],
+      "detail": "Quod erat faciendum — 'which was to be done' (used at the end of geometric constructions)."
+    },
+    {
+      "canonical": "Abuse of Notation",
+      "tier": "deep_cut",
+      "aliases": [
+        "abuse of terminology"
+      ],
+      "detail": "Deliberately imprecise but convenient notation (e.g. writing f(x) for the function f)."
+    },
+    {
+      "canonical": "Up to Isomorphism",
+      "tier": "deep_cut",
+      "aliases": [
+        "unique up to",
+        "up to scaling"
+      ],
+      "detail": "Uniqueness modulo a standard equivalence relation."
+    },
+    {
+      "canonical": "Ad Hoc",
+      "tier": "krillion",
+      "aliases": [
+        "for this purpose"
+      ],
+      "detail": "A bespoke trick tailored to one specific problem rather than a general theory."
+    },
+    {
+      "canonical": "Ceteris Paribus",
+      "tier": "krillion",
+      "aliases": [
+        "all else equal"
+      ],
+      "detail": "Latin for 'all other things being equal'."
+    },
+    {
+      "canonical": "B.S.P.",
+      "tier": "krillion",
+      "aliases": [
+        "by standard properties",
+        "handwaving"
+      ],
+      "detail": "Humorous shorthand for glossing over routine verifications."
+    },
+    {
+      "canonical": "Contrapositive",
+      "tier": "plankton",
+      "aliases": [
+        "contraposition"
+      ],
+      "detail": "Logically equivalent negation: proving ¬Q => ¬P instead of P => Q."
+    },
+    {
+      "canonical": "Necessary and Sufficient",
+      "tier": "too_clever",
+      "aliases": [
+        "necessary",
+        "sufficient"
+      ],
+      "detail": "P is necessary and sufficient for Q means P iff Q."
+    },
+    {
+      "canonical": "A Fortiori",
+      "tier": "rare",
+      "aliases": [
+        "all the more"
+      ],
+      "detail": "Latin for 'from the stronger' — holds by an even stronger reason."
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "named-famous-surface-3d",
+  "title": "Name a famous 3D surface or topological shape",
+  "scopeNote": "Named surfaces and 3D solids from geometry and topology (e.g. Torus, Möbius strip, Klein bottle, Helicoid).",
+  "placeholder": "e.g. Sphere, Torus, Möbius strip, Klein bottle, Saddle...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "surface"
+  ],
+  "answers": [
+    {
+      "canonical": "Sphere",
+      "tier": "plankton",
+      "aliases": [
+        "2-sphere",
+        "s^2"
+      ],
+      "detail": "Set of 3D points at fixed distance R from a center."
+    },
+    {
+      "canonical": "Torus",
+      "tier": "plankton",
+      "aliases": [
+        "donut",
+        "doughnut"
+      ],
+      "detail": "Product S^1 x S^1 — genus-1 surface of revolution."
+    },
+    {
+      "canonical": "Cylinder",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Ruled surface of constant radius around an axis; zero Gaussian curvature."
+    },
+    {
+      "canonical": "Cone",
+      "tier": "plankton",
+      "aliases": [
+        "double cone"
+      ],
+      "detail": "Surface swept by lines through a vertex and a circle — slices give all conic sections."
+    },
+    {
+      "canonical": "Möbius Strip",
+      "tier": "plankton",
+      "aliases": [
+        "mobius strip",
+        "mobius band",
+        "möbius band"
+      ],
+      "detail": "Iconic one-sided, non-orientable surface with a single boundary edge."
+    },
+    {
+      "canonical": "Klein Bottle",
+      "tier": "too_clever",
+      "aliases": [
+        "klein"
+      ],
+      "detail": "Closed non-orientable surface with no inside or outside (embeds in 4D, immerses in 3D)."
+    },
+    {
+      "canonical": "Paraboloid",
+      "tier": "too_clever",
+      "aliases": [
+        "elliptic paraboloid"
+      ],
+      "detail": "Satellite-dish quadric surface z = x^2 + y^2."
+    },
+    {
+      "canonical": "Hyperbolic Paraboloid",
+      "tier": "too_clever",
+      "aliases": [
+        "saddle",
+        "saddle surface",
+        "pringle"
+      ],
+      "detail": "Doubly ruled saddle surface z = x^2 - y^2."
+    },
+    {
+      "canonical": "Hyperboloid",
+      "tier": "too_clever",
+      "aliases": [
+        "hyperboloid of one sheet",
+        "hyperboloid of two sheets"
+      ],
+      "detail": "Doubly ruled quadric used in cooling towers and MOP lore."
+    },
+    {
+      "canonical": "Ellipsoid",
+      "tier": "too_clever",
+      "aliases": [
+        "spheroid"
+      ],
+      "detail": "3D generalization of an ellipse: x^2/a^2 + y^2/b^2 + z^2/c^2 = 1."
+    },
+    {
+      "canonical": "Helicoid",
+      "tier": "schooler",
+      "aliases": [
+        "spiral ramp"
+      ],
+      "detail": "Minimal surface shaped like a spiral staircase; locally isometric to the catenoid."
+    },
+    {
+      "canonical": "Catenoid",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Minimal soap-film surface formed by rotating a catenary around an axis."
+    },
+    {
+      "canonical": "Gabriel's Horn",
+      "tier": "schooler",
+      "aliases": [
+        "torricelli's trumpet",
+        "torricelli trumpet"
+      ],
+      "detail": "Revolution of y = 1/x (x ≥ 1): finite volume π, infinite surface area!"
+    },
+    {
+      "canonical": "Pseudosphere",
+      "tier": "schooler",
+      "aliases": [
+        "tractricoid"
+      ],
+      "detail": "Surface of constant negative Gaussian curvature -1 (local model of hyperbolic geometry)."
+    },
+    {
+      "canonical": "Real Projective Plane",
+      "tier": "schooler",
+      "aliases": [
+        "rp2",
+        "rp^2",
+        "projective plane"
+      ],
+      "detail": "Sphere with antipodal points identified; non-orientable closed surface."
+    },
+    {
+      "canonical": "Double Torus",
+      "tier": "schooler",
+      "aliases": [
+        "genus 2 surface",
+        "two-holed torus"
+      ],
+      "detail": "Orientable closed surface of genus 2."
+    },
+    {
+      "canonical": "Boy's Surface",
+      "tier": "rare",
+      "aliases": [
+        "boy surface"
+      ],
+      "detail": "Smooth immersion of the real projective plane in 3D with 3-fold symmetry."
+    },
+    {
+      "canonical": "Enneper Surface",
+      "tier": "rare",
+      "aliases": [
+        "enneper"
+      ],
+      "detail": "Famous self-intersecting polynomial minimal surface."
+    },
+    {
+      "canonical": "Gyroid",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Triply periodic minimal surface discovered by Alan Schoen in 1970 — found in butterfly wings!"
+    },
+    {
+      "canonical": "Gömböc",
+      "tier": "rare",
+      "aliases": [
+        "gomboc"
+      ],
+      "detail": "First known convex homogeneous 3D body with just one stable and one unstable equilibrium point."
+    },
+    {
+      "canonical": "Oloid",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Convex hull of two perpendicular interlocking circles; rolls so every boundary point touches the ground."
+    },
+    {
+      "canonical": "Roman Surface",
+      "tier": "deep_cut",
+      "aliases": [
+        "steiner surface"
+      ],
+      "detail": "Steiner's self-intersecting quartic map of RP^2 into 3D."
+    },
+    {
+      "canonical": "Costa's Minimal Surface",
+      "tier": "deep_cut",
+      "aliases": [
+        "costa surface"
+      ],
+      "detail": "First embedded finite-topology minimal surface with 3 ends (1982)."
+    },
+    {
+      "canonical": "Steinmetz Solid",
+      "tier": "deep_cut",
+      "aliases": [
+        "bicylinder",
+        "tricylinder"
+      ],
+      "detail": "Intersection of two or three perpendicular equal-radius cylinders."
+    },
+    {
+      "canonical": "Reuleaux Tetrahedron",
+      "tier": "deep_cut",
+      "aliases": [
+        "meissner body"
+      ],
+      "detail": "Intersection of four balls centered at a regular tetrahedron's vertices."
+    },
+    {
+      "canonical": "Dupin Cyclide",
+      "tier": "krillion",
+      "aliases": [
+        "cyclide"
+      ],
+      "detail": "Image of a torus under 3D spherical inversion."
+    },
+    {
+      "canonical": "Dini's Surface",
+      "tier": "krillion",
+      "aliases": [
+        "dini surface"
+      ],
+      "detail": "Twisted pseudosphere of constant negative Gaussian curvature."
+    },
+    {
+      "canonical": "Schwarz P Surface",
+      "tier": "krillion",
+      "aliases": [
+        "schwarz minimal surface"
+      ],
+      "detail": "Triply periodic minimal surface dividing 3D space into two congruent labyrinths."
+    },
+    {
+      "canonical": "Cube",
+      "tier": "plankton",
+      "aliases": [
+        "hexahedron",
+        "box"
+      ],
+      "detail": "Regular 6-faced polyhedron (topologically equivalent to a sphere)."
+    }
+  ]
+}
