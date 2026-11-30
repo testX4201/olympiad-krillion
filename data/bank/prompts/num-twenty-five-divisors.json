@@ -1,0 +1,81 @@
+{
+  "id": "num-twenty-five-divisors",
+  "title": "Write down a positive integer with exactly 25 positive divisors (p²⁴ or (pq)⁴)",
+  "scopeNote": "Every integer with 25 divisors is a PERFECT 4TH POWER! 1296 (= 6⁴), 10000 (= 10⁴), 38416 (= 14⁴), 50625 (= 15⁴), 16777216 (= 2²⁴), …",
+  "placeholder": "e.g. 1296, 10000, 38416, 50625, 194481, 16777216...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "twenty_five_divisors",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "n ≤ 10000 (1296 = 6⁴, 10000 = 10⁴)",
+    "too_clever": "10001..100000 (38416 = 14⁴, 50625 = 15⁴)",
+    "schooler": "100001..2000000 (194481 = 21⁴, 234256 = 22⁴, 456976 = 26⁴, …)",
+    "rare": "2000001..50000000 (includes 16777216 = 2²⁴!)",
+    "deep_cut": "50000001..1000000000",
+    "krillion": "n > 1000000000 (includes 3²⁴ = 282429536481!)"
+  },
+  "answers": [
+    {
+      "canonical": "1296",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁴ × 3⁴ = 6⁴ (smallest integer with 25 divisors!)."
+    },
+    {
+      "canonical": "10000",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁴ × 5⁴ = 10⁴ (one myriad!)."
+    },
+    {
+      "canonical": "38416",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2⁴ × 7⁴ = 14⁴."
+    },
+    {
+      "canonical": "50625",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "3⁴ × 5⁴ = 15⁴."
+    },
+    {
+      "canonical": "194481",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "3⁴ × 7⁴ = 21⁴."
+    },
+    {
+      "canonical": "234256",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2⁴ × 11⁴ = 22⁴."
+    },
+    {
+      "canonical": "1500625",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "5⁴ × 7⁴ = 35⁴."
+    },
+    {
+      "canonical": "16777216",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2²⁴ (smallest prime 24th power!)."
+    },
+    {
+      "canonical": "126247696",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2⁴ × 53⁴ = 106⁴."
+    },
+    {
+      "canonical": "282429536481",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "3²⁴."
+    }
+  ]
+}

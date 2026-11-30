@@ -1,0 +1,306 @@
+{
+  "id": "named-classic-function-graph-feature",
+  "title": "Name a classic feature of a function graph in algebra or calculus",
+  "scopeNote": "Graph anatomy (e.g. X-Intercept, Y-Intercept, Slope, Vertex, Vertical Asymptote, Horizontal Asymptote, Hole, Local Maximum, Inflection Point, Critical Point, Tangent Line, Cusp).",
+  "placeholder": "e.g. X-Intercept, Y-Intercept, Vertex, Asymptote, Hole, Local Maximum, Inflection Point...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "X-Intercept",
+      "tier": "plankton",
+      "aliases": [
+        "root",
+        "zero of a function",
+        "horizontal intercept"
+      ],
+      "detail": "Point where the graph crosses or touches the x-axis (f(x) = 0)."
+    },
+    {
+      "canonical": "Y-Intercept",
+      "tier": "plankton",
+      "aliases": [
+        "vertical intercept",
+        "f(0)"
+      ],
+      "detail": "Point (0, f(0)) where the graph crosses the y-axis."
+    },
+    {
+      "canonical": "Slope",
+      "tier": "plankton",
+      "aliases": [
+        "gradient",
+        "rate of change"
+      ],
+      "detail": "Rise over run Δy/Δx (or instantaneous derivative f'(x)!)."
+    },
+    {
+      "canonical": "Vertex",
+      "tier": "plankton",
+      "aliases": [
+        "turning point",
+        "parabola vertex"
+      ],
+      "detail": "Peak or valley of a parabola or V-shaped absolute-value graph."
+    },
+    {
+      "canonical": "Axis of Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "line of symmetry"
+      ],
+      "detail": "Vertical mirror line splitting a symmetric graph into congruent halves."
+    },
+    {
+      "canonical": "Vertical Asymptote",
+      "tier": "plankton",
+      "aliases": [
+        "asymptote",
+        "pole"
+      ],
+      "detail": "Vertical line x = a where f(x) blows up to ±∞!"
+    },
+    {
+      "canonical": "Horizontal Asymptote",
+      "tier": "plankton",
+      "aliases": [
+        "end asymptote"
+      ],
+      "detail": "Horizontal line y = L approached as x → +∞ or x → −∞!"
+    },
+    {
+      "canonical": "Slant Asymptote",
+      "tier": "too_clever",
+      "aliases": [
+        "oblique asymptote"
+      ],
+      "detail": "Diagonal line y = mx + b approached when numerator degree exceeds denominator degree by 1!"
+    },
+    {
+      "canonical": "Removable Discontinuity",
+      "tier": "plankton",
+      "aliases": [
+        "hole",
+        "point discontinuity"
+      ],
+      "detail": "Single missing point where a common factor (x − a) cancels from top and bottom!"
+    },
+    {
+      "canonical": "Jump Discontinuity",
+      "tier": "plankton",
+      "aliases": [
+        "step discontinuity"
+      ],
+      "detail": "Left-hand and right-hand limits both exist but do NOT match (like ⌊x⌋)!"
+    },
+    {
+      "canonical": "Infinite Discontinuity",
+      "tier": "plankton",
+      "aliases": [
+        "essential discontinuity"
+      ],
+      "detail": "Blow-up discontinuity at a vertical asymptote (like 1/x at x = 0)!"
+    },
+    {
+      "canonical": "Local Maximum",
+      "tier": "plankton",
+      "aliases": [
+        "relative maximum",
+        "local peak"
+      ],
+      "detail": "Point higher than all nearby points (f' switches from + to −)!"
+    },
+    {
+      "canonical": "Local Minimum",
+      "tier": "plankton",
+      "aliases": [
+        "relative minimum",
+        "local valley"
+      ],
+      "detail": "Point lower than all nearby points (f' switches from − to +)!"
+    },
+    {
+      "canonical": "Global Maximum",
+      "tier": "plankton",
+      "aliases": [
+        "absolute maximum",
+        "extrema",
+        "extremum"
+      ],
+      "detail": "Highest point on the entire domain (guaranteed on [a, b] by Extreme Value Theorem!)."
+    },
+    {
+      "canonical": "Global Minimum",
+      "tier": "plankton",
+      "aliases": [
+        "absolute minimum"
+      ],
+      "detail": "Lowest point on the entire domain."
+    },
+    {
+      "canonical": "Critical Point",
+      "tier": "plankton",
+      "aliases": [
+        "stationary point",
+        "critical number"
+      ],
+      "detail": "Point where f'(x) = 0 or f'(x) is undefined — every interior extremum MUST be a critical point!"
+    },
+    {
+      "canonical": "Inflection Point",
+      "tier": "plankton",
+      "aliases": [
+        "point of inflection"
+      ],
+      "detail": "Point where concavity flips from concave up to concave down (f'' changes sign)!"
+    },
+    {
+      "canonical": "Concave Up",
+      "tier": "plankton",
+      "aliases": [
+        "convex",
+        "concavity",
+        "concave down"
+      ],
+      "detail": "f''(x) > 0 (cup holds water!) vs concave down f''(x) < 0 (spills water!)."
+    },
+    {
+      "canonical": "Tangent Line",
+      "tier": "plankton",
+      "aliases": [
+        "linear approximation"
+      ],
+      "detail": "Line kissing the curve at (a, f(a)) with slope f'(a)!"
+    },
+    {
+      "canonical": "Secant Line",
+      "tier": "plankton",
+      "aliases": [
+        "average rate of change line"
+      ],
+      "detail": "Line slicing through two points (a, f(a)) and (b, f(b)) on the graph."
+    },
+    {
+      "canonical": "Normal Line",
+      "tier": "too_clever",
+      "aliases": [
+        "perpendicular to tangent"
+      ],
+      "detail": "Line perpendicular to the tangent line at (a, f(a)), slope −1/f'(a)!"
+    },
+    {
+      "canonical": "Cusp",
+      "tier": "too_clever",
+      "aliases": [
+        "vertical tangent cusp"
+      ],
+      "detail": "Sharp needle-like point (like x^{2/3} at 0) where slopes approach +∞ from one side and −∞ from the other!"
+    },
+    {
+      "canonical": "Corner",
+      "tier": "plankton",
+      "aliases": [
+        "sharp turn",
+        "kink"
+      ],
+      "detail": "Point where left and right derivatives exist as different finite numbers (like |x| at 0)!"
+    },
+    {
+      "canonical": "End Behavior",
+      "tier": "plankton",
+      "aliases": [
+        "behavior at infinity"
+      ],
+      "detail": "What f(x) does as x → +∞ and x → −∞ (governed by the leading term of a polynomial!)."
+    },
+    {
+      "canonical": "Period",
+      "tier": "plankton",
+      "aliases": [
+        "wavelength",
+        "frequency"
+      ],
+      "detail": "Horizontal repeat length T satisfying f(x + T) = f(x)!"
+    },
+    {
+      "canonical": "Amplitude",
+      "tier": "plankton",
+      "aliases": [
+        "wave height"
+      ],
+      "detail": "Half the vertical distance between maximum and minimum of a periodic wave!"
+    },
+    {
+      "canonical": "Phase Shift",
+      "tier": "plankton",
+      "aliases": [
+        "horizontal shift",
+        "midline",
+        "vertical shift"
+      ],
+      "detail": "Horizontal translation c in A sin(B(x − c)) + D!"
+    },
+    {
+      "canonical": "Saddle Point",
+      "tier": "too_clever",
+      "aliases": [
+        "minimax point",
+        "terrace point"
+      ],
+      "detail": "Horizontal tangent that is neither a max nor a min (like x³ at 0, or x² − y² in 3D!)!"
+    },
+    {
+      "canonical": "Vertical Tangent",
+      "tier": "too_clever",
+      "aliases": [
+        "infinite slope"
+      ],
+      "detail": "Smooth point where the tangent line stands straight up (like x^{1/3} at x = 0)!"
+    },
+    {
+      "canonical": "Double Root / Tangency",
+      "tier": "too_clever",
+      "aliases": [
+        "bounce root",
+        "even multiplicity root"
+      ],
+      "detail": "Graph kisses the x-axis and bounces back without crossing!"
+    },
+    {
+      "canonical": "Osculating Circle",
+      "tier": "schooler",
+      "aliases": [
+        "circle of curvature",
+        "radius of curvature"
+      ],
+      "detail": "Best-fitting circle at a point on a curve — matching position, slope, AND second derivative!"
+    },
+    {
+      "canonical": "Level Curve / Contour",
+      "tier": "rare",
+      "aliases": [
+        "contour line",
+        "isoline"
+      ],
+      "detail": "2D slice f(x, y) = c showing constant-elevation rings of a 3D surface!"
+    },
+    {
+      "canonical": "Envelope",
+      "tier": "deep_cut",
+      "aliases": [
+        "caustic curve"
+      ],
+      "detail": "Smooth curve tangent to every line in a 1-parameter family of lines (like bright coffee-cup caustics!)!"
+    },
+    {
+      "canonical": "Monodromy / Branch Cut",
+      "tier": "krillion",
+      "aliases": [
+        "branch point",
+        "riemann sheet"
+      ],
+      "detail": "Curve in the complex plane where multi-valued functions like √z or log z jump between Riemann sheets!"
+    }
+  ]
+}

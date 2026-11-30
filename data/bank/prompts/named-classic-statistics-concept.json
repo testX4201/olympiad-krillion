@@ -1,8 +1,8 @@
 {
   "id": "named-classic-statistics-concept",
-  "title": "Name a classic statistics or data-analysis measure, plot, or concept",
-  "scopeNote": "Core stats vocabulary (e.g. Mean, Median, Mode, Variance, Standard Deviation, IQR, Correlation, Linear Regression, Histogram, Box Plot, P-Value, Z-Score).",
-  "placeholder": "e.g. Mean, Median, Mode, Variance, Standard Deviation, Correlation, Histogram...",
+  "title": "Name a classic concept, summary statistic, or test in statistics and data analysis",
+  "scopeNote": "Core stats vocabulary (e.g. Mean, Median, Mode, Standard Deviation, Variance, IQR, Z-Score, Linear Regression, P-Value, Null Hypothesis, Confidence Interval, T-Test, Chi-Square Test, ANOVA).",
+  "placeholder": "e.g. Mean, Median, Mode, Standard Deviation, Z-Score, Linear Regression, P-Value, T-Test...",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",
@@ -11,19 +11,20 @@
       "canonical": "Mean",
       "tier": "plankton",
       "aliases": [
+        "arithmetic mean",
         "average",
-        "sample mean",
-        "arithmetic mean"
+        "sample mean"
       ],
-      "detail": "Sum of all data values divided by n."
+      "detail": "Sum of all observations divided by count n: x̄ = (1/n) ∑ x_i."
     },
     {
       "canonical": "Median",
       "tier": "plankton",
       "aliases": [
+        "middle value",
         "50th percentile"
       ],
-      "detail": "Middle value when sorted — minimizes total absolute deviation ∑|x_i − c| and resists outliers!"
+      "detail": "Middle value of a sorted dataset — resistant to extreme outliers!"
     },
     {
       "canonical": "Mode",
@@ -39,70 +40,83 @@
       "aliases": [
         "max minus min"
       ],
-      "detail": "Difference between the largest and smallest observations."
+      "detail": "Difference between largest and smallest observations."
     },
     {
       "canonical": "Variance",
       "tier": "plankton",
       "aliases": [
-        "sample variance"
+        "sample variance",
+        "s^2",
+        "sigma^2"
       ],
-      "detail": "Average squared deviation from the mean (σ² = E[X²] − E[X]²)!"
+      "detail": "Average squared deviation from the mean (with Bessel's n − 1 denominator for sample variance!)."
     },
     {
       "canonical": "Standard Deviation",
       "tier": "plankton",
       "aliases": [
         "sd",
-        "std dev",
+        "stdev",
         "sigma"
       ],
-      "detail": "Square root of variance — measures spread in the SAME units as the data!"
+      "detail": "Square root of variance — measures typical spread in the original units (68-95-99.7 rule!)."
     },
     {
       "canonical": "Interquartile Range",
       "tier": "plankton",
       "aliases": [
         "iqr",
-        "quartile",
-        "quartiles"
+        "q3 - q1"
       ],
-      "detail": "Q_3 − Q_1 — width of the middle 50% of the data!"
+      "detail": "Spread of the middle 50% of data: Q_3 − Q_1 (defines the 1.5 × IQR outlier fence!)."
     },
     {
-      "canonical": "Percentile",
+      "canonical": "Quartile",
       "tier": "plankton",
       "aliases": [
+        "percentile",
         "quantile",
-        "decile"
+        "five-number summary"
       ],
-      "detail": "Value below which a given percentage of observations fall."
+      "detail": "Cut points dividing sorted data into four equal 25% quarters!"
     },
     {
       "canonical": "Z-Score",
       "tier": "plankton",
       "aliases": [
-        "standard score"
+        "standard score",
+        "standardization"
       ],
-      "detail": "(x − μ)/σ — how many standard deviations a value sits from the mean!"
+      "detail": "z = (x − μ)/σ — how many standard deviations an observation sits from the mean!"
     },
     {
-      "canonical": "Correlation",
+      "canonical": "Outlier",
       "tier": "plankton",
       "aliases": [
-        "pearson correlation",
-        "correlation coefficient",
-        "r"
+        "anomaly",
+        "extreme value"
       ],
-      "detail": "Dimensionless measure r ∈ [−1, 1] of linear association between two variables (remember: correlation ≠ causation!)!"
+      "detail": "Observation lying unusually far from the bulk of the distribution."
     },
     {
-      "canonical": "Covariance",
-      "tier": "too_clever",
+      "canonical": "Correlation Coefficient",
+      "tier": "plankton",
       "aliases": [
-        "cov(x, y)"
+        "pearson r",
+        "correlation",
+        "r value"
       ],
-      "detail": "E[(X − μ_X)(Y − μ_Y)] — unnormalized measure of how two variables move together."
+      "detail": "Dimensionless number r ∈ [−1, 1] measuring strength and direction of LINEAR association!"
+    },
+    {
+      "canonical": "R-Squared",
+      "tier": "plankton",
+      "aliases": [
+        "coefficient of determination",
+        "r^2"
+      ],
+      "detail": "Fraction of variance in y explained by the regression model!"
     },
     {
       "canonical": "Linear Regression",
@@ -112,185 +126,188 @@
         "line of best fit",
         "ols"
       ],
-      "detail": "Finds the line y = mx + b minimizing the sum of squared vertical residuals!"
+      "detail": "Fits y = a + bx by minimizing the sum of squared vertical residuals!"
     },
     {
-      "canonical": "R-Squared",
-      "tier": "too_clever",
-      "aliases": [
-        "coefficient of determination",
-        "r^2"
-      ],
-      "detail": "Fraction of variance in Y explained by the regression model!"
-    },
-    {
-      "canonical": "Histogram",
+      "canonical": "Residual",
       "tier": "plankton",
       "aliases": [
-        "frequency histogram"
+        "prediction error",
+        "observed minus predicted"
       ],
-      "detail": "Adjacent-bar chart showing the frequency distribution of continuous binned data."
-    },
-    {
-      "canonical": "Box Plot",
-      "tier": "plankton",
-      "aliases": [
-        "box-and-whisker plot",
-        "boxplot",
-        "five-number summary"
-      ],
-      "detail": "Visualizes Min, Q_1, Median, Q_3, and Max in a single compact diagram!"
-    },
-    {
-      "canonical": "Scatter Plot",
-      "tier": "plankton",
-      "aliases": [
-        "scatterplot"
-      ],
-      "detail": "2D plot of (x_i, y_i) pairs revealing trends, clusters, and outliers."
-    },
-    {
-      "canonical": "Bar Chart",
-      "tier": "plankton",
-      "aliases": [
-        "pie chart",
-        "stem-and-leaf plot",
-        "dot plot"
-      ],
-      "detail": "Classic categorical and small-dataset summary charts."
-    },
-    {
-      "canonical": "Outlier",
-      "tier": "plankton",
-      "aliases": [
-        "1.5 iqr rule"
-      ],
-      "detail": "Extreme observation lying beyond Q_1 − 1.5·IQR or Q_3 + 1.5·IQR!"
-    },
-    {
-      "canonical": "Skewness",
-      "tier": "too_clever",
-      "aliases": [
-        "kurtosis",
-        "right-skewed",
-        "left-skewed"
-      ],
-      "detail": "Third standardized moment measuring asymmetry of a distribution's tails!"
-    },
-    {
-      "canonical": "Confidence Interval",
-      "tier": "plankton",
-      "aliases": [
-        "95% confidence interval",
-        "margin of error"
-      ],
-      "detail": "Interval procedure that traps the true parameter in 95% of repeated samples!"
+      "detail": "e_i = y_i − ŷ_i — difference between actual value and regression prediction!"
     },
     {
       "canonical": "P-Value",
       "tier": "plankton",
       "aliases": [
-        "significance level",
-        "statistical significance"
+        "p value"
       ],
-      "detail": "Probability of seeing data at least this extreme assuming the null hypothesis is true!"
+      "detail": "Probability of observing data at least this extreme assuming the null hypothesis is true!"
     },
     {
       "canonical": "Null Hypothesis",
       "tier": "plankton",
       "aliases": [
-        "hypothesis test",
+        "h0",
         "alternative hypothesis",
-        "type i error",
-        "type ii error"
+        "hypothesis testing"
       ],
-      "detail": "Baseline 'no-effect' claim tested against observed evidence."
+      "detail": "Default 'no effect / no difference' baseline H_0 tested against sample evidence!"
     },
     {
-      "canonical": "Chi-Square Test",
+      "canonical": "Significance Level",
+      "tier": "plankton",
+      "aliases": [
+        "alpha",
+        "0.05 threshold"
+      ],
+      "detail": "Pre-chosen cutoff α (often 0.05) below which we reject H_0!"
+    },
+    {
+      "canonical": "Confidence Interval",
+      "tier": "plankton",
+      "aliases": [
+        "ci",
+        "95% confidence interval",
+        "margin of error"
+      ],
+      "detail": "Range of plausible parameter values (e.g. x̄ ± 1.96 σ/√n)!"
+    },
+    {
+      "canonical": "Type I Error",
+      "tier": "plankton",
+      "aliases": [
+        "false positive",
+        "alpha error"
+      ],
+      "detail": "Rejecting a TRUE null hypothesis (false alarm!)."
+    },
+    {
+      "canonical": "Type II Error",
+      "tier": "plankton",
+      "aliases": [
+        "false negative",
+        "beta error"
+      ],
+      "detail": "Failing to reject a FALSE null hypothesis (missed real effect!)."
+    },
+    {
+      "canonical": "Statistical Power",
       "tier": "too_clever",
       "aliases": [
-        "goodness of fit test",
-        "chi-squared"
+        "1 - beta",
+        "power of a test"
       ],
-      "detail": "Tests whether observed categorical counts match expected frequencies!"
+      "detail": "Probability 1 − β of correctly detecting a true effect!"
     },
     {
       "canonical": "T-Test",
-      "tier": "too_clever",
+      "tier": "plankton",
       "aliases": [
-        "student's t-test"
+        "student's t-test",
+        "t-statistic"
       ],
-      "detail": "William Sealy Gosset's small-sample test comparing means (published under the pseudonym 'Student' while working at Guinness!)!"
+      "detail": "William Gosset ('Student', Guinness brewery!) test for means when population σ is unknown!"
+    },
+    {
+      "canonical": "Chi-Square Test",
+      "tier": "plankton",
+      "aliases": [
+        "chi-squared",
+        "goodness of fit",
+        "test of independence"
+      ],
+      "detail": "Compares observed vs expected category counts via ∑ (O − E)² / E!"
     },
     {
       "canonical": "ANOVA",
-      "tier": "schooler",
+      "tier": "too_clever",
       "aliases": [
         "analysis of variance",
         "f-test"
       ],
-      "detail": "Compares means across 3 or more groups by partitioning total variance into between-group vs within-group!"
+      "detail": "Compares means across 3 or more groups simultaneously via between-group vs within-group variance!"
     },
     {
-      "canonical": "Maximum Likelihood Estimation",
+      "canonical": "Degrees of Freedom",
+      "tier": "too_clever",
+      "aliases": [
+        "df",
+        "n - 1"
+      ],
+      "detail": "Number of independent free values left after imposing parameter constraints!"
+    },
+    {
+      "canonical": "Skewness",
+      "tier": "plankton",
+      "aliases": [
+        "right-skewed",
+        "left-skewed",
+        "kurtosis"
+      ],
+      "detail": "Asymmetry of a distribution's tails (pulls the mean away from the median!)."
+    },
+    {
+      "canonical": "Sampling Bias",
+      "tier": "plankton",
+      "aliases": [
+        "selection bias",
+        "convenience sample",
+        "random sampling"
+      ],
+      "detail": "Systematic distortion when a sample does not represent the target population!"
+    },
+    {
+      "canonical": "Maximum Likelihood",
       "tier": "schooler",
       "aliases": [
-        "mle"
+        "mle",
+        "maximum likelihood estimation"
       ],
-      "detail": "Picks the parameter θ maximizing the probability of observing the actual data!"
+      "detail": "Choose parameter θ maximizing the likelihood L(θ | data) of seeing the observed sample!"
     },
     {
-      "canonical": "Simpson's Paradox",
-      "tier": "too_clever",
+      "canonical": "Bootstrapping",
+      "tier": "schooler",
       "aliases": [
-        "lurking variable",
-        "confounding variable"
+        "bootstrap resampling"
       ],
-      "detail": "A trend that appears in EVERY subgroup reverses completely when the subgroups are combined!"
+      "detail": "Bradley Efron's computer-age method: resample your own data WITH replacement to estimate standard errors!"
     },
     {
-      "canonical": "Regression to the Mean",
-      "tier": "too_clever",
+      "canonical": "Bonferroni Correction",
+      "tier": "schooler",
       "aliases": [
-        "galton regression"
+        "multiple testing correction",
+        "p-hacking fix"
       ],
-      "detail": "Extreme measurements tend to be followed by measurements closer to the average!"
+      "detail": "Divide α by m when running m simultaneous tests so false positives don't explode!"
     },
     {
       "canonical": "Bessel's Correction",
-      "tier": "schooler",
-      "aliases": [
-        "n - 1 denominator",
-        "unbiased variance"
-      ],
-      "detail": "Dividing sample variance by n − 1 instead of n makes s² an UNBIASED estimator of σ²!"
-    },
-    {
-      "canonical": "Bootstrap",
       "tier": "rare",
       "aliases": [
-        "bootstrapping",
-        "resampling"
+        "divide by n - 1"
       ],
-      "detail": "Bradley Efron's 1979 method: estimate uncertainty by resampling WITH replacement from your own dataset!"
+      "detail": "Dividing sample variance by n − 1 instead of n makes s² an UNBIASED estimator of σ²!"
     },
     {
       "canonical": "Cramér-Rao Lower Bound",
       "tier": "deep_cut",
       "aliases": [
-        "fisher information",
-        "cramer-rao bound"
+        "fisher information bound"
       ],
-      "detail": "Fundamental lower bound on the variance of ANY unbiased estimator (1 / Fisher Information)!"
+      "detail": "Fundamental information-theoretic lower bound on the variance of ANY unbiased estimator!"
     },
     {
-      "canonical": "Stein's Paradox",
+      "canonical": "Neyman-Pearson Lemma",
       "tier": "krillion",
       "aliases": [
-        "james-stein estimator"
+        "most powerful test",
+        "likelihood ratio test"
       ],
-      "detail": "Shocking 1956 theorem: in dimension ≥ 3, shrinking the sample mean toward zero STRICTLY beats the sample mean itself!"
+      "detail": "Proves the likelihood-ratio test achieves the MAXIMUM possible statistical power among all level-α tests!"
     }
   ]
 }
