@@ -416,6 +416,50 @@
         "delaunay"
       ],
       "detail": "Dual of the Voronoi diagram — maximizes the minimum triangle angle!"
+    },
+    {
+      "canonical": "Autocorrelation Plot (ACF / Correlogram)",
+      "tier": "schooler",
+      "aliases": [
+        "autocorrelation plot",
+        "acf plot",
+        "correlogram"
+      ],
+      "detail": "Bar plot of time-series correlation at lags k = 1, 2, ... to spot periodicity and AR/MA order!"
+    },
+    {
+      "canonical": "Scree Plot",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Plots PCA eigenvalues in descending order to find the 'elbow' number of principal components!"
+    },
+    {
+      "canonical": "Biplot",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Overlays both observations (points) and variables (arrows) in a single 2D PCA projection!"
+    },
+    {
+      "canonical": "Parallel Coordinates Plot",
+      "tier": "schooler",
+      "aliases": [
+        "parallel coordinates"
+      ],
+      "detail": "Visualizes n-dimensional data as polylines crossing n parallel vertical axes!"
+    },
+    {
+      "canonical": "Hexbin Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "hexbin"
+      ],
+      "detail": "2D hexagonal-binning density histogram avoiding overplotting in massive scatter datasets!"
+    },
+    {
+      "canonical": "Lorenz Curve",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Plots cumulative income/wealth share against population share — twice the area to the diagonal is the Gini coefficient!"
     }
   ],
   "stripSuffixes": [

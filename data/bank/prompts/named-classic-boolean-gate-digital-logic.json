@@ -338,6 +338,30 @@
       "tier": "schooler",
       "aliases": [],
       "detail": "Finite-state transducer whose outputs depend on BOTH the current state and the current input!"
+    },
+    {
+      "canonical": "Duality Principle (Boolean Algebra)",
+      "tier": "too_clever",
+      "aliases": [
+        "duality principle"
+      ],
+      "detail": "Swapping AND ↔ OR and 0 ↔ 1 preserves every valid Boolean identity!"
+    },
+    {
+      "canonical": "Minterm (Standard Product Term)",
+      "tier": "too_clever",
+      "aliases": [
+        "minterm"
+      ],
+      "detail": "Product of all n literals true on exactly one row of the truth table!"
+    },
+    {
+      "canonical": "Maxterm (Standard Sum Term)",
+      "tier": "too_clever",
+      "aliases": [
+        "maxterm"
+      ],
+      "detail": "Sum of all n literals false on exactly one row of the truth table!"
     }
   ],
   "stripSuffixes": [

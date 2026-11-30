@@ -334,7 +334,8 @@
       "tier": "too_clever",
       "aliases": [
         "order of an integer modulo n",
-        "multiplicative order"
+        "multiplicative order",
+        "order of an element modulo n"
       ],
       "detail": "Smallest positive k with a^k ≡ 1 (mod n) — always divides φ(n)!"
     },
@@ -362,6 +363,24 @@
         "fermat two squares"
       ],
       "detail": "An odd prime p = x² + y² if and only if p ≡ 1 (mod 4)!"
+    },
+    {
+      "canonical": "Euler's Criterion (a^{(p-1)/2} ≡ (a/p) mod p)",
+      "tier": "too_clever",
+      "aliases": [
+        "euler's criterion",
+        "euler criterion"
+      ],
+      "detail": "Determines quadratic residuosity modulo an odd prime p in a single modular exponentiation!"
+    },
+    {
+      "canonical": "Gauss's Lemma (Quadratic Residues)",
+      "tier": "schooler",
+      "aliases": [
+        "gauss's lemma",
+        "gauss lemma"
+      ],
+      "detail": "Counts how many residues of a, 2a, ..., ((p−1)/2)a exceed p/2 to prove Quadratic Reciprocity!"
     }
   ],
   "stripSuffixes": [

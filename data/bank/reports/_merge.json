@@ -124,7 +124,7 @@
   "tiers_bad": []
  },
  "alg-theorem": {
-  "added": 659,
+  "added": 660,
   "duplicates": [
    [
     "playtest-aliases.json",
@@ -140,6 +140,18 @@
   "aliases_absorbed": 2,
   "aliases_dropped": [
    [
+    "deepseek-sweep.json",
+    "Bergström's Inequality (Titu's Lemma / Engel Form)",
+    "titu's lemma",
+    "Titu's Lemma"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Bergström's Inequality (Titu's Lemma / Engel Form)",
+    "engel form",
+    "Titu's Lemma"
+   ],
+   [
     "theorems-wikipedia.json",
     "Abel-Ruffini Theorem",
     "Abel's impossibility theorem",
@@ -151,6 +163,11 @@
    [
     "deepseek-sweep.json",
     "Newton's Inequalities",
+    "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Bergström's Inequality (Titu's Lemma / Engel Form)",
     "no source"
    ],
    [
@@ -386,8 +403,8 @@
   ],
   "files": {
    "deepseek-sweep.json": {
-    "entries": 1,
-    "added": 1
+    "entries": 2,
+    "added": 2
    },
    "playtest-aliases.json": {
     "entries": 2,

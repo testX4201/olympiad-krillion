@@ -13,7 +13,8 @@
       "aliases": [
         "gps",
         "global positioning system",
-        "triangulation"
+        "triangulation",
+        "dijkstra's shortest-path algorithm in gps routing"
       ],
       "detail": "Intersects 4 satellite distance spheres (plus Einstein's relativity clock correction!) to pinpoint your location to meters!"
     },
@@ -62,7 +63,9 @@
         "error correction",
         "reed-solomon qr",
         "error-correcting codes",
-        "qr codes (reed-solomon)"
+        "qr codes (reed-solomon)",
+        "reed-solomon error correction",
+        "reed–solomon error correction"
       ],
       "detail": "Finite-field Reed-Solomon polynomials let QR codes scan cleanly even when 30% smudged or torn!"
     },
@@ -346,6 +349,61 @@
       "canonical": "MRI Medical Imaging (Fourier Transform)",
       "tier": "too_clever",
       "detail": "Reconstructing 3D brain & body scans by inverting 2D/3D Fourier transforms of radio echoes!"
+    },
+    {
+      "canonical": "Kalman Filter (Apollo & GPS Navigation)",
+      "tier": "schooler",
+      "aliases": [
+        "kalman filter in apollo/gps navigation",
+        "kalman filter"
+      ],
+      "detail": "Optimal recursive Bayesian state estimator that guided Apollo 11 to the Moon and powers GPS!"
+    },
+    {
+      "canonical": "Radon Transform (CT Scans)",
+      "tier": "schooler",
+      "aliases": [
+        "radon transform in ct scans",
+        "radon transform"
+      ],
+      "detail": "Reconstructs 3D internal organ slices from X-ray line integrals at every angle!"
+    },
+    {
+      "canonical": "Elliptic-Curve Cryptography (ECC)",
+      "tier": "too_clever",
+      "aliases": [
+        "elliptic-curve cryptography",
+        "elliptic curve cryptography",
+        "ecc"
+      ],
+      "detail": "Compact public-key crypto securing TLS, Signal, and Bitcoin via elliptic-curve discrete logs!"
+    },
+    {
+      "canonical": "Quaternions in 3D Graphics & Spacecraft Attitude",
+      "tier": "schooler",
+      "aliases": [
+        "quaternions in 3d graphics and spacecraft attitude control",
+        "quaternions in 3d graphics"
+      ],
+      "detail": "Unit quaternions rotate 3D objects and satellites smoothly with zero gimbal lock!"
+    },
+    {
+      "canonical": "Linear Programming in Airline Scheduling",
+      "tier": "too_clever",
+      "aliases": [
+        "linear programming in airline scheduling",
+        "linear programming"
+      ],
+      "detail": "Simplex & interior-point solvers optimize crew routing, gate assignments, and supply chains!"
+    },
+    {
+      "canonical": "Bayesian Inference in Spam Filtering",
+      "tier": "plankton",
+      "aliases": [
+        "bayesian inference in spam filtering",
+        "naive bayes spam filter"
+      ],
+      "detail": "Updates spam probability via Bayes' theorem over word frequencies!"
     }
   ]
 }

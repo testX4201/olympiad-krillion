@@ -269,6 +269,16 @@
         "n-1 equal variables"
       ],
       "detail": "Vasile Cirtoaje's theorem pinning extrema of constrained symmetric inequalities to n − 1 equal variables!"
+    },
+    {
+      "canonical": "n − 1 Equal Variables Principle (EV Theorem)",
+      "tier": "rare",
+      "aliases": [
+        "n-1 equal variables principle",
+        "ev theorem",
+        "n-1 ev"
+      ],
+      "detail": "Vasile Cirtoaje's theorem: symmetric extrema under fixed sum & sum of squares occur with n − 1 variables equal!"
     }
   ],
   "stripSuffixes": [

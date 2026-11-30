@@ -284,6 +284,46 @@
         "total relation"
       ],
       "detail": "Every element of the domain is related to at least one element (or every pair is comparable)!"
+    },
+    {
+      "canonical": "Nilpotent (f^k = 0)",
+      "tier": "schooler",
+      "aliases": [
+        "nilpotent"
+      ],
+      "detail": "Operator or element whose k-th power/iterate vanishes!"
+    },
+    {
+      "canonical": "Submultiplicative",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Satisfies f(xy) ≤ f(x) f(y) for all x, y!"
+    },
+    {
+      "canonical": "Quasiconvex",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Every sublevel set {x : f(x) ≤ c} is convex!"
+    },
+    {
+      "canonical": "Log-Convex",
+      "tier": "rare",
+      "aliases": [
+        "logarithmically convex"
+      ],
+      "detail": "log f(x) is convex (like the Gamma function Γ(x) on x > 0)!"
+    },
+    {
+      "canonical": "Submodular",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Set function with diminishing marginal returns: f(A ∪ B) + f(A ∩ B) ≤ f(A) + f(B)!"
+    },
+    {
+      "canonical": "Well-Founded",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Relation with no infinite descending chain — permits structural induction!"
     }
   ]
 }

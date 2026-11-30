@@ -341,6 +341,46 @@
         "dioptre"
       ],
       "detail": "Optical power of a lens equal to the reciprocal of focal length in meters!"
+    },
+    {
+      "canonical": "Dyne (CGS Force)",
+      "tier": "too_clever",
+      "aliases": [
+        "dyne"
+      ],
+      "detail": "1 g·cm/s² = 10⁻⁵ newtons — CGS unit of force!"
+    },
+    {
+      "canonical": "Erg (CGS Energy)",
+      "tier": "too_clever",
+      "aliases": [
+        "erg"
+      ],
+      "detail": "1 dyne·cm = 10⁻⁷ joules — standard CGS unit of energy in astrophysics!"
+    },
+    {
+      "canonical": "Poise (Dynamic Viscosity)",
+      "tier": "schooler",
+      "aliases": [
+        "poise"
+      ],
+      "detail": "CGS unit of dynamic viscosity (1 g/(cm·s) = 0.1 Pa·s), named after Poiseuille!"
+    },
+    {
+      "canonical": "Stokes (Kinematic Viscosity)",
+      "tier": "rare",
+      "aliases": [
+        "stokes"
+      ],
+      "detail": "CGS unit of kinematic viscosity (1 cm²/s = 10⁻⁴ m²/s)!"
+    },
+    {
+      "canonical": "Oersted (Magnetic Field Strength)",
+      "tier": "rare",
+      "aliases": [
+        "oersted"
+      ],
+      "detail": "CGS unit of auxiliary magnetic field H!"
     }
   ],
   "matchMode": "text"

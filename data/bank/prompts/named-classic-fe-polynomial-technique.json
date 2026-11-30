@@ -516,6 +516,57 @@
         "degree bounding"
       ],
       "detail": "Matching the leading degrees of both sides of a polynomial equation to pin down deg P!"
+    },
+    {
+      "canonical": "Leading Coefficient Comparison",
+      "tier": "plankton",
+      "aliases": [
+        "compare leading coefficients"
+      ],
+      "detail": "Match the highest-degree terms on both sides of a polynomial equation to pin down degree and leading coefficient!"
+    },
+    {
+      "canonical": "Degree Comparison Argument",
+      "tier": "plankton",
+      "aliases": [
+        "degree comparison",
+        "compare degrees"
+      ],
+      "detail": "Compare deg(LHS) vs deg(RHS) to immediately force deg P ∈ {0, 1} or contradiction!"
+    },
+    {
+      "canonical": "Coefficient Comparison After Expansion",
+      "tier": "plankton",
+      "aliases": [
+        "coefficient comparison"
+      ],
+      "detail": "Equate coefficients of x^k on both sides of a polynomial identity!"
+    },
+    {
+      "canonical": "Remainder Theorem (P(a) = Remainder mod (x − a))",
+      "tier": "plankton",
+      "aliases": [
+        "remainder theorem",
+        "polynomial remainder theorem"
+      ],
+      "detail": "Dividing P(x) by (x − a) leaves remainder P(a) — yields (a − b) | (P(a) − P(b))!"
+    },
+    {
+      "canonical": "Even–Odd Decomposition (f(x) = f_even(x) + f_odd(x))",
+      "tier": "too_clever",
+      "aliases": [
+        "even-odd decomposition",
+        "even odd decomposition"
+      ],
+      "detail": "Split any function uniquely into (f(x)+f(−x))/2 + (f(x)−f(−x))/2!"
+    },
+    {
+      "canonical": "Vieta Jumping (Root Flipping)",
+      "tier": "schooler",
+      "aliases": [
+        "vieta jumping"
+      ],
+      "detail": "Treat a Diophantine equation as a quadratic in one variable and jump to the other Vieta root!"
     }
   ],
   "stripSuffixes": [

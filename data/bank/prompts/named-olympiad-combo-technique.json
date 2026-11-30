@@ -355,6 +355,58 @@
         "smallest counterexample"
       ],
       "detail": "Assume a counterexample exists, pick the smallest one, and derive an even smaller one!"
+    },
+    {
+      "canonical": "Discharging Method",
+      "tier": "rare",
+      "aliases": [
+        "discharging"
+      ],
+      "detail": "Assign Euler-formula charges to vertices/faces and redistribute locally — proved the Four Color Theorem!"
+    },
+    {
+      "canonical": "Shifting / Compression (Steiner / Combinatorial Shifting)",
+      "tier": "rare",
+      "aliases": [
+        "shifting",
+        "shifting (compression)",
+        "compression"
+      ],
+      "detail": "Iteratively push sets toward smaller elements without shrinking size — proves Kruskal–Katona and Erdős–Ko–Rado!"
+    },
+    {
+      "canonical": "Probabilistic Method with Alteration (Deletion Method)",
+      "tier": "schooler",
+      "aliases": [
+        "alteration method",
+        "deletion method",
+        "probabilistic method with alteration"
+      ],
+      "detail": "Sample randomly and delete one element per bad event to prove existence of sparse/Ramsey structures!"
+    },
+    {
+      "canonical": "Weighted Double Counting",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Assign non-uniform weights to incidence pairs before summing by rows and columns!"
+    },
+    {
+      "canonical": "Chain Decomposition (Dilworth's Theorem)",
+      "tier": "schooler",
+      "aliases": [
+        "chain decomposition",
+        "chain decomposition (dilworth)"
+      ],
+      "detail": "Partition a poset into the minimum number of chains equal to its maximum antichain!"
+    },
+    {
+      "canonical": "Involution Principle (Sign-Reversing Involution)",
+      "tier": "rare",
+      "aliases": [
+        "involution principle",
+        "sign-reversing involution"
+      ],
+      "detail": "Pair off unwanted objects with a fixed-point-free involution — powers Zagier's one-sentence proof of Fermat's two-squares theorem!"
     }
   ],
   "stripSuffixes": [

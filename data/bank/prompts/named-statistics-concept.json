@@ -449,6 +449,39 @@
         "durbin watson"
       ],
       "detail": "Detects lag-1 autocorrelation in regression residuals (value near 2 means no autocorrelation)!"
+    },
+    {
+      "canonical": "Wilcoxon Signed-Rank Test",
+      "tier": "schooler",
+      "aliases": [
+        "wilcoxon test"
+      ],
+      "detail": "Non-parametric paired-samples alternative to the paired t-test!"
+    },
+    {
+      "canonical": "McNemar's Test",
+      "tier": "schooler",
+      "aliases": [
+        "mcnemar test"
+      ],
+      "detail": "Tests marginal homogeneity on paired 2×2 binary contingency tables (before vs after)!"
+    },
+    {
+      "canonical": "Kaplan–Meier Estimator",
+      "tier": "schooler",
+      "aliases": [
+        "kaplan-meier estimator",
+        "kaplan meier"
+      ],
+      "detail": "Non-parametric survival-function step curve handling right-censored clinical data!"
+    },
+    {
+      "canonical": "Hodges–Lehmann Estimator",
+      "tier": "rare",
+      "aliases": [
+        "hodges-lehmann estimator"
+      ],
+      "detail": "Robust median of all pairwise Walsh averages (X_i + X_j)/2 — 95.5% asymptotic efficiency under normality!"
     }
   ],
   "stripSuffixes": [

@@ -387,6 +387,14 @@
         "mixed base"
       ],
       "detail": "Positional system whose base changes at each digit (like days:hours:minutes:seconds or factoradic)!"
+    },
+    {
+      "canonical": "Skew Binary Number System",
+      "tier": "deep_cut",
+      "aliases": [
+        "skew binary"
+      ],
+      "detail": "Place values 2^{k+1} − 1 with at most one digit '2' — enables O(1) worst-case increment!"
     }
   ]
 }

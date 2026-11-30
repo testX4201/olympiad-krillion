@@ -315,6 +315,45 @@
       "tier": "schooler",
       "aliases": [],
       "detail": "Nested graduated celestial rings modeling the ecliptic, equator, and meridian!"
+    },
+    {
+      "canonical": "Curta Mechanical Calculator",
+      "tier": "rare",
+      "aliases": [
+        "curta",
+        "curta calculator"
+      ],
+      "detail": "Curt Herzstark's palm-sized pepper-grinder crank calculator (1948) with 11-digit precision!"
+    },
+    {
+      "canonical": "Arithmometer (Thomas de Colmar)",
+      "tier": "rare",
+      "aliases": [
+        "arithmometer"
+      ],
+      "detail": "First commercially successful mechanical 4-function desktop calculator (1820)!"
+    },
+    {
+      "canonical": "Dioptra (Hero of Alexandria)",
+      "tier": "deep_cut",
+      "aliases": [
+        "dioptra"
+      ],
+      "detail": "Ancient Greek precision surveying sighting tube with geared leveling for tunnels and aqueducts!"
+    },
+    {
+      "canonical": "Groma (Roman Surveying Cross)",
+      "tier": "deep_cut",
+      "aliases": [
+        "groma"
+      ],
+      "detail": "Four-plumb-line right-angle cross used by Roman agrimensores to lay out straight roads and city grids!"
+    },
+    {
+      "canonical": "Alidade",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Rotating sighting rule on a plane table or astrolabe for angular measurement!"
     }
   ]
 }

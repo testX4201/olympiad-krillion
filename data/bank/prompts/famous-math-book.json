@@ -301,6 +301,33 @@
         "aops vol 2"
       ],
       "detail": "The foundational two-volume contest math bible that launched AoPS!"
+    },
+    {
+      "canonical": "Euclidean Geometry in Mathematical Olympiads (Evan Chen)",
+      "tier": "plankton",
+      "aliases": [
+        "egmo",
+        "euclidean geometry in mathematical olympiads"
+      ],
+      "detail": "The modern bible of olympiad synthetic, projective, and complex-bash geometry!"
+    },
+    {
+      "canonical": "Mathematical Circles (Russian Experience)",
+      "tier": "too_clever",
+      "aliases": [
+        "mathematical circles",
+        "russian experience"
+      ],
+      "detail": "Fomin, Genkin & Itenberg's beloved introduction to parity, invariants, graphs, and combinatorics!"
+    },
+    {
+      "canonical": "Inequalities (Hardy, Littlewood & Pólya)",
+      "tier": "schooler",
+      "aliases": [
+        "inequalities",
+        "hlp"
+      ],
+      "detail": "1934 landmark monograph codifying majorization, Karamata, Hölder, and Minkowski inequalities!"
     }
   ],
   "stripSuffixes": [

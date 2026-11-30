@@ -135,7 +135,8 @@
       "tier": "too_clever",
       "aliases": [
         "interpolating polynomial",
-        "newton interpolating polynomial"
+        "newton interpolating polynomial",
+        "newton sums"
       ],
       "detail": "Unique degree ≤ n polynomial passing through any n + 1 points with distinct x-coordinates!"
     },
@@ -310,7 +311,8 @@
       "canonical": "Eisenstein's Criterion",
       "tier": "schooler",
       "aliases": [
-        "eisenstein criterion"
+        "eisenstein criterion",
+        "eisenstein"
       ],
       "detail": "Prime p dividing all non-leading coefficients (with p² ∤ a₀) forces irreducibility over ℚ!"
     },
