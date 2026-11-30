@@ -35,7 +35,9 @@
         "image compression",
         "audio compression",
         "fourier compression",
-        "data compression"
+        "data compression",
+        "jpeg compression",
+        "mp3 compression"
       ],
       "detail": "Discrete Cosine / Fourier Transforms drop imperceptible high frequencies to shrink photos and music 10×!"
     },
@@ -54,7 +56,8 @@
       "aliases": [
         "barcodes",
         "error correction",
-        "reed-solomon qr"
+        "reed-solomon qr",
+        "error-correcting codes"
       ],
       "detail": "Finite-field Reed-Solomon polynomials let QR codes scan cleanly even when 30% smudged or torn!"
     },
@@ -97,7 +100,8 @@
         "mri",
         "ct scan",
         "medical imaging",
-        "radon transform"
+        "radon transform",
+        "ct scanning"
       ],
       "detail": "Reconstructs 3D cross-sections of the human body using inverse Radon and Fourier transforms!"
     },

@@ -276,6 +276,23 @@
         "plucker coordinates"
       ],
       "detail": "6-vector (d, p × d) encoding any 3D line on the Klein quadric!"
+    },
+    {
+      "canonical": "Dot Product",
+      "tier": "plankton",
+      "aliases": [
+        "scalar product",
+        "inner product"
+      ],
+      "detail": "u · v = |u||v| cos θ — instant angle and orthogonality formula!"
+    },
+    {
+      "canonical": "Cross Product",
+      "tier": "plankton",
+      "aliases": [
+        "vector product"
+      ],
+      "detail": "3D vector u × v perpendicular to both u and v with magnitude equal to parallelogram area!"
     }
   ]
 }
