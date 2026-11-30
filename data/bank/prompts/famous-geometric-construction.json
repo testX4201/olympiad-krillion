@@ -11,7 +11,10 @@
     {
       "canonical": "Perpendicular Bisector",
       "tier": "plankton",
-      "detail": "Constructing the line bisecting a segment at 90 degrees."
+      "detail": "Constructing the line bisecting a segment at 90 degrees.",
+      "aliases": [
+        "construct a perpendicular to a line through a point"
+      ]
     },
     {
       "canonical": "Angle Bisector",
@@ -21,7 +24,10 @@
     {
       "canonical": "Equilateral Triangle",
       "tier": "plankton",
-      "detail": "Euclid's Elements Book I, Proposition 1."
+      "detail": "Euclid's Elements Book I, Proposition 1.",
+      "aliases": [
+        "construct an equilateral triangle"
+      ]
     },
     {
       "canonical": "Regular Hexagon",
@@ -38,7 +44,8 @@
       "tier": "too_clever",
       "detail": "Impossible in general: cos(20 deg) has degree 3 (Wantzel, 1837).",
       "aliases": [
-        "Angle trisection"
+        "Angle trisection",
+        "trisect an angle"
       ]
     },
     {
@@ -46,13 +53,17 @@
       "tier": "too_clever",
       "detail": "Impossible: cbrt(2) has degree 3 (Delian problem).",
       "aliases": [
-        "Delian problem"
+        "Delian problem",
+        "double the cube"
       ]
     },
     {
       "canonical": "Regular Pentagon",
       "tier": "schooler",
-      "detail": "Constructible via the golden ratio (sqrt(5))."
+      "detail": "Constructible via the golden ratio (sqrt(5)).",
+      "aliases": [
+        "construct a regular pentagon"
+      ]
     },
     {
       "canonical": "Regular 17-gon",
@@ -166,7 +177,10 @@
     {
       "canonical": "Parallel Line",
       "tier": "plankton",
-      "detail": "Constructing a line parallel to a given line through an external point."
+      "detail": "Constructing a line parallel to a given line through an external point.",
+      "aliases": [
+        "construct a parallel line through a point"
+      ]
     },
     {
       "canonical": "Square",
@@ -349,6 +363,33 @@
         "equilateral triangle construction"
       ],
       "detail": "Euclid's Elements Book I, Proposition 1 — the very first construction in history!"
+    },
+    {
+      "canonical": "Construct a Square",
+      "tier": "plankton",
+      "aliases": [
+        "square construction",
+        "constructing a square"
+      ],
+      "detail": "Euclid Book I, Prop. 46: perpendiculars and equal compass radii build a square on any segment!"
+    },
+    {
+      "canonical": "Construct a Regular Hexagon",
+      "tier": "plankton",
+      "aliases": [
+        "regular hexagon construction",
+        "inscribed hexagon"
+      ],
+      "detail": "Stepping the radius around the circumference 6 times — easiest regular polygon!"
+    },
+    {
+      "canonical": "Find the Center of a Circle",
+      "tier": "plankton",
+      "aliases": [
+        "center of a circle",
+        "circle center construction"
+      ],
+      "detail": "Euclid Book III, Prop. 1: intersect the perpendicular bisectors of two non-parallel chords!"
     }
   ]
 }

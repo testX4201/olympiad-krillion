@@ -140,7 +140,8 @@
       "tier": "rare",
       "detail": "1936 self-referential diagonalization proving undecidability of halting.",
       "aliases": [
-        "Halting problem proof"
+        "Halting problem proof",
+        "turing's proof of the undecidability of the halting problem"
       ]
     },
     {
@@ -251,7 +252,8 @@
       "tier": "rare",
       "aliases": [
         "lindemann's proof of pi's transcendence",
-        "lindemann-weierstrass proof"
+        "lindemann-weierstrass proof",
+        "lindemann-weierstrass proof of the transcendence of pi"
       ],
       "detail": "1882 proof that π is transcendental, settling squaring the circle forever."
     },
@@ -321,6 +323,15 @@
         "unsolvability of the quintic"
       ],
       "detail": "No general radical formula exists for degree ≥ 5 polynomials because S₅ is not solvable!"
+    },
+    {
+      "canonical": "Gödel's Incompleteness Theorem Proof",
+      "tier": "plankton",
+      "aliases": [
+        "godel incompleteness proof",
+        "godel numbering proof"
+      ],
+      "detail": "1931 Gödel-numbering diagonalization proving no consistent strong system can prove all arithmetic truths!"
     }
   ]
 }

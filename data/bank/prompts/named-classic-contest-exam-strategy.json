@@ -338,6 +338,12 @@
         "monovariant"
       ],
       "detail": "Track a quantity that stays constant (or strictly decreases) under every move!"
+    },
+    {
+      "canonical": "Manage Your Time",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Don't burn 2 hours on P2 when P1 is still unfinished — allocate time deliberately!"
     }
   ]
 }

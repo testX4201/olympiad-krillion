@@ -14,7 +14,8 @@
         "1 = 2 proof",
         "dividing by zero",
         "canceling zero",
-        "canceling variables"
+        "canceling variables",
+        "1=2 algebraic proof"
       ],
       "detail": "The classic fake proof of 1 = 2 by quietly dividing by (a − b) when a = b!"
     },
@@ -58,7 +59,8 @@
       "tier": "too_clever",
       "aliases": [
         "broken induction",
-        "horse paradox"
+        "horse paradox",
+        "invalid induction proof"
       ],
       "detail": "Pólya's famous fake induction proof — the overlap step silently breaks at n = 1 → n = 2!"
     },
@@ -354,6 +356,14 @@
         "sqrt(-1)*sqrt(-1) fallacy"
       ],
       "detail": "√(ab) = √a √b fails when BOTH a and b are negative!"
+    },
+    {
+      "canonical": "Canceling Without Checking Zero",
+      "tier": "plankton",
+      "aliases": [
+        "dividing by a variable that could be zero"
+      ],
+      "detail": "Dividing both sides of x(x − 1) = 0 by x silently loses the root x = 0!"
     }
   ]
 }

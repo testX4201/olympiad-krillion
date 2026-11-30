@@ -337,7 +337,8 @@
       "canonical": "Law of Cosines Visual Proof",
       "tier": "too_clever",
       "aliases": [
-        "law of cosines"
+        "law of cosines",
+        "law of cosines dissection"
       ],
       "detail": "Shearing and dissecting squares on the sides of an oblique triangle!"
     },
@@ -346,7 +347,8 @@
       "tier": "plankton",
       "aliases": [
         "thales' theorem",
-        "thales theorem"
+        "thales theorem",
+        "thales theorem semicircle"
       ],
       "detail": "Two isosceles triangles from the center give α + β = 90° in any semicircle!"
     },
@@ -368,6 +370,24 @@
         "odd numbers square"
       ],
       "detail": "Nesting L-shaped gnomons of sizes 1, 3, 5, …, 2n−1 builds an n × n square!"
+    },
+    {
+      "canonical": "Sum of Cubes = Square of Sum (Nicomachus)",
+      "tier": "plankton",
+      "aliases": [
+        "sum of cubes square",
+        "nicomachus visual proof"
+      ],
+      "detail": "Packing 1³ + 2³ + … + n³ into a single square of side length 1 + 2 + … + n!"
+    },
+    {
+      "canonical": "Euclidean Algorithm Rectangle Tiling",
+      "tier": "too_clever",
+      "aliases": [
+        "euclidean algorithm rectangle",
+        "gcd square tiling"
+      ],
+      "detail": "Repeatedly slicing off the largest square from an a × b rectangle leaves squares of side gcd(a, b)!"
     }
   ]
 }

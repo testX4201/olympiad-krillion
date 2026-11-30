@@ -296,6 +296,31 @@
         "h = 3g - 2o"
       ],
       "detail": "H − O = 3(G − O) — instant vector/complex relation tying O, G, and H!"
+    },
+    {
+      "canonical": "Point-Line Distance Formula",
+      "tier": "plankton",
+      "aliases": [
+        "distance from point to line"
+      ],
+      "detail": "|ax₀ + by₀ + c| / √(a² + b²) — essential coordinate-bash workhorse!"
+    },
+    {
+      "canonical": "Determinant Area Formula",
+      "tier": "plankton",
+      "aliases": [
+        "triangle area determinant"
+      ],
+      "detail": "Area of ΔABC = ½ |det[[x₁,y₁,1],[x₂,y₂,1],[x₃,y₃,1]]|!"
+    },
+    {
+      "canonical": "Incenter Barycentrics (a : b : c)",
+      "tier": "plankton",
+      "aliases": [
+        "incenter barycentrics",
+        "incenter (a:b:c)"
+      ],
+      "detail": "Incenter I has the cleanest barycentric coordinates of all: (a : b : c)!"
     }
   ]
 }

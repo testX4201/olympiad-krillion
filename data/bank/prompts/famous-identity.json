@@ -209,6 +209,24 @@
         "nicomachus cubes"
       ],
       "detail": "a³ + b³ = (a + b)(a² − ab + b²) and 1³ + … + n³ = (n(n+1)/2)²!"
+    },
+    {
+      "canonical": "Sum of a Geometric Series",
+      "tier": "plankton",
+      "aliases": [
+        "sum of geometric series",
+        "geometric series formula"
+      ],
+      "detail": "1 + r + r² + … + r^{n−1} = (1 − r^n)/(1 − r), and 1/(1 − r) for |r| < 1!"
+    },
+    {
+      "canonical": "Cosine Double-Angle Formula",
+      "tier": "plankton",
+      "aliases": [
+        "cos 2x",
+        "double angle cosine"
+      ],
+      "detail": "cos(2θ) = cos²θ − sin²θ = 2cos²θ − 1 = 1 − 2sin²θ!"
     }
   ]
 }
