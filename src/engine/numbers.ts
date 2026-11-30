@@ -2552,4 +2552,58 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 45 positive divisors (and is a perfect square!).`);
     },
   },
+
+  cube_plus_five: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 6n) return no('Numbers of the form k³ + 5 (k ≥ 1) start at 6 (6, 13, 32, 69, 130, 221, …).');
+      const m = n - 5n;
+      let lo = 1n, hi = 1n;
+      while (hi * hi * hi < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const c = mid * mid * mid;
+        if (c === m) {
+          const tier: Tier = mid <= 5n ? 'plankton' : mid <= 12n ? 'too_clever' : mid <= 30n ? 'schooler' : mid <= 100n ? 'rare' : mid <= 1000n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}³ + 5.`);
+        }
+        if (c < m) lo = mid + 1n; else hi = mid - 1n;
+      }
+      return no(`${n} − 5 = ${m} is not a positive perfect cube.`);
+    },
+  },
+
+  cube_minus_five: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 3n) return no('Numbers of the form k³ − 5 (k ≥ 2) start at 3 (3, 22, 59, 120, 211, 338, …).');
+      const m = n + 5n;
+      let lo = 2n, hi = 2n;
+      while (hi * hi * hi < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const c = mid * mid * mid;
+        if (c === m) {
+          const tier: Tier = mid <= 5n ? 'plankton' : mid <= 12n ? 'too_clever' : mid <= 30n ? 'schooler' : mid <= 100n ? 'rare' : mid <= 1000n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}³ − 5.`);
+        }
+        if (c < m) lo = mid + 1n; else hi = mid - 1n;
+      }
+      return no(`${n} + 5 = ${m} is not a perfect cube ≥ 8.`);
+    },
+  },
+
+  fifty_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 6480n) return no('Smallest positive integer with 50 positive divisors is 6480 = 2⁴ × 3⁴ × 5.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 50) return no(`${n} has ${tau} positive divisors, not 50 (needs p⁴⁹, p²⁴q, p⁹q⁴, or p⁴q⁴r).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 30000n ? 'plankton' : n <= 150000n ? 'too_clever' : n <= 1500000n ? 'schooler' : n <= 20000000n ? 'rare' : n <= 500000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 50 positive divisors.`);
+    },
+  },
 };

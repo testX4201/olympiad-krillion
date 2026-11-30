@@ -1,0 +1,271 @@
+{
+  "id": "named-classic-angle-type-relationship",
+  "title": "Name a classic type of angle or angle relationship in geometry",
+  "scopeNote": "Euclidean & 3D angles (e.g. Acute Angle, Right Angle, Obtuse Angle, Straight Angle, Reflex Angle, Complementary, Supplementary, Vertical Angles, Alternate Interior, Inscribed Angle, Central Angle, Directed Angle, Dihedral Angle).",
+  "placeholder": "e.g. Acute Angle, Right Angle, Obtuse Angle, Complementary, Supplementary, Vertical Angles, Inscribed Angle...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Acute Angle",
+      "tier": "plankton",
+      "aliases": [
+        "acute"
+      ],
+      "detail": "Strictly between 0° and 90°!"
+    },
+    {
+      "canonical": "Right Angle",
+      "tier": "plankton",
+      "aliases": [
+        "90 degree angle",
+        "perpendicular angle"
+      ],
+      "detail": "Exact quarter-turn 90° = π/2 radians!"
+    },
+    {
+      "canonical": "Obtuse Angle",
+      "tier": "plankton",
+      "aliases": [
+        "obtuse"
+      ],
+      "detail": "Strictly between 90° and 180°!"
+    },
+    {
+      "canonical": "Straight Angle",
+      "tier": "plankton",
+      "aliases": [
+        "180 degree angle"
+      ],
+      "detail": "Half-turn 180° = π radians forming a straight line!"
+    },
+    {
+      "canonical": "Reflex Angle",
+      "tier": "plankton",
+      "aliases": [
+        "reflex"
+      ],
+      "detail": "Strictly between 180° and 360°!"
+    },
+    {
+      "canonical": "Full Angle",
+      "tier": "plankton",
+      "aliases": [
+        "complete angle",
+        "perigon",
+        "360 degree angle"
+      ],
+      "detail": "Complete revolution 360° = 2π radians!"
+    },
+    {
+      "canonical": "Complementary Angles",
+      "tier": "plankton",
+      "aliases": [
+        "complementary"
+      ],
+      "detail": "Two angles summing to 90° (like the two acute angles of any right triangle!)."
+    },
+    {
+      "canonical": "Supplementary Angles",
+      "tier": "plankton",
+      "aliases": [
+        "supplementary"
+      ],
+      "detail": "Two angles summing to 180° (like opposite angles of any cyclic quadrilateral!)."
+    },
+    {
+      "canonical": "Vertical Angles",
+      "tier": "plankton",
+      "aliases": [
+        "vertically opposite angles"
+      ],
+      "detail": "Opposite angles formed by two intersecting lines — ALWAYS equal!"
+    },
+    {
+      "canonical": "Linear Pair",
+      "tier": "plankton",
+      "aliases": [
+        "adjacent supplementary angles"
+      ],
+      "detail": "Two adjacent angles along a straight line summing to 180°!"
+    },
+    {
+      "canonical": "Corresponding Angles",
+      "tier": "plankton",
+      "aliases": [
+        "f-angles"
+      ],
+      "detail": "Matching corners where a transversal crosses two parallel lines — ALWAYS equal!"
+    },
+    {
+      "canonical": "Alternate Interior Angles",
+      "tier": "plankton",
+      "aliases": [
+        "z-angles",
+        "alternate angles"
+      ],
+      "detail": "Opposite-side inner angles between parallel lines — equal iff the lines are parallel!"
+    },
+    {
+      "canonical": "Alternate Exterior Angles",
+      "tier": "plankton",
+      "aliases": [
+        "alternate exterior"
+      ],
+      "detail": "Opposite-side outer angles across two parallel lines — equal!"
+    },
+    {
+      "canonical": "Same-Side Interior Angles",
+      "tier": "plankton",
+      "aliases": [
+        "co-interior angles",
+        "consecutive interior angles",
+        "c-angles"
+      ],
+      "detail": "Inner angles on the same side of a transversal between parallels — always sum to 180°!"
+    },
+    {
+      "canonical": "Interior Angle",
+      "tier": "plankton",
+      "aliases": [
+        "polygon interior angle"
+      ],
+      "detail": "Inside corner of a polygon — sum of all n interior angles is (n − 2) × 180°!"
+    },
+    {
+      "canonical": "Exterior Angle",
+      "tier": "plankton",
+      "aliases": [
+        "exterior angle theorem"
+      ],
+      "detail": "Triangle exterior angle equals the sum of the two remote interior angles; convex polygon exterior angles always sum to 360°!"
+    },
+    {
+      "canonical": "Central Angle",
+      "tier": "plankton",
+      "aliases": [
+        "center angle"
+      ],
+      "detail": "Angle at the center of a circle — equals its intercepted arc measure!"
+    },
+    {
+      "canonical": "Inscribed Angle",
+      "tier": "plankton",
+      "aliases": [
+        "inscribed angle theorem"
+      ],
+      "detail": "Vertex on the circle — ALWAYS half the central angle subtending the same arc!"
+    },
+    {
+      "canonical": "Tangent-Chord Angle",
+      "tier": "plankton",
+      "aliases": [
+        "alternate segment theorem"
+      ],
+      "detail": "Angle between a tangent and a chord equals the inscribed angle in the opposite arc!"
+    },
+    {
+      "canonical": "Angle of Elevation",
+      "tier": "plankton",
+      "aliases": [
+        "angle of depression"
+      ],
+      "detail": "Angle measured upward (or downward) from the horizontal line of sight!"
+    },
+    {
+      "canonical": "Directed Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "directed angles mod 180",
+        "oriented angle"
+      ],
+      "detail": "Olympiad geometry superpower: angles mod 180° eliminate ALL diagram configuration cases!"
+    },
+    {
+      "canonical": "Dihedral Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "angle between two planes"
+      ],
+      "detail": "3D angle formed where two planes meet along a line (70.53° in a regular tetrahedron!)!"
+    },
+    {
+      "canonical": "Solid Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "steradian",
+        "omega"
+      ],
+      "detail": "3D generalization of planar angle measured on the unit sphere (full sphere = 4π steradians!)!"
+    },
+    {
+      "canonical": "Angle of Incidence",
+      "tier": "plankton",
+      "aliases": [
+        "angle of reflection",
+        "angle of refraction"
+      ],
+      "detail": "Equals the angle of reflection on every flat or curved mirror!"
+    },
+    {
+      "canonical": "Adjacent Angles",
+      "tier": "plankton",
+      "aliases": [
+        "adjacent"
+      ],
+      "detail": "Share a common vertex and one common ray without overlapping!"
+    },
+    {
+      "canonical": "Coterminal Angles",
+      "tier": "plankton",
+      "aliases": [
+        "reference angle"
+      ],
+      "detail": "Angles differing by an integer multiple of 360° (2π) that point in the exact same direction!"
+    },
+    {
+      "canonical": "Golden Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "137.5 degrees"
+      ],
+      "detail": "360°(1 − 1/φ) ≈ 137.508° — optimal packing angle of sunflower seeds and pine cones!"
+    },
+    {
+      "canonical": "Euler Angles",
+      "tier": "schooler",
+      "aliases": [
+        "pitch yaw roll",
+        "tait-bryan angles"
+      ],
+      "detail": "Three sequential rotation angles describing ANY 3D orientation of an aircraft or rigid body!"
+    },
+    {
+      "canonical": "Brocard Angle",
+      "tier": "rare",
+      "aliases": [
+        "cot omega = cot a + cot b + cot c"
+      ],
+      "detail": "Unique angle ω ≤ 30° satisfying cot ω = cot A + cot B + cot C in every triangle!"
+    },
+    {
+      "canonical": "Angle of Parallelism",
+      "tier": "deep_cut",
+      "aliases": [
+        "lobachevsky angle",
+        "pi(d)"
+      ],
+      "detail": "In hyperbolic geometry, the critical angle Π(d) = 2 arctan(e^{−d}) separating intersecting from ultraparallel lines!"
+    },
+    {
+      "canonical": "Fubini-Study / Principal Angles",
+      "tier": "krillion",
+      "aliases": [
+        "jordan principal angles",
+        "canonical angles"
+      ],
+      "detail": "Exact canonical angles measuring the geometric separation between two higher-dimensional subspaces!"
+    }
+  ]
+}

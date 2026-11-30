@@ -153,7 +153,8 @@
       "tier": "too_clever",
       "aliases": [
         "fibonacci base",
-        "fibonacci coding"
+        "fibonacci coding",
+        "zeckendorf"
       ],
       "detail": "Every positive integer is a UNIQUE sum of non-consecutive Fibonacci numbers!"
     },

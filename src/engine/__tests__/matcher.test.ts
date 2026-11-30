@@ -566,5 +566,11 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('cube_minus_four'), '122').status).toBe('rejected');
     expect(matchAnswer(numPrompt('forty_five_divisors'), '3600').status).toBe('accepted');
     expect(matchAnswer(numPrompt('forty_five_divisors'), '3601').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('cube_plus_five'), '13').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('cube_plus_five'), '14').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('cube_minus_five'), '120').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('cube_minus_five'), '121').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('fifty_divisors'), '6480').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('fifty_divisors'), '6481').status).toBe('rejected');
   });
 });
