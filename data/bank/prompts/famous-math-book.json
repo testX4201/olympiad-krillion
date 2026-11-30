@@ -107,7 +107,10 @@
       "tier": "rare",
       "detail": "Walter Rudin's famous undergraduate analysis text ('Baby Rudin').",
       "aliases": [
-        "Baby Rudin"
+        "Baby Rudin",
+        "baby rudin",
+        "rudin",
+        "rudin's principles of mathematical analysis"
       ]
     },
     {
@@ -242,6 +245,25 @@
       "aliases": [
         "Mac Lane Categories"
       ]
+    },
+    {
+      "canonical": "Calculus (Spivak)",
+      "tier": "schooler",
+      "aliases": [
+        "spivak",
+        "spivak's calculus",
+        "michael spivak"
+      ],
+      "detail": "Michael Spivak's beloved proof-based introduction to real analysis and calculus."
+    },
+    {
+      "canonical": "The Art of Problem Solving, Volume 1",
+      "tier": "plankton",
+      "aliases": [
+        "aops volume 1",
+        "aops vol 1"
+      ],
+      "detail": "Lehoczky & Rusczyk's classic AMC/AIME competition math bible."
     }
   ]
 }

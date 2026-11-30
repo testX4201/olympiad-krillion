@@ -177,6 +177,22 @@
       "tier": "plankton",
       "detail": "Sal Khan's free online math education platform and YouTube library.",
       "aliases": []
+    },
+    {
+      "canonical": "Annals of Mathematics",
+      "tier": "schooler",
+      "aliases": [
+        "annals"
+      ],
+      "detail": "Premier pure mathematics research journal published by Princeton University and IAS."
+    },
+    {
+      "canonical": "Math Horizons",
+      "tier": "rare",
+      "aliases": [
+        "maa math horizons"
+      ],
+      "detail": "MAA's accessible undergraduate and high-school mathematics magazine."
     }
   ]
 }

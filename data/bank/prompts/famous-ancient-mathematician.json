@@ -200,6 +200,14 @@
       "tier": "krillion",
       "detail": "13th-century Chinese mathematician: general CRT algorithm and Horner-like root finding.",
       "aliases": []
+    },
+    {
+      "canonical": "Hypatia",
+      "tier": "too_clever",
+      "aliases": [
+        "hypatia of alexandria"
+      ],
+      "detail": "Renowned Alexandrian mathematician, astronomer, and commentator on Diophantus and Apollonius."
     }
   ]
 }

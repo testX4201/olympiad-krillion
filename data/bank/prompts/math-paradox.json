@@ -205,6 +205,15 @@
       "canonical": "Sleeping Beauty Problem",
       "tier": "rare",
       "detail": "1/3 vs 1/2 credence debate in probability and decision theory."
+    },
+    {
+      "canonical": "Unexpected Hanging Paradox",
+      "tier": "rare",
+      "aliases": [
+        "unexpected hanging",
+        "surprise examination paradox"
+      ],
+      "detail": "Backward-induction paradox about a surprise exam/hanging that cannot happen on Friday, yet still surprises."
     }
   ]
 }
