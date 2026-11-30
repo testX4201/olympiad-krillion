@@ -1,0 +1,273 @@
+{
+  "id": "combinatorics-counting-technique",
+  "title": "Name a classic counting or combinatorial proof technique",
+  "scopeNote": "Core combinatorics proof methods (e.g. Double Counting, Bijection, Pigeonhole Principle, Stars and Bars, Inclusion-Exclusion, Probabilistic Method).",
+  "placeholder": "e.g. Double Counting, Bijection, Pigeonhole Principle, Induction...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Double Counting",
+      "tier": "plankton",
+      "aliases": [
+        "counting in two ways",
+        "fubini counting"
+      ],
+      "detail": "Count the same set of pairs two ways (by rows vs by columns) to prove an identity or bound!"
+    },
+    {
+      "canonical": "Bijection",
+      "tier": "plankton",
+      "aliases": [
+        "bijective proof",
+        "one-to-one correspondence"
+      ],
+      "detail": "Pair every element of A uniquely with an element of B to prove |A| = |B|!"
+    },
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "php",
+        "dirichlet box principle"
+      ],
+      "detail": "More pigeons than holes guarantees a collision — works on remainders, intervals, and subsets!"
+    },
+    {
+      "canonical": "Stars and Bars",
+      "tier": "plankton",
+      "aliases": [
+        "balls and urns",
+        "sticks and stones"
+      ],
+      "detail": "Counts nonnegative integer compositions via dividers."
+    },
+    {
+      "canonical": "Inclusion-Exclusion",
+      "tier": "plankton",
+      "aliases": [
+        "pie",
+        "principle of inclusion-exclusion"
+      ],
+      "detail": "Alternating sum of intersections correcting for overcounting."
+    },
+    {
+      "canonical": "Complementary Counting",
+      "tier": "plankton",
+      "aliases": [
+        "count the complement",
+        "total minus bad"
+      ],
+      "detail": "Count the forbidden configurations and subtract from the total!"
+    },
+    {
+      "canonical": "Casework",
+      "tier": "plankton",
+      "aliases": [
+        "case analysis"
+      ],
+      "detail": "Partition the problem into clean disjoint cases and sum."
+    },
+    {
+      "canonical": "Mathematical Induction",
+      "tier": "plankton",
+      "aliases": [
+        "induction",
+        "strong induction"
+      ],
+      "detail": "Prove base case and step from n − 1 (or all k < n) to n."
+    },
+    {
+      "canonical": "Recurrence Relation",
+      "tier": "plankton",
+      "aliases": [
+        "recursion",
+        "dynamic programming",
+        "state recursion"
+      ],
+      "detail": "Express a_n in terms of smaller terms by conditioning on the last step!"
+    },
+    {
+      "canonical": "Generating Functions",
+      "tier": "too_clever",
+      "aliases": [
+        "generating function",
+        "ogf",
+        "egf"
+      ],
+      "detail": "Pack a sequence into ∑ a_n x^n so convolution becomes polynomial multiplication!"
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "take maximum",
+        "minimal counterexample"
+      ],
+      "detail": "Inspect the largest, smallest, longest, or closest object in the configuration!"
+    },
+    {
+      "canonical": "Invariant",
+      "tier": "plankton",
+      "aliases": [
+        "invariants",
+        "monovariant"
+      ],
+      "detail": "Find a quantity unchanged (or strictly decreasing) under every allowed move."
+    },
+    {
+      "canonical": "Coloring",
+      "tier": "plankton",
+      "aliases": [
+        "checkerboard coloring",
+        "grid coloring"
+      ],
+      "detail": "Color cells or vertices to expose parity or mod-k obstructions."
+    },
+    {
+      "canonical": "Probabilistic Method",
+      "tier": "schooler",
+      "aliases": [
+        "erdos probabilistic method",
+        "random choice"
+      ],
+      "detail": "If a random object has positive probability of working (or E[X] ≥ k), a good object MUST exist!"
+    },
+    {
+      "canonical": "Linearity of Expectation",
+      "tier": "too_clever",
+      "aliases": [
+        "indicator variables",
+        "loe"
+      ],
+      "detail": "E[∑ X_i] = ∑ E[X_i] EVEN WHEN variables are wildly dependent!"
+    },
+    {
+      "canonical": "Greedy Algorithm",
+      "tier": "too_clever",
+      "aliases": [
+        "greedy construction"
+      ],
+      "detail": "Build a valid configuration step by step making the locally optimal choice."
+    },
+    {
+      "canonical": "Exchange Argument",
+      "tier": "schooler",
+      "aliases": [
+        "swap argument",
+        "smoothing"
+      ],
+      "detail": "Show any optimal configuration can be swapped into a canonical form without getting worse."
+    },
+    {
+      "canonical": "Reflection Principle",
+      "tier": "schooler",
+      "aliases": [
+        "andre reflection method",
+        "lattice path reflection"
+      ],
+      "detail": "Reflect bad lattice paths across the diagonal to prove the Catalan formula in 3 lines!"
+    },
+    {
+      "canonical": "Block Walking",
+      "tier": "too_clever",
+      "aliases": [
+        "lattice paths"
+      ],
+      "detail": "Model binomial coefficients as right/up paths on a grid."
+    },
+    {
+      "canonical": "Constructive Proof",
+      "tier": "plankton",
+      "aliases": [
+        "explicit construction"
+      ],
+      "detail": "Directly exhibit an example attaining the bound."
+    },
+    {
+      "canonical": "Roots of Unity Filter",
+      "tier": "schooler",
+      "aliases": [
+        "multisection"
+      ],
+      "detail": "Sum generating functions at k-th roots of unity to isolate multiples of k."
+    },
+    {
+      "canonical": "Burnside's Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "orbit counting",
+        "polya enumeration"
+      ],
+      "detail": "Count distinct objects up to symmetry by averaging fixed points."
+    },
+    {
+      "canonical": "Cycle Lemma",
+      "tier": "rare",
+      "aliases": [
+        "raney's lemma",
+        "cyclic shift trick"
+      ],
+      "detail": "Among all n cyclic shifts of a sequence summing to +1, EXACTLY one stays strictly positive!"
+    },
+    {
+      "canonical": "Hall's Marriage Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "bipartite matching"
+      ],
+      "detail": "Guarantees a system of distinct representatives whenever |N(S)| ≥ |S|."
+    },
+    {
+      "canonical": "Linear Algebra Method",
+      "tier": "rare",
+      "aliases": [
+        "linear independence bound",
+        "polynomial method"
+      ],
+      "detail": "Attach linearly independent vectors/polynomials to sets to prove sharp size bounds (Oddtown/Eventown)!"
+    },
+    {
+      "canonical": "Alteration Method",
+      "tier": "rare",
+      "aliases": [
+        "deletion method"
+      ],
+      "detail": "Sample randomly, then delete one element from every bad event!"
+    },
+    {
+      "canonical": "Lovász Local Lemma",
+      "tier": "deep_cut",
+      "aliases": [
+        "lll"
+      ],
+      "detail": "Proves a positive probability of avoiding all bad events when each depends on only a few others!"
+    },
+    {
+      "canonical": "Combinatorial Nullstellensatz",
+      "tier": "deep_cut",
+      "aliases": [
+        "alon's nullstellensatz"
+      ],
+      "detail": "Noga Alon's polynomial non-vanishing theorem — 5-line proof of Cauchy-Davenport and Chevalley-Warning!"
+    },
+    {
+      "canonical": "Kleitman-Bollobás / LYM Inequality",
+      "tier": "krillion",
+      "aliases": [
+        "lym inequality",
+        "sperner's theorem"
+      ],
+      "detail": "∑ |A_k| / C(n, k) ≤ 1 for every antichain — proves Sperner's theorem by counting maximal chains!"
+    },
+    {
+      "canonical": "Telescoping",
+      "tier": "plankton",
+      "aliases": [
+        "telescoping sum"
+      ],
+      "detail": "Pairwise cancellation reducing a sum to its boundary terms."
+    }
+  ]
+}

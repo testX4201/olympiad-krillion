@@ -1,0 +1,263 @@
+{
+  "id": "geo-circle-configuration",
+  "title": "Name a classic circle or tangency configuration in olympiad geometry",
+  "scopeNote": "Named circles and tangency setups from Incircle, Circumcircle, and Nine-Point Circle to Mixtilinear Incircle, Apollonius Circle, and Steiner Chain.",
+  "placeholder": "e.g. Incircle, Circumcircle, Nine-Point Circle, Mixtilinear Incircle...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Incircle",
+      "tier": "plankton",
+      "aliases": [
+        "inscribed circle"
+      ],
+      "detail": "Circle internally tangent to all three sides of a triangle."
+    },
+    {
+      "canonical": "Circumcircle",
+      "tier": "plankton",
+      "aliases": [
+        "circumscribed circle"
+      ],
+      "detail": "Unique circle passing through all three vertices of a triangle."
+    },
+    {
+      "canonical": "Excircle",
+      "tier": "too_clever",
+      "aliases": [
+        "escribed circle"
+      ],
+      "detail": "Circle tangent to one side and the extensions of the other two."
+    },
+    {
+      "canonical": "Nine-Point Circle",
+      "tier": "too_clever",
+      "aliases": [
+        "feuerbach circle",
+        "euler circle"
+      ],
+      "detail": "Passes through side midpoints, altitude feet, and Euler midpoints."
+    },
+    {
+      "canonical": "Apollonius Circle",
+      "tier": "schooler",
+      "aliases": [
+        "circle of apollonius"
+      ],
+      "detail": "Locus of points P with fixed ratio PA / PB = k (orthogonal to (ABC) when through a vertex!)."
+    },
+    {
+      "canonical": "Mixtilinear Incircle",
+      "tier": "schooler",
+      "aliases": [
+        "curvilinear incircle"
+      ],
+      "detail": "Tangent to two sides of ABC and internally tangent to (ABC) — touchpoint chord passes through I!"
+    },
+    {
+      "canonical": "Orthogonal Circles",
+      "tier": "too_clever",
+      "aliases": [
+        "perpendicular circles"
+      ],
+      "detail": "Circles meeting at 90° — inversion in one fixes the other!"
+    },
+    {
+      "canonical": "Coaxal Circles",
+      "tier": "schooler",
+      "aliases": [
+        "coaxial circles",
+        "pencil of circles"
+      ],
+      "detail": "Family of circles sharing a single radical axis."
+    },
+    {
+      "canonical": "Common External Tangent",
+      "tier": "plankton",
+      "aliases": [
+        "external tangent"
+      ],
+      "detail": "Line tangent to two circles leaving both on the same side."
+    },
+    {
+      "canonical": "Common Internal Tangent",
+      "tier": "plankton",
+      "aliases": [
+        "internal tangent"
+      ],
+      "detail": "Line tangent to two circles separating them onto opposite sides."
+    },
+    {
+      "canonical": "Concentric Circles",
+      "tier": "plankton",
+      "aliases": [
+        "concentric"
+      ],
+      "detail": "Circles sharing the same center."
+    },
+    {
+      "canonical": "Unit Circle",
+      "tier": "plankton",
+      "aliases": [
+        "trigonometric circle"
+      ],
+      "detail": "Circle of radius 1 centered at the origin — backbone of complex bash!"
+    },
+    {
+      "canonical": "Thales Circle",
+      "tier": "plankton",
+      "aliases": [
+        "diameter circle"
+      ],
+      "detail": "Circle with segment AB as diameter — every point P on it sees ∠APB = 90°!"
+    },
+    {
+      "canonical": "Miquel Circle",
+      "tier": "schooler",
+      "aliases": [
+        "miquel configuration"
+      ],
+      "detail": "Three circles through vertices and side points concur at the Miquel point."
+    },
+    {
+      "canonical": "Spieker Circle",
+      "tier": "rare",
+      "aliases": [
+        "medial incircle"
+      ],
+      "detail": "Incircle of the medial triangle — centered at the perimeter center of mass!"
+    },
+    {
+      "canonical": "Bevan Circle",
+      "tier": "rare",
+      "aliases": [
+        "excentral circumcircle"
+      ],
+      "detail": "Circumcircle of the three excenters I_A, I_B, I_C (radius 2R!)."
+    },
+    {
+      "canonical": "Brocard Circle",
+      "tier": "rare",
+      "aliases": [
+        "seven-point circle"
+      ],
+      "detail": "Circle with diameter OK passing through both Brocard points!"
+    },
+    {
+      "canonical": "Taylor Circle",
+      "tier": "rare",
+      "aliases": [
+        "six-point projection circle"
+      ],
+      "detail": "Six feet of perpendiculars from the altitude feet onto the other two sides are concyclic!"
+    },
+    {
+      "canonical": "Lemoine Circle",
+      "tier": "rare",
+      "aliases": [
+        "first lemoine circle",
+        "second lemoine circle"
+      ],
+      "detail": "Parallels or antiparallels through the symmedian point K cut the sides in 6 concyclic points!"
+    },
+    {
+      "canonical": "Tucker Circle",
+      "tier": "rare",
+      "aliases": [
+        "tucker hexagon circle"
+      ],
+      "detail": "General family containing the circumcircle, first/second Lemoine circles, and Taylor circle."
+    },
+    {
+      "canonical": "Soddy Circles",
+      "tier": "schooler",
+      "aliases": [
+        "kissing circles",
+        "descartes circles"
+      ],
+      "detail": "Two circles tangent to three mutually tangent circles — governed by Descartes's Circle Theorem!"
+    },
+    {
+      "canonical": "Ford Circles",
+      "tier": "schooler",
+      "aliases": [
+        "farey circles"
+      ],
+      "detail": "Circle of radius 1/(2q²) tangent to the x-axis at reduced p/q — two touch iff |ad − bc| = 1!"
+    },
+    {
+      "canonical": "Steiner Chain",
+      "tier": "schooler",
+      "aliases": [
+        "steiner porism"
+      ],
+      "detail": "Ring of circles tangent to two nested circles — invert to concentric circles for a 1-line proof!"
+    },
+    {
+      "canonical": "Pappus Chain",
+      "tier": "schooler",
+      "aliases": [
+        "arbelos chain"
+      ],
+      "detail": "Infinite chain of circles tucked inside an arbelos — height of n-th circle is n times its diameter!"
+    },
+    {
+      "canonical": "Arbelos",
+      "tier": "too_clever",
+      "aliases": [
+        "shoemaker's knife"
+      ],
+      "detail": "Region bounded by three mutually tangent semicircles — home of Archimedes's twin circles!"
+    },
+    {
+      "canonical": "Archimedes's Twin Circles",
+      "tier": "rare",
+      "aliases": [
+        "archimedean circles"
+      ],
+      "detail": "Two congruent circles inscribed on either side of the arbelos altitude."
+    },
+    {
+      "canonical": "Droz-Farny Circle",
+      "tier": "deep_cut",
+      "aliases": [
+        "droz-farny"
+      ],
+      "detail": "Two perpendicular lines through H cut the sides in segments whose midpoints are collinear; six endpoints lie on a circle!"
+    },
+    {
+      "canonical": "Adams Circle",
+      "tier": "deep_cut",
+      "aliases": [
+        "gergonne parallels circle"
+      ],
+      "detail": "Parallels to intouch triangle sides through the Gergonne point cut ABC in 6 concyclic points!"
+    },
+    {
+      "canonical": "Conway Circle",
+      "tier": "rare",
+      "aliases": [
+        "conway's circle"
+      ],
+      "detail": "Extending each side of ABC by the opposite side length gives 6 points on one circle centered at I!"
+    },
+    {
+      "canonical": "Fuhrmann Circle",
+      "tier": "krillion",
+      "aliases": [
+        "fuhrmann"
+      ],
+      "detail": "Circle with diameter HN_a (orthocenter to Nagel point) — passes through the Fuhrmann triangle!"
+    },
+    {
+      "canonical": "Bankoff Circle",
+      "tier": "krillion",
+      "aliases": [
+        "bankoff triplet circle"
+      ],
+      "detail": "Third Archimedean circle in the arbelos, discovered by dentist-geometer Leon Bankoff in 1974!"
+    }
+  ]
+}

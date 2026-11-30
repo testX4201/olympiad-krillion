@@ -1,0 +1,281 @@
+{
+  "id": "graph-theory-olympiad-tool",
+  "title": "Name a classic concept or theorem in olympiad graph theory",
+  "scopeNote": "Core olympiad graph theory from Trees, Bipartite Graphs, and Handshaking Lemma to Hall's Marriage, Turán, Mantel, Ramsey, and Rédei.",
+  "placeholder": "e.g. Tree, Bipartite Graph, Handshaking Lemma, Hall's Marriage Theorem...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Tree",
+      "tier": "plankton",
+      "aliases": [
+        "spanning tree"
+      ],
+      "detail": "Connected acyclic graph on n vertices — always has exactly n − 1 edges and ≥ 2 leaves!"
+    },
+    {
+      "canonical": "Bipartite Graph",
+      "tier": "plankton",
+      "aliases": [
+        "2-colorable graph"
+      ],
+      "detail": "Vertices split into two independent sets ⇔ contains NO odd cycle!"
+    },
+    {
+      "canonical": "Complete Graph",
+      "tier": "plankton",
+      "aliases": [
+        "k_n",
+        "clique"
+      ],
+      "detail": "Every pair of vertices is connected — C(n, 2) edges."
+    },
+    {
+      "canonical": "Cycle",
+      "tier": "plankton",
+      "aliases": [
+        "cycle graph",
+        "c_n",
+        "odd cycle",
+        "even cycle"
+      ],
+      "detail": "Closed walk with no repeated vertices."
+    },
+    {
+      "canonical": "Path",
+      "tier": "plankton",
+      "aliases": [
+        "longest path",
+        "simple path"
+      ],
+      "detail": "Take a LONGEST path — its endpoints' neighbors must ALL lie on the path (extremal MVP!)."
+    },
+    {
+      "canonical": "Handshaking Lemma",
+      "tier": "plankton",
+      "aliases": [
+        "sum of degrees = 2e",
+        "degree sum formula"
+      ],
+      "detail": "∑ deg(v) = 2|E| — number of odd-degree vertices is always even!"
+    },
+    {
+      "canonical": "Eulerian Circuit",
+      "tier": "plankton",
+      "aliases": [
+        "eulerian path",
+        "eulerian tour",
+        "euler circuit"
+      ],
+      "detail": "Uses every EDGE once — exists iff connected and all degrees are even (or ≤ 2 odd for a path)!"
+    },
+    {
+      "canonical": "Hamiltonian Cycle",
+      "tier": "plankton",
+      "aliases": [
+        "hamiltonian path",
+        "hamilton cycle"
+      ],
+      "detail": "Visits every VERTEX exactly once."
+    },
+    {
+      "canonical": "Planar Graph",
+      "tier": "plankton",
+      "aliases": [
+        "planarity"
+      ],
+      "detail": "Drawable without crossing edges — satisfies E ≤ 3V − 6 (and 2V − 4 if triangle-free)!"
+    },
+    {
+      "canonical": "Euler's Formula",
+      "tier": "plankton",
+      "aliases": [
+        "v - e + f = 2"
+      ],
+      "detail": "V − E + F = 2 for every connected planar drawing."
+    },
+    {
+      "canonical": "Directed Graph",
+      "tier": "plankton",
+      "aliases": [
+        "digraph",
+        "dag"
+      ],
+      "detail": "Edges have orientation u → v."
+    },
+    {
+      "canonical": "Tournament",
+      "tier": "too_clever",
+      "aliases": [
+        "directed complete graph"
+      ],
+      "detail": "Orientation of K_n — every tournament has a Hamiltonian path (Rédei) and a king!"
+    },
+    {
+      "canonical": "Hall's Marriage Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "hall's theorem",
+        "perfect matching"
+      ],
+      "detail": "Bipartite matching covers X iff |N(S)| ≥ |S| for every subset S ⊆ X!"
+    },
+    {
+      "canonical": "Mantel's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "triangle-free edge bound"
+      ],
+      "detail": "A triangle-free graph on n vertices has at most ⌊n²/4⌋ edges (equality: K_{⌊n/2⌋, ⌈n/2⌉})!"
+    },
+    {
+      "canonical": "Turán's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "turan's theorem",
+        "turan graph"
+      ],
+      "detail": "Maximum edges in a K_{r+1}-free graph is achieved by the balanced complete r-partite Turán graph!"
+    },
+    {
+      "canonical": "Ramsey's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "ramsey number",
+        "r(3,3) = 6"
+      ],
+      "detail": "Every 2-coloring of K_6 has a monochromatic triangle — complete disorder is impossible!"
+    },
+    {
+      "canonical": "Chromatic Number",
+      "tier": "plankton",
+      "aliases": [
+        "graph coloring",
+        "vertex coloring"
+      ],
+      "detail": "Minimum colors so no two adjacent vertices share a color."
+    },
+    {
+      "canonical": "Four Color Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "five color theorem"
+      ],
+      "detail": "Every planar graph is 4-colorable (and 5-colorable by a slick 1-page olympiad proof!)."
+    },
+    {
+      "canonical": "Connected Component",
+      "tier": "plankton",
+      "aliases": [
+        "connectivity"
+      ],
+      "detail": "Maximal connected subgraph."
+    },
+    {
+      "canonical": "Independent Set",
+      "tier": "plankton",
+      "aliases": [
+        "stable set"
+      ],
+      "detail": "Set of vertices with no edges between them."
+    },
+    {
+      "canonical": "Bridge",
+      "tier": "too_clever",
+      "aliases": [
+        "cut-edge",
+        "articulation point",
+        "cut-vertex"
+      ],
+      "detail": "Edge whose removal disconnects the graph."
+    },
+    {
+      "canonical": "König's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "konig's theorem",
+        "min vertex cover = max matching"
+      ],
+      "detail": "In any bipartite graph, max matching size equals min vertex cover size!"
+    },
+    {
+      "canonical": "Dirac's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "ore's theorem"
+      ],
+      "detail": "deg(v) ≥ n/2 for all v (n ≥ 3) guarantees a Hamiltonian cycle!"
+    },
+    {
+      "canonical": "Kuratowski's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "wagner's theorem",
+        "k5 and k33"
+      ],
+      "detail": "A graph is planar iff it contains no subdivision of K_5 or K_{3,3}!"
+    },
+    {
+      "canonical": "Rédei's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "redei's theorem",
+        "tournament hamiltonian path"
+      ],
+      "detail": "Every finite tournament has an ODD number (hence ≥ 1!) of directed Hamiltonian paths!"
+    },
+    {
+      "canonical": "King in a Tournament",
+      "tier": "schooler",
+      "aliases": [
+        "tournament king",
+        "landau's theorem"
+      ],
+      "detail": "Vertex of maximum out-degree can reach EVERY other vertex in at most 2 steps!"
+    },
+    {
+      "canonical": "Max-Flow Min-Cut",
+      "tier": "schooler",
+      "aliases": [
+        "ford-fulkerson",
+        "menger's theorem"
+      ],
+      "detail": "Maximum flow from s to t equals minimum s-t cut capacity!"
+    },
+    {
+      "canonical": "Brooks' Theorem",
+      "tier": "rare",
+      "aliases": [
+        "delta coloring"
+      ],
+      "detail": "χ(G) ≤ Δ(G) unless G is a complete graph or an odd cycle!"
+    },
+    {
+      "canonical": "Vizing's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "edge chromatic number"
+      ],
+      "detail": "Every simple graph's edge-chromatic number is EITHER Δ or Δ + 1!"
+    },
+    {
+      "canonical": "Kővári-Sós-Turán Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "zarankiewicz problem",
+        "c4-free bound"
+      ],
+      "detail": "A C_4-free graph on n vertices has at most O(n^{3/2}) edges — proved by double-counting cherries!"
+    },
+    {
+      "canonical": "Szemerédi Regularity Lemma",
+      "tier": "krillion",
+      "aliases": [
+        "regularity lemma"
+      ],
+      "detail": "Every giant dense graph can be partitioned into a bounded number of quasi-random bipartite pairs!"
+    }
+  ]
+}
