@@ -1,81 +1,12 @@
 [
   {
-    "canonical": "Gibert(15 sqrt(3),17,9) Point",
-    "tier": "deep_cut",
-    "detail": "X(43570). Lies on the Kiepert circumhyperbola.",
-    "aliases": [
-      "Gibert(15 sqrt(3),17,9)",
-      "Gibert(15sqrt3,17,9)"
-    ],
-    "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
-  },
-  {
-    "canonical": "Gibert(negative 15 sqrt(3),17,9) Point",
-    "tier": "deep_cut",
-    "detail": "X(43571). Lies on the Kiepert circumhyperbola.",
-    "aliases": [
-      "Gibert(negative 15 sqrt(3),17,9)",
-      "Gibert(m15sqrt3,17,9)"
-    ],
-    "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
-  },
-  {
-    "canonical": "Gibert(sqrt(3 over 2),1,2) Point",
-    "tier": "deep_cut",
-    "detail": "X(43622). Lies on the cubic K1231.",
-    "aliases": [
-      "Gibert(sqrt(3 over 2),1,2)",
-      "Gibert(sqrt(3/2),1,2)"
-    ],
-    "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
-  },
-  {
-    "canonical": "Gibert(sqrt(6),5,negative 4) Point",
-    "tier": "deep_cut",
-    "detail": "X(43624). Lies on the cubic K1231.",
-    "aliases": [
-      "Gibert(sqrt(6),5,negative 4)",
-      "Gibert(sqrt(6),5,m4)"
-    ],
-    "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
-  },
-  {
-    "canonical": "Gibert(sqrt(6),negative 5,4) Point",
-    "tier": "deep_cut",
-    "detail": "X(43625). Lies on the cubic K1231.",
-    "aliases": [
-      "Gibert(sqrt(6),negative 5,4)",
-      "Gibert(sqrt(6),m5,4)"
-    ],
-    "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
-  },
-  {
-    "canonical": "Gibert(2 sqrt(6),15,negative 3) Point",
-    "tier": "deep_cut",
-    "detail": "X(43626). Lies on the cubic K1231.",
-    "aliases": [
-      "Gibert(2 sqrt(6),15,negative 3)",
-      "Gibert(2sqrt(6),15,m3)"
-    ],
-    "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
-  },
-  {
-    "canonical": "Gibert(2 sqrt(6),negative 15,3) Point",
-    "tier": "deep_cut",
-    "detail": "X(43627). Lies on the cubic K1231.",
-    "aliases": [
-      "Gibert(2 sqrt(6),negative 15,3)",
-      "Gibert(2sqrt(6),m15,3)"
-    ],
-    "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
-  },
-  {
     "canonical": "Gibert(2 sqrt(6),1,negative 3) Point",
     "tier": "deep_cut",
     "detail": "X(43628). Lies on the cubic K1231.",
     "aliases": [
       "Gibert(2 sqrt(6),1,negative 3)",
-      "Gibert(2sqrt(6),1,m3)"
+      "Gibert(2sqrt(6),1,m3)",
+      "Gibert(2 sqrt(6),1,negative 3) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -85,7 +16,8 @@
     "detail": "X(43629). Lies on the cubic K1231.",
     "aliases": [
       "Gibert(2 sqrt(6),negative 1,3)",
-      "Gibert(2sqrt(6),m1,3)"
+      "Gibert(2sqrt(6),m1,3)",
+      "Gibert(2 sqrt(6),negative 1,3) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -400,7 +332,8 @@
     "detail": "X(43780). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(negative 23,45,negative 2)",
-      "Gibert(m23,45,m2)"
+      "Gibert(m23,45,m2)",
+      "Gibert(negative 23,45,negative 2) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -448,7 +381,8 @@
     "detail": "X(43785). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(3 sqrt(3),11,negative 18)",
-      "Gibert(3sqrt3,11,m18)"
+      "Gibert(3sqrt3,11,m18)",
+      "Gibert(3 sqrt(3),11,negative 18) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -458,7 +392,8 @@
     "detail": "X(43786). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(3 sqrt(3),negative 11,18)",
-      "Gibert(3sqrt3,m11,18)"
+      "Gibert(3sqrt3,m11,18)",
+      "Gibert(3 sqrt(3),negative 11,18) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -468,7 +403,8 @@
     "detail": "X(43787). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(4 sqrt(3),9,negative 24)",
-      "Gibert(4sqrt3,9,m24)"
+      "Gibert(4sqrt3,9,m24)",
+      "Gibert(4 sqrt(3),9,negative 24) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -478,7 +414,8 @@
     "detail": "X(43788). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(4 sqrt(3),negative 9,24)",
-      "Gibert(4sqrt3,m9,24)"
+      "Gibert(4sqrt3,m9,24)",
+      "Gibert(4 sqrt(3),negative 9,24) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -498,7 +435,8 @@
     "detail": "X(43790). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(negative 7 sqrt(3),13,2)",
-      "Gibert(m7sqrt3,13,2)"
+      "Gibert(m7sqrt3,13,2)",
+      "Gibert(negative 7 sqrt(3),13,2) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -518,7 +456,8 @@
     "detail": "X(43792). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(negative 7 sqrt(3),9,3)",
-      "Gibert(m7sqrt3,9,3)"
+      "Gibert(m7sqrt3,9,3)",
+      "Gibert(negative 7 sqrt(3),9,3) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -528,7 +467,8 @@
     "detail": "X(43793). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(21 sqrt(3),5,negative 45)",
-      "Gibert(21sqrt3,5,m45)"
+      "Gibert(21sqrt3,5,m45)",
+      "Gibert(21 sqrt(3),5,negative 45) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -538,7 +478,8 @@
     "detail": "X(43794). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(21 sqrt(3),negative 5,45)",
-      "Gibert(21sqrt3,m5,45)"
+      "Gibert(21sqrt3,m5,45)",
+      "Gibert(21 sqrt(3),negative 5,45) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -558,7 +499,8 @@
     "detail": "X(43796). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(negative 23 sqrt(3),55,5)",
-      "Gibert(m23sqrt3,55,5)"
+      "Gibert(m23sqrt3,55,5)",
+      "Gibert(negative 23 sqrt(3),55,5) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -568,7 +510,8 @@
     "detail": "X(43797). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(28 sqrt(3),11,negative 8)",
-      "Gibert(28sqrt3,11,m8)"
+      "Gibert(28sqrt3,11,m8)",
+      "Gibert(28 sqrt(3),11,negative 8) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -578,7 +521,8 @@
     "detail": "X(43798). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(28 sqrt(3),negative 11,8)",
-      "Gibert(28sqrt3,m11,8)"
+      "Gibert(28sqrt3,m11,8)",
+      "Gibert(28 sqrt(3),negative 11,8) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -598,7 +542,8 @@
     "detail": "X(43800). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(negative 34 sqrt(3),99,6)",
-      "Gibert(m34sqrt3,99,6)"
+      "Gibert(m34sqrt3,99,6)",
+      "Gibert(negative 34 sqrt(3),99,6) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -608,7 +553,8 @@
     "detail": "X(43801). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(51 sqrt(3),13,negative 9)",
-      "Gibert(51sqrt3,13,m9)"
+      "Gibert(51sqrt3,13,m9)",
+      "Gibert(51 sqrt(3),13,negative 9) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -618,7 +564,8 @@
     "detail": "X(43802). Lies on the cubic K1232.",
     "aliases": [
       "Gibert(51 sqrt(3),negative 13,9)",
-      "Gibert(51sqrt3,m13,9)"
+      "Gibert(51sqrt3,m13,9)",
+      "Gibert(51 sqrt(3),negative 13,9) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -734,7 +681,8 @@
     "detail": "X(43880). Lies on the cubic K1234.",
     "aliases": [
       "Gibert(negative 3 sqrt(3),3,4)",
-      "Gibert(m3sqrt3,3,4)"
+      "Gibert(m3sqrt3,3,4)",
+      "Gibert(negative 3 sqrt(3),3,4) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -754,7 +702,8 @@
     "detail": "X(43882). Lies on the cubic K1234.",
     "aliases": [
       "Gibert(negative 8 sqrt(3),12,21)",
-      "Gibert(m8sqrt3,12,21)"
+      "Gibert(m8sqrt3,12,21)",
+      "Gibert(negative 8 sqrt(3),12,21) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -774,7 +723,8 @@
     "detail": "X(43884). Lies on the cubic K1234.",
     "aliases": [
       "Gibert(negative 12 sqrt(3),3,14)",
-      "Gibert(m12sqrt3,3,14)"
+      "Gibert(m12sqrt3,3,14)",
+      "Gibert(negative 12 sqrt(3),3,14) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -794,7 +744,8 @@
     "detail": "X(43886). Lies on the cubic K1234.",
     "aliases": [
       "Gibert(negative 15 sqrt(3),30,56)",
-      "Gibert(m15sqrt3,30,56)"
+      "Gibert(m15sqrt3,30,56)",
+      "Gibert(negative 15 sqrt(3),30,56) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -814,7 +765,8 @@
     "detail": "X(43888). Lies on the cubic K1234.",
     "aliases": [
       "Gibert(negative 15 sqrt(3),5,28)",
-      "Gibert(m15sqrt3,5,28)"
+      "Gibert(m15sqrt3,5,28)",
+      "Gibert(negative 15 sqrt(3),5,28) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -834,7 +786,8 @@
     "detail": "X(43890). Lies on the cubic K1234.",
     "aliases": [
       "Gibert(negative 20 sqrt(3),15,6)",
-      "Gibert(m20sqrt3,15,6)"
+      "Gibert(m20sqrt3,15,6)",
+      "Gibert(negative 20 sqrt(3),15,6) pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -843,7 +796,8 @@
     "tier": "deep_cut",
     "detail": "X(43934). ETC lists this triangle center as \"59th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "59th Hatzipolakis-Moses-Euler"
+      "59th Hatzipolakis-Moses-Euler",
+      "59th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -852,7 +806,8 @@
     "tier": "deep_cut",
     "detail": "X(43957). ETC lists this triangle center as \"60th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "60th Hatzipolakis-Moses-Euler"
+      "60th Hatzipolakis-Moses-Euler",
+      "60th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart22.html"
   },
@@ -919,7 +874,8 @@
     "tier": "deep_cut",
     "detail": "X(44208). ETC lists this triangle center as \"61st Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "61st Hatzipolakis-Moses-Euler"
+      "61st Hatzipolakis-Moses-Euler",
+      "61st Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -928,7 +884,8 @@
     "tier": "deep_cut",
     "detail": "X(44209). ETC lists this triangle center as \"62nd Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "62nd Hatzipolakis-Moses-Euler"
+      "62nd Hatzipolakis-Moses-Euler",
+      "62nd Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -939,6 +896,7 @@
     "aliases": [
       "First Hatzipolakis-García Capitán-Euler Point",
       "1st Hatzipolakis-García Capitán-Euler",
+      "1st Hatzipolakis-García Capitán-Euler pt",
       "1st Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
@@ -948,7 +906,8 @@
     "tier": "deep_cut",
     "detail": "X(44682). ETC lists this triangle center as \"63rd Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "63rd Hatzipolakis-Moses-Euler"
+      "63rd Hatzipolakis-Moses-Euler",
+      "63rd Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -977,7 +936,8 @@
     "tier": "deep_cut",
     "detail": "X(44802). ETC lists this triangle center as \"64th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "64th Hatzipolakis-Moses-Euler"
+      "64th Hatzipolakis-Moses-Euler",
+      "64th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -986,7 +946,8 @@
     "tier": "deep_cut",
     "detail": "X(44803). ETC lists this triangle center as \"65th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "65th Hatzipolakis-Moses-Euler"
+      "65th Hatzipolakis-Moses-Euler",
+      "65th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -995,7 +956,8 @@
     "tier": "deep_cut",
     "detail": "X(44804). ETC lists this triangle center as \"66th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "66th Hatzipolakis-Moses-Euler"
+      "66th Hatzipolakis-Moses-Euler",
+      "66th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1006,6 +968,7 @@
     "aliases": [
       "Second Hatzipolakis-García Capitán-Euler Point",
       "2nd Hatzipolakis-García Capitán-Euler",
+      "2nd Hatzipolakis-García Capitán-Euler pt",
       "2nd Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
@@ -1015,7 +978,8 @@
     "tier": "deep_cut",
     "detail": "X(44936). Lies on the curve Q001.",
     "aliases": [
-      "67th Hatzipolakis-Moses-Euler"
+      "67th Hatzipolakis-Moses-Euler",
+      "67th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1225,7 +1189,8 @@
     "detail": "X(44957). ETC lists this triangle center as \"1st Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "First Hatzipolakis-Suppa-Euler Point",
-      "1st Hatzipolakis-Suppa-Euler"
+      "1st Hatzipolakis-Suppa-Euler",
+      "1st Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1235,7 +1200,8 @@
     "detail": "X(44958). ETC lists this triangle center as \"2nd Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Second Hatzipolakis-Suppa-Euler Point",
-      "2nd Hatzipolakis-Suppa-Euler"
+      "2nd Hatzipolakis-Suppa-Euler",
+      "2nd Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1245,7 +1211,8 @@
     "detail": "X(44959). ETC lists this triangle center as \"3rd Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Third Hatzipolakis-Suppa-Euler Point",
-      "3rd Hatzipolakis-Suppa-Euler"
+      "3rd Hatzipolakis-Suppa-Euler",
+      "3rd Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1255,7 +1222,8 @@
     "detail": "X(44960). ETC lists this triangle center as \"4th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Fourth Hatzipolakis-Suppa-Euler Point",
-      "4th Hatzipolakis-Suppa-Euler"
+      "4th Hatzipolakis-Suppa-Euler",
+      "4th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1265,7 +1233,8 @@
     "detail": "X(44961). ETC lists this triangle center as \"5th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Fifth Hatzipolakis-Suppa-Euler Point",
-      "5th Hatzipolakis-Suppa-Euler"
+      "5th Hatzipolakis-Suppa-Euler",
+      "5th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1275,7 +1244,8 @@
     "detail": "X(44962). ETC lists this triangle center as \"6th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Sixth Hatzipolakis-Suppa-Euler Point",
-      "6th Hatzipolakis-Suppa-Euler"
+      "6th Hatzipolakis-Suppa-Euler",
+      "6th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1285,7 +1255,8 @@
     "detail": "X(44963). ETC lists this triangle center as \"7th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Seventh Hatzipolakis-Suppa-Euler Point",
-      "7th Hatzipolakis-Suppa-Euler"
+      "7th Hatzipolakis-Suppa-Euler",
+      "7th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1295,7 +1266,8 @@
     "detail": "X(44964). ETC lists this triangle center as \"8th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Eighth Hatzipolakis-Suppa-Euler Point",
-      "8th Hatzipolakis-Suppa-Euler"
+      "8th Hatzipolakis-Suppa-Euler",
+      "8th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1305,7 +1277,8 @@
     "detail": "X(44965). ETC lists this triangle center as \"9th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Ninth Hatzipolakis-Suppa-Euler Point",
-      "9th Hatzipolakis-Suppa-Euler"
+      "9th Hatzipolakis-Suppa-Euler",
+      "9th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1315,7 +1288,8 @@
     "detail": "X(44966). ETC lists this triangle center as \"10th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Tenth Hatzipolakis-Suppa-Euler Point",
-      "10th Hatzipolakis-Suppa-Euler"
+      "10th Hatzipolakis-Suppa-Euler",
+      "10th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1325,7 +1299,8 @@
     "detail": "X(44995). ETC lists this triangle center as \"11th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Eleventh Hatzipolakis-Suppa-Euler Point",
-      "11th Hatzipolakis-Suppa-Euler"
+      "11th Hatzipolakis-Suppa-Euler",
+      "11th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1335,7 +1310,8 @@
     "detail": "X(44996). ETC lists this triangle center as \"12th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Twelfth Hatzipolakis-Suppa-Euler Point",
-      "12th Hatzipolakis-Suppa-Euler"
+      "12th Hatzipolakis-Suppa-Euler",
+      "12th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1345,7 +1321,8 @@
     "detail": "X(44997). ETC lists this triangle center as \"13th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Thirteenth Hatzipolakis-Suppa-Euler Point",
-      "13th Hatzipolakis-Suppa-Euler"
+      "13th Hatzipolakis-Suppa-Euler",
+      "13th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1355,7 +1332,8 @@
     "detail": "X(44998). ETC lists this triangle center as \"14th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Fourteenth Hatzipolakis-Suppa-Euler Point",
-      "14th Hatzipolakis-Suppa-Euler"
+      "14th Hatzipolakis-Suppa-Euler",
+      "14th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1365,7 +1343,8 @@
     "detail": "X(44999). ETC lists this triangle center as \"15th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Fifteenth Hatzipolakis-Suppa-Euler Point",
-      "15th Hatzipolakis-Suppa-Euler"
+      "15th Hatzipolakis-Suppa-Euler",
+      "15th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1375,7 +1354,8 @@
     "detail": "X(45000). ETC lists this triangle center as \"16th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Sixteenth Hatzipolakis-Suppa-Euler Point",
-      "16th Hatzipolakis-Suppa-Euler"
+      "16th Hatzipolakis-Suppa-Euler",
+      "16th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1385,7 +1365,8 @@
     "detail": "X(45001). ETC lists this triangle center as \"17th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Seventeenth Hatzipolakis-Suppa-Euler Point",
-      "17th Hatzipolakis-Suppa-Euler"
+      "17th Hatzipolakis-Suppa-Euler",
+      "17th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1395,7 +1376,8 @@
     "detail": "X(45002). ETC lists this triangle center as \"18th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Eighteenth Hatzipolakis-Suppa-Euler Point",
-      "18th Hatzipolakis-Suppa-Euler"
+      "18th Hatzipolakis-Suppa-Euler",
+      "18th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1405,7 +1387,8 @@
     "detail": "X(45003). ETC lists this triangle center as \"19th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Nineteenth Hatzipolakis-Suppa-Euler Point",
-      "19th Hatzipolakis-Suppa-Euler"
+      "19th Hatzipolakis-Suppa-Euler",
+      "19th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1415,7 +1398,8 @@
     "detail": "X(45004). ETC lists this triangle center as \"20th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
       "Twentieth Hatzipolakis-Suppa-Euler Point",
-      "20th Hatzipolakis-Suppa-Euler"
+      "20th Hatzipolakis-Suppa-Euler",
+      "20th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1424,7 +1408,8 @@
     "tier": "deep_cut",
     "detail": "X(45005). ETC lists this triangle center as \"21st Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
-      "21st Hatzipolakis-Suppa-Euler"
+      "21st Hatzipolakis-Suppa-Euler",
+      "21st Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1433,7 +1418,8 @@
     "tier": "deep_cut",
     "detail": "X(45006). ETC lists this triangle center as \"22nd Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
-      "22nd Hatzipolakis-Suppa-Euler"
+      "22nd Hatzipolakis-Suppa-Euler",
+      "22nd Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1442,7 +1428,8 @@
     "tier": "deep_cut",
     "detail": "X(45007). ETC lists this triangle center as \"23rd Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
-      "23rd Hatzipolakis-Suppa-Euler"
+      "23rd Hatzipolakis-Suppa-Euler",
+      "23rd Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1451,7 +1438,8 @@
     "tier": "deep_cut",
     "detail": "X(45008). ETC lists this triangle center as \"24th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
-      "24th Hatzipolakis-Suppa-Euler"
+      "24th Hatzipolakis-Suppa-Euler",
+      "24th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1460,7 +1448,8 @@
     "tier": "deep_cut",
     "detail": "X(45009). ETC lists this triangle center as \"25th Hatzipolakis-Suppa-Euler Point\".",
     "aliases": [
-      "25th Hatzipolakis-Suppa-Euler"
+      "25th Hatzipolakis-Suppa-Euler",
+      "25th Hatzipolakis-Suppa-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
   },
@@ -1691,6 +1680,7 @@
     "aliases": [
       "Third Hatzipolakis-García Capitán-Euler Point",
       "3rd Hatzipolakis-García Capitán-Euler",
+      "3rd Hatzipolakis-García Capitán-Euler pt",
       "3rd Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
@@ -1702,6 +1692,7 @@
     "aliases": [
       "Fourth Hatzipolakis-García Capitán-Euler Point",
       "4th Hatzipolakis-García Capitán-Euler",
+      "4th Hatzipolakis-García Capitán-Euler pt",
       "4th Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
@@ -1713,6 +1704,7 @@
     "aliases": [
       "Fifth Hatzipolakis-García Capitán-Euler Point",
       "5th Hatzipolakis-García Capitán-Euler",
+      "5th Hatzipolakis-García Capitán-Euler pt",
       "5th Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart23.html"
@@ -1722,7 +1714,8 @@
     "tier": "deep_cut",
     "detail": "X(46704). ETC lists this triangle center as \"68th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "68th Hatzipolakis-Moses-Euler"
+      "68th Hatzipolakis-Moses-Euler",
+      "68th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart24.html"
   },
@@ -1752,7 +1745,8 @@
     "tier": "deep_cut",
     "detail": "X(47301). ETC lists this triangle center as \"69th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "69th Hatzipolakis-Moses-Euler"
+      "69th Hatzipolakis-Moses-Euler",
+      "69th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart24.html"
   },
@@ -1761,7 +1755,8 @@
     "tier": "deep_cut",
     "detail": "X(47478). ETC lists this triangle center as \"70th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "70th Hatzipolakis-Moses-Euler"
+      "70th Hatzipolakis-Moses-Euler",
+      "70th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart24.html"
   },
@@ -1770,7 +1765,8 @@
     "tier": "deep_cut",
     "detail": "X(47509). ETC lists this triangle center as \"71st Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "71st Hatzipolakis-Moses-Euler"
+      "71st Hatzipolakis-Moses-Euler",
+      "71st Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart24.html"
   },
@@ -1779,7 +1775,8 @@
     "tier": "deep_cut",
     "detail": "X(48154). ETC lists this triangle center as \"72nd Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "72nd Hatzipolakis-Moses-Euler"
+      "72nd Hatzipolakis-Moses-Euler",
+      "72nd Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart25.html"
   },
@@ -1788,7 +1785,8 @@
     "tier": "deep_cut",
     "detail": "X(48411). ETC lists this triangle center as \"73rd Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "73rd Hatzipolakis-Moses-Euler"
+      "73rd Hatzipolakis-Moses-Euler",
+      "73rd Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart25.html"
   },
@@ -1797,7 +1795,8 @@
     "tier": "deep_cut",
     "detail": "X(49142). ETC lists this triangle center as \"74th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "74th Hatzipolakis-Moses-Euler"
+      "74th Hatzipolakis-Moses-Euler",
+      "74th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart25.html"
   },
@@ -1911,10 +1910,11 @@
   },
   {
     "canonical": "75th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(50413). ETC lists this triangle center as \"75th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "75th Hatzipolakis-Moses-Euler"
+      "75th Hatzipolakis-Moses-Euler",
+      "75th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart26.html"
   },
@@ -1924,7 +1924,8 @@
     "detail": "X(52522). ETC lists this triangle center as \"1st Lachance-Moses-Brianchon Point\".",
     "aliases": [
       "First Lachance-Moses-Brianchon Point",
-      "1st Lachance-Moses-Brianchon"
+      "1st Lachance-Moses-Brianchon",
+      "1st Lachance-Moses-Brianchon pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart27.html"
   },
@@ -1934,7 +1935,8 @@
     "detail": "X(52523). ETC lists this triangle center as \"2nd Lachance-Moses-Brianchon Point\".",
     "aliases": [
       "Second Lachance-Moses-Brianchon Point",
-      "2nd Lachance-Moses-Brianchon"
+      "2nd Lachance-Moses-Brianchon",
+      "2nd Lachance-Moses-Brianchon pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart27.html"
   },
@@ -2476,10 +2478,11 @@
   },
   {
     "canonical": "76th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(63458). ETC lists this triangle center as \"76th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "76th Hatzipolakis-Moses-Euler"
+      "76th Hatzipolakis-Moses-Euler",
+      "76th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart32.html"
   },
@@ -2612,37 +2615,41 @@
   },
   {
     "canonical": "77th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(63821). ETC lists this triangle center as \"77th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "77th Hatzipolakis-Moses-Euler"
+      "77th Hatzipolakis-Moses-Euler",
+      "77th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart32.html"
   },
   {
     "canonical": "78th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(63838). ETC lists this triangle center as \"78th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "78th Hatzipolakis-Moses-Euler"
+      "78th Hatzipolakis-Moses-Euler",
+      "78th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart32.html"
   },
   {
     "canonical": "79th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(63860). ETC lists this triangle center as \"79th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "79th Hatzipolakis-Moses-Euler"
+      "79th Hatzipolakis-Moses-Euler",
+      "79th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart32.html"
   },
   {
     "canonical": "80th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(63861). ETC lists this triangle center as \"80th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "80th Hatzipolakis-Moses-Euler"
+      "80th Hatzipolakis-Moses-Euler",
+      "80th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart32.html"
   },
@@ -2738,64 +2745,71 @@
   },
   {
     "canonical": "81st Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64471). ETC lists this triangle center as \"81st Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "81st Hatzipolakis-Moses-Euler"
+      "81st Hatzipolakis-Moses-Euler",
+      "81st Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
   {
     "canonical": "82nd Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64472). ETC lists this triangle center as \"82nd Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "82nd Hatzipolakis-Moses-Euler"
+      "82nd Hatzipolakis-Moses-Euler",
+      "82nd Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
   {
     "canonical": "83rd Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64473). ETC lists this triangle center as \"83rd Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "83rd Hatzipolakis-Moses-Euler"
+      "83rd Hatzipolakis-Moses-Euler",
+      "83rd Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
   {
     "canonical": "84th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64474). ETC lists this triangle center as \"84th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "84th Hatzipolakis-Moses-Euler"
+      "84th Hatzipolakis-Moses-Euler",
+      "84th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
   {
     "canonical": "85th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64475). ETC lists this triangle center as \"85th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "85th Hatzipolakis-Moses-Euler"
+      "85th Hatzipolakis-Moses-Euler",
+      "85th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
   {
     "canonical": "86th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64476). ETC lists this triangle center as \"86th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "86th Hatzipolakis-Moses-Euler"
+      "86th Hatzipolakis-Moses-Euler",
+      "86th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
   {
     "canonical": "87th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64477). ETC lists this triangle center as \"87th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "87th Hatzipolakis-Moses-Euler"
+      "87th Hatzipolakis-Moses-Euler",
+      "87th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -2806,6 +2820,7 @@
     "aliases": [
       "Sixth Hatzipolakis-García Capitán-Euler Point",
       "6th Hatzipolakis-García Capitán-Euler",
+      "6th Hatzipolakis-García Capitán-Euler pt",
       "6th Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
@@ -2817,6 +2832,7 @@
     "aliases": [
       "Seventh Hatzipolakis-García Capitán-Euler Point",
       "7th Hatzipolakis-García Capitán-Euler",
+      "7th Hatzipolakis-García Capitán-Euler pt",
       "7th Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
@@ -2828,6 +2844,7 @@
     "aliases": [
       "Eighth Hatzipolakis-García Capitán-Euler Point",
       "8th Hatzipolakis-García Capitán-Euler",
+      "8th Hatzipolakis-García Capitán-Euler pt",
       "8th Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
@@ -2839,25 +2856,28 @@
     "aliases": [
       "Ninth Hatzipolakis-García Capitán-Euler Point",
       "9th Hatzipolakis-García Capitán-Euler",
+      "9th Hatzipolakis-García Capitán-Euler pt",
       "9th Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
   {
     "canonical": "88th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64484). ETC lists this triangle center as \"88th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "88th Hatzipolakis-Moses-Euler"
+      "88th Hatzipolakis-Moses-Euler",
+      "88th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
   {
     "canonical": "89th Hatzipolakis-Moses-Euler Point",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64485). ETC lists this triangle center as \"89th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "89th Hatzipolakis-Moses-Euler"
+      "89th Hatzipolakis-Moses-Euler",
+      "89th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -2868,6 +2888,7 @@
     "aliases": [
       "Tenth Hatzipolakis-García Capitán-Euler Point",
       "10th Hatzipolakis-García Capitán-Euler",
+      "10th Hatzipolakis-García Capitán-Euler pt",
       "10th Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
@@ -2879,6 +2900,7 @@
     "aliases": [
       "Eleventh Hatzipolakis-García Capitán-Euler Point",
       "11th Hatzipolakis-García Capitán-Euler",
+      "11th Hatzipolakis-García Capitán-Euler pt",
       "11th Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
@@ -2900,7 +2922,8 @@
     "aliases": [
       "First Hatzipolakis-García Capitán-Moses-Euler Point",
       "1st Hatzipolakis-García Capitán-Moses-Euler",
-      "1st Hatzipolakis-García Point"
+      "1st Hatzipolakis-García Capitán-Moses-Euler pt",
+      "1st Hatzipolakis-García-Moses pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -2911,7 +2934,8 @@
     "aliases": [
       "Second Hatzipolakis-García Capitán-Moses-Euler Point",
       "2nd Hatzipolakis-García Capitán-Moses-Euler",
-      "2nd Hatzipolakis-García Point"
+      "2nd Hatzipolakis-García Capitán-Moses-Euler pt",
+      "2nd Hatzipolakis-García-Moses pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -2942,6 +2966,7 @@
     "aliases": [
       "Twelfth Hatzipolakis-García Capitán-Euler Point",
       "12th Hatzipolakis-García Capitán-Euler",
+      "12th Hatzipolakis-García Capitán-Euler pt",
       "12th Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
@@ -2991,7 +3016,8 @@
     "tier": "krillion",
     "detail": "X(64821). Lies on the nine-point circle of the medial triangle.",
     "aliases": [
-      "90th Hatzipolakis-Moses-Euler"
+      "90th Hatzipolakis-Moses-Euler",
+      "90th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -3000,7 +3026,8 @@
     "tier": "krillion",
     "detail": "X(64822). Lies on the nine-point circle of the medial triangle.",
     "aliases": [
-      "91st Hatzipolakis-Moses-Euler"
+      "91st Hatzipolakis-Moses-Euler",
+      "91st Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -3132,7 +3159,7 @@
   },
   {
     "canonical": "75th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64847). ETC lists this triangle center as \"75th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "75th Tran Viet Hung-Lozada"
@@ -3141,7 +3168,7 @@
   },
   {
     "canonical": "76th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64848). ETC lists this triangle center as \"76th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "76th Tran Viet Hung-Lozada"
@@ -3150,7 +3177,7 @@
   },
   {
     "canonical": "77th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64849). ETC lists this triangle center as \"77th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "77th Tran Viet Hung-Lozada"
@@ -3159,7 +3186,7 @@
   },
   {
     "canonical": "78th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64850). ETC lists this triangle center as \"78th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "78th Tran Viet Hung-Lozada"
@@ -3171,7 +3198,8 @@
     "tier": "krillion",
     "detail": "X(64852). ETC lists this triangle center as \"92nd Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "92nd Hatzipolakis-Moses-Euler"
+      "92nd Hatzipolakis-Moses-Euler",
+      "92nd Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -3180,7 +3208,8 @@
     "tier": "krillion",
     "detail": "X(64853). ETC lists this triangle center as \"93rd Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "93rd Hatzipolakis-Moses-Euler"
+      "93rd Hatzipolakis-Moses-Euler",
+      "93rd Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -3191,6 +3220,7 @@
     "aliases": [
       "Thirteenth Hatzipolakis-García Capitán-Euler Point",
       "13th Hatzipolakis-García Capitán-Euler",
+      "13th Hatzipolakis-García Capitán-Euler pt",
       "13th Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
@@ -3202,13 +3232,14 @@
     "aliases": [
       "Fourteenth Hatzipolakis-García Capitán-Euler Point",
       "14th Hatzipolakis-García Capitán-Euler",
+      "14th Hatzipolakis-García Capitán-Euler pt",
       "14th Hatzipolakis-García Point"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
   {
     "canonical": "79th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64893). ETC lists this triangle center as \"79th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "79th Tran Viet Hung-Lozada"
@@ -3217,7 +3248,7 @@
   },
   {
     "canonical": "80th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64894). ETC lists this triangle center as \"80th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "80th Tran Viet Hung-Lozada"
@@ -3226,7 +3257,7 @@
   },
   {
     "canonical": "81st Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64895). ETC lists this triangle center as \"81st Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "81st Tran Viet Hung-Lozada"
@@ -3235,7 +3266,7 @@
   },
   {
     "canonical": "82nd Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64896). ETC lists this triangle center as \"82nd Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "82nd Tran Viet Hung-Lozada"
@@ -3244,7 +3275,7 @@
   },
   {
     "canonical": "83rd Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64897). ETC lists this triangle center as \"83rd Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "83rd Tran Viet Hung-Lozada"
@@ -3253,7 +3284,7 @@
   },
   {
     "canonical": "84th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64898). ETC lists this triangle center as \"84th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "84th Tran Viet Hung-Lozada"
@@ -3262,7 +3293,7 @@
   },
   {
     "canonical": "85th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64899). ETC lists this triangle center as \"85th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "85th Tran Viet Hung-Lozada"
@@ -3271,7 +3302,7 @@
   },
   {
     "canonical": "86th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64950). ETC lists this triangle center as \"86th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "86th Tran Viet Hung-Lozada"
@@ -3280,7 +3311,7 @@
   },
   {
     "canonical": "87th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64951). ETC lists this triangle center as \"87th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "87th Tran Viet Hung-Lozada"
@@ -3289,7 +3320,7 @@
   },
   {
     "canonical": "88th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64952). ETC lists this triangle center as \"88th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "88th Tran Viet Hung-Lozada"
@@ -3298,7 +3329,7 @@
   },
   {
     "canonical": "89th Tran Viet Hung-Lozada Center",
-    "tier": "krillion",
+    "tier": "deep_cut",
     "detail": "X(64953). ETC lists this triangle center as \"89th Tran Viet Hung-Lozada Center\".",
     "aliases": [
       "89th Tran Viet Hung-Lozada"
@@ -3409,7 +3440,8 @@
     "tier": "krillion",
     "detail": "X(65085). ETC lists this triangle center as \"94th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "94th Hatzipolakis-Moses-Euler"
+      "94th Hatzipolakis-Moses-Euler",
+      "94th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -3418,7 +3450,8 @@
     "tier": "krillion",
     "detail": "X(65086). ETC lists this triangle center as \"95th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "95th Hatzipolakis-Moses-Euler"
+      "95th Hatzipolakis-Moses-Euler",
+      "95th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -3427,7 +3460,8 @@
     "tier": "krillion",
     "detail": "X(65087). ETC lists this triangle center as \"96th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "96th Hatzipolakis-Moses-Euler"
+      "96th Hatzipolakis-Moses-Euler",
+      "96th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -3445,7 +3479,8 @@
     "tier": "krillion",
     "detail": "X(65154). ETC lists this triangle center as \"97th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "97th Hatzipolakis-Moses-Euler"
+      "97th Hatzipolakis-Moses-Euler",
+      "97th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -3464,7 +3499,8 @@
     "tier": "krillion",
     "detail": "X(65381). Lies on the Hatzipolakis-Moses-Morley hyperbola.",
     "aliases": [
-      "98th Hatzipolakis-Moses-Euler"
+      "98th Hatzipolakis-Moses-Euler",
+      "98th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart33.html"
   },
@@ -3565,7 +3601,7 @@
     "detail": "X(66329). ETC lists this triangle center as \"1st Hatzipolakis-Moses Trisector Triangles Perspector\".",
     "aliases": [
       "First Hatzipolakis-Moses Trisector Triangles Perspector",
-      "1st Hatzipolakis-Moses"
+      "1st Hatzipolakis-Moses trisector"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart34.html"
   },
@@ -3575,7 +3611,7 @@
     "detail": "X(66330). ETC lists this triangle center as \"2nd Hatzipolakis-Moses Trisector Triangles Perspector\".",
     "aliases": [
       "Second Hatzipolakis-Moses Trisector Triangles Perspector",
-      "2nd Hatzipolakis-Moses"
+      "2nd Hatzipolakis-Moses trisector"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart34.html"
   },
@@ -3585,7 +3621,7 @@
     "detail": "X(66331). ETC lists this triangle center as \"3rd Hatzipolakis-Moses Trisector Triangles Perspector\".",
     "aliases": [
       "Third Hatzipolakis-Moses Trisector Triangles Perspector",
-      "3rd Hatzipolakis-Moses"
+      "3rd Hatzipolakis-Moses trisector"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart34.html"
   },
@@ -3626,7 +3662,8 @@
     "tier": "krillion",
     "detail": "X(66529). ETC lists this triangle center as \"99th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "99th Hatzipolakis-Moses-Euler"
+      "99th Hatzipolakis-Moses-Euler",
+      "99th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart34.html"
   },
@@ -3635,7 +3672,8 @@
     "tier": "krillion",
     "detail": "X(66607). ETC lists this triangle center as \"100th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "100th Hatzipolakis-Moses-Euler"
+      "100th Hatzipolakis-Moses-Euler",
+      "100th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart34.html"
   },
@@ -3644,7 +3682,8 @@
     "tier": "krillion",
     "detail": "X(67277). ETC lists this triangle center as \"101st Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "101st Hatzipolakis-Moses-Euler"
+      "101st Hatzipolakis-Moses-Euler",
+      "101st Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart34.html"
   },
@@ -3653,7 +3692,8 @@
     "tier": "krillion",
     "detail": "X(67278). ETC lists this triangle center as \"102nd Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "102nd Hatzipolakis-Moses-Euler"
+      "102nd Hatzipolakis-Moses-Euler",
+      "102nd Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart34.html"
   },
@@ -3743,7 +3783,8 @@
     "tier": "krillion",
     "detail": "X(67321). ETC lists this triangle center as \"103rd Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "103rd Hatzipolakis-Moses-Euler"
+      "103rd Hatzipolakis-Moses-Euler",
+      "103rd Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart34.html"
   },
@@ -3941,7 +3982,8 @@
     "tier": "krillion",
     "detail": "X(68549). ETC lists this triangle center as \"104th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "104th Hatzipolakis-Moses-Euler"
+      "104th Hatzipolakis-Moses-Euler",
+      "104th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart35.html"
   },
@@ -4092,7 +4134,8 @@
     "tier": "krillion",
     "detail": "X(72398). ETC lists this triangle center as \"105th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "105th Hatzipolakis-Moses-Euler"
+      "105th Hatzipolakis-Moses-Euler",
+      "105th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart37.html"
   },
@@ -4101,7 +4144,8 @@
     "tier": "krillion",
     "detail": "X(72399). ETC lists this triangle center as \"106th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "106th Hatzipolakis-Moses-Euler"
+      "106th Hatzipolakis-Moses-Euler",
+      "106th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart37.html"
   },
@@ -4173,7 +4217,8 @@
     "tier": "deep_cut",
     "detail": "X(72937). ETC lists this triangle center as \"Inner Mixtilinear-Excentral Point\".",
     "aliases": [
-      "Inner Mixtilinear-Excentral"
+      "Inner Mixtilinear-Excentral",
+      "Inner Mixtilinear-Excentral pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart37.html"
   },
@@ -4182,7 +4227,8 @@
     "tier": "deep_cut",
     "detail": "X(72938). ETC lists this triangle center as \"Outer Mixtilinear-Excentral Point\".",
     "aliases": [
-      "Outer Mixtilinear-Excentral"
+      "Outer Mixtilinear-Excentral",
+      "Outer Mixtilinear-Excentral pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart37.html"
   },
@@ -4191,7 +4237,8 @@
     "tier": "krillion",
     "detail": "X(73071). ETC lists this triangle center as \"107th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "107th Hatzipolakis-Moses-Euler"
+      "107th Hatzipolakis-Moses-Euler",
+      "107th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart37.html"
   },
@@ -4200,7 +4247,8 @@
     "tier": "krillion",
     "detail": "X(73072). ETC lists this triangle center as \"108th Hatzipolakis-Moses-Euler Point\".",
     "aliases": [
-      "108th Hatzipolakis-Moses-Euler"
+      "108th Hatzipolakis-Moses-Euler",
+      "108th Hatzipolakis-Moses-Euler pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart37.html"
   },
@@ -4210,7 +4258,8 @@
     "detail": "X(73098). ETC lists this triangle center as \"1st Hatzipolakis-Moses-Malfatti Point\".",
     "aliases": [
       "First Hatzipolakis-Moses-Malfatti Point",
-      "1st Hatzipolakis-Moses-Malfatti"
+      "1st Hatzipolakis-Moses-Malfatti",
+      "1st Hatzipolakis-Moses-Malfatti pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart37.html"
   },
@@ -4220,7 +4269,8 @@
     "detail": "X(73099). ETC lists this triangle center as \"2nd Hatzipolakis-Moses-Malfatti Point\".",
     "aliases": [
       "Second Hatzipolakis-Moses-Malfatti Point",
-      "2nd Hatzipolakis-Moses-Malfatti"
+      "2nd Hatzipolakis-Moses-Malfatti",
+      "2nd Hatzipolakis-Moses-Malfatti pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart37.html"
   },
@@ -4230,7 +4280,8 @@
     "detail": "X(73100). ETC lists this triangle center as \"3rd Hatzipolakis-Moses-Malfatti Point\".",
     "aliases": [
       "Third Hatzipolakis-Moses-Malfatti Point",
-      "3rd Hatzipolakis-Moses-Malfatti"
+      "3rd Hatzipolakis-Moses-Malfatti",
+      "3rd Hatzipolakis-Moses-Malfatti pt"
     ],
     "source": "https://faculty.evansville.edu/ck6/encyclopedia/ETCPart37.html"
   },

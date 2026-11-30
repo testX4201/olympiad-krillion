@@ -1,0 +1,1667 @@
+[
+  {
+    "canonical": "Ceva configuration",
+    "tier": "schooler",
+    "detail": "Concurrent cevians whose side ratios multiply to one.",
+    "aliases": [
+      "ceva",
+      "cevian concurrence"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Menelaus configuration",
+    "tier": "schooler",
+    "detail": "A transversal cutting the three side-lines of a triangle with signed ratio product minus one.",
+    "aliases": [
+      "menelaus"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Trigonometric Ceva",
+    "tier": "rare",
+    "detail": "The sine-ratio form of cevian concurrence in a triangle.",
+    "aliases": [
+      "trig ceva"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Van Aubel theorem",
+    "tier": "deep_cut",
+    "detail": "A ratio identity connecting cevian segments through a concurrence point.",
+    "aliases": [
+      "van aubel"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Routh theorem",
+    "tier": "deep_cut",
+    "detail": "Area formula for the inner triangle determined by three nonconcurrent cevians.",
+    "aliases": [
+      "routh"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Mass-points configuration",
+    "tier": "schooler",
+    "detail": "Ratio problem solved by balancing assigned masses along triangle sides.",
+    "aliases": [
+      "mass points"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Desargues configuration",
+    "tier": "rare",
+    "detail": "Two perspective triangles whose corresponding side intersections are collinear.",
+    "aliases": [
+      "desargues"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Pappus configuration",
+    "tier": "rare",
+    "detail": "Two triples of collinear points producing three collinear cross-intersections.",
+    "aliases": [
+      "pappus"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Pappus chain",
+    "tier": "deep_cut",
+    "detail": "A chain of successively tangent circles inside an arbelos.",
+    "aliases": [
+      "pappus circle chain"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Casey's theorem",
+    "tier": "deep_cut",
+    "detail": "Generalized Ptolemy relation for four circles tangent to a common circle.",
+    "aliases": [
+      "casey theorem",
+      "generalized ptolemy"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Ptolemy configuration",
+    "tier": "schooler",
+    "detail": "Cyclic quadrilateral whose diagonal product equals the sum of products of opposite sides.",
+    "aliases": [
+      "ptolemy"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Ptolemy inequality",
+    "tier": "rare",
+    "detail": "Inequality form of Ptolemy valid for every quadrilateral, with cyclic equality.",
+    "aliases": [
+      "ptolemy inequality"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Miquel configuration",
+    "tier": "schooler",
+    "detail": "Circles through triples of points in a complete quadrilateral concur at the Miquel point.",
+    "aliases": [
+      "miquel theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Pivot theorem",
+    "tier": "rare",
+    "detail": "Miquel concurrence produced when points move on the side-lines of a fixed triangle.",
+    "aliases": [
+      "miquel pivot theorem",
+      "pivot theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Reim's theorem",
+    "tier": "deep_cut",
+    "detail": "Parallelism criterion in chained cyclic quadrilaterals and their intersections.",
+    "aliases": [
+      "reim"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Sondat's theorem",
+    "tier": "krillion",
+    "detail": "For orthologic perspective triangles, the perspector and orthology centers are collinear.",
+    "aliases": [
+      "sondat"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Monge's theorem",
+    "tier": "rare",
+    "detail": "The three external similicenters of three circles are collinear.",
+    "aliases": [
+      "monge theorem",
+      "three circles theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "D'Alembert theorem",
+    "tier": "deep_cut",
+    "detail": "Form of Monge's theorem using one internal and two external similicenters.",
+    "aliases": [
+      "dalembert theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Gauss line",
+    "tier": "deep_cut",
+    "detail": "Line through the midpoints of the three diagonals of a complete quadrilateral.",
+    "aliases": [
+      "gauss line of complete quadrilateral"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Newton line",
+    "tier": "deep_cut",
+    "detail": "Line through midpoints of the diagonals of a tangential or complete quadrilateral.",
+    "aliases": [
+      "newton line"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Newton–Gauss line",
+    "tier": "deep_cut",
+    "detail": "Complete-quadrilateral line containing the diagonal midpoints.",
+    "aliases": [
+      "newton gauss"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Steiner line",
+    "tier": "deep_cut",
+    "detail": "Line of orthocenters of the four triangles in a complete quadrilateral.",
+    "aliases": [
+      "steiner line"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Miquel spiral center",
+    "tier": "rare",
+    "detail": "Center of the spiral similarity determined by two segments of a complete quadrilateral.",
+    "aliases": [
+      "miquel spiral similarity"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Butterfly theorem",
+    "tier": "rare",
+    "detail": "Equal chords created by the midpoint of a chord in a circle.",
+    "aliases": [
+      "butterfly"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Eyeball theorem",
+    "tier": "deep_cut",
+    "detail": "Tangents from the centers of two circles to the other circle cut equal chord lengths.",
+    "aliases": [
+      "eyeball"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Seven circles theorem",
+    "tier": "deep_cut",
+    "detail": "A ring of six tangent circles around a central circle forces a seventh concurrence or tangency relation.",
+    "aliases": [
+      "seven circles"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Six circles theorem",
+    "tier": "deep_cut",
+    "detail": "A cyclic chain of tangent circles in a triangle closes after six circles.",
+    "aliases": [
+      "six circles"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Five circles theorem",
+    "tier": "deep_cut",
+    "detail": "Circle chain theorem in which successive tangencies force a fifth cyclic relation.",
+    "aliases": [
+      "five circles"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Arbelos",
+    "tier": "rare",
+    "detail": "Shoemaker's-knife region bounded by three mutually tangent semicircles.",
+    "aliases": [
+      "shoemakers knife"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Bankoff triplet circle",
+    "tier": "krillion",
+    "detail": "Bankoff's circle in the arbelos congruent to Archimedes' twin circles.",
+    "aliases": [
+      "bankoff circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Schoch circles",
+    "tier": "krillion",
+    "detail": "A family of notable equal circles associated with the arbelos.",
+    "aliases": [
+      "schoch circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Woo circles",
+    "tier": "krillion",
+    "detail": "Infinite family of arbelos circles generalizing the Archimedean twins.",
+    "aliases": [
+      "woo circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Steiner chain",
+    "tier": "deep_cut",
+    "detail": "A ring of tangent circles between two nonconcentric circles.",
+    "aliases": [
+      "steiner porism chain"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Descartes circle configuration",
+    "tier": "rare",
+    "detail": "Four mutually tangent circles whose curvatures satisfy Descartes' relation.",
+    "aliases": [
+      "descartes circles",
+      "kiss precisely"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Ford circles",
+    "tier": "deep_cut",
+    "detail": "Tangent circles at rational points of the number line with curvatures determined by denominators.",
+    "aliases": [
+      "ford circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Malfatti circles",
+    "tier": "deep_cut",
+    "detail": "Three mutually tangent circles inscribed in the corners of a triangle.",
+    "aliases": [
+      "malfatti configuration"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Japanese theorem for cyclic quadrilaterals",
+    "tier": "deep_cut",
+    "detail": "Incenter-configuration identity obtained by triangulating a cyclic quadrilateral.",
+    "aliases": [
+      "japanese theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Japanese theorem for cyclic polygons",
+    "tier": "krillion",
+    "detail": "Sum of inradii in a triangulated cyclic polygon is independent of triangulation.",
+    "aliases": [
+      "japanese polygon theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Tangent-secant configuration",
+    "tier": "schooler",
+    "detail": "Power relation comparing a tangent length with a secant's external and whole lengths.",
+    "aliases": [
+      "tangent secant theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Intersecting chords configuration",
+    "tier": "schooler",
+    "detail": "Power relation for products of segments of crossing chords.",
+    "aliases": [
+      "intersecting chords"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Common-tangent homothety",
+    "tier": "rare",
+    "detail": "A common external tangent intersection is a homothety center of two circles.",
+    "aliases": [
+      "common tangent lemma"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Insimilicenter",
+    "tier": "rare",
+    "detail": "Internal center of similitude of two nonconcentric circles.",
+    "aliases": [
+      "internal similicenter"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Circle of antisimilitude",
+    "tier": "deep_cut",
+    "detail": "Circle through intersection points of two circles that swaps them under inversion.",
+    "aliases": [
+      "antisimilitude circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Orthogonal circles",
+    "tier": "schooler",
+    "detail": "Circles meeting at right angles, equivalently with tangents perpendicular at intersections.",
+    "aliases": [
+      "orthogonal circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Midcircle",
+    "tier": "deep_cut",
+    "detail": "Circle inverting two given circles into each other when it exists.",
+    "aliases": [
+      "mid circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Radical circle",
+    "tier": "deep_cut",
+    "detail": "Circle orthogonal to three given circles in a coaxal discussion.",
+    "aliases": [
+      "radical circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Apollonius problem",
+    "tier": "rare",
+    "detail": "Construct a circle tangent to three given circles or lines.",
+    "aliases": [
+      "apollonius configuration"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Bevan point",
+    "tier": "deep_cut",
+    "detail": "Reflection of the circumcenter in the incenter and center of the excentral circumcircle.",
+    "aliases": [
+      "bevan"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Spieker center",
+    "tier": "deep_cut",
+    "detail": "Incenter of the medial triangle and center of mass of the triangle's perimeter.",
+    "aliases": [
+      "spieker"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Gergonne point",
+    "tier": "rare",
+    "detail": "Concurrence point of cevians to the incircle contact points.",
+    "aliases": [
+      "gergone"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Nagel point",
+    "tier": "rare",
+    "detail": "Concurrence point of cevians to the excircle contact points.",
+    "aliases": [
+      "nagel"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Mittenpunkt",
+    "tier": "deep_cut",
+    "detail": "Intersection of lines joining excircle centers to opposite side midpoints.",
+    "aliases": [
+      "middlespoint"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Schiffler point",
+    "tier": "deep_cut",
+    "detail": "Concurrence of Euler lines of four triangles formed by the incenter.",
+    "aliases": [
+      "schiffler"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Exeter point",
+    "tier": "deep_cut",
+    "detail": "Perspector associated with tangents at the vertices of the circumcircle.",
+    "aliases": [
+      "exeter"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "First Fermat point",
+    "tier": "rare",
+    "detail": "Point minimizing total distance to triangle vertices when all angles are below 120 degrees.",
+    "aliases": [
+      "fermat point",
+      "torricelli point"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Second Fermat point",
+    "tier": "deep_cut",
+    "detail": "Second isogonic center, constructed using inward equilateral triangles.",
+    "aliases": [
+      "second fermat"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Isogonic centers",
+    "tier": "deep_cut",
+    "detail": "The two Fermat points, characterized by equal angular relations to the sides.",
+    "aliases": [
+      "isogonic center"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Isodynamic points",
+    "tier": "deep_cut",
+    "detail": "Inverse images of the Fermat points in the circumcircle, tied to Apollonius circles.",
+    "aliases": [
+      "isodynamic point"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Torricelli configuration",
+    "tier": "deep_cut",
+    "detail": "Equilateral-triangle construction used to locate the Fermat point.",
+    "aliases": [
+      "torricelli tree"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Napoleon configuration",
+    "tier": "rare",
+    "detail": "Equilateral triangles erected externally or internally on a triangle's sides.",
+    "aliases": [
+      "napoleon theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Outer Napoleon triangle",
+    "tier": "deep_cut",
+    "detail": "Equilateral triangle formed by centers of outward Napoleon triangles.",
+    "aliases": [
+      "outer napoleon"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Inner Napoleon triangle",
+    "tier": "deep_cut",
+    "detail": "Equilateral triangle formed by centers of inward Napoleon triangles.",
+    "aliases": [
+      "inner napoleon"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Kiepert hyperbola",
+    "tier": "deep_cut",
+    "detail": "Rectangular circumhyperbola of isogonally conjugate points parameterized by Kiepert triangles.",
+    "aliases": [
+      "kiepert"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Jerabek hyperbola",
+    "tier": "deep_cut",
+    "detail": "Rectangular circumhyperbola through vertices, orthocenter, and circumcenter.",
+    "aliases": [
+      "jerabek"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Feuerbach hyperbola",
+    "tier": "krillion",
+    "detail": "Rectangular circumhyperbola associated with the incenter and Nagel-line geometry.",
+    "aliases": [
+      "feuerbach hyperbola"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Neuberg configuration",
+    "tier": "deep_cut",
+    "detail": "Locus of points whose reflections or isogonal conjugates align through the Euler line.",
+    "aliases": [
+      "neuberg cubic configuration"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Orthocubic configuration",
+    "tier": "krillion",
+    "detail": "Triangle cubic or locus built from perpendicularity conditions.",
+    "aliases": [
+      "orthocubic"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Droz-Farny line",
+    "tier": "krillion",
+    "detail": "Pair of perpendicular lines through the orthocenter producing collinear axis intercepts.",
+    "aliases": [
+      "droz farny"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Orthopole",
+    "tier": "krillion",
+    "detail": "Point associated with projecting triangle vertices onto a line; the orthopoles satisfy cyclic relations.",
+    "aliases": [
+      "orthopole theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Orthologic triangles",
+    "tier": "deep_cut",
+    "detail": "Two triangles whose perpendiculars from corresponding vertices concur.",
+    "aliases": [
+      "orthology"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Carnot perpendicularity criterion",
+    "tier": "deep_cut",
+    "detail": "Criterion for concurrence of perpendiculars in terms of alternating squared side sums.",
+    "aliases": [
+      "carnot perpendiculars"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Pedal circle theorem",
+    "tier": "deep_cut",
+    "detail": "Pedal points of three side-lines are concyclic under the appropriate complete-quadrilateral conditions.",
+    "aliases": [
+      "pedal circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Pedal polygon method",
+    "tier": "rare",
+    "detail": "Projecting a point onto side-lines to encode metric and angular information.",
+    "aliases": [
+      "pedal method"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Cevian triangle",
+    "tier": "rare",
+    "detail": "Triangle formed by the feet of three concurrent cevians.",
+    "aliases": [
+      "cevian triangle of point"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Anticevian triangle",
+    "tier": "deep_cut",
+    "detail": "Triangle for which a given triangle is the cevian triangle of a point.",
+    "aliases": [
+      "anticevian"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Medial triangle",
+    "tier": "schooler",
+    "detail": "Triangle whose vertices are the side midpoints.",
+    "aliases": [
+      "midpoint triangle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Excentral triangle",
+    "tier": "schooler",
+    "detail": "Triangle formed by the three excenter points.",
+    "aliases": [
+      "excentral"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Intouch triangle",
+    "tier": "rare",
+    "detail": "Contact triangle formed by the incircle's touchpoints.",
+    "aliases": [
+      "contact triangle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Extouch triangle",
+    "tier": "deep_cut",
+    "detail": "Triangle formed by the three excircle touchpoints on the sides.",
+    "aliases": [
+      "extouch"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Circumcevian triangle",
+    "tier": "deep_cut",
+    "detail": "Triangle formed where cevians meet the circumcircle again.",
+    "aliases": [
+      "circumcevian"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Anticomplementary triangle",
+    "tier": "rare",
+    "detail": "Triangle for which the original triangle is the medial triangle.",
+    "aliases": [
+      "anticomplement triangle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Tangential triangle of contact",
+    "tier": "deep_cut",
+    "detail": "Triangle formed by tangents to the incircle or circumcircle at contact points.",
+    "aliases": [
+      "contact tangential triangle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Reflection triangle",
+    "tier": "deep_cut",
+    "detail": "Triangle formed by reflecting a point in the three side-lines.",
+    "aliases": [
+      "reflection triangle of point"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Orthic axis",
+    "tier": "deep_cut",
+    "detail": "Axis formed by intersections of corresponding sides of a triangle and its orthic triangle.",
+    "aliases": [
+      "orthic axis"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Lemoine axis",
+    "tier": "deep_cut",
+    "detail": "Tripolar line of the symmedian point with respect to the triangle.",
+    "aliases": [
+      "lemoine axis"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Tripolar line",
+    "tier": "deep_cut",
+    "detail": "Line of side-line intersections associated with a point by trilinear polarity.",
+    "aliases": [
+      "tripolar"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Trilinear polar",
+    "tier": "deep_cut",
+    "detail": "Polar line of a point with respect to a reference triangle in trilinear geometry.",
+    "aliases": [
+      "trilinear polar"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Perspectrix",
+    "tier": "deep_cut",
+    "detail": "Line along which corresponding sides of two perspective triangles meet.",
+    "aliases": [
+      "perspective axis"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Perspector",
+    "tier": "rare",
+    "detail": "Point through which corresponding vertex lines of two perspective triangles concur.",
+    "aliases": [
+      "perspective center"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Cyclocevian conjugate",
+    "tier": "krillion",
+    "detail": "Point whose cyclocevian triangle corresponds to that of another point.",
+    "aliases": [
+      "cyclocevian conjugate"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Cross conjugate",
+    "tier": "krillion",
+    "detail": "Triangle-center transformation defined using cross ratios or cross-products of cevian feet.",
+    "aliases": [
+      "cross conjugate"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Cevapoint",
+    "tier": "krillion",
+    "detail": "Composite triangle-center transformation built from two cevian constructions.",
+    "aliases": [
+      "cevapoint"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Antigonal conjugate",
+    "tier": "krillion",
+    "detail": "Reflection-type conjugate defined by equal angles around vertices.",
+    "aliases": [
+      "antigonal conjugate"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Feuerbach theorem",
+    "tier": "schooler",
+    "detail": "The nine-point circle is internally tangent to the incircle and externally tangent to the excircles.",
+    "aliases": [
+      "feuerbach"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Feuerbach point",
+    "tier": "rare",
+    "detail": "Tangency point of the incircle and nine-point circle.",
+    "aliases": [
+      "feuerbach point"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Excentral Feuerbach points",
+    "tier": "deep_cut",
+    "detail": "Tangency points of the excircles with the nine-point circle.",
+    "aliases": [
+      "feuerbach excircle points"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Nine-point center configuration",
+    "tier": "schooler",
+    "detail": "The nine-point center is the midpoint of orthocenter and circumcenter.",
+    "aliases": [
+      "nine point center"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Euler segment ratios",
+    "tier": "rare",
+    "detail": "Centroid divides the Euler segment with a fixed ratio, and the nine-point center is another midpoint.",
+    "aliases": [
+      "euler line ratios"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Orthocentric system",
+    "tier": "rare",
+    "detail": "Four points each of which is the orthocenter of the other three.",
+    "aliases": [
+      "orthocentric quadrilateral"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Orthocentric reflection system",
+    "tier": "deep_cut",
+    "detail": "Reflections of one point of an orthocentric system produce the associated nine-point circle.",
+    "aliases": [
+      "orthocentric reflections"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Hagge circle",
+    "tier": "krillion",
+    "detail": "Circle through reflections or related images of vertices associated with a point on the circumcircle.",
+    "aliases": [
+      "hagge"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Fuhrmann circle",
+    "tier": "krillion",
+    "detail": "Circle through notable centers including Nagel and orthocenter-related points.",
+    "aliases": [
+      "fuhrmann"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Orthocentroidal circle",
+    "tier": "deep_cut",
+    "detail": "Circle with diameter joining the orthocenter and centroid.",
+    "aliases": [
+      "orthocentroidal"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Brocard circle",
+    "tier": "deep_cut",
+    "detail": "Circle through symmedian-related Brocard points and the circumcenter.",
+    "aliases": [
+      "brocard circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Brocard axis",
+    "tier": "deep_cut",
+    "detail": "Line through circumcenter and symmedian point, perpendicular to the Brocard diameter geometry.",
+    "aliases": [
+      "brocard axis"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "First Brocard point",
+    "tier": "rare",
+    "detail": "Point whose directed angles to sides satisfy the cyclic Brocard equality.",
+    "aliases": [
+      "brocard point"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Second Brocard point",
+    "tier": "deep_cut",
+    "detail": "The isogonal mate of the first Brocard point.",
+    "aliases": [
+      "second brocard"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Brocard porism",
+    "tier": "krillion",
+    "detail": "Family of triangles sharing Brocard angle, circumcircle, and symmedian structure.",
+    "aliases": [
+      "brocard porism"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Lemoine circle",
+    "tier": "deep_cut",
+    "detail": "Circle through six notable intersections associated with parallels to triangle sides.",
+    "aliases": [
+      "first lemoine circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Cosine circle",
+    "tier": "deep_cut",
+    "detail": "Second Lemoine circle whose chord lengths are proportional to cosines of the angles.",
+    "aliases": [
+      "second lemoine circle",
+      "cosine circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Tucker circle",
+    "tier": "deep_cut",
+    "detail": "Family of circles determined by six points formed from antiparallel parallels.",
+    "aliases": [
+      "tucker circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Taylor circle",
+    "tier": "krillion",
+    "detail": "Tucker circle obtained from projections of orthic-triangle feet onto the sides.",
+    "aliases": [
+      "taylor circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Adams circle",
+    "tier": "krillion",
+    "detail": "Circle associated with Gergonne/contact geometry in a triangle.",
+    "aliases": [
+      "adams circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Conway circle",
+    "tier": "krillion",
+    "detail": "Circle through points obtained by extending side lengths along triangle sides.",
+    "aliases": [
+      "conway circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Steiner circumellipse",
+    "tier": "deep_cut",
+    "detail": "Circumellipse centered at the centroid, the affine image of the circumcircle of an equilateral model.",
+    "aliases": [
+      "steiner ellipse"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Steiner inellipse",
+    "tier": "deep_cut",
+    "detail": "Inellipse tangent at side midpoints and centered at the centroid.",
+    "aliases": [
+      "steiner inellipse"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Director circle",
+    "tier": "deep_cut",
+    "detail": "Locus of points from which tangents to a central conic are perpendicular.",
+    "aliases": [
+      "orthoptic circle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Orthoptic circle",
+    "tier": "deep_cut",
+    "detail": "Circle of perpendicular tangencies to an ellipse or hyperbola.",
+    "aliases": [
+      "director circle of conic"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Frégier point",
+    "tier": "krillion",
+    "detail": "Point through which chords perpendicular at a fixed point of a conic pass after involution.",
+    "aliases": [
+      "fregier point"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Nine-point conic",
+    "tier": "deep_cut",
+    "detail": "Conic through the midpoints and diagonal points associated with four points.",
+    "aliases": [
+      "nine point conic"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Eleven-point conic",
+    "tier": "krillion",
+    "detail": "Conic through centers and midpoints associated with a complete quadrilateral.",
+    "aliases": [
+      "eleven point conic"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Conic through five points",
+    "tier": "rare",
+    "detail": "Five general points determine a unique conic, a basic projective tool.",
+    "aliases": [
+      "five point conic"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Cayley-Bacharach theorem",
+    "tier": "deep_cut",
+    "detail": "Two cubics through eight points force the ninth common point on every cubic through them.",
+    "aliases": [
+      "cayley bacharach"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Chasles' theorem",
+    "tier": "deep_cut",
+    "detail": "If two cubics meet in nine points, any cubic through eight passes through the ninth.",
+    "aliases": [
+      "chasles theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Carnot conic theorem",
+    "tier": "deep_cut",
+    "detail": "Criterion relating six side-line intersection points lying on a conic.",
+    "aliases": [
+      "carnot conic"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Desargues involution theorem",
+    "tier": "rare",
+    "detail": "A complete quadrilateral cuts an involution on every line not through its vertices.",
+    "aliases": [
+      "desargues involution",
+      "dit"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Projective involution",
+    "tier": "deep_cut",
+    "detail": "An involutive projectivity on a line or conic, often used in moving-points proofs.",
+    "aliases": [
+      "involution"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Cross ratio",
+    "tier": "schooler",
+    "detail": "Projectively invariant ratio of four collinear or concurrent objects.",
+    "aliases": [
+      "crossratio"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Harmonic division",
+    "tier": "schooler",
+    "detail": "Four collinear points with cross ratio minus one.",
+    "aliases": [
+      "harmonic range"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Complete quadrangle",
+    "tier": "deep_cut",
+    "detail": "Four points and all six joining lines, dual to a complete quadrilateral.",
+    "aliases": [
+      "quadrangle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Diagonal triangle",
+    "tier": "deep_cut",
+    "detail": "Triangle formed by the three diagonal points of a complete quadrangle.",
+    "aliases": [
+      "diagonal points triangle"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Polar reciprocation",
+    "tier": "rare",
+    "detail": "Duality exchanging points and lines with respect to a conic.",
+    "aliases": [
+      "reciprocation"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "La Hire's theorem",
+    "tier": "deep_cut",
+    "detail": "If a point lies on the polar of another, then the second lies on the polar of the first.",
+    "aliases": [
+      "la hire"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Pole-polar chase",
+    "tier": "rare",
+    "detail": "Repeated use of La Hire and polarity to transfer incidence relations.",
+    "aliases": [
+      "polar chase"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Degenerate conic method",
+    "tier": "deep_cut",
+    "detail": "Treat pairs of lines or repeated lines as conics in Cayley-Bacharach arguments.",
+    "aliases": [
+      "degenerate conic"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Isoptic cubic",
+    "tier": "deep_cut",
+    "detail": "Locus of points seeing a segment or circle-pair under equal angles, used as a sweeping curve.",
+    "aliases": [
+      "isoptic method"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Circular points at infinity",
+    "tier": "deep_cut",
+    "detail": "The two complex points through which every circle passes in projective geometry.",
+    "aliases": [
+      "circular points"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Absolute involution",
+    "tier": "krillion",
+    "detail": "Involution conjugating directions through the circular points, encoding perpendicularity projectively.",
+    "aliases": [
+      "absolute"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Line at infinity",
+    "tier": "rare",
+    "detail": "Projective line whose intersections encode parallelism and directions.",
+    "aliases": [
+      "infinity line"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Midpoint-parallel lemma",
+    "tier": "schooler",
+    "detail": "A line through a side midpoint parallel to another side bisects the third side.",
+    "aliases": [
+      "midpoint lemma"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Varignon theorem",
+    "tier": "schooler",
+    "detail": "Side midpoints of any quadrilateral form a parallelogram.",
+    "aliases": [
+      "varignon"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Euler quadrilateral theorem",
+    "tier": "deep_cut",
+    "detail": "Parallelogram law relating squares of sides and diagonals in a quadrilateral.",
+    "aliases": [
+      "euler quadrilateral law"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Brahmagupta configuration",
+    "tier": "deep_cut",
+    "detail": "In an orthodiagonal cyclic quadrilateral, the perpendicular from an intersection point bisects the opposite side.",
+    "aliases": [
+      "brahmagupta theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Pitot theorem",
+    "tier": "schooler",
+    "detail": "In a tangential quadrilateral, sums of lengths of opposite sides are equal.",
+    "aliases": [
+      "pitot"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Urquhart theorem",
+    "tier": "krillion",
+    "detail": "Equality of two broken-line lengths in a configuration often called the most elementary theorem of Euclidean geometry.",
+    "aliases": [
+      "urquhart"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Fuss theorem",
+    "tier": "deep_cut",
+    "detail": "Relation among inradius, circumradius, and center distance in a bicentric quadrilateral.",
+    "aliases": [
+      "fuss"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Newton theorem for tangential quadrilaterals",
+    "tier": "deep_cut",
+    "detail": "The incenter of a tangential quadrilateral lies on its Newton line.",
+    "aliases": [
+      "newton tangential theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Poncelet closure theorem",
+    "tier": "deep_cut",
+    "detail": "A polygonal chain inscribed in one conic and circumscribed about another closes universally if once.",
+    "aliases": [
+      "poncelet porism"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Bicentric porism",
+    "tier": "deep_cut",
+    "detail": "Poncelet closure specialized to triangles or quadrilaterals between incircle and circumcircle.",
+    "aliases": [
+      "bicentric closure"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Incentral triangle",
+    "tier": "krillion",
+    "detail": "Triangle whose vertices are the incenters of triangles adjacent to a complete quadrilateral.",
+    "aliases": [
+      "incentral"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Circumcenter reflection lemma",
+    "tier": "rare",
+    "detail": "Reflections of the circumcenter in the sides are tied to perpendicular bisectors and nine-point geometry.",
+    "aliases": [
+      "circumcenter reflection"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Altitude midpoint lemma",
+    "tier": "rare",
+    "detail": "Useful equal lengths and midpoints appearing along altitudes in acute triangles.",
+    "aliases": [
+      "altitude midpoint"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "External angle-bisector lemma",
+    "tier": "schooler",
+    "detail": "External bisector divides the opposite side-line in the ratio of adjacent sides.",
+    "aliases": [
+      "external bisector theorem"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Internal angle-bisector configuration",
+    "tier": "schooler",
+    "detail": "Internal bisector gives side ratios and meets the circumcircle at an arc midpoint.",
+    "aliases": [
+      "angle bisector configuration"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Arc-midpoint incenter lemma",
+    "tier": "schooler",
+    "detail": "The midpoint of arc BC is equidistant from B, C, and the incenter.",
+    "aliases": [
+      "arc midpoint lemma",
+      "fact five arc"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Equal tangents lemma",
+    "tier": "schooler",
+    "detail": "Tangents drawn to a circle from one external point have equal lengths.",
+    "aliases": [
+      "equal tangents"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Two-tangent configuration",
+    "tier": "schooler",
+    "detail": "Equal tangent lengths plus radii to contact points create congruent right triangles.",
+    "aliases": [
+      "two tangent lemma"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Incircle touchpoint lengths",
+    "tier": "schooler",
+    "detail": "Side tangent lengths are s-a, s-b, and s-c in a triangle.",
+    "aliases": [
+      "touchpoint length lemma"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Excircle touchpoint lengths",
+    "tier": "rare",
+    "detail": "Excircle tangency positions are expressed in semiperimeter pieces.",
+    "aliases": [
+      "excircle lengths"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Homothety at incircle",
+    "tier": "deep_cut",
+    "detail": "Incircle and excircle tangency points often line up through a homothety or reflection.",
+    "aliases": [
+      "incircle excircle homothety"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "A-excircle tangency lemma",
+    "tier": "deep_cut",
+    "detail": "Tangency and arc relations involving the A-excircle and angle bisectors.",
+    "aliases": [
+      "a excircle lemma"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Cevian perpendicularity lemma",
+    "tier": "deep_cut",
+    "detail": "Trigonometric or Carnot-style criterion for perpendicular cevians.",
+    "aliases": [
+      "perpendicular cevian lemma"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Ratio lemma",
+    "tier": "schooler",
+    "detail": "In triangle ABC, a cevian AD divides BC in a ratio determined by sines of angles at A.",
+    "aliases": [
+      "trig ratio lemma"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Generalized angle bisector theorem",
+    "tier": "rare",
+    "detail": "Ratio form for an arbitrary cevian using adjacent side lengths and sine ratios.",
+    "aliases": [
+      "generalized bisector ratio"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Sine rule chase",
+    "tier": "schooler",
+    "detail": "Relate lengths in several triangles through common angles and the sine rule.",
+    "aliases": [
+      "sine rule method"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Cosine rule bash",
+    "tier": "schooler",
+    "detail": "Use the cosine rule repeatedly to convert geometric constraints into algebra.",
+    "aliases": [
+      "cosine rule method"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Stewart length bash",
+    "tier": "schooler",
+    "detail": "Stewart's theorem computes a cevian length from side and segment lengths.",
+    "aliases": [
+      "stewart"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Median length formula",
+    "tier": "schooler",
+    "detail": "Apollonius's formula computes a median from the three side lengths.",
+    "aliases": [
+      "apollonius median formula"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Angle-chasing diagram reconstruction",
+    "tier": "rare",
+    "detail": "Infer hidden cyclic or tangent structure after constructing accurate auxiliary points.",
+    "aliases": [
+      "diagram reconstruction"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Invert the radius",
+    "tier": "deep_cut",
+    "detail": "Choose inversion radius to simplify two circle radii or a tangent length.",
+    "aliases": [
+      "inversion radius choice"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "sqrt(bc) inversion",
+    "tier": "schooler",
+    "detail": "Inversion of radius sqrt(bc) centered at A swapping B and C in triangle problems.",
+    "aliases": [
+      "sqrt bc inversion"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Inversion distance formula",
+    "tier": "rare",
+    "detail": "Formula for distances between images under inversion in terms of original distances and powers.",
+    "aliases": [
+      "inverse distance formula"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Complex unit-circle setup",
+    "tier": "schooler",
+    "detail": "Place the circumcircle as the unit circle so conjugates of points on it become reciprocal.",
+    "aliases": [
+      "unit circle complex bash"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Complex foot formula",
+    "tier": "deep_cut",
+    "detail": "Formula for the foot of a perpendicular or chord intersections in unit-circle complex coordinates.",
+    "aliases": [
+      "complex foot"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Barycentric circle equation",
+    "tier": "deep_cut",
+    "detail": "Use the standard circle equation in normalized barycentric coordinates.",
+    "aliases": [
+      "bary circle equation"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Barycentric perpendicularity test",
+    "tier": "deep_cut",
+    "detail": "Direction vectors in barycentrics are perpendicular under the appropriate metric formula.",
+    "aliases": [
+      "bary perpendicularity"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Trilinear polarity computation",
+    "tier": "deep_cut",
+    "detail": "Compute tripolars and perspectors algebraically in trilinear coordinates.",
+    "aliases": [
+      "trilinear computation"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Moving-point parameterization",
+    "tier": "rare",
+    "detail": "Parameterize a line or circle locus and verify a projective relation by polynomial degree.",
+    "aliases": [
+      "parametrize moving point"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Tethered moving points",
+    "tier": "deep_cut",
+    "detail": "Use linked moving points and check fixed projective dependencies at a few positions.",
+    "aliases": [
+      "tethered points"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Projective geometry finiteness check",
+    "tier": "deep_cut",
+    "detail": "A projective identity follows after checking sufficiently many distinct positions.",
+    "aliases": [
+      "projective degree argument"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Analytic geometry brute force",
+    "tier": "schooler",
+    "detail": "Assign coordinates and clear denominators until the desired incidence is polynomial algebra.",
+    "aliases": [
+      "analytic bash"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Vector rotation operator",
+    "tier": "rare",
+    "detail": "Encode rotations by multiplication with a vector or complex rotation factor.",
+    "aliases": [
+      "rotation operator"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Complex spiral center formula",
+    "tier": "deep_cut",
+    "detail": "Formula for the center of a spiral similarity carrying one complex segment to another.",
+    "aliases": [
+      "complex spiral similarity"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  },
+  {
+    "canonical": "Real locus interpolation",
+    "tier": "deep_cut",
+    "detail": "Infer a geometric identity by checking that an analytic expression vanishes on enough configurations.",
+    "aliases": [
+      "locus interpolation"
+    ],
+    "source": "classical Euclidean-geometry literature, ETC/Gibert terminology, and olympiad geometry handouts"
+  }
+]

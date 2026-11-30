@@ -16,25 +16,30 @@ def parse_page(path):
     msc = re.findall(r'name="DC.Subject" scheme="MSC_2000" content="([^"]+)"', raw)
     m = re.search(r"<h1[^>]*>(.*?)</h1>", raw, re.S)
     title = re.sub(r"<[^>]+>", "", m.group(1)).strip() if m else path.stem
-    # content area: paragraphs; merge inline math alt text in place of images
-    # replace <img ... alt="MATH"> with the alt text inline
+
     def img_repl(mm):
         a = re.search(r'alt="([^"]*)"', mm.group(0))
         if a:
             return " " + htmllib.unescape(a.group(1)).strip() + " "
         return " "
-    body = re.sub(r"<img[^>]*>", img_repl, raw)
-    paras = re.findall(r"<p[^>]*>(.*?)</p>", body, re.S)
-    texts = []
-    for p in paras:
-        t = re.sub(r"<[^>]+>", "", p)
-        t = htmllib.unescape(t)
-        t = re.sub(r"\s+", " ", t).strip()
-        if len(t) > 40 and not t.startswith("Algebra Applied Mathematics"):
-            texts.append(t)
-        if len(texts) >= 3:
-            break
-    return {"subjects": subs, "msc": msc, "title": title, "paras": texts}
+
+    # the statement lives right after the H1 inside the entry content
+    content = ""
+    m2 = re.search(r"</h1>(.{0,9000}?)(?:See also|References|Weisstein,|\bCITE THIS PAGE\b)", raw, re.S)
+    if m2:
+        chunk = m2.group(1)
+        chunk = re.sub(r"<script.*?</script>", " ", chunk, flags=re.S)
+        chunk = re.sub(r"<style.*?</style>", " ", chunk, flags=re.S)
+        chunk = re.sub(r"<img[^>]*>", img_repl, chunk)
+        txt = re.sub(r"<[^>]+>", " ", chunk)
+        txt = htmllib.unescape(txt)
+        txt = re.sub(r"\s+", " ", txt).strip()
+        # drop leading slug (the page name repeated) and nav junk
+        txt = re.sub(r"^" + re.escape(path.stem) + r"\s*", "", txt)
+        txt = re.sub(r"^Download Wolfram Notebook\s*", "", txt)
+        content = txt.strip()
+    return {"subjects": subs, "msc": msc, "title": title, "content": content,
+            "paras": [content]}
 
 
 def main():

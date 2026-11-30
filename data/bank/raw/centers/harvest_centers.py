@@ -172,7 +172,7 @@ RECIPE_PATTERNS = [
     r"^TRIPOLE\b", r"^TRIPOLAR\b", r"^POLE OF\b", r"^PIVOT OF\b", r"^EIGENCENTER OF\b",
     r"^(?:SUM|DIFFERENCE) OF\b", r"^RADICAL\s+(?:CENTER|TRACE)\b", r"^SINGULAR FOCUS OF THE CUBIC\b",
     r"\bHARMONIC TRACE\b", r"^CENTER OF BISECTING CIRCLE\b", r"^CENTER OF OSCULATING CIRCLE\b",
-    r"^CENTER OF LOCUS\b", r"^POINT AT INFINITY OF\b", r"^INSIMIL", r"^EXSIMIL",
+    r"^CENTER OF LOCUS\b", r"^POINT AT INFINITY OF\b", r"\b[DE]?[IX]?NS?IMILICENTER\b", r"\bEXSIMILICENTER\b",
     r"^(?:ALTIMEDIAL|ANTI-ALTIMEDIAL|ADJUNCT ANTI-ALTIMEDIAL)\b", r"\bCOLLINEATION IMAGE\b",
 ]
 RECIPE_RE = re.compile("|".join("(?:%s)" % p for p in RECIPE_PATTERNS), re.I)
@@ -216,6 +216,10 @@ def classify(c):
         return False, "arithmetic parameter expression rather than a compact name"
     if re.match(r"^(?:EXTERNAL|INTERNAL) SEVEN CIRCLES POINT OF\b", u):
         return False, "generated circle-configuration construction"
+    if re.match(r"^\d+(?:ST|ND|RD|TH) IMAGINARY FOCUS\b", u):
+        return False, "imaginary focus, not an ordinary real triangle center"
+    if "SIMILICENTER" in u:
+        return False, "center-of-similitude construction"
     # Very short center-of-a-named-object descriptions are admitted by the assignment; long ones are not.
     if DESCRIPTIVE_START.match(u):
         if len(u) <= 40 and not re.search(r"\b(THESE|TRILINEAR SQUARE|BICEVIAN|GPC|HEX\d+)\b", u):
@@ -379,6 +383,18 @@ def make_aliases(n, canon, supplied):
         add(compact_math_alias(canon))
     for x in descriptive_short_aliases(canon):
         add(x)
+    if len(canon) > 32 and canon.endswith(" Point"):
+        add(canon[:-6] + " pt")
+    m = re.match(r"^(\d+(?:st|nd|rd|th)) Hatzipolakis-Moses Trisector Triangles Perspector$", canon)
+    if m:
+        add(m.group(1) + " Hatzipolakis-Moses trisector")
+    if canon == "Hung-Lozada-Hatzipolakis-Moses-Euler Point":
+        add("Hung-Lozada-Hatzipolakis pt")
+    if canon == "Hatzipolakis-Montesdeoca-Euler-Pedal Point":
+        add("Hatzipolakis-Montesdeoca pt")
+    m = re.match(r"^(\d+(?:st|nd|rd|th)) Hatzipolakis-García Capitán-Moses-Euler Point$", canon)
+    if m:
+        add(m.group(1) + " Hatzipolakis-García-Moses pt")
     # Only use compressed eponymous shorthand when every ordinary form is too long.
     if min(len(x) for x in [canon] + aliases) > 32:
         add(compressed_alias(canon))
@@ -454,7 +470,7 @@ def ordinal_number(canon):
 def tier_for(n, canon):
     # Encyclopaedia-only very high ordinal families are the natural special-prize tail.
     onum = ordinal_number(canon)
-    if onum >= 75 and re.search(r"(Hatzipolakis-Moses-Euler|Tran Viet Hung-Lozada)", canon, re.I):
+    if onum >= 90 and re.search(r"(Hatzipolakis-Moses-Euler|Tran Viet Hung-Lozada)", canon, re.I):
         return "krillion"
     if n >= 73000 or n in {4550, 40140, 72471, 72483, 73295}:
         return "krillion"

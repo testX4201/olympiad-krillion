@@ -165,6 +165,14 @@ SUBJECT_OVERRIDES = {
     # combinatorial results misfiled under geometry categories
     "Szemerédi–Trotter theorem": "combo", "Tutte homotopy theorem": "combo",
     "Whitney's planarity criterion": "combo", "Boolean Pythagorean triples problem": "combo",
+    # algebraic number theory -> nt
+    "Dirichlet's unit theorem": "nt", "Hasse's theorem on elliptic curves": "nt",
+    "Mordell–Weil theorem": "nt", "Albert–Brauer–Hasse–Noether theorem": "nt",
+    "Hasse–Arf theorem": "nt", "Herbrand–Ribet theorem": "nt", "Neukirch–Uchida theorem": "nt",
+    "Grunwald–Wang theorem": "nt", "Hasse norm theorem": "nt", "Kronecker–Weber theorem": "nt",
+    "Ankeny–Artin–Chowla congruence": "nt", "Brumer bound": "nt",
+    "Ferrero–Washington theorem": "nt", "Honda–Tate theorem": "nt",
+    "Weil conjectures": "nt", "Deuring–Heilbronn phenomenon": "nt",
 }
 
 # ---------- extra prompts an entry should ALSO appear in ----------
@@ -238,6 +246,122 @@ DETAIL = {
     "Four vertex theorem": "Every simple closed smooth plane curve has at least four vertices (local extrema of curvature).",
     "Steinitz's theorem": "A graph is the edge graph of a convex polyhedron iff it is planar and 3-connected.",
 }
+
+# --- algebra pass ---
+EXCLUDE.update({
+    # algorithms
+    "Abramov's algorithm": "algo", "Bareiss algorithm": "algo", "Bartels–Stewart algorithm": "algo",
+    "Berlekamp's algorithm": "algo", "Berlekamp–Rabin algorithm": "algo", "Berlekamp–Welch algorithm": "algo",
+    "Berlekamp–Zassenhaus algorithm": "algo", "Birkhoff algorithm": "algo", "Buchberger's algorithm": "algo",
+    "Cantor–Zassenhaus algorithm": "algo", "Damm algorithm": "algo", "Faddeev–LeVerrier algorithm": "algo",
+    "FGLM algorithm": "algo", "Freivalds' algorithm": "algo", "Gosper's algorithm": "algo",
+    "Index calculus algorithm": "algo", "Knuth–Eve algorithm": "algo", "Lindsey–Fox algorithm": "algo",
+    "Matrix multiplication algorithm": "algo", "Minimum degree algorithm": "algo", "Neville's algorithm": "algo",
+    "P-group generation algorithm": "algo", "Pollard's kangaroo algorithm": "algo",
+    # objects / concepts / theories / problems
+    "Additive identity": "obj", "Adjoint functors": "obj", "Arakelov theory": "obj",
+    "Bass–Serre theory": "obj", "Bauerian extension": "obj", "Cohen–Macaulay ring": "obj",
+    "Composition series": "obj", "Conjugacy problem": "gen", "Burnside problem": "gen",
+    "Cubic surface": "obj", "Diffie–Hellman problem": "gen", "Discrete series representation": "obj",
+    "Embedding problem": "gen", "Euler characteristic": "obj", "Finitely generated abelian group": "obj",
+    "Formula": "gen", "Free Lie algebra": "obj", "Group action": "obj", "Group isomorphism problem": "gen",
+    "Height": "obj", "Hidden subgroup problem": "gen", "Hurwitz space": "obj", "Identity": "gen",
+    "Identity component": "obj", "Image": "obj", "Injective module": "obj", "Inverse Galois problem": "gen",
+    "Isogeny": "obj", "Isomorphism problem of Coxeter groups": "gen", "Jordan algebra": "obj",
+    "Kernel": "obj", "Kurosh problem": "gen", "Laws of form": "notthm",
+    "Linear complementarity problem": "gen", "Matrix mortality problem": "gen",
+    "Mixed linear complementarity problem": "gen", "Moufang loop": "obj", "Multiplicity theory": "obj",
+    "Nested radical": "obj", "Nielsen theory": "obj", "Orthogonal Procrustes problem": "gen",
+    "Polynomial identity ring": "obj", "Polynomial identity testing": "gen", "Primary decomposition": "obj",
+    "Puiseux series": "obj", "Pythagorean field": "obj", "Quadratic eigenvalue problem": "gen",
+    "Quartic equation": "obj", "Hilbert's fifth problem": "gen", "Hilbert's fourteenth problem": "gen",
+    "Hilbert's thirteenth problem": "gen", "Hilbert's fifth": "gen",
+    "Homological conjectures in commutative algebra": "gen", "Isomorphism theorems": "gen",
+    "Brauer's three main theorems": "gen", "Basic theorems in algebraic K-theory": "gen",
+    "Prüfer theorems": "gen-check", "Hawkins-Simon condition": "gen",
+    # open conjectures (algebra-flavored)
+    "Andrews–Curtis conjecture": "conj", "Arthur's conjectures": "conj", "Bass–Quillen conjecture": "conj",
+    "Baum–Connes conjecture": "conj", "Brauer's k(B) conjecture": "conj", "Carlitz–Wan conjecture": "conj",
+    "Crouzeix's conjecture": "conj", "Dade's conjecture": "conj", "Demazure conjecture": "conj",
+    "Determinantal conjecture": "conj", "Dixmier conjecture": "conj", "Eilenberg–Ganea conjecture": "conj",
+    "Farrell–Jones conjecture": "conj", "Goncharov conjecture": "conj", "Gras conjecture": "conj",
+    "Gudkov's conjecture": "conj", "Halperin conjecture": "conj", "Hanna Neumann conjecture": "conj",
+    "Herzog–Schönheim conjecture": "conj", "Hilbert–Smith conjecture": "conj", "Hodge conjecture": "conj",
+    "Jacobian conjecture": "conj", "Jacobson's conjecture": "conj", "Kaplansky's conjectures": "conj",
+    "Karoubi conjecture": "conj", "Kneser–Tits conjecture": "conj", "Köthe conjecture": "conj",
+    "Lange's conjecture": "conj", "Lovász conjecture": "conj", "McKay conjecture": "conj",
+    "Monomial conjecture": "conj", "N! conjecture": "conj", "Nagata's conjecture": "conj",
+    "Nakayama's conjecture": "conj", "Milnor conjecture": "conj-keep",
+    "Ahlfors measure conjecture": "conj",
+    # algebraic topology / homotopy theory (not algebra for this game)
+    "Borsuk–Ulam theorem": "inbank-combo", "Brown's representability theorem": "field",
+    "Dold–Kan correspondence": "field", "Dold–Thom theorem": "field", "Eilenberg–Zilber theorem": "field",
+    "Excision theorem": "field", "Freudenthal suspension theorem": "field", "Hairy ball theorem": "field",
+    "Homotopy excision theorem": "field", "Hopf theorem": "field", "Hopf–Whitney theorem": "field",
+    "Hurewicz theorem": "field", "Invariance of domain": "field", "Kan–Thurston theorem": "field",
+    "Künneth theorem": "field", "Landweber exact functor theorem": "field", "Lefschetz fixed-point theorem": "field",
+    "Poincaré duality": "field", "Hahn–Banach theorem": "field", "Kuiper's theorem": "field",
+    "Hattori–Stong theorem": "field", "Ahlfors finiteness theorem": "field",
+    "Mitchell's embedding theorem": "field", "Eilenberg–Watts theorem": "field",
+})
+
+# algebra promotions
+TIER.update({
+    "Abel–Ruffini theorem": "schooler", "Cayley–Hamilton theorem": "schooler",
+    "Cramer's rule": "schooler", "De Morgan's laws": "schooler",
+    "Fundamental theorem of Galois theory": "rare", "Hilbert's basis theorem": "rare",
+    "Hilbert's syzygy theorem": "rare", "Hilbert's theorem 90": "rare",
+    "Kronecker–Weber theorem": "rare", "Maschke's theorem": "rare", "Nakayama's lemma": "rare",
+    "Noether normalization lemma": "rare", "Primitive element theorem": "rare",
+    "Lüroth's theorem": "rare", "Ping-pong lemma": "rare", "Nielsen–Schreier theorem": "rare",
+    "Farkas' lemma": "rare", "Frobenius reciprocity": "rare", "Polarization identity": "rare",
+    "Freshman's dream": "rare", "Sophie Germain's identity": "rare",
+    "Cassini and Catalan identities": "rare", "Euler's identity": "too_clever",
+    "Quadratic formula": "schooler", "Binomial theorem": "schooler",
+    "Dimension theorem for vector spaces": "rare", "Correspondence theorem": "rare",
+    "Fitting lemma": "deep_cut", "Five lemma": "rare", "Snake lemma": "rare",
+    "Krivine–Stengle Positivstellensatz": "deep_cut",
+    "Feit–Thompson theorem": "rare", "Classification of finite simple groups": "rare",
+    "Gromov's theorem on groups of polynomial growth": "rare",
+    "Bézout's theorem": "rare", "Max Noether's theorem on curves": "deep_cut",
+    "Mordell–Weil theorem": "rare", "Ax–Grothendieck theorem": "deep_cut",
+    "Matsusaka's big theorem": "krillion", "Hudde's rules": "krillion",
+    "Maximum-Minimums identity": "krillion",
+})
+
+ALIASES.update({
+    "Abel–Ruffini theorem": ["Abel's impossibility theorem", "Abel-Ruffini"],
+    "Cayley–Hamilton theorem": ["Cayley-Hamilton"],
+    "Kronecker–Weber theorem": ["Kronecker-Weber"],
+    "Classification of finite simple groups": ["CFSG", "Enormous theorem"],
+    "Feit–Thompson theorem": ["Odd order theorem", "Feit-Thompson"],
+    "Freshman's dream": ["Freshman's binomial theorem", "Child's binomial theorem"],
+    "Ping-pong lemma": ["Table tennis lemma", "Klein bottle criterion"],
+    "Cassini and Catalan identities": ["Cassini's identity", "Catalan's identity", "Simson's identity"],
+    "Euler's identity": ["Euler identity", "e^(i*pi) + 1 = 0"],
+    "Krivine–Stengle Positivstellensatz": ["Positivstellensatz", "Stengle's Positivstellensatz"],
+    "Primitive element theorem": ["Theorem of the primitive element"],
+    "Mordell–Weil theorem": ["Mordell-Weil"],
+})
+
+DETAIL.update({
+    "Abel–Ruffini theorem": "There is no general algebraic solution by radicals to polynomial equations of degree five or higher.",
+    "Cayley–Hamilton theorem": "Every square matrix satisfies its own characteristic polynomial equation.",
+    "Cramer's rule": "Solves a linear system Ax=b with invertible A as ratios of determinants: x_i = det(A_i)/det(A).",
+    "Kronecker–Weber theorem": "Every finite abelian extension of the rationals is contained in a cyclotomic field.",
+    "Feit–Thompson theorem": "Every finite group of odd order is solvable.",
+    "Freshman's dream": "In characteristic p, (x+y)^p = x^p + y^p (and the joking name for the common error).",
+    "Ping-pong lemma": "Two group elements acting on disjoint ping-pong subsets of a set generate a free subgroup.",
+    "Cassini and Catalan identities": "For consecutive Fibonacci numbers, F(n-1)F(n+1) - F(n)^2 = (-1)^n (Cassini) and its generalization (Catalan).",
+    "Farkas' lemma": "Exactly one of these holds: b is a nonnegative combination of rows of A, or a separating hyperplane exists.",
+    "Polarization identity": "An inner product is determined by its induced norm, e.g. <x,y> = (|x+y|^2 - |x-y|^2)/4 in real spaces.",
+    "Hilbert's basis theorem": "If R is Noetherian, then so is the polynomial ring R[x].",
+    "Nakayama's lemma": "If M is finitely generated over a ring and IM = M for an ideal I in the Jacobson radical, then M = 0.",
+    "Lüroth's theorem": "Every intermediate field between K and K(t) purely transcendental over K is itself a simple transcendental extension.",
+    "Maschke's theorem": "For a finite group G and field of characteristic not dividing |G|, every representation is completely reducible.",
+    "Primitive element theorem": "Every finite separable field extension is simple: it can be generated by a single element.",
+    "Noether normalization lemma": "Every finitely generated algebra over a field is integral over a polynomial subring.",
+})
 
 # ---------- canonical-name overrides (keep disambiguators, fix names) ----------
 CANON_OVERRIDES = {
