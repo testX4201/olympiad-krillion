@@ -286,6 +286,22 @@
         "hamming code hats"
       ],
       "detail": "Line of prisoners guessing their own hat color — parity or Hamming codes save almost everyone!"
+    },
+    {
+      "canonical": "Monty Hall Problem",
+      "tier": "plankton",
+      "aliases": [
+        "monty hall"
+      ],
+      "detail": "Switching doors after a goat is revealed doubles your chance of winning the car to 2/3!"
+    },
+    {
+      "canonical": "Nim",
+      "tier": "too_clever",
+      "aliases": [
+        "game of nim"
+      ],
+      "detail": "Classic impartial stone-heap game solved completely by bitwise XOR (Bouton 1901)."
     }
   ]
 }
