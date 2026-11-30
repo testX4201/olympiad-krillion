@@ -319,6 +319,24 @@
         "mixing variables"
       ],
       "detail": "Hold u = a+b+c and v = ab+bc+ca fixed while sliding w = abc to its extreme (two variables equal or one = 0)!"
+    },
+    {
+      "canonical": "SOS (Sum of Squares)",
+      "tier": "too_clever",
+      "aliases": [
+        "sos",
+        "sum of squares"
+      ],
+      "detail": "Writing an inequality as ∑ S_a (b − c)² ≥ 0!"
+    },
+    {
+      "canonical": "Apply AM-GM",
+      "tier": "plankton",
+      "aliases": [
+        "am-gm",
+        "am gm"
+      ],
+      "detail": "Bounding a sum below by a geometric mean (or splitting terms with weights)!"
     }
   ]
 }

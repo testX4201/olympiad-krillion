@@ -280,6 +280,22 @@
         "bernoulli equation"
       ],
       "detail": "Fluid dynamics energy conservation P + ½ρv² + ρgh = const (and also the Bernoulli ODE y' + P(x)y = Q(x)y^n)."
+    },
+    {
+      "canonical": "Sine-Gordon Equation",
+      "tier": "schooler",
+      "aliases": [
+        "sine-gordon"
+      ],
+      "detail": "Nonlinear hyperbolic PDE u_tt − u_xx + sin u = 0 with soliton solutions!"
+    },
+    {
+      "canonical": "Yang-Mills Equations",
+      "tier": "too_clever",
+      "aliases": [
+        "yang-mills"
+      ],
+      "detail": "Non-abelian gauge field equations underlying the Standard Model of particle physics!"
     }
   ]
 }

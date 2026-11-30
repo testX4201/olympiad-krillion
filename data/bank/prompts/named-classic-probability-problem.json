@@ -251,6 +251,15 @@
         "random chord paradox"
       ],
       "detail": "Three natural ways to pick a random chord of a circle give probabilities 1/2, 1/3, and 1/4!"
+    },
+    {
+      "canonical": "100 Prisoners Problem",
+      "tier": "plankton",
+      "aliases": [
+        "100 prisoners",
+        "loop strategy"
+      ],
+      "detail": "Cycle-following strategy raises 100 prisoners' survival probability from 2⁻¹⁰⁰ to > 31%!"
     }
   ],
   "matchMode": "text"

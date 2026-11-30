@@ -255,6 +255,15 @@
         "voevodsky's theorem"
       ],
       "detail": "Conjecture in algebraic K-theory proved by Vladimir Voevodsky (1996 — Fields Medal 2002!)."
+    },
+    {
+      "canonical": "Serre's Conjecture (Quillen-Suslin Theorem)",
+      "tier": "schooler",
+      "aliases": [
+        "serre's conjecture",
+        "quillen-suslin theorem"
+      ],
+      "detail": "Every finitely generated projective module over a polynomial ring k[x₁,…,xₙ] is free!"
     }
   ]
 }

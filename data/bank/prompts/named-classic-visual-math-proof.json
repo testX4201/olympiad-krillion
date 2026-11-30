@@ -313,6 +313,50 @@
         "napoleon triangles"
       ],
       "detail": "Centers of equilateral triangles erected on the sides of ANY triangle ALWAYS form an equilateral triangle!"
+    },
+    {
+      "canonical": "Infinite Geometric Series (1/2 + 1/4 + … = 1)",
+      "tier": "plankton",
+      "aliases": [
+        "infinite geometric series",
+        "1/2 + 1/4 + 1/8"
+      ],
+      "detail": "Repeatedly halving a unit square visually proves 1/2 + 1/4 + 1/8 + … = 1!"
+    },
+    {
+      "canonical": "Triangular Numbers Visual Proof",
+      "tier": "plankton",
+      "aliases": [
+        "triangular numbers",
+        "1+2+...+n visual proof"
+      ],
+      "detail": "Gluing two n-staircases together forms an n × (n+1) rectangle!"
+    },
+    {
+      "canonical": "Law of Cosines Visual Proof",
+      "tier": "too_clever",
+      "aliases": [
+        "law of cosines"
+      ],
+      "detail": "Shearing and dissecting squares on the sides of an oblique triangle!"
+    },
+    {
+      "canonical": "Thales' Theorem Visual Proof",
+      "tier": "plankton",
+      "aliases": [
+        "thales' theorem",
+        "thales theorem"
+      ],
+      "detail": "Two isosceles triangles from the center give α + β = 90° in any semicircle!"
+    },
+    {
+      "canonical": "Circle Area by Rearrangement",
+      "tier": "plankton",
+      "aliases": [
+        "circle slices rectangle",
+        "area of a circle visual proof"
+      ],
+      "detail": "Slicing a circle into thin wedges and interleaving them into a πr × r rectangle!"
     }
   ]
 }

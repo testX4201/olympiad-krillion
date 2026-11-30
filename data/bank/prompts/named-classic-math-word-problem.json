@@ -293,6 +293,14 @@
         "mice on a square"
       ],
       "detail": "Four bugs at corners of a unit square chase each other clockwise — each spirals a total distance of EXACTLY 1!"
+    },
+    {
+      "canonical": "Boat Upstream / Downstream Problem",
+      "tier": "plankton",
+      "aliases": [
+        "boat upstream"
+      ],
+      "detail": "Effective speeds v + c downstream and v − c upstream!"
     }
   ]
 }

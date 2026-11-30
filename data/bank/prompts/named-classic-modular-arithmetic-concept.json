@@ -258,6 +258,15 @@
         "2^(p-1) = 1 mod p^2"
       ],
       "detail": "Ultra-rare prime where 2^{p−1} ≡ 1 (mod p²) — only 1093 and 3511 are known!"
+    },
+    {
+      "canonical": "Carmichael Function λ(n)",
+      "tier": "schooler",
+      "aliases": [
+        "carmichael function",
+        "carmichael lambda"
+      ],
+      "detail": "Smallest exponent m such that a^m ≡ 1 (mod n) for all gcd(a, n) = 1!"
     }
   ]
 }

@@ -288,6 +288,12 @@
         "non-continuous additive"
       ],
       "detail": "In a real-variable FE, check whether the equation actually forces boundedness/monotonicity to kill wild Hamel-basis solutions!"
+    },
+    {
+      "canonical": "Check Boundary Cases",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Testing n = 0, n = 1, degenerate triangles, and endpoints before submitting!"
     }
   ]
 }

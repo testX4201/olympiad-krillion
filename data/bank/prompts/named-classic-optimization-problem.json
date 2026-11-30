@@ -263,6 +263,30 @@
         "optimal control"
       ],
       "detail": "Generalized Euler-Lagrange principle for bang-bang optimal control (like landing a rocket on minimum fuel!)!"
+    },
+    {
+      "canonical": "Fermat Point Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "fermat-torricelli problem"
+      ],
+      "detail": "Minimize PA + PB + PC for a point P in the plane of triangle ABC!"
+    },
+    {
+      "canonical": "Minimum Spanning Tree Problem",
+      "tier": "plankton",
+      "aliases": [
+        "mst problem"
+      ],
+      "detail": "Connect all n vertices with minimum total edge weight (Kruskal / Prim)!"
+    },
+    {
+      "canonical": "Linear Programming Problem",
+      "tier": "plankton",
+      "aliases": [
+        "lp problem"
+      ],
+      "detail": "Optimize a linear objective subject to linear inequalities (Simplex method)!"
     }
   ]
 }

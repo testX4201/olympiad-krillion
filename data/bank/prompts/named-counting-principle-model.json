@@ -208,6 +208,15 @@
         "symmetry argument"
       ],
       "detail": "Exploiting equivalence under permutations or rotations to simplify counts."
+    },
+    {
+      "canonical": "Prüfer Code",
+      "tier": "too_clever",
+      "aliases": [
+        "prufer code",
+        "prufer sequence"
+      ],
+      "detail": "Bijection between labeled trees on n vertices and length-(n−2) sequences proving Cayley's n^{n−2}!"
     }
   ]
 }

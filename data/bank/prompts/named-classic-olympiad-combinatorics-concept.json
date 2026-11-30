@@ -268,6 +268,15 @@
         "k4-free bipartite"
       ],
       "detail": "Upper bound O(n^{2 − 1/s}) on edges in a K_{s,t}-free bipartite graph!"
+    },
+    {
+      "canonical": "Graph Coloring",
+      "tier": "plankton",
+      "aliases": [
+        "chromatic number",
+        "vertex coloring"
+      ],
+      "detail": "Assigning colors to vertices/edges with no monochromatic conflicts!"
     }
   ]
 }

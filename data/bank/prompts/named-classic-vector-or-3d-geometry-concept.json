@@ -283,6 +283,14 @@
         "ax + by + cz = d"
       ],
       "detail": "Ax + By + Cz = D for a plane with normal vector (A, B, C)."
+    },
+    {
+      "canonical": "Plane in 3D",
+      "tier": "plankton",
+      "aliases": [
+        "plane"
+      ],
+      "detail": "Flat 2D surface ax + by + cz = d with normal vector (a, b, c)!"
     }
   ]
 }

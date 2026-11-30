@@ -285,6 +285,16 @@
         "s-a s-b s-c duality"
       ],
       "detail": "Mapping triangle side lengths to dual triangle expressions to generate twin geometric inequalities automatically!"
+    },
+    {
+      "canonical": "Depressing the Cubic (x = t − b/3a)",
+      "tier": "too_clever",
+      "aliases": [
+        "depressing the cubic",
+        "depressed cubic",
+        "tschinhaus transformation"
+      ],
+      "detail": "Shifting x = t − b/(3a) kills the quadratic term of any cubic!"
     }
   ]
 }

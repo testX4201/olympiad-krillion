@@ -257,6 +257,14 @@
         "popoviciu"
       ],
       "detail": "For convex f, f(a)+f(b)+f(c)+3f((a+b+c)/3) ≥ 2[f((a+b)/2)+f((b+c)/2)+f((c+a)/2)]!"
+    },
+    {
+      "canonical": "pqr Method",
+      "tier": "too_clever",
+      "aliases": [
+        "pqr"
+      ],
+      "detail": "Expressing 3-variable symmetric inequalities via elementary symmetric sums p, q, r!"
     }
   ]
 }

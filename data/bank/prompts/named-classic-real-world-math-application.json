@@ -315,6 +315,15 @@
         "shannon limit"
       ],
       "detail": "Erdal Arıkan's polar codes mathematically achieve Claude Shannon's 1948 channel capacity bound in 5G phones!"
+    },
+    {
+      "canonical": "Public-Key Cryptography",
+      "tier": "plankton",
+      "aliases": [
+        "public key cryptography",
+        "rsa encryption"
+      ],
+      "detail": "Modular exponentiation, prime factorization, and elliptic curves securing the internet!"
     }
   ]
 }

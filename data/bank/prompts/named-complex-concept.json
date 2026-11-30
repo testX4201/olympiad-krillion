@@ -108,7 +108,8 @@
       "aliases": [
         "Cauchy-Riemann",
         "holomorphic",
-        "analytic function"
+        "analytic function",
+        "cr equations"
       ]
     },
     {
@@ -163,7 +164,9 @@
       "canonical": "Maximum Modulus Principle",
       "tier": "deep_cut",
       "detail": "A nonconstant holomorphic function cannot attain a local max of |f| in the interior.",
-      "aliases": []
+      "aliases": [
+        "mmp"
+      ]
     },
     {
       "canonical": "Rouché's Theorem",

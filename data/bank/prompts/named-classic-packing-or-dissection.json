@@ -267,6 +267,12 @@
         "malfatti's problem"
       ],
       "detail": "1803 problem of packing 3 circles of max total area inside a triangle — Malfatti's tangent-circles solution is NEVER optimal!"
+    },
+    {
+      "canonical": "Sphere Packing Problem",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Packing congruent spheres at maximum density (π/(3√2) in 3D, E₈ in 8D, Leech lattice in 24D)!"
     }
   ]
 }

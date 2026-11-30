@@ -274,6 +274,12 @@
         "e[x] = sum x p(x)"
       ],
       "detail": "E[X] = ∑ x · P(X = x) — probability-weighted average!"
+    },
+    {
+      "canonical": "Conditional Probability Formula",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "P(A | B) = P(A ∩ B) / P(B) when P(B) > 0!"
     }
   ]
 }
