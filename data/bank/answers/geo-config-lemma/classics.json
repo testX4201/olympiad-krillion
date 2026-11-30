@@ -1,0 +1,50 @@
+[
+  {
+    "canonical": "Ceva's Theorem",
+    "tier": "plankton",
+    "aliases": [
+      "ceva theorem"
+    ],
+    "detail": "Three cevians AD, BE, CF concur iff (BD/DC)(CE/EA)(AF/FB) = 1!"
+  },
+  {
+    "canonical": "Menelaus's Theorem",
+    "tier": "plankton",
+    "aliases": [
+      "menelaus theorem"
+    ],
+    "detail": "Three points on the sidelines of ΔABC are collinear iff the signed ratio product equals −1!"
+  },
+  {
+    "canonical": "Pascal's Theorem",
+    "tier": "plankton",
+    "aliases": [
+      "pascal",
+      "pascal's hexagrammum mysticum"
+    ],
+    "detail": "Opposite sides of any inscribed hexagon meet at 3 collinear points on the Pascal Line!"
+  },
+  {
+    "canonical": "Desargues's Theorem",
+    "tier": "too_clever",
+    "aliases": [
+      "desargues theorem"
+    ],
+    "detail": "Two triangles are perspective from a point iff they are perspective from a line!"
+  },
+  {
+    "canonical": "Brianchon's Theorem",
+    "tier": "too_clever",
+    "aliases": [
+      "brianchon",
+      "brianchon theorem"
+    ],
+    "detail": "Projective dual of Pascal: main diagonals of any circumscribed hexagon concur!"
+  },
+  {
+    "canonical": "Radical Axis Theorem",
+    "tier": "plankton",
+    "aliases": [],
+    "detail": "The 3 pairwise radical axes of 3 circles concur at the Radical Center!"
+  }
+]
