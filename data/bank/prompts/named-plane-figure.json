@@ -141,6 +141,30 @@
       "aliases": [
         "Squircle"
       ]
+    },
+    {
+      "canonical": "Equilateral Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "regular triangle"
+      ],
+      "detail": "Triangle with three equal sides and three 60° angles."
+    },
+    {
+      "canonical": "Regular Pentagon",
+      "tier": "too_clever",
+      "aliases": [
+        "pentagon"
+      ],
+      "detail": "Five-sided regular polygon with 108° interior angles and golden-ratio diagonals."
+    },
+    {
+      "canonical": "Semicircle",
+      "tier": "plankton",
+      "aliases": [
+        "half circle"
+      ],
+      "detail": "Half of a disk bounded by a diameter and its semicircular arc."
     }
   ]
 }

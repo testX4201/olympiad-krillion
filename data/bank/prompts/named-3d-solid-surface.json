@@ -253,6 +253,38 @@
         "schwarz minimal surface"
       ],
       "detail": "Triply periodic minimal surface dividing 3D space into two congruent labyrinths."
+    },
+    {
+      "canonical": "Tetrahedron",
+      "tier": "plankton",
+      "aliases": [
+        "triangular pyramid"
+      ],
+      "detail": "Simplest Platonic solid: 4 triangular faces, 6 edges, 4 vertices."
+    },
+    {
+      "canonical": "Octahedron",
+      "tier": "too_clever",
+      "aliases": [
+        "regular octahedron"
+      ],
+      "detail": "Platonic solid with 8 equilateral triangular faces."
+    },
+    {
+      "canonical": "Dodecahedron",
+      "tier": "too_clever",
+      "aliases": [
+        "regular dodecahedron"
+      ],
+      "detail": "Platonic solid with 12 regular pentagonal faces."
+    },
+    {
+      "canonical": "Icosahedron",
+      "tier": "too_clever",
+      "aliases": [
+        "regular icosahedron"
+      ],
+      "detail": "Platonic solid with 20 equilateral triangular faces."
     }
   ]
 }

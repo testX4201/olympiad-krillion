@@ -186,6 +186,12 @@
       "tier": "krillion",
       "detail": "Catalan dual of the snub dodecahedron (60 pentagonal faces).",
       "aliases": []
+    },
+    {
+      "canonical": "Great Dodecahedron",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "One of the four non-convex Kepler-Poinsot regular star polyhedra."
     }
   ]
 }

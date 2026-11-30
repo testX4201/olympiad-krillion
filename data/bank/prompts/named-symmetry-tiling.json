@@ -188,6 +188,22 @@
       "aliases": [
         "Semiregular tiling"
       ]
+    },
+    {
+      "canonical": "Quasiperiodic Tiling",
+      "tier": "rare",
+      "aliases": [
+        "aperiodic tiling"
+      ],
+      "detail": "Ordered non-repeating tiling with long-range symmetry (like Penrose tilings)."
+    },
+    {
+      "canonical": "Regular Tessellation",
+      "tier": "plankton",
+      "aliases": [
+        "regular tiling"
+      ],
+      "detail": "Edge-to-edge tiling by a single regular polygon (triangles, squares, or hexagons)."
     }
   ]
 }
