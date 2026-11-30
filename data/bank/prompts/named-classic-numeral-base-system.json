@@ -1,0 +1,282 @@
+{
+  "id": "named-classic-numeral-base-system",
+  "title": "Name a classic number base, numeral system, or way of representing integers",
+  "scopeNote": "Number bases & representations (e.g. Binary, Decimal, Hexadecimal, Octal, Ternary, Balanced Ternary, Base 12, Base 60, Roman Numerals, Egyptian Fractions, Factorial Base, Zeckendorf, Gray Code, Continued Fraction).",
+  "placeholder": "e.g. Binary, Decimal, Hexadecimal, Octal, Ternary, Base 60, Roman Numerals, Balanced Ternary...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Decimal",
+      "tier": "plankton",
+      "aliases": [
+        "base 10",
+        "base-10",
+        "hindu-arabic numerals"
+      ],
+      "detail": "Base-10 positional system with digits 0–9 and the revolutionary invention of 0!"
+    },
+    {
+      "canonical": "Binary",
+      "tier": "plankton",
+      "aliases": [
+        "base 2",
+        "base-2"
+      ],
+      "detail": "Base-2 system of 0s and 1s powering every digital computer and Nim-sum!"
+    },
+    {
+      "canonical": "Hexadecimal",
+      "tier": "plankton",
+      "aliases": [
+        "hex",
+        "base 16",
+        "base-16"
+      ],
+      "detail": "Base-16 (0–9, A–F) — each hex digit packs exactly 4 binary bits!"
+    },
+    {
+      "canonical": "Octal",
+      "tier": "plankton",
+      "aliases": [
+        "base 8",
+        "base-8"
+      ],
+      "detail": "Base-8 (0–7) — each octal digit packs 3 binary bits (classic Unix chmod permissions!)!"
+    },
+    {
+      "canonical": "Ternary",
+      "tier": "plankton",
+      "aliases": [
+        "base 3",
+        "base-3",
+        "trinary"
+      ],
+      "detail": "Base-3 (0, 1, 2) — defines the Cantor Set (numbers with no 1s in base 3!)!"
+    },
+    {
+      "canonical": "Balanced Ternary",
+      "tier": "too_clever",
+      "aliases": [
+        "digits -1 0 1",
+        "bachet weight system"
+      ],
+      "detail": "Base-3 with digits {−1, 0, +1} — represents negative numbers WITHOUT a minus sign and solves Bachet's balance-scale puzzle!"
+    },
+    {
+      "canonical": "Duodecimal",
+      "tier": "plankton",
+      "aliases": [
+        "base 12",
+        "base-12",
+        "dozenal"
+      ],
+      "detail": "Base-12 (12 inches, 12 hours, 12 months) — clean fractions for 1/2, 1/3, 1/4, and 1/6!"
+    },
+    {
+      "canonical": "Sexagesimal",
+      "tier": "plankton",
+      "aliases": [
+        "base 60",
+        "base-60",
+        "babylonian numerals"
+      ],
+      "detail": "Ancient Babylonian base-60 — still lives in 60 seconds, 60 minutes, and 360 degrees!"
+    },
+    {
+      "canonical": "Vigesimal",
+      "tier": "too_clever",
+      "aliases": [
+        "base 20",
+        "base-20",
+        "mayan numerals"
+      ],
+      "detail": "Base-20 used by the Maya (and preserved in French 'quatre-vingts' = 4×20 and English 'four score'!)!"
+    },
+    {
+      "canonical": "Roman Numerals",
+      "tier": "plankton",
+      "aliases": [
+        "roman",
+        "i v x l c d m"
+      ],
+      "detail": "Additive/subtractive system I, V, X, L, C, D, M (Super Bowls, clock faces, and movie copyrights!)!"
+    },
+    {
+      "canonical": "Unary",
+      "tier": "plankton",
+      "aliases": [
+        "base 1",
+        "tally marks"
+      ],
+      "detail": "Simplest bijective counting system: n is written as n strokes!"
+    },
+    {
+      "canonical": "Scientific Notation",
+      "tier": "plankton",
+      "aliases": [
+        "standard form",
+        "a x 10^b"
+      ],
+      "detail": "Write huge or tiny numbers cleanly as m × 10^e (1 ≤ m < 10)!"
+    },
+    {
+      "canonical": "Egyptian Fractions",
+      "tier": "too_clever",
+      "aliases": [
+        "unit fractions",
+        "greedy egyptian fraction"
+      ],
+      "detail": "Write every rational as a sum of DISTINCT unit fractions 1/a + 1/b + … (Fibonacci's greedy algorithm!)!"
+    },
+    {
+      "canonical": "Continued Fraction",
+      "tier": "too_clever",
+      "aliases": [
+        "simple continued fraction"
+      ],
+      "detail": "[a_0; a_1, a_2, …] — gives the absolute BEST rational approximations (like 355/113 for π) and solves Pell's equation!"
+    },
+    {
+      "canonical": "Factorial Number System",
+      "tier": "too_clever",
+      "aliases": [
+        "factoradic",
+        "lehmer code",
+        "factorial base"
+      ],
+      "detail": "Mixed-radix place values 1!, 2!, 3!, … — puts 0..n!−1 in 1-to-1 bijection with all permutations of n items!"
+    },
+    {
+      "canonical": "Zeckendorf Representation",
+      "tier": "too_clever",
+      "aliases": [
+        "fibonacci base",
+        "fibonacci coding"
+      ],
+      "detail": "Every positive integer is a UNIQUE sum of non-consecutive Fibonacci numbers!"
+    },
+    {
+      "canonical": "Gray Code",
+      "tier": "too_clever",
+      "aliases": [
+        "reflected binary code"
+      ],
+      "detail": "Binary ordering where consecutive numbers differ in EXACTLY ONE bit (Hamiltonian cycle on the hypercube!)!"
+    },
+    {
+      "canonical": "Two's Complement",
+      "tier": "plankton",
+      "aliases": [
+        "twos complement",
+        "signed binary"
+      ],
+      "detail": "Standard CPU encoding of negative integers so addition and subtraction use the EXACT same hardware adder!"
+    },
+    {
+      "canonical": "Floating Point",
+      "tier": "plankton",
+      "aliases": [
+        "ieee 754",
+        "ieee-754"
+      ],
+      "detail": "Sign + exponent + mantissa representation of real numbers in computers (why 0.1 + 0.2 ≠ 0.3!)!"
+    },
+    {
+      "canonical": "Prime Factorization",
+      "tier": "plankton",
+      "aliases": [
+        "canonical prime representation"
+      ],
+      "detail": "Unique representation ∏ p_i^{e_i} by the Fundamental Theorem of Arithmetic!"
+    },
+    {
+      "canonical": "Chinese Remainder Representation",
+      "tier": "schooler",
+      "aliases": [
+        "residue number system",
+        "rns"
+      ],
+      "detail": "Encode x by its remainders (x mod m_1, …, x mod m_k) — addition and multiplication happen with ZERO carries!"
+    },
+    {
+      "canonical": "Quinary",
+      "tier": "plankton",
+      "aliases": [
+        "base 5",
+        "base-5"
+      ],
+      "detail": "Base-5 counting on one hand (and bi-quinary abacus / Soroban)!"
+    },
+    {
+      "canonical": "Greek Numerals",
+      "tier": "too_clever",
+      "aliases": [
+        "ionic numerals",
+        "attic numerals"
+      ],
+      "detail": "Alphabetic system mapping α..θ = 1..9, ι..ϟ = 10..90, ρ..ϡ = 100..900!"
+    },
+    {
+      "canonical": "Chinese Rod Numerals",
+      "tier": "schooler",
+      "aliases": [
+        "counting rods",
+        "suzhou numerals"
+      ],
+      "detail": "Ancient Chinese decimal place-value system used to perform Gaussian elimination 2,000 years ago!"
+    },
+    {
+      "canonical": "Base 64",
+      "tier": "plankton",
+      "aliases": [
+        "base64"
+      ],
+      "detail": "64-character ASCII encoding packing 3 binary bytes into 4 printable text characters!"
+    },
+    {
+      "canonical": "Negabinary",
+      "tier": "schooler",
+      "aliases": [
+        "base -2",
+        "negative base"
+      ],
+      "detail": "Base (−2) with powers 1, −2, 4, −8, 16, … — represents EVERY integer (positive and negative!) without a minus sign!"
+    },
+    {
+      "canonical": "Base Phi",
+      "tier": "schooler",
+      "aliases": [
+        "phinary",
+        "golden ratio base"
+      ],
+      "detail": "Irrational base φ = (1+√5)/2 — every positive integer still has a FINITE expansion!"
+    },
+    {
+      "canonical": "p-adic Expansion",
+      "tier": "rare",
+      "aliases": [
+        "p-adic representation"
+      ],
+      "detail": "Base-p digits extending infinitely to the LEFT — powers Hensel's Lemma and modern number theory!"
+    },
+    {
+      "canonical": "Quater-Imaginary Base",
+      "tier": "deep_cut",
+      "aliases": [
+        "base 2i",
+        "knuth base 2i"
+      ],
+      "detail": "Donald Knuth's base 2i (digits 0, 1, 2, 3) — represents EVERY complex number with a single digit string!"
+    },
+    {
+      "canonical": "Cantor Normal Form",
+      "tier": "krillion",
+      "aliases": [
+        "base omega"
+      ],
+      "detail": "Unique base-ω representation of every countable ordinal — drives Goodstein's mind-bending theorem!"
+    }
+  ]
+}

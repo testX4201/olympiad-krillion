@@ -2497,4 +2497,59 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 42 positive divisors (IMO perfect score!).`);
     },
   },
+
+  cube_plus_four: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 5n) return no('Numbers of the form k³ + 4 (k ≥ 1) start at 5 (5, 12, 31, 68, 129, 220, …).');
+      const m = n - 4n;
+      let lo = 1n, hi = 1n;
+      while (hi * hi * hi < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const c = mid * mid * mid;
+        if (c === m) {
+          const tier: Tier = mid <= 5n ? 'plankton' : mid <= 12n ? 'too_clever' : mid <= 30n ? 'schooler' : mid <= 100n ? 'rare' : mid <= 1000n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}³ + 4.`);
+        }
+        if (c < m) lo = mid + 1n; else hi = mid - 1n;
+      }
+      return no(`${n} − 4 = ${m} is not a positive perfect cube.`);
+    },
+  },
+
+  cube_minus_four: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 4n) return no('Numbers of the form k³ − 4 (k ≥ 2) start at 4 (4, 23, 60, 121, 212, 339, …).');
+      const m = n + 4n;
+      let lo = 2n, hi = 2n;
+      while (hi * hi * hi < m) hi *= 2n;
+      while (lo <= hi) {
+        const mid = (lo + hi) / 2n;
+        const c = mid * mid * mid;
+        if (c === m) {
+          const note = n === 4n ? ' = 2² (one of ONLY TWO squares of the form k³ − 4!)' : n === 121n ? ' = 11² (the largest square of the form k³ − 4 — Fermat!)' : '';
+          const tier: Tier = mid <= 5n ? 'plankton' : mid <= 12n ? 'too_clever' : mid <= 30n ? 'schooler' : mid <= 100n ? 'rare' : mid <= 1000n ? 'deep_cut' : 'krillion';
+          return yes(tier, `${n} = ${mid}³ − 4${note}.`);
+        }
+        if (c < m) lo = mid + 1n; else hi = mid - 1n;
+      }
+      return no(`${n} + 4 = ${m} is not a perfect cube ≥ 8.`);
+    },
+  },
+
+  forty_five_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 3600n) return no('Smallest positive integer with 45 positive divisors is 3600 = 60² = 2⁴ × 3² × 5² (seconds in 1 hour!).');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 45) return no(`${n} has ${tau} positive divisors, not 45 (always a perfect square!).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 20000n ? 'plankton' : n <= 100000n ? 'too_clever' : n <= 1000000n ? 'schooler' : n <= 10000000n ? 'rare' : n <= 200000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 45 positive divisors (and is a perfect square!).`);
+    },
+  },
 };
