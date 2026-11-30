@@ -180,7 +180,8 @@
       "canonical": "AM-GM Bound",
       "tier": "plankton",
       "aliases": [
-        "am-gm"
+        "am-gm",
+        "am-gm inequality"
       ],
       "detail": "Bounding a product by a sum (or vice versa)."
     },
@@ -256,6 +257,23 @@
         "hardy-ramanujan partition formula"
       ],
       "detail": "p(n) ~ exp(π √(2n/3)) / (4n √3) — breathtaking asymptotic for integer partitions!"
+    },
+    {
+      "canonical": "Jensen's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "jensen bound"
+      ],
+      "detail": "Convexity bound f(E[X]) ≤ E[f(X)]."
+    },
+    {
+      "canonical": "Central Limit Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "central limit approximation",
+        "normal approximation"
+      ],
+      "detail": "Approximates sums of independent random variables by a Normal distribution."
     }
   ]
 }

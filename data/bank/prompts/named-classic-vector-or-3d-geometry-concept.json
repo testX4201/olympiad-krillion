@@ -265,6 +265,24 @@
         "dandelin sphere proof"
       ],
       "detail": "Two spheres tucked inside a cone tangent to a slicing plane — instant 3D proof of conic foci!"
+    },
+    {
+      "canonical": "Vector Triple Product",
+      "tier": "schooler",
+      "aliases": [
+        "bac-cab rule",
+        "lagrange's vector identity"
+      ],
+      "detail": "a × (b × c) = b(a · c) − c(a · b) — the BAC-CAB identity!"
+    },
+    {
+      "canonical": "Plane Equation",
+      "tier": "plankton",
+      "aliases": [
+        "equation of a plane",
+        "ax + by + cz = d"
+      ],
+      "detail": "Ax + By + Cz = D for a plane with normal vector (A, B, C)."
     }
   ]
 }
