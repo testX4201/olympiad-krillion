@@ -462,5 +462,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('square_minus_two'), '15').status).toBe('rejected');
     expect(matchAnswer(numPrompt('sixteen_divisors'), '210').status).toBe('accepted');
     expect(matchAnswer(numPrompt('sixteen_divisors'), '212').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('centered_heptagonal'), '106').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('centered_heptagonal'), '107').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_thirteen'), '2197').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_thirteen'), '2198').status).toBe('rejected');
   });
 });

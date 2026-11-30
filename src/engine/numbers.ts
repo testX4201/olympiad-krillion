@@ -1838,4 +1838,29 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 16 positive divisors.`);
     },
   },
+
+  centered_heptagonal: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Centered heptagonal numbers (7k² + 7k + 2)/2 start at 1 (1, 8, 22, 43, 71, 106, …).');
+      const d = 56n * n - 7n;
+      const r = isqrt(d);
+      if (r * r !== d || (r - 7n) % 14n !== 0n) return no(`${n} is not a centered heptagonal number (7k² + 7k + 2)/2.`);
+      const k = (r - 7n) / 14n;
+      const tier: Tier = k <= 5n ? 'plankton' : k <= 12n ? 'too_clever' : k <= 30n ? 'schooler' : k <= 100n ? 'rare' : k <= 500n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = (7×${k}² + 7×${k} + 2)/2 (centered heptagonal #${k + 1n}).`);
+    },
+  },
+
+  power_of_thirteen: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 13 start at 13^0 = 1 (1, 13, 169, 2197, 28561, …).');
+      let x = n, k = 0n;
+      while (x % 13n === 0n) { x /= 13n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 13.`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 5n ? 'too_clever' : k <= 8n ? 'schooler' : k <= 12n ? 'rare' : k <= 20n ? 'deep_cut' : 'krillion';
+      return yes(tier, `13^${k} = ${n}.`);
+    },
+  },
 };
