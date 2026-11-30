@@ -12,7 +12,8 @@
       "tier": "plankton",
       "aliases": [
         "collect like terms",
-        "simplify"
+        "simplify",
+        "simplifying expressions"
       ],
       "detail": "Merge terms with the exact same variable powers (3x + 5x = 8x)."
     },
@@ -160,7 +161,9 @@
       "tier": "plankton",
       "aliases": [
         "inverse operations",
-        "solve for x"
+        "solve for x",
+        "isolating a variable",
+        "solving linear equations"
       ],
       "detail": "Apply the same operation to both sides to get x alone."
     },

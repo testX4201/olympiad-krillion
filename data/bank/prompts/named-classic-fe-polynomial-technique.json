@@ -145,7 +145,8 @@
       "tier": "plankton",
       "aliases": [
         "root factoring",
-        "p(r) = 0"
+        "p(r) = 0",
+        "polynomial remainder theorem"
       ],
       "detail": "P(r) = 0 ⇔ (x − r) divides P(x) — a degree-d polynomial with d + 1 roots is IDENTICALLY ZERO!"
     },
@@ -223,7 +224,8 @@
       "tier": "plankton",
       "aliases": [
         "equate coefficients",
-        "undetermined coefficients"
+        "undetermined coefficients",
+        "compare coefficients"
       ],
       "detail": "Two polynomials equal for infinitely many x MUST match coefficient by coefficient!"
     },
