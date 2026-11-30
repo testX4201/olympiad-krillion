@@ -498,5 +498,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('thirty_six_divisors'), '1261').status).toBe('rejected');
     expect(matchAnswer(numPrompt('power_of_twenty'), '8000').status).toBe('accepted');
     expect(matchAnswer(numPrompt('power_of_twenty'), '8001').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('thirty_two_divisors'), '840').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('thirty_two_divisors'), '841').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_plus_five'), '41').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_plus_five'), '42').status).toBe('rejected');
   });
 });

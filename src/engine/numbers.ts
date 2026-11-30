@@ -2078,4 +2078,29 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `20^${k} = ${n}.`);
     },
   },
+
+  thirty_two_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 840n) return no('Smallest positive integer with 32 positive divisors is 840 = 2³ × 3 × 5 × 7.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 32) return no(`${n} has ${tau} positive divisors, not 32.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 1600n ? 'plankton' : n <= 8000n ? 'too_clever' : n <= 80000n ? 'schooler' : n <= 1000000n ? 'rare' : n <= 50000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 32 positive divisors.`);
+    },
+  },
+
+  square_plus_five: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 6n) return no('Numbers of the form k² + 5 (k ≥ 1) start at 6 (6, 9, 14, 21, 30, 41, 54, …).');
+      const s = isqrt(n - 5n);
+      if (s * s !== n - 5n || s < 1n) return no(`${n} − 5 = ${n - 5n} is not a positive perfect square.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² + 5.`);
+    },
+  },
 };

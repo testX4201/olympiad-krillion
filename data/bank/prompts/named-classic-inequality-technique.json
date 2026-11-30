@@ -1,0 +1,273 @@
+{
+  "id": "named-classic-inequality-technique",
+  "title": "Name a classic olympiad inequality technique or transformation",
+  "scopeNote": "Tools for A1/A4/USAMO inequalities (e.g. AM-GM, Cauchy-Schwarz, Titu's Lemma, Hölder, Jensen, Schur, Rearrangement, Ravi Substitution, Tangent Line Trick, Smoothing, Homogenization, SOS).",
+  "placeholder": "e.g. AM-GM, Cauchy-Schwarz, Titu's Lemma, Ravi Substitution, Smoothing, Homogenization...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "AM-GM",
+      "tier": "plankton",
+      "aliases": [
+        "am-gm inequality",
+        "weighted am-gm"
+      ],
+      "detail": "(a_1 + … + a_n)/n ≥ (a_1 … a_n)^{1/n} — #1 olympiad inequality workhorse!"
+    },
+    {
+      "canonical": "Cauchy-Schwarz",
+      "tier": "plankton",
+      "aliases": [
+        "cauchy-schwarz inequality",
+        "cs"
+      ],
+      "detail": "(∑ a_i²)(∑ b_i²) ≥ (∑ a_i b_i)²!"
+    },
+    {
+      "canonical": "Titu's Lemma",
+      "tier": "plankton",
+      "aliases": [
+        "engel form",
+        "sedrakyan's inequality",
+        "cauchy engel"
+      ],
+      "detail": "∑ a_i² / b_i ≥ (∑ a_i)² / (∑ b_i) — instant fraction crusher!"
+    },
+    {
+      "canonical": "Power Mean Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "qm-am-gm-hm",
+        "rms-am-gm-hm"
+      ],
+      "detail": "QM ≥ AM ≥ GM ≥ HM!"
+    },
+    {
+      "canonical": "Hölder's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "holder's inequality",
+        "holder"
+      ],
+      "detail": "3+ bracket generalization of Cauchy-Schwarz — destroys cyclic radical inequalities in 1 line!"
+    },
+    {
+      "canonical": "Jensen's Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "jensen",
+        "convexity"
+      ],
+      "detail": "For convex f, (1/n) ∑ f(x_i) ≥ f((1/n) ∑ x_i)!"
+    },
+    {
+      "canonical": "Rearrangement Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "rearrangement"
+      ],
+      "detail": "Dot product is maximized when both sequences are sorted the SAME way and minimized when opposite!"
+    },
+    {
+      "canonical": "Chebyshev's Sum Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "chebyshev inequality",
+        "chebyshev"
+      ],
+      "detail": "For similarly sorted sequences, n ∑ a_i b_i ≥ (∑ a_i)(∑ b_i)!"
+    },
+    {
+      "canonical": "Schur's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "schur",
+        "degree 3 schur"
+      ],
+      "detail": "∑ a^r (a − b)(a − c) ≥ 0 — catches inequalities where AM-GM & Cauchy both fail (e.g. equality at (1, 1, 0)!)!"
+    },
+    {
+      "canonical": "Muirhead's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "muirhead",
+        "bunching"
+      ],
+      "detail": "Majorized exponent vectors dominate: [a] ≻ [b] ⇒ ∑_sym x^a ≥ ∑_sym x^b!"
+    },
+    {
+      "canonical": "Karamata's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "karamata",
+        "majorization"
+      ],
+      "detail": "Convex-function generalization of Muirhead for ANY majorized real vectors!"
+    },
+    {
+      "canonical": "Homogenization",
+      "tier": "plankton",
+      "aliases": [
+        "homogenize"
+      ],
+      "detail": "Use a constraint like a + b + c = 3 or abc = 1 to make every term the exact same degree!"
+    },
+    {
+      "canonical": "Normalization",
+      "tier": "plankton",
+      "aliases": [
+        "normalize",
+        "scale variables"
+      ],
+      "detail": "For a homogeneous inequality, set a + b + c = 1 (or abc = 1) WLOG!"
+    },
+    {
+      "canonical": "Ravi Substitution",
+      "tier": "too_clever",
+      "aliases": [
+        "ravi",
+        "triangle substitution"
+      ],
+      "detail": "Replace triangle sides by a = y + z, b = z + x, c = x + y to eliminate ALL triangle-inequality constraints!"
+    },
+    {
+      "canonical": "Tangent Line Trick",
+      "tier": "too_clever",
+      "aliases": [
+        "isolated fudging",
+        "tangent line method"
+      ],
+      "detail": "Bound f(x) ≥ f(c) + f'(c)(x − c) locally around the equality point c, then sum!"
+    },
+    {
+      "canonical": "Smoothing",
+      "tier": "too_clever",
+      "aliases": [
+        "moving variables closer",
+        "convex smoothing"
+      ],
+      "detail": "Replace (a, b) with ((a+b)/2, (a+b)/2) (or push to boundary) to strictly decrease the LHS!"
+    },
+    {
+      "canonical": "SOS",
+      "tier": "too_clever",
+      "aliases": [
+        "sum of squares"
+      ],
+      "detail": "Rewrite LHS − RHS as S_a(b − c)² + S_b(c − a)² + S_c(a − b)² ≥ 0!"
+    },
+    {
+      "canonical": "Trig Substitution",
+      "tier": "too_clever",
+      "aliases": [
+        "trigonometric substitution",
+        "a = tan x"
+      ],
+      "detail": "When ab + bc + ca = 1, set a = tan(A/2) or a = cot A to turn algebra into clean triangle trig!"
+    },
+    {
+      "canonical": "UVW Method",
+      "tier": "schooler",
+      "aliases": [
+        "uvw"
+      ],
+      "detail": "Fix u = (a+b+c)/3 and v² = (ab+bc+ca)/3; linear-in-w³ inequalities attain extremes when two variables are equal or one is 0!"
+    },
+    {
+      "canonical": "pqr Method",
+      "tier": "schooler",
+      "aliases": [
+        "pqr",
+        "elementary symmetric polynomials"
+      ],
+      "detail": "Rewrite symmetric 3-variable inequalities in p = a+b+c, q = ab+bc+ca, r = abc plus Schur's bound on r!"
+    },
+    {
+      "canonical": "Mixing Variables",
+      "tier": "schooler",
+      "aliases": [
+        "mv",
+        "equal variable theorem"
+      ],
+      "detail": "Compare f(a, b, c) against f(t, t, c) (AM or GM of a, b) to reduce 3 variables to 2!"
+    },
+    {
+      "canonical": "Minkowski's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "minkowski",
+        "lp triangle inequality"
+      ],
+      "detail": "Generalizes the triangle inequality to L^p norms: (∑(a_i + b_i)^p)^{1/p} ≤ (∑ a_i^p)^{1/p} + (∑ b_i^p)^{1/p}!"
+    },
+    {
+      "canonical": "Bernoulli's Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "bernoulli"
+      ],
+      "detail": "(1 + x)^n ≥ 1 + nx for x ≥ −1!"
+    },
+    {
+      "canonical": "Young's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "young"
+      ],
+      "detail": "ab ≤ a^p / p + b^q / q for 1/p + 1/q = 1 (proves Hölder in 2 lines!)."
+    },
+    {
+      "canonical": "Lagrange Multipliers",
+      "tier": "too_clever",
+      "aliases": [
+        "calculus optimization"
+      ],
+      "detail": "Find stationary points of constrained smooth inequalities directly via ∇f = λ∇g!"
+    },
+    {
+      "canonical": "Buffalo Way",
+      "tier": "schooler",
+      "aliases": [
+        "bw",
+        "brute force expansion"
+      ],
+      "detail": "Set a = min(a, b, c), write b = a + u, c = a + v (u, v ≥ 0), expand, and watch every coefficient turn positive!"
+    },
+    {
+      "canonical": "Induction on Variables",
+      "tier": "plankton",
+      "aliases": [
+        "induction"
+      ],
+      "detail": "Prove an n-variable inequality by peeling off the extremal variable!"
+    },
+    {
+      "canonical": "Popoviciu's Inequality",
+      "tier": "rare",
+      "aliases": [
+        "popoviciu"
+      ],
+      "detail": "For convex f: f(a)+f(b)+f(c)+3f((a+b+c)/3) ≥ 2[f((a+b)/2)+f((b+c)/2)+f((c+a)/2)]!"
+    },
+    {
+      "canonical": "Vasc's Inequality",
+      "tier": "deep_cut",
+      "aliases": [
+        "vasc",
+        "(a^2+b^2+c^2)^2 >= 3(a^3b+b^3c+c^3a)"
+      ],
+      "detail": "(a² + b² + c²)² ≥ 3(a³b + b³c + c³a) — sharp cyclic inequality with non-trivial equality point!"
+    },
+    {
+      "canonical": "n-1 Equal Variables Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "ev theorem",
+        "cirtoaje ev"
+      ],
+      "detail": "Vasile Cîrtoaje's theorem pinning down when extrema of symmetric inequalities occur with n − 1 equal variables!"
+    }
+  ]
+}
