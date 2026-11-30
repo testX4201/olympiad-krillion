@@ -500,7 +500,7 @@
   "tiers_bad": []
  },
  "nt-theorem": {
-  "added": 282,
+  "added": 284,
   "duplicates": [
    [
     "playtest-aliases.json",
@@ -519,6 +519,16 @@
   ],
   "invalid": [],
   "warnings": [
+   [
+    "deepseek-sweep.json",
+    "Van der Waerden's Theorem",
+    "no source"
+   ],
+   [
+    "deepseek-sweep.json",
+    "Szemerédi's Theorem",
+    "no source"
+   ],
    [
     "theorems-mathworld.json",
     "Euler's Quadratic Residue Theorem",
@@ -651,6 +661,10 @@
    ]
   ],
   "files": {
+   "deepseek-sweep.json": {
+    "entries": 2,
+    "added": 2
+   },
    "playtest-aliases.json": {
     "entries": 1,
     "added": 0
@@ -1044,8 +1058,13 @@
   "tiers_bad": []
  },
  "geo-config-lemma": {
-  "added": 179,
+  "added": 194,
   "duplicates": [
+   [
+    "aops-geoslang.json",
+    "Queue Point",
+    "Queue Point"
+   ],
    [
     "culture-configurations.json",
     "Insimilicenter",
@@ -1072,11 +1091,63 @@
     "Isoptic Cubic Method"
    ]
   ],
-  "aliases_absorbed": 4,
-  "aliases_dropped": [],
+  "aliases_absorbed": 6,
+  "aliases_dropped": [
+   [
+    "aops-geoslang.json",
+    "Chicken Feet Theorem",
+    "trillium theorem",
+    "Incenter-Excenter Lemma"
+   ],
+   [
+    "culture-configurations.json",
+    "Ptolemy configuration",
+    "ptolemy",
+    "Ptolemy's Theorem"
+   ]
+  ],
   "invalid": [],
-  "warnings": [],
+  "warnings": [
+   [
+    "classics.json",
+    "Ceva's Theorem",
+    "no source"
+   ],
+   [
+    "classics.json",
+    "Menelaus's Theorem",
+    "no source"
+   ],
+   [
+    "classics.json",
+    "Pascal's Theorem",
+    "no source"
+   ],
+   [
+    "classics.json",
+    "Desargues's Theorem",
+    "no source"
+   ],
+   [
+    "classics.json",
+    "Brianchon's Theorem",
+    "no source"
+   ],
+   [
+    "classics.json",
+    "Radical Axis Theorem",
+    "no source"
+   ]
+  ],
   "files": {
+   "aops-geoslang.json": {
+    "entries": 10,
+    "added": 9
+   },
+   "classics.json": {
+    "entries": 6,
+    "added": 6
+   },
    "culture-configurations.json": {
     "entries": 184,
     "added": 179
@@ -1087,7 +1158,7 @@
   "tiers_bad": []
  },
  "proof-technique": {
-  "added": 166,
+  "added": 170,
   "duplicates": [
    [
     "culture-techniques.json",
@@ -1171,6 +1242,10 @@
    "culture-techniques.json": {
     "entries": 178,
     "added": 166
+   },
+   "extra.json": {
+    "entries": 4,
+    "added": 4
    }
   },
   "tiers_changed": 1,
@@ -1178,12 +1253,18 @@
   "tiers_bad": []
  },
  "olympiad-contest": {
-  "added": 286,
+  "added": 287,
   "duplicates": [],
   "aliases_absorbed": 0,
   "aliases_dropped": [],
   "invalid": [],
-  "warnings": [],
+  "warnings": [
+   [
+    "deepseek-sweep.json",
+    "Iberoamerican Mathematical Olympiad",
+    "no source"
+   ]
+  ],
   "files": {
    "culture-international.json": {
     "entries": 51,
@@ -1204,6 +1285,10 @@
    "culture-wiki-extra.json": {
     "entries": 9,
     "added": 9
+   },
+   "deepseek-sweep.json": {
+    "entries": 1,
+    "added": 1
    }
   },
   "tiers_changed": 0,
@@ -1270,6 +1355,10 @@
     "entries": 63,
     "added": 63
    },
+   "deepseek-sweep.json": {
+    "entries": 0,
+    "added": 0
+   },
    "playtest-aliases.json": {
     "entries": 1,
     "added": 0
@@ -1280,25 +1369,60 @@
   "tiers_bad": []
  },
  "oly-slang-degen": {
-  "added": 0,
+  "added": 24,
   "duplicates": [],
   "aliases_absorbed": 0,
   "aliases_dropped": [],
   "invalid": [],
-  "warnings": [],
-  "files": {},
+  "warnings": [
+   [
+    "aops-culture.json",
+    "degen",
+    "no source"
+   ],
+   [
+    "aops-culture.json",
+    "grind",
+    "no source"
+   ],
+   [
+    "aops-culture.json",
+    "cope",
+    "no source"
+   ],
+   [
+    "aops-culture.json",
+    "bait",
+    "no source"
+   ]
+  ],
+  "files": {
+   "aops-culture.json": {
+    "entries": 24,
+    "added": 24
+   }
+  },
   "tiers_changed": 1,
   "tiers_unknown": [],
   "tiers_bad": []
  },
  "oly-memes-lore": {
-  "added": 0,
+  "added": 33,
   "duplicates": [],
   "aliases_absorbed": 0,
   "aliases_dropped": [],
   "invalid": [],
   "warnings": [],
-  "files": {},
+  "files": {
+   "accessible-olympiad-lore.json": {
+    "entries": 21,
+    "added": 21
+   },
+   "aops-culture.json": {
+    "entries": 12,
+    "added": 12
+   }
+  },
   "tiers_changed": 1,
   "tiers_unknown": [],
   "tiers_bad": []
@@ -1555,7 +1679,7 @@
   "tiers_bad": []
  },
  "geo-transformation": {
-  "added": 9,
+  "added": 10,
   "duplicates": [
    [
     "culture-selective.json",
@@ -1576,6 +1700,10 @@
    "culture-selective.json": {
     "entries": 11,
     "added": 9
+   },
+   "extra.json": {
+    "entries": 1,
+    "added": 1
    }
   },
   "tiers_changed": 2,

@@ -246,7 +246,8 @@
       "canonical": "Cheryl's Birthday",
       "tier": "too_clever",
       "aliases": [
-        "singapore math olympiad birthday"
+        "singapore math olympiad birthday",
+        "birthday problem"
       ],
       "detail": "Viral 2015 SASMO deduction puzzle ('July 16!')."
     },
@@ -348,6 +349,20 @@
         "hamming code hats"
       ],
       "detail": "Line of prisoners guessing their own hat color — parity or Hamming codes save almost everyone!"
+    },
+    {
+      "canonical": "Wolf, Goat, and Cabbage Problem",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Classic Alcuin of York river-crossing puzzle (8th century)!"
+    },
+    {
+      "canonical": "Missionaries and Cannibals Problem",
+      "tier": "plankton",
+      "aliases": [
+        "jealous husbands problem"
+      ],
+      "detail": "Classic state-space graph river-crossing puzzle!"
     }
   ]
 }

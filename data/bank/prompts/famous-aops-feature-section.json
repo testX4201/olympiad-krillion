@@ -278,6 +278,14 @@
         "intro alg"
       ],
       "detail": "Richard Rusczyk's AoPS introductory algebra textbook."
+    },
+    {
+      "canonical": "AoPS Prealgebra",
+      "tier": "plankton",
+      "aliases": [
+        "prealgebra"
+      ],
+      "detail": "Rusczyk-Patrick-Boppana foundational AoPS textbook and Beast Academy bridge!"
     }
   ]
 }

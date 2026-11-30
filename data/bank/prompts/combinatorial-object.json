@@ -396,6 +396,15 @@
         "polygon triangulation"
       ],
       "detail": "Partitioning a convex (n+2)-gon into n triangles with non-crossing diagonals (C_n ways!)."
+    },
+    {
+      "canonical": "Graph",
+      "tier": "plankton",
+      "aliases": [
+        "simple graph",
+        "undirected graph"
+      ],
+      "detail": "Vertices connected by edges — the backbone of combinatorics!"
     }
   ]
 }
