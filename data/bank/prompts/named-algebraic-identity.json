@@ -330,6 +330,16 @@
         "(a+b+c)^2"
       ],
       "detail": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)!"
+    },
+    {
+      "canonical": "Square of a Difference ((a − b)² = a² − 2ab + b²)",
+      "tier": "plankton",
+      "aliases": [
+        "square of difference",
+        "square of a difference",
+        "(a-b)^2"
+      ],
+      "detail": "Always non-negative for real a, b — the foundation of AM-GM and SOS!"
     }
   ]
 }

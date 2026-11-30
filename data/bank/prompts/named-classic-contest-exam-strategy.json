@@ -27,7 +27,8 @@
         "scan the paper",
         "read all 3 problems",
         "read all problems first",
-        "read all probs first"
+        "read all probs first",
+        "write down givens"
       ],
       "detail": "On a 4.5-hour olympiad, read P1, P2, P3 first so your subconscious chews on P2/P3 while you write up P1!"
     },
@@ -337,7 +338,9 @@
       "tier": "too_clever",
       "aliases": [
         "extremal",
-        "choose the extreme"
+        "choose the extreme",
+        "test edge cases",
+        "edge cases"
       ],
       "detail": "Pick the largest, smallest, or closest object in the configuration!"
     },

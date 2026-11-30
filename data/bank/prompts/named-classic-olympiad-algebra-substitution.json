@@ -310,6 +310,26 @@
         "abc = 1 substitution"
       ],
       "detail": "Turns any abc = 1 constraint into a homogeneous inequality in x, y, z!"
+    },
+    {
+      "canonical": "pqr Substitution (p = a+b+c, q = ab+bc+ca, r = abc)",
+      "tier": "too_clever",
+      "aliases": [
+        "pqr",
+        "pqr method",
+        "pqr substitution"
+      ],
+      "detail": "Rewrites any symmetric 3-variable inequality in elementary symmetric sums so Schur's inequality kills it!"
+    },
+    {
+      "canonical": "uvw Substitution (3u = a+b+c, 3v² = ab+bc+ca, w³ = abc)",
+      "tier": "schooler",
+      "aliases": [
+        "uvw",
+        "uvw method",
+        "uvw substitution"
+      ],
+      "detail": "Tejs/Vasc theorem: fixing u, v forces linear-in-w³ extrema when two variables are equal or one is zero!"
     }
   ]
 }

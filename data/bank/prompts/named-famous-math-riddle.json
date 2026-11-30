@@ -310,6 +310,17 @@
         "three gods riddle"
       ],
       "detail": "Raymond Smullyan / George Boolos's iconic 3-question puzzle with True, False, and Random answering da/ja!"
+    },
+    {
+      "canonical": "12 Coins Balance Puzzle (Counterfeit Coin in 3 Weighings)",
+      "tier": "plankton",
+      "aliases": [
+        "12 coins problem",
+        "12 coins puzzle",
+        "counterfeit coin puzzle",
+        "12 balls"
+      ],
+      "detail": "Using ternary information theory (3³ = 27 outcomes), 3 balance weighings identify the odd coin and whether it's heavy or light!"
     }
   ],
   "stripSuffixes": [

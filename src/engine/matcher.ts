@@ -239,7 +239,12 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bconst\b/gi, 'constant')
     .replace(/\beqns\b/gi, 'equations')
     .replace(/\btopo\b/gi, 'topological')
-    .replace(/\bstd\b/gi, 'standard');
+    .replace(/\bstd\b/gi, 'standard')
+    .replace(/\bfund\b/gi, 'fundamental')
+    .replace(/\bcont\b/gi, 'continuity')
+    .replace(/\b1st\b/gi, 'first')
+    .replace(/\b2nd\b/gi, 'second')
+    .replace(/\b3rd\b/gi, 'third');
   const altIn = normalizeText(expandedRaw);
   const altInProb = /\bprob\b/i.test(rawInput) ? normalizeText(expandedRaw.replace(/\bprobability\b/gi, 'problem')) : '';
   const colonPrefix = rawInput.includes(':') ? normalizeText(expandedRaw.split(':')[0]) : '';
