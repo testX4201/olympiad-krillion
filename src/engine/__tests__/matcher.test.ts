@@ -458,5 +458,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('dodecagonal'), '157').status).toBe('rejected');
     expect(matchAnswer(numPrompt('square_plus_two'), '27').status).toBe('accepted');
     expect(matchAnswer(numPrompt('square_plus_two'), '28').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_minus_two'), '14').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_minus_two'), '15').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('sixteen_divisors'), '210').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('sixteen_divisors'), '212').status).toBe('rejected');
   });
 });

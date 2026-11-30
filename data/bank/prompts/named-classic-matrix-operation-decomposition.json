@@ -1,0 +1,278 @@
+{
+  "id": "named-classic-matrix-operation-decomposition",
+  "title": "Name a classic matrix operation, invariant, or decomposition in linear algebra",
+  "scopeNote": "Core linear algebra tools (e.g. Determinant, Trace, Rank, Inverse, Transpose, Eigenvalue, Gaussian Elimination, LU, QR, SVD, Jordan Normal Form, Gram-Schmidt).",
+  "placeholder": "e.g. Determinant, Trace, Rank, Inverse, Transpose, Eigenvalue, SVD...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Determinant",
+      "tier": "plankton",
+      "aliases": [
+        "det",
+        "det(a)"
+      ],
+      "detail": "Signed volume scaling factor — nonzero iff matrix A is invertible!"
+    },
+    {
+      "canonical": "Trace",
+      "tier": "plankton",
+      "aliases": [
+        "tr(a)"
+      ],
+      "detail": "Sum of diagonal entries — equals the sum of all eigenvalues and satisfies tr(AB) = tr(BA)!"
+    },
+    {
+      "canonical": "Rank",
+      "tier": "plankton",
+      "aliases": [
+        "column rank",
+        "row rank"
+      ],
+      "detail": "Dimension of column space (= row space) — obeys Rank-Nullity: rank(A) + nullity(A) = n!"
+    },
+    {
+      "canonical": "Nullity",
+      "tier": "too_clever",
+      "aliases": [
+        "kernel dimension",
+        "null space"
+      ],
+      "detail": "Dimension of the solution space to Ax = 0."
+    },
+    {
+      "canonical": "Transpose",
+      "tier": "plankton",
+      "aliases": [
+        "a^t",
+        "conjugate transpose",
+        "hermitian transpose",
+        "adjoint"
+      ],
+      "detail": "Flip a matrix across its main diagonal: (AB)^T = B^T A^T!"
+    },
+    {
+      "canonical": "Inverse",
+      "tier": "plankton",
+      "aliases": [
+        "matrix inverse",
+        "a^-1"
+      ],
+      "detail": "Unique matrix A⁻¹ with A A⁻¹ = I (exists iff det A ≠ 0)."
+    },
+    {
+      "canonical": "Matrix Multiplication",
+      "tier": "plankton",
+      "aliases": [
+        "matrix product",
+        "matrix addition"
+      ],
+      "detail": "Associative (but non-commutative!) composition of linear maps."
+    },
+    {
+      "canonical": "Eigenvalue",
+      "tier": "plankton",
+      "aliases": [
+        "eigenvector",
+        "eigenvalues",
+        "eigenvectors",
+        "spectrum"
+      ],
+      "detail": "Scalar λ and nonzero vector v with Av = λv!"
+    },
+    {
+      "canonical": "Gaussian Elimination",
+      "tier": "plankton",
+      "aliases": [
+        "row reduction",
+        "rref",
+        "reduced row echelon form",
+        "gauss-jordan"
+      ],
+      "detail": "Elementary row operations solving Ax = b and computing rank and inverse!"
+    },
+    {
+      "canonical": "Dot Product",
+      "tier": "plankton",
+      "aliases": [
+        "inner product",
+        "scalar product"
+      ],
+      "detail": "u · v = |u||v| cos θ — tests orthogonality in any dimension!"
+    },
+    {
+      "canonical": "Cross Product",
+      "tier": "plankton",
+      "aliases": [
+        "vector product"
+      ],
+      "detail": "3D vector u × v perpendicular to both u and v with length equal to the parallelogram area!"
+    },
+    {
+      "canonical": "LU Decomposition",
+      "tier": "too_clever",
+      "aliases": [
+        "lu factorization"
+      ],
+      "detail": "Factors A = LU into lower and upper triangular matrices — computational form of Gaussian elimination!"
+    },
+    {
+      "canonical": "QR Decomposition",
+      "tier": "too_clever",
+      "aliases": [
+        "qr factorization"
+      ],
+      "detail": "Factors A = QR into an orthogonal matrix Q and upper triangular R — powers least squares & eigenvalue algorithms!"
+    },
+    {
+      "canonical": "Singular Value Decomposition",
+      "tier": "too_clever",
+      "aliases": [
+        "svd"
+      ],
+      "detail": "A = U Σ V^T works for EVERY rectangular matrix — #1 tool in PCA, compression, and machine learning!"
+    },
+    {
+      "canonical": "Diagonalization",
+      "tier": "plankton",
+      "aliases": [
+        "eigendecomposition",
+        "spectral decomposition"
+      ],
+      "detail": "A = P D P⁻¹ makes computing A^k instant: A^k = P D^k P⁻¹!"
+    },
+    {
+      "canonical": "Cholesky Decomposition",
+      "tier": "schooler",
+      "aliases": [
+        "cholesky factorization"
+      ],
+      "detail": "A = L L^T — half the cost of LU for symmetric positive-definite matrices!"
+    },
+    {
+      "canonical": "Gram-Schmidt Process",
+      "tier": "too_clever",
+      "aliases": [
+        "gram-schmidt",
+        "orthonormalization"
+      ],
+      "detail": "Turns any linearly independent basis into an orthonormal basis!"
+    },
+    {
+      "canonical": "Jordan Normal Form",
+      "tier": "schooler",
+      "aliases": [
+        "jordan canonical form",
+        "jcf"
+      ],
+      "detail": "Closest possible block-diagonal form for ANY complex matrix (even non-diagonalizable ones!)!"
+    },
+    {
+      "canonical": "Cofactor Expansion",
+      "tier": "plankton",
+      "aliases": [
+        "laplace expansion",
+        "adjugate",
+        "classical adjoint"
+      ],
+      "detail": "Recursive determinant formula along any row or column (and A⁻¹ = adj(A)/det(A)!)."
+    },
+    {
+      "canonical": "Outer Product",
+      "tier": "too_clever",
+      "aliases": [
+        "u v^t",
+        "rank-1 matrix"
+      ],
+      "detail": "u v^T creates a rank-1 matrix from two vectors."
+    },
+    {
+      "canonical": "Kronecker Product",
+      "tier": "schooler",
+      "aliases": [
+        "tensor product"
+      ],
+      "detail": "Block matrix A ⊗ B whose eigenvalues are ALL pairwise products λ_i μ_j!"
+    },
+    {
+      "canonical": "Hadamard Product",
+      "tier": "schooler",
+      "aliases": [
+        "elementwise product",
+        "schur product"
+      ],
+      "detail": "Entry-by-entry matrix product (A ∘ B)_{ij} = A_{ij} B_{ij} — preserves positive definiteness!"
+    },
+    {
+      "canonical": "Matrix Exponential",
+      "tier": "schooler",
+      "aliases": [
+        "e^a",
+        "exp(a)"
+      ],
+      "detail": "e^A = ∑ A^k / k! — solves linear systems of differential equations x' = Ax in one stroke!"
+    },
+    {
+      "canonical": "Schur Decomposition",
+      "tier": "rare",
+      "aliases": [
+        "schur triangularization"
+      ],
+      "detail": "Every complex square matrix is unitarily similar to an UPPER TRIANGULAR matrix A = Q T Q*!"
+    },
+    {
+      "canonical": "Polar Decomposition",
+      "tier": "rare",
+      "aliases": [
+        "a = u p"
+      ],
+      "detail": "Factors any matrix into a rotation/reflection U times a positive-semidefinite stretch P (matrix analogue of z = r e^{iθ}!)!"
+    },
+    {
+      "canonical": "Moore-Penrose Pseudoinverse",
+      "tier": "schooler",
+      "aliases": [
+        "pseudoinverse",
+        "a+"
+      ],
+      "detail": "Best-fit generalized inverse for non-square or singular matrices!"
+    },
+    {
+      "canonical": "Characteristic Polynomial",
+      "tier": "plankton",
+      "aliases": [
+        "det(a - lambda i)"
+      ],
+      "detail": "p(λ) = det(λI − A) whose roots are the eigenvalues of A."
+    },
+    {
+      "canonical": "Condition Number",
+      "tier": "schooler",
+      "aliases": [
+        "kappa(a)",
+        "matrix norm",
+        "frobenius norm"
+      ],
+      "detail": "σ_max / σ_min — measures how sensitive Ax = b is to tiny rounding errors!"
+    },
+    {
+      "canonical": "Smith Normal Form",
+      "tier": "deep_cut",
+      "aliases": [
+        "snf",
+        "invariant factors"
+      ],
+      "detail": "Diagonalization of INTEGER matrices via unimodular row/column operations — classifies finitely generated abelian groups!"
+    },
+    {
+      "canonical": "Iwasawa Decomposition",
+      "tier": "krillion",
+      "aliases": [
+        "kan decomposition"
+      ],
+      "detail": "Generalizes QR decomposition to semisimple Lie groups: G = K A N!"
+    }
+  ]
+}

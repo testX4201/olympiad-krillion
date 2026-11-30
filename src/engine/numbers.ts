@@ -1813,4 +1813,29 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${s}² + 2${note}.`);
     },
   },
+
+  square_minus_two: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 2n) return no('Numbers of the form k² − 2 (k ≥ 2) start at 2 (2, 7, 14, 23, 34, 47, 62, …).');
+      const s = isqrt(n + 2n);
+      if (s * s !== n + 2n || s < 2n) return no(`${n} + 2 = ${n + 2n} is not a perfect square ≥ 4.`);
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² − 2.`);
+    },
+  },
+
+  sixteen_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 120n) return no('Smallest positive integer with 16 positive divisors is 120 = 2³ × 3 × 5 = 5!.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 16) return no(`${n} has ${tau} positive divisors, not 16 (needs p¹⁵, p⁷q, p³q³, p³qr, or pqrs).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 312n ? 'plankton' : n <= 1200n ? 'too_clever' : n <= 10000n ? 'schooler' : n <= 200000n ? 'rare' : n <= 5000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 16 positive divisors.`);
+    },
+  },
 };

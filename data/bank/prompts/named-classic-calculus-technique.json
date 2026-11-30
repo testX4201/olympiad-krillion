@@ -1,0 +1,270 @@
+{
+  "id": "named-classic-calculus-technique",
+  "title": "Name a classic differentiation, integration, or limit technique in calculus",
+  "scopeNote": "Core calculus & Integration Bee tools (e.g. Chain Rule, Product Rule, U-Substitution, Integration by Parts, Partial Fractions, L'Hôpital's Rule, Feynman's Trick, King's Property).",
+  "placeholder": "e.g. Chain Rule, Product Rule, U-Substitution, Integration by Parts, L'Hôpital's Rule...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Power Rule",
+      "tier": "plankton",
+      "aliases": [
+        "d/dx x^n"
+      ],
+      "detail": "(x^n)' = n x^{n−1}."
+    },
+    {
+      "canonical": "Product Rule",
+      "tier": "plankton",
+      "aliases": [
+        "leibniz rule"
+      ],
+      "detail": "(fg)' = f'g + fg'."
+    },
+    {
+      "canonical": "Quotient Rule",
+      "tier": "plankton",
+      "aliases": [
+        "(f/g)'"
+      ],
+      "detail": "(f/g)' = (f'g − fg') / g²."
+    },
+    {
+      "canonical": "Chain Rule",
+      "tier": "plankton",
+      "aliases": [
+        "composite derivative"
+      ],
+      "detail": "(f(g(x)))' = f'(g(x)) · g'(x) — #1 differentiation rule!"
+    },
+    {
+      "canonical": "Implicit Differentiation",
+      "tier": "plankton",
+      "aliases": [
+        "implicit"
+      ],
+      "detail": "Differentiate both sides of F(x, y) = 0 with respect to x without solving for y first!"
+    },
+    {
+      "canonical": "Logarithmic Differentiation",
+      "tier": "plankton",
+      "aliases": [
+        "log diff"
+      ],
+      "detail": "Take ln of both sides first to differentiate beasts like x^x or giant products!"
+    },
+    {
+      "canonical": "U-Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "substitution",
+        "u-sub",
+        "change of variables"
+      ],
+      "detail": "Chain rule in reverse: substitute u = g(x), du = g'(x) dx!"
+    },
+    {
+      "canonical": "Integration by Parts",
+      "tier": "plankton",
+      "aliases": [
+        "ibp",
+        "tabular integration",
+        "di method"
+      ],
+      "detail": "∫ u dv = uv − ∫ v du — product rule in reverse (LIATE / tabular DI method)!"
+    },
+    {
+      "canonical": "Partial Fractions",
+      "tier": "plankton",
+      "aliases": [
+        "partial fraction decomposition",
+        "heaviside cover-up"
+      ],
+      "detail": "Split a rational function into simple 1/(x − r) terms for effortless integration!"
+    },
+    {
+      "canonical": "Trigonometric Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "trig sub",
+        "trig substitution"
+      ],
+      "detail": "Set x = a sin θ, a tan θ, or a sec θ to eliminate √(a² ± x²)!"
+    },
+    {
+      "canonical": "L'Hôpital's Rule",
+      "tier": "plankton",
+      "aliases": [
+        "l'hopital's rule",
+        "lhopital",
+        "l'hospital's rule"
+      ],
+      "detail": "Resolve 0/0 or ∞/∞ limits by taking the ratio of derivatives f'(x)/g'(x)!"
+    },
+    {
+      "canonical": "Squeeze Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "sandwich theorem",
+        "pinching theorem"
+      ],
+      "detail": "Trap g(x) between two functions approaching the same limit L!"
+    },
+    {
+      "canonical": "Taylor Series Expansion",
+      "tier": "plankton",
+      "aliases": [
+        "taylor expansion",
+        "maclaurin series"
+      ],
+      "detail": "Replace sin x, e^x, ln(1+x) by their power series to crush hard limits and integrals!"
+    },
+    {
+      "canonical": "Riemann Sum",
+      "tier": "plankton",
+      "aliases": [
+        "limit of a sum",
+        "trapezoidal rule",
+        "simpson's rule"
+      ],
+      "detail": "Convert a sum (1/n) ∑ f(k/n) into a definite integral ∫_0^1 f(x) dx!"
+    },
+    {
+      "canonical": "Feynman's Trick",
+      "tier": "too_clever",
+      "aliases": [
+        "differentiation under the integral sign",
+        "leibniz integral rule"
+      ],
+      "detail": "Introduce a parameter α, differentiate inside ∫, solve, and integrate back — Richard Feynman's legendary weapon!"
+    },
+    {
+      "canonical": "King's Property",
+      "tier": "too_clever",
+      "aliases": [
+        "king's rule",
+        "reflection substitution",
+        "x -> a+b-x"
+      ],
+      "detail": "∫_a^b f(x) dx = ∫_a^b f(a + b − x) dx — add the two copies to crush MIT Integration Bee integrals!"
+    },
+    {
+      "canonical": "Weierstrass Substitution",
+      "tier": "schooler",
+      "aliases": [
+        "tangent half-angle substitution",
+        "t = tan(x/2)"
+      ],
+      "detail": "t = tan(x/2) converts ANY rational function of sin x and cos x into a rational function of t!"
+    },
+    {
+      "canonical": "Gaussian Integral Trick",
+      "tier": "too_clever",
+      "aliases": [
+        "polar coordinates squaring",
+        "squaring the integral"
+      ],
+      "detail": "Square I = ∫ e^{−x²} dx and switch to polar coordinates to get I² = π ⇒ I = √π!"
+    },
+    {
+      "canonical": "Completing the Square",
+      "tier": "plankton",
+      "aliases": [
+        "complete the square"
+      ],
+      "detail": "Rewrite ax² + bx + c as a(x + h)² + k to turn integrals into arctan or arcsin!"
+    },
+    {
+      "canonical": "Conjugate Multiplication",
+      "tier": "plankton",
+      "aliases": [
+        "rationalizing the numerator"
+      ],
+      "detail": "Multiply by (√a + √b)/(√a + √b) to resolve √(x+1) − √x limits!"
+    },
+    {
+      "canonical": "Separation of Variables",
+      "tier": "plankton",
+      "aliases": [
+        "separable ode"
+      ],
+      "detail": "Move all y's to one side and all x's to the other, then integrate both sides!"
+    },
+    {
+      "canonical": "Integrating Factor",
+      "tier": "too_clever",
+      "aliases": [
+        "mu(x) = e^(int p dx)"
+      ],
+      "detail": "Multiply y' + P(x)y = Q(x) by e^{∫P dx} to turn the LHS into an exact product derivative!"
+    },
+    {
+      "canonical": "Contour Integration",
+      "tier": "schooler",
+      "aliases": [
+        "residue calculus",
+        "cauchy residue theorem"
+      ],
+      "detail": "Evaluate impossible real integrals by closing a loop in the complex plane and summing 2πi · Res!"
+    },
+    {
+      "canonical": "Laplace Transform",
+      "tier": "schooler",
+      "aliases": [
+        "fourier transform"
+      ],
+      "detail": "Turns differential equations into simple algebra in the frequency domain!"
+    },
+    {
+      "canonical": "Euler Substitution",
+      "tier": "rare",
+      "aliases": [
+        "euler's substitution"
+      ],
+      "detail": "Rationalizes integrals containing √(ax² + bx + c) without trig!"
+    },
+    {
+      "canonical": "Newton's Method",
+      "tier": "plankton",
+      "aliases": [
+        "newton-raphson method"
+      ],
+      "detail": "x_{n+1} = x_n − f(x_n)/f'(x_n) — quadratic convergence to roots!"
+    },
+    {
+      "canonical": "Lagrange Multipliers",
+      "tier": "too_clever",
+      "aliases": [
+        "∇f = λ∇g"
+      ],
+      "detail": "Optimize f(x, y, z) subject to g(x, y, z) = c by setting gradients parallel!"
+    },
+    {
+      "canonical": "Gamma / Beta Function Trick",
+      "tier": "schooler",
+      "aliases": [
+        "beta function",
+        "wallis integral"
+      ],
+      "detail": "Recognize ∫_0^1 t^{a−1}(1−t)^{b−1} dt = Γ(a)Γ(b)/Γ(a+b) to evaluate powers of sin/cos instantly!"
+    },
+    {
+      "canonical": "Frullani's Integral",
+      "tier": "deep_cut",
+      "aliases": [
+        "frullani integral"
+      ],
+      "detail": "∫_0^∞ (f(ax) − f(bx))/x dx = (f(∞) − f(0)) ln(a/b)!"
+    },
+    {
+      "canonical": "Ramanujan's Master Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "mellin transform master theorem"
+      ],
+      "detail": "Reads off ∫_0^∞ x^{s−1} f(x) dx directly from the alternating Taylor coefficients of f!"
+    }
+  ]
+}
