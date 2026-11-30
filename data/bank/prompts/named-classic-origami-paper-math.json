@@ -288,6 +288,23 @@
         "origami constructible field"
       ],
       "detail": "Roger Alperin's exact algebraic characterization of the subfield of ℂ constructible by paper folding!"
+    },
+    {
+      "canonical": "Yoshimura Pattern",
+      "tier": "schooler",
+      "aliases": [
+        "yoshimura fold",
+        "diamond buckling pattern"
+      ],
+      "detail": "Triangular cylinder-buckling crease pattern discovered by Yoshimaru Yoshimura (1955)!"
+    },
+    {
+      "canonical": "Frog Base",
+      "tier": "plankton",
+      "aliases": [
+        "traditional frog base"
+      ],
+      "detail": "Classic 4-flap traditional origami base built from the Square Base via petal folds!"
     }
   ]
 }

@@ -136,7 +136,8 @@
         "7 shuffles",
         "seven shuffles",
         "bayer-diaconis",
-        "riffle shuffle"
+        "riffle shuffle",
+        "bayer-diaconis shuffle"
       ],
       "detail": "Bayer & Diaconis (1992) proved 7 riffle shuffles randomize a 52-card deck!"
     },
@@ -174,7 +175,8 @@
       "tier": "schooler",
       "aliases": [
         "chevalier de mere",
-        "de mere dice problem"
+        "de mere dice problem",
+        "chevalier de mere's problem"
       ],
       "detail": "Why getting a 6 in 4 rolls (>50%) differs from getting double-6 in 24 rolls (<50%)!"
     },
