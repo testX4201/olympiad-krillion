@@ -1,0 +1,277 @@
+{
+  "id": "named-olympiad-functional-equation-trick",
+  "title": "Name a classic olympiad functional equation technique or trick",
+  "scopeNote": "Standard FE moves (e.g. Plug in Zero, Swap Variables, Prove Injectivity, Surjectivity, Cauchy's Functional Equation, Involution, Induction on Q).",
+  "placeholder": "e.g. Plug in Zero, Swap Variables, Prove Injectivity, Cauchy's FE...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Plug in Zero",
+      "tier": "plankton",
+      "aliases": [
+        "x = 0",
+        "set x = y = 0",
+        "plug in 0"
+      ],
+      "detail": "First move of almost every functional equation: evaluate at 0 (or 1)!"
+    },
+    {
+      "canonical": "Swap Variables",
+      "tier": "plankton",
+      "aliases": [
+        "switch x and y",
+        "symmetry"
+      ],
+      "detail": "Compare P(x, y) with P(y, x) whenever one side is symmetric!"
+    },
+    {
+      "canonical": "Plug in Equal Variables",
+      "tier": "plankton",
+      "aliases": [
+        "set x = y",
+        "x = y"
+      ],
+      "detail": "Collapse a 2-variable FE into a 1-variable relation P(x, x)!"
+    },
+    {
+      "canonical": "Guess the Solutions",
+      "tier": "plankton",
+      "aliases": [
+        "check constant solutions",
+        "check linear solutions",
+        "ansatz"
+      ],
+      "detail": "Always test f(x) = 0, c, x, −x, 1/x first so you know what you're aiming to prove!"
+    },
+    {
+      "canonical": "Prove Injectivity",
+      "tier": "plankton",
+      "aliases": [
+        "injective",
+        "one-to-one"
+      ],
+      "detail": "Show f(a) = f(b) ⇒ a = b so you can cancel outer f's!"
+    },
+    {
+      "canonical": "Prove Surjectivity",
+      "tier": "plankton",
+      "aliases": [
+        "surjective",
+        "onto"
+      ],
+      "detail": "Show every y is hit as f(x) so you can replace f(x) with a free variable!"
+    },
+    {
+      "canonical": "Prove Bijectivity",
+      "tier": "plankton",
+      "aliases": [
+        "bijective",
+        "invertible"
+      ],
+      "detail": "Injective + surjective ⇒ f⁻¹ exists!"
+    },
+    {
+      "canonical": "Cauchy's Functional Equation",
+      "tier": "plankton",
+      "aliases": [
+        "cauchy's fe",
+        "cauchy fe",
+        "f(x+y)=f(x)+f(y)"
+      ],
+      "detail": "f(x + y) = f(x) + f(y) ⇒ f(qx) = q f(x) for all rational q, and f(x) = cx under boundedness/monotonicity!"
+    },
+    {
+      "canonical": "Find Zeros",
+      "tier": "too_clever",
+      "aliases": [
+        "f(a) = 0",
+        "find a root"
+      ],
+      "detail": "Find a point a with f(a) = 0 to annihilate whole products!"
+    },
+    {
+      "canonical": "Find Fixed Points",
+      "tier": "too_clever",
+      "aliases": [
+        "f(a) = a",
+        "fixed point"
+      ],
+      "detail": "Locate a point satisfying f(a) = a to anchor substitutions."
+    },
+    {
+      "canonical": "Induction on Integers",
+      "tier": "plankton",
+      "aliases": [
+        "induction to q",
+        "bootstrap to rationals"
+      ],
+      "detail": "Prove f(n) = cn on N, extend to Z, then to Q!"
+    },
+    {
+      "canonical": "Involution",
+      "tier": "too_clever",
+      "aliases": [
+        "f(f(x)) = x"
+      ],
+      "detail": "f(f(x)) = x instantly proves f is BOTH injective and surjective!"
+    },
+    {
+      "canonical": "Idempotent",
+      "tier": "too_clever",
+      "aliases": [
+        "f(f(x)) = f(x)"
+      ],
+      "detail": "f(f(x)) = f(x) means f fixes every element of its own image!"
+    },
+    {
+      "canonical": "Prove Monotonicity",
+      "tier": "too_clever",
+      "aliases": [
+        "increasing",
+        "decreasing",
+        "monotonic"
+      ],
+      "detail": "Proving f is monotone kills pathological Hamel-basis solutions of Cauchy's FE!"
+    },
+    {
+      "canonical": "Prove Boundedness",
+      "tier": "too_clever",
+      "aliases": [
+        "bounded on an interval",
+        "nonnegative"
+      ],
+      "detail": "If f(x) ≥ 0 for x ≥ 0 (e.g. via f(x²) = f(x)²), Cauchy's FE forces f(x) = cx!"
+    },
+    {
+      "canonical": "Shift and Normalize",
+      "tier": "too_clever",
+      "aliases": [
+        "g(x) = f(x) - f(0)",
+        "shift"
+      ],
+      "detail": "Define g(x) = f(x) − c to force g(0) = 0 and simplify the equation!"
+    },
+    {
+      "canonical": "Plug in f(x)",
+      "tier": "too_clever",
+      "aliases": [
+        "nested substitution",
+        "iterate f"
+      ],
+      "detail": "Substitute y = f(x) to match nested terms like f(x + f(y))!"
+    },
+    {
+      "canonical": "Even and Odd Decomposition",
+      "tier": "too_clever",
+      "aliases": [
+        "f(-x)",
+        "parity"
+      ],
+      "detail": "Compare P(x, y) with P(−x, −y) to prove f(−x) = −f(x) or f(−x) = f(x)!"
+    },
+    {
+      "canonical": "Associativity / Triple Evaluation",
+      "tier": "schooler",
+      "aliases": [
+        "compute f(f(x)+y+z) two ways",
+        "three-variable trick"
+      ],
+      "detail": "Evaluate a symmetric 3-variable expression in two different groupings to eliminate terms!"
+    },
+    {
+      "canonical": "Linear Recurrence in f^n(x)",
+      "tier": "schooler",
+      "aliases": [
+        "iteration recurrence",
+        "characteristic equation"
+      ],
+      "detail": "If f(f(x)) + a f(x) + b x = 0, solve the recurrence for the orbit a_n = f^n(x)!"
+    },
+    {
+      "canonical": "Divisibility / Modular Reduction",
+      "tier": "schooler",
+      "aliases": [
+        "p-adic valuation in z-fe",
+        "check mod p"
+      ],
+      "detail": "For f: Z → Z, use a − b | f(a) − f(b) or test modulo a prime p!"
+    },
+    {
+      "canonical": "Jensen's Functional Equation",
+      "tier": "schooler",
+      "aliases": [
+        "f((x+y)/2) = (f(x)+f(y))/2"
+      ],
+      "detail": "Midpoint additivity reduces directly to Cauchy's FE after shifting by f(0)!"
+    },
+    {
+      "canonical": "Pointwise Trap",
+      "tier": "schooler",
+      "aliases": [
+        "pointwise vs global",
+        "check hybrid solutions"
+      ],
+      "detail": "Don't forget hybrid solutions where f(x) ∈ {0, x} could switch per x unless proved global!"
+    },
+    {
+      "canonical": "Periodicity",
+      "tier": "too_clever",
+      "aliases": [
+        "f(x+t) = f(x)"
+      ],
+      "detail": "Show f(x + T) = f(x) to reduce the entire domain to one period."
+    },
+    {
+      "canonical": "Archimedean / Density Argument",
+      "tier": "schooler",
+      "aliases": [
+        "density of rationals"
+      ],
+      "detail": "Extend f(q) = cq from Q to R using monotonicity or continuity."
+    },
+    {
+      "canonical": "Multiplicative Cauchy FE",
+      "tier": "schooler",
+      "aliases": [
+        "f(xy) = f(x)f(y)",
+        "log substitution"
+      ],
+      "detail": "Take logs (or check f(x²) ≥ 0) to reduce f(xy) = f(x) f(y) to additive Cauchy!"
+    },
+    {
+      "canonical": "d'Alembert's Functional Equation",
+      "tier": "rare",
+      "aliases": [
+        "f(x+y)+f(x-y)=2f(x)f(y)"
+      ],
+      "detail": "f(x+y) + f(x−y) = 2 f(x) f(y) — continuous solutions are cos(cx) and cosh(cx)!"
+    },
+    {
+      "canonical": "Hamel Basis",
+      "tier": "rare",
+      "aliases": [
+        "pathological solution",
+        "nonlinear additive function"
+      ],
+      "detail": "Basis of R as a Q-vector space — produces wild everywhere-discontinuous solutions to Cauchy's FE!"
+    },
+    {
+      "canonical": "Darboux's Theorem (FE)",
+      "tier": "deep_cut",
+      "aliases": [
+        "bounded on an interval implies linear"
+      ],
+      "detail": "An additive function bounded on ANY tiny interval (a, b) is automatically f(x) = cx everywhere!"
+    },
+    {
+      "canonical": "Pexider's Functional Equation",
+      "tier": "krillion",
+      "aliases": [
+        "f(x+y) = g(x) + h(y)"
+      ],
+      "detail": "Three-function generalization f(x + y) = g(x) + h(y) reduces cleanly to Cauchy's FE!"
+    }
+  ]
+}

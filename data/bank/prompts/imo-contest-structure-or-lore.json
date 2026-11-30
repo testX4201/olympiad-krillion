@@ -1,0 +1,280 @@
+{
+  "id": "imo-contest-structure-or-lore",
+  "title": "Name a real IMO tradition, role, rule, or award",
+  "scopeNote": "How the International Mathematical Olympiad actually runs (e.g. Gold Medal, Honourable Mention, 42/42, Shortlist, Coordination, Team Leader, Special Prize).",
+  "placeholder": "e.g. Gold Medal, Honourable Mention, Shortlist, Coordination, 42/42...",
+  "pack": "imo_lore",
+  "dailySlot": "imo_history",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Gold Medal",
+      "tier": "plankton",
+      "aliases": [
+        "gold"
+      ],
+      "detail": "Awarded to roughly the top 1/12 of all IMO contestants."
+    },
+    {
+      "canonical": "Silver Medal",
+      "tier": "plankton",
+      "aliases": [
+        "silver"
+      ],
+      "detail": "Awarded to roughly the next 2/12 of IMO contestants."
+    },
+    {
+      "canonical": "Bronze Medal",
+      "tier": "plankton",
+      "aliases": [
+        "bronze"
+      ],
+      "detail": "Awarded to roughly the next 3/12 (top half overall win a medal!)."
+    },
+    {
+      "canonical": "Honourable Mention",
+      "tier": "plankton",
+      "aliases": [
+        "honorable mention",
+        "hm"
+      ],
+      "detail": "Awarded to any non-medalist who earns a full 7/7 on at least one problem!"
+    },
+    {
+      "canonical": "Perfect Score",
+      "tier": "plankton",
+      "aliases": [
+        "42/42",
+        "42 points"
+      ],
+      "detail": "Solving all 6 problems completely for 42/42 points!"
+    },
+    {
+      "canonical": "IMO Shortlist",
+      "tier": "plankton",
+      "aliases": [
+        "shortlist",
+        "imosl"
+      ],
+      "detail": "~30 candidate problems selected by the Problem Selection Committee from country proposals."
+    },
+    {
+      "canonical": "Coordination",
+      "tier": "too_clever",
+      "aliases": [
+        "coordinators",
+        "marking coordination"
+      ],
+      "detail": "Team Leaders & Deputies meet local Coordinators to agree on every contestant's exact 0–7 score!"
+    },
+    {
+      "canonical": "Team Leader",
+      "tier": "plankton",
+      "aliases": [
+        "leader"
+      ],
+      "detail": "Sits on the Jury, picks the 6 problems, translates the exam, and stays quarantined from students!"
+    },
+    {
+      "canonical": "Deputy Leader",
+      "tier": "plankton",
+      "aliases": [
+        "deputy"
+      ],
+      "detail": "Travels with the 6 contestants before the exam, then joins the Leader for Coordination!"
+    },
+    {
+      "canonical": "Jury",
+      "tier": "too_clever",
+      "aliases": [
+        "imo jury"
+      ],
+      "detail": "Assembly of all ~110 Team Leaders that selects the 6 exam problems and sets medal cutoffs!"
+    },
+    {
+      "canonical": "Problem Selection Committee",
+      "tier": "too_clever",
+      "aliases": [
+        "psc"
+      ],
+      "detail": "Host-country committee that curates ~150+ national proposals down to the IMO Shortlist!"
+    },
+    {
+      "canonical": "Special Prize",
+      "tier": "schooler",
+      "aliases": [
+        "imo special prize"
+      ],
+      "detail": "Rare award for a solution of extraordinary elegance or generality (e.g. Vieta Jumping 1988, Iurie Boreico 2005)!"
+    },
+    {
+      "canonical": "7 Points Per Problem",
+      "tier": "plankton",
+      "aliases": [
+        "0 to 7 scale",
+        "seven points"
+      ],
+      "detail": "Every IMO problem is graded on an integer 0–7 scale (42 points max across 6 problems)."
+    },
+    {
+      "canonical": "Two Days of 4.5 Hours",
+      "tier": "plankton",
+      "aliases": [
+        "4.5 hours",
+        "two exam days",
+        "3 problems per day"
+      ],
+      "detail": "Day 1: P1, P2, P3 (4.5 hours). Day 2: P4, P5, P6 (4.5 hours)."
+    },
+    {
+      "canonical": "Team of Six",
+      "tier": "plankton",
+      "aliases": [
+        "6 contestants",
+        "six students"
+      ],
+      "detail": "Each participating country may send up to 6 pre-university students (under age 20)."
+    },
+    {
+      "canonical": "P3 and P6",
+      "tier": "too_clever",
+      "aliases": [
+        "p3/p6",
+        "hardest problems"
+      ],
+      "detail": "Traditional slots for the two toughest problems of the exam (while P1 and P4 are the warmups)."
+    },
+    {
+      "canonical": "Quarantine",
+      "tier": "too_clever",
+      "aliases": [
+        "leader quarantine",
+        "pre-exam isolation"
+      ],
+      "detail": "Team Leaders see the problems days early and are strictly cut off from their contestants until Day 2 starts!"
+    },
+    {
+      "canonical": "Excursion Day",
+      "tier": "too_clever",
+      "aliases": [
+        "excursions",
+        "sightseeing day"
+      ],
+      "detail": "Post-exam day trips for contestants while Leaders and Coordinators battle over partial credit!"
+    },
+    {
+      "canonical": "Opening Ceremony",
+      "tier": "plankton",
+      "aliases": [
+        "parade of nations",
+        "closing ceremony"
+      ],
+      "detail": "Celebratory parade of ~110 country teams waving flags before the exams."
+    },
+    {
+      "canonical": "No Calculators",
+      "tier": "plankton",
+      "aliases": [
+        "compass and straightedge only",
+        "ruler and compass"
+      ],
+      "detail": "Only writing utensils, compass, and straightedge are allowed — no calculators or protractors!"
+    },
+    {
+      "canonical": "Observer",
+      "tier": "too_clever",
+      "aliases": [
+        "observer a",
+        "observer b",
+        "observer c"
+      ],
+      "detail": "Extra country delegates accompanying the Leaders (Observer A), Deputies (Observer B), or Students (Observer C)!"
+    },
+    {
+      "canonical": "Unofficial Country Ranking",
+      "tier": "too_clever",
+      "aliases": [
+        "country ranking",
+        "team score"
+      ],
+      "detail": "Officially an individual competition, though everyone immediately sums each team's 6 scores!"
+    },
+    {
+      "canonical": "Language Translation",
+      "tier": "schooler",
+      "aliases": [
+        "problem translation",
+        "native language"
+      ],
+      "detail": "The Jury translates the 6 problems into ~60 languages so every student reads them in their mother tongue!"
+    },
+    {
+      "canonical": "IMO Hall of Fame",
+      "tier": "too_clever",
+      "aliases": [
+        "hall of fame"
+      ],
+      "detail": "Official all-time leaderboard of multi-gold IMO legends (Zhuo Qun Song, Teodor von Burg, Lisa Sauermann, …)!"
+    },
+    {
+      "canonical": "Maryam Mirzakhani Award",
+      "tier": "schooler",
+      "aliases": [
+        "mirzakhani award"
+      ],
+      "detail": "Award honoring the highest-scoring female contestants from each continent at the IMO!"
+    },
+    {
+      "canonical": "1:2:3 Medal Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "medal ratio",
+        "half win medals"
+      ],
+      "detail": "At most half of contestants medal, in an approximate 1 Gold : 2 Silver : 3 Bronze ratio!"
+    },
+    {
+      "canonical": "Question Period",
+      "tier": "schooler",
+      "aliases": [
+        "first 30 minutes questions",
+        "clarification cards"
+      ],
+      "detail": "During the first 30 minutes of each exam day, students can submit written clarification questions to the Jury!"
+    },
+    {
+      "canonical": "Marking Scheme",
+      "tier": "schooler",
+      "aliases": [
+        "rubric",
+        "partial credit"
+      ],
+      "detail": "Detailed Coordinator rubric specifying exact milestones worth 1, 2, 3, … points — debated fiercely during Coordination!"
+    },
+    {
+      "canonical": "IMO Advisory Board",
+      "tier": "rare",
+      "aliases": [
+        "imo board"
+      ],
+      "detail": "Elected international board overseeing IMO regulations and future host countries."
+    },
+    {
+      "canonical": "IMO Foundation",
+      "tier": "deep_cut",
+      "aliases": [
+        "imof"
+      ],
+      "detail": "UK charity supporting the IMO website, archives, and participation of developing countries."
+    },
+    {
+      "canonical": "Appeal to the Jury",
+      "tier": "krillion",
+      "aliases": [
+        "jury appeal",
+        "deadlocked coordination"
+      ],
+      "detail": "When a Leader and Coordinator cannot agree on a student's score, the entire Jury votes to settle it!"
+    }
+  ]
+}

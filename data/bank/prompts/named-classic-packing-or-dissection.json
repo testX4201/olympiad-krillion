@@ -21,7 +21,8 @@
       "tier": "plankton",
       "aliases": [
         "penny packing",
-        "hexagonal circle packing"
+        "hexagonal circle packing",
+        "circle packing problem"
       ],
       "detail": "Hexagonal lattice packs circles in 2D at density π/(2√3) ≈ 90.69%!"
     },
@@ -258,6 +259,14 @@
         "non-rupert polyhedron"
       ],
       "detail": "In 2025, mathematicians found the Noperthedron — the first convex polyhedron WITHOUT Rupert's property!"
+    },
+    {
+      "canonical": "Malfatti Circles",
+      "tier": "rare",
+      "aliases": [
+        "malfatti's problem"
+      ],
+      "detail": "1803 problem of packing 3 circles of max total area inside a triangle — Malfatti's tangent-circles solution is NEVER optimal!"
     }
   ]
 }
