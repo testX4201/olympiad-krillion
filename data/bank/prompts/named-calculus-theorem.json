@@ -360,6 +360,15 @@
         "t = tan(x/2)"
       ],
       "detail": "t = tan(x/2) converts any rational function of sin x and cos x into a rational function of t!"
+    },
+    {
+      "canonical": "Comparison Test",
+      "tier": "plankton",
+      "aliases": [
+        "direct comparison test",
+        "limit comparison test"
+      ],
+      "detail": "Bound a positive series above by a convergent series (or below by a divergent one)!"
     }
   ]
 }

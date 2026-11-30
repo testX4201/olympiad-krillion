@@ -184,6 +184,26 @@
         "l(g)"
       ],
       "detail": "Graph whose vertices represent edges of G, adjacent when sharing an endpoint."
+    },
+    {
+      "canonical": "Cycle Graph",
+      "tier": "plankton",
+      "aliases": [
+        "c_n",
+        "cycle",
+        "cyclic graph"
+      ],
+      "detail": "Single closed loop C_n of n vertices and n edges!"
+    },
+    {
+      "canonical": "Path Graph",
+      "tier": "plankton",
+      "aliases": [
+        "p_n",
+        "path",
+        "linear graph"
+      ],
+      "detail": "Tree P_n with two endpoints of degree 1 and all internal vertices of degree 2!"
     }
   ]
 }
