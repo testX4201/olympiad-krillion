@@ -98,7 +98,8 @@
       "tier": "plankton",
       "aliases": [
         "find an invariant",
-        "check parity"
+        "check parity",
+        "look for an invariant"
       ],
       "detail": "Ask what stays unchanged (or mod 2 / mod 3) after every move."
     },
@@ -323,6 +324,15 @@
         "without loss of generality"
       ],
       "detail": "Exploit symmetry to order variables (e.g. a ≥ b ≥ c) or fix a coordinate!"
+    },
+    {
+      "canonical": "Use Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "use pigeonhole",
+        "apply pigeonhole"
+      ],
+      "detail": "Partition objects into fewer boxes than items to force a collision!"
     }
   ],
   "stripSuffixes": [

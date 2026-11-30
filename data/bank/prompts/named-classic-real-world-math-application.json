@@ -24,7 +24,9 @@
         "cryptography",
         "https",
         "rsa cryptography",
-        "encryption"
+        "encryption",
+        "rsa/https crypto",
+        "https crypto"
       ],
       "detail": "Primes, modular arithmetic, and elliptic curves secure every password, bank transfer, and HTTPS website!"
     },

@@ -191,7 +191,9 @@
       "canonical": "Standard Deviation",
       "tier": "plankton",
       "detail": "Square root of variance, measuring spread around the mean.",
-      "aliases": []
+      "aliases": [
+        "standard dev"
+      ]
     },
     {
       "canonical": "Odds Ratio",

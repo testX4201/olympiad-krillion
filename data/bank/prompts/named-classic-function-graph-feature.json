@@ -13,7 +13,9 @@
       "aliases": [
         "root",
         "zero of a function",
-        "x intercept"
+        "x intercept",
+        "x-int",
+        "x int"
       ],
       "detail": "Point where the curve crosses the x-axis: f(x) = 0!"
     },
@@ -22,7 +24,9 @@
       "tier": "plankton",
       "aliases": [
         "y intercept",
-        "b in y = mx + b"
+        "b in y = mx + b",
+        "y-int",
+        "y int"
       ],
       "detail": "Point (0, f(0)) where the curve crosses the y-axis!"
     },
@@ -102,7 +106,8 @@
       "tier": "plankton",
       "aliases": [
         "relative maximum",
-        "peak"
+        "peak",
+        "local max"
       ],
       "detail": "Hilltop where f'(x) flips from + to −!"
     },

@@ -73,7 +73,8 @@
       "canonical": "Point-to-Line Distance",
       "tier": "plankton",
       "aliases": [
-        "distance from point to line"
+        "distance from point to line",
+        "point to line distance"
       ],
       "detail": "|Ax_0 + By_0 + C| / √(A² + B²) — #1 analytic geo bash formula!"
     },

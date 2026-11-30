@@ -17,7 +17,9 @@
       "detail": "phi(n): count of integers in 1..n coprime to n.",
       "aliases": [
         "Totient",
-        "phi(n)"
+        "phi(n)",
+        "euler phi",
+        "euler's phi"
       ]
     },
     {
@@ -28,7 +30,9 @@
         "d(n)",
         "tau(n)",
         "Number of divisors",
-        "divisor function"
+        "divisor function",
+        "divisor count tau",
+        "tau function"
       ]
     },
     {
@@ -37,7 +41,9 @@
       "detail": "sigma(n): sum of all positive divisors of n.",
       "aliases": [
         "sigma(n)",
-        "Divisor sum"
+        "Divisor sum",
+        "sum of divisors sigma",
+        "sigma function"
       ]
     },
     {
@@ -54,7 +60,9 @@
       "detail": "pi(x): number of primes <= x (Prime Number Theorem: ~ x / ln x).",
       "aliases": [
         "pi(x)",
-        "Prime counting"
+        "Prime counting",
+        "prime counting pi",
+        "prime counting function"
       ]
     },
     {
@@ -63,7 +71,9 @@
       "detail": "mu(n) in {-1, 0, 1} for Möbius inversion.",
       "aliases": [
         "mu(n)",
-        "Mobius"
+        "Mobius",
+        "mobius mu",
+        "moebius mu"
       ]
     },
     {
@@ -102,7 +112,8 @@
       "tier": "schooler",
       "detail": "lambda(n): smallest m with a^m = 1 (mod n) for all gcd(a, n) = 1.",
       "aliases": [
-        "lambda(n)"
+        "lambda(n)",
+        "carmichael lambda"
       ]
     },
     {
@@ -127,14 +138,17 @@
       "canonical": "Liouville Function",
       "tier": "rare",
       "detail": "lambda(n) = (-1)^{Omega(n)}.",
-      "aliases": []
+      "aliases": [
+        "liouville lambda"
+      ]
     },
     {
       "canonical": "von Mangoldt Function",
       "tier": "rare",
       "detail": "Lambda(n) = ln(p) if n = p^k, else 0; central to the PNT.",
       "aliases": [
-        "von Mangoldt"
+        "von Mangoldt",
+        "von mangoldt lambda"
       ]
     },
     {

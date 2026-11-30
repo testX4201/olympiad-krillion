@@ -177,6 +177,15 @@
         "ultimatum"
       ],
       "detail": "Behavioral game-theory classic where fairness overrides subgame-perfect rationality!"
+    },
+    {
+      "canonical": "Gale-Shapley Algorithm (Stable Marriage)",
+      "tier": "too_clever",
+      "aliases": [
+        "gale-shapley algorithm",
+        "gale shapley"
+      ],
+      "detail": "Deferred-acceptance algorithm always producing a stable matching (2012 Economics Nobel!)!"
     }
   ],
   "stripSuffixes": [

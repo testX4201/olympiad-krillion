@@ -52,7 +52,9 @@
       "aliases": [
         "hsv",
         "hsl",
-        "color wheel"
+        "color wheel",
+        "hsv color space",
+        "hsl color space"
       ],
       "detail": "Cylindrical coordinates (Hue angle, Saturation, Value/Lightness) of the RGB cube!"
     },

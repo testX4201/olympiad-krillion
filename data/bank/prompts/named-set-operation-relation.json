@@ -62,7 +62,11 @@
     {
       "canonical": "Symmetric Difference",
       "tier": "schooler",
-      "detail": "A Delta B: elements in exactly one of A or B."
+      "detail": "A Delta B: elements in exactly one of A or B.",
+      "aliases": [
+        "sym difference",
+        "sym diff"
+      ]
     },
     {
       "canonical": "Partial Order",

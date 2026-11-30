@@ -188,7 +188,15 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bperp\b/gi, 'perpendicular')
     .replace(/\bnums\b/gi, 'numbers')
     .replace(/\bnum\b/gi, 'number')
-    .replace(/\bdiv\b/gi, 'division');
+    .replace(/\bdiv\b/gi, 'division')
+    .replace(/\bvert\b/gi, 'vertical')
+    .replace(/\bhoriz\b/gi, 'horizontal')
+    .replace(/\bprod\b/gi, 'product')
+    .replace(/\bdiff\b/gi, 'difference')
+    .replace(/\bequiv\b/gi, 'equivalence')
+    .replace(/\bdist\b/gi, 'distance')
+    .replace(/\bdev\b/gi, 'deviation')
+    .replace(/\bmult\b/gi, 'multiply');
   const altIn = normalizeText(expandedRaw);
   // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the normalized
   for (const c of cands) {

@@ -22,7 +22,9 @@
       "aliases": [
         "rule of 3",
         "divisibility by 3",
-        "digit sum rule"
+        "digit sum rule",
+        "division by 3 rule",
+        "div by 3 rule"
       ],
       "detail": "A number is divisible by 3 iff the sum of its digits is divisible by 3 (since 10 ≡ 1 mod 3!)."
     },
@@ -41,7 +43,9 @@
       "aliases": [
         "rule of 11",
         "divisibility by 11",
-        "alternating digit sum"
+        "alternating digit sum",
+        "multiply by 11",
+        "mult by 11"
       ],
       "detail": "Alternating sum of digits is divisible by 11 (since 10 ≡ −1 mod 11!)!"
     },
@@ -81,8 +85,7 @@
       "canonical": "Multiplying by 11",
       "tier": "plankton",
       "aliases": [
-        "11 trick",
-        "multiply by 11"
+        "11 trick"
       ],
       "detail": "Add adjacent digits of a number to multiply by 11 in one second (35 × 11 = 385)!"
     },
@@ -534,6 +537,11 @@
         "999 trick"
       ],
       "detail": "37 × 27 = 999 ⇒ sum 3-digit blocks to test divisibility by 27 and 37!"
+    },
+    {
+      "canonical": "Divisibility by 3 (Digit Sum Rule)",
+      "tier": "plankton",
+      "detail": "An integer is divisible by 3 iff the sum of its decimal digits is divisible by 3!"
     }
   ],
   "stripSuffixes": [

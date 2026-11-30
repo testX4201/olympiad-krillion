@@ -287,6 +287,15 @@
         "strachey method"
       ],
       "detail": "Classic quadrant-swapping algorithm building magic squares of order 4k + 2 (like 6×6, 10×10)!"
+    },
+    {
+      "canonical": "Semi-Magic Square",
+      "tier": "plankton",
+      "aliases": [
+        "semi magic square",
+        "semimagic square"
+      ],
+      "detail": "Grid whose rows and columns all share the magic sum, without requiring the diagonals to match!"
     }
   ],
   "stripSuffixes": [

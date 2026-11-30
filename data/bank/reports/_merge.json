@@ -1483,12 +1483,25 @@
   "tiers_bad": []
  },
  "camp-games": {
-  "added": 313,
+  "added": 314,
   "duplicates": [],
   "aliases_absorbed": 0,
-  "aliases_dropped": [],
+  "aliases_dropped": [
+   [
+    "deepseek-sweep.json",
+    "Nerts (Dutch Blitz / Racing Demon)",
+    "dutch blitz",
+    "Dutch Blitz"
+   ]
+  ],
   "invalid": [],
-  "warnings": [],
+  "warnings": [
+   [
+    "deepseek-sweep.json",
+    "Nerts (Dutch Blitz / Racing Demon)",
+    "no source"
+   ]
+  ],
   "files": {
    "culture-abstract.json": {
     "entries": 79,
@@ -1509,6 +1522,10 @@
    "culture-puzzles.json": {
     "entries": 27,
     "added": 27
+   },
+   "deepseek-sweep.json": {
+    "entries": 1,
+    "added": 1
    },
    "playtest-aliases.json": {
     "entries": 1,
