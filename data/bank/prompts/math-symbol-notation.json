@@ -231,6 +231,31 @@
       "aliases": [
         "Hodge star operator"
       ]
+    },
+    {
+      "canonical": "Minus Sign",
+      "tier": "plankton",
+      "detail": "−: subtraction or negation operator.",
+      "aliases": [
+        "Minus"
+      ]
+    },
+    {
+      "canonical": "Multiplication Sign",
+      "tier": "plankton",
+      "detail": "× or ·: multiplication operator.",
+      "aliases": [
+        "Times"
+      ]
+    },
+    {
+      "canonical": "Partial Derivative",
+      "tier": "too_clever",
+      "detail": "∂: partial differentiation symbol.",
+      "aliases": [
+        "del",
+        "partial"
+      ]
     }
   ]
 }

@@ -195,6 +195,35 @@
       "canonical": "Sylver Coinage",
       "tier": "krillion",
       "detail": "Conway's Frobenius-coin-problem impartial game."
+    },
+    {
+      "canonical": "Wolf, Goat and Cabbage",
+      "tier": "plankton",
+      "detail": "Classic river-crossing puzzle dating to Alcuin (~800 CE).",
+      "aliases": [
+        "River crossing puzzle"
+      ]
+    },
+    {
+      "canonical": "Missionaries and Cannibals",
+      "tier": "too_clever",
+      "detail": "Classic 3-and-3 river-crossing state-space puzzle.",
+      "aliases": [
+        "Jealous husbands"
+      ]
+    },
+    {
+      "canonical": "Magic Square",
+      "tier": "plankton",
+      "detail": "Grid of distinct numbers with equal row, column, and diagonal sums."
+    },
+    {
+      "canonical": "Conway's Game of Life",
+      "tier": "too_clever",
+      "detail": "John Conway's 1970 Turing-complete 2D cellular automaton.",
+      "aliases": [
+        "Game of Life"
+      ]
     }
   ]
 }

@@ -54,8 +54,15 @@
    "slug": "olympus-video-3",
    "start": 1155,
    "end": 1541,
-   "status": "running",
-   "pushed": 1796035197.4438279
+   "status": "done",
+   "pushed": 1796035197.4438279,
+   "kaggle": "COMPLETE",
+   "wall_s": 4879,
+   "gpu_s": 4851.5,
+   "first": 1155,
+   "last": 1540,
+   "mean_s": 11.58,
+   "tar": "frames_01155_01540.tar"
   },
   {
    "type": "stills",
@@ -213,7 +220,8 @@
     0.992857,
     1.0
    ],
-   "status": "pending"
+   "status": "running",
+   "pushed": 1796040078.746599
   }
  ],
  "log": [
@@ -222,6 +230,8 @@
   "21:39:54 v1 done: frames 385-769, 17.6 s/frame, complete=True",
   "21:39:57 pushed v3 (olympus-video-3)",
   "03:51:02 v2 done: frames 770-1154, 13.5 s/frame, complete=True",
-  "03:51:04 pushed sa (olympus-stills-a)"
+  "03:51:04 pushed sa (olympus-stills-a)",
+  "04:01:16 v3 done: frames 1155-1540, 11.6 s/frame, complete=True",
+  "04:01:18 pushed sb (olympus-stills-b)"
  ]
 }

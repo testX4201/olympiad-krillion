@@ -206,6 +206,14 @@
       "aliases": [
         "Shrikhande"
       ]
+    },
+    {
+      "canonical": "Grid Graph",
+      "tier": "too_clever",
+      "detail": "P_m x P_n: 2D lattice graph of an m x n grid.",
+      "aliases": [
+        "Lattice graph"
+      ]
     }
   ]
 }

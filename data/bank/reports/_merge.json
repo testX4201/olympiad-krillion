@@ -501,8 +501,14 @@
  },
  "nt-theorem": {
   "added": 282,
-  "duplicates": [],
-  "aliases_absorbed": 0,
+  "duplicates": [
+   [
+    "playtest-aliases.json",
+    "Legendre's Three-Square Theorem",
+    "Legendre's Three-Square Theorem"
+   ]
+  ],
+  "aliases_absorbed": 1,
   "aliases_dropped": [
    [
     "theorems-wikipedia.json",
@@ -645,6 +651,10 @@
    ]
   ],
   "files": {
+   "playtest-aliases.json": {
+    "entries": 1,
+    "added": 0
+   },
    "theorems-mathworld.json": {
     "entries": 86,
     "added": 86
@@ -1207,9 +1217,14 @@
     "culture-books.json",
     "Topics in Functional Equations",
     "Topics in Functional Equations – 3rd Edition"
+   ],
+   [
+    "playtest-aliases.json",
+    "OTIS Excerpts",
+    "OTIS Excerpts"
    ]
   ],
-  "aliases_absorbed": 1,
+  "aliases_absorbed": 2,
   "aliases_dropped": [
    [
     "culture-authors.json",
@@ -1254,6 +1269,10 @@
    "culture-handouts.json": {
     "entries": 63,
     "added": 63
+   },
+   "playtest-aliases.json": {
+    "entries": 1,
+    "added": 0
    }
   },
   "tiers_changed": 0,
@@ -1285,7 +1304,7 @@
   "tiers_bad": []
  },
  "camp-games": {
-  "added": 312,
+  "added": 313,
   "duplicates": [],
   "aliases_absorbed": 0,
   "aliases_dropped": [],
@@ -1311,6 +1330,10 @@
    "culture-puzzles.json": {
     "entries": 27,
     "added": 27
+   },
+   "playtest-aliases.json": {
+    "entries": 1,
+    "added": 1
    }
   },
   "tiers_changed": 0,

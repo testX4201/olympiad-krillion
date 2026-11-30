@@ -195,6 +195,16 @@
       "aliases": [
         "Prisoners dilemma"
       ]
+    },
+    {
+      "canonical": "Liar Paradox",
+      "tier": "plankton",
+      "detail": "'This statement is false' — self-referential truth paradox."
+    },
+    {
+      "canonical": "Sleeping Beauty Problem",
+      "tier": "rare",
+      "detail": "1/3 vs 1/2 credence debate in probability and decision theory."
     }
   ]
 }

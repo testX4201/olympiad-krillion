@@ -226,6 +226,23 @@
       "aliases": [
         "Kolakoski"
       ]
+    },
+    {
+      "canonical": "Square Numbers",
+      "tier": "plankton",
+      "detail": "1, 4, 9, 16, 25, 36, ... (n^2).",
+      "aliases": [
+        "Perfect squares"
+      ]
+    },
+    {
+      "canonical": "Euler Zigzag Numbers",
+      "tier": "deep_cut",
+      "detail": "Counts alternating permutations (tan x + sec x generating function).",
+      "aliases": [
+        "Up/down numbers",
+        "Alternating permutations"
+      ]
     }
   ]
 }
