@@ -338,6 +338,15 @@
         "mod arithmetic"
       ],
       "detail": "Remainder arithmetic mod n powering hashing, cryptography, and discrete math!"
+    },
+    {
+      "canonical": "Sorting Algorithms (Mergesort / Quicksort)",
+      "tier": "plankton",
+      "aliases": [
+        "sorting algorithms",
+        "sorting"
+      ],
+      "detail": "Comparison sorting requires Ω(n log n) comparisons by the decision-tree lower bound!"
     }
   ],
   "stripSuffixes": [

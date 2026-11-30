@@ -83,7 +83,9 @@
         "mod 4",
         "congruence invariant",
         "remainder",
-        "modular invariant"
+        "modular invariant",
+        "modulo",
+        "mod"
       ],
       "detail": "Keeping track of a sum or coloring mod 3, 4, or k."
     },

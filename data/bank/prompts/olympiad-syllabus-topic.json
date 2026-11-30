@@ -334,6 +334,41 @@
       "tier": "plankton",
       "aliases": [],
       "detail": "Core olympiad combinatorics tool for games, processes, and impossibility proofs!"
+    },
+    {
+      "canonical": "AM-GM Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "am-gm",
+        "am gm"
+      ],
+      "detail": "Arithmetic mean ≥ geometric mean — the #1 olympiad inequality workhorse!"
+    },
+    {
+      "canonical": "Vieta's Formulas",
+      "tier": "plankton",
+      "aliases": [
+        "vietas formulas",
+        "vieta"
+      ],
+      "detail": "Relates sums and products of polynomial roots directly to coefficients!"
+    },
+    {
+      "canonical": "Complementary Counting",
+      "tier": "plankton",
+      "aliases": [
+        "complement counting"
+      ],
+      "detail": "Count total outcomes minus the bad ones — essential on AMC/AIME!"
+    },
+    {
+      "canonical": "Stars and Bars",
+      "tier": "plankton",
+      "aliases": [
+        "balls and urns",
+        "sticks and stones"
+      ],
+      "detail": "Counts non-negative integer solutions to x₁ + ... + x_k = n as C(n+k−1, k−1)!"
     }
   ]
 }

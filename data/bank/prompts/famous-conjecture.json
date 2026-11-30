@@ -295,6 +295,14 @@
         "bunkbed"
       ],
       "detail": "Long-believed percolation conjecture dramatically disproved in 2024!"
+    },
+    {
+      "canonical": "Odd Perfect Number Conjecture",
+      "tier": "too_clever",
+      "aliases": [
+        "no odd perfect numbers"
+      ],
+      "detail": "Conjectured since antiquity that no odd integer equals the sum of its proper divisors!"
     }
   ]
 }

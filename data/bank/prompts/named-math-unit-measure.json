@@ -291,6 +291,15 @@
         "coulomb"
       ],
       "detail": "SI unit of electric charge — 1 ampere-second (~6.24 × 10^18 elementary charges)!"
+    },
+    {
+      "canonical": "Kilogram (kg)",
+      "tier": "plankton",
+      "aliases": [
+        "kilogram",
+        "kg"
+      ],
+      "detail": "SI base unit of mass, redefined in 2019 via the exact Planck constant h!"
     }
   ],
   "matchMode": "text"

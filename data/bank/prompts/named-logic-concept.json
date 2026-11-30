@@ -266,6 +266,15 @@
         "double negation"
       ],
       "detail": "Classical logic rule that 'not not P' is equivalent to P (rejected in intuitionistic logic!)!"
+    },
+    {
+      "canonical": "Principle of Mathematical Induction",
+      "tier": "plankton",
+      "aliases": [
+        "mathematical induction",
+        "induction"
+      ],
+      "detail": "Base case P(1) plus inductive step P(k) ⇒ P(k+1) proves P(n) for all n ∈ ℕ!"
     }
   ],
   "stripSuffixes": [

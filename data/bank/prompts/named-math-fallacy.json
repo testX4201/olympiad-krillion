@@ -39,7 +39,8 @@
       "tier": "too_clever",
       "detail": "Spurious solution introduced by squaring both sides or multiplying by zero.",
       "aliases": [
-        "Extraneous solution"
+        "Extraneous solution",
+        "extraneous solutions from squaring both sides"
       ]
     },
     {
@@ -170,7 +171,8 @@
       "tier": "plankton",
       "aliases": [
         "cum hoc ergo propter hoc",
-        "correlation is not causation"
+        "correlation is not causation",
+        "correlation does not imply causation"
       ],
       "detail": "Mistaking statistical association between two variables for a causal link."
     },

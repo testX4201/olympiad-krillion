@@ -114,7 +114,8 @@
         "check extremal case",
         "check endpoints",
         "endpoints",
-        "test endpoints"
+        "test endpoints",
+        "check extreme cases"
       ],
       "detail": "Test a = 0, a → ∞, or n = 1 to spot hidden constraints!"
     },

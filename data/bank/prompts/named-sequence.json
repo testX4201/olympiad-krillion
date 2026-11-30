@@ -380,6 +380,15 @@
         "eulerian number"
       ],
       "detail": "A(n, k) counts permutations of {1..n} with exactly k ascents!"
+    },
+    {
+      "canonical": "Perfect Numbers (6, 28, 496, 8128, …)",
+      "tier": "plankton",
+      "aliases": [
+        "perfect numbers",
+        "perfect number"
+      ],
+      "detail": "Numbers equal to the sum of their proper divisors — even ones are 2^{p-1}(2^p − 1) for Mersenne primes!"
     }
   ]
 }

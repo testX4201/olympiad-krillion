@@ -302,6 +302,32 @@
         "chevalley-warning"
       ],
       "detail": "Polynomials over F_p whose degree sum < number of variables have #roots divisible by p!"
+    },
+    {
+      "canonical": "Prime Factorization",
+      "tier": "plankton",
+      "aliases": [
+        "unique factorization"
+      ],
+      "detail": "Every integer > 1 factors uniquely into primes up to order!"
+    },
+    {
+      "canonical": "Divisibility Rules",
+      "tier": "plankton",
+      "aliases": [
+        "divisibility tests"
+      ],
+      "detail": "Fast mod-9, mod-11, mod-8, mod-3 digit rules for mental arithmetic and AMC!"
+    },
+    {
+      "canonical": "GCD and LCM (gcd(a,b) · lcm(a,b) = ab)",
+      "tier": "plankton",
+      "aliases": [
+        "gcd and lcm",
+        "gcd",
+        "lcm"
+      ],
+      "detail": "Greatest common divisor and least common multiple — computed in O(log n) by Euclid's algorithm!"
     }
   ],
   "stripSuffixes": [

@@ -285,6 +285,66 @@
         "haversine"
       ],
       "detail": "Computes shortest distance between two points on a sphere from their latitudes and longitudes!"
+    },
+    {
+      "canonical": "Area of a Circle (πr²)",
+      "tier": "plankton",
+      "aliases": [
+        "area of a circle",
+        "area of circle",
+        "circle area"
+      ],
+      "detail": "A = πr² — proved by Archimedes via exhaustion!"
+    },
+    {
+      "canonical": "Area of a Triangle (½bh)",
+      "tier": "plankton",
+      "aliases": [
+        "area of a triangle",
+        "area of triangle",
+        "triangle area"
+      ],
+      "detail": "Half base times height — the bedrock of all polygon area formulas!"
+    },
+    {
+      "canonical": "Area of a Rectangle (lw)",
+      "tier": "plankton",
+      "aliases": [
+        "area of a rectangle",
+        "area of rectangle",
+        "rectangle area"
+      ],
+      "detail": "Length times width — the defining unit of planar area!"
+    },
+    {
+      "canonical": "Volume of a Sphere (4/3 πr³)",
+      "tier": "plankton",
+      "aliases": [
+        "volume of a sphere",
+        "volume of sphere",
+        "sphere volume"
+      ],
+      "detail": "V = (4/3)πr³ — Archimedes's proudest tombstone theorem (2/3 of the enclosing cylinder)!"
+    },
+    {
+      "canonical": "Volume of a Cylinder (πr²h)",
+      "tier": "plankton",
+      "aliases": [
+        "volume of a cylinder",
+        "volume of cylinder",
+        "cylinder volume"
+      ],
+      "detail": "Base circle area times height: V = πr²h!"
+    },
+    {
+      "canonical": "Volume of a Cone (⅓πr²h)",
+      "tier": "plankton",
+      "aliases": [
+        "volume of a cone",
+        "volume of cone",
+        "cone volume"
+      ],
+      "detail": "Exactly one-third of the enclosing cylinder of the same base and height!"
     }
   ],
   "stripSuffixes": [
