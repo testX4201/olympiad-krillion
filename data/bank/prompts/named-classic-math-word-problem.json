@@ -25,7 +25,8 @@
         "work rate problem",
         "pipes and cisterns",
         "two pipes",
-        "combined work"
+        "combined work",
+        "work together"
       ],
       "detail": "Pipe A fills in 3 hours, Pipe B in 6 hours — add their rates 1/3 + 1/6 = 1/2 (2 hours!)!"
     },
@@ -93,7 +94,8 @@
       "aliases": [
         "upstream downstream",
         "boat in a river",
-        "wind speed problem"
+        "wind speed problem",
+        "boat and stream"
       ],
       "detail": "Downstream speed = b + c, upstream speed = b − c!"
     },
@@ -103,7 +105,8 @@
       "aliases": [
         "planting trees",
         "off by one",
-        "telegraph poles"
+        "telegraph poles",
+        "fence post"
       ],
       "detail": "10 intervals of 10 meters need ELEVEN fenceposts, not ten!"
     },

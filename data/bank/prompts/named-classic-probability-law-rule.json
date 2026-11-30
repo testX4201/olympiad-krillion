@@ -203,7 +203,8 @@
       "tier": "plankton",
       "aliases": [
         "pie probability",
-        "bonferroni inequalities"
+        "bonferroni inequalities",
+        "inclusion-exclusion"
       ],
       "detail": "Exact probability of a union by alternating sums of intersections!"
     },
@@ -264,6 +265,15 @@
         "positive association"
       ],
       "detail": "Increasing events in product spaces (like percolation paths!) are ALWAYS positively correlated: P(A ∩ B) ≥ P(A)P(B)!"
+    },
+    {
+      "canonical": "Expected Value Formula",
+      "tier": "plankton",
+      "aliases": [
+        "expectation formula",
+        "e[x] = sum x p(x)"
+      ],
+      "detail": "E[X] = ∑ x · P(X = x) — probability-weighted average!"
     }
   ]
 }
