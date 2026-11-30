@@ -486,5 +486,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('eighteen_divisors'), '181').status).toBe('rejected');
     expect(matchAnswer(numPrompt('centered_decagonal'), '151').status).toBe('accepted');
     expect(matchAnswer(numPrompt('centered_decagonal'), '152').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('twenty_divisors'), '240').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('twenty_divisors'), '241').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('square_plus_four'), '125').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('square_plus_four'), '126').status).toBe('rejected');
   });
 });

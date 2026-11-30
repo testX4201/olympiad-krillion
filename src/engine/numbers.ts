@@ -2000,4 +2000,30 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = 5×${k}² + 5×${k} + 1 (centered decagonal #${k + 1n}).`);
     },
   },
+
+  twenty_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 240n) return no('Smallest positive integer with 20 positive divisors is 240 = 2⁴ × 3 × 5.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 20) return no(`${n} has ${tau} positive divisors, not 20 (needs p¹⁹, p⁹q, p⁴q³, or p⁴qr).`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 624n ? 'plankton' : n <= 2500n ? 'too_clever' : n <= 25000n ? 'schooler' : n <= 600000n ? 'rare' : n <= 5000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 20 positive divisors.`);
+    },
+  },
+
+  square_plus_four: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 5n) return no('Numbers of the form k² + 4 (k ≥ 1) start at 5 (5, 8, 13, 20, 29, 40, 53, …).');
+      const s = isqrt(n - 4n);
+      if (s * s !== n - 4n || s < 1n) return no(`${n} − 4 = ${n - 4n} is not a positive perfect square.`);
+      const note = s === 2n ? ' (= 2³, one of only two cubes of the form k² + 4!)' : s === 11n ? ' (= 5³, the largest cube of the form k² + 4!)' : '';
+      const tier: Tier = s <= 10n ? 'plankton' : s <= 25n ? 'too_clever' : s <= 100n ? 'schooler' : s <= 1000n ? 'rare' : s <= 10000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${s}² + 4${note}.`);
+    },
+  },
 };

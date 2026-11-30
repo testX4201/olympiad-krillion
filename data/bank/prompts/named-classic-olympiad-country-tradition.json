@@ -1,0 +1,298 @@
+{
+  "id": "named-classic-olympiad-country-tradition",
+  "title": "Name a country famous for its math olympiad tradition or national IMO powerhouse",
+  "scopeNote": "Iconic IMO nations & traditions (e.g. USA, China, Russia, Romania, Hungary, UK, Australia, Canada, India, South Korea, Japan, Vietnam, Poland, Iran, Brazil).",
+  "placeholder": "e.g. USA, China, Russia, Romania, Hungary, UK, Australia, Canada, India...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "United States",
+      "tier": "plankton",
+      "aliases": [
+        "usa",
+        "us",
+        "america"
+      ],
+      "detail": "AMC → AIME → USAMO → MOP — multiple-time IMO team #1 champion!"
+    },
+    {
+      "canonical": "China",
+      "tier": "plankton",
+      "aliases": [
+        "prc",
+        "china imo"
+      ],
+      "detail": "All-time #1 IMO team champion (24+ team titles, CMO & legendary 6-gold sweeps)!"
+    },
+    {
+      "canonical": "Russia",
+      "tier": "plankton",
+      "aliases": [
+        "russian federation",
+        "ussr",
+        "soviet union"
+      ],
+      "detail": "All-Russian Olympiad, Kvant magazine, Moscow Math Circles, and Sharygin Geometry Olympiad!"
+    },
+    {
+      "canonical": "Romania",
+      "tier": "plankton",
+      "aliases": [
+        "rou",
+        "romanian master"
+      ],
+      "detail": "Founded the IMO in 1959 (Brașov & Bucharest!), home of Gazeta Matematică and RMM!"
+    },
+    {
+      "canonical": "Hungary",
+      "tier": "plankton",
+      "aliases": [
+        "hun"
+      ],
+      "detail": "World's oldest high-school math contest (Kürschák 1894!) and KöMaL — Erdős, Polya, Lovász!"
+    },
+    {
+      "canonical": "United Kingdom",
+      "tier": "plankton",
+      "aliases": [
+        "uk",
+        "britain",
+        "england"
+      ],
+      "detail": "UKMT, BMO1/BMO2, and Cambridge Trinity College olympiad tradition!"
+    },
+    {
+      "canonical": "Australia",
+      "tier": "plankton",
+      "aliases": [
+        "aus"
+      ],
+      "detail": "AMC, AIMO, AMO, AMOC School of Excellence — home of Terence Tao (youngest-ever IMO Gold at age 13!)!"
+    },
+    {
+      "canonical": "Canada",
+      "tier": "plankton",
+      "aliases": [
+        "can"
+      ],
+      "detail": "COMC, CMO, and Waterloo's CEMC Euclid/Fermat contests!"
+    },
+    {
+      "canonical": "India",
+      "tier": "plankton",
+      "aliases": [
+        "ind"
+      ],
+      "detail": "IOQM → RMO → INMO → IMOTC — historic #4 IMO finish in 2024!"
+    },
+    {
+      "canonical": "South Korea",
+      "tier": "plankton",
+      "aliases": [
+        "korea",
+        "kor"
+      ],
+      "detail": "KMO powerhouse — 3-time IMO team #1 champion (2012, 2017, 2019)!"
+    },
+    {
+      "canonical": "Japan",
+      "tier": "plankton",
+      "aliases": [
+        "jpn"
+      ],
+      "detail": "JMO powerhouse and 2023 IMO host (Chiba)!"
+    },
+    {
+      "canonical": "Vietnam",
+      "tier": "plankton",
+      "aliases": [
+        "vnm"
+      ],
+      "detail": "VMO powerhouse — consistently top-10 at the IMO (Ngô Bảo Châu's alma mater!)!"
+    },
+    {
+      "canonical": "Poland",
+      "tier": "plankton",
+      "aliases": [
+        "pol"
+      ],
+      "detail": "OM (Olimpiada Matematyczna since 1949!) and strong Central European IMO powerhouse!"
+    },
+    {
+      "canonical": "Germany",
+      "tier": "plankton",
+      "aliases": [
+        "ger",
+        "deu"
+      ],
+      "detail": "Bundeswettbewerb Mathematik & home of Peter Scholze (3× IMO Gold)!"
+    },
+    {
+      "canonical": "France",
+      "tier": "plankton",
+      "aliases": [
+        "fra"
+      ],
+      "detail": "Concours Général, Animath, and ENS Paris Fields Medal pipeline!"
+    },
+    {
+      "canonical": "Iran",
+      "tier": "plankton",
+      "aliases": [
+        "irn"
+      ],
+      "detail": "Iranian Geometry Olympiad (IGO — taken in 60+ countries!) and home of Maryam Mirzakhani (2× IMO Gold, 42/42 in 1995!)!"
+    },
+    {
+      "canonical": "Taiwan",
+      "tier": "too_clever",
+      "aliases": [
+        "twn",
+        "chinese taipei"
+      ],
+      "detail": "Consistent IMO top-15 powerhouse with intense national TSTs!"
+    },
+    {
+      "canonical": "Singapore",
+      "tier": "too_clever",
+      "aliases": [
+        "sgp"
+      ],
+      "detail": "SMO & NUS High — punching wildly above its population at IMO & APMO!"
+    },
+    {
+      "canonical": "Bulgaria",
+      "tier": "too_clever",
+      "aliases": [
+        "bgr"
+      ],
+      "detail": "Historic Balkan IMO giant (1966 & 1975 host, Spring Math Tournament)!"
+    },
+    {
+      "canonical": "Ukraine",
+      "tier": "too_clever",
+      "aliases": [
+        "ukr"
+      ],
+      "detail": "Perennial IMO top-15 powerhouse and EGMO champion!"
+    },
+    {
+      "canonical": "Brazil",
+      "tier": "too_clever",
+      "aliases": [
+        "bra"
+      ],
+      "detail": "OBMEP reaches 18+ MILLION students every year — largest math competition on Earth!"
+    },
+    {
+      "canonical": "Thailand",
+      "tier": "too_clever",
+      "aliases": [
+        "tha"
+      ],
+      "detail": "POSN training camps & 2015 Chiang Mai IMO host!"
+    },
+    {
+      "canonical": "Hong Kong",
+      "tier": "too_clever",
+      "aliases": [
+        "hkg"
+      ],
+      "detail": "Hosted the IMO twice (1994 & 2016)!"
+    },
+    {
+      "canonical": "Italy",
+      "tier": "too_clever",
+      "aliases": [
+        "ita"
+      ],
+      "detail": "Cesenatico National Finals (huge team & individual festival!)!"
+    },
+    {
+      "canonical": "Turkey",
+      "tier": "too_clever",
+      "aliases": [
+        "tur",
+        "türkiye"
+      ],
+      "detail": "TÜBİTAK National Olympiad & 1993 Istanbul IMO host!"
+    },
+    {
+      "canonical": "Israel",
+      "tier": "too_clever",
+      "aliases": [
+        "isr"
+      ],
+      "detail": "Strong IMO/IMC powerhouse (Gillis Olympiad)!"
+    },
+    {
+      "canonical": "Serbia",
+      "tier": "schooler",
+      "aliases": [
+        "srb",
+        "yugoslavia"
+      ],
+      "detail": "Mathematical Grammar School in Belgrade — one of the highest IMO-medal schools on Earth!"
+    },
+    {
+      "canonical": "Belarus",
+      "tier": "schooler",
+      "aliases": [
+        "blr"
+      ],
+      "detail": "Consistent Eastern European IMO & Tournament of Towns powerhouse!"
+    },
+    {
+      "canonical": "Kazakhstan",
+      "tier": "schooler",
+      "aliases": [
+        "kaz"
+      ],
+      "detail": "Hosts the International Zhautykov Olympiad (IZhO) and 2010 Astana IMO!"
+    },
+    {
+      "canonical": "Peru",
+      "tier": "schooler",
+      "aliases": [
+        "per"
+      ],
+      "detail": "South American IMO powerhouse (ONEM & Iberoamerican MO leader)!"
+    },
+    {
+      "canonical": "Netherlands",
+      "tier": "too_clever",
+      "aliases": [
+        "nld",
+        "holland"
+      ],
+      "detail": "BxMO & 2011 Amsterdam IMO host!"
+    },
+    {
+      "canonical": "North Korea",
+      "tier": "rare",
+      "aliases": [
+        "prk",
+        "dprk"
+      ],
+      "detail": "Frequent IMO top-5/top-10 finisher known for relentless geometry & algebra strength!"
+    },
+    {
+      "canonical": "Moldova",
+      "tier": "deep_cut",
+      "aliases": [
+        "mda"
+      ],
+      "detail": "Tiny nation with an astonishing per-capita IMO medal rate and Balkan MO legacy!"
+    },
+    {
+      "canonical": "Mongolia",
+      "tier": "krillion",
+      "aliases": [
+        "mng"
+      ],
+      "detail": "Fierce Asian olympiad tradition punching far above its population at IMO & APMO!"
+    }
+  ]
+}

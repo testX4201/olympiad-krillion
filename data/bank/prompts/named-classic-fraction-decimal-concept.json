@@ -265,6 +265,14 @@
         "markov spectrum"
       ],
       "detail": "Every irrational has infinitely many rationals within 1/(√5 q²) — and √5 is sharp ONLY because of the golden ratio φ!"
+    },
+    {
+      "canonical": "Decimal Expansion",
+      "tier": "plankton",
+      "aliases": [
+        "base 10 expansion"
+      ],
+      "detail": "Representation of a real number in base 10 (terminating, repeating, or non-repeating!)."
     }
   ]
 }

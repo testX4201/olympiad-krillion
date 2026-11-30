@@ -1,0 +1,283 @@
+{
+  "id": "named-classic-numerical-approximation-method",
+  "title": "Name a classic numerical method, estimation technique, or approximation formula",
+  "scopeNote": "Core numerical & asymptotic tools (e.g. Linear Approximation, Taylor Polynomial, Small-Angle Approximation, Newton's Method, Bisection Method, Euler's Method, Simpson's Rule, Stirling's Approximation).",
+  "placeholder": "e.g. Linear Approximation, Newton's Method, Bisection Method, Euler's Method, Stirling's Approximation...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Linear Approximation",
+      "tier": "plankton",
+      "aliases": [
+        "tangent line approximation",
+        "linearization"
+      ],
+      "detail": "f(x) ≈ f(a) + f'(a)(x − a) — first-order calculus estimate!"
+    },
+    {
+      "canonical": "Taylor Polynomial",
+      "tier": "plankton",
+      "aliases": [
+        "taylor approximation",
+        "maclaurin polynomial",
+        "quadratic approximation"
+      ],
+      "detail": "Matches derivatives up to order n at a point for high-accuracy local approximation!"
+    },
+    {
+      "canonical": "Small-Angle Approximation",
+      "tier": "plankton",
+      "aliases": [
+        "sin x approx x",
+        "small-angle"
+      ],
+      "detail": "sin θ ≈ θ, tan θ ≈ θ, cos θ ≈ 1 − θ²/2 for tiny radians!"
+    },
+    {
+      "canonical": "Newton's Method",
+      "tier": "plankton",
+      "aliases": [
+        "newton-raphson",
+        "newton-raphson method",
+        "babylonian method",
+        "heron's method"
+      ],
+      "detail": "x_{n+1} = x_n − f(x_n)/f'(x_n) — doubles the number of accurate digits EVERY step!"
+    },
+    {
+      "canonical": "Bisection Method",
+      "tier": "plankton",
+      "aliases": [
+        "binary search root finding",
+        "interval halving"
+      ],
+      "detail": "Guaranteed root-finding via Intermediate Value Theorem by halving the bracket each step!"
+    },
+    {
+      "canonical": "Secant Method",
+      "tier": "too_clever",
+      "aliases": [
+        "regula falsi",
+        "false position"
+      ],
+      "detail": "Derivative-free cousin of Newton's method with golden-ratio convergence order φ ≈ 1.618!"
+    },
+    {
+      "canonical": "Euler's Method",
+      "tier": "plankton",
+      "aliases": [
+        "forward euler",
+        "backward euler"
+      ],
+      "detail": "Step along the tangent line y_{n+1} = y_n + h f(x_n, y_n) to numerically solve ODEs!"
+    },
+    {
+      "canonical": "Runge-Kutta Method",
+      "tier": "too_clever",
+      "aliases": [
+        "rk4",
+        "runge-kutta"
+      ],
+      "detail": "4th-order weighted slope average — the universal workhorse ODE solver!"
+    },
+    {
+      "canonical": "Trapezoidal Rule",
+      "tier": "plankton",
+      "aliases": [
+        "trapezoid rule",
+        "midpoint rule",
+        "riemann sum"
+      ],
+      "detail": "Approximates ∫ f(x) dx by summing skinny trapezoids."
+    },
+    {
+      "canonical": "Simpson's Rule",
+      "tier": "plankton",
+      "aliases": [
+        "simpson's 1/3 rule",
+        "parabolic rule"
+      ],
+      "detail": "Fits parabolas through triples of points — integrates EVERY cubic polynomial with ZERO error!"
+    },
+    {
+      "canonical": "Stirling's Approximation",
+      "tier": "plankton",
+      "aliases": [
+        "stirling's formula"
+      ],
+      "detail": "n! ≈ √(2πn) (n/e)^n — indispensable in olympiad combinatorics and statistical mechanics!"
+    },
+    {
+      "canonical": "Least Squares",
+      "tier": "plankton",
+      "aliases": [
+        "linear regression",
+        "ordinary least squares",
+        "line of best fit"
+      ],
+      "detail": "Minimizes ∑ (y_i − ŷ_i)² — Gauss used it at age 24 to rediscover the dwarf planet Ceres!"
+    },
+    {
+      "canonical": "Gradient Descent",
+      "tier": "plankton",
+      "aliases": [
+        "steepest descent",
+        "stochastic gradient descent",
+        "sgd"
+      ],
+      "detail": "Step downhill along −∇f to minimize high-dimensional loss functions!"
+    },
+    {
+      "canonical": "Monte Carlo Integration",
+      "tier": "plankton",
+      "aliases": [
+        "monte carlo estimation"
+      ],
+      "detail": "Average f at N random points — error shrinks as O(1/√N) independent of dimension!"
+    },
+    {
+      "canonical": "Harmonic Sum Approximation",
+      "tier": "too_clever",
+      "aliases": [
+        "h_n approx ln n + gamma",
+        "integral test estimate"
+      ],
+      "detail": "1 + 1/2 + … + 1/n = ln n + γ + O(1/n)!"
+    },
+    {
+      "canonical": "Prime Number Theorem Estimate",
+      "tier": "too_clever",
+      "aliases": [
+        "x / ln x",
+        "logarithmic integral"
+      ],
+      "detail": "π(x) ~ x / ln x (and even sharper: Li(x) = ∫_2^x dt / ln t)!"
+    },
+    {
+      "canonical": "Normal Approximation to Binomial",
+      "tier": "too_clever",
+      "aliases": [
+        "de moivre-laplace",
+        "clt approximation"
+      ],
+      "detail": "Binomial(n, p) ≈ Normal(np, np(1−p)) for large n!"
+    },
+    {
+      "canonical": "Poisson Approximation",
+      "tier": "too_clever",
+      "aliases": [
+        "law of rare events"
+      ],
+      "detail": "Binomial(n, λ/n) ≈ Poisson(λ) when n is large and p is tiny!"
+    },
+    {
+      "canonical": "Lagrange Interpolation",
+      "tier": "too_clever",
+      "aliases": [
+        "polynomial interpolation",
+        "spline interpolation",
+        "cubic spline",
+        "linear interpolation"
+      ],
+      "detail": "Unique degree-(n−1) polynomial passing exactly through n given data points!"
+    },
+    {
+      "canonical": "Fixed-Point Iteration",
+      "tier": "too_clever",
+      "aliases": [
+        "banach fixed point iteration"
+      ],
+      "detail": "Iterate x_{n+1} = g(x_n) — converges whenever |g'(x*)| < 1!"
+    },
+    {
+      "canonical": "Rounding",
+      "tier": "plankton",
+      "aliases": [
+        "truncation",
+        "significant figures",
+        "binning"
+      ],
+      "detail": "Replacing a real number by its nearest grid or decimal value."
+    },
+    {
+      "canonical": "Fast Fourier Transform",
+      "tier": "too_clever",
+      "aliases": [
+        "fft",
+        "cooley-tukey"
+      ],
+      "detail": "Evaluates and multiplies degree-n polynomials in O(n log n) instead of O(n²)!"
+    },
+    {
+      "canonical": "Finite Difference Method",
+      "tier": "schooler",
+      "aliases": [
+        "finite differences",
+        "finite element method",
+        "fem"
+      ],
+      "detail": "Replaces derivatives with discrete grid differences to solve PDEs on computers!"
+    },
+    {
+      "canonical": "Gaussian Quadrature",
+      "tier": "schooler",
+      "aliases": [
+        "gauss-legendre quadrature"
+      ],
+      "detail": "Chooses n Legendre-polynomial roots as nodes to integrate ALL degree-(2n−1) polynomials EXACTLY!"
+    },
+    {
+      "canonical": "Euler-Maclaurin Formula",
+      "tier": "schooler",
+      "aliases": [
+        "euler-maclaurin summation"
+      ],
+      "detail": "Connects discrete sums ∑ f(k) to integrals ∫ f(x) dx via Bernoulli-number correction terms!"
+    },
+    {
+      "canonical": "Richardson Extrapolation",
+      "tier": "rare",
+      "aliases": [
+        "romberg integration"
+      ],
+      "detail": "Combines step sizes h and h/2 to cancel leading error terms automatically!"
+    },
+    {
+      "canonical": "Padé Approximant",
+      "tier": "rare",
+      "aliases": [
+        "pade approximation",
+        "rational approximation"
+      ],
+      "detail": "Best rational-function P(x)/Q(x) match to a power series — often beats Taylor polynomials dramatically!"
+    },
+    {
+      "canonical": "Chebyshev Approximation",
+      "tier": "rare",
+      "aliases": [
+        "minimax polynomial",
+        "chebyshev nodes"
+      ],
+      "detail": "Choosing Chebyshev nodes cos((2k−1)π/(2n)) completely kills Runge's edge-oscillation phenomenon!"
+    },
+    {
+      "canonical": "Laplace's Method",
+      "tier": "deep_cut",
+      "aliases": [
+        "saddle-point method",
+        "method of steepest descent"
+      ],
+      "detail": "Asymptotics of ∫ e^{M f(x)} dx dominated by a Gaussian peak around the maximum of f (proves Stirling's formula!)!"
+    },
+    {
+      "canonical": "Remez Exchange Algorithm",
+      "tier": "krillion",
+      "aliases": [
+        "remez algorithm"
+      ],
+      "detail": "Iteratively finds the UNIQUE minimax polynomial minimizing max |f(x) − P(x)| on [a, b]!"
+    }
+  ]
+}
