@@ -384,5 +384,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('sum_of_three_consecutive_squares'), '366').status).toBe('rejected');
     expect(matchAnswer(numPrompt('zuckerman'), '128').status).toBe('accepted');
     expect(matchAnswer(numPrompt('zuckerman'), '129').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('central_binomial'), '924').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('central_binomial'), '925').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('five_divisors'), '14641').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('five_divisors'), '256').status).toBe('rejected');
   });
 });

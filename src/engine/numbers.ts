@@ -1273,4 +1273,32 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} is divisible by its digit product ${prod} (${n} / ${prod} = ${n / prod}).`);
     },
   },
+
+  central_binomial: {
+    arity: 1, max: 10n ** 35n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Central binomial coefficients C(2k, k) start at C(0, 0) = 1 (1, 2, 6, 20, 70, 252, …).');
+      let c = 1n, k = 0n;
+      while (c < n) {
+        k++;
+        c = (c * 2n * (2n * k - 1n)) / k;
+      }
+      if (c !== n) return no(`${n} is not a central binomial coefficient C(2k, k).`);
+      const tier: Tier = k <= 4n ? 'plankton' : k <= 7n ? 'too_clever' : k <= 10n ? 'schooler' : k <= 15n ? 'rare' : k <= 25n ? 'deep_cut' : 'krillion';
+      return yes(tier, `C(${2n * k}, ${k}) = ${n}.`);
+    },
+  },
+
+  five_divisors: {
+    arity: 1, max: 10n ** 24n,
+    judge: ([n]) => {
+      if (n < 16n) return no('Smallest positive integer with exactly 5 positive divisors is 16 = 2⁴ (divisors 1, 2, 4, 8, 16).');
+      const s = isqrt(n);
+      if (s * s !== n) return no(`${n} does not have 5 positive divisors (only prime fourth powers p⁴ do!).`);
+      const p = isqrt(s);
+      if (p * p !== s || !isPrime(p)) return no(`${n} is not a prime fourth power p⁴, so it does not have 5 divisors.`);
+      const tier: Tier = p <= 5n ? 'plankton' : p <= 11n ? 'too_clever' : p <= 23n ? 'schooler' : p <= 67n ? 'rare' : p <= 250n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${p}⁴ has exactly 5 positive divisors (1, ${p}, ${p * p}, ${p * p * p}, ${n}).`);
+    },
+  },
 };

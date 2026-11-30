@@ -288,6 +288,14 @@
         "mathdash.live"
       ],
       "detail": "Competitive live speed-math and olympiad problem arena."
+    },
+    {
+      "canonical": "Python",
+      "tier": "plankton",
+      "aliases": [
+        "python3"
+      ],
+      "detail": "Go-to programming language for math exploration, brute-force checks, and Project Euler."
     }
   ]
 }

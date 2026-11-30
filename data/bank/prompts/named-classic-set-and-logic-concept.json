@@ -1,0 +1,299 @@
+{
+  "id": "named-classic-set-and-logic-concept",
+  "title": "Name a classic concept or operation in set theory and logic",
+  "scopeNote": "Core set and logic vocabulary (e.g. Union, Intersection, Power Set, Contrapositive, De Morgan's Laws, Bijection, Cantor's Diagonal).",
+  "placeholder": "e.g. Union, Intersection, Power Set, Contrapositive...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Union",
+      "tier": "plankton",
+      "aliases": [
+        "set union"
+      ],
+      "detail": "A ∪ B — elements in A or B (or both)."
+    },
+    {
+      "canonical": "Intersection",
+      "tier": "plankton",
+      "aliases": [
+        "set intersection"
+      ],
+      "detail": "A ∩ B — elements common to both A and B."
+    },
+    {
+      "canonical": "Complement",
+      "tier": "plankton",
+      "aliases": [
+        "set complement"
+      ],
+      "detail": "Elements outside A within the universal set."
+    },
+    {
+      "canonical": "Subset",
+      "tier": "plankton",
+      "aliases": [
+        "proper subset"
+      ],
+      "detail": "A ⊆ B — every element of A belongs to B."
+    },
+    {
+      "canonical": "Empty Set",
+      "tier": "plankton",
+      "aliases": [
+        "null set"
+      ],
+      "detail": "∅ — the unique set with zero elements."
+    },
+    {
+      "canonical": "Power Set",
+      "tier": "plankton",
+      "aliases": [
+        "set of all subsets"
+      ],
+      "detail": "P(S) has 2^{|S|} elements — always strictly larger than S (Cantor's theorem)!"
+    },
+    {
+      "canonical": "Cartesian Product",
+      "tier": "plankton",
+      "aliases": [
+        "direct product",
+        "cross product of sets"
+      ],
+      "detail": "A × B — set of all ordered pairs (a, b)."
+    },
+    {
+      "canonical": "De Morgan's Laws",
+      "tier": "plankton",
+      "aliases": [
+        "de morgan"
+      ],
+      "detail": "¬(A ∪ B) = (¬A) ∩ (¬B) and ¬(A ∩ B) = (¬A) ∪ (¬B)."
+    },
+    {
+      "canonical": "Disjoint Sets",
+      "tier": "plankton",
+      "aliases": [
+        "mutually disjoint"
+      ],
+      "detail": "Sets with empty intersection A ∩ B = ∅."
+    },
+    {
+      "canonical": "Partition",
+      "tier": "too_clever",
+      "aliases": [
+        "set partition"
+      ],
+      "detail": "Splitting a set into nonempty pairwise-disjoint blocks."
+    },
+    {
+      "canonical": "Cardinality",
+      "tier": "plankton",
+      "aliases": [
+        "size of a set"
+      ],
+      "detail": "Number of elements |S|, generalized to infinite sets via bijections."
+    },
+    {
+      "canonical": "Symmetric Difference",
+      "tier": "too_clever",
+      "aliases": [
+        "xor of sets",
+        "a delta b"
+      ],
+      "detail": "A △ B = (A \\ B) ∪ (B \\ A) — elements in exactly one of A or B."
+    },
+    {
+      "canonical": "Contrapositive",
+      "tier": "plankton",
+      "aliases": [
+        "contraposition"
+      ],
+      "detail": "(¬Q ⇒ ¬P) — always logically equivalent to (P ⇒ Q)!"
+    },
+    {
+      "canonical": "Converse",
+      "tier": "plankton",
+      "aliases": [
+        "converse statement"
+      ],
+      "detail": "(Q ⇒ P) — NOT automatically equivalent to (P ⇒ Q)!"
+    },
+    {
+      "canonical": "Inverse",
+      "tier": "plankton",
+      "aliases": [
+        "logical inverse"
+      ],
+      "detail": "(¬P ⇒ ¬Q) — equivalent to the converse."
+    },
+    {
+      "canonical": "Biconditional",
+      "tier": "plankton",
+      "aliases": [
+        "if and only if",
+        "iff"
+      ],
+      "detail": "P ⇔ Q — both P ⇒ Q and Q ⇒ P hold."
+    },
+    {
+      "canonical": "Implication",
+      "tier": "plankton",
+      "aliases": [
+        "conditional statement",
+        "if-then"
+      ],
+      "detail": "P ⇒ Q — false ONLY when P is true and Q is false."
+    },
+    {
+      "canonical": "Negation",
+      "tier": "plankton",
+      "aliases": [
+        "logical not"
+      ],
+      "detail": "¬P — flips true and false."
+    },
+    {
+      "canonical": "Tautology",
+      "tier": "too_clever",
+      "aliases": [
+        "logically valid"
+      ],
+      "detail": "Compound statement that is true under every truth assignment (e.g. P ∨ ¬P)."
+    },
+    {
+      "canonical": "Contradiction",
+      "tier": "plankton",
+      "aliases": [
+        "absurdity"
+      ],
+      "detail": "Statement false under every truth assignment (P ∧ ¬P)."
+    },
+    {
+      "canonical": "Universal Quantifier",
+      "tier": "too_clever",
+      "aliases": [
+        "for all"
+      ],
+      "detail": "∀x — asserts a predicate holds for every element."
+    },
+    {
+      "canonical": "Existential Quantifier",
+      "tier": "too_clever",
+      "aliases": [
+        "there exists"
+      ],
+      "detail": "∃x — asserts at least one element satisfies a predicate."
+    },
+    {
+      "canonical": "Necessary and Sufficient",
+      "tier": "too_clever",
+      "aliases": [
+        "necessary condition",
+        "sufficient condition"
+      ],
+      "detail": "P is sufficient for Q and Q is necessary for P when P ⇒ Q."
+    },
+    {
+      "canonical": "Countable Set",
+      "tier": "too_clever",
+      "aliases": [
+        "countable",
+        "countably infinite",
+        "denumerable"
+      ],
+      "detail": "Finite or in bijection with N (Z and Q are countable!)."
+    },
+    {
+      "canonical": "Uncountable Set",
+      "tier": "too_clever",
+      "aliases": [
+        "uncountable"
+      ],
+      "detail": "Strictly larger than N (R and P(N) are uncountable!)."
+    },
+    {
+      "canonical": "Equivalence Class",
+      "tier": "schooler",
+      "aliases": [
+        "equivalence relation"
+      ],
+      "detail": "Partitions a set via a reflexive, symmetric, transitive relation."
+    },
+    {
+      "canonical": "Cantor's Diagonal Argument",
+      "tier": "schooler",
+      "aliases": [
+        "diagonalization"
+      ],
+      "detail": "Constructs a real number differing from every listed number in its n-th digit!"
+    },
+    {
+      "canonical": "Russell's Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "barber paradox"
+      ],
+      "detail": "Does the set of all sets that don't contain themselves contain itself? Shattered naive set theory!"
+    },
+    {
+      "canonical": "Well-Ordering Principle",
+      "tier": "schooler",
+      "aliases": [
+        "well ordering"
+      ],
+      "detail": "Every nonempty set of positive integers has a smallest element — equivalent to induction!"
+    },
+    {
+      "canonical": "Axiom of Choice",
+      "tier": "schooler",
+      "aliases": [
+        "ac",
+        "zorn's lemma"
+      ],
+      "detail": "Every collection of nonempty sets admits a simultaneous choice function."
+    },
+    {
+      "canonical": "Continuum Hypothesis",
+      "tier": "rare",
+      "aliases": [
+        "ch"
+      ],
+      "detail": "No cardinality lies strictly between |N| and |R| — proved independent of ZFC by Gödel and Cohen!"
+    },
+    {
+      "canonical": "Cantor-Bernstein Theorem",
+      "tier": "rare",
+      "aliases": [
+        "schroder-bernstein theorem"
+      ],
+      "detail": "Injections A → B and B → A guarantee a bijection A ↔ B!"
+    },
+    {
+      "canonical": "Ultrafilter",
+      "tier": "krillion",
+      "aliases": [
+        "non-principal ultrafilter"
+      ],
+      "detail": "Maximal filter of 'large' subsets — powers Arrow's impossibility theorem and nonstandard analysis!"
+    },
+    {
+      "canonical": "Law of Excluded Middle",
+      "tier": "schooler",
+      "aliases": [
+        "tertium non datur"
+      ],
+      "detail": "P ∨ ¬P — every proposition is either true or false in classical logic."
+    },
+    {
+      "canonical": "Transfinite Induction",
+      "tier": "deep_cut",
+      "aliases": [
+        "ordinal induction"
+      ],
+      "detail": "Extends mathematical induction from natural numbers to arbitrary well-ordered sets and ordinals."
+    }
+  ]
+}

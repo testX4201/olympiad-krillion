@@ -1,0 +1,93 @@
+{
+  "id": "num-central-binomial",
+  "title": "Write down a central binomial coefficient C(2k, k)",
+  "scopeNote": "Middle entry of even rows of Pascal's triangle: 1, 2, 6, 20, 70, 252, 924, 3432, 12870, …",
+  "placeholder": "e.g. 2, 6, 20, 70, 252, 924...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "central_binomial",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 4 (1, 2, 6, 20, 70)",
+    "too_clever": "k = 5, 6, 7 (252, 924, 3432)",
+    "schooler": "k = 8, 9, 10 (12870, 48620, 184756)",
+    "rare": "11 ≤ k ≤ 15",
+    "deep_cut": "16 ≤ k ≤ 25",
+    "krillion": "k > 25"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "C(0, 0)."
+    },
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "C(2, 1)."
+    },
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "C(4, 2)."
+    },
+    {
+      "canonical": "20",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "C(6, 3)."
+    },
+    {
+      "canonical": "70",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "C(8, 4)."
+    },
+    {
+      "canonical": "252",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "C(10, 5)."
+    },
+    {
+      "canonical": "924",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "C(12, 6)."
+    },
+    {
+      "canonical": "3432",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "C(14, 7)."
+    },
+    {
+      "canonical": "184756",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "C(20, 10)."
+    },
+    {
+      "canonical": "155117520",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "C(30, 15)."
+    },
+    {
+      "canonical": "137846528820",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "C(40, 20)."
+    },
+    {
+      "canonical": "118264581564861424",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "C(60, 30)."
+    }
+  ]
+}
