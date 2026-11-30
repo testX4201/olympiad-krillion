@@ -1,0 +1,175 @@
+{
+  "id": "olympiad-website",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a math olympiad website, forum, or online math resource",
+  "scopeNote": "Sites, archives, encyclopedias, and channels used by math students and olympiad contestants.",
+  "placeholder": "e.g. AoPS or OEIS",
+  "matchMode": "text",
+  "sourceLabel": "Math Community",
+  "answers": [
+    {
+      "canonical": "Art of Problem Solving",
+      "tier": "plankton",
+      "detail": "The main math olympiad forum, wiki, and contest archive.",
+      "aliases": [
+        "AoPS"
+      ]
+    },
+    {
+      "canonical": "OEIS",
+      "tier": "plankton",
+      "detail": "Online Encyclopedia of Integer Sequences.",
+      "aliases": [
+        "Online Encyclopedia of Integer Sequences"
+      ]
+    },
+    {
+      "canonical": "3Blue1Brown",
+      "tier": "plankton",
+      "detail": "Grant Sanderson's visual math channel.",
+      "aliases": [
+        "3b1b"
+      ]
+    },
+    {
+      "canonical": "Brilliant",
+      "tier": "plankton",
+      "detail": "Interactive problem-solving site.",
+      "aliases": [
+        "Brilliant.org"
+      ]
+    },
+    {
+      "canonical": "Alcumus",
+      "tier": "too_clever",
+      "detail": "AoPS adaptive practice system."
+    },
+    {
+      "canonical": "Project Euler",
+      "tier": "too_clever",
+      "detail": "Classic math + programming problem archive."
+    },
+    {
+      "canonical": "IMO Official",
+      "tier": "too_clever",
+      "detail": "imo-official.org, the official IMO results and statistics archive.",
+      "aliases": [
+        "imo-official.org"
+      ]
+    },
+    {
+      "canonical": "Evan Chen's Website",
+      "tier": "schooler",
+      "detail": "web.evanchen.cc — handouts, Napkin, OTIS, and olympiad advice.",
+      "aliases": [
+        "evanchen.cc",
+        "web.evanchen.cc"
+      ]
+    },
+    {
+      "canonical": "MathOverflow",
+      "tier": "schooler",
+      "detail": "Q&A site for research mathematicians."
+    },
+    {
+      "canonical": "Math StackExchange",
+      "tier": "schooler",
+      "detail": "Q&A site for mathematics at all levels.",
+      "aliases": [
+        "MathSE",
+        "MSE"
+      ]
+    },
+    {
+      "canonical": "Wolfram MathWorld",
+      "tier": "schooler",
+      "detail": "Extensive online mathematics encyclopedia.",
+      "aliases": [
+        "MathWorld"
+      ]
+    },
+    {
+      "canonical": "For the Win",
+      "tier": "schooler",
+      "detail": "AoPS real-time countdown math game.",
+      "aliases": [
+        "FTW",
+        "FTW!"
+      ]
+    },
+    {
+      "canonical": "Numberphile",
+      "tier": "schooler",
+      "detail": "Popular math video channel hosted by Brady Haran."
+    },
+    {
+      "canonical": "Encyclopedia of Triangle Centers",
+      "tier": "rare",
+      "detail": "Clark Kimberling's catalog of 70,000+ triangle centers.",
+      "aliases": [
+        "ETC"
+      ]
+    },
+    {
+      "canonical": "Cut-the-Knot",
+      "tier": "rare",
+      "detail": "Alexander Bogomolny's classic interactive math miscellany."
+    },
+    {
+      "canonical": "ProofWiki",
+      "tier": "rare",
+      "detail": "Collaborative compendium of mathematical proofs."
+    },
+    {
+      "canonical": "Mathigon",
+      "tier": "rare",
+      "detail": "Interactive mathematics textbook and Polypad."
+    },
+    {
+      "canonical": "nLab",
+      "tier": "deep_cut",
+      "detail": "Wiki for category theory, homotopy theory, and higher math."
+    },
+    {
+      "canonical": "LMFDB",
+      "tier": "deep_cut",
+      "detail": "L-functions and Modular Forms Database."
+    },
+    {
+      "canonical": "Stacks Project",
+      "tier": "deep_cut",
+      "detail": "Open-source algebraic geometry textbook and reference."
+    },
+    {
+      "canonical": "IMO Compendium",
+      "tier": "deep_cut",
+      "detail": "Archive of IMO and shortlist problems (also a famous book)."
+    },
+    {
+      "canonical": "Cubic in the Triangle Plane",
+      "tier": "krillion",
+      "detail": "Bernard Gibert's catalogue of triangle cubics (CTC).",
+      "aliases": [
+        "CTC",
+        "Bernard Gibert"
+      ]
+    },
+    {
+      "canonical": "E-Maxx / CP-Algorithms",
+      "tier": "krillion",
+      "detail": "Standard algorithms reference often used by math/IOI crossovers.",
+      "aliases": [
+        "CP-Algorithms"
+      ]
+    },
+    {
+      "canonical": "MathCounts Trainer",
+      "tier": "krillion",
+      "detail": "AoPS MATHCOUNTS training tool.",
+      "aliases": [
+        "MATHCOUNTS Trainer"
+      ]
+    }
+  ]
+}

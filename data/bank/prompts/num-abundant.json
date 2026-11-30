@@ -1,0 +1,81 @@
+{
+  "id": "num-abundant",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Write down an abundant number",
+  "scopeNote": "A positive integer whose proper divisors sum to strictly more than itself (up to 10^12). Odd abundant numbers are Special Prize!",
+  "placeholder": "e.g. 12 or 945",
+  "matchMode": "number",
+  "rule": "abundant",
+  "sourceLabel": "Computed divisor sum",
+  "tierNotes": {
+    "plankton": "Even multiples of 6 up to 30 (12, 18, 24, 30)",
+    "too_clever": "20 or 36",
+    "schooler": "Other multiples of 6 > 30",
+    "rare": "Even abundant numbers not divisible by 3 (e.g. 40, 56, 70)",
+    "deep_cut": "Weird numbers like 70 or large non-multiples of 3",
+    "krillion": "Odd abundant numbers (smallest is 945)"
+  },
+  "answers": [
+    {
+      "canonical": "12",
+      "tier": "plankton",
+      "detail": "Proper divisors sum to 16 > 12 (smallest abundant number)."
+    },
+    {
+      "canonical": "18",
+      "tier": "plankton",
+      "detail": "Proper divisors sum to 21 > 18."
+    },
+    {
+      "canonical": "24",
+      "tier": "plankton",
+      "detail": "Proper divisors sum to 36 > 24."
+    },
+    {
+      "canonical": "20",
+      "tier": "too_clever",
+      "detail": "Proper divisors sum to 22 > 20 (smallest not divisible by 3)."
+    },
+    {
+      "canonical": "36",
+      "tier": "too_clever",
+      "detail": "Proper divisors sum to 55 > 36."
+    },
+    {
+      "canonical": "48",
+      "tier": "schooler",
+      "detail": "Proper divisors sum to 76 > 48."
+    },
+    {
+      "canonical": "60",
+      "tier": "schooler",
+      "detail": "Proper divisors sum to 108 > 60."
+    },
+    {
+      "canonical": "40",
+      "tier": "rare",
+      "detail": "Proper divisors sum to 50 > 40."
+    },
+    {
+      "canonical": "56",
+      "tier": "rare",
+      "detail": "Proper divisors sum to 64 > 56."
+    },
+    {
+      "canonical": "70",
+      "tier": "deep_cut",
+      "detail": "Smallest weird number: abundant (sum 74) but not semiperfect."
+    },
+    {
+      "canonical": "945",
+      "tier": "krillion",
+      "detail": "945 = 3^3 * 5 * 7: the smallest odd abundant number."
+    },
+    {
+      "canonical": "1575",
+      "tier": "krillion",
+      "detail": "1575 = 3^2 * 5^2 * 7: the 2nd odd abundant number."
+    }
+  ]
+}

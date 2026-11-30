@@ -1,0 +1,187 @@
+{
+  "id": "diophantine-equation",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous Diophantine equation",
+  "scopeNote": "Named integer equations from number theory and olympiads (Pell, Pythagorean, Mordell, Markov, etc.).",
+  "placeholder": "e.g. Pell's equation",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "equation",
+    "problem"
+  ],
+  "sourceLabel": "Number Theory",
+  "answers": [
+    {
+      "canonical": "Pythagorean Equation",
+      "tier": "plankton",
+      "detail": "x^2 + y^2 = z^2.",
+      "aliases": [
+        "Pythagorean triples"
+      ]
+    },
+    {
+      "canonical": "Fermat's Last Theorem",
+      "tier": "plankton",
+      "detail": "x^n + y^n = z^n has no positive integer solutions for n >= 3.",
+      "aliases": [
+        "Fermat equation"
+      ]
+    },
+    {
+      "canonical": "Pell's Equation",
+      "tier": "plankton",
+      "detail": "x^2 - D y^2 = 1 for non-square D > 0.",
+      "aliases": [
+        "Pell",
+        "Pell-Fermat equation"
+      ]
+    },
+    {
+      "canonical": "Linear Diophantine Equation",
+      "tier": "too_clever",
+      "detail": "ax + by = c, solvable iff gcd(a,b) divides c.",
+      "aliases": [
+        "Bezout equation"
+      ]
+    },
+    {
+      "canonical": "Catalan's Equation",
+      "tier": "too_clever",
+      "detail": "x^a - y^b = 1: only solution is 3^2 - 2^3 = 1 (Mihăilescu's theorem).",
+      "aliases": [
+        "Mihailescu's theorem",
+        "Catalan"
+      ]
+    },
+    {
+      "canonical": "Negative Pell Equation",
+      "tier": "schooler",
+      "detail": "x^2 - D y^2 = -1.",
+      "aliases": [
+        "Negative Pell"
+      ]
+    },
+    {
+      "canonical": "Markov Equation",
+      "tier": "schooler",
+      "detail": "x^2 + y^2 + z^2 = 3xyz (Vieta jumping classic).",
+      "aliases": [
+        "Markoff equation",
+        "Markov"
+      ]
+    },
+    {
+      "canonical": "Mordell's Equation",
+      "tier": "schooler",
+      "detail": "y^2 = x^3 + k.",
+      "aliases": [
+        "Mordell"
+      ]
+    },
+    {
+      "canonical": "Taxicab Equation",
+      "tier": "schooler",
+      "detail": "x^3 + y^3 = z^3 + w^3 (1729 = 1^3 + 12^3 = 9^3 + 10^3).",
+      "aliases": [
+        "Sum of two cubes"
+      ]
+    },
+    {
+      "canonical": "Egyptian Fractions",
+      "tier": "schooler",
+      "detail": "Writing a rational as a sum of distinct unit fractions 1/x_i.",
+      "aliases": [
+        "Unit fractions"
+      ]
+    },
+    {
+      "canonical": "Ramanujan-Nagell Equation",
+      "tier": "rare",
+      "detail": "2^n - 7 = x^2 (only 5 solutions: n = 3, 4, 5, 7, 15).",
+      "aliases": [
+        "Ramanujan-Nagell"
+      ]
+    },
+    {
+      "canonical": "Erdős-Straus Equation",
+      "tier": "rare",
+      "detail": "4/n = 1/x + 1/y + 1/z.",
+      "aliases": [
+        "Erdos-Straus"
+      ]
+    },
+    {
+      "canonical": "Thue Equation",
+      "tier": "rare",
+      "detail": "F(x, y) = m for irreducible binary form F of degree >= 3.",
+      "aliases": [
+        "Thue"
+      ]
+    },
+    {
+      "canonical": "Sum of Three Cubes",
+      "tier": "rare",
+      "detail": "x^3 + y^3 + z^3 = k (42 was solved in 2019).",
+      "aliases": [
+        "Three cubes"
+      ]
+    },
+    {
+      "canonical": "Fermat-Catalan Equation",
+      "tier": "deep_cut",
+      "detail": "a^m + b^n = c^k with 1/m + 1/n + 1/k < 1.",
+      "aliases": [
+        "Fermat-Catalan"
+      ]
+    },
+    {
+      "canonical": "Pillai's Equation",
+      "tier": "deep_cut",
+      "detail": "a^x - b^y = c for fixed c > 0.",
+      "aliases": [
+        "Pillai"
+      ]
+    },
+    {
+      "canonical": "Superelliptic Equation",
+      "tier": "deep_cut",
+      "detail": "y^m = f(x) with m >= 2.",
+      "aliases": [
+        "Superelliptic"
+      ]
+    },
+    {
+      "canonical": "Euler's Sum of Powers Equation",
+      "tier": "deep_cut",
+      "detail": "x_1^k + ... + x_m^k = y^k (counterexample 27^5+84^5+110^5+133^5 = 144^5).",
+      "aliases": [
+        "Euler's sum of powers"
+      ]
+    },
+    {
+      "canonical": "Brocard's Equation",
+      "tier": "krillion",
+      "detail": "n! + 1 = m^2.",
+      "aliases": [
+        "Brocard"
+      ]
+    },
+    {
+      "canonical": "Ljunggren's Equation",
+      "tier": "krillion",
+      "detail": "x^2 - 2y^4 = -1 (only positive solutions (1,1) and (239,13)).",
+      "aliases": [
+        "Ljunggren"
+      ]
+    },
+    {
+      "canonical": "Bachet's Equation",
+      "tier": "krillion",
+      "detail": "y^2 = x^3 - 2 (only integer solutions (3, +-5)).",
+      "aliases": [
+        "Bachet"
+      ]
+    }
+  ]
+}

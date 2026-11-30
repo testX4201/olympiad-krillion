@@ -1,0 +1,82 @@
+{
+  "id": "num-sophie-germain",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Write down a Sophie Germain prime",
+  "scopeNote": "A prime p such that 2p + 1 is also prime (the safe prime). Expressions allowed.",
+  "placeholder": "e.g. 23",
+  "matchMode": "number",
+  "rule": "sophie_germain",
+  "expressions": true,
+  "sourceLabel": "Computed primality",
+  "tierNotes": {
+    "plankton": "2, 3, or 5",
+    "too_clever": "11 or 23",
+    "schooler": "Other 2-digit Sophie Germain primes",
+    "rare": "3-digit Sophie Germain primes",
+    "deep_cut": "4- or 5-digit Sophie Germain primes",
+    "krillion": "6+ digit Sophie Germain primes"
+  },
+  "answers": [
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "detail": "2 is prime and 2(2)+1 = 5 is prime."
+    },
+    {
+      "canonical": "3",
+      "tier": "plankton",
+      "detail": "3 is prime and 2(3)+1 = 7 is prime."
+    },
+    {
+      "canonical": "5",
+      "tier": "plankton",
+      "detail": "5 is prime and 2(5)+1 = 11 is prime."
+    },
+    {
+      "canonical": "11",
+      "tier": "too_clever",
+      "detail": "11 is prime and 23 is prime."
+    },
+    {
+      "canonical": "23",
+      "tier": "too_clever",
+      "detail": "23 is prime and 47 is prime."
+    },
+    {
+      "canonical": "29",
+      "tier": "schooler",
+      "detail": "29 is prime and 59 is prime."
+    },
+    {
+      "canonical": "41",
+      "tier": "schooler",
+      "detail": "41 is prime and 83 is prime."
+    },
+    {
+      "canonical": "89",
+      "tier": "schooler",
+      "detail": "89 is prime and 179 is prime."
+    },
+    {
+      "canonical": "113",
+      "tier": "rare",
+      "detail": "113 is prime and 227 is prime."
+    },
+    {
+      "canonical": "233",
+      "tier": "rare",
+      "detail": "233 is prime and 467 is prime."
+    },
+    {
+      "canonical": "1019",
+      "tier": "deep_cut",
+      "detail": "1019 is prime and 2039 is prime."
+    },
+    {
+      "canonical": "100043",
+      "tier": "krillion",
+      "detail": "100043 is prime and 200087 is prime."
+    }
+  ]
+}

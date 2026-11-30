@@ -1,0 +1,229 @@
+{
+  "id": "famous-mathematician",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a famous mathematician in history",
+  "scopeNote": "Historical or living mathematicians known across math and olympiads.",
+  "placeholder": "e.g. Leonhard Euler",
+  "matchMode": "person",
+  "sourceLabel": "History of Mathematics",
+  "answers": [
+    {
+      "canonical": "Leonhard Euler",
+      "tier": "plankton",
+      "detail": "Prolific 18th-century master of analysis, number theory, and graph theory.",
+      "aliases": [
+        "Euler"
+      ]
+    },
+    {
+      "canonical": "Carl Friedrich Gauss",
+      "tier": "plankton",
+      "detail": "Prince of Mathematicians; Disquisitiones Arithmeticae.",
+      "aliases": [
+        "Gauss"
+      ]
+    },
+    {
+      "canonical": "Euclid",
+      "tier": "plankton",
+      "detail": "Author of the Elements, father of geometry.",
+      "aliases": [
+        "Euclid of Alexandria"
+      ]
+    },
+    {
+      "canonical": "Isaac Newton",
+      "tier": "plankton",
+      "detail": "Co-inventor of calculus and Principia.",
+      "aliases": [
+        "Newton"
+      ]
+    },
+    {
+      "canonical": "Pythagoras",
+      "tier": "plankton",
+      "detail": "Ancient Greek mathematician of the Pythagorean theorem."
+    },
+    {
+      "canonical": "Srinivasa Ramanujan",
+      "tier": "too_clever",
+      "detail": "Self-taught Indian genius of partitions, mock theta functions, and pi series.",
+      "aliases": [
+        "Ramanujan"
+      ]
+    },
+    {
+      "canonical": "Paul Erdős",
+      "tier": "too_clever",
+      "detail": "Combinatorics and number theory legend with 1,500+ papers.",
+      "aliases": [
+        "Paul Erdos",
+        "Erdos"
+      ]
+    },
+    {
+      "canonical": "Terence Tao",
+      "tier": "too_clever",
+      "detail": "1988 IMO gold medalist, Fields Medalist, harmonic analysis & primes.",
+      "aliases": [
+        "Terry Tao"
+      ]
+    },
+    {
+      "canonical": "Pierre de Fermat",
+      "tier": "schooler",
+      "detail": "Fermat's Little Theorem and Last Theorem.",
+      "aliases": [
+        "Fermat"
+      ]
+    },
+    {
+      "canonical": "Archimedes",
+      "tier": "schooler",
+      "detail": "Greatest mathematician of antiquity; method of exhaustion.",
+      "aliases": [
+        "Archimedes of Syracuse"
+      ]
+    },
+    {
+      "canonical": "David Hilbert",
+      "tier": "schooler",
+      "detail": "23 Problems, foundations of geometry, Hilbert spaces.",
+      "aliases": [
+        "Hilbert"
+      ]
+    },
+    {
+      "canonical": "Évariste Galois",
+      "tier": "schooler",
+      "detail": "Founder of Galois theory and group theory.",
+      "aliases": [
+        "Evariste Galois",
+        "Galois"
+      ]
+    },
+    {
+      "canonical": "Emmy Noether",
+      "tier": "schooler",
+      "detail": "Revolutionized abstract algebra and Noether's theorem.",
+      "aliases": [
+        "Noether"
+      ]
+    },
+    {
+      "canonical": "Bernhard Riemann",
+      "tier": "schooler",
+      "detail": "Riemann hypothesis, Riemannian geometry, Riemann integral.",
+      "aliases": [
+        "Riemann"
+      ]
+    },
+    {
+      "canonical": "Augustin-Louis Cauchy",
+      "tier": "schooler",
+      "detail": "Rigorous calculus, Cauchy-Schwarz, complex analysis.",
+      "aliases": [
+        "Cauchy"
+      ]
+    },
+    {
+      "canonical": "Joseph-Louis Lagrange",
+      "tier": "rare",
+      "detail": "Lagrange's theorem, four-square theorem, interpolation.",
+      "aliases": [
+        "Lagrange"
+      ]
+    },
+    {
+      "canonical": "Peter Gustav Lejeune Dirichlet",
+      "tier": "rare",
+      "detail": "Pigeonhole principle, primes in arithmetic progressions.",
+      "aliases": [
+        "Dirichlet"
+      ]
+    },
+    {
+      "canonical": "Sophie Germain",
+      "tier": "rare",
+      "detail": "Sophie Germain primes, elasticity, Fermat's Last Theorem.",
+      "aliases": [
+        "Germain"
+      ]
+    },
+    {
+      "canonical": "Maryam Mirzakhani",
+      "tier": "rare",
+      "detail": "Two-time IMO gold medalist and first woman to win the Fields Medal.",
+      "aliases": [
+        "Mirzakhani"
+      ]
+    },
+    {
+      "canonical": "Alexander Grothendieck",
+      "tier": "rare",
+      "detail": "Rebuilt algebraic geometry with schemes and toposes.",
+      "aliases": [
+        "Grothendieck"
+      ]
+    },
+    {
+      "canonical": "Sofia Kovalevskaya",
+      "tier": "deep_cut",
+      "detail": "Cauchy-Kovalevskaya theorem and Kovalevskaya top.",
+      "aliases": [
+        "Kovalevskaya"
+      ]
+    },
+    {
+      "canonical": "Niels Henrik Abel",
+      "tier": "deep_cut",
+      "detail": "Abel-Ruffini theorem, abelian groups, elliptic functions.",
+      "aliases": [
+        "Abel"
+      ]
+    },
+    {
+      "canonical": "Pafnuty Chebyshev",
+      "tier": "deep_cut",
+      "detail": "Chebyshev polynomials, Bertrand's postulate proof.",
+      "aliases": [
+        "Chebyshev"
+      ]
+    },
+    {
+      "canonical": "Hermann Minkowski",
+      "tier": "deep_cut",
+      "detail": "Geometry of numbers, Minkowski inequality, spacetime.",
+      "aliases": [
+        "Minkowski"
+      ]
+    },
+    {
+      "canonical": "Issai Schur",
+      "tier": "krillion",
+      "detail": "Schur's lemma, Schur's theorem in Ramsey theory, representation theory.",
+      "aliases": [
+        "Schur"
+      ]
+    },
+    {
+      "canonical": "Wacław Sierpiński",
+      "tier": "krillion",
+      "detail": "Sierpiński triangle, number theory, set theory.",
+      "aliases": [
+        "Waclaw Sierpinski",
+        "Sierpinski"
+      ]
+    },
+    {
+      "canonical": "G. H. Hardy",
+      "tier": "krillion",
+      "detail": "A Mathematician's Apology, Hardy-Littlewood circle method, mentored Ramanujan.",
+      "aliases": [
+        "Godfrey Harold Hardy",
+        "Hardy"
+      ]
+    }
+  ]
+}

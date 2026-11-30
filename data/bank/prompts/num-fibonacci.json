@@ -1,0 +1,81 @@
+{
+  "id": "num-fibonacci",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Write down a Fibonacci number",
+  "scopeNote": "Any positive Fibonacci number (1, 2, 3, 5, 8, 13, 21, ...). Larger Fibonacci numbers score higher.",
+  "placeholder": "e.g. 144 or 610",
+  "matchMode": "number",
+  "rule": "fibonacci",
+  "sourceLabel": "Computed Fibonacci check",
+  "tierNotes": {
+    "plankton": "Up to F(8) = 21",
+    "too_clever": "F(9) to F(12) (34, 55, 89, 144)",
+    "schooler": "F(13) to F(18) (233 to 2584)",
+    "rare": "F(19) to F(25) (4181 to 75025)",
+    "deep_cut": "F(26) to F(40)",
+    "krillion": "F(41) and beyond"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "F(1) = F(2) = 1."
+    },
+    {
+      "canonical": "5",
+      "tier": "plankton",
+      "detail": "F(5) = 5."
+    },
+    {
+      "canonical": "8",
+      "tier": "plankton",
+      "detail": "F(6) = 8."
+    },
+    {
+      "canonical": "13",
+      "tier": "plankton",
+      "detail": "F(7) = 13."
+    },
+    {
+      "canonical": "55",
+      "tier": "too_clever",
+      "detail": "F(10) = 55."
+    },
+    {
+      "canonical": "144",
+      "tier": "too_clever",
+      "detail": "F(12) = 144, the largest square Fibonacci number."
+    },
+    {
+      "canonical": "233",
+      "tier": "schooler",
+      "detail": "F(13) = 233."
+    },
+    {
+      "canonical": "610",
+      "tier": "schooler",
+      "detail": "F(15) = 610."
+    },
+    {
+      "canonical": "4181",
+      "tier": "rare",
+      "detail": "F(19) = 4181."
+    },
+    {
+      "canonical": "6765",
+      "tier": "rare",
+      "detail": "F(20) = 6765."
+    },
+    {
+      "canonical": "121393",
+      "tier": "deep_cut",
+      "detail": "F(26) = 121393."
+    },
+    {
+      "canonical": "165580141",
+      "tier": "krillion",
+      "detail": "F(41) = 165580141."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "fields-medalist",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a Fields Medalist",
+  "scopeNote": "Winners of the Fields Medal (1936–2022), awarded every four years at the ICM.",
+  "placeholder": "e.g. Terence Tao",
+  "matchMode": "person",
+  "sourceLabel": "International Mathematical Union",
+  "answers": [
+    {
+      "canonical": "Terence Tao",
+      "tier": "plankton",
+      "detail": "2006 Fields Medalist (and 1988 IMO Gold)."
+    },
+    {
+      "canonical": "Maryam Mirzakhani",
+      "tier": "plankton",
+      "detail": "2014 Fields Medalist (and 1994–95 IMO Gold)."
+    },
+    {
+      "canonical": "Grigori Perelman",
+      "tier": "plankton",
+      "detail": "2006 Fields Medalist (declined); proved the Poincaré conjecture.",
+      "aliases": [
+        "Grisha Perelman"
+      ]
+    },
+    {
+      "canonical": "Peter Scholze",
+      "tier": "too_clever",
+      "detail": "2018 Fields Medalist (and 3x IMO Gold); perfectoid spaces."
+    },
+    {
+      "canonical": "June Huh",
+      "tier": "too_clever",
+      "detail": "2022 Fields Medalist; Hodge theory in combinatorics."
+    },
+    {
+      "canonical": "Maryna Viazovska",
+      "tier": "too_clever",
+      "detail": "2022 Fields Medalist; sphere packing in dimensions 8 and 24."
+    },
+    {
+      "canonical": "James Maynard",
+      "tier": "schooler",
+      "detail": "2022 Fields Medalist; bounded gaps between primes."
+    },
+    {
+      "canonical": "Akshay Venkatesh",
+      "tier": "schooler",
+      "detail": "2018 Fields Medalist (and 1994 IMO Bronze); analytic number theory."
+    },
+    {
+      "canonical": "Timothy Gowers",
+      "tier": "schooler",
+      "detail": "1998 Fields Medalist (and 1981 IMO Gold); combinatorics & Banach spaces.",
+      "aliases": [
+        "Tim Gowers"
+      ]
+    },
+    {
+      "canonical": "Cédric Villani",
+      "tier": "schooler",
+      "detail": "2010 Fields Medalist; optimal transport and Boltzmann equation.",
+      "aliases": [
+        "Cedric Villani"
+      ]
+    },
+    {
+      "canonical": "Alexander Grothendieck",
+      "tier": "schooler",
+      "detail": "1966 Fields Medalist; algebraic geometry."
+    },
+    {
+      "canonical": "Jean-Pierre Serre",
+      "tier": "schooler",
+      "detail": "1954 Fields Medalist; youngest winner at age 27."
+    },
+    {
+      "canonical": "Ngô Bảo Châu",
+      "tier": "rare",
+      "detail": "2010 Fields Medalist (and 2x IMO Gold); Fundamental Lemma.",
+      "aliases": [
+        "Ngo Bao Chau"
+      ]
+    },
+    {
+      "canonical": "Artur Avila",
+      "tier": "rare",
+      "detail": "2014 Fields Medalist (and 1995 IMO Gold); dynamical systems."
+    },
+    {
+      "canonical": "Manjul Bhargava",
+      "tier": "rare",
+      "detail": "2014 Fields Medalist; higher composition laws and geometry of numbers."
+    },
+    {
+      "canonical": "Hugo Duminil-Copin",
+      "tier": "rare",
+      "detail": "2022 Fields Medalist; statistical physics and percolation."
+    },
+    {
+      "canonical": "Alessio Figalli",
+      "tier": "rare",
+      "detail": "2018 Fields Medalist; optimal transport and Monge-Ampère."
+    },
+    {
+      "canonical": "Michael Atiyah",
+      "tier": "rare",
+      "detail": "1966 Fields Medalist; Atiyah-Singer index theorem."
+    },
+    {
+      "canonical": "John Milnor",
+      "tier": "deep_cut",
+      "detail": "1962 Fields Medalist; exotic 7-spheres."
+    },
+    {
+      "canonical": "Paul Cohen",
+      "tier": "deep_cut",
+      "detail": "1966 Fields Medalist; independence of Continuum Hypothesis via forcing."
+    },
+    {
+      "canonical": "Alan Baker",
+      "tier": "deep_cut",
+      "detail": "1970 Fields Medalist; linear forms in logarithms."
+    },
+    {
+      "canonical": "Enrico Bombieri",
+      "tier": "deep_cut",
+      "detail": "1974 Fields Medalist; Bombieri-Vinogradov theorem."
+    },
+    {
+      "canonical": "Caucher Birkar",
+      "tier": "deep_cut",
+      "detail": "2018 Fields Medalist; birational geometry."
+    },
+    {
+      "canonical": "Lars Ahlfors",
+      "tier": "krillion",
+      "detail": "1936 Fields Medalist (inaugural winner); complex analysis."
+    },
+    {
+      "canonical": "Jesse Douglas",
+      "tier": "krillion",
+      "detail": "1936 Fields Medalist (inaugural winner); Plateau's problem."
+    },
+    {
+      "canonical": "Kunihiko Kodaira",
+      "tier": "krillion",
+      "detail": "1954 Fields Medalist; harmonic integrals and complex manifolds."
+    }
+  ]
+}

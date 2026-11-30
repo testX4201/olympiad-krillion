@@ -1,0 +1,81 @@
+{
+  "id": "num-pythagorean-triple",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Write down a Pythagorean triple",
+  "scopeNote": "Three positive integers a, b, c with a^2 + b^2 = c^2 (e.g. '5, 12, 13'). Larger primitive triples score higher.",
+  "placeholder": "e.g. 8, 15, 17",
+  "matchMode": "number",
+  "rule": "pythagorean_triple",
+  "sourceLabel": "Computed triple check",
+  "tierNotes": {
+    "plankton": "3, 4, 5 (or multiples)",
+    "too_clever": "Primitive with c <= 25 (5-12-13, 8-15-17, 7-24-25)",
+    "schooler": "Primitive with c < 100",
+    "rare": "Primitive with 100 <= c < 1000",
+    "deep_cut": "Primitive with c >= 1000 and c - b <= 2",
+    "krillion": "Primitive with c >= 1000 and c - b > 2"
+  },
+  "answers": [
+    {
+      "canonical": "3, 4, 5",
+      "tier": "plankton",
+      "detail": "The smallest Pythagorean triple."
+    },
+    {
+      "canonical": "6, 8, 10",
+      "tier": "plankton",
+      "detail": "2 * (3, 4, 5)."
+    },
+    {
+      "canonical": "5, 12, 13",
+      "tier": "too_clever",
+      "detail": "Primitive triple with hypotenuse 13."
+    },
+    {
+      "canonical": "8, 15, 17",
+      "tier": "too_clever",
+      "detail": "Primitive triple with hypotenuse 17."
+    },
+    {
+      "canonical": "7, 24, 25",
+      "tier": "too_clever",
+      "detail": "Primitive triple with hypotenuse 25."
+    },
+    {
+      "canonical": "20, 21, 29",
+      "tier": "schooler",
+      "detail": "Primitive triple with legs differing by 1."
+    },
+    {
+      "canonical": "9, 40, 41",
+      "tier": "schooler",
+      "detail": "Primitive triple with hypotenuse 41."
+    },
+    {
+      "canonical": "36, 77, 85",
+      "tier": "schooler",
+      "detail": "Primitive triple with hypotenuse 85."
+    },
+    {
+      "canonical": "119, 120, 169",
+      "tier": "rare",
+      "detail": "Primitive triple with legs differing by 1."
+    },
+    {
+      "canonical": "65, 72, 97",
+      "tier": "rare",
+      "detail": "Primitive triple with hypotenuse 97."
+    },
+    {
+      "canonical": "45, 1012, 1013",
+      "tier": "deep_cut",
+      "detail": "Primitive triple with c - b = 1."
+    },
+    {
+      "canonical": "225, 1012, 1037",
+      "tier": "krillion",
+      "detail": "Large primitive triple with c - b = 25."
+    }
+  ]
+}

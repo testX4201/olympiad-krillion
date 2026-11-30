@@ -1,0 +1,195 @@
+{
+  "id": "named-graph",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named graph or graph family",
+  "scopeNote": "Classic graphs and families in graph theory (e.g. Petersen graph, Tree, Hypercube).",
+  "placeholder": "e.g. Petersen graph",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "graph"
+  ],
+  "sourceLabel": "Graph Theory",
+  "answers": [
+    {
+      "canonical": "Complete Graph",
+      "tier": "plankton",
+      "detail": "K_n: every pair of vertices is adjacent.",
+      "aliases": [
+        "K_n",
+        "Clique"
+      ]
+    },
+    {
+      "canonical": "Tree",
+      "tier": "plankton",
+      "detail": "Connected acyclic graph."
+    },
+    {
+      "canonical": "Bipartite Graph",
+      "tier": "plankton",
+      "detail": "2-colorable graph with no odd cycles.",
+      "aliases": [
+        "Bipartite"
+      ]
+    },
+    {
+      "canonical": "Cycle Graph",
+      "tier": "plankton",
+      "detail": "C_n: a single closed loop of n vertices.",
+      "aliases": [
+        "C_n",
+        "Cycle"
+      ]
+    },
+    {
+      "canonical": "Petersen Graph",
+      "tier": "too_clever",
+      "detail": "10-vertex 3-regular non-planar graph, the classic counterexample.",
+      "aliases": [
+        "Petersen"
+      ]
+    },
+    {
+      "canonical": "Complete Bipartite Graph",
+      "tier": "too_clever",
+      "detail": "K_{m,n}, including K_{3,3}.",
+      "aliases": [
+        "K_{m,n}",
+        "K3,3",
+        "K_3,3"
+      ]
+    },
+    {
+      "canonical": "Hypercube Graph",
+      "tier": "schooler",
+      "detail": "Q_n: vertices are n-bit strings differing in 1 bit.",
+      "aliases": [
+        "Hypercube",
+        "Q_n"
+      ]
+    },
+    {
+      "canonical": "Path Graph",
+      "tier": "schooler",
+      "detail": "P_n: a single chain of n vertices.",
+      "aliases": [
+        "P_n"
+      ]
+    },
+    {
+      "canonical": "Star Graph",
+      "tier": "schooler",
+      "detail": "K_{1,n}: one center connected to n leaves.",
+      "aliases": [
+        "Star"
+      ]
+    },
+    {
+      "canonical": "Wheel Graph",
+      "tier": "schooler",
+      "detail": "W_n: a cycle with a universal hub vertex.",
+      "aliases": [
+        "Wheel"
+      ]
+    },
+    {
+      "canonical": "Planar Graph",
+      "tier": "schooler",
+      "detail": "Graph embeddable in the plane without edge crossings."
+    },
+    {
+      "canonical": "Turán Graph",
+      "tier": "rare",
+      "detail": "Complete multipartite graph maximizing edges with no K_{r+1}.",
+      "aliases": [
+        "Turan graph"
+      ]
+    },
+    {
+      "canonical": "Heawood Graph",
+      "tier": "rare",
+      "detail": "14-vertex 3-regular bipartite graph, Levi graph of the Fano plane.",
+      "aliases": [
+        "Heawood"
+      ]
+    },
+    {
+      "canonical": "Moser Spindle",
+      "tier": "rare",
+      "detail": "7-vertex unit-distance graph with chromatic number 4."
+    },
+    {
+      "canonical": "Kneser Graph",
+      "tier": "rare",
+      "detail": "KG(n,k): vertices are k-subsets, edges for disjoint pairs.",
+      "aliases": [
+        "Kneser"
+      ]
+    },
+    {
+      "canonical": "De Bruijn Graph",
+      "tier": "rare",
+      "detail": "Directed graph of overlaps of length-n words.",
+      "aliases": [
+        "De Bruijn"
+      ]
+    },
+    {
+      "canonical": "Coxeter Graph",
+      "tier": "deep_cut",
+      "detail": "28-vertex 3-regular symmetric non-Hamiltonian graph.",
+      "aliases": [
+        "Coxeter"
+      ]
+    },
+    {
+      "canonical": "Desargues Graph",
+      "tier": "deep_cut",
+      "detail": "20-vertex 3-regular bipartite generalized Petersen graph G(10,3).",
+      "aliases": [
+        "Desargues"
+      ]
+    },
+    {
+      "canonical": "Hoffman-Singleton Graph",
+      "tier": "deep_cut",
+      "detail": "Unique 50-vertex 7-regular Moore graph of girth 5.",
+      "aliases": [
+        "Hoffman-Singleton"
+      ]
+    },
+    {
+      "canonical": "Clebsch Graph",
+      "tier": "deep_cut",
+      "detail": "16-vertex 5-regular triangle-free graph.",
+      "aliases": [
+        "Clebsch"
+      ]
+    },
+    {
+      "canonical": "Tutte Graph",
+      "tier": "krillion",
+      "detail": "46-vertex 3-connected cubic planar non-Hamiltonian graph.",
+      "aliases": [
+        "Tutte"
+      ]
+    },
+    {
+      "canonical": "Grötzsch Graph",
+      "tier": "krillion",
+      "detail": "11-vertex triangle-free graph with chromatic number 4.",
+      "aliases": [
+        "Grotzsch graph"
+      ]
+    },
+    {
+      "canonical": "Higman-Sims Graph",
+      "tier": "krillion",
+      "detail": "100-vertex 22-regular strongly regular graph.",
+      "aliases": [
+        "Higman-Sims"
+      ]
+    }
+  ]
+}

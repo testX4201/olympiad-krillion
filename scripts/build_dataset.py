@@ -863,6 +863,46 @@ imosl_hunter("imosl-combo-grid",
     "Name an IMOSL Combinatorics problem mentioning a 'grid', 'board', or 'chessboard'",
     "IMO Shortlist 2006\u20132023 Combinatorics problems about grids, boards, tables or chessboards. Format: e.g. '2014 C2'.",
     "e.g. 2014 C2", "C", r"\b(grid|grids|chessboard|chessboards|board|boards|table|tables)\b", r"grid|grids|chessboard|chessboards|board|boards|table|tables")
+imosl_hunter("imosl-geo-circumcircle",
+    "Name an IMOSL Geometry problem with the word 'circumcircle' in its statement",
+    "IMO Shortlist 2006\u20132023 Geometry problems mentioning a circumcircle. Format: e.g. '2018 G1'.",
+    "e.g. 2018 G1", "G", r"\bcircumcircles?\b", r"circumcircles?")
+imosl_hunter("imosl-geo-circumcenter",
+    "Name an IMOSL Geometry problem with the word 'circumcenter' in its statement",
+    "IMO Shortlist 2006\u20132023 Geometry problems mentioning a circumcenter. Format: e.g. '2019 G2'.",
+    "e.g. 2019 G2", "G", r"\bcircumcent(?:er|re)s?\b", r"circumcent(er|re)s?")
+imosl_hunter("imosl-geo-cyclic",
+    "Name an IMOSL Geometry problem with the word 'cyclic' in its statement",
+    "IMO Shortlist 2006\u20132023 Geometry problems mentioning cyclic points or quadrilaterals. Format: e.g. '2016 G2'.",
+    "e.g. 2016 G2", "G", r"\bcyclic\b", r"cyclic")
+imosl_hunter("imosl-geo-bisector",
+    "Name an IMOSL Geometry problem with the word 'bisector' in its statement",
+    "IMO Shortlist 2006\u20132023 Geometry problems mentioning angle or perpendicular bisectors. Format: e.g. '2017 G1'.",
+    "e.g. 2017 G1", "G", r"\bbisectors?\b", r"bisectors?")
+imosl_hunter("imosl-alg-polynomial",
+    "Name an IMOSL Algebra problem with the word 'polynomial' in its statement",
+    "IMO Shortlist 2006\u20132023 Algebra problems mentioning polynomials. Format: e.g. '2016 A2'.",
+    "e.g. 2016 A2", "A", r"\bpolynomials?\b", r"polynomials?")
+imosl_hunter("imosl-alg-sequence",
+    "Name an IMOSL Algebra problem with the word 'sequence' in its statement",
+    "IMO Shortlist 2006\u20132023 Algebra problems mentioning sequences. Format: e.g. '2018 A1'.",
+    "e.g. 2018 A1", "A", r"\bsequences?\b", r"sequences?")
+imosl_hunter("imosl-nt-divisor",
+    "Name an IMOSL Number Theory problem with the word 'divisor' in its statement",
+    "IMO Shortlist 2006\u20132023 Number Theory problems mentioning divisors. Format: e.g. '2017 N1'.",
+    "e.g. 2017 N1", "N", r"\bdivisors?\b", r"divisors?")
+imosl_hunter("imosl-nt-polynomial",
+    "Name an IMOSL Number Theory problem with the word 'polynomial' in its statement",
+    "IMO Shortlist 2006\u20132023 Number Theory problems mentioning polynomials. Format: e.g. '2019 N2'.",
+    "e.g. 2019 N2", "N", r"\bpolynomials?\b", r"polynomials?")
+imosl_hunter("imosl-combo-game",
+    "Name an IMOSL Combinatorics problem about a game or two players",
+    "IMO Shortlist 2006\u20132023 Combinatorics game problems (players, turns, moves, winning). Format: e.g. '2018 C3'.",
+    "e.g. 2018 C3", "C", r"\b(Alice|Bob|players?|turns?|moves?|wins?)\b", r"Alice|Bob|players?|turns?|moves?|wins?")
+imosl_hunter("imosl-combo-coloring",
+    "Name an IMOSL Combinatorics problem about coloring",
+    "IMO Shortlist 2006\u20132023 Combinatorics problems mentioning colors or coloring. Format: e.g. '2016 C2'.",
+    "e.g. 2016 C2", "C", r"\b(colou?r(?:ed|ing|s)?|red|blue)\b", r"colou?r(ed|ing|s)?|red|blue")
 
 # ---------------------------------------------------------------- imo-hard-problems
 hard = []
@@ -933,6 +973,100 @@ add_prompt(dict(
     placeholder="e.g. 2019 P2", matchMode="usamo_code", highlightTerm=r"primes?",
     sourceLabel="USAMO (1972\u20132025)", answers=us_prime))
 
+def usamo_hunter(pid, title, scope, placeholder, pattern, highlight):
+    rx = re.compile(pattern, re.I)
+    hits = []
+    for (y, num), r in sorted(usamo_rows.items()):
+        stmt = strip_prefix_junk(strip_marker(strip_proposer(clean_statement(r["problem"]))))
+        if not rx.search(stmt):
+            continue
+        canon = f"{y} P{num}"
+        tier = "schooler" if y >= 2015 else ("rare" if y >= 1995 else "deep_cut")
+        hits.append(dict(canonical=canon, tier=tier, detail=f"USAMO {y} Problem {num}",
+                         statement=stmt, aopsQuery=f"USAMO {y} Problem {num}",
+                         aliases=[f"{y}P{num}", f"{y} {num}", f"usamo {y} p{num}", f"usamo {y} problem {num}", f"P{num} {y}"]))
+    if hits:
+        gem = min(hits, key=lambda a: a["canonical"][:4])
+        gem["tier"] = "krillion"
+        gem["detail"] += " \u00b7 earliest matching USAMO problem"
+        for a in hits[:2]:
+            if a["tier"] != "krillion":
+                a["tier"] = "too_clever"
+        recent = [a for a in hits if int(a["canonical"][:4]) >= 2018]
+        if recent:
+            recent[0]["tier"] = "plankton"
+    print(f"{pid}: {len(hits)} matches, tiers {sorted({a['tier'] for a in hits})}")
+    add_prompt(dict(
+        id=pid, pack="problem_hunter", dailySlot="problem_hunter_2",
+        title=title, scopeNote=scope, placeholder=placeholder,
+        matchMode="usamo_code", highlightTerm=highlight,
+        sourceLabel="USAMO (1972\u20132025)", answers=hits))
+
+usamo_hunter("usamo-polynomial",
+    "Name a USAMO problem with the word 'polynomial' in its statement",
+    "USAMO problems (1972\u20132025) mentioning polynomials. Format: e.g. '2018 P4'.",
+    "e.g. 2018 P4", r"\bpolynomials?\b", r"polynomials?")
+usamo_hunter("usamo-triangle",
+    "Name a USAMO problem with the word 'triangle' in its statement",
+    "USAMO problems (1972\u20132025) mentioning triangles. Format: e.g. '2021 P1'.",
+    "e.g. 2021 P1", r"\btriangles?\b", r"triangles?")
+usamo_hunter("usamo-circle",
+    "Name a USAMO problem with the word 'circle' in its statement",
+    "USAMO problems (1972\u20132025) mentioning circles. Format: e.g. '2020 P1'.",
+    "e.g. 2020 P1", r"\bcircles?\b", r"circles?")
+usamo_hunter("usamo-grid",
+    "Name a USAMO problem mentioning a 'grid', 'board', or 'chessboard'",
+    "USAMO problems (1972\u20132025) about grids, boards, tables, or chessboards. Format: e.g. '2019 P1'.",
+    "e.g. 2019 P1", r"\b(grid|chessboard|board|table)s?\b", r"(grid|chessboard|board|table)s?")
+
+def imo_hunter(pid, title, scope, placeholder, pattern, highlight):
+    rx = re.compile(pattern, re.I)
+    hits = []
+    for (y, num), r in sorted(imo_rows.items()):
+        stmt = strip_prefix_junk(strip_marker(strip_proposer(clean_statement(r["problem"]))))
+        if not rx.search(stmt):
+            continue
+        canon = f"{y} P{num}"
+        if y >= 2018 and num in (1, 4): tier = "plankton"
+        elif y >= 2012 and num in (3, 6): tier = "too_clever"
+        elif y >= 2012: tier = "schooler"
+        elif y >= 1995: tier = "rare"
+        else: tier = "deep_cut"
+        hits.append(dict(canonical=canon, tier=tier, detail=f"IMO {y} Problem {num}",
+                         statement=stmt, aopsQuery=f"IMO {y} Problem {num}",
+                         aliases=[f"{y}P{num}", f"{y} {num}", f"{y}p{num}", f"P{num} {y}", f"imo {y} p{num}", f"imo {y} problem {num}"]))
+    if hits:
+        gem = min(hits, key=lambda a: (int(a["canonical"][:4]), -int(a["canonical"][-1])))
+        gem["tier"] = "krillion"
+        gem["detail"] += " \u00b7 earliest matching IMO problem"
+    print(f"{pid}: {len(hits)} matches, tiers {sorted({a['tier'] for a in hits})}")
+    add_prompt(dict(
+        id=pid, pack="problem_hunter", dailySlot="problem_hunter_2",
+        title=title, scopeNote=scope, placeholder=placeholder,
+        matchMode="imo_code", highlightTerm=highlight,
+        sourceLabel="IMO (1959\u20132025)", answers=hits))
+
+imo_hunter("imo-triangle",
+    "Name an IMO problem with the word 'triangle' in its statement",
+    "IMO problems (1959\u20132025) mentioning triangles. Format: e.g. '2019 P2'.",
+    "e.g. 2019 P2", r"\btriangles?\b", r"triangles?")
+imo_hunter("imo-prime",
+    "Name an IMO problem with the word 'prime' in its statement",
+    "IMO problems (1959\u20132025) mentioning primes. Format: e.g. '2018 P5'.",
+    "e.g. 2018 P5", r"\bprimes?\b", r"primes?")
+imo_hunter("imo-function",
+    "Name an IMO functional equation problem",
+    "IMO problems (1959\u20132025) asking to find or determine all functions. Format: e.g. '2019 P1'.",
+    "e.g. 2019 P1", r"(find|determine)\s+all\s+functions", r"functions?")
+imo_hunter("imo-circle",
+    "Name an IMO problem with the word 'circle' in its statement",
+    "IMO problems (1959\u20132025) mentioning circles. Format: e.g. '2019 P2'.",
+    "e.g. 2019 P2", r"\bcircles?\b", r"circles?")
+imo_hunter("imo-sequence",
+    "Name an IMO problem with the word 'sequence' in its statement",
+    "IMO problems (1959\u20132025) mentioning sequences. Format: e.g. '2018 P2'.",
+    "e.g. 2018 P2", r"\bsequences?\b", r"sequences?")
+
 # ---------------------------------------------------------------- tier coverage enforcement for small factual sets
 def ensure_coverage(prompt, donor_pref=None):
     """Ensure all 6 tiers present by reassigning from populous tiers (deterministic)."""
@@ -968,7 +1102,7 @@ def ensure_coverage(prompt, donor_pref=None):
         d["tier"] = t
 
 for p in PROMPTS:
-    if p["matchMode"] in ("imosl_code", "usamo_code"):
+    if p["matchMode"] in ("imosl_code", "usamo_code", "imo_code"):
         ensure_coverage(p)
 
 # ---------------------------------------------------------------- auto short aliases for text prompts

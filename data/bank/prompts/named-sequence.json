@@ -1,0 +1,208 @@
+{
+  "id": "named-sequence",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous integer sequence",
+  "scopeNote": "Named integer sequences from combinatorics, number theory, and OEIS.",
+  "placeholder": "e.g. Catalan numbers",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "numbers",
+    "number",
+    "sequence"
+  ],
+  "sourceLabel": "OEIS / Standard mathematics",
+  "answers": [
+    {
+      "canonical": "Fibonacci Sequence",
+      "tier": "plankton",
+      "detail": "1, 1, 2, 3, 5, 8, 13, 21, ...",
+      "aliases": [
+        "Fibonacci",
+        "Fibonacci numbers"
+      ]
+    },
+    {
+      "canonical": "Prime Numbers",
+      "tier": "plankton",
+      "detail": "2, 3, 5, 7, 11, 13, 17, ...",
+      "aliases": [
+        "Primes"
+      ]
+    },
+    {
+      "canonical": "Triangular Numbers",
+      "tier": "plankton",
+      "detail": "n(n+1)/2: 1, 3, 6, 10, 15, ...",
+      "aliases": [
+        "Triangular"
+      ]
+    },
+    {
+      "canonical": "Factorial Numbers",
+      "tier": "plankton",
+      "detail": "n!: 1, 1, 2, 6, 24, 120, ...",
+      "aliases": [
+        "Factorials"
+      ]
+    },
+    {
+      "canonical": "Catalan Numbers",
+      "tier": "too_clever",
+      "detail": "C_n = C(2n,n)/(n+1): 1, 1, 2, 5, 14, 42, ...",
+      "aliases": [
+        "Catalan"
+      ]
+    },
+    {
+      "canonical": "Lucas Numbers",
+      "tier": "too_clever",
+      "detail": "2, 1, 3, 4, 7, 11, 18, ...",
+      "aliases": [
+        "Lucas"
+      ]
+    },
+    {
+      "canonical": "Bell Numbers",
+      "tier": "schooler",
+      "detail": "Number of partitions of an n-element set: 1, 1, 2, 5, 15, 52, ...",
+      "aliases": [
+        "Bell"
+      ]
+    },
+    {
+      "canonical": "Partition Numbers",
+      "tier": "schooler",
+      "detail": "p(n): 1, 1, 2, 3, 5, 7, 11, 15, ...",
+      "aliases": [
+        "Integer partitions"
+      ]
+    },
+    {
+      "canonical": "Derangements",
+      "tier": "schooler",
+      "detail": "Subfactorial !n: 1, 0, 1, 2, 9, 44, ...",
+      "aliases": [
+        "Subfactorials"
+      ]
+    },
+    {
+      "canonical": "Pell Numbers",
+      "tier": "schooler",
+      "detail": "P_n = 2P_{n-1} + P_{n-2}: 0, 1, 2, 5, 12, 29, ...",
+      "aliases": [
+        "Pell"
+      ]
+    },
+    {
+      "canonical": "Stirling Numbers",
+      "tier": "schooler",
+      "detail": "Stirling numbers of the first and second kind.",
+      "aliases": [
+        "Stirling numbers of the second kind",
+        "Stirling numbers of the first kind"
+      ]
+    },
+    {
+      "canonical": "Motzkin Numbers",
+      "tier": "rare",
+      "detail": "1, 1, 2, 4, 9, 21, 51, 127, ...",
+      "aliases": [
+        "Motzkin"
+      ]
+    },
+    {
+      "canonical": "Recamán's Sequence",
+      "tier": "rare",
+      "detail": "0, 1, 3, 6, 2, 7, 13, 20, 12, ...",
+      "aliases": [
+        "Recaman",
+        "Recaman sequence"
+      ]
+    },
+    {
+      "canonical": "Look-and-Say Sequence",
+      "tier": "rare",
+      "detail": "1, 11, 21, 1211, 111221, ...",
+      "aliases": [
+        "Conway's look-and-say"
+      ]
+    },
+    {
+      "canonical": "Thue-Morse Sequence",
+      "tier": "rare",
+      "detail": "Binary parity of popcount(n): 0, 1, 1, 0, 1, 0, 0, 1, ...",
+      "aliases": [
+        "Thue-Morse",
+        "Prouhet-Thue-Morse"
+      ]
+    },
+    {
+      "canonical": "Padovan Sequence",
+      "tier": "rare",
+      "detail": "P(n) = P(n-2) + P(n-3): 1, 1, 1, 2, 2, 3, 4, 5, ...",
+      "aliases": [
+        "Padovan"
+      ]
+    },
+    {
+      "canonical": "Sylvester's Sequence",
+      "tier": "deep_cut",
+      "detail": "a_{n+1} = a_n^2 - a_n + 1: 2, 3, 7, 43, 1807, ...",
+      "aliases": [
+        "Sylvester sequence"
+      ]
+    },
+    {
+      "canonical": "Narayana Numbers",
+      "tier": "deep_cut",
+      "detail": "Refinement of Catalan numbers by peaks in Dyck paths.",
+      "aliases": [
+        "Narayana"
+      ]
+    },
+    {
+      "canonical": "Golomb Sequence",
+      "tier": "deep_cut",
+      "detail": "Self-describing non-decreasing sequence: 1, 2, 2, 3, 3, 4, 4, 4, ...",
+      "aliases": [
+        "Golomb"
+      ]
+    },
+    {
+      "canonical": "Schröder Numbers",
+      "tier": "deep_cut",
+      "detail": "1, 2, 6, 22, 90, 394, ... (lattice paths with diagonal steps).",
+      "aliases": [
+        "Schroder numbers",
+        "Super-Catalan"
+      ]
+    },
+    {
+      "canonical": "Moser's Circle Sequence",
+      "tier": "krillion",
+      "detail": "1, 2, 4, 8, 16, 31, 57, ... (regions of a circle divided by chords).",
+      "aliases": [
+        "Moser's circle",
+        "Cake numbers"
+      ]
+    },
+    {
+      "canonical": "Stern's Diatomic Series",
+      "tier": "krillion",
+      "detail": "Stern-Brocot fusc(n): 0, 1, 1, 2, 1, 3, 2, 3, 1, ...",
+      "aliases": [
+        "Stern diatomic",
+        "fusc"
+      ]
+    },
+    {
+      "canonical": "Hofstadter Q Sequence",
+      "tier": "krillion",
+      "detail": "Q(n) = Q(n - Q(n-1)) + Q(n - Q(n-2)).",
+      "aliases": [
+        "Hofstadter Q"
+      ]
+    }
+  ]
+}

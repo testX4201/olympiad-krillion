@@ -1,0 +1,190 @@
+{
+  "id": "sister-olympiads",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a major International Science or Academic Olympiad (other than IMO)",
+  "scopeNote": "International olympiads for high school students across science, informatics, linguistics, etc. (by name/acronym).",
+  "placeholder": "e.g. IOI or IPhO",
+  "matchMode": "text",
+  "sourceLabel": "International Science Olympiads",
+  "answers": [
+    {
+      "canonical": "IOI",
+      "tier": "plankton",
+      "detail": "International Olympiad in Informatics.",
+      "aliases": [
+        "International Olympiad in Informatics"
+      ]
+    },
+    {
+      "canonical": "IPhO",
+      "tier": "plankton",
+      "detail": "International Physics Olympiad.",
+      "aliases": [
+        "International Physics Olympiad"
+      ]
+    },
+    {
+      "canonical": "IChO",
+      "tier": "plankton",
+      "detail": "International Chemistry Olympiad.",
+      "aliases": [
+        "International Chemistry Olympiad"
+      ]
+    },
+    {
+      "canonical": "IBO",
+      "tier": "plankton",
+      "detail": "International Biology Olympiad.",
+      "aliases": [
+        "International Biology Olympiad"
+      ]
+    },
+    {
+      "canonical": "IOAA",
+      "tier": "too_clever",
+      "detail": "International Olympiad on Astronomy and Astrophysics.",
+      "aliases": [
+        "International Olympiad on Astronomy and Astrophysics"
+      ]
+    },
+    {
+      "canonical": "IOL",
+      "tier": "too_clever",
+      "detail": "International Linguistics Olympiad.",
+      "aliases": [
+        "International Linguistics Olympiad"
+      ]
+    },
+    {
+      "canonical": "EGMO",
+      "tier": "too_clever",
+      "detail": "European Girls' Mathematical Olympiad.",
+      "aliases": [
+        "European Girls Mathematical Olympiad"
+      ]
+    },
+    {
+      "canonical": "IJSO",
+      "tier": "schooler",
+      "detail": "International Junior Science Olympiad.",
+      "aliases": [
+        "International Junior Science Olympiad"
+      ]
+    },
+    {
+      "canonical": "IESO",
+      "tier": "schooler",
+      "detail": "International Earth Science Olympiad.",
+      "aliases": [
+        "International Earth Science Olympiad"
+      ]
+    },
+    {
+      "canonical": "IGeO",
+      "tier": "schooler",
+      "detail": "International Geography Olympiad.",
+      "aliases": [
+        "International Geography Olympiad"
+      ]
+    },
+    {
+      "canonical": "IPO",
+      "tier": "schooler",
+      "detail": "International Philosophy Olympiad.",
+      "aliases": [
+        "International Philosophy Olympiad"
+      ]
+    },
+    {
+      "canonical": "IEO",
+      "tier": "schooler",
+      "detail": "International Economics Olympiad.",
+      "aliases": [
+        "International Economics Olympiad"
+      ]
+    },
+    {
+      "canonical": "IAO",
+      "tier": "rare",
+      "detail": "International Astronomy Olympiad.",
+      "aliases": [
+        "International Astronomy Olympiad"
+      ]
+    },
+    {
+      "canonical": "EGOI",
+      "tier": "rare",
+      "detail": "European Girls' Olympiad in Informatics.",
+      "aliases": [
+        "European Girls Olympiad in Informatics"
+      ]
+    },
+    {
+      "canonical": "IOAI",
+      "tier": "rare",
+      "detail": "International Olympiad in Artificial Intelligence.",
+      "aliases": [
+        "International Olympiad in Artificial Intelligence"
+      ]
+    },
+    {
+      "canonical": "IYPT",
+      "tier": "rare",
+      "detail": "International Young Physicists' Tournament.",
+      "aliases": [
+        "International Young Physicists Tournament"
+      ]
+    },
+    {
+      "canonical": "ICyO",
+      "tier": "deep_cut",
+      "detail": "International Cybersecurity Olympiad.",
+      "aliases": [
+        "International Cybersecurity Olympiad"
+      ]
+    },
+    {
+      "canonical": "IMedO",
+      "tier": "deep_cut",
+      "detail": "International Medicine Olympiad.",
+      "aliases": [
+        "International Medicine Olympiad"
+      ]
+    },
+    {
+      "canonical": "IPSO",
+      "tier": "deep_cut",
+      "detail": "International Political Science Olympiad.",
+      "aliases": [
+        "International Political Science Olympiad"
+      ]
+    },
+    {
+      "canonical": "IBO-N",
+      "tier": "krillion",
+      "detail": "International Brain Bee (neuroscience olympiad).",
+      "aliases": [
+        "International Brain Bee",
+        "Brain Bee"
+      ]
+    },
+    {
+      "canonical": "IGBO",
+      "tier": "krillion",
+      "detail": "International Geography Bowl / Olympiad.",
+      "aliases": [
+        "IHO",
+        "International History Olympiad"
+      ]
+    },
+    {
+      "canonical": "ICO",
+      "tier": "krillion",
+      "detail": "International Classical Olympiad (Latin & Ancient Greek).",
+      "aliases": [
+        "International Classical Olympiad"
+      ]
+    }
+  ]
+}

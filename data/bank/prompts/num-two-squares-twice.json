@@ -1,0 +1,81 @@
+{
+  "id": "num-two-squares-twice",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Write down a number that is a sum of two positive squares in two ways",
+  "scopeNote": "An integer n = a^2 + b^2 = c^2 + d^2 in at least two distinct unordered ways (positive squares, up to 10^12).",
+  "placeholder": "e.g. 50 or 65",
+  "matchMode": "number",
+  "rule": "two_squares_twice",
+  "sourceLabel": "Computed two-squares decomposition",
+  "tierNotes": {
+    "plankton": "Under 100 (50, 65, 85)",
+    "too_clever": "125 or 130",
+    "schooler": "Other 2-way sums >= 100",
+    "rare": "3 distinct ways",
+    "deep_cut": "4 or 5 distinct ways",
+    "krillion": "6+ distinct ways"
+  },
+  "answers": [
+    {
+      "canonical": "50",
+      "tier": "plankton",
+      "detail": "50 = 1^2 + 7^2 = 5^2 + 5^2."
+    },
+    {
+      "canonical": "65",
+      "tier": "plankton",
+      "detail": "65 = 1^2 + 8^2 = 4^2 + 7^2."
+    },
+    {
+      "canonical": "85",
+      "tier": "plankton",
+      "detail": "85 = 2^2 + 9^2 = 6^2 + 7^2."
+    },
+    {
+      "canonical": "125",
+      "tier": "too_clever",
+      "detail": "125 = 2^2 + 11^2 = 5^2 + 10^2."
+    },
+    {
+      "canonical": "130",
+      "tier": "too_clever",
+      "detail": "130 = 3^2 + 11^2 = 7^2 + 9^2."
+    },
+    {
+      "canonical": "145",
+      "tier": "schooler",
+      "detail": "145 = 1^2 + 12^2 = 8^2 + 9^2."
+    },
+    {
+      "canonical": "170",
+      "tier": "schooler",
+      "detail": "170 = 1^2 + 13^2 = 7^2 + 11^2."
+    },
+    {
+      "canonical": "325",
+      "tier": "rare",
+      "detail": "325 = 1^2+18^2 = 6^2+17^2 = 10^2+15^2 (3 ways)."
+    },
+    {
+      "canonical": "425",
+      "tier": "rare",
+      "detail": "425 = 5^2+20^2 = 8^2+19^2 = 13^2+16^2 (3 ways)."
+    },
+    {
+      "canonical": "1105",
+      "tier": "deep_cut",
+      "detail": "1105 = 5 * 13 * 17: sum of two squares in 4 ways."
+    },
+    {
+      "canonical": "1625",
+      "tier": "deep_cut",
+      "detail": "Sum of two squares in 4 ways."
+    },
+    {
+      "canonical": "5525",
+      "tier": "krillion",
+      "detail": "5525 = 5^2 * 13 * 17: sum of two squares in 6 ways."
+    }
+  ]
+}

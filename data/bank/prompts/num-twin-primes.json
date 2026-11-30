@@ -1,0 +1,81 @@
+{
+  "id": "num-twin-primes",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Write down a pair of twin primes",
+  "scopeNote": "Two primes differing by 2, e.g. '11, 13' or '29 31'. Larger pairs score higher.",
+  "placeholder": "e.g. 29, 31",
+  "matchMode": "number",
+  "rule": "twin_primes",
+  "sourceLabel": "Computed primality",
+  "tierNotes": {
+    "plankton": "Pairs starting below 12",
+    "too_clever": "11, 13 or 17, 19",
+    "schooler": "2-digit pairs",
+    "rare": "3-digit pairs",
+    "deep_cut": "4- or 5-digit pairs",
+    "krillion": "6+ digit pairs"
+  },
+  "answers": [
+    {
+      "canonical": "3, 5",
+      "tier": "plankton",
+      "detail": "The smallest pair of twin primes."
+    },
+    {
+      "canonical": "5, 7",
+      "tier": "plankton",
+      "detail": "The only prime in two twin prime pairs is 5."
+    },
+    {
+      "canonical": "11, 13",
+      "tier": "too_clever",
+      "detail": "First two-digit twin prime pair."
+    },
+    {
+      "canonical": "17, 19",
+      "tier": "too_clever",
+      "detail": "Twin primes flanking 18."
+    },
+    {
+      "canonical": "29, 31",
+      "tier": "schooler",
+      "detail": "Twin primes flanking 30."
+    },
+    {
+      "canonical": "41, 43",
+      "tier": "schooler",
+      "detail": "Twin primes flanking 42."
+    },
+    {
+      "canonical": "71, 73",
+      "tier": "schooler",
+      "detail": "Largest 2-digit twin prime pair."
+    },
+    {
+      "canonical": "101, 103",
+      "tier": "rare",
+      "detail": "Smallest 3-digit twin prime pair."
+    },
+    {
+      "canonical": "137, 139",
+      "tier": "rare",
+      "detail": "Twin primes starting at 137."
+    },
+    {
+      "canonical": "1019, 1021",
+      "tier": "deep_cut",
+      "detail": "Four-digit twin primes."
+    },
+    {
+      "canonical": "10007, 10009",
+      "tier": "deep_cut",
+      "detail": "Smallest 5-digit twin prime pair."
+    },
+    {
+      "canonical": "1000037, 1000039",
+      "tier": "krillion",
+      "detail": "Seven-digit twin primes."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "num-semiprime",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Write down a semiprime",
+  "scopeNote": "A positive integer that is the product of two primes (not necessarily distinct), up to 10^12. Larger semiprimes score higher.",
+  "placeholder": "e.g. 91 or 143",
+  "matchMode": "number",
+  "rule": "semiprime",
+  "sourceLabel": "Computed factorization",
+  "tierNotes": {
+    "plankton": "Up to 25 (4, 6, 9, 10, 14, 15, 21, 22, 25)",
+    "too_clever": "Squares of primes > 5 (49, 121, 169)",
+    "schooler": "Distinct prime products <= 200",
+    "rare": "201 to 5,000",
+    "deep_cut": "5,001 to 100,000",
+    "krillion": "Over 100,000"
+  },
+  "answers": [
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "detail": "6 = 2 * 3."
+    },
+    {
+      "canonical": "15",
+      "tier": "plankton",
+      "detail": "15 = 3 * 5."
+    },
+    {
+      "canonical": "21",
+      "tier": "plankton",
+      "detail": "21 = 3 * 7."
+    },
+    {
+      "canonical": "49",
+      "tier": "too_clever",
+      "detail": "49 = 7 * 7."
+    },
+    {
+      "canonical": "121",
+      "tier": "too_clever",
+      "detail": "121 = 11 * 11."
+    },
+    {
+      "canonical": "57",
+      "tier": "schooler",
+      "detail": "57 = 3 * 19 (the Grothendieck 'prime')."
+    },
+    {
+      "canonical": "91",
+      "tier": "schooler",
+      "detail": "91 = 7 * 13."
+    },
+    {
+      "canonical": "143",
+      "tier": "schooler",
+      "detail": "143 = 11 * 13."
+    },
+    {
+      "canonical": "221",
+      "tier": "rare",
+      "detail": "221 = 13 * 17."
+    },
+    {
+      "canonical": "1003",
+      "tier": "rare",
+      "detail": "1003 = 17 * 59."
+    },
+    {
+      "canonical": "10403",
+      "tier": "deep_cut",
+      "detail": "10403 = 101 * 103."
+    },
+    {
+      "canonical": "1005973",
+      "tier": "krillion",
+      "detail": "1005973 = 997 * 1009."
+    }
+  ]
+}

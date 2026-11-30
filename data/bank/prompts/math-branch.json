@@ -1,0 +1,148 @@
+{
+  "id": "math-branch",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a branch or subfield of mathematics",
+  "scopeNote": "Major areas and subfields of pure and applied mathematics.",
+  "placeholder": "e.g. Number Theory or Topology",
+  "matchMode": "text",
+  "sourceLabel": "Mathematics",
+  "answers": [
+    {
+      "canonical": "Algebra",
+      "tier": "plankton",
+      "detail": "Study of mathematical symbols, equations, and algebraic structures."
+    },
+    {
+      "canonical": "Geometry",
+      "tier": "plankton",
+      "detail": "Study of shapes, sizes, angles, and spaces."
+    },
+    {
+      "canonical": "Number Theory",
+      "tier": "plankton",
+      "detail": "Study of integers and prime numbers."
+    },
+    {
+      "canonical": "Combinatorics",
+      "tier": "plankton",
+      "detail": "Study of counting, arrangements, and discrete structures."
+    },
+    {
+      "canonical": "Calculus",
+      "tier": "too_clever",
+      "detail": "Study of continuous change: derivatives and integrals."
+    },
+    {
+      "canonical": "Linear Algebra",
+      "tier": "too_clever",
+      "detail": "Vector spaces, matrices, and linear transformations."
+    },
+    {
+      "canonical": "Probability",
+      "tier": "too_clever",
+      "detail": "Mathematical study of randomness and likelihood.",
+      "aliases": [
+        "Probability Theory"
+      ]
+    },
+    {
+      "canonical": "Topology",
+      "tier": "schooler",
+      "detail": "Properties of space preserved under continuous deformations."
+    },
+    {
+      "canonical": "Graph Theory",
+      "tier": "schooler",
+      "detail": "Study of vertices and edges."
+    },
+    {
+      "canonical": "Real Analysis",
+      "tier": "schooler",
+      "detail": "Rigorous study of real numbers, limits, and continuity."
+    },
+    {
+      "canonical": "Complex Analysis",
+      "tier": "schooler",
+      "detail": "Holomorphic functions, contour integration, and residues."
+    },
+    {
+      "canonical": "Group Theory",
+      "tier": "schooler",
+      "detail": "Study of symmetry and algebraic groups."
+    },
+    {
+      "canonical": "Game Theory",
+      "tier": "schooler",
+      "detail": "Mathematical models of strategic interaction."
+    },
+    {
+      "canonical": "Statistics",
+      "tier": "schooler",
+      "detail": "Collection, analysis, and inference from data."
+    },
+    {
+      "canonical": "Abstract Algebra",
+      "tier": "rare",
+      "detail": "Groups, rings, fields, and modules."
+    },
+    {
+      "canonical": "Set Theory",
+      "tier": "rare",
+      "detail": "Foundations of collections, ordinals, and cardinals."
+    },
+    {
+      "canonical": "Mathematical Logic",
+      "tier": "rare",
+      "detail": "Formal proofs, model theory, and computability.",
+      "aliases": [
+        "Logic"
+      ]
+    },
+    {
+      "canonical": "Differential Equations",
+      "tier": "rare",
+      "detail": "ODEs and PDEs modeling rates of change."
+    },
+    {
+      "canonical": "Cryptography",
+      "tier": "rare",
+      "detail": "Mathematical foundations of secure communication."
+    },
+    {
+      "canonical": "Algebraic Geometry",
+      "tier": "deep_cut",
+      "detail": "Geometry of zero sets of polynomials."
+    },
+    {
+      "canonical": "Category Theory",
+      "tier": "deep_cut",
+      "detail": "Objects, morphisms, functors, and natural transformations."
+    },
+    {
+      "canonical": "Harmonic Analysis",
+      "tier": "deep_cut",
+      "detail": "Fourier series, transforms, and representations on groups."
+    },
+    {
+      "canonical": "Ramsey Theory",
+      "tier": "deep_cut",
+      "detail": "Complete disorder is impossible: guaranteed structure in large systems."
+    },
+    {
+      "canonical": "Additive Combinatorics",
+      "tier": "krillion",
+      "detail": "Sumsets, arithmetic progressions, and structure vs randomness."
+    },
+    {
+      "canonical": "Symplectic Geometry",
+      "tier": "krillion",
+      "detail": "Even-dimensional geometry underlying Hamiltonian mechanics."
+    },
+    {
+      "canonical": "Descriptive Set Theory",
+      "tier": "krillion",
+      "detail": "Study of definable subsets of Polish spaces (Borel, analytic sets)."
+    }
+  ]
+}

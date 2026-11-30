@@ -1,0 +1,169 @@
+{
+  "id": "famous-math-prize",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a major mathematics prize or award",
+  "scopeNote": "International and major national prizes in mathematics (Fields, Abel, Wolf, Clay, Breakthrough, etc.).",
+  "placeholder": "e.g. Fields Medal or Abel Prize",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "prize",
+    "medal",
+    "award"
+  ],
+  "sourceLabel": "Mathematics Awards",
+  "answers": [
+    {
+      "canonical": "Fields Medal",
+      "tier": "plankton",
+      "detail": "Awarded every 4 years at the ICM to mathematicians under 40."
+    },
+    {
+      "canonical": "Abel Prize",
+      "tier": "plankton",
+      "detail": "Annual Norwegian prize often called the Nobel Prize of mathematics."
+    },
+    {
+      "canonical": "Millennium Prize",
+      "tier": "plankton",
+      "detail": "Seven $1M Clay Mathematics Institute open problems.",
+      "aliases": [
+        "Clay Millennium Prize",
+        "Millennium Prize Problems"
+      ]
+    },
+    {
+      "canonical": "Wolf Prize",
+      "tier": "too_clever",
+      "detail": "Prestigious Israeli prize in mathematics awarded since 1978.",
+      "aliases": [
+        "Wolf Prize in Mathematics"
+      ]
+    },
+    {
+      "canonical": "Breakthrough Prize",
+      "tier": "too_clever",
+      "detail": "$3M annual prize in mathematics.",
+      "aliases": [
+        "Breakthrough Prize in Mathematics"
+      ]
+    },
+    {
+      "canonical": "Shaw Prize",
+      "tier": "schooler",
+      "detail": "Hong Kong international prize in Mathematical Sciences."
+    },
+    {
+      "canonical": "Chern Medal",
+      "tier": "schooler",
+      "detail": "IMU lifetime achievement award in mathematics."
+    },
+    {
+      "canonical": "Carl Friedrich Gauss Prize",
+      "tier": "schooler",
+      "detail": "IMU prize for applied mathematics.",
+      "aliases": [
+        "Gauss Prize"
+      ]
+    },
+    {
+      "canonical": "Cole Prize",
+      "tier": "schooler",
+      "detail": "AMS prizes in Algebra and Number Theory."
+    },
+    {
+      "canonical": "Leroy P. Steele Prize",
+      "tier": "schooler",
+      "detail": "AMS awards for exposition, research, and lifetime achievement.",
+      "aliases": [
+        "Steele Prize"
+      ]
+    },
+    {
+      "canonical": "SASTRA Ramanujan Prize",
+      "tier": "rare",
+      "detail": "Awarded annually to mathematicians <= 32 influenced by Ramanujan.",
+      "aliases": [
+        "Ramanujan Prize"
+      ]
+    },
+    {
+      "canonical": "Salem Prize",
+      "tier": "rare",
+      "detail": "Awarded to young mathematicians in Fourier analysis and related fields."
+    },
+    {
+      "canonical": "Fermat Prize",
+      "tier": "rare",
+      "detail": "Biennial Toulouse prize in number theory, probability, and analysis."
+    },
+    {
+      "canonical": "Abacus Medal",
+      "tier": "rare",
+      "detail": "IMU prize in theoretical computer science (successor to Nevanlinna Prize).",
+      "aliases": [
+        "Nevanlinna Prize"
+      ]
+    },
+    {
+      "canonical": "Maryam Mirzakhani Prize",
+      "tier": "rare",
+      "detail": "NAS prize in mathematics (formerly NAS Award in Mathematics).",
+      "aliases": [
+        "Mirzakhani Prize"
+      ]
+    },
+    {
+      "canonical": "Crafoord Prize",
+      "tier": "deep_cut",
+      "detail": "Royal Swedish Academy prize rotating through mathematics."
+    },
+    {
+      "canonical": "Bôcher Memorial Prize",
+      "tier": "deep_cut",
+      "detail": "AMS prize in analysis.",
+      "aliases": [
+        "Bocher Prize"
+      ]
+    },
+    {
+      "canonical": "Veblen Prize",
+      "tier": "deep_cut",
+      "detail": "AMS prize in geometry and topology.",
+      "aliases": [
+        "Oswald Veblen Prize"
+      ]
+    },
+    {
+      "canonical": "Fulkerson Prize",
+      "tier": "deep_cut",
+      "detail": "Prize for outstanding papers in discrete mathematics."
+    },
+    {
+      "canonical": "George Pólya Prize",
+      "tier": "deep_cut",
+      "detail": "SIAM prize in combinatorics and applied math.",
+      "aliases": [
+        "Polya Prize"
+      ]
+    },
+    {
+      "canonical": "Paul Erdős Prize",
+      "tier": "krillion",
+      "detail": "Israel Mathematical Union prize for young mathematicians.",
+      "aliases": [
+        "Erdos Prize"
+      ]
+    },
+    {
+      "canonical": "Ostrowski Prize",
+      "tier": "krillion",
+      "detail": "Biennial prize for achievements in pure and numerical mathematics."
+    },
+    {
+      "canonical": "Rollo Davidson Prize",
+      "tier": "krillion",
+      "detail": "Annual Cambridge prize for early-career probabilists."
+    }
+  ]
+}

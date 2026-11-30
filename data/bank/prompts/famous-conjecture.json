@@ -1,0 +1,207 @@
+{
+  "id": "famous-conjecture",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous mathematical conjecture or open problem",
+  "scopeNote": "Open problems and famous conjectures (including recently solved ones still known as conjectures).",
+  "placeholder": "e.g. Goldbach's Conjecture",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "conjecture",
+    "hypothesis",
+    "problem"
+  ],
+  "sourceLabel": "Standard mathematics",
+  "answers": [
+    {
+      "canonical": "Riemann Hypothesis",
+      "tier": "plankton",
+      "detail": "All non-trivial zeros of zeta(s) have real part 1/2.",
+      "aliases": [
+        "RH"
+      ]
+    },
+    {
+      "canonical": "Goldbach's Conjecture",
+      "tier": "plankton",
+      "detail": "Every even integer > 2 is the sum of two primes.",
+      "aliases": [
+        "Goldbach"
+      ]
+    },
+    {
+      "canonical": "Collatz Conjecture",
+      "tier": "plankton",
+      "detail": "The 3n+1 map always reaches 1.",
+      "aliases": [
+        "Collatz",
+        "3n+1",
+        "3n+1 problem"
+      ]
+    },
+    {
+      "canonical": "Twin Prime Conjecture",
+      "tier": "plankton",
+      "detail": "There are infinitely many primes p with p+2 also prime.",
+      "aliases": [
+        "Twin Primes"
+      ]
+    },
+    {
+      "canonical": "P vs NP",
+      "tier": "too_clever",
+      "detail": "Does every problem verifiable in poly-time also have a poly-time solver?",
+      "aliases": [
+        "P = NP",
+        "P vs NP problem"
+      ]
+    },
+    {
+      "canonical": "abc Conjecture",
+      "tier": "too_clever",
+      "detail": "Bounds c in terms of rad(abc) for coprime a + b = c.",
+      "aliases": [
+        "Oesterlé-Masser"
+      ]
+    },
+    {
+      "canonical": "Birch and Swinnerton-Dyer Conjecture",
+      "tier": "schooler",
+      "detail": "Relates rank of an elliptic curve to its L-function at s=1.",
+      "aliases": [
+        "BSD",
+        "BSD conjecture"
+      ]
+    },
+    {
+      "canonical": "Hodge Conjecture",
+      "tier": "schooler",
+      "detail": "Millennium problem on algebraic cycles and Hodge classes.",
+      "aliases": [
+        "Hodge"
+      ]
+    },
+    {
+      "canonical": "Navier-Stokes Existence and Smoothness",
+      "tier": "schooler",
+      "detail": "Millennium problem on 3D fluid equations.",
+      "aliases": [
+        "Navier-Stokes"
+      ]
+    },
+    {
+      "canonical": "Yang-Mills Existence and Mass Gap",
+      "tier": "schooler",
+      "detail": "Millennium problem in quantum gauge theory.",
+      "aliases": [
+        "Yang-Mills"
+      ]
+    },
+    {
+      "canonical": "Legendre's Conjecture",
+      "tier": "schooler",
+      "detail": "There is always a prime between n^2 and (n+1)^2.",
+      "aliases": [
+        "Legendre"
+      ]
+    },
+    {
+      "canonical": "Erdős-Straus Conjecture",
+      "tier": "rare",
+      "detail": "4/n = 1/x + 1/y + 1/z has positive integer solutions for all n >= 2.",
+      "aliases": [
+        "Erdos-Straus"
+      ]
+    },
+    {
+      "canonical": "Polignac's Conjecture",
+      "tier": "rare",
+      "detail": "Every even 2k is the difference of two consecutive primes infinitely often.",
+      "aliases": [
+        "Polignac"
+      ]
+    },
+    {
+      "canonical": "Bunyakovsky Conjecture",
+      "tier": "rare",
+      "detail": "Irreducible polynomials with no fixed divisor hit infinitely many primes.",
+      "aliases": [
+        "Bunyakovsky"
+      ]
+    },
+    {
+      "canonical": "Hadwiger's Conjecture",
+      "tier": "rare",
+      "detail": "Every k-chromatic graph contains K_k as a minor.",
+      "aliases": [
+        "Hadwiger"
+      ]
+    },
+    {
+      "canonical": "Lonely Runner Conjecture",
+      "tier": "rare",
+      "detail": "Each of k runners with distinct speeds gets distance >= 1/k from all others.",
+      "aliases": [
+        "Lonely Runner"
+      ]
+    },
+    {
+      "canonical": "Singmaster's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Bounded multiplicity of any number > 1 in Pascal's triangle.",
+      "aliases": [
+        "Singmaster"
+      ]
+    },
+    {
+      "canonical": "Brocard's Problem",
+      "tier": "deep_cut",
+      "detail": "Are (4,5), (5,11), (7,71) the only solutions to n! + 1 = m^2?",
+      "aliases": [
+        "Brocard"
+      ]
+    },
+    {
+      "canonical": "Jacobian Conjecture",
+      "tier": "deep_cut",
+      "detail": "Polynomial map with nonzero constant Jacobian determinant is invertible.",
+      "aliases": [
+        "Jacobian"
+      ]
+    },
+    {
+      "canonical": "Schanuel's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Transcendence degree of z_i and e^{z_i} for Q-linearly independent z_i.",
+      "aliases": [
+        "Schanuel"
+      ]
+    },
+    {
+      "canonical": "Sendov's Conjecture",
+      "tier": "krillion",
+      "detail": "Root of P' within distance 1 of each root of P in the unit disk.",
+      "aliases": [
+        "Sendov",
+        "Ilieff's conjecture"
+      ]
+    },
+    {
+      "canonical": "Gilbreath's Conjecture",
+      "tier": "krillion",
+      "detail": "Repeated absolute differences of primes always start with 1.",
+      "aliases": [
+        "Gilbreath"
+      ]
+    },
+    {
+      "canonical": "Lehmer's Mahler Measure Problem",
+      "tier": "krillion",
+      "detail": "Is there a positive gap above 1 for Mahler measures of polynomials?",
+      "aliases": [
+        "Lehmer's conjecture",
+        "Lehmer's problem"
+      ]
+    }
+  ]
+}

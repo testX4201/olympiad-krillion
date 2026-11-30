@@ -17,7 +17,7 @@ interface Props {
 }
 
 const PACK_LABELS: Record<string, string> = {
-  theorems: 'Theorems & Theory', imo_lore: 'IMO Lore', problem_hunter: 'Problem Hunter', culture: 'Culture & Camp',
+  theorems: 'Theorems & Theory', imo_lore: 'IMO Lore', problem_hunter: 'Problem Hunter', culture: 'Culture & Camp', numbers: 'Numbers',
 };
 
 export default function PackBrowser({ prompts, stats, initialPack, timed, setTimed, onPlaySingle, onPlayPack, onBack }: Props) {

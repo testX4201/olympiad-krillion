@@ -1,0 +1,201 @@
+{
+  "id": "famous-algorithm",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous mathematical or graph algorithm",
+  "scopeNote": "Classic algorithms in number theory, linear algebra, graph theory, and optimization.",
+  "placeholder": "e.g. Euclidean algorithm",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "algorithm",
+    "method"
+  ],
+  "sourceLabel": "Algorithms & Mathematics",
+  "answers": [
+    {
+      "canonical": "Euclidean Algorithm",
+      "tier": "plankton",
+      "detail": "Computes gcd(a, b) via repeated division.",
+      "aliases": [
+        "Euclid's algorithm",
+        "Extended Euclidean algorithm"
+      ]
+    },
+    {
+      "canonical": "Sieve of Eratosthenes",
+      "tier": "plankton",
+      "detail": "Finds all primes up to N by crossing out multiples.",
+      "aliases": [
+        "Eratosthenes"
+      ]
+    },
+    {
+      "canonical": "Gaussian Elimination",
+      "tier": "plankton",
+      "detail": "Row reduction for solving systems of linear equations.",
+      "aliases": [
+        "Row reduction"
+      ]
+    },
+    {
+      "canonical": "Binary Search",
+      "tier": "plankton",
+      "detail": "Halves a sorted search space in O(log n) steps."
+    },
+    {
+      "canonical": "Dijkstra's Algorithm",
+      "tier": "too_clever",
+      "detail": "Shortest paths in a graph with nonnegative edge weights.",
+      "aliases": [
+        "Dijkstra"
+      ]
+    },
+    {
+      "canonical": "Fast Fourier Transform",
+      "tier": "too_clever",
+      "detail": "Computes DFT and polynomial multiplication in O(n log n).",
+      "aliases": [
+        "FFT",
+        "Cooley-Tukey"
+      ]
+    },
+    {
+      "canonical": "Breadth-First Search",
+      "tier": "too_clever",
+      "detail": "Layer-by-layer graph traversal.",
+      "aliases": [
+        "BFS"
+      ]
+    },
+    {
+      "canonical": "Depth-First Search",
+      "tier": "schooler",
+      "detail": "Backtracking graph traversal.",
+      "aliases": [
+        "DFS"
+      ]
+    },
+    {
+      "canonical": "Kruskal's Algorithm",
+      "tier": "schooler",
+      "detail": "Greedy minimum spanning tree using union-find.",
+      "aliases": [
+        "Kruskal"
+      ]
+    },
+    {
+      "canonical": "Prim's Algorithm",
+      "tier": "schooler",
+      "detail": "Minimum spanning tree growing from a single vertex.",
+      "aliases": [
+        "Prim"
+      ]
+    },
+    {
+      "canonical": "Newton's Method",
+      "tier": "schooler",
+      "detail": "Iterative root finding x_{n+1} = x_n - f(x_n)/f'(x_n).",
+      "aliases": [
+        "Newton-Raphson"
+      ]
+    },
+    {
+      "canonical": "Bellman-Ford Algorithm",
+      "tier": "schooler",
+      "detail": "Shortest paths allowing negative edge weights.",
+      "aliases": [
+        "Bellman-Ford"
+      ]
+    },
+    {
+      "canonical": "Floyd-Warshall Algorithm",
+      "tier": "schooler",
+      "detail": "All-pairs shortest paths via dynamic programming.",
+      "aliases": [
+        "Floyd-Warshall"
+      ]
+    },
+    {
+      "canonical": "Simplex Algorithm",
+      "tier": "rare",
+      "detail": "Dantzig's algorithm for linear programming.",
+      "aliases": [
+        "Simplex"
+      ]
+    },
+    {
+      "canonical": "Hungarian Algorithm",
+      "tier": "rare",
+      "detail": "Optimal assignment / maximum weight bipartite matching.",
+      "aliases": [
+        "Kuhn-Munkres"
+      ]
+    },
+    {
+      "canonical": "Miller-Rabin Primality Test",
+      "tier": "rare",
+      "detail": "Probabilistic (and deterministic for small n) strong pseudoprime test.",
+      "aliases": [
+        "Miller-Rabin"
+      ]
+    },
+    {
+      "canonical": "Karatsuba Algorithm",
+      "tier": "rare",
+      "detail": "Divide-and-conquer multiplication in O(n^{1.585}).",
+      "aliases": [
+        "Karatsuba"
+      ]
+    },
+    {
+      "canonical": "Strassen's Algorithm",
+      "tier": "deep_cut",
+      "detail": "Matrix multiplication in O(n^{2.807}).",
+      "aliases": [
+        "Strassen"
+      ]
+    },
+    {
+      "canonical": "Pollard's Rho Algorithm",
+      "tier": "deep_cut",
+      "detail": "Cycle-finding integer factorization.",
+      "aliases": [
+        "Pollard rho",
+        "Pollard's rho"
+      ]
+    },
+    {
+      "canonical": "AKS Primality Test",
+      "tier": "deep_cut",
+      "detail": "First deterministic polynomial-time primality test (2002).",
+      "aliases": [
+        "AKS"
+      ]
+    },
+    {
+      "canonical": "Tonelli-Shanks Algorithm",
+      "tier": "krillion",
+      "detail": "Computes square roots modulo a prime p.",
+      "aliases": [
+        "Tonelli-Shanks"
+      ]
+    },
+    {
+      "canonical": "Berlekamp-Massey Algorithm",
+      "tier": "krillion",
+      "detail": "Finds the shortest linear recurrence generating a sequence.",
+      "aliases": [
+        "Berlekamp-Massey"
+      ]
+    },
+    {
+      "canonical": "LLL Algorithm",
+      "tier": "krillion",
+      "detail": "Lenstra-Lenstra-Lovász lattice basis reduction.",
+      "aliases": [
+        "LLL",
+        "Lenstra-Lenstra-Lovasz"
+      ]
+    }
+  ]
+}

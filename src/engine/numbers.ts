@@ -383,4 +383,88 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, detail);
     },
   },
+
+  fibonacci: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive Fibonacci numbers start at 1.');
+      const fiveN2 = 5n * n * n;
+      if (!isSquare(fiveN2 + 4n) && !isSquare(fiveN2 - 4n)) return no(`${n} is not a Fibonacci number.`);
+      let a = 1n, b = 1n, idx = 1;
+      while (b < n) { const c = a + b; a = b; b = c; idx++; }
+      const k = n === 1n ? 1 : idx + 1;
+      const tier: Tier = k <= 8 ? 'plankton' : k <= 12 ? 'too_clever' : k <= 18 ? 'schooler' : k <= 25 ? 'rare' : k <= 40 ? 'deep_cut' : 'krillion';
+      return yes(tier, `F(${k}) = ${n}.`);
+    },
+  },
+
+  perfect_power: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 4n) return no('Write a perfect power a^b with a >= 2 and b >= 2.');
+      const f = factorize(n);
+      let g = 0n;
+      for (const [, e] of f) g = gcd(g, BigInt(e));
+      if (g < 2n) return no(`${n} is not a perfect power (${f.map(([p, e]) => e > 1 ? `${p}^${e}` : `${p}`).join(' × ')}).`);
+      const exp = Number(g);
+      const base = Math.round(Math.pow(Number(n), 1 / exp));
+      const tier: Tier = exp === 2 && n <= 100n ? 'plankton' : exp === 2 && n <= 1000n ? 'too_clever' : exp === 3 && n <= 1000n ? 'schooler' : exp >= 5 ? 'krillion' : exp >= 4 || n >= 10000n ? 'deep_cut' : 'rare';
+      return yes(tier, `${n} = ${base}^${exp}.`);
+    },
+  },
+
+  semiprime: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 4n) return no('A semiprime is a product of two primes (not necessarily distinct).');
+      const f = factorize(n);
+      const totalExp = f.reduce((acc, [, e]) => acc + e, 0);
+      if (totalExp !== 2) return no(totalExp === 1 ? `${n} is prime, not a product of two primes.` : `${n} has ${totalExp} prime factors (with multiplicity), not 2.`);
+      const [p, q] = f.length === 1 ? [f[0][0], f[0][0]] : [f[0][0], f[1][0]];
+      const tier: Tier = n <= 25n ? 'plankton' : p === q ? 'too_clever' : n <= 200n ? 'schooler' : n <= 5000n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${p} × ${q}.`);
+    },
+  },
+
+  harshad: {
+    arity: 1, max: 10n ** 18n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Harshad (Niven) numbers are positive integers.');
+      const s = BigInt([...n.toString()].reduce((acc, ch) => acc + Number(ch), 0));
+      if (n % s !== 0n) return no(`Digit sum of ${n} is ${s}, and ${n} is not divisible by ${s}.`);
+      const tier: Tier = n <= 12n ? 'plankton' : n % 10n === 0n && n <= 100n ? 'too_clever' : n <= 100n ? 'schooler' : n <= 1000n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `Digit sum is ${s}, and ${n} = ${s} × ${n / s}.`);
+    },
+  },
+
+  powerful: {
+    arity: 1, max: 10n ** 12n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Powerful numbers are positive integers.');
+      const f = factorize(n);
+      const bad = f.find(([, e]) => e < 2);
+      if (bad) return no(`${n} is divisible by ${bad[0]} but not by ${bad[0]}² = ${bad[0] * bad[0]}.`);
+      const hasBoth = f.some(([, e]) => e % 2 === 1) && f.some(([, e]) => e % 3 !== 0);
+      const how = f.length === 0 ? '1 is vacuously powerful.' : `${n} = ${f.map(([p, e]) => `${p}^${e}`).join(' × ')}.`;
+      const tier: Tier = n <= 16n ? 'plankton' : isSquare(n) && n <= 1000n ? 'too_clever' : !hasBoth && n <= 1000n ? 'schooler' : n <= 1000n ? 'rare' : n <= 100000n ? 'deep_cut' : 'krillion';
+      return yes(tier, how);
+    },
+  },
+
+  catalan: {
+    arity: 1, max: 10n ** 30n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Catalan numbers are 1, 1, 2, 5, 14, 42, …');
+      let c = 1n;
+      for (let k = 0; k <= 55; k++) {
+        if (c === n) {
+          const tier: Tier = k <= 4 ? 'plankton' : k <= 6 ? 'too_clever' : k <= 8 ? 'schooler' : k <= 10 ? 'rare' : k <= 14 ? 'deep_cut' : 'krillion';
+          return yes(tier, `C(${k}) = ${n}.`);
+        }
+        if (c > n) break;
+        c = (c * 2n * BigInt(2 * k + 1)) / BigInt(k + 2);
+      }
+      return no(`${n} is not a Catalan number.`);
+    },
+  },
 };

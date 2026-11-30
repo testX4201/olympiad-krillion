@@ -1,0 +1,204 @@
+{
+  "id": "math-symbol-notation",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a mathematical symbol, operator, or notation",
+  "scopeNote": "Named math symbols and notations (sigma, factorial, integral, nabla, aleph, Kronecker delta, QED, etc.).",
+  "placeholder": "e.g. Kronecker delta",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "symbol",
+    "notation",
+    "sign"
+  ],
+  "sourceLabel": "Mathematical Notation",
+  "answers": [
+    {
+      "canonical": "Plus Sign",
+      "tier": "plankton",
+      "detail": "+, addition operator.",
+      "aliases": [
+        "Plus"
+      ]
+    },
+    {
+      "canonical": "Equals Sign",
+      "tier": "plankton",
+      "detail": "=, invented by Robert Recorde in 1557.",
+      "aliases": [
+        "Equals"
+      ]
+    },
+    {
+      "canonical": "Square Root",
+      "tier": "plankton",
+      "detail": "Radical sign sqrt(x).",
+      "aliases": [
+        "Radical",
+        "Sqrt"
+      ]
+    },
+    {
+      "canonical": "Infinity",
+      "tier": "plankton",
+      "detail": "Lemniscate symbol introduced by John Wallis in 1655."
+    },
+    {
+      "canonical": "Factorial",
+      "tier": "too_clever",
+      "detail": "n!, introduced by Christian Kramp in 1808."
+    },
+    {
+      "canonical": "Sigma Notation",
+      "tier": "too_clever",
+      "detail": "Capital Greek Sigma for summation.",
+      "aliases": [
+        "Summation",
+        "Sigma"
+      ]
+    },
+    {
+      "canonical": "Integral Sign",
+      "tier": "too_clever",
+      "detail": "Elongated S introduced by Leibniz.",
+      "aliases": [
+        "Integral"
+      ]
+    },
+    {
+      "canonical": "Binomial Coefficient",
+      "tier": "schooler",
+      "detail": "n choose k, written with stacked parentheses.",
+      "aliases": [
+        "n choose k",
+        "Choose"
+      ]
+    },
+    {
+      "canonical": "Pi Product Notation",
+      "tier": "schooler",
+      "detail": "Capital Greek Pi for indexed products.",
+      "aliases": [
+        "Product notation"
+      ]
+    },
+    {
+      "canonical": "Congruence Symbol",
+      "tier": "schooler",
+      "detail": "Triple bar for modular congruence, introduced by Gauss.",
+      "aliases": [
+        "Triple bar",
+        "Mod"
+      ]
+    },
+    {
+      "canonical": "Universal Quantifier",
+      "tier": "schooler",
+      "detail": "Turned A meaning 'for all'.",
+      "aliases": [
+        "For all"
+      ]
+    },
+    {
+      "canonical": "Existential Quantifier",
+      "tier": "schooler",
+      "detail": "Reversed E meaning 'there exists'.",
+      "aliases": [
+        "There exists"
+      ]
+    },
+    {
+      "canonical": "QED Tombstone",
+      "tier": "schooler",
+      "detail": "Halmos square marking the end of a proof.",
+      "aliases": [
+        "Halmos symbol",
+        "Tombstone",
+        "QED"
+      ]
+    },
+    {
+      "canonical": "Nabla",
+      "tier": "rare",
+      "detail": "Inverted delta for gradient, divergence, and curl.",
+      "aliases": [
+        "Del"
+      ]
+    },
+    {
+      "canonical": "Aleph",
+      "tier": "rare",
+      "detail": "Hebrew letter used by Cantor for infinite cardinalities.",
+      "aliases": [
+        "Aleph null",
+        "Aleph-0"
+      ]
+    },
+    {
+      "canonical": "Kronecker Delta",
+      "tier": "rare",
+      "detail": "delta_{ij} = 1 if i = j else 0."
+    },
+    {
+      "canonical": "Legendre Symbol",
+      "tier": "rare",
+      "detail": "(a/p) indicating quadratic residuacity mod odd prime p.",
+      "aliases": [
+        "Jacobi symbol"
+      ]
+    },
+    {
+      "canonical": "Big-O Notation",
+      "tier": "rare",
+      "detail": "Asymptotic upper bound f(n) = O(g(n)).",
+      "aliases": [
+        "Big O",
+        "Landau notation"
+      ]
+    },
+    {
+      "canonical": "Iverson Bracket",
+      "tier": "deep_cut",
+      "detail": "[P] = 1 if statement P is true, 0 otherwise."
+    },
+    {
+      "canonical": "Knuth Up-Arrow Notation",
+      "tier": "deep_cut",
+      "detail": "Iterated exponentiation a ↑↑ b (tetration and beyond).",
+      "aliases": [
+        "Up-arrow",
+        "Knuth up-arrow"
+      ]
+    },
+    {
+      "canonical": "Levi-Civita Symbol",
+      "tier": "deep_cut",
+      "detail": "Totally antisymmetric permutation tensor epsilon_{ijk}.",
+      "aliases": [
+        "Levi-Civita"
+      ]
+    },
+    {
+      "canonical": "Vinculum",
+      "tier": "krillion",
+      "detail": "Horizontal overbar used in fractions, radicals, and repeating decimals."
+    },
+    {
+      "canonical": "Turnstile",
+      "tier": "krillion",
+      "detail": "⊢ (provability) and ⊨ (semantic entailment) in mathematical logic.",
+      "aliases": [
+        "Double turnstile"
+      ]
+    },
+    {
+      "canonical": "Pochhammer Symbol",
+      "tier": "krillion",
+      "detail": "(x)_n for rising or falling factorials.",
+      "aliases": [
+        "Pochhammer",
+        "Falling factorial"
+      ]
+    }
+  ]
+}

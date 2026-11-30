@@ -1,0 +1,174 @@
+{
+  "id": "named-number-class",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a named class of integers",
+  "scopeNote": "Named types of integers (prime, perfect, triangular, Carmichael, Harshad, happy, etc.).",
+  "placeholder": "e.g. Carmichael number",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "numbers",
+    "number",
+    "integers",
+    "integer"
+  ],
+  "sourceLabel": "Number Theory",
+  "answers": [
+    {
+      "canonical": "Prime Number",
+      "tier": "plankton",
+      "detail": "Integer > 1 with no positive divisors other than 1 and itself.",
+      "aliases": [
+        "Prime"
+      ]
+    },
+    {
+      "canonical": "Composite Number",
+      "tier": "plankton",
+      "detail": "Integer > 1 that is not prime.",
+      "aliases": [
+        "Composite"
+      ]
+    },
+    {
+      "canonical": "Perfect Square",
+      "tier": "plankton",
+      "detail": "n = k^2.",
+      "aliases": [
+        "Square number",
+        "Square"
+      ]
+    },
+    {
+      "canonical": "Perfect Number",
+      "tier": "plankton",
+      "detail": "Equals the sum of its proper divisors (6, 28, 496, ...).",
+      "aliases": [
+        "Perfect"
+      ]
+    },
+    {
+      "canonical": "Fibonacci Number",
+      "tier": "too_clever",
+      "detail": "Term of 1, 1, 2, 3, 5, 8, ..."
+    },
+    {
+      "canonical": "Mersenne Prime",
+      "tier": "too_clever",
+      "detail": "Prime of the form 2^p - 1.",
+      "aliases": [
+        "Mersenne"
+      ]
+    },
+    {
+      "canonical": "Fermat Prime",
+      "tier": "too_clever",
+      "detail": "Prime of the form 2^(2^k) + 1 (3, 5, 17, 257, 65537).",
+      "aliases": [
+        "Fermat"
+      ]
+    },
+    {
+      "canonical": "Triangular Number",
+      "tier": "schooler",
+      "detail": "k(k+1)/2."
+    },
+    {
+      "canonical": "Catalan Number",
+      "tier": "schooler",
+      "detail": "C(2n,n)/(n+1)."
+    },
+    {
+      "canonical": "Squarefree Number",
+      "tier": "schooler",
+      "detail": "Not divisible by the square of any prime.",
+      "aliases": [
+        "Square-free"
+      ]
+    },
+    {
+      "canonical": "Abundant Number",
+      "tier": "schooler",
+      "detail": "Sum of proper divisors exceeds n."
+    },
+    {
+      "canonical": "Deficient Number",
+      "tier": "schooler",
+      "detail": "Sum of proper divisors is less than n."
+    },
+    {
+      "canonical": "Amicable Numbers",
+      "tier": "schooler",
+      "detail": "Pair where each is the sum of the other's proper divisors (220, 284).",
+      "aliases": [
+        "Amicable"
+      ]
+    },
+    {
+      "canonical": "Carmichael Number",
+      "tier": "rare",
+      "detail": "Composite Fermat pseudoprime to every coprime base (561, 1105, ...)."
+    },
+    {
+      "canonical": "Sophie Germain Prime",
+      "tier": "rare",
+      "detail": "Prime p such that 2p + 1 is also prime."
+    },
+    {
+      "canonical": "Harshad Number",
+      "tier": "rare",
+      "detail": "Divisible by the sum of its digits.",
+      "aliases": [
+        "Niven number"
+      ]
+    },
+    {
+      "canonical": "Semiprime",
+      "tier": "rare",
+      "detail": "Product of two primes."
+    },
+    {
+      "canonical": "Happy Number",
+      "tier": "rare",
+      "detail": "Iterated sum of squared digits reaches 1."
+    },
+    {
+      "canonical": "Narcissistic Number",
+      "tier": "deep_cut",
+      "detail": "Equals the sum of its own digits raised to the number of digits.",
+      "aliases": [
+        "Armstrong number"
+      ]
+    },
+    {
+      "canonical": "Kaprekar Number",
+      "tier": "deep_cut",
+      "detail": "n^2 splits into two parts summing to n (e.g. 45^2 = 2025, 20+25=45)."
+    },
+    {
+      "canonical": "Powerful Number",
+      "tier": "deep_cut",
+      "detail": "Every prime factor p also divides n with p^2."
+    },
+    {
+      "canonical": "Smooth Number",
+      "tier": "deep_cut",
+      "detail": "All prime factors are at most B (B-smooth)."
+    },
+    {
+      "canonical": "Vampire Number",
+      "tier": "krillion",
+      "detail": "Factorable into two half-length 'fangs' using the same digits (1260 = 21*60)."
+    },
+    {
+      "canonical": "Weird Number",
+      "tier": "krillion",
+      "detail": "Abundant but not semiperfect (smallest is 70)."
+    },
+    {
+      "canonical": "Untouchable Number",
+      "tier": "krillion",
+      "detail": "Cannot be expressed as the sum of proper divisors of any integer (2, 5, 52, ...)."
+    }
+  ]
+}

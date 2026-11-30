@@ -1,0 +1,182 @@
+{
+  "id": "classic-math-puzzle",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a classic mathematical puzzle or recreational math problem",
+  "scopeNote": "Iconic puzzles and recreational math classics (Tower of Hanoi, Seven Bridges, Eight Queens, Nim, etc.).",
+  "placeholder": "e.g. Tower of Hanoi",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "puzzle",
+    "problem"
+  ],
+  "sourceLabel": "Recreational Mathematics",
+  "answers": [
+    {
+      "canonical": "Rubik's Cube",
+      "tier": "plankton",
+      "detail": "3x3x3 twisty puzzle with 4.3 x 10^19 states.",
+      "aliases": [
+        "Rubiks Cube"
+      ]
+    },
+    {
+      "canonical": "Sudoku",
+      "tier": "plankton",
+      "detail": "9x9 Latin square with 3x3 box constraints."
+    },
+    {
+      "canonical": "Tower of Hanoi",
+      "tier": "plankton",
+      "detail": "Move n disks between 3 pegs in 2^n - 1 moves.",
+      "aliases": [
+        "Towers of Hanoi"
+      ]
+    },
+    {
+      "canonical": "Seven Bridges of Königsberg",
+      "tier": "too_clever",
+      "detail": "Euler's 1736 problem that founded graph theory.",
+      "aliases": [
+        "Konigsberg bridges",
+        "Bridges of Konigsberg"
+      ]
+    },
+    {
+      "canonical": "Eight Queens Puzzle",
+      "tier": "too_clever",
+      "detail": "Place 8 non-attacking queens on a chessboard (92 solutions).",
+      "aliases": [
+        "N-Queens",
+        "8 Queens"
+      ]
+    },
+    {
+      "canonical": "Nim",
+      "tier": "too_clever",
+      "detail": "Take-away heap game solved by XOR (Sprague-Grundy).",
+      "aliases": [
+        "Game of Nim"
+      ]
+    },
+    {
+      "canonical": "Knight's Tour",
+      "tier": "schooler",
+      "detail": "Sequence of knight moves visiting every square of a chessboard once.",
+      "aliases": [
+        "Knights tour"
+      ]
+    },
+    {
+      "canonical": "15 Puzzle",
+      "tier": "schooler",
+      "detail": "4x4 sliding tile puzzle; solvability depends on permutation parity.",
+      "aliases": [
+        "Fifteen puzzle"
+      ]
+    },
+    {
+      "canonical": "Tangram",
+      "tier": "schooler",
+      "detail": "7-piece Chinese dissection puzzle."
+    },
+    {
+      "canonical": "Josephus Problem",
+      "tier": "schooler",
+      "detail": "Eliminating every k-th person in a circle; classic recurrence.",
+      "aliases": [
+        "Josephus"
+      ]
+    },
+    {
+      "canonical": "Water Jug Puzzle",
+      "tier": "schooler",
+      "detail": "Measure an exact volume using two unmarked jugs (Bézout's identity).",
+      "aliases": [
+        "Die Hard water jug"
+      ]
+    },
+    {
+      "canonical": "River Crossing Puzzle",
+      "tier": "schooler",
+      "detail": "Wolf, goat, and cabbage (or missionaries and cannibals).",
+      "aliases": [
+        "Fox goose and bag of beans"
+      ]
+    },
+    {
+      "canonical": "Lights Out",
+      "tier": "rare",
+      "detail": "5x5 toggle grid solved via linear algebra over F_2."
+    },
+    {
+      "canonical": "Peg Solitaire",
+      "tier": "rare",
+      "detail": "Jump pegs on a cross-shaped board; analyzed via Klein four-group invariants."
+    },
+    {
+      "canonical": "Mutilated Chessboard Problem",
+      "tier": "rare",
+      "detail": "Remove opposite corners of an 8x8 board — impossible to tile with dominoes.",
+      "aliases": [
+        "Mutilated chessboard"
+      ]
+    },
+    {
+      "canonical": "Soma Cube",
+      "tier": "rare",
+      "detail": "Piet Hein's 7-piece 3D polycube dissection puzzle."
+    },
+    {
+      "canonical": "Hexaflexagon",
+      "tier": "deep_cut",
+      "detail": "Folded paper hexagon revealing hidden faces when flexed."
+    },
+    {
+      "canonical": "Conway's Soldiers",
+      "tier": "deep_cut",
+      "detail": "Peg-jumping into a half-plane; golden-ratio potential proves row 5 is unreachable.",
+      "aliases": [
+        "Conways soldiers"
+      ]
+    },
+    {
+      "canonical": "100 Prisoners Problem",
+      "tier": "deep_cut",
+      "detail": "Cycle-following strategy yields >31% survival rate instead of 2^{-100}.",
+      "aliases": [
+        "100 prisoners"
+      ]
+    },
+    {
+      "canonical": "Blue-Eyed Islanders",
+      "tier": "deep_cut",
+      "detail": "Common-knowledge induction puzzle on an island of logicians.",
+      "aliases": [
+        "Blue eyes puzzle",
+        "Muddy children"
+      ]
+    },
+    {
+      "canonical": "Angel Problem",
+      "tier": "krillion",
+      "detail": "Can an angel of power k escape a devil eating squares on Z^2? (Solved for k=2 in 2006).",
+      "aliases": [
+        "Angel and Devil"
+      ]
+    },
+    {
+      "canonical": "Langford Pairing",
+      "tier": "krillion",
+      "detail": "Arrange pairs 1..n so k numbers sit between the two k's.",
+      "aliases": [
+        "Langford's problem"
+      ]
+    },
+    {
+      "canonical": "Mrs. Perkins's Quilt",
+      "tier": "krillion",
+      "detail": "Dissecting an n x n square into the minimum number of smaller integer squares."
+    }
+  ]
+}

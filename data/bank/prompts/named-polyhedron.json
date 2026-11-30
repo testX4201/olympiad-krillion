@@ -1,0 +1,160 @@
+{
+  "id": "named-polyhedron",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a Platonic, Archimedean, or named 3D polyhedron",
+  "scopeNote": "Named 3D polyhedra (Platonic solids, Archimedean solids, Catalan solids, Kepler-Poinsot, etc.).",
+  "placeholder": "e.g. Dodecahedron",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "polyhedron"
+  ],
+  "sourceLabel": "Geometry",
+  "answers": [
+    {
+      "canonical": "Cube",
+      "tier": "plankton",
+      "detail": "Regular hexahedron: 6 square faces.",
+      "aliases": [
+        "Hexahedron",
+        "Regular hexahedron"
+      ]
+    },
+    {
+      "canonical": "Tetrahedron",
+      "tier": "plankton",
+      "detail": "4 equilateral triangle faces.",
+      "aliases": [
+        "Regular tetrahedron"
+      ]
+    },
+    {
+      "canonical": "Octahedron",
+      "tier": "plankton",
+      "detail": "8 equilateral triangle faces.",
+      "aliases": [
+        "Regular octahedron"
+      ]
+    },
+    {
+      "canonical": "Dodecahedron",
+      "tier": "plankton",
+      "detail": "12 regular pentagonal faces.",
+      "aliases": [
+        "Regular dodecahedron"
+      ]
+    },
+    {
+      "canonical": "Icosahedron",
+      "tier": "too_clever",
+      "detail": "20 equilateral triangle faces.",
+      "aliases": [
+        "Regular icosahedron"
+      ]
+    },
+    {
+      "canonical": "Truncated Icosahedron",
+      "tier": "too_clever",
+      "detail": "Soccer ball shape: 12 pentagons and 20 hexagons.",
+      "aliases": [
+        "Buckyball",
+        "Soccer ball"
+      ]
+    },
+    {
+      "canonical": "Cuboctahedron",
+      "tier": "schooler",
+      "detail": "Archimedean solid with 8 triangles and 6 squares."
+    },
+    {
+      "canonical": "Truncated Octahedron",
+      "tier": "schooler",
+      "detail": "Space-filling Archimedean solid (14 faces)."
+    },
+    {
+      "canonical": "Rhombic Dodecahedron",
+      "tier": "schooler",
+      "detail": "Catalan dual of the cuboctahedron (12 rhombic faces)."
+    },
+    {
+      "canonical": "Truncated Tetrahedron",
+      "tier": "schooler",
+      "detail": "Archimedean solid with 4 triangles and 4 hexagons."
+    },
+    {
+      "canonical": "Truncated Cube",
+      "tier": "schooler",
+      "detail": "Archimedean solid with 8 triangles and 6 octagons."
+    },
+    {
+      "canonical": "Icosidodecahedron",
+      "tier": "rare",
+      "detail": "Archimedean solid with 20 triangles and 12 pentagons."
+    },
+    {
+      "canonical": "Rhombicuboctahedron",
+      "tier": "rare",
+      "detail": "Archimedean solid with 8 triangles and 18 squares."
+    },
+    {
+      "canonical": "Snub Cube",
+      "tier": "rare",
+      "detail": "Chiral Archimedean solid with 32 triangles and 6 squares."
+    },
+    {
+      "canonical": "Snub Dodecahedron",
+      "tier": "rare",
+      "detail": "Chiral Archimedean solid with 80 triangles and 12 pentagons."
+    },
+    {
+      "canonical": "Rhombic Triacontahedron",
+      "tier": "rare",
+      "detail": "Catalan solid with 30 rhombic faces."
+    },
+    {
+      "canonical": "Great Stellated Dodecahedron",
+      "tier": "deep_cut",
+      "detail": "Kepler-Poinsot star polyhedron with 12 pentagram faces."
+    },
+    {
+      "canonical": "Small Stellated Dodecahedron",
+      "tier": "deep_cut",
+      "detail": "Kepler-Poinsot star polyhedron with 12 pentagram faces."
+    },
+    {
+      "canonical": "Deltoidal Icositetrahedron",
+      "tier": "deep_cut",
+      "detail": "Catalan dual of the rhombicuboctahedron (24 kite faces)."
+    },
+    {
+      "canonical": "Rhombicosidodecahedron",
+      "tier": "deep_cut",
+      "detail": "Archimedean solid with 62 faces."
+    },
+    {
+      "canonical": "Szilassi Polyhedron",
+      "tier": "krillion",
+      "detail": "Toroidal 7-face polyhedron where every pair of faces shares an edge.",
+      "aliases": [
+        "Szilassi"
+      ]
+    },
+    {
+      "canonical": "Császár Polyhedron",
+      "tier": "krillion",
+      "detail": "Toroidal 14-face polyhedron with no diagonals (dual of Szilassi).",
+      "aliases": [
+        "Csaszar",
+        "Csaszar polyhedron"
+      ]
+    },
+    {
+      "canonical": "Jessen's Icosahedron",
+      "tier": "krillion",
+      "detail": "Non-convex orthogonal icosahedron with all dihedral angles 90 degrees.",
+      "aliases": [
+        "Jessen icosahedron"
+      ]
+    }
+  ]
+}

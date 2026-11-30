@@ -1,0 +1,205 @@
+{
+  "id": "named-constant",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous mathematical constant",
+  "scopeNote": "Named real or complex constants (pi, e, golden ratio, Euler-Mascheroni, Catalan's constant, etc.).",
+  "placeholder": "e.g. Euler-Mascheroni constant",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "constant",
+    "number"
+  ],
+  "sourceLabel": "Standard mathematics",
+  "answers": [
+    {
+      "canonical": "Pi",
+      "tier": "plankton",
+      "detail": "Ratio of a circle's circumference to its diameter (~3.14159).",
+      "aliases": [
+        "π"
+      ]
+    },
+    {
+      "canonical": "Euler's Number",
+      "tier": "plankton",
+      "detail": "Base of the natural logarithm e (~2.71828).",
+      "aliases": [
+        "e",
+        "Napier's constant"
+      ]
+    },
+    {
+      "canonical": "Golden Ratio",
+      "tier": "plankton",
+      "detail": "phi = (1 + sqrt(5))/2 (~1.61803).",
+      "aliases": [
+        "phi",
+        "φ",
+        "golden mean"
+      ]
+    },
+    {
+      "canonical": "Square Root of 2",
+      "tier": "plankton",
+      "detail": "Pythagoras's constant (~1.41421).",
+      "aliases": [
+        "sqrt(2)",
+        "sqrt 2",
+        "Pythagoras constant"
+      ]
+    },
+    {
+      "canonical": "Imaginary Unit",
+      "tier": "too_clever",
+      "detail": "i = sqrt(-1).",
+      "aliases": [
+        "i"
+      ]
+    },
+    {
+      "canonical": "Tau",
+      "tier": "too_clever",
+      "detail": "tau = 2*pi (~6.28318).",
+      "aliases": [
+        "τ",
+        "2pi"
+      ]
+    },
+    {
+      "canonical": "Euler-Mascheroni Constant",
+      "tier": "too_clever",
+      "detail": "gamma = lim (H_n - ln n) (~0.57721).",
+      "aliases": [
+        "gamma",
+        "γ",
+        "Euler's constant",
+        "Euler-Mascheroni"
+      ]
+    },
+    {
+      "canonical": "Catalan's Constant",
+      "tier": "schooler",
+      "detail": "G = sum (-1)^n / (2n+1)^2 (~0.91596).",
+      "aliases": [
+        "Catalan constant"
+      ]
+    },
+    {
+      "canonical": "Apéry's Constant",
+      "tier": "schooler",
+      "detail": "zeta(3) = sum 1/n^3 (~1.20205), proved irrational by Apéry.",
+      "aliases": [
+        "Apery's constant",
+        "zeta(3)"
+      ]
+    },
+    {
+      "canonical": "Feigenbaum Constant",
+      "tier": "schooler",
+      "detail": "Bifurcation ratio delta ~ 4.66920 in chaos theory.",
+      "aliases": [
+        "Feigenbaum's constant",
+        "Feigenbaum delta"
+      ]
+    },
+    {
+      "canonical": "Silver Ratio",
+      "tier": "schooler",
+      "detail": "1 + sqrt(2) (~2.41421).",
+      "aliases": [
+        "delta_S"
+      ]
+    },
+    {
+      "canonical": "Plastic Ratio",
+      "tier": "rare",
+      "detail": "Real root of x^3 = x + 1 (~1.32471).",
+      "aliases": [
+        "plastic number",
+        "plastic constant"
+      ]
+    },
+    {
+      "canonical": "Champernowne Constant",
+      "tier": "rare",
+      "detail": "0.123456789101112..., normal in base 10.",
+      "aliases": [
+        "Champernowne"
+      ]
+    },
+    {
+      "canonical": "Khinchin's Constant",
+      "tier": "rare",
+      "detail": "Geometric mean of continued fraction terms (~2.68545).",
+      "aliases": [
+        "Khinchin constant"
+      ]
+    },
+    {
+      "canonical": "Conway's Constant",
+      "tier": "rare",
+      "detail": "Growth rate of the look-and-say sequence (~1.30357).",
+      "aliases": [
+        "Conway constant"
+      ]
+    },
+    {
+      "canonical": "Glaisher-Kinkelin Constant",
+      "tier": "deep_cut",
+      "detail": "A ~ 1.28242, arising in Barnes G-function and zeta'(-1).",
+      "aliases": [
+        "Glaisher-Kinkelin"
+      ]
+    },
+    {
+      "canonical": "Mills' Constant",
+      "tier": "deep_cut",
+      "detail": "Smallest A such that floor(A^(3^n)) is always prime (~1.30637).",
+      "aliases": [
+        "Mills constant"
+      ]
+    },
+    {
+      "canonical": "Meissel-Mertens Constant",
+      "tier": "deep_cut",
+      "detail": "M = lim (sum_{p<=x} 1/p - ln ln x) (~0.26149).",
+      "aliases": [
+        "Meissel-Mertens"
+      ]
+    },
+    {
+      "canonical": "Brun's Constant",
+      "tier": "deep_cut",
+      "detail": "Sum of reciprocals of twin primes (~1.90216).",
+      "aliases": [
+        "Brun constant"
+      ]
+    },
+    {
+      "canonical": "Ramanujan-Soldner Constant",
+      "tier": "krillion",
+      "detail": "Unique positive zero of the logarithmic integral li(x) (~1.45136).",
+      "aliases": [
+        "Soldner's constant"
+      ]
+    },
+    {
+      "canonical": "Niven's Constant",
+      "tier": "krillion",
+      "detail": "Average largest exponent in prime factorization (~1.70521).",
+      "aliases": [
+        "Niven constant"
+      ]
+    },
+    {
+      "canonical": "Gelfond-Schneider Constant",
+      "tier": "krillion",
+      "detail": "2^sqrt(2) (~2.66514), proved transcendental in 1934.",
+      "aliases": [
+        "2^sqrt(2)",
+        "Hilbert number"
+      ]
+    }
+  ]
+}

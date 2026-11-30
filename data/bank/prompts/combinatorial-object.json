@@ -1,0 +1,206 @@
+{
+  "id": "combinatorial-object",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a classic combinatorial object or structure",
+  "scopeNote": "Structures counted or studied in combinatorics (permutations, Dyck paths, Latin squares, Young tableaux, etc.).",
+  "placeholder": "e.g. Latin square",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "structure"
+  ],
+  "sourceLabel": "Combinatorics",
+  "answers": [
+    {
+      "canonical": "Permutation",
+      "tier": "plankton",
+      "detail": "Bijection of a finite set onto itself (n! total).",
+      "aliases": [
+        "Permutations"
+      ]
+    },
+    {
+      "canonical": "Combination",
+      "tier": "plankton",
+      "detail": "Unordered k-subset of an n-element set.",
+      "aliases": [
+        "Combinations"
+      ]
+    },
+    {
+      "canonical": "Integer Partition",
+      "tier": "plankton",
+      "detail": "Writing n as an unordered sum of positive integers.",
+      "aliases": [
+        "Partition",
+        "Partitions"
+      ]
+    },
+    {
+      "canonical": "Binary Tree",
+      "tier": "plankton",
+      "detail": "Rooted tree where each node has at most two children.",
+      "aliases": [
+        "Binary trees"
+      ]
+    },
+    {
+      "canonical": "Derangement",
+      "tier": "too_clever",
+      "detail": "Permutation with no fixed points.",
+      "aliases": [
+        "Derangements"
+      ]
+    },
+    {
+      "canonical": "Dyck Path",
+      "tier": "too_clever",
+      "detail": "Lattice path from (0,0) to (2n,0) never dipping below y=0; counted by C_n.",
+      "aliases": [
+        "Dyck paths"
+      ]
+    },
+    {
+      "canonical": "Latin Square",
+      "tier": "too_clever",
+      "detail": "n x n grid with each of n symbols appearing once per row and column.",
+      "aliases": [
+        "Latin squares"
+      ]
+    },
+    {
+      "canonical": "Magic Square",
+      "tier": "schooler",
+      "detail": "Grid whose rows, columns, and diagonals share the same sum.",
+      "aliases": [
+        "Magic squares"
+      ]
+    },
+    {
+      "canonical": "Spanning Tree",
+      "tier": "schooler",
+      "detail": "Subgraph that is a tree containing every vertex.",
+      "aliases": [
+        "Spanning trees"
+      ]
+    },
+    {
+      "canonical": "Matching",
+      "tier": "schooler",
+      "detail": "Set of pairwise vertex-disjoint edges in a graph.",
+      "aliases": [
+        "Perfect matching"
+      ]
+    },
+    {
+      "canonical": "Young Tableau",
+      "tier": "schooler",
+      "detail": "Ferrers diagram filled with weakly/strictly increasing numbers.",
+      "aliases": [
+        "Young tableaux",
+        "Standard Young tableau"
+      ]
+    },
+    {
+      "canonical": "Set Partition",
+      "tier": "schooler",
+      "detail": "Decomposition of a set into nonempty disjoint subsets (counted by Bell numbers).",
+      "aliases": [
+        "Set partitions"
+      ]
+    },
+    {
+      "canonical": "Prüfer Code",
+      "tier": "rare",
+      "detail": "Bijection between labeled trees on n vertices and sequences of length n-2.",
+      "aliases": [
+        "Prufer code",
+        "Prufer sequence"
+      ]
+    },
+    {
+      "canonical": "Ferrers Diagram",
+      "tier": "rare",
+      "detail": "Dot diagram representing an integer partition.",
+      "aliases": [
+        "Young diagram"
+      ]
+    },
+    {
+      "canonical": "Independent Set",
+      "tier": "rare",
+      "detail": "Set of vertices with no two adjacent.",
+      "aliases": [
+        "Stable set"
+      ]
+    },
+    {
+      "canonical": "Poset",
+      "tier": "rare",
+      "detail": "Partially ordered set.",
+      "aliases": [
+        "Partially ordered set"
+      ]
+    },
+    {
+      "canonical": "Matroid",
+      "tier": "rare",
+      "detail": "Abstract structure generalizing linear independence and forest edges.",
+      "aliases": [
+        "Matroids"
+      ]
+    },
+    {
+      "canonical": "Steiner Triple System",
+      "tier": "deep_cut",
+      "detail": "3-subsets of an n-set so every pair lies in exactly one triple.",
+      "aliases": [
+        "STS",
+        "Steiner system"
+      ]
+    },
+    {
+      "canonical": "Block Design",
+      "tier": "deep_cut",
+      "detail": "BIBD: regular hypergraph balancing element pairs across blocks.",
+      "aliases": [
+        "BIBD",
+        "Combinatorial design"
+      ]
+    },
+    {
+      "canonical": "De Bruijn Sequence",
+      "tier": "deep_cut",
+      "detail": "Cyclic sequence containing every length-n word over an alphabet exactly once.",
+      "aliases": [
+        "De Bruijn"
+      ]
+    },
+    {
+      "canonical": "Alternating Sign Matrix",
+      "tier": "krillion",
+      "detail": "0, +1, -1 matrix with nonzero entries alternating in each row and column.",
+      "aliases": [
+        "ASM"
+      ]
+    },
+    {
+      "canonical": "Necklace",
+      "tier": "krillion",
+      "detail": "Equivalence class of strings under cyclic rotation (counted by Burnside).",
+      "aliases": [
+        "Bracelet",
+        "Lyndon word"
+      ]
+    },
+    {
+      "canonical": "Greco-Latin Square",
+      "tier": "krillion",
+      "detail": "Pair of mutually orthogonal Latin squares (Euler's 36 officers).",
+      "aliases": [
+        "Graeco-Latin square",
+        "MOLS"
+      ]
+    }
+  ]
+}

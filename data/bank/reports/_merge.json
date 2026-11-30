@@ -1,1 +1,1420 @@
-{}
+{
+ "geo-theorem": {
+  "added": 346,
+  "duplicates": [],
+  "aliases_absorbed": 0,
+  "aliases_dropped": [
+   [
+    "theorems-wikipedia.json",
+    "Japanese Theorem for Cyclic Quadrilaterals",
+    "Japanese Theorem",
+    "Japanese Theorem for Cyclic Polygons"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Pythagorean Trigonometric Identity",
+    "Pythagorean identity",
+    "Pythagorean Identity"
+   ]
+  ],
+  "invalid": [],
+  "warnings": [
+   [
+    "theorems-mathworld.json",
+    "Bernstein Minimal Surface Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Carnot's Perpendicularity Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Girard's Spherical Excess Formula",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Logarithmic Brunn-Minkowski Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Triangle Transformation Principle",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "de Bruijn-Erdős Point-Line Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Castelnuovo's Contraction Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Cheng's Eigenvalue Comparison Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Japanese Theorem for Cyclic Quadrilaterals",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Milman's Reverse Brunn-Minkowski Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Prime Decomposition of 3-Manifolds",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Pythagorean Trigonometric Identity",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Weinstein's Neighbourhood Theorem",
+    "no form of at most 32 characters"
+   ]
+  ],
+  "files": {
+   "theorems-mathworld.json": {
+    "entries": 125,
+    "added": 125
+   },
+   "theorems-wikipedia.json": {
+    "entries": 221,
+    "added": 221
+   }
+  },
+  "tiers_changed": 0,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "alg-theorem": {
+  "added": 658,
+  "duplicates": [],
+  "aliases_absorbed": 0,
+  "aliases_dropped": [
+   [
+    "theorems-wikipedia.json",
+    "Abel-Ruffini Theorem",
+    "Abel's impossibility theorem",
+    "Abel's Impossibility Theorem"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Artin's Theorem on Induced Characters",
+    "Artin's Theorem",
+    "Artin's Theorem on Sums of Squares"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Fundamental Theorem of Algebraic K-Theory",
+    "Fundamental Theorem",
+    "Fundamental Theorem of Galois Theory"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Fundamental Theorem of Ideal Theory in Number Fields",
+    "Fundamental Theorem",
+    "Fundamental Theorem of Galois Theory"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Fundamental Theorem on Homomorphisms",
+    "Fundamental Theorem",
+    "Fundamental Theorem of Galois Theory"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Lefschetz Theorem on (1,1)-Classes",
+    "Lefschetz Theorem",
+    "Lefschetz Theorem"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Riemann-Roch Theorem for Surfaces",
+    "Riemann-Roch Theorem",
+    "Riemann-Roch Theorem"
+   ]
+  ],
+  "invalid": [],
+  "warnings": [
+   [
+    "theorems-mathworld.json",
+    "Mills-Robbins-Rumsey Determinant Formula",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Alperin-Brauer-Gorenstein Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Artin's Theorem on Induced Characters",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Birkhoff's Representation Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Bogomolov-Sommese Vanishing Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Crystallographic Restriction Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "First and Second Fundamental Theorems of Invariant Theory",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Fulton-Hansen Connectedness Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Fundamental Theorem of Algebraic K-Theory",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Fundamental Theorem of Ideal Theory in Number Fields",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Fundamental Theorem on Homomorphisms",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Gabriel-Rosenberg Reconstruction Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Grauert-Riemenschneider Vanishing Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Grothendieck's Connectedness Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Grothendieck-Riemann-Roch Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Harish-Chandra's Regularity Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Haynsworth Inertia Additivity Formula",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Holomorphic Lefschetz Fixed-Point Formula",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Kawamata-Viehweg Vanishing Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Lefschetz Theorem on (1,1)-Classes",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Main Conjecture of Iwasawa Theory",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Nagata's Compactification Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Perron's Irreducibility Criterion",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Riemann-Roch Theorem for Surfaces",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Riesz-Markov-Kakutani Representation Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Routh-Hurwitz Stability Criterion",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Simplicial Complex Recognition Problem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Tarski's High School Algebra Problem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Weil's Conjecture on Tamagawa Numbers",
+    "no form of at most 32 characters"
+   ]
+  ],
+  "files": {
+   "theorems-mathworld.json": {
+    "entries": 158,
+    "added": 158
+   },
+   "theorems-wikipedia.json": {
+    "entries": 500,
+    "added": 500
+   }
+  },
+  "tiers_changed": 29,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "combo-theorem": {
+  "added": 234,
+  "duplicates": [],
+  "aliases_absorbed": 0,
+  "aliases_dropped": [
+   [
+    "theorems-wikipedia.json",
+    "Tutte's Theorem on Hamiltonian Cycles",
+    "Tutte's Theorem",
+    "Tutte's Theorem"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Tutte's Theorem on Perfect Matchings",
+    "Tutte's Theorem",
+    "Tutte's Theorem"
+   ]
+  ],
+  "invalid": [],
+  "warnings": [
+   [
+    "theorems-mathworld.json",
+    "Balinski-Young Impossibility Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Erdős-Littlewood-Offord Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Garsia-Milne Involution Principle",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Gould and Hsu Matrix Inversion Formula",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Hardy's Circle Discrepancy Formula",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Krattenthaler Matrix Inversion Formula",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Noncommutative Arithmetic Formula",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Six Standard Deviations Suffice Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "de Bruijn-Erdős Compactness Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Boolean Pythagorean Triples Problem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Cameron-Fon-Der-Flaass IBIS Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Hall-Type Theorems for Hypergraphs",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Lubell-Yamamoto-Meshalkin Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Tutte's Theorem on Hamiltonian Cycles",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Tutte's Theorem on Perfect Matchings",
+    "no form of at most 32 characters"
+   ]
+  ],
+  "files": {
+   "theorems-mathworld.json": {
+    "entries": 65,
+    "added": 65
+   },
+   "theorems-wikipedia.json": {
+    "entries": 169,
+    "added": 169
+   }
+  },
+  "tiers_changed": 14,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "nt-theorem": {
+  "added": 282,
+  "duplicates": [],
+  "aliases_absorbed": 0,
+  "aliases_dropped": [
+   [
+    "theorems-wikipedia.json",
+    "Gelfond-Schneider Theorem",
+    "Gelfond's theorem",
+    "Gelfond's Theorem"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Roth's Theorem on Arithmetic Progressions",
+    "Roth's Theorem",
+    "Roth's Theorem"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Siegel's Theorem on Integral Points",
+    "Siegel's Theorem",
+    "Siegel's Theorem"
+   ]
+  ],
+  "invalid": [],
+  "warnings": [
+   [
+    "theorems-mathworld.json",
+    "Euler's Quadratic Residue Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Hasse's Resolution Modulus Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Lagrange's Continued Fraction Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Liouville's Approximation Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Rabin-Miller Strong Pseudoprime Test",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Sierpiński's Composite Number Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Sierpiński's Prime Sequence Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Adleman-Pomerance-Rumely Primality Test",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Albert-Brauer-Hasse-Noether Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Barban-Davenport-Halberstam Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Centered Polygonal Number Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Deshouillers-Dress-Tenenbaum Theorem",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Divergence of the Sum of the Reciprocals of the Primes",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Euler's Continued Fraction Formula",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Formulas for Generating Pythagorean Triples",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Local Euler Characteristic Formula",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Pfister's Sixteen-Square Identity",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Roth's Theorem on Arithmetic Progressions",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Second Hardy-Littlewood Conjecture",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Siegel's Theorem on Integral Points",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Smith-Minkowski-Siegel Mass Formula",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Uniform Boundedness Conjecture for Rational Points",
+    "no form of at most 32 characters"
+   ]
+  ],
+  "files": {
+   "theorems-mathworld.json": {
+    "entries": 86,
+    "added": 86
+   },
+   "theorems-wikipedia.json": {
+    "entries": 196,
+    "added": 196
+   }
+  },
+  "tiers_changed": 19,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "cauchy-fe": {
+  "added": 6,
+  "duplicates": [
+   [
+    "culture-selective.json",
+    "Concave",
+    "Convex"
+   ],
+   [
+    "culture-selective.json",
+    "Locally integrable",
+    "Riemann integrable on an interval"
+   ]
+  ],
+  "aliases_absorbed": 3,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "culture-selective.json": {
+    "entries": 8,
+    "added": 6
+   }
+  },
+  "tiers_changed": 2,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "triangle-center": {
+  "added": 3412,
+  "duplicates": [
+   [
+    "centers-01-x1-13446.json",
+    "Incenter",
+    "Incenter"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Centroid",
+    "Centroid"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Circumcenter",
+    "Circumcenter"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Orthocenter",
+    "Orthocenter"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Nine-Point Center",
+    "Nine-Point Center"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Symmedian Point",
+    "Symmedian Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Gergonne Point",
+    "Gergonne Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Nagel Point",
+    "Nagel Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Mittenpunkt",
+    "Mittenpunkt"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Spieker Center",
+    "Spieker Center"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Feuerbach Point",
+    "Feuerbach Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Clawson Point",
+    "Clawson Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "de Longchamps Point",
+    "de Longchamps Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Schiffler Point",
+    "Schiffler Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Exeter Point",
+    "Exeter Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Far-Out Point",
+    "Far-Out Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Brocard Midpoint",
+    "Brocard Midpoint"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Bevan Point",
+    "Bevan Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Kosnita Point",
+    "Kosnita Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Tarry Point",
+    "Tarry Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Steiner Point",
+    "Steiner Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Focus of Kiepert Parabola",
+    "X(110) — Focus of the Kiepert Parabola"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Parry Point",
+    "Parry Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Yff Center of Congruence",
+    "Yff Center of Congruence"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Apollonius Point",
+    "Apollonius Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Schoute Center",
+    "Schoute Center"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Weill Point",
+    "Weill Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Fuhrmann Center",
+    "Fuhrmann Center"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Hofstadter Zero Point",
+    "Hofstadter Points"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Kenmotu Point",
+    "Kenmotu Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Tixier Point",
+    "Tixier Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Vecten Point",
+    "Vecten Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Inner Vecten Point",
+    "Vecten Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Gibert Point",
+    "Gibert Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Hatzipolakis Reflection Point",
+    "Hatzipolakis Reflection Point"
+   ]
+  ],
+  "aliases_absorbed": 57,
+  "aliases_dropped": [
+   [
+    "centers-01-x1-13446.json",
+    "1st Isogonic Center",
+    "Fermat Point",
+    "Fermat Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "1st Isogonic Center",
+    "Torricelli Point",
+    "Fermat Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "1st Isogonic Center",
+    "First Isogonic Center",
+    "Fermat Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "1st Isodynamic Point",
+    "First Isodynamic Point",
+    "Isodynamic Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "1st Napoleon Point",
+    "First Napoleon Point",
+    "First Napoleon Point"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Symmedian Point of Orthic Triangle",
+    "Orthic Symmedian Point",
+    "Symmedian Point of the Orthic Triangle"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Center of Jerabek Hyperbola",
+    "Jerabek center",
+    "Jerabek Center"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Nine-Point Center of Orthic Triangle",
+    "X(143)",
+    "Symmedian Point of the Orthic Triangle"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Center of the van Lamoen Circle",
+    "van Lamoen center",
+    "Van Lamoen's Homothetic Center"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Center of the Yiu Circle",
+    "Yiu center",
+    "Center of Yiu Conic"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Center of 1st Lozada Circle",
+    "1st Lozada center",
+    "Center of 1st Lozada Conic"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Center of 2nd Lozada Circle",
+    "2nd Lozada center",
+    "Center of 2nd Lozada Conic"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Center of 3rd Lozada Circle",
+    "3rd Lozada center",
+    "Center of 3rd Lozada Conic"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Center of 4th Lozada Circle",
+    "4th Lozada center",
+    "Center of 4th Lozada Conic"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "Center of 5th Lozada Circle",
+    "5th Lozada center",
+    "Center of 5th Lozada Conic"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "1st Hatzipolakis-Moses-Euler Point",
+    "1st Hatzipolakis-Moses-Euler",
+    "1st Hatzipolakis-Moses-Euler Centroid"
+   ],
+   [
+    "centers-01-x1-13446.json",
+    "2nd Hatzipolakis-Moses-Euler Point",
+    "2nd Hatzipolakis-Moses-Euler",
+    "2nd Hatzipolakis-Moses-Euler Centroid"
+   ],
+   [
+    "centers-02-x13447-30154.json",
+    "Center of the Morley Conic",
+    "Morley center",
+    "Morley Center"
+   ],
+   [
+    "centers-03-x30155-43627.json",
+    "2nd Vertex of the Steiner Circumellipse",
+    "Steiner Circumellipse vertex",
+    "1st Vertex of the Steiner Circumellipse"
+   ],
+   [
+    "centers-03-x30155-43627.json",
+    "2nd Vertex of the Steiner Inellipse",
+    "Steiner Inellipse vertex",
+    "1st Vertex of the Steiner Inellipse"
+   ],
+   [
+    "centers-04-x43628-73295.json",
+    "Center of 1st Miyamoto-Lozada Circle",
+    "1st Miyamoto-Lozada center",
+    "1st Miyamoto-Lozada Center"
+   ],
+   [
+    "centers-04-x43628-73295.json",
+    "Center of 2nd Miyamoto-Lozada Circle",
+    "2nd Miyamoto-Lozada center",
+    "2nd Miyamoto-Lozada Center"
+   ]
+  ],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "centers-01-x1-13446.json": {
+    "entries": 1000,
+    "added": 965
+   },
+   "centers-02-x13447-30154.json": {
+    "entries": 1000,
+    "added": 1000
+   },
+   "centers-03-x30155-43627.json": {
+    "entries": 1000,
+    "added": 1000
+   },
+   "centers-04-x43628-73295.json": {
+    "entries": 447,
+    "added": 447
+   }
+  },
+  "tiers_changed": 0,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "geo-config-lemma": {
+  "added": 179,
+  "duplicates": [
+   [
+    "culture-configurations.json",
+    "Insimilicenter",
+    "Exsimilicenter"
+   ],
+   [
+    "culture-configurations.json",
+    "Orthoptic circle",
+    "Director circle"
+   ],
+   [
+    "culture-configurations.json",
+    "Harmonic division",
+    "Harmonic Bundle"
+   ],
+   [
+    "culture-configurations.json",
+    "Complete quadrangle",
+    "Complete Quadrilateral"
+   ],
+   [
+    "culture-configurations.json",
+    "Isoptic cubic",
+    "Isoptic Cubic Method"
+   ]
+  ],
+  "aliases_absorbed": 4,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "culture-configurations.json": {
+    "entries": 184,
+    "added": 179
+   }
+  },
+  "tiers_changed": 6,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "proof-technique": {
+  "added": 166,
+  "duplicates": [
+   [
+    "culture-techniques.json",
+    "Averaging argument",
+    "Size / Density Argument"
+   ],
+   [
+    "culture-techniques.json",
+    "Potential-function method",
+    "Monovariant energy argument"
+   ],
+   [
+    "culture-techniques.json",
+    "Root flipping",
+    "Vieta Jumping"
+   ],
+   [
+    "culture-techniques.json",
+    "Cauchy induction",
+    "Forward-Backward Induction"
+   ],
+   [
+    "culture-techniques.json",
+    "Tangent-line method",
+    "Tangent Line Trick"
+   ],
+   [
+    "culture-techniques.json",
+    "Mixing variables",
+    "Smoothing"
+   ],
+   [
+    "culture-techniques.json",
+    "SOS method",
+    "Sum of Squares"
+   ],
+   [
+    "culture-techniques.json",
+    "Entropy counting",
+    "Entropy Method"
+   ],
+   [
+    "culture-techniques.json",
+    "Dimension argument",
+    "Linear Algebra Method"
+   ],
+   [
+    "culture-techniques.json",
+    "Density increment",
+    "Size / Density Argument"
+   ],
+   [
+    "culture-techniques.json",
+    "Semi-invariant",
+    "Monovariant"
+   ],
+   [
+    "culture-techniques.json",
+    "Sweep-line method",
+    "Induction on Dimension / Sweep Line"
+   ]
+  ],
+  "aliases_absorbed": 9,
+  "aliases_dropped": [
+   [
+    "culture-techniques.json",
+    "Infinite-product evaluation",
+    "telescoping product",
+    "Telescoping"
+   ],
+   [
+    "culture-techniques.json",
+    "Continuity deformation",
+    "continuity method",
+    "Continuity / IVT Argument"
+   ]
+  ],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "culture-techniques.json": {
+    "entries": 178,
+    "added": 166
+   }
+  },
+  "tiers_changed": 1,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "olympiad-contest": {
+  "added": 286,
+  "duplicates": [],
+  "aliases_absorbed": 0,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "culture-international.json": {
+    "entries": 51,
+    "added": 51
+   },
+   "culture-national.json": {
+    "entries": 88,
+    "added": 88
+   },
+   "culture-programs.json": {
+    "entries": 33,
+    "added": 33
+   },
+   "culture-us-regional.json": {
+    "entries": 105,
+    "added": 105
+   },
+   "culture-wiki-extra.json": {
+    "entries": 9,
+    "added": 9
+   }
+  },
+  "tiers_changed": 0,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "olympiad-book-author": {
+  "added": 254,
+  "duplicates": [
+   [
+    "culture-books.json",
+    "Topics in Functional Equations",
+    "Topics in Functional Equations – 3rd Edition"
+   ]
+  ],
+  "aliases_absorbed": 1,
+  "aliases_dropped": [
+   [
+    "culture-authors.json",
+    "Radmila Bulajich Manfrino",
+    "manfrino",
+    "Inequalities: A Mathematical Olympiad Approach"
+   ],
+   [
+    "culture-authors.json",
+    "Edward J. Barbeau",
+    "barbeau",
+    "500 Math Challenges"
+   ],
+   [
+    "culture-authors.json",
+    "Alfred Posamentier",
+    "posamentier",
+    "Challenging Problems in Geometry"
+   ],
+   [
+    "culture-authors.json",
+    "Pranav A. Sriram",
+    "pranav sriram",
+    "Olympiad Combinatorics"
+   ]
+  ],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "culture-authors.json": {
+    "entries": 64,
+    "added": 64
+   },
+   "culture-awesomemath-books.json": {
+    "entries": 59,
+    "added": 59
+   },
+   "culture-books.json": {
+    "entries": 69,
+    "added": 68
+   },
+   "culture-handouts.json": {
+    "entries": 63,
+    "added": 63
+   }
+  },
+  "tiers_changed": 0,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "oly-slang-degen": {
+  "added": 0,
+  "duplicates": [],
+  "aliases_absorbed": 0,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {},
+  "tiers_changed": 1,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "oly-memes-lore": {
+  "added": 0,
+  "duplicates": [],
+  "aliases_absorbed": 0,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {},
+  "tiers_changed": 1,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "camp-games": {
+  "added": 312,
+  "duplicates": [],
+  "aliases_absorbed": 0,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "culture-abstract.json": {
+    "entries": 79,
+    "added": 79
+   },
+   "culture-board.json": {
+    "entries": 70,
+    "added": 70
+   },
+   "culture-cards.json": {
+    "entries": 79,
+    "added": 79
+   },
+   "culture-party.json": {
+    "entries": 57,
+    "added": 57
+   },
+   "culture-puzzles.json": {
+    "entries": 27,
+    "added": 27
+   }
+  },
+  "tiers_changed": 0,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "named-inequality": {
+  "added": 190,
+  "duplicates": [],
+  "aliases_absorbed": 0,
+  "aliases_dropped": [
+   [
+    "theorems-wikipedia.json",
+    "Popoviciu's Inequality on Variances",
+    "Popoviciu's Inequality",
+    "Popoviciu's Inequality"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Wirtinger's Inequality for Functions",
+    "Wirtinger's Inequality",
+    "Wirtinger Inequality"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Young's Inequality for Integral Operators",
+    "Young's Inequality",
+    "Young's Inequality"
+   ]
+  ],
+  "invalid": [],
+  "warnings": [
+   [
+    "theorems-mathworld.json",
+    "Arithmetic-Logarithmic-Geometric Mean Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Morton-Franks-Williams Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-mathworld.json",
+    "Polygonal Saint-Venant Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Chebyshev-Markov-Stieltjes Inequalities",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Christ-Kiselev Maximal Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Dvoretzky-Kiefer-Wolfowitz Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Gagliardo-Nirenberg Interpolation Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Gaussian Isoperimetric Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Multidimensional Chebyshev's Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Popoviciu's Inequality on Variances",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Talagrand's Concentration Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Vitale's Random Brunn-Minkowski Inequality",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Wirtinger's Inequality for Functions",
+    "no form of at most 32 characters"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Young's Inequality for Integral Operators",
+    "no form of at most 32 characters"
+   ]
+  ],
+  "files": {
+   "theorems-mathworld.json": {
+    "entries": 48,
+    "added": 48
+   },
+   "theorems-wikipedia.json": {
+    "entries": 142,
+    "added": 142
+   }
+  },
+  "tiers_changed": 18,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "triangle-line-circle": {
+  "added": 0,
+  "duplicates": [],
+  "aliases_absorbed": 0,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {},
+  "tiers_changed": 2,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "geo-transformation": {
+  "added": 9,
+  "duplicates": [
+   [
+    "culture-selective.json",
+    "Dilation",
+    "Homothety"
+   ],
+   [
+    "culture-selective.json",
+    "Central projection",
+    "Perspectivity"
+   ]
+  ],
+  "aliases_absorbed": 1,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "culture-selective.json": {
+    "entries": 11,
+    "added": 9
+   }
+  },
+  "tiers_changed": 2,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "special-quadrilateral": {
+  "added": 7,
+  "duplicates": [
+   [
+    "culture-selective.json",
+    "Dart",
+    "Concave Quadrilateral"
+   ]
+  ],
+  "aliases_absorbed": 1,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "culture-selective.json": {
+    "entries": 8,
+    "added": 7
+   }
+  },
+  "tiers_changed": 0,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ },
+ "geo-bash-method": {
+  "added": 14,
+  "duplicates": [
+   [
+    "culture-selective.json",
+    "Stewart bash",
+    "Length Bash"
+   ]
+  ],
+  "aliases_absorbed": 1,
+  "aliases_dropped": [],
+  "invalid": [],
+  "warnings": [],
+  "files": {
+   "culture-selective.json": {
+    "entries": 15,
+    "added": 14
+   }
+  },
+  "tiers_changed": 3,
+  "tiers_unknown": [],
+  "tiers_bad": []
+ }
+}

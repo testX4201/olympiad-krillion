@@ -1,0 +1,180 @@
+{
+  "id": "named-polynomial",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named polynomial or polynomial family",
+  "scopeNote": "Named polynomials from olympiad algebra, combinatorics, and classical mathematics.",
+  "placeholder": "e.g. Chebyshev polynomials",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "polynomials",
+    "polynomial"
+  ],
+  "sourceLabel": "Algebra & Combinatorics",
+  "answers": [
+    {
+      "canonical": "Quadratic Polynomial",
+      "tier": "plankton",
+      "detail": "Degree-2 polynomial ax^2 + bx + c.",
+      "aliases": [
+        "Quadratic"
+      ]
+    },
+    {
+      "canonical": "Symmetric Polynomial",
+      "tier": "plankton",
+      "detail": "Invariant under all permutations of its variables."
+    },
+    {
+      "canonical": "Characteristic Polynomial",
+      "tier": "plankton",
+      "detail": "det(xI - A) of a square matrix A."
+    },
+    {
+      "canonical": "Chebyshev Polynomials",
+      "tier": "too_clever",
+      "detail": "T_n(cos theta) = cos(n theta) and U_n.",
+      "aliases": [
+        "Chebyshev"
+      ]
+    },
+    {
+      "canonical": "Cyclotomic Polynomial",
+      "tier": "too_clever",
+      "detail": "Phi_n(x), minimal polynomial of primitive n-th roots of unity.",
+      "aliases": [
+        "Cyclotomic"
+      ]
+    },
+    {
+      "canonical": "Elementary Symmetric Polynomial",
+      "tier": "too_clever",
+      "detail": "e_k(x_1, ..., x_n), coefficients in Vieta's formulas.",
+      "aliases": [
+        "Elementary symmetric"
+      ]
+    },
+    {
+      "canonical": "Minimal Polynomial",
+      "tier": "schooler",
+      "detail": "Monic polynomial of smallest degree annihilating an element."
+    },
+    {
+      "canonical": "Chromatic Polynomial",
+      "tier": "schooler",
+      "detail": "Counts proper k-colorings of a graph as a function of k."
+    },
+    {
+      "canonical": "Legendre Polynomials",
+      "tier": "schooler",
+      "detail": "Orthogonal polynomials on [-1, 1] solving Legendre's ODE.",
+      "aliases": [
+        "Legendre"
+      ]
+    },
+    {
+      "canonical": "Lagrange Interpolating Polynomial",
+      "tier": "schooler",
+      "detail": "Unique degree < n polynomial through n given points.",
+      "aliases": [
+        "Lagrange polynomial"
+      ]
+    },
+    {
+      "canonical": "Hermite Polynomials",
+      "tier": "rare",
+      "detail": "Orthogonal with respect to Gaussian weight e^{-x^2}.",
+      "aliases": [
+        "Hermite"
+      ]
+    },
+    {
+      "canonical": "Laguerre Polynomials",
+      "tier": "rare",
+      "detail": "Orthogonal on [0, infinity) with weight e^{-x}.",
+      "aliases": [
+        "Laguerre"
+      ]
+    },
+    {
+      "canonical": "Bernstein Polynomials",
+      "tier": "rare",
+      "detail": "Basis polynomials used in Bézier curves and Weierstrass's proof.",
+      "aliases": [
+        "Bernstein"
+      ]
+    },
+    {
+      "canonical": "Tutte Polynomial",
+      "tier": "rare",
+      "detail": "Two-variable graph invariant generalizing chromatic and flow polynomials.",
+      "aliases": [
+        "Tutte"
+      ]
+    },
+    {
+      "canonical": "Rook Polynomial",
+      "tier": "rare",
+      "detail": "Generating function for placing non-attacking rooks on a board.",
+      "aliases": [
+        "Rook"
+      ]
+    },
+    {
+      "canonical": "Schur Polynomials",
+      "tier": "deep_cut",
+      "detail": "Basis of symmetric polynomials indexed by partitions.",
+      "aliases": [
+        "Schur"
+      ]
+    },
+    {
+      "canonical": "Ehrhart Polynomial",
+      "tier": "deep_cut",
+      "detail": "Counts integer lattice points in dilations of a lattice polytope.",
+      "aliases": [
+        "Ehrhart"
+      ]
+    },
+    {
+      "canonical": "Wilkinson's Polynomial",
+      "tier": "deep_cut",
+      "detail": "prod_{k=1}^{20} (x - k), classic ill-conditioned root-finding example.",
+      "aliases": [
+        "Wilkinson"
+      ]
+    },
+    {
+      "canonical": "Bernoulli Polynomials",
+      "tier": "deep_cut",
+      "detail": "B_n(x), generalizing Bernoulli numbers and Faulhaber's formula.",
+      "aliases": [
+        "Bernoulli"
+      ]
+    },
+    {
+      "canonical": "Jones Polynomial",
+      "tier": "krillion",
+      "detail": "Knot invariant Laurent polynomial discovered by Vaughan Jones.",
+      "aliases": [
+        "Jones"
+      ]
+    },
+    {
+      "canonical": "Swinnerton-Dyer Polynomial",
+      "tier": "krillion",
+      "detail": "Irreducible over Z yet reducible modulo every prime p.",
+      "aliases": [
+        "Swinnerton-Dyer"
+      ]
+    },
+    {
+      "canonical": "Bessel Polynomials",
+      "tier": "krillion",
+      "detail": "Orthogonal sequence arising from Bessel functions.",
+      "aliases": [
+        "Bessel"
+      ]
+    }
+  ]
+}

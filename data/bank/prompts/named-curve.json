@@ -1,0 +1,156 @@
+{
+  "id": "named-curve",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named plane curve or conic",
+  "scopeNote": "Classic 2D curves (conics, roulettes, spirals, algebraic curves).",
+  "placeholder": "e.g. Cardioid or Cycloid",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "curve"
+  ],
+  "sourceLabel": "Geometry",
+  "answers": [
+    {
+      "canonical": "Circle",
+      "tier": "plankton",
+      "detail": "Locus of points equidistant from a center."
+    },
+    {
+      "canonical": "Parabola",
+      "tier": "plankton",
+      "detail": "Conic with eccentricity 1."
+    },
+    {
+      "canonical": "Ellipse",
+      "tier": "plankton",
+      "detail": "Conic with eccentricity 0 < e < 1."
+    },
+    {
+      "canonical": "Hyperbola",
+      "tier": "plankton",
+      "detail": "Conic with eccentricity e > 1."
+    },
+    {
+      "canonical": "Cycloid",
+      "tier": "too_clever",
+      "detail": "Curve traced by a point on a rolling circle; brachistochrone."
+    },
+    {
+      "canonical": "Cardioid",
+      "tier": "too_clever",
+      "detail": "Heart-shaped epicycloid r = a(1 + cos theta)."
+    },
+    {
+      "canonical": "Catenary",
+      "tier": "schooler",
+      "detail": "y = a cosh(x/a), the shape of a hanging chain."
+    },
+    {
+      "canonical": "Lemniscate of Bernoulli",
+      "tier": "schooler",
+      "detail": "Figure-eight curve (x^2 + y^2)^2 = a^2(x^2 - y^2).",
+      "aliases": [
+        "Lemniscate"
+      ]
+    },
+    {
+      "canonical": "Astroid",
+      "tier": "schooler",
+      "detail": "4-cusped hypocycloid x^(2/3) + y^(2/3) = a^(2/3)."
+    },
+    {
+      "canonical": "Logarithmic Spiral",
+      "tier": "schooler",
+      "detail": "Self-similar spiral r = a e^(b theta).",
+      "aliases": [
+        "Equiangular spiral"
+      ]
+    },
+    {
+      "canonical": "Archimedean Spiral",
+      "tier": "schooler",
+      "detail": "r = a + b theta, constant spacing between turns."
+    },
+    {
+      "canonical": "Epicycloid",
+      "tier": "rare",
+      "detail": "Curve traced by a circle rolling outside another circle."
+    },
+    {
+      "canonical": "Hypocycloid",
+      "tier": "rare",
+      "detail": "Curve traced by a circle rolling inside another circle."
+    },
+    {
+      "canonical": "Limaçon",
+      "tier": "rare",
+      "detail": "r = a + b cos theta (Pascal's limaçon).",
+      "aliases": [
+        "Limacon",
+        "Limacon of Pascal"
+      ]
+    },
+    {
+      "canonical": "Deltoid",
+      "tier": "rare",
+      "detail": "3-cusped hypocycloid (Steiner curve).",
+      "aliases": [
+        "Steiner deltoid"
+      ]
+    },
+    {
+      "canonical": "Nephroid",
+      "tier": "rare",
+      "detail": "2-cusped epicycloid, caustic of a circle."
+    },
+    {
+      "canonical": "Witch of Agnesi",
+      "tier": "deep_cut",
+      "detail": "y = 8a^3 / (x^2 + 4a^2)."
+    },
+    {
+      "canonical": "Folium of Descartes",
+      "tier": "deep_cut",
+      "detail": "x^3 + y^3 = 3axy."
+    },
+    {
+      "canonical": "Cissoid of Diocles",
+      "tier": "deep_cut",
+      "detail": "Cubic curve y^2 = x^3 / (2a - x), used to double the cube.",
+      "aliases": [
+        "Cissoid"
+      ]
+    },
+    {
+      "canonical": "Tractrix",
+      "tier": "deep_cut",
+      "detail": "Pursuit curve whose tangent segment to an asymptote has constant length."
+    },
+    {
+      "canonical": "Clothoid",
+      "tier": "krillion",
+      "detail": "Euler spiral whose curvature is linear in arc length.",
+      "aliases": [
+        "Euler spiral",
+        "Cornu spiral"
+      ]
+    },
+    {
+      "canonical": "Cassini Oval",
+      "tier": "krillion",
+      "detail": "Locus where the product of distances to two foci is constant.",
+      "aliases": [
+        "Oval of Cassini"
+      ]
+    },
+    {
+      "canonical": "Superellipse",
+      "tier": "krillion",
+      "detail": "|x/a|^n + |y/b|^n = 1 (Lamé curve).",
+      "aliases": [
+        "Lame curve"
+      ]
+    }
+  ]
+}

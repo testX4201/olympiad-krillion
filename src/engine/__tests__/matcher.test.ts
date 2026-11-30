@@ -262,3 +262,23 @@ describe('usamo_code mode', () => {
     if (r.status === 'rejected') expect(r.hint).toContain('prime');
   });
 });
+
+describe('number mode', () => {
+  const numPrompt = (rule: string, expressions = false) =>
+    mkPrompt({ matchMode: 'number', rule, expressions, answers: [] });
+
+  it('checks fibonacci, perfect_power, semiprime, harshad, powerful, catalan', () => {
+    expect(matchAnswer(numPrompt('fibonacci'), '144').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('fibonacci'), '145').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('perfect_power'), '243').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('perfect_power'), '12').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('semiprime'), '91').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('semiprime'), '30').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('harshad'), '1729').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('harshad'), '19').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('powerful'), '72').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('powerful'), '12').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('catalan'), '42').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('catalan'), '43').status).toBe('rejected');
+  });
+});

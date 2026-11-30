@@ -1,0 +1,191 @@
+{
+  "id": "math-paradox",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a famous mathematical paradox or counterintuitive result",
+  "scopeNote": "Classic paradoxes in logic, probability, set theory, geometry, and game theory.",
+  "placeholder": "e.g. Monty Hall problem",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "paradox",
+    "problem"
+  ],
+  "sourceLabel": "Standard mathematics",
+  "answers": [
+    {
+      "canonical": "Monty Hall Problem",
+      "tier": "plankton",
+      "detail": "Switching doors doubles your probability of winning from 1/3 to 2/3.",
+      "aliases": [
+        "Monty Hall"
+      ]
+    },
+    {
+      "canonical": "Birthday Paradox",
+      "tier": "plankton",
+      "detail": "Only 23 people are needed for a >50% chance of a shared birthday.",
+      "aliases": [
+        "Birthday problem"
+      ]
+    },
+    {
+      "canonical": "Russell's Paradox",
+      "tier": "plankton",
+      "detail": "Does the set of all sets that do not contain themselves contain itself?",
+      "aliases": [
+        "Russell"
+      ]
+    },
+    {
+      "canonical": "Hilbert's Hotel",
+      "tier": "plankton",
+      "detail": "A fully occupied infinite hotel can still accommodate infinitely many new guests.",
+      "aliases": [
+        "Hilbert's paradox of the Grand Hotel",
+        "Grand Hotel"
+      ]
+    },
+    {
+      "canonical": "Banach-Tarski Paradox",
+      "tier": "too_clever",
+      "detail": "A solid ball can be decomposed into finitely many pieces and reassembled into two identical balls.",
+      "aliases": [
+        "Banach-Tarski"
+      ]
+    },
+    {
+      "canonical": "Zeno's Paradox",
+      "tier": "too_clever",
+      "detail": "Achilles and the tortoise: infinitely many subdivisions can have finite sum.",
+      "aliases": [
+        "Zeno",
+        "Achilles and the tortoise"
+      ]
+    },
+    {
+      "canonical": "Simpson's Paradox",
+      "tier": "schooler",
+      "detail": "A trend appearing in every group reverses when the groups are combined.",
+      "aliases": [
+        "Simpson"
+      ]
+    },
+    {
+      "canonical": "Gabriel's Horn",
+      "tier": "schooler",
+      "detail": "y = 1/x rotated around the x-axis has finite volume pi but infinite surface area.",
+      "aliases": [
+        "Torricelli's trumpet"
+      ]
+    },
+    {
+      "canonical": "St. Petersburg Paradox",
+      "tier": "schooler",
+      "detail": "Coin-flip lottery with infinite expected value that people pay little to enter.",
+      "aliases": [
+        "Saint Petersburg paradox"
+      ]
+    },
+    {
+      "canonical": "Barber Paradox",
+      "tier": "schooler",
+      "detail": "Pop-culture version of Russell's paradox about a barber who shaves everyone who doesn't shave themselves.",
+      "aliases": [
+        "Barber"
+      ]
+    },
+    {
+      "canonical": "Bertrand's Paradox",
+      "tier": "rare",
+      "detail": "Random chord of a circle has probability 1/2, 1/3, or 1/4 depending on the distribution.",
+      "aliases": [
+        "Bertrand"
+      ]
+    },
+    {
+      "canonical": "Braess's Paradox",
+      "tier": "rare",
+      "detail": "Adding a fast road to a traffic network can increase travel time for everyone.",
+      "aliases": [
+        "Braess"
+      ]
+    },
+    {
+      "canonical": "Two Envelopes Paradox",
+      "tier": "rare",
+      "detail": "Naive expected-value calculation seems to say you should always switch envelopes.",
+      "aliases": [
+        "Two envelopes"
+      ]
+    },
+    {
+      "canonical": "Newcomb's Paradox",
+      "tier": "rare",
+      "detail": "Decision theory puzzle involving a near-perfect predictor and two boxes.",
+      "aliases": [
+        "Newcomb"
+      ]
+    },
+    {
+      "canonical": "Parrondo's Paradox",
+      "tier": "deep_cut",
+      "detail": "Alternating between two losing games can produce a winning strategy.",
+      "aliases": [
+        "Parrondo"
+      ]
+    },
+    {
+      "canonical": "Smale's Sphere Eversion",
+      "tier": "deep_cut",
+      "detail": "A sphere can be turned inside out smoothly in R^3 without creasing.",
+      "aliases": [
+        "Sphere eversion"
+      ]
+    },
+    {
+      "canonical": "Cramer's Paradox",
+      "tier": "deep_cut",
+      "detail": "Two cubics intersect in 9 points, yet 9 points uniquely determine a cubic.",
+      "aliases": [
+        "Cramer"
+      ]
+    },
+    {
+      "canonical": "Burali-Forti Paradox",
+      "tier": "deep_cut",
+      "detail": "The set of all ordinal numbers cannot exist.",
+      "aliases": [
+        "Burali-Forti"
+      ]
+    },
+    {
+      "canonical": "Coastline Paradox",
+      "tier": "deep_cut",
+      "detail": "Measured length of a fractal coastline diverges as the ruler shrinks."
+    },
+    {
+      "canonical": "Skolem's Paradox",
+      "tier": "krillion",
+      "detail": "Every consistent first-order set theory has a countable model despite proving uncountable sets exist.",
+      "aliases": [
+        "Skolem"
+      ]
+    },
+    {
+      "canonical": "Berry Paradox",
+      "tier": "krillion",
+      "detail": "'The smallest positive integer not definable in fewer than twelve words.'",
+      "aliases": [
+        "Berry"
+      ]
+    },
+    {
+      "canonical": "Intransitive Dice",
+      "tier": "krillion",
+      "detail": "Dice A, B, C where A beats B, B beats C, and C beats A more than half the time.",
+      "aliases": [
+        "Efron's dice"
+      ]
+    }
+  ]
+}

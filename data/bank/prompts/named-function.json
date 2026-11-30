@@ -1,0 +1,213 @@
+{
+  "id": "named-function",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous mathematical function",
+  "scopeNote": "Named functions from elementary math, number theory, analysis, and combinatorics.",
+  "placeholder": "e.g. Euler's totient function",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "function"
+  ],
+  "sourceLabel": "Standard mathematics",
+  "answers": [
+    {
+      "canonical": "Sine",
+      "tier": "plankton",
+      "detail": "sin(x), fundamental trigonometric function.",
+      "aliases": [
+        "sin"
+      ]
+    },
+    {
+      "canonical": "Cosine",
+      "tier": "plankton",
+      "detail": "cos(x).",
+      "aliases": [
+        "cos"
+      ]
+    },
+    {
+      "canonical": "Exponential Function",
+      "tier": "plankton",
+      "detail": "e^x.",
+      "aliases": [
+        "exp",
+        "e^x"
+      ]
+    },
+    {
+      "canonical": "Logarithm",
+      "tier": "plankton",
+      "detail": "Inverse of exponentiation (ln x, log x).",
+      "aliases": [
+        "Natural logarithm",
+        "ln",
+        "log"
+      ]
+    },
+    {
+      "canonical": "Floor Function",
+      "tier": "too_clever",
+      "detail": "Greatest integer <= x.",
+      "aliases": [
+        "Floor",
+        "Greatest integer function"
+      ]
+    },
+    {
+      "canonical": "Euler's Totient Function",
+      "tier": "too_clever",
+      "detail": "phi(n): counts integers in 1..n coprime to n.",
+      "aliases": [
+        "Totient",
+        "Euler phi",
+        "phi(n)"
+      ]
+    },
+    {
+      "canonical": "Riemann Zeta Function",
+      "tier": "too_clever",
+      "detail": "zeta(s) = sum_{n>=1} n^{-s}.",
+      "aliases": [
+        "Zeta",
+        "Zeta function"
+      ]
+    },
+    {
+      "canonical": "Gamma Function",
+      "tier": "schooler",
+      "detail": "Extends factorial: Gamma(n) = (n-1)!.",
+      "aliases": [
+        "Gamma"
+      ]
+    },
+    {
+      "canonical": "Möbius Function",
+      "tier": "schooler",
+      "detail": "mu(n): (-1)^k for k distinct primes, 0 if squared factor.",
+      "aliases": [
+        "Mobius",
+        "Mobius function"
+      ]
+    },
+    {
+      "canonical": "Ceiling Function",
+      "tier": "schooler",
+      "detail": "Least integer >= x.",
+      "aliases": [
+        "Ceiling"
+      ]
+    },
+    {
+      "canonical": "Prime-Counting Function",
+      "tier": "schooler",
+      "detail": "pi(x): number of primes <= x.",
+      "aliases": [
+        "pi(x)"
+      ]
+    },
+    {
+      "canonical": "Divisor Function",
+      "tier": "schooler",
+      "detail": "d(n) or sigma_k(n), counting/summing divisors.",
+      "aliases": [
+        "tau(n)",
+        "sigma(n)"
+      ]
+    },
+    {
+      "canonical": "Lambert W Function",
+      "tier": "rare",
+      "detail": "Inverse of f(w) = w e^w.",
+      "aliases": [
+        "Lambert W",
+        "Product log"
+      ]
+    },
+    {
+      "canonical": "Ackermann Function",
+      "tier": "rare",
+      "detail": "Total computable function growing faster than any primitive recursive function.",
+      "aliases": [
+        "Ackermann"
+      ]
+    },
+    {
+      "canonical": "Dirichlet Function",
+      "tier": "rare",
+      "detail": "1 on rationals, 0 on irrationals; nowhere continuous.",
+      "aliases": [
+        "Dirichlet"
+      ]
+    },
+    {
+      "canonical": "Cantor Function",
+      "tier": "rare",
+      "detail": "Devil's staircase: continuous, increasing, derivative 0 a.e.",
+      "aliases": [
+        "Devil's staircase",
+        "Cantor"
+      ]
+    },
+    {
+      "canonical": "Weierstrass Function",
+      "tier": "rare",
+      "detail": "Everywhere continuous, nowhere differentiable.",
+      "aliases": [
+        "Weierstrass"
+      ]
+    },
+    {
+      "canonical": "Thomae's Function",
+      "tier": "deep_cut",
+      "detail": "Popcorn function: continuous at irrationals, discontinuous at rationals.",
+      "aliases": [
+        "Popcorn function",
+        "Thomae"
+      ]
+    },
+    {
+      "canonical": "Error Function",
+      "tier": "deep_cut",
+      "detail": "erf(x) = (2/sqrt(pi)) int_0^x e^{-t^2} dt.",
+      "aliases": [
+        "erf"
+      ]
+    },
+    {
+      "canonical": "Bessel Function",
+      "tier": "deep_cut",
+      "detail": "Solutions to Bessel's differential equation.",
+      "aliases": [
+        "Bessel"
+      ]
+    },
+    {
+      "canonical": "Minkowski's Question-Mark Function",
+      "tier": "krillion",
+      "detail": "?(x) maps quadratic irrationals to dyadic rationals.",
+      "aliases": [
+        "Minkowski question mark",
+        "Question mark function"
+      ]
+    },
+    {
+      "canonical": "Volterra's Function",
+      "tier": "krillion",
+      "detail": "Differentiable everywhere with bounded non-Riemann-integrable derivative.",
+      "aliases": [
+        "Volterra"
+      ]
+    },
+    {
+      "canonical": "Blancmange Function",
+      "tier": "krillion",
+      "detail": "Takagi curve: continuous nowhere-differentiable fractal sum of sawtooths.",
+      "aliases": [
+        "Takagi function",
+        "Blancmange"
+      ]
+    }
+  ]
+}

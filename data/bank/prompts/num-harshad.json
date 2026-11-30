@@ -1,0 +1,81 @@
+{
+  "id": "num-harshad",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Write down a Harshad (Niven) number",
+  "scopeNote": "A positive integer divisible by the sum of its base-10 digits (e.g. 18 is divisible by 1+8=9).",
+  "placeholder": "e.g. 18 or 1729",
+  "matchMode": "number",
+  "rule": "harshad",
+  "sourceLabel": "Computed digit-sum check",
+  "tierNotes": {
+    "plankton": "1 to 12",
+    "too_clever": "Multiples of 10 up to 100",
+    "schooler": "Other Harshad numbers <= 100 (18, 21, 24, 27, 36, ...)",
+    "rare": "101 to 1,000",
+    "deep_cut": "1,001 to 100,000",
+    "krillion": "Over 100,000"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "Divisible by 1."
+    },
+    {
+      "canonical": "10",
+      "tier": "plankton",
+      "detail": "Divisible by 1+0 = 1."
+    },
+    {
+      "canonical": "12",
+      "tier": "plankton",
+      "detail": "Divisible by 1+2 = 3."
+    },
+    {
+      "canonical": "20",
+      "tier": "too_clever",
+      "detail": "Divisible by 2+0 = 2."
+    },
+    {
+      "canonical": "100",
+      "tier": "too_clever",
+      "detail": "Divisible by 1+0+0 = 1."
+    },
+    {
+      "canonical": "18",
+      "tier": "schooler",
+      "detail": "18 / (1+8) = 2."
+    },
+    {
+      "canonical": "21",
+      "tier": "schooler",
+      "detail": "21 / (2+1) = 7."
+    },
+    {
+      "canonical": "42",
+      "tier": "schooler",
+      "detail": "42 / (4+2) = 7."
+    },
+    {
+      "canonical": "156",
+      "tier": "rare",
+      "detail": "156 / (1+5+6) = 13."
+    },
+    {
+      "canonical": "2016",
+      "tier": "deep_cut",
+      "detail": "2016 / (2+0+1+6) = 224."
+    },
+    {
+      "canonical": "1729",
+      "tier": "deep_cut",
+      "detail": "1729 / (1+7+2+9) = 91."
+    },
+    {
+      "canonical": "100008",
+      "tier": "krillion",
+      "detail": "100008 / 9 = 11112."
+    }
+  ]
+}
