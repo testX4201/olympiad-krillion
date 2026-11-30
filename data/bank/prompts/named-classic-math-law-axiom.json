@@ -42,7 +42,8 @@
       "tier": "plankton",
       "aliases": [
         "additive identity",
-        "multiplicative identity"
+        "multiplicative identity",
+        "identity"
       ],
       "detail": "a + 0 = a and a × 1 = a."
     },
@@ -51,7 +52,8 @@
       "tier": "plankton",
       "aliases": [
         "additive inverse",
-        "multiplicative inverse"
+        "multiplicative inverse",
+        "inverse"
       ],
       "detail": "a + (−a) = 0 and a × (1/a) = 1 for a ≠ 0."
     },

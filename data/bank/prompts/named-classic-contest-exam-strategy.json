@@ -51,7 +51,8 @@
       "aliases": [
         "draw a diagram",
         "big diagram",
-        "use compass and ruler"
+        "use compass and ruler",
+        "draw a big diagram"
       ],
       "detail": "A huge, neat compass-and-straightedge drawing reveals hidden collinearities and cyclic quads instantly!"
     },
@@ -148,7 +149,9 @@
       "aliases": [
         "plug in equilateral triangle",
         "set x = 0",
-        "degenerate case"
+        "degenerate case",
+        "check special cases",
+        "substitute simple numbers"
       ],
       "detail": "On AMC/AIME, if the answer doesn't depend on the triangle's shape, make it equilateral or a 3-4-5 right triangle!"
     },
@@ -166,7 +169,8 @@
       "tier": "plankton",
       "aliases": [
         "ballpark estimate",
-        "order of magnitude"
+        "order of magnitude",
+        "estimate the answer"
       ],
       "detail": "Rough mental estimation catches off-by-10× or sign errors before you bubble your answer!"
     },
