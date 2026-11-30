@@ -1,0 +1,177 @@
+{
+  "id": "named-set-operation-relation",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a set theory operation or type of binary relation",
+  "scopeNote": "Set operations and relation properties (union, intersection, power set, Cartesian product, equivalence relation, partial order, etc.).",
+  "placeholder": "e.g. Power set or Equivalence relation",
+  "matchMode": "text",
+  "sourceLabel": "Set Theory & Discrete Math",
+  "answers": [
+    {
+      "canonical": "Union",
+      "tier": "plankton",
+      "detail": "A U B: elements in A or B (or both)."
+    },
+    {
+      "canonical": "Intersection",
+      "tier": "plankton",
+      "detail": "A cap B: elements in both A and B."
+    },
+    {
+      "canonical": "Complement",
+      "tier": "plankton",
+      "detail": "Elements not in A."
+    },
+    {
+      "canonical": "Subset",
+      "tier": "plankton",
+      "detail": "Every element of A is also in B."
+    },
+    {
+      "canonical": "Empty Set",
+      "tier": "plankton",
+      "detail": "The unique set {} with no elements.",
+      "aliases": [
+        "Null set"
+      ]
+    },
+    {
+      "canonical": "Cartesian Product",
+      "tier": "too_clever",
+      "detail": "A x B: set of all ordered pairs (a, b)."
+    },
+    {
+      "canonical": "Power Set",
+      "tier": "too_clever",
+      "detail": "P(A): set of all subsets of A (size 2^|A|)."
+    },
+    {
+      "canonical": "Set Difference",
+      "tier": "too_clever",
+      "detail": "A \\ B: elements in A that are not in B.",
+      "aliases": [
+        "Relative complement"
+      ]
+    },
+    {
+      "canonical": "Equivalence Relation",
+      "tier": "too_clever",
+      "detail": "Reflexive, symmetric, and transitive relation partitioning a set into classes."
+    },
+    {
+      "canonical": "Symmetric Difference",
+      "tier": "schooler",
+      "detail": "A Delta B: elements in exactly one of A or B."
+    },
+    {
+      "canonical": "Partial Order",
+      "tier": "schooler",
+      "detail": "Reflexive, antisymmetric, and transitive relation (poset).",
+      "aliases": [
+        "Poset"
+      ]
+    },
+    {
+      "canonical": "Total Order",
+      "tier": "schooler",
+      "detail": "Partial order in which every two elements are comparable.",
+      "aliases": [
+        "Linear order"
+      ]
+    },
+    {
+      "canonical": "Partition",
+      "tier": "schooler",
+      "detail": "Decomposition of a set into nonempty pairwise disjoint subsets."
+    },
+    {
+      "canonical": "Reflexive",
+      "tier": "schooler",
+      "detail": "a ~ a for all a.",
+      "aliases": [
+        "Reflexivity"
+      ]
+    },
+    {
+      "canonical": "Symmetric",
+      "tier": "schooler",
+      "detail": "a ~ b implies b ~ a.",
+      "aliases": [
+        "Symmetry"
+      ]
+    },
+    {
+      "canonical": "Transitive",
+      "tier": "schooler",
+      "detail": "a ~ b and b ~ c implies a ~ c.",
+      "aliases": [
+        "Transitivity"
+      ]
+    },
+    {
+      "canonical": "Antisymmetric",
+      "tier": "rare",
+      "detail": "a ~ b and b ~ a implies a = b.",
+      "aliases": [
+        "Antisymmetry"
+      ]
+    },
+    {
+      "canonical": "Disjoint Union",
+      "tier": "rare",
+      "detail": "Union of sets tagged to keep their elements distinct."
+    },
+    {
+      "canonical": "Quotient Set",
+      "tier": "rare",
+      "detail": "Set of equivalence classes A / ~."
+    },
+    {
+      "canonical": "Well-Order",
+      "tier": "rare",
+      "detail": "Total order where every nonempty subset has a least element.",
+      "aliases": [
+        "Well-ordering"
+      ]
+    },
+    {
+      "canonical": "Transitive Closure",
+      "tier": "rare",
+      "detail": "Smallest transitive relation containing a given relation."
+    },
+    {
+      "canonical": "Preorder",
+      "tier": "deep_cut",
+      "detail": "Reflexive and transitive relation (not necessarily antisymmetric)."
+    },
+    {
+      "canonical": "Hasse Diagram",
+      "tier": "deep_cut",
+      "detail": "Graph drawing a finite poset by its covering relations."
+    },
+    {
+      "canonical": "Ultrafilter",
+      "tier": "krillion",
+      "detail": "Maximal proper filter on a set, deciding membership for every subset."
+    },
+    {
+      "canonical": "Galois Connection",
+      "tier": "krillion",
+      "detail": "Pair of monotone maps between two posets generalizing Galois theory."
+    },
+    {
+      "canonical": "Ordinal Sum",
+      "tier": "krillion",
+      "detail": "Concatenation of two ordered sets putting all of A before all of B."
+    },
+    {
+      "canonical": "Strict Order",
+      "tier": "schooler",
+      "detail": "Irreflexive, asymmetric, and transitive order (<).",
+      "aliases": [
+        "Strict partial order"
+      ]
+    }
+  ]
+}

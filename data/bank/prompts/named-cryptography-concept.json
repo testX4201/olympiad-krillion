@@ -1,0 +1,176 @@
+{
+  "id": "named-cryptography-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named cipher, cryptographic algorithm, or concept",
+  "scopeNote": "Classical ciphers and modern mathematical cryptography (Caesar cipher, RSA, Diffie-Hellman, AES, zero-knowledge proof, Shamir secret sharing, etc.).",
+  "placeholder": "e.g. RSA or Caesar cipher",
+  "matchMode": "text",
+  "sourceLabel": "Cryptography",
+  "answers": [
+    {
+      "canonical": "RSA",
+      "tier": "plankton",
+      "detail": "Public-key cryptosystem based on integer factorization and Euler's theorem."
+    },
+    {
+      "canonical": "Caesar Cipher",
+      "tier": "plankton",
+      "detail": "Monoalphabetic shift cipher (shift by k mod 26)."
+    },
+    {
+      "canonical": "Hash Function",
+      "tier": "plankton",
+      "detail": "One-way compression mapping arbitrary data to a fixed-size digest.",
+      "aliases": [
+        "Cryptographic hash"
+      ]
+    },
+    {
+      "canonical": "Public-Key Cryptography",
+      "tier": "plankton",
+      "detail": "Asymmetric encryption using separate public and private keys.",
+      "aliases": [
+        "Asymmetric encryption"
+      ]
+    },
+    {
+      "canonical": "Diffie-Hellman",
+      "tier": "too_clever",
+      "detail": "Key exchange protocol based on the discrete logarithm problem.",
+      "aliases": [
+        "Diffie-Hellman key exchange"
+      ]
+    },
+    {
+      "canonical": "AES",
+      "tier": "too_clever",
+      "detail": "Advanced Encryption Standard (Rijndael) symmetric block cipher.",
+      "aliases": [
+        "Rijndael"
+      ]
+    },
+    {
+      "canonical": "Vigenère Cipher",
+      "tier": "too_clever",
+      "detail": "Polyalphabetic shift cipher using a repeating keyword.",
+      "aliases": [
+        "Vigenere cipher"
+      ]
+    },
+    {
+      "canonical": "One-Time Pad",
+      "tier": "too_clever",
+      "detail": "Information-theoretically unbreakable XOR with a truly random key of equal length.",
+      "aliases": [
+        "OTP"
+      ]
+    },
+    {
+      "canonical": "SHA-256",
+      "tier": "schooler",
+      "detail": "Standard 256-bit cryptographic hash function in the SHA-2 family.",
+      "aliases": [
+        "SHA"
+      ]
+    },
+    {
+      "canonical": "Digital Signature",
+      "tier": "schooler",
+      "detail": "Cryptographic proof of message authenticity and integrity."
+    },
+    {
+      "canonical": "Elliptic-Curve Cryptography",
+      "tier": "schooler",
+      "detail": "Public-key crypto over the group of points on an elliptic curve.",
+      "aliases": [
+        "ECC"
+      ]
+    },
+    {
+      "canonical": "Zero-Knowledge Proof",
+      "tier": "schooler",
+      "detail": "Proving a statement is true without revealing any secret witness.",
+      "aliases": [
+        "ZKP",
+        "zk-SNARK"
+      ]
+    },
+    {
+      "canonical": "Enigma",
+      "tier": "schooler",
+      "detail": "WWII electro-mechanical rotor cipher broken by Polish & Bletchley Park mathematicians."
+    },
+    {
+      "canonical": "Substitution Cipher",
+      "tier": "schooler",
+      "detail": "Replacing each plaintext letter by a fixed permutation of the alphabet."
+    },
+    {
+      "canonical": "Shamir's Secret Sharing",
+      "tier": "rare",
+      "detail": "Polynomial interpolation over a finite field splitting a secret into k-of-n shares.",
+      "aliases": [
+        "Secret sharing"
+      ]
+    },
+    {
+      "canonical": "Merkle Tree",
+      "tier": "rare",
+      "detail": "Hash tree enabling O(log n) inclusion proofs."
+    },
+    {
+      "canonical": "ElGamal",
+      "tier": "rare",
+      "detail": "Discrete-log public-key encryption and signature scheme."
+    },
+    {
+      "canonical": "Homomorphic Encryption",
+      "tier": "rare",
+      "detail": "Allows computation directly on ciphertexts without decrypting."
+    },
+    {
+      "canonical": "Lattice-Based Cryptography",
+      "tier": "deep_cut",
+      "detail": "Post-quantum cryptography built on Shortest Vector / Learning With Errors.",
+      "aliases": [
+        "LWE",
+        "Learning with errors"
+      ]
+    },
+    {
+      "canonical": "Playfair Cipher",
+      "tier": "deep_cut",
+      "detail": "Classical 5x5 digraph substitution cipher."
+    },
+    {
+      "canonical": "Hill Cipher",
+      "tier": "deep_cut",
+      "detail": "Polygraphic cipher multiplying plaintext vectors by an invertible matrix mod 26."
+    },
+    {
+      "canonical": "Fiat-Shamir Heuristic",
+      "tier": "krillion",
+      "detail": "Converts an interactive zero-knowledge proof into a non-interactive one using a hash."
+    },
+    {
+      "canonical": "Paillier Cryptosystem",
+      "tier": "krillion",
+      "detail": "Additively homomorphic public-key scheme based on composite residuosity."
+    },
+    {
+      "canonical": "Oblivious Transfer",
+      "tier": "krillion",
+      "detail": "Fundamental secure-multiparty primitive where sender doesn't learn which item receiver chose."
+    },
+    {
+      "canonical": "DES",
+      "tier": "too_clever",
+      "detail": "Data Encryption Standard: classic 56-bit Feistel block cipher.",
+      "aliases": [
+        "Data Encryption Standard",
+        "3DES"
+      ]
+    }
+  ]
+}

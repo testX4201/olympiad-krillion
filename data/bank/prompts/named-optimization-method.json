@@ -1,0 +1,180 @@
+{
+  "id": "named-optimization-method",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name an optimization method, algorithm, or theorem",
+  "scopeNote": "Continuous and discrete optimization tools (Lagrange multipliers, gradient descent, Newton's method, simplex method, dynamic programming, etc.).",
+  "placeholder": "e.g. Lagrange multipliers or Gradient descent",
+  "matchMode": "text",
+  "sourceLabel": "Optimization",
+  "answers": [
+    {
+      "canonical": "Gradient Descent",
+      "tier": "plankton",
+      "detail": "First-order iterative minimization stepping opposite the gradient.",
+      "aliases": [
+        "Stochastic gradient descent",
+        "SGD"
+      ]
+    },
+    {
+      "canonical": "Lagrange Multipliers",
+      "tier": "plankton",
+      "detail": "Finds extrema of f(x) subject to equality constraints g(x) = 0."
+    },
+    {
+      "canonical": "Newton's Method",
+      "tier": "plankton",
+      "detail": "Second-order root-finding and optimization using derivatives/Hessian.",
+      "aliases": [
+        "Newton-Raphson"
+      ]
+    },
+    {
+      "canonical": "Greedy Algorithm",
+      "tier": "plankton",
+      "detail": "Making the locally optimal choice at each step."
+    },
+    {
+      "canonical": "Dynamic Programming",
+      "tier": "too_clever",
+      "detail": "Breaking optimization into overlapping subproblems with optimal substructure.",
+      "aliases": [
+        "DP"
+      ]
+    },
+    {
+      "canonical": "Linear Programming",
+      "tier": "too_clever",
+      "detail": "Optimizing a linear objective over a polyhedron defined by linear inequalities.",
+      "aliases": [
+        "LP"
+      ]
+    },
+    {
+      "canonical": "Simplex Method",
+      "tier": "too_clever",
+      "detail": "Dantzig's algorithm walking along vertices of a linear-program polytope.",
+      "aliases": [
+        "Simplex algorithm"
+      ]
+    },
+    {
+      "canonical": "Bisection Method",
+      "tier": "too_clever",
+      "detail": "Binary search for roots / unimodal extrema on an interval."
+    },
+    {
+      "canonical": "Convex Optimization",
+      "tier": "schooler",
+      "detail": "Minimizing a convex function over a convex set (every local min is global)."
+    },
+    {
+      "canonical": "Branch and Bound",
+      "tier": "schooler",
+      "detail": "Exact discrete optimization pruning subtrees using lower/upper bounds."
+    },
+    {
+      "canonical": "Simulated Annealing",
+      "tier": "schooler",
+      "detail": "Probabilistic metaheuristic inspired by metal cooling."
+    },
+    {
+      "canonical": "Golden-Section Search",
+      "tier": "schooler",
+      "detail": "Derivative-free 1D unimodal optimization using the golden ratio.",
+      "aliases": [
+        "Ternary search"
+      ]
+    },
+    {
+      "canonical": "Integer Linear Programming",
+      "tier": "schooler",
+      "detail": "Linear programming with integrality constraints on variables.",
+      "aliases": [
+        "ILP",
+        "Integer programming"
+      ]
+    },
+    {
+      "canonical": "KKT Conditions",
+      "tier": "rare",
+      "detail": "Karush-Kuhn-Tucker necessary conditions for inequality-constrained optimization.",
+      "aliases": [
+        "Karush-Kuhn-Tucker"
+      ]
+    },
+    {
+      "canonical": "Interior-Point Method",
+      "tier": "rare",
+      "detail": "Polynomial-time barrier method moving through the interior of the feasible region."
+    },
+    {
+      "canonical": "Conjugate Gradient",
+      "tier": "rare",
+      "detail": "Iterative method for large symmetric positive-definite linear systems and quadratics."
+    },
+    {
+      "canonical": "Coordinate Descent",
+      "tier": "rare",
+      "detail": "Optimizing one coordinate at a time cyclically or greedily."
+    },
+    {
+      "canonical": "L-BFGS",
+      "tier": "rare",
+      "detail": "Limited-memory quasi-Newton optimization method.",
+      "aliases": [
+        "BFGS"
+      ]
+    },
+    {
+      "canonical": "Semidefinite Programming",
+      "tier": "deep_cut",
+      "detail": "Optimizing a linear function over the cone of positive semidefinite matrices.",
+      "aliases": [
+        "SDP"
+      ]
+    },
+    {
+      "canonical": "Nelder-Mead Method",
+      "tier": "deep_cut",
+      "detail": "Derivative-free downhill simplex heuristic in R^n.",
+      "aliases": [
+        "Nelder-Mead"
+      ]
+    },
+    {
+      "canonical": "Strong Duality",
+      "tier": "deep_cut",
+      "detail": "Equality of primal and dual optimal values (Slater's condition)."
+    },
+    {
+      "canonical": "Ellipsoid Method",
+      "tier": "krillion",
+      "detail": "Khachiyan's first polynomial-time algorithm for linear programming."
+    },
+    {
+      "canonical": "ADMM",
+      "tier": "krillion",
+      "detail": "Alternating Direction Method of Multipliers for split convex problems."
+    },
+    {
+      "canonical": "Frank-Wolfe Algorithm",
+      "tier": "krillion",
+      "detail": "Projection-free conditional gradient method over compact convex sets."
+    },
+    {
+      "canonical": "Max-Flow Min-Cut Theorem",
+      "tier": "schooler",
+      "detail": "Maximum flow in a network equals minimum capacity of an s-t cut (LP duality).",
+      "aliases": [
+        "Max-flow min-cut"
+      ]
+    },
+    {
+      "canonical": "Subgradient Method",
+      "tier": "rare",
+      "detail": "First-order optimization for nondifferentiable convex functions."
+    }
+  ]
+}

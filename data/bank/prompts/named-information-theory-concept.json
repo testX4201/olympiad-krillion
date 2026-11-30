@@ -1,0 +1,166 @@
+{
+  "id": "named-information-theory-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a concept or code in information theory & coding",
+  "scopeNote": "Entropy, compression, and error-correcting codes (bit, Shannon entropy, Huffman coding, Hamming code, Reed-Solomon, Kraft's inequality, etc.).",
+  "placeholder": "e.g. Shannon entropy or Huffman coding",
+  "matchMode": "text",
+  "sourceLabel": "Information & Coding Theory",
+  "answers": [
+    {
+      "canonical": "Bit",
+      "tier": "plankton",
+      "detail": "Fundamental unit of information (log_2 of 2 equally likely states)."
+    },
+    {
+      "canonical": "Shannon Entropy",
+      "tier": "plankton",
+      "detail": "H(X) = -sum p_i log_2 p_i measuring average surprise/information.",
+      "aliases": [
+        "Entropy"
+      ]
+    },
+    {
+      "canonical": "Huffman Coding",
+      "tier": "plankton",
+      "detail": "Optimal prefix-free variable-length lossless compression code.",
+      "aliases": [
+        "Huffman code"
+      ]
+    },
+    {
+      "canonical": "Parity Bit",
+      "tier": "plankton",
+      "detail": "Single extra bit detecting any 1-bit error."
+    },
+    {
+      "canonical": "Hamming Code",
+      "tier": "too_clever",
+      "detail": "Classic single-error-correcting, double-error-detecting linear code (e.g. [7,4,3])."
+    },
+    {
+      "canonical": "Error-Correcting Code",
+      "tier": "too_clever",
+      "detail": "Adds structured redundancy so corrupted messages can be recovered.",
+      "aliases": [
+        "ECC"
+      ]
+    },
+    {
+      "canonical": "Data Compression",
+      "tier": "too_clever",
+      "detail": "Encoding information using fewer bits (lossless or lossy).",
+      "aliases": [
+        "Lossless compression"
+      ]
+    },
+    {
+      "canonical": "Channel Capacity",
+      "tier": "schooler",
+      "detail": "Maximum mutual information rate C = max I(X; Y) achievable with vanishing error."
+    },
+    {
+      "canonical": "Mutual Information",
+      "tier": "schooler",
+      "detail": "I(X; Y) = H(X) - H(X|Y) measuring shared information between random variables."
+    },
+    {
+      "canonical": "Prefix Code",
+      "tier": "schooler",
+      "detail": "Instantaneously decodable code where no codeword is a prefix of another.",
+      "aliases": [
+        "Prefix-free code"
+      ]
+    },
+    {
+      "canonical": "Reed-Solomon Code",
+      "tier": "schooler",
+      "detail": "Polynomial-evaluation error-correcting code used in QR codes, CDs, and space probes.",
+      "aliases": [
+        "Reed-Solomon"
+      ]
+    },
+    {
+      "canonical": "Run-Length Encoding",
+      "tier": "schooler",
+      "detail": "Simple compression storing consecutive identical symbols as (count, symbol).",
+      "aliases": [
+        "RLE"
+      ]
+    },
+    {
+      "canonical": "Cross-Entropy",
+      "tier": "schooler",
+      "detail": "H(P, Q) = -sum P(x) log Q(x), ubiquitous loss function in ML."
+    },
+    {
+      "canonical": "Kraft's Inequality",
+      "tier": "rare",
+      "detail": "Prefix code with lengths l_i exists iff sum 2^{-l_i} <= 1.",
+      "aliases": [
+        "Kraft-McMillan inequality"
+      ]
+    },
+    {
+      "canonical": "Kolmogorov Complexity",
+      "tier": "rare",
+      "detail": "Length of the shortest computer program that outputs a given string."
+    },
+    {
+      "canonical": "Lempel-Ziv",
+      "tier": "rare",
+      "detail": "Dictionary-based lossless compression family (LZ77, LZ78, LZW, gzip).",
+      "aliases": [
+        "LZ77",
+        "LZW"
+      ]
+    },
+    {
+      "canonical": "Arithmetic Coding",
+      "tier": "rare",
+      "detail": "Encodes an entire message as a single subinterval of [0, 1] approaching entropy."
+    },
+    {
+      "canonical": "Nyquist-Shannon Sampling Theorem",
+      "tier": "rare",
+      "detail": "Bandlimited signal is perfectly reconstructed when sampled above twice its max frequency.",
+      "aliases": [
+        "Sampling theorem"
+      ]
+    },
+    {
+      "canonical": "Singleton Bound",
+      "tier": "deep_cut",
+      "detail": "Any [n, k, d] code satisfies d <= n - k + 1 (achieved by MDS codes like Reed-Solomon)."
+    },
+    {
+      "canonical": "Hamming Bound",
+      "tier": "deep_cut",
+      "detail": "Sphere-packing upper bound on the size of an error-correcting code.",
+      "aliases": [
+        "Sphere-packing bound"
+      ]
+    },
+    {
+      "canonical": "LDPC Code",
+      "tier": "deep_cut",
+      "detail": "Low-Density Parity-Check code (Gallager) operating near the Shannon limit."
+    },
+    {
+      "canonical": "Golay Code",
+      "tier": "krillion",
+      "detail": "Remarkable perfect binary [23, 12, 7] and ternary [11, 6, 5] codes linked to Mathieu groups."
+    },
+    {
+      "canonical": "Polar Code",
+      "tier": "krillion",
+      "detail": "Arıkan's first explicit provably capacity-achieving code (used in 5G)."
+    },
+    {
+      "canonical": "Data Processing Inequality",
+      "tier": "krillion",
+      "detail": "Post-processing cannot increase mutual information: I(X; Z) <= I(X; Y)."
+    }
+  ]
+}

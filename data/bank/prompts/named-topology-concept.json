@@ -1,0 +1,162 @@
+{
+  "id": "named-topology-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a core topology concept or invariant",
+  "scopeNote": "Accessible topology ideas and invariants (homeomorphism, compactness, connectedness, manifold, genus, Euler characteristic, homotopy, knot, etc.).",
+  "placeholder": "e.g. Homeomorphism or Euler characteristic",
+  "matchMode": "text",
+  "sourceLabel": "Topology",
+  "answers": [
+    {
+      "canonical": "Open Set",
+      "tier": "plankton",
+      "detail": "Basic building block of a topology."
+    },
+    {
+      "canonical": "Closed Set",
+      "tier": "plankton",
+      "detail": "Complement of an open set; contains all its limit points."
+    },
+    {
+      "canonical": "Connectedness",
+      "tier": "plankton",
+      "detail": "Cannot be split into two disjoint nonempty open sets.",
+      "aliases": [
+        "Connected",
+        "Connected space"
+      ]
+    },
+    {
+      "canonical": "Compactness",
+      "tier": "plankton",
+      "detail": "Every open cover has a finite subcover.",
+      "aliases": [
+        "Compact",
+        "Compact space"
+      ]
+    },
+    {
+      "canonical": "Homeomorphism",
+      "tier": "too_clever",
+      "detail": "Continuous bijection with continuous inverse (coffee mug = donut)."
+    },
+    {
+      "canonical": "Manifold",
+      "tier": "too_clever",
+      "detail": "Topological space locally homeomorphic to Euclidean space R^n."
+    },
+    {
+      "canonical": "Euler Characteristic",
+      "tier": "too_clever",
+      "detail": "chi = V - E + F = 2 - 2g for orientable surfaces."
+    },
+    {
+      "canonical": "Genus",
+      "tier": "too_clever",
+      "detail": "Number of 'holes' or handles of a closed orientable surface."
+    },
+    {
+      "canonical": "Metric Space",
+      "tier": "schooler",
+      "detail": "Set equipped with a distance function inducing a topology."
+    },
+    {
+      "canonical": "Boundary",
+      "tier": "schooler",
+      "detail": "Closure minus interior of a subset."
+    },
+    {
+      "canonical": "Closure",
+      "tier": "schooler",
+      "detail": "Smallest closed set containing a subset."
+    },
+    {
+      "canonical": "Homotopy",
+      "tier": "schooler",
+      "detail": "Continuous deformation between two continuous maps."
+    },
+    {
+      "canonical": "Simply Connected",
+      "tier": "schooler",
+      "detail": "Path-connected space where every loop can shrink to a point."
+    },
+    {
+      "canonical": "Fundamental Group",
+      "tier": "schooler",
+      "detail": "pi_1(X): group of homotopy classes of loops at a basepoint."
+    },
+    {
+      "canonical": "Hausdorff Space",
+      "tier": "rare",
+      "detail": "Space where any two distinct points have disjoint open neighborhoods.",
+      "aliases": [
+        "T2 space"
+      ]
+    },
+    {
+      "canonical": "Path-Connected",
+      "tier": "rare",
+      "detail": "Any two points can be joined by a continuous path.",
+      "aliases": [
+        "Path connected"
+      ]
+    },
+    {
+      "canonical": "Covering Space",
+      "tier": "rare",
+      "detail": "Local homeomorphism generalizing R -> S^1."
+    },
+    {
+      "canonical": "Knot",
+      "tier": "rare",
+      "detail": "Embedding of a circle S^1 into 3D space R^3 or S^3.",
+      "aliases": [
+        "Trefoil knot"
+      ]
+    },
+    {
+      "canonical": "Homology",
+      "tier": "rare",
+      "detail": "Algebraic invariants H_n(X) counting n-dimensional holes."
+    },
+    {
+      "canonical": "Betti Number",
+      "tier": "deep_cut",
+      "detail": "Rank of the n-th homology group."
+    },
+    {
+      "canonical": "Cohomology",
+      "tier": "deep_cut",
+      "detail": "Contravariant dual of homology carrying a cup-product ring structure."
+    },
+    {
+      "canonical": "CW Complex",
+      "tier": "deep_cut",
+      "detail": "Space built inductively by attaching n-dimensional cells."
+    },
+    {
+      "canonical": "Orientability",
+      "tier": "deep_cut",
+      "detail": "Consistent choice of local orientation (fails on Möbius strip and Klein bottle).",
+      "aliases": [
+        "Orientable"
+      ]
+    },
+    {
+      "canonical": "Tychonoff's Theorem",
+      "tier": "krillion",
+      "detail": "Arbitrary product of compact spaces is compact (equivalent to AC)."
+    },
+    {
+      "canonical": "Urysohn's Lemma",
+      "tier": "krillion",
+      "detail": "Separates disjoint closed sets in a normal space by a continuous [0,1]-valued function."
+    },
+    {
+      "canonical": "Seifert-van Kampen Theorem",
+      "tier": "krillion",
+      "detail": "Computes the fundamental group of a union of spaces as an amalgamated free product."
+    }
+  ]
+}

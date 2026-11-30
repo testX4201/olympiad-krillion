@@ -1,0 +1,166 @@
+{
+  "id": "named-game-theory-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a game theory concept, paradox, or theorem",
+  "scopeNote": "Economic and combinatorial game theory (Nash equilibrium, Prisoner's Dilemma, zero-sum game, minimax, strategy stealing, Sprague-Grundy, Arrow's theorem, etc.).",
+  "placeholder": "e.g. Nash equilibrium or Prisoner's dilemma",
+  "matchMode": "text",
+  "sourceLabel": "Game Theory",
+  "answers": [
+    {
+      "canonical": "Nash Equilibrium",
+      "tier": "plankton",
+      "detail": "Strategy profile where no player gains by unilaterally deviating."
+    },
+    {
+      "canonical": "Prisoner's Dilemma",
+      "tier": "plankton",
+      "detail": "Classic two-player game where mutual defection dominates mutual cooperation."
+    },
+    {
+      "canonical": "Zero-Sum Game",
+      "tier": "plankton",
+      "detail": "One player's gain exactly equals the other's loss."
+    },
+    {
+      "canonical": "Dominant Strategy",
+      "tier": "plankton",
+      "detail": "Strategy that is best regardless of what opponents do."
+    },
+    {
+      "canonical": "Minimax Theorem",
+      "tier": "too_clever",
+      "detail": "von Neumann's theorem: zero-sum games have a well-defined value in mixed strategies.",
+      "aliases": [
+        "Minimax"
+      ]
+    },
+    {
+      "canonical": "Pareto Efficiency",
+      "tier": "too_clever",
+      "detail": "Outcome where no one can be made better off without hurting someone else.",
+      "aliases": [
+        "Pareto optimal",
+        "Pareto optimality"
+      ]
+    },
+    {
+      "canonical": "Mixed Strategy",
+      "tier": "too_clever",
+      "detail": "Probability distribution over pure strategies."
+    },
+    {
+      "canonical": "Strategy Stealing",
+      "tier": "too_clever",
+      "detail": "Non-constructive olympiad proof that first player cannot lose in symmetric games (Hex, Chomp)."
+    },
+    {
+      "canonical": "Sprague-Grundy Theorem",
+      "tier": "schooler",
+      "detail": "Every impartial game under normal play is equivalent to a Nim heap.",
+      "aliases": [
+        "Grundy number",
+        "Nim-sum",
+        "Nimber"
+      ]
+    },
+    {
+      "canonical": "Backward Induction",
+      "tier": "schooler",
+      "detail": "Solving finite perfect-information games from the terminal leaves backwards."
+    },
+    {
+      "canonical": "Stag Hunt",
+      "tier": "schooler",
+      "detail": "Coordination game trading off high-reward cooperation vs safe solo action."
+    },
+    {
+      "canonical": "Game of Chicken",
+      "tier": "schooler",
+      "detail": "Anti-coordination / brinkmanship game (Hawk-Dove).",
+      "aliases": [
+        "Hawk-Dove"
+      ]
+    },
+    {
+      "canonical": "Arrow's Impossibility Theorem",
+      "tier": "rare",
+      "detail": "No ranked voting system with >= 3 candidates satisfies all fairness axioms simultaneously.",
+      "aliases": [
+        "Arrow's theorem"
+      ]
+    },
+    {
+      "canonical": "Condorcet Paradox",
+      "tier": "rare",
+      "detail": "Collective majority preferences can be cyclic (A > B > C > A) even when individuals are transitive."
+    },
+    {
+      "canonical": "Vickrey Auction",
+      "tier": "rare",
+      "detail": "Second-price sealed-bid auction where truthful bidding is a dominant strategy.",
+      "aliases": [
+        "Second-price auction"
+      ]
+    },
+    {
+      "canonical": "Shapley Value",
+      "tier": "rare",
+      "detail": "Fair allocation of cooperative-game payoff by average marginal contribution."
+    },
+    {
+      "canonical": "Braess's Paradox",
+      "tier": "rare",
+      "detail": "Adding a road to a traffic network can worsen equilibrium travel time for everyone."
+    },
+    {
+      "canonical": "Mechanism Design",
+      "tier": "deep_cut",
+      "detail": "Reverse game theory: designing rules so self-interested agents achieve a desired outcome."
+    },
+    {
+      "canonical": "Subgame Perfect Equilibrium",
+      "tier": "deep_cut",
+      "detail": "Refinement of Nash equilibrium eliminating non-credible threats."
+    },
+    {
+      "canonical": "Evolutionarily Stable Strategy",
+      "tier": "deep_cut",
+      "detail": "Maynard Smith's equilibrium resisting invasion by mutant strategies.",
+      "aliases": [
+        "ESS"
+      ]
+    },
+    {
+      "canonical": "Zermelo's Theorem",
+      "tier": "deep_cut",
+      "detail": "Every finite two-player zero-sum perfect-information game is determined."
+    },
+    {
+      "canonical": "Folk Theorem",
+      "tier": "krillion",
+      "detail": "Repeated games can sustain almost any individually rational payoff via threats."
+    },
+    {
+      "canonical": "Gibbard-Satterthwaite Theorem",
+      "tier": "krillion",
+      "detail": "Every non-dictatorial deterministic voting rule over >= 3 options is manipulable."
+    },
+    {
+      "canonical": "Myerson-Satterthwaite Theorem",
+      "tier": "krillion",
+      "detail": "No budget-balanced, individually rational, efficient bilateral trade mechanism exists under private info."
+    },
+    {
+      "canonical": "Revelation Principle",
+      "tier": "deep_cut",
+      "detail": "Any mechanism equilibrium can be replicated by an incentive-compatible direct mechanism."
+    },
+    {
+      "canonical": "Centipede Game",
+      "tier": "rare",
+      "detail": "Finite sequential game where backward induction predicts immediate defection."
+    }
+  ]
+}
