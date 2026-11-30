@@ -109,7 +109,8 @@
         "order mod n",
         "ord_n(a)",
         "order modulo n",
-        "order of element mod n"
+        "order of element mod n",
+        "multiplicative order modulo n"
       ],
       "detail": "Smallest positive k with a^k ≡ 1 (mod n) — always divides φ(n)!"
     },
@@ -117,7 +118,8 @@
       "canonical": "Primitive Root",
       "tier": "too_clever",
       "aliases": [
-        "generator mod p"
+        "generator mod p",
+        "primitive root modulo n"
       ],
       "detail": "Element of maximal order φ(n) whose powers generate ALL coprime residues!"
     },
@@ -302,6 +304,15 @@
         "congruence"
       ],
       "detail": "Gauss's equivalence relation a ≡ b (mod n) iff n | (a − b)!"
+    },
+    {
+      "canonical": "Korselt's Criterion (Carmichael Numbers)",
+      "tier": "schooler",
+      "aliases": [
+        "korselt's criterion",
+        "korselt criterion"
+      ],
+      "detail": "Composite n is a Carmichael number iff n is squarefree and (p − 1) | (n − 1) for every prime p | n!"
     }
   ],
   "stripSuffixes": [

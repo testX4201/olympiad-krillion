@@ -284,6 +284,22 @@
         "solitaire board"
       ],
       "detail": "Classic 33-hole cross board puzzle solved using Conway's pagoda-function / golden-ratio invariant!"
+    },
+    {
+      "canonical": "Szilassi Polyhedron (7-Face Torus)",
+      "tier": "deep_cut",
+      "aliases": [
+        "szilassi polyhedron"
+      ],
+      "detail": "7-face toroidal polyhedron where every pair of faces shares an edge (realizes the 7-color torus bound)!"
+    },
+    {
+      "canonical": "Császár Polyhedron (7-Vertex Torus)",
+      "tier": "deep_cut",
+      "aliases": [
+        "csaszar polyhedron"
+      ],
+      "detail": "7-vertex toroidal polyhedron with ZERO diagonals (dual of the Szilassi polyhedron)!"
     }
   ]
 }

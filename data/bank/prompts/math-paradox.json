@@ -330,6 +330,15 @@
       "tier": "deep_cut",
       "aliases": [],
       "detail": "A sphere in R³ can be smoothly turned inside-out without creasing or pinching!"
+    },
+    {
+      "canonical": "Ross–Littlewood Paradox (Infinite Vase)",
+      "tier": "schooler",
+      "aliases": [
+        "ross-littlewood paradox",
+        "ross littlewood paradox"
+      ],
+      "detail": "Insert balls 1..10 and remove ball 1 at 1/2 min, insert 11..20 and remove 2 at 3/4 min — at 1 min the vase is EMPTY!"
     }
   ]
 }

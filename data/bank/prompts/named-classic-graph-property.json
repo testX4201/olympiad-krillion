@@ -288,6 +288,44 @@
         "largest clique minor"
       ],
       "detail": "Largest k such that K_k is a graph minor of G (Hadwiger's Conjecture: χ(G) ≤ h(G) generalizes the Four Color Theorem!)!"
+    },
+    {
+      "canonical": "Vertex Cover Number (τ(G))",
+      "tier": "too_clever",
+      "aliases": [
+        "vertex cover number"
+      ],
+      "detail": "Minimum number of vertices touching every edge — satisfies τ(G) + α(G) = n!"
+    },
+    {
+      "canonical": "Domination Number (γ(G))",
+      "tier": "schooler",
+      "aliases": [
+        "domination number"
+      ],
+      "detail": "Minimum size of a vertex set such that every other vertex has a neighbor in it!"
+    },
+    {
+      "canonical": "Arboricity",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Minimum number of forests needed to partition all edges of G (Nash-Williams formula)!"
+    },
+    {
+      "canonical": "Degeneracy (k-Core Coloring Number)",
+      "tier": "schooler",
+      "aliases": [
+        "degeneracy"
+      ],
+      "detail": "Smallest k such that every subgraph has a vertex of degree ≤ k — bounds χ(G) ≤ k + 1!"
+    },
+    {
+      "canonical": "Circumference (Longest Cycle Length)",
+      "tier": "too_clever",
+      "aliases": [
+        "circumference"
+      ],
+      "detail": "Length of the longest simple cycle in G (dual to girth, the shortest cycle)!"
     }
   ],
   "stripSuffixes": [

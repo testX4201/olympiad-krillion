@@ -266,6 +266,18 @@
         "malfatti's problem"
       ],
       "detail": "Three mutually tangent circles inside a triangle, each tangent to two sides!"
+    },
+    {
+      "canonical": "Hagge Circle",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Circle passing through the orthocenter H and the reflections of the three circumcircle intersections of AP, BP, CP across the sides!"
+    },
+    {
+      "canonical": "Orthocentroidal Circle",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Circle with diameter HG (orthocenter to centroid) — always contains the nine-point center and incenter!"
     }
   ]
 }

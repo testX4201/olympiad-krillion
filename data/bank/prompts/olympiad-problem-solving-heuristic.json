@@ -337,6 +337,63 @@
         "apply pigeonhole"
       ],
       "detail": "Partition objects into fewer boxes than items to force a collision!"
+    },
+    {
+      "canonical": "Invariant Hunting",
+      "tier": "plankton",
+      "aliases": [
+        "invariant",
+        "invariants"
+      ],
+      "detail": "Find a quantity unchanged by every legal move to prove impossibility!"
+    },
+    {
+      "canonical": "Monovariant Argument",
+      "tier": "too_clever",
+      "aliases": [
+        "monovariant"
+      ],
+      "detail": "Find a quantity that strictly increases/decreases at each step to prove termination!"
+    },
+    {
+      "canonical": "Double Counting (Count in Two Ways)",
+      "tier": "plankton",
+      "aliases": [
+        "double counting"
+      ],
+      "detail": "Count the same set of pairs by rows and by columns to get an instant identity or inequality!"
+    },
+    {
+      "canonical": "Infinite Descent",
+      "tier": "plankton",
+      "aliases": [
+        "fermat descent"
+      ],
+      "detail": "Assume a minimal positive integer solution and build an even smaller one!"
+    },
+    {
+      "canonical": "Construct a Bijection",
+      "tier": "too_clever",
+      "aliases": [
+        "bijection",
+        "bijective proof"
+      ],
+      "detail": "Pair elements of two sets 1-to-1 to prove they have the exact same cardinality!"
+    },
+    {
+      "canonical": "Complementary Counting",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Count the total minus the forbidden cases instead of slogging through casework!"
+    },
+    {
+      "canonical": "Without Loss of Generality via Symmetry (WLOG)",
+      "tier": "plankton",
+      "aliases": [
+        "without loss of generality via symmetry",
+        "wlog"
+      ],
+      "detail": "Exploit symmetry to assume a ≤ b ≤ c or fix one coordinate without losing generality!"
     }
   ],
   "stripSuffixes": [

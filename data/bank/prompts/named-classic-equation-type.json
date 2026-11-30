@@ -292,6 +292,35 @@
         "exponential diophantine equation"
       ],
       "detail": "Integer equation with unknowns in exponents — solved via LTE, Zsigmondy, and Mihăilescu's theorem!"
+    },
+    {
+      "canonical": "Cauchy Functional Equation (f(x+y) = f(x) + f(y))",
+      "tier": "plankton",
+      "aliases": [
+        "cauchy functional equation"
+      ],
+      "detail": "The archetype of olympiad functional equations — forces f(x) = cx under any mild regularity!"
+    },
+    {
+      "canonical": "Symmetric Polynomial Equation",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Invariant under permuting variables — expressible in elementary symmetric polynomials e_1, e_2, …!"
+    },
+    {
+      "canonical": "Homogeneous Equation",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Every term has the same total degree, allowing scaling/normalization like a + b + c = 1!"
+    },
+    {
+      "canonical": "Recurrence Equation (Difference Equation)",
+      "tier": "plankton",
+      "aliases": [
+        "recurrence equation",
+        "difference equation"
+      ],
+      "detail": "Defines a_n recursively from earlier terms — solved via characteristic polynomial!"
     }
   ],
   "stripSuffixes": [

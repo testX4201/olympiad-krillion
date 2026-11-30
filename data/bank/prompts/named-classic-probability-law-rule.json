@@ -282,6 +282,32 @@
       "tier": "plankton",
       "aliases": [],
       "detail": "P(A | B) = P(A ∩ B) / P(B) when P(B) > 0!"
+    },
+    {
+      "canonical": "Inclusion–Exclusion Principle (Probability)",
+      "tier": "plankton",
+      "aliases": [
+        "inclusion-exclusion principle",
+        "inclusion exclusion"
+      ],
+      "detail": "P(∪ A_i) = Σ P(A_i) − Σ P(A_i ∩ A_j) + …!"
+    },
+    {
+      "canonical": "First Borel–Cantelli Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "first borel-cantelli lemma",
+        "borel-cantelli lemma"
+      ],
+      "detail": "If Σ P(A_n) < ∞, then P(A_n occurs infinitely often) = 0!"
+    },
+    {
+      "canonical": "Second Borel–Cantelli Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "second borel-cantelli lemma"
+      ],
+      "detail": "If A_n are independent and Σ P(A_n) = ∞, then P(A_n infinitely often) = 1!"
     }
   ],
   "stripSuffixes": [

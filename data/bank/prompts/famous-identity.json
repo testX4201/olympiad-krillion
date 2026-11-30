@@ -241,6 +241,14 @@
         "newton sums"
       ],
       "detail": "Recurrence linking power sums p_k = Σ x_i^k to elementary symmetric polynomials e_k!"
+    },
+    {
+      "canonical": "Lagrange's Trigonometric Identity",
+      "tier": "schooler",
+      "aliases": [
+        "lagrange trigonometric identity"
+      ],
+      "detail": "Σ_{k=1}^n cos(kθ) = −1/2 + sin((n + 1/2)θ) / (2 sin(θ/2)) — closed form of Dirichlet's kernel!"
     }
   ]
 }

@@ -183,6 +183,30 @@
       "tier": "krillion",
       "detail": "5th Mersenne prime (2^13 - 1); Mersenne's 2^8191 - 1 is famously composite.",
       "aliases": []
+    },
+    {
+      "canonical": "220 (Smallest Amicable Number, paired with 284)",
+      "tier": "too_clever",
+      "aliases": [
+        "220"
+      ],
+      "detail": "Sum of proper divisors of 220 is 284, and sum of proper divisors of 284 is 220 — known to Pythagoras!"
+    },
+    {
+      "canonical": "1001 (= 7 × 11 × 13)",
+      "tier": "plankton",
+      "aliases": [
+        "1001"
+      ],
+      "detail": "Product of three consecutive primes — gives the simultaneous 3-digit alternating divisibility test for 7, 11, and 13!"
+    },
+    {
+      "canonical": "1089 (= 33² Reverse-Subtract Magic Number)",
+      "tier": "too_clever",
+      "aliases": [
+        "1089"
+      ],
+      "detail": "Take any 3-digit abc (a > c), compute d = abc − cba, then d + rev(d) ALWAYS equals 1089!"
     }
   ]
 }

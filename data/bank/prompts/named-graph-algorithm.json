@@ -303,6 +303,15 @@
         "fleury algorithm"
       ],
       "detail": "Constructs an Eulerian circuit/trail by never crossing a bridge unless no other edge remains!"
+    },
+    {
+      "canonical": "Gale–Shapley Algorithm (Stable Matching)",
+      "tier": "plankton",
+      "aliases": [
+        "gale-shapley algorithm",
+        "gale shapley"
+      ],
+      "detail": "Deferred-acceptance O(n²) algorithm always finding a stable bipartite matching (2012 Nobel Prize)!"
     }
   ]
 }

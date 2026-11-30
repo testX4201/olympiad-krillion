@@ -315,6 +315,12 @@
       "tier": "rare",
       "aliases": [],
       "detail": "Spectral theory of linear operators on Hilbert and Banach spaces!"
+    },
+    {
+      "canonical": "Analytic Number Theory",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Uses complex analysis, ζ(s), and sieve methods to study primes and arithmetic functions!"
     }
   ]
 }

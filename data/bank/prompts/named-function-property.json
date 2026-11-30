@@ -230,7 +230,8 @@
       "canonical": "Darboux Property (Intermediate Value Property)",
       "tier": "rare",
       "aliases": [
-        "darboux property"
+        "darboux property",
+        "darboux function"
       ],
       "detail": "Every derivative f'(x) satisfies the intermediate value property even when f' is discontinuous!"
     }

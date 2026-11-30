@@ -311,6 +311,46 @@
         "rpi"
       ],
       "detail": "Classic NCAA college-sports strength-of-schedule formula weighting WP (25%), OWP (50%), and OOWP (25%)!"
+    },
+    {
+      "canonical": "Camion's Theorem (Hamiltonian Cycle in Tournaments)",
+      "tier": "schooler",
+      "aliases": [
+        "camion's theorem",
+        "camion theorem"
+      ],
+      "detail": "Every strongly connected round-robin tournament on n ≥ 3 teams contains a directed Hamiltonian cycle!"
+    },
+    {
+      "canonical": "Copeland's Method",
+      "tier": "schooler",
+      "aliases": [
+        "copeland method"
+      ],
+      "detail": "Ranks competitors by pairwise wins minus pairwise losses!"
+    },
+    {
+      "canonical": "Kemeny–Young Method",
+      "tier": "rare",
+      "aliases": [
+        "kemeny-young method",
+        "kemeny young"
+      ],
+      "detail": "Finds the ranking minimizing total Kendall-tau disagreements with all pairwise comparisons!"
+    },
+    {
+      "canonical": "Borda Count",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Positional scoring system awarding n−1, n−2, …, 0 points across ranked ballots/finishes!"
+    },
+    {
+      "canonical": "Condorcet Criterion",
+      "tier": "too_clever",
+      "aliases": [
+        "condorcet winner"
+      ],
+      "detail": "Requires electing any competitor who beats every other competitor head-to-head!"
     }
   ],
   "stripSuffixes": [

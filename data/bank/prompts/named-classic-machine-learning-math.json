@@ -347,6 +347,58 @@
         "adaboost"
       ],
       "detail": "Sequentially reweights misclassified examples to combine weak learners into a strong classifier!"
+    },
+    {
+      "canonical": "Gaussian Process Regression (Kriging)",
+      "tier": "schooler",
+      "aliases": [
+        "gaussian process regression",
+        "gaussian process"
+      ],
+      "detail": "Non-parametric Bayesian prior over functions defined entirely by mean and kernel covariance!"
+    },
+    {
+      "canonical": "Markov Chain Monte Carlo (MCMC / Metropolis–Hastings)",
+      "tier": "too_clever",
+      "aliases": [
+        "markov chain monte carlo",
+        "mcmc"
+      ],
+      "detail": "Samples from intractable high-dimensional posteriors via a stationary Markov chain!"
+    },
+    {
+      "canonical": "Variational Inference (ELBO Optimization)",
+      "tier": "schooler",
+      "aliases": [
+        "variational inference"
+      ],
+      "detail": "Turns Bayesian posterior inference into maximizing the Evidence Lower Bound (ELBO)!"
+    },
+    {
+      "canonical": "Natural Gradient Descent (Fisher Information Metric)",
+      "tier": "rare",
+      "aliases": [
+        "natural gradient descent",
+        "natural gradient"
+      ],
+      "detail": "Steepest descent in KL-divergence / probability-distribution space using F⁻¹∇L!"
+    },
+    {
+      "canonical": "Wasserstein Distance (Earth Mover's Distance)",
+      "tier": "schooler",
+      "aliases": [
+        "wasserstein distance",
+        "earth mover distance"
+      ],
+      "detail": "Optimal-transport metric between distributions powering Wasserstein GANs!"
+    },
+    {
+      "canonical": "Viterbi Algorithm (HMM Decoding)",
+      "tier": "schooler",
+      "aliases": [
+        "viterbi algorithm"
+      ],
+      "detail": "Dynamic programming for the most probable hidden state sequence in a Hidden Markov Model!"
     }
   ]
 }

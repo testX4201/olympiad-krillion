@@ -584,6 +584,15 @@
         "silver dollar game"
       ],
       "detail": "Coin-sliding game on a strip with a special dollar coin — reduces to Nim via gaps between paired coins!"
+    },
+    {
+      "canonical": "Grundy's Game",
+      "tier": "schooler",
+      "aliases": [
+        "grundy game",
+        "grundys game"
+      ],
+      "detail": "Split any heap into two UNEQUAL heaps — famous unsolved question whether its Nim-values are eventually periodic!"
     }
   ],
   "stripSuffixes": [
