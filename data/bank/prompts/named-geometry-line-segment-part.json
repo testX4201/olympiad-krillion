@@ -273,6 +273,14 @@
         "splitter"
       ],
       "detail": "Perimeter-bisecting segment parallel to an angle bisector through a side midpoint (meets at Spieker center!)."
+    },
+    {
+      "canonical": "Euler Line",
+      "tier": "too_clever",
+      "aliases": [
+        "euler's line"
+      ],
+      "detail": "Line passing through the orthocenter H, nine-point center N, centroid G, and circumcenter O."
     }
   ]
 }

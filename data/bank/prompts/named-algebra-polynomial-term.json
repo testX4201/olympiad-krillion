@@ -254,6 +254,15 @@
         "sturm sequence"
       ],
       "detail": "Exact count of distinct real roots of a squarefree polynomial in any interval (a, b]."
+    },
+    {
+      "canonical": "Polynomial Division Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "polynomial long division",
+        "euclidean division of polynomials"
+      ],
+      "detail": "For any A(x) and nonzero B(x), there exist unique Q(x), R(x) with A = BQ + R and deg R < deg B."
     }
   ]
 }

@@ -342,5 +342,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('four_divisors'), '12').status).toBe('rejected');
     expect(matchAnswer(numPrompt('square_plus_one'), '257').status).toBe('accepted');
     expect(matchAnswer(numPrompt('square_plus_one'), '258').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('three_divisors'), '169').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('three_divisors'), '16').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('binary_palindrome'), '585').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('binary_palindrome'), '10').status).toBe('rejected');
   });
 });

@@ -1,0 +1,86 @@
+{
+  "id": "num-three-divisors",
+  "title": "Write down a number with exactly 3 positive divisors",
+  "scopeNote": "Any integer with τ(n) = 3 — i.e. the square of a prime p² (4, 9, 25, 49, 121, …).",
+  "placeholder": "e.g. 4, 9, 25, 49, 121, 169...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "numberRule": "three_divisors",
+  "tierNotes": {
+    "plankton": "p ≤ 7 (4, 9, 25, 49)",
+    "too_clever": "11 ≤ p ≤ 19 (121, 169, 289, 361)",
+    "schooler": "23 ≤ p ≤ 53 (529..2809)",
+    "rare": "59 ≤ p ≤ 199",
+    "deep_cut": "211 ≤ p ≤ 997",
+    "krillion": "p > 1000 (e.g. 1009² = 1018081)"
+  },
+  "answers": [
+    {
+      "canonical": "4",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² (divisors 1, 2, 4)."
+    },
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3² (divisors 1, 3, 9)."
+    },
+    {
+      "canonical": "25",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5²."
+    },
+    {
+      "canonical": "49",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "7²."
+    },
+    {
+      "canonical": "121",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "11²."
+    },
+    {
+      "canonical": "169",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "13²."
+    },
+    {
+      "canonical": "529",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "23²."
+    },
+    {
+      "canonical": "961",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "31²."
+    },
+    {
+      "canonical": "10201",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "101²."
+    },
+    {
+      "canonical": "994009",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "997²."
+    },
+    {
+      "canonical": "1018081",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1009²."
+    }
+  ]
+}

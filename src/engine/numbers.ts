@@ -944,4 +944,32 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${r}² + 1${prime ? ' (prime!)' : ''}.`);
     },
   },
+
+  three_divisors: {
+    arity: 1, max: 10n ** 18n,
+    judge: ([n]) => {
+      if (n < 4n) return no('Smallest positive integer with 3 divisors is 4 = 2² (divisors 1, 2, 4).');
+      const r = isqrt(n);
+      if (r * r !== n || !isPrime(r)) {
+        return no(`${n} does not have 3 positive divisors (only squares of primes p² do!).`);
+      }
+      const tier: Tier = r <= 7n ? 'plankton' : r <= 19n ? 'too_clever' : r <= 53n ? 'schooler' : r <= 200n ? 'rare' : r <= 1000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${r}² (prime square, divisors 1, ${r}, ${n}).`);
+    },
+  },
+
+  binary_palindrome: {
+    arity: 1, max: 10n ** 18n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive binary palindromes start at 1 (1_2, 11_2, 101_2, 111_2, …).');
+      const bin = n.toString(2);
+      const revBin = [...bin].reverse().join('');
+      if (bin !== revBin) return no(`${n} in binary is ${bin}_2, which is not a palindrome.`);
+      const dec = n.toString(10);
+      const both = dec.length >= 2 && dec === [...dec].reverse().join('');
+      const tier: Tier = (both && n >= 500n) ? 'krillion'
+        : n <= 15n ? 'plankton' : n <= 63n ? 'too_clever' : n <= 511n ? 'schooler' : n <= 8191n ? 'rare' : n <= 1000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${bin}₂${both ? ' (palindrome in BOTH base 10 and base 2!)' : ''}.`);
+    },
+  },
 };

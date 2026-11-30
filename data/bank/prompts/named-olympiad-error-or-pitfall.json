@@ -1,0 +1,270 @@
+{
+  "id": "named-olympiad-error-or-pitfall",
+  "title": "Name a classic math olympiad mistake or proof pitfall",
+  "scopeNote": "Common proof bugs, contest blunders, and logical traps every olympiad student knows (e.g. Fake Solve, Dividing by Zero, Configuration Issue).",
+  "placeholder": "e.g. Fake Solve, Dividing by Zero, Silly Mistake...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Dividing by Zero",
+      "tier": "plankton",
+      "aliases": [
+        "division by zero"
+      ],
+      "detail": "Canceling a factor x − y without checking the case x = y."
+    },
+    {
+      "canonical": "Silly Mistake",
+      "tier": "plankton",
+      "aliases": [
+        "silly",
+        "stupid mistake",
+        "careless error"
+      ],
+      "detail": "Dropping a minus sign or adding 2 + 3 = 6 after solving the hard part."
+    },
+    {
+      "canonical": "Sign Error",
+      "tier": "plankton",
+      "aliases": [
+        "dropped minus sign",
+        "flipping inequality sign"
+      ],
+      "detail": "Forgetting to flip an inequality when multiplying by a negative number."
+    },
+    {
+      "canonical": "Arithmetic Error",
+      "tier": "plankton",
+      "aliases": [
+        "computation error",
+        "calculation mistake"
+      ],
+      "detail": "Flawless setup ruined by 17 × 6 = 92 on AIME."
+    },
+    {
+      "canonical": "Misreading the Problem",
+      "tier": "plankton",
+      "aliases": [
+        "misread",
+        "not reading the problem"
+      ],
+      "detail": "Solving for x when the problem asked for 2x + 1, or missing 'distinct'."
+    },
+    {
+      "canonical": "Fake Solve",
+      "tier": "too_clever",
+      "aliases": [
+        "fake",
+        "fakesolve",
+        "fake proof"
+      ],
+      "detail": "Writing a confident full proof only to spot a fatal gap 5 minutes after time is called."
+    },
+    {
+      "canonical": "Circular Reasoning",
+      "tier": "too_clever",
+      "aliases": [
+        "begging the question",
+        "assuming what you want to prove"
+      ],
+      "detail": "Using the conclusion (or an equivalent form of it) to prove itself."
+    },
+    {
+      "canonical": "Off-by-One Error",
+      "tier": "too_clever",
+      "aliases": [
+        "fencepost error",
+        "oboe"
+      ],
+      "detail": "Counting n − 1 or n + 1 instead of n (classic combinatorics trap!)."
+    },
+    {
+      "canonical": "Forgetting Base Case",
+      "tier": "too_clever",
+      "aliases": [
+        "missing base case",
+        "bad induction"
+      ],
+      "detail": "Induction step works, except the base case fails (like proving all horses are the same color!)."
+    },
+    {
+      "canonical": "Handwaving",
+      "tier": "too_clever",
+      "aliases": [
+        "proof by handwaving",
+        "by symmetry handwave"
+      ],
+      "detail": "Writing 'clearly' or 'similarly' to skip the hardest case in a proof."
+    },
+    {
+      "canonical": "Configuration Issue",
+      "tier": "schooler",
+      "aliases": [
+        "diagram dependence",
+        "config issue",
+        "directed angles trap"
+      ],
+      "detail": "Geometry proof that only works for acute triangles or when point P lies inside the segment!"
+    },
+    {
+      "canonical": "Assuming WLOG Falsely",
+      "tier": "schooler",
+      "aliases": [
+        "fake wlog",
+        "bad wlog",
+        "asymmetric wlog"
+      ],
+      "detail": "Writing 'WLOG a ≥ b ≥ c' in a cyclic-but-not-symmetric inequality!"
+    },
+    {
+      "canonical": "Extraneous Root",
+      "tier": "too_clever",
+      "aliases": [
+        "extraneous solution"
+      ],
+      "detail": "Forgetting to plug solutions back in after squaring both sides of an equation."
+    },
+    {
+      "canonical": "Missing Edge Cases",
+      "tier": "plankton",
+      "aliases": [
+        "forgetting edge cases",
+        "missing boundary case",
+        "forgetting n=1"
+      ],
+      "detail": "Missing n = 1, x = 0, collinear points, or degenerate triangles."
+    },
+    {
+      "canonical": "Missing Equality Case",
+      "tier": "schooler",
+      "aliases": [
+        "forgetting equality case",
+        "no construction"
+      ],
+      "detail": "Proving bound ≤ k in an optimization problem without giving a construction achieving k!"
+    },
+    {
+      "canonical": "Swapping Quantifiers",
+      "tier": "schooler",
+      "aliases": [
+        "quantifier swap",
+        "for all vs exists"
+      ],
+      "detail": "Confusing 'for every x there exists y' with 'there exists y for every x'."
+    },
+    {
+      "canonical": "Overcounting",
+      "tier": "plankton",
+      "aliases": [
+        "double counting error",
+        "undercounting"
+      ],
+      "detail": "Counting unordered pairs as ordered pairs (or missing symmetry divisions)."
+    },
+    {
+      "canonical": "Assuming Continuity",
+      "tier": "schooler",
+      "aliases": [
+        "assuming differentiability",
+        "cauchy fe trap"
+      ],
+      "detail": "Solving Cauchy's FE f(x+y)=f(x)+f(y) over R by claiming f(x)=cx without any regularity condition!"
+    },
+    {
+      "canonical": "Assuming Distinctness",
+      "tier": "rare",
+      "aliases": [
+        "non-distinct variables"
+      ],
+      "detail": "Treating variables a, b, c as distinct when the problem allows a = b."
+    },
+    {
+      "canonical": "Converse Error",
+      "tier": "schooler",
+      "aliases": [
+        "affirming the consequent",
+        "proving the converse"
+      ],
+      "detail": "Proving 'if solution then x = 2' without checking whether x = 2 actually works (or vice versa)!"
+    },
+    {
+      "canonical": "Bash Gone Wrong",
+      "tier": "rare",
+      "aliases": [
+        "algebraic explosion",
+        "failed bash"
+      ],
+      "detail": "Four pages of degree-8 barycentric algebra with an unfindable typo on line 2."
+    },
+    {
+      "canonical": "Tunnel Vision",
+      "tier": "rare",
+      "aliases": [
+        "sunk cost fallacy",
+        "time trouble"
+      ],
+      "detail": "Spending 3.5 hours on Problem 2 and leaving Problem 1 blank."
+    },
+    {
+      "canonical": "Assuming Injectivity",
+      "tier": "rare",
+      "aliases": [
+        "canceling f"
+      ],
+      "detail": "Going from f(a) = f(b) straight to a = b without proving f is injective!"
+    },
+    {
+      "canonical": "Phantom Point Error",
+      "tier": "deep_cut",
+      "aliases": [
+        "phantom point trap"
+      ],
+      "detail": "Redefining a point by two conditions that don't actually determine it uniquely."
+    },
+    {
+      "canonical": "Unproved Claim",
+      "tier": "rare",
+      "aliases": [
+        "quoting obscure lemma"
+      ],
+      "detail": "Citing an unproved 'well-known lemma' that is basically the whole problem."
+    },
+    {
+      "canonical": "Loss of Generality",
+      "tier": "deep_cut",
+      "aliases": [
+        "not checking all cases"
+      ],
+      "detail": "Assuming a graph is connected or a polynomial is monic when it changes the answer."
+    },
+    {
+      "canonical": "7-to-1 Coordination Drop",
+      "tier": "krillion",
+      "aliases": [
+        "bloodbath",
+        "harsh rubric"
+      ],
+      "detail": "Missing one tiny necessary-and-sufficient check and getting docked from 7 to 1 on the marking scheme."
+    },
+    {
+      "canonical": "All Horses Are the Same Color",
+      "tier": "krillion",
+      "aliases": [
+        "horse paradox",
+        "n=1 to n=2 gap"
+      ],
+      "detail": "Pólya's iconic induction fallacy where the n=1 → n=2 overlap is empty!"
+    },
+    {
+      "canonical": "Proof by Picture",
+      "tier": "krillion",
+      "aliases": [
+        "proof by diagram",
+        "all triangles are isosceles"
+      ],
+      "detail": "Relying on an inaccurate sketch (like the famous 'every triangle is isosceles' fallacy!)."
+    }
+  ]
+}
