@@ -48,7 +48,8 @@
       "aliases": [
         "1/2 + 1/4 + 1/8 = 1",
         "halving square",
-        "1/2+1/4+...=1 square"
+        "1/2+1/4+...=1 square",
+        "infinite geometric series square"
       ],
       "detail": "Repeatedly halving a unit square visually sums 1/2 + 1/4 + 1/8 + … = 1!"
     },
@@ -115,7 +116,8 @@
         "1^3 + 2^3 + ... = t_n^2",
         "sum of cubes",
         "sum of cubes nicomachus",
-        "nicomachus odd cubes"
+        "nicomachus odd cubes",
+        "nicomachus theorem"
       ],
       "detail": "Tiling a T_n × T_n square with k copies of k × k squares proves ∑ k³ = (∑ k)²!"
     },
@@ -417,6 +419,24 @@
         "(a+b)^2 visual proof"
       ],
       "detail": "Splitting a square into a², b², and two ab rectangles (or a cube into 8 pieces for (a+b)³)!"
+    },
+    {
+      "canonical": "Nicomachus's Theorem (Sum of Cubes Square)",
+      "tier": "plankton",
+      "aliases": [
+        "nicomachus theorem",
+        "sum of cubes visual proof"
+      ],
+      "detail": "1³ + 2³ + ... + n³ = (1 + 2 + ... + n)² proved by dissecting a square of side T_n!"
+    },
+    {
+      "canonical": "Unit Circle Trig Identities (sin / cos / tan)",
+      "tier": "plankton",
+      "aliases": [
+        "unit circle sin cos",
+        "unit circle trig"
+      ],
+      "detail": "All six trig functions appear as exact segment lengths around the unit circle!"
     }
   ],
   "stripSuffixes": [

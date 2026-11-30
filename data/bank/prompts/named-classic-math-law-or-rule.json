@@ -322,6 +322,15 @@
         "unique prime factorization"
       ],
       "detail": "Every integer > 1 factors uniquely into primes up to order."
+    },
+    {
+      "canonical": "Rule of Sum (Addition Principle)",
+      "tier": "plankton",
+      "aliases": [
+        "sum rule",
+        "addition rule"
+      ],
+      "detail": "Disjoint choices add: |A ∪ B| = |A| + |B|!"
     }
   ],
   "stripSuffixes": [

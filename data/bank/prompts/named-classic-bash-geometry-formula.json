@@ -83,7 +83,9 @@
       "canonical": "Incenter Formula",
       "tier": "too_clever",
       "aliases": [
-        "(aa+bb+cc)/(a+b+c)"
+        "(aa+bb+cc)/(a+b+c)",
+        "incenter barycentric coordinates (a:b:c)",
+        "incenter barycentric coordinates"
       ],
       "detail": "I = (aA + bB + cC)/(a + b + c) — barycentric coordinates (a : b : c)!"
     },
@@ -92,7 +94,9 @@
       "tier": "too_clever",
       "aliases": [
         "h = a + b + c",
-        "orthocenter a+b+c"
+        "orthocenter a+b+c",
+        "orthocenter formula a+b+c",
+        "h=a+b+c"
       ],
       "detail": "When (ABC) is the unit circle, H = a + b + c!"
     },

@@ -313,6 +313,16 @@
         "czechoslovakia"
       ],
       "detail": "Historical IMO code for founding 1959 participant Czechoslovakia."
+    },
+    {
+      "canonical": "GER (Germany)",
+      "tier": "plankton",
+      "aliases": [
+        "ger",
+        "germany",
+        "deu"
+      ],
+      "detail": "Germany's official IMO country code — top-10 powerhouse and host of IMO 1989 & 2009!"
     }
   ],
   "matchMode": "text"

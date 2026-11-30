@@ -550,6 +550,14 @@
         "euclids game"
       ],
       "detail": "2-player subtraction game on (a, b): first player wins iff max/min > φ (the golden ratio)!"
+    },
+    {
+      "canonical": "Brussels Sprouts",
+      "tier": "rare",
+      "aliases": [
+        "brussels sprouts game"
+      ],
+      "detail": "Conway & Paterson's topological cross-graph cousin of Sprouts — every game lasts exactly 5n − 2 moves!"
     }
   ],
   "stripSuffixes": [
