@@ -1,0 +1,220 @@
+{
+  "id": "named-classic-series-convergence-test",
+  "title": "Name a classic infinite series convergence test in calculus and analysis",
+  "scopeNote": "Tests for ∑ a_n (e.g. Nth-Term Test, Ratio Test, Root Test, Integral Test, Comparison Test, Limit Comparison Test, Alternating Series Test, Cauchy Condensation Test).",
+  "placeholder": "e.g. Ratio Test, Root Test, Integral Test, Comparison Test, Alternating Series Test...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Nth-Term Test",
+      "tier": "plankton",
+      "aliases": [
+        "divergence test",
+        "term test",
+        "test for divergence"
+      ],
+      "detail": "If lim a_n ≠ 0, then ∑ a_n IMMEDIATELY diverges!"
+    },
+    {
+      "canonical": "Geometric Series Test",
+      "tier": "plankton",
+      "aliases": [
+        "geometric test"
+      ],
+      "detail": "∑ a r^n converges iff |r| < 1 (to a/(1−r))!"
+    },
+    {
+      "canonical": "P-Series Test",
+      "tier": "plankton",
+      "aliases": [
+        "p-test",
+        "hyperharmonic test"
+      ],
+      "detail": "∑ 1/n^p converges iff p > 1!"
+    },
+    {
+      "canonical": "Integral Test",
+      "tier": "plankton",
+      "aliases": [
+        "cauchy integral test",
+        "maclaurin-cauchy test"
+      ],
+      "detail": "For positive decreasing f, ∑ f(n) converges iff ∫_1^∞ f(x) dx converges!"
+    },
+    {
+      "canonical": "Direct Comparison Test",
+      "tier": "plankton",
+      "aliases": [
+        "comparison test"
+      ],
+      "detail": "0 ≤ a_n ≤ b_n and ∑ b_n converges ⇒ ∑ a_n converges!"
+    },
+    {
+      "canonical": "Limit Comparison Test",
+      "tier": "plankton",
+      "aliases": [
+        "lct"
+      ],
+      "detail": "If lim (a_n / b_n) = c ∈ (0, ∞), then ∑ a_n and ∑ b_n share the EXACT same fate!"
+    },
+    {
+      "canonical": "Alternating Series Test",
+      "tier": "plankton",
+      "aliases": [
+        "leibniz test",
+        "leibniz criterion"
+      ],
+      "detail": "∑ (−1)^n b_n converges whenever b_n decreases monotonically to 0!"
+    },
+    {
+      "canonical": "Ratio Test",
+      "tier": "plankton",
+      "aliases": [
+        "d'alembert's ratio test",
+        "dalembert test"
+      ],
+      "detail": "L = lim |a_{n+1}/a_n| < 1 ⇒ converges absolutely (crushes factorials and exponentials!)!"
+    },
+    {
+      "canonical": "Root Test",
+      "tier": "plankton",
+      "aliases": [
+        "cauchy root test",
+        "nth root test"
+      ],
+      "detail": "L = limsup |a_n|^{1/n} < 1 ⇒ converges absolutely (strictly stronger than Ratio Test!)!"
+    },
+    {
+      "canonical": "Absolute Convergence Test",
+      "tier": "plankton",
+      "aliases": [
+        "absolute convergence"
+      ],
+      "detail": "If ∑ |a_n| converges, then ∑ a_n MUST also converge!"
+    },
+    {
+      "canonical": "Telescoping Series Test",
+      "tier": "plankton",
+      "aliases": [
+        "telescoping test"
+      ],
+      "detail": "Write partial sums explicitly so consecutive terms cancel!"
+    },
+    {
+      "canonical": "Cauchy Condensation Test",
+      "tier": "too_clever",
+      "aliases": [
+        "condensation test"
+      ],
+      "detail": "∑ a_n converges iff ∑ 2^k a_{2^k} converges — destroys ∑ 1/(n ln n) in ONE line!"
+    },
+    {
+      "canonical": "Dirichlet's Test",
+      "tier": "too_clever",
+      "aliases": [
+        "dirichlet test"
+      ],
+      "detail": "Bounded partial sums ∑ b_n times monotone a_n → 0 ⇒ ∑ a_n b_n converges!"
+    },
+    {
+      "canonical": "Abel's Test",
+      "tier": "too_clever",
+      "aliases": [
+        "abel test",
+        "abel's summation test"
+      ],
+      "detail": "Convergent ∑ b_n times bounded monotone a_n ⇒ ∑ a_n b_n converges!"
+    },
+    {
+      "canonical": "Weierstrass M-Test",
+      "tier": "too_clever",
+      "aliases": [
+        "m-test"
+      ],
+      "detail": "|f_n(x)| ≤ M_n with ∑ M_n < ∞ guarantees UNIFORM convergence of ∑ f_n(x)!"
+    },
+    {
+      "canonical": "Cauchy Criterion",
+      "tier": "too_clever",
+      "aliases": [
+        "cauchy convergence test"
+      ],
+      "detail": "∑ a_n converges iff tail blocks |∑_{k=m}^n a_k| can be made arbitrarily small!"
+    },
+    {
+      "canonical": "Monotone Convergence Test",
+      "tier": "plankton",
+      "aliases": [
+        "bounded partial sums"
+      ],
+      "detail": "A series of nonnegative terms converges iff its partial sums are bounded above!"
+    },
+    {
+      "canonical": "Raabe's Test",
+      "tier": "schooler",
+      "aliases": [
+        "raabe-duhamel test"
+      ],
+      "detail": "Tiebreaker when Ratio Test gives L = 1: checks lim n(|a_n/a_{n+1}| − 1) > 1!"
+    },
+    {
+      "canonical": "Bertrand's Test",
+      "tier": "rare",
+      "aliases": [
+        "de morgan-bertrand test"
+      ],
+      "detail": "Tiebreaker when even Raabe's Test is inconclusive (checks logarithmic corrections!)!"
+    },
+    {
+      "canonical": "Gauss's Test",
+      "tier": "rare",
+      "aliases": [
+        "gauss convergence test"
+      ],
+      "detail": "Expands |a_n/a_{n+1}| = 1 + h/n + O(1/n^p): converges iff h > 1!"
+    },
+    {
+      "canonical": "Kummer's Test",
+      "tier": "deep_cut",
+      "aliases": [
+        "kummer test"
+      ],
+      "detail": "Master test unifying Ratio, Raabe, and Bertrand tests via an arbitrary positive sequence B_n!"
+    },
+    {
+      "canonical": "Stolz-Cesàro Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "stolz-cesaro",
+        "discrete l'hopital"
+      ],
+      "detail": "Discrete L'Hôpital's Rule for sequences: lim (a_{n+1}−a_n)/(b_{n+1}−b_n) = lim a_n/b_n!"
+    },
+    {
+      "canonical": "Logarithmic Test",
+      "tier": "schooler",
+      "aliases": [
+        "log test"
+      ],
+      "detail": "Checks lim (−ln |a_n| / ln n) > 1 to compare directly against p-series!"
+    },
+    {
+      "canonical": "Olivier's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "n a_n -> 0"
+      ],
+      "detail": "For positive decreasing a_n, ∑ a_n < ∞ forces n · a_n → 0!"
+    },
+    {
+      "canonical": "Schlömilch's Test",
+      "tier": "krillion",
+      "aliases": [
+        "generalized condensation test"
+      ],
+      "detail": "Generalizes Cauchy's Condensation Test from 2^k to ANY increasing subsequence u(k) with bounded gap ratios!"
+    }
+  ]
+}

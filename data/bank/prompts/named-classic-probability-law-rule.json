@@ -1,0 +1,269 @@
+{
+  "id": "named-classic-probability-law-rule",
+  "title": "Name a classic rule, identity, or fundamental law of probability",
+  "scopeNote": "Core probability laws (e.g. Addition Rule, Complement Rule, Bayes' Theorem, Law of Total Probability, Linearity of Expectation, Law of Large Numbers, Central Limit Theorem).",
+  "placeholder": "e.g. Addition Rule, Complement Rule, Bayes' Theorem, Linearity of Expectation, CLT...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Addition Rule",
+      "tier": "plankton",
+      "aliases": [
+        "p(a or b)",
+        "sum rule of probability"
+      ],
+      "detail": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)!"
+    },
+    {
+      "canonical": "Multiplication Rule",
+      "tier": "plankton",
+      "aliases": [
+        "product rule of probability",
+        "chain rule of probability"
+      ],
+      "detail": "P(A ∩ B) = P(A) · P(B | A)!"
+    },
+    {
+      "canonical": "Complement Rule",
+      "tier": "plankton",
+      "aliases": [
+        "1 - p(a)",
+        "complementary probability"
+      ],
+      "detail": "P(not A) = 1 − P(A) — turns ugly 'at least one' problems into 1-line solutions!"
+    },
+    {
+      "canonical": "Conditional Probability",
+      "tier": "plankton",
+      "aliases": [
+        "p(a|b)"
+      ],
+      "detail": "P(A | B) = P(A ∩ B) / P(B)."
+    },
+    {
+      "canonical": "Bayes' Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "bayes' rule",
+        "bayes theorem"
+      ],
+      "detail": "P(A | B) = P(B | A) P(A) / P(B) — flips conditional probabilities cleanly!"
+    },
+    {
+      "canonical": "Law of Total Probability",
+      "tier": "plankton",
+      "aliases": [
+        "total probability",
+        "partition theorem"
+      ],
+      "detail": "P(A) = ∑ P(A | B_i) P(B_i) across any partition of the sample space!"
+    },
+    {
+      "canonical": "Linearity of Expectation",
+      "tier": "plankton",
+      "aliases": [
+        "e[x+y] = e[x]+e[y]",
+        "indicator variables"
+      ],
+      "detail": "E[X + Y] = E[X] + E[Y] ALWAYS — even when X and Y are wildly DEPENDENT! #1 olympiad probability superpower!"
+    },
+    {
+      "canonical": "Independence",
+      "tier": "plankton",
+      "aliases": [
+        "independent events",
+        "p(a and b) = p(a)p(b)"
+      ],
+      "detail": "Events A, B are independent iff P(A ∩ B) = P(A) P(B)."
+    },
+    {
+      "canonical": "Mutually Exclusive",
+      "tier": "plankton",
+      "aliases": [
+        "disjoint events"
+      ],
+      "detail": "P(A ∩ B) = 0 ⇒ P(A ∪ B) = P(A) + P(B)."
+    },
+    {
+      "canonical": "Law of Large Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "lln",
+        "weak law of large numbers",
+        "strong law of large numbers"
+      ],
+      "detail": "Sample averages converge to the true expected value μ as n → ∞!"
+    },
+    {
+      "canonical": "Central Limit Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "clt"
+      ],
+      "detail": "Normalized sums of independent random variables converge to the Normal bell curve regardless of starting shape!"
+    },
+    {
+      "canonical": "Variance Formula",
+      "tier": "plankton",
+      "aliases": [
+        "var(x) = e[x^2] - e[x]^2",
+        "variance of sum"
+      ],
+      "detail": "Var(X) = E[X²] − (E[X])² (and Var(X + Y) = Var(X) + Var(Y) for independent variables!)."
+    },
+    {
+      "canonical": "Union Bound",
+      "tier": "too_clever",
+      "aliases": [
+        "boole's inequality"
+      ],
+      "detail": "P(A_1 ∪ … ∪ A_n) ≤ P(A_1) + … + P(A_n) — the workhorse of Erdős's Probabilistic Method!"
+    },
+    {
+      "canonical": "Markov's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "markov inequality"
+      ],
+      "detail": "For nonnegative X, P(X ≥ a) ≤ E[X] / a!"
+    },
+    {
+      "canonical": "Chebyshev's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "chebyshev inequality"
+      ],
+      "detail": "P(|X − μ| ≥ kσ) ≤ 1/k² — bounds tail probability using only mean and variance!"
+    },
+    {
+      "canonical": "Law of Total Expectation",
+      "tier": "too_clever",
+      "aliases": [
+        "tower property",
+        "adam's law",
+        "iterated expectation"
+      ],
+      "detail": "E[X] = E[E[X | Y]] — condition on the first step to solve recursive expectation problems!"
+    },
+    {
+      "canonical": "Law of Total Variance",
+      "tier": "schooler",
+      "aliases": [
+        "eve's law"
+      ],
+      "detail": "Var(X) = E[Var(X | Y)] + Var(E[X | Y])!"
+    },
+    {
+      "canonical": "Tail Sum Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "layer cake formula",
+        "e[x] = sum p(x >= k)"
+      ],
+      "detail": "For nonnegative integer X, E[X] = ∑_{k=1}^∞ P(X ≥ k)!"
+    },
+    {
+      "canonical": "Memoryless Property",
+      "tier": "too_clever",
+      "aliases": [
+        "memorylessness"
+      ],
+      "detail": "P(X > s + t | X > s) = P(X > t) — uniquely characterizes Geometric (discrete) and Exponential (continuous)!"
+    },
+    {
+      "canonical": "Chernoff Bound",
+      "tier": "schooler",
+      "aliases": [
+        "hoeffding's inequality",
+        "azuma's inequality"
+      ],
+      "detail": "Exponentially decaying tail bounds for sums of independent bounded random variables!"
+    },
+    {
+      "canonical": "Jensen's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "e[f(x)] >= f(e[x])"
+      ],
+      "detail": "For convex f, E[f(X)] ≥ f(E[X]) (e.g. E[X²] ≥ (E[X])²)!"
+    },
+    {
+      "canonical": "Covariance Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "cov(x, y)",
+        "correlation"
+      ],
+      "detail": "Cov(X, Y) = E[XY] − E[X]E[Y] (equals 0 for independent variables!)."
+    },
+    {
+      "canonical": "Inclusion-Exclusion for Probability",
+      "tier": "plankton",
+      "aliases": [
+        "pie probability",
+        "bonferroni inequalities"
+      ],
+      "detail": "Exact probability of a union by alternating sums of intersections!"
+    },
+    {
+      "canonical": "Borel-Cantelli Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "borel-cantelli"
+      ],
+      "detail": "If ∑ P(A_n) < ∞, then with probability 1 ONLY FINITELY MANY of the A_n occur!"
+    },
+    {
+      "canonical": "Kolmogorov Zero-One Law",
+      "tier": "rare",
+      "aliases": [
+        "zero-one law",
+        "0-1 law"
+      ],
+      "detail": "Every tail event of independent random variables has probability EITHER 0 OR 1 — nothing in between!"
+    },
+    {
+      "canonical": "Optional Stopping Theorem",
+      "tier": "rare",
+      "aliases": [
+        "doob's optional stopping"
+      ],
+      "detail": "Under mild conditions, no clever stopping strategy can beat a fair martingale: E[M_τ] = E[M_0]!"
+    },
+    {
+      "canonical": "Wald's Identity",
+      "tier": "rare",
+      "aliases": [
+        "wald's equation"
+      ],
+      "detail": "E[X_1 + … + X_N] = E[N] · E[X_1] when N is a stopping time!"
+    },
+    {
+      "canonical": "Lovász Local Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "lll"
+      ],
+      "detail": "Even when bad events aren't fully independent, sparse dependencies still guarantee positive probability of avoiding ALL of them!"
+    },
+    {
+      "canonical": "Second Moment Method",
+      "tier": "deep_cut",
+      "aliases": [
+        "paley-zygmund inequality"
+      ],
+      "detail": "P(X > 0) ≥ (E[X])² / E[X²] — proves a random object EXISTS with high probability!"
+    },
+    {
+      "canonical": "FKG Inequality",
+      "tier": "krillion",
+      "aliases": [
+        "harris inequality",
+        "positive association"
+      ],
+      "detail": "Increasing events in product spaces (like percolation paths!) are ALWAYS positively correlated: P(A ∩ B) ≥ P(A)P(B)!"
+    }
+  ]
+}

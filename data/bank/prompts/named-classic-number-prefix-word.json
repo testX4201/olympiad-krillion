@@ -1,0 +1,313 @@
+{
+  "id": "named-classic-number-prefix-word",
+  "title": "Name a classic Greek/Latin number prefix or large-number name in mathematics",
+  "scopeNote": "Number prefixes & big-number words (e.g. Mono, Bi, Tri, Quad, Penta, Hexa, Octa, Deca, Kilo, Mega, Giga, Million, Billion, Trillion, Googol, Googolplex, Dozen, Gross).",
+  "placeholder": "e.g. Mono, Bi, Tri, Quad, Penta, Hexa, Kilo, Mega, Million, Billion, Googol...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Mono",
+      "tier": "plankton",
+      "aliases": [
+        "mono-",
+        "uni",
+        "uni-"
+      ],
+      "detail": "1 (monomial, monotonic, unit)."
+    },
+    {
+      "canonical": "Bi / Di",
+      "tier": "plankton",
+      "aliases": [
+        "bi",
+        "bi-",
+        "di",
+        "di-"
+      ],
+      "detail": "2 (binomial, bijection, dihedral)."
+    },
+    {
+      "canonical": "Tri",
+      "tier": "plankton",
+      "aliases": [
+        "tri-"
+      ],
+      "detail": "3 (triangle, trinomial, trigonometry)."
+    },
+    {
+      "canonical": "Quad / Tetra",
+      "tier": "plankton",
+      "aliases": [
+        "quad",
+        "quad-",
+        "tetra",
+        "tetra-"
+      ],
+      "detail": "4 (quadrilateral, quadratic, tetrahedron)."
+    },
+    {
+      "canonical": "Penta",
+      "tier": "plankton",
+      "aliases": [
+        "penta-",
+        "quin",
+        "quint"
+      ],
+      "detail": "5 (pentagon, pentagram, quintic)."
+    },
+    {
+      "canonical": "Hexa",
+      "tier": "plankton",
+      "aliases": [
+        "hexa-",
+        "sex",
+        "sexa"
+      ],
+      "detail": "6 (hexagon, hexahedron, hexadecimal)."
+    },
+    {
+      "canonical": "Hepta",
+      "tier": "plankton",
+      "aliases": [
+        "hepta-",
+        "sept",
+        "septa"
+      ],
+      "detail": "7 (heptagon, heptadecagon)."
+    },
+    {
+      "canonical": "Octa",
+      "tier": "plankton",
+      "aliases": [
+        "octa-",
+        "octo"
+      ],
+      "detail": "8 (octagon, octahedron, octal)."
+    },
+    {
+      "canonical": "Nona / Ennea",
+      "tier": "plankton",
+      "aliases": [
+        "nona",
+        "nona-",
+        "ennea",
+        "ennea-"
+      ],
+      "detail": "9 (nonagon, enneagram)."
+    },
+    {
+      "canonical": "Deca",
+      "tier": "plankton",
+      "aliases": [
+        "deca-",
+        "deci"
+      ],
+      "detail": "10 (decagon, decimal, decade)."
+    },
+    {
+      "canonical": "Dodeca",
+      "tier": "plankton",
+      "aliases": [
+        "dodeca-",
+        "duodec"
+      ],
+      "detail": "12 (dodecagon, dodecahedron, duodecimal)."
+    },
+    {
+      "canonical": "Icosa",
+      "tier": "too_clever",
+      "aliases": [
+        "icosa-"
+      ],
+      "detail": "20 (icosahedron — 20 triangular faces!)."
+    },
+    {
+      "canonical": "Hecto / Centi",
+      "tier": "plankton",
+      "aliases": [
+        "hecto",
+        "centi",
+        "cent"
+      ],
+      "detail": "100 / 10⁻² (hectare, percent, century)."
+    },
+    {
+      "canonical": "Kilo",
+      "tier": "plankton",
+      "aliases": [
+        "kilo-",
+        "milli",
+        "milli-"
+      ],
+      "detail": "10³ = 1,000 (and milli = 10⁻³)."
+    },
+    {
+      "canonical": "Mega",
+      "tier": "plankton",
+      "aliases": [
+        "mega-",
+        "micro",
+        "micro-"
+      ],
+      "detail": "10⁶ = 1,000,000 (and micro = 10⁻⁶)."
+    },
+    {
+      "canonical": "Giga",
+      "tier": "plankton",
+      "aliases": [
+        "giga-",
+        "nano",
+        "nano-"
+      ],
+      "detail": "10⁹ (and nano = 10⁻⁹)."
+    },
+    {
+      "canonical": "Tera",
+      "tier": "plankton",
+      "aliases": [
+        "tera-",
+        "peta",
+        "exa",
+        "pico",
+        "femto"
+      ],
+      "detail": "10¹² (followed by peta 10¹⁵, exa 10¹⁸, zetta 10²¹, yotta 10²⁴, ronna 10²⁷, quetta 10³⁰!)."
+    },
+    {
+      "canonical": "Million",
+      "tier": "plankton",
+      "aliases": [
+        "10^6"
+      ],
+      "detail": "10⁶ = 1,000,000."
+    },
+    {
+      "canonical": "Billion",
+      "tier": "plankton",
+      "aliases": [
+        "10^9",
+        "milliard"
+      ],
+      "detail": "10⁹ (short scale; 10¹² in traditional European long scale!)."
+    },
+    {
+      "canonical": "Trillion",
+      "tier": "plankton",
+      "aliases": [
+        "10^12"
+      ],
+      "detail": "10¹²."
+    },
+    {
+      "canonical": "Quadrillion",
+      "tier": "plankton",
+      "aliases": [
+        "10^15",
+        "quintillion",
+        "sextillion",
+        "septillion",
+        "octillion",
+        "nonillion",
+        "decillion"
+      ],
+      "detail": "10¹⁵ (and quintillion 10¹⁸, decillion 10³³!)."
+    },
+    {
+      "canonical": "Googol",
+      "tier": "plankton",
+      "aliases": [
+        "10^100"
+      ],
+      "detail": "10¹⁰⁰ — coined by 9-year-old Milton Sirotta (nephew of mathematician Edward Kasner) in 1920!"
+    },
+    {
+      "canonical": "Googolplex",
+      "tier": "plankton",
+      "aliases": [
+        "10^googol"
+      ],
+      "detail": "10^{10^{100}} — far too many digits to write inside the observable universe!"
+    },
+    {
+      "canonical": "Dozen",
+      "tier": "plankton",
+      "aliases": [
+        "baker's dozen",
+        "gross",
+        "great gross"
+      ],
+      "detail": "12 (and gross = 144, great gross = 1728!)."
+    },
+    {
+      "canonical": "Score",
+      "tier": "too_clever",
+      "aliases": [
+        "twenty"
+      ],
+      "detail": "20 ('Four score and seven years ago' = 87!)."
+    },
+    {
+      "canonical": "Myriad",
+      "tier": "too_clever",
+      "aliases": [
+        "10000",
+        "ten thousand"
+      ],
+      "detail": "Ancient Greek word for 10,000 (used by Archimedes in The Sand Reckoner!)."
+    },
+    {
+      "canonical": "Semi / Hemi",
+      "tier": "plankton",
+      "aliases": [
+        "semi",
+        "hemi",
+        "demi"
+      ],
+      "detail": "½ (semicircle, hemisphere, semiperimeter)."
+    },
+    {
+      "canonical": "Poly / Multi",
+      "tier": "plankton",
+      "aliases": [
+        "poly",
+        "multi"
+      ],
+      "detail": "Many (polygon, polynomial, polyhedron)."
+    },
+    {
+      "canonical": "Centillion",
+      "tier": "schooler",
+      "aliases": [
+        "10^303"
+      ],
+      "detail": "10³⁰³ in short scale (10⁶⁰⁰ in long scale)!"
+    },
+    {
+      "canonical": "Skewes's Number",
+      "tier": "rare",
+      "aliases": [
+        "skewes number"
+      ],
+      "detail": "e^{e^{e^{79}}} ≈ 10^{10^{10^{34}}} — once the largest finite number ever used in a serious math proof!"
+    },
+    {
+      "canonical": "Moser's Number",
+      "tier": "deep_cut",
+      "aliases": [
+        "mega",
+        "megiston"
+      ],
+      "detail": "'2 in a megagon' in Steinhaus-Moser polygon notation — incomprehensibly larger than a googolplex!"
+    },
+    {
+      "canonical": "Rayo's Number",
+      "tier": "krillion",
+      "aliases": [
+        "rayo(10^100)"
+      ],
+      "detail": "Smallest positive integer bigger than any number definable in first-order set theory with ≤ 10¹⁰⁰ symbols!"
+    }
+  ]
+}

@@ -494,5 +494,9 @@ describe('number mode', () => {
     expect(matchAnswer(numPrompt('square_minus_four'), '46').status).toBe('rejected');
     expect(matchAnswer(numPrompt('twenty_four_divisors'), '360').status).toBe('accepted');
     expect(matchAnswer(numPrompt('twenty_four_divisors'), '361').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('thirty_six_divisors'), '1260').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('thirty_six_divisors'), '1261').status).toBe('rejected');
+    expect(matchAnswer(numPrompt('power_of_twenty'), '8000').status).toBe('accepted');
+    expect(matchAnswer(numPrompt('power_of_twenty'), '8001').status).toBe('rejected');
   });
 });

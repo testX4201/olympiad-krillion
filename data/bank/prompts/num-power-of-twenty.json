@@ -1,0 +1,81 @@
+{
+  "id": "num-power-of-twenty",
+  "title": "Write down a positive power of 20 (20^k)",
+  "scopeNote": "1, 20, 400, 8000, 160000, 3200000, … — Mayan base-20 (vigesimal) place values! Expressions like 20^7 work too!",
+  "placeholder": "e.g. 20, 400, 8000, 160000, 3200000...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "power_of_twenty",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "20^0..20^3 (1, 20, 400, 8000)",
+    "too_clever": "20^4..20^5 (160000, 3200000)",
+    "schooler": "20^6..20^8",
+    "rare": "20^9..20^12",
+    "deep_cut": "20^13..20^20",
+    "krillion": "20^21 or larger"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "20^0."
+    },
+    {
+      "canonical": "20",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "20^1 (one score!)."
+    },
+    {
+      "canonical": "400",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "20^2."
+    },
+    {
+      "canonical": "8000",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "20^3."
+    },
+    {
+      "canonical": "160000",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "20^4."
+    },
+    {
+      "canonical": "3200000",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "20^5."
+    },
+    {
+      "canonical": "64000000",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "20^6."
+    },
+    {
+      "canonical": "512000000000",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "20^9."
+    },
+    {
+      "canonical": "81920000000000000",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "20^13."
+    },
+    {
+      "canonical": "2097152000000000000000000000",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "20^21."
+    }
+  ]
+}

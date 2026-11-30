@@ -2052,4 +2052,30 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = ${desc} has exactly 24 positive divisors.`);
     },
   },
+
+  thirty_six_divisors: {
+    arity: 1, max: 10n ** 14n,
+    judge: ([n]) => {
+      if (n < 1260n) return no('Smallest positive integer with 36 positive divisors is 1260 = 2² × 3² × 5 × 7.');
+      const f = factorize(n);
+      let tau = 1;
+      for (const [, e] of f) tau *= (e + 1);
+      if (tau !== 36) return no(`${n} has ${tau} positive divisors, not 36.`);
+      const desc = f.map(([p, e]) => e === 1 ? `${p}` : `${p}^${e}`).join(' × ');
+      const tier: Tier = n <= 2700n ? 'plankton' : n <= 10000n ? 'too_clever' : n <= 100000n ? 'schooler' : n <= 1000000n ? 'rare' : n <= 50000000n ? 'deep_cut' : 'krillion';
+      return yes(tier, `${n} = ${desc} has exactly 36 positive divisors.`);
+    },
+  },
+
+  power_of_twenty: {
+    arity: 1, max: 10n ** 36n,
+    judge: ([n]) => {
+      if (n < 1n) return no('Positive powers of 20 start at 20^0 = 1 (1, 20, 400, 8000, 160000, …).');
+      let x = n, k = 0n;
+      while (x % 20n === 0n) { x /= 20n; k++; }
+      if (x !== 1n) return no(`${n} is not a power of 20.`);
+      const tier: Tier = k <= 3n ? 'plankton' : k <= 5n ? 'too_clever' : k <= 8n ? 'schooler' : k <= 12n ? 'rare' : k <= 20n ? 'deep_cut' : 'krillion';
+      return yes(tier, `20^${k} = ${n}.`);
+    },
+  },
 };

@@ -1,0 +1,295 @@
+{
+  "id": "named-classic-math-word-problem",
+  "title": "Name a classic math word-problem archetype from school, AMC, or AIME",
+  "scopeNote": "Iconic word problems (e.g. Two Trains Approaching, Filling a Pool, Mixture Problem, Age Problem, Clock Hands, Handshake Problem, Chicken and Rabbit, Water Jugs).",
+  "placeholder": "e.g. Two Trains, Filling a Pool, Mixture Problem, Clock Hands, Handshake Problem...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Two Trains Approaching",
+      "tier": "plankton",
+      "aliases": [
+        "two trains",
+        "distance rate time",
+        "d = rt",
+        "train problem"
+      ],
+      "detail": "Train A leaves Chicago at 60 mph, Train B leaves NYC at 80 mph — add relative speeds!"
+    },
+    {
+      "canonical": "Filling a Pool",
+      "tier": "plankton",
+      "aliases": [
+        "work rate problem",
+        "pipes and cisterns",
+        "two pipes",
+        "combined work"
+      ],
+      "detail": "Pipe A fills in 3 hours, Pipe B in 6 hours — add their rates 1/3 + 1/6 = 1/2 (2 hours!)!"
+    },
+    {
+      "canonical": "Mixture Problem",
+      "tier": "plankton",
+      "aliases": [
+        "acid solution",
+        "saltwater mixture",
+        "concentration problem",
+        "alligation"
+      ],
+      "detail": "Mixing 20% and 50% solutions to hit a target concentration — weighted averages!"
+    },
+    {
+      "canonical": "Age Word Problem",
+      "tier": "plankton",
+      "aliases": [
+        "age problem",
+        "diophantus's riddle"
+      ],
+      "detail": "'In 5 years Alice will be twice as old as Bob' — age difference ALWAYS stays constant!"
+    },
+    {
+      "canonical": "Clock Hands Angle",
+      "tier": "plankton",
+      "aliases": [
+        "clock hands",
+        "clock problem",
+        "hands overlap"
+      ],
+      "detail": "Minute hand moves 6°/min, hour hand 0.5°/min — relative speed 5.5°/min (overlap every 65 5/11 min!)!"
+    },
+    {
+      "canonical": "Handshake Problem",
+      "tier": "plankton",
+      "aliases": [
+        "handshakes",
+        "party handshakes"
+      ],
+      "detail": "n people all shake hands once → n(n − 1)/2 = C(n, 2) handshakes!"
+    },
+    {
+      "canonical": "Chicken and Rabbit Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "chickens and rabbits",
+        "heads and legs",
+        "sunzi problem"
+      ],
+      "detail": "Classic 5th-century Chinese algebra staple: 35 heads and 94 legs — imagine every animal lifting 2 legs!"
+    },
+    {
+      "canonical": "Average Speed Trap",
+      "tier": "plankton",
+      "aliases": [
+        "round trip speed",
+        "harmonic mean speed"
+      ],
+      "detail": "Drive there at 30 mph, back at 60 mph — average speed is 40 mph (harmonic mean), NOT 45!"
+    },
+    {
+      "canonical": "River Current Problem",
+      "tier": "plankton",
+      "aliases": [
+        "upstream downstream",
+        "boat in a river",
+        "wind speed problem"
+      ],
+      "detail": "Downstream speed = b + c, upstream speed = b − c!"
+    },
+    {
+      "canonical": "Fencepost Problem",
+      "tier": "plankton",
+      "aliases": [
+        "planting trees",
+        "off by one",
+        "telegraph poles"
+      ],
+      "detail": "10 intervals of 10 meters need ELEVEN fenceposts, not ten!"
+    },
+    {
+      "canonical": "Coin / Change Problem",
+      "tier": "plankton",
+      "aliases": [
+        "coins problem",
+        "nickels and dimes"
+      ],
+      "detail": "Total coin count + total value gives a clean 2 × 2 linear system."
+    },
+    {
+      "canonical": "Percent Markup & Discount",
+      "tier": "plankton",
+      "aliases": [
+        "percentage change",
+        "successive discounts"
+      ],
+      "detail": "+20% followed by −20% lands at 96%, NOT 100%!"
+    },
+    {
+      "canonical": "Ladder Against a Wall",
+      "tier": "plankton",
+      "aliases": [
+        "sliding ladder"
+      ],
+      "detail": "Classic Pythagoras & calculus related-rates staple!"
+    },
+    {
+      "canonical": "Shadow / Flagpole Height",
+      "tier": "plankton",
+      "aliases": [
+        "shadow problem",
+        "similar triangles height"
+      ],
+      "detail": "Thales measured the Great Pyramid's height by comparing shadows!"
+    },
+    {
+      "canonical": "Fencing a Rectangular Pasture",
+      "tier": "plankton",
+      "aliases": [
+        "farmer's fence",
+        "maximize area"
+      ],
+      "detail": "Maximize enclosed area against a river barn wall using AM-GM or vertex of a parabola!"
+    },
+    {
+      "canonical": "Ant on a Box",
+      "tier": "too_clever",
+      "aliases": [
+        "spider and fly",
+        "ant on a cube"
+      ],
+      "detail": "Unfold the 3D rectangular prism into a flat 2D net so the shortest path becomes a straight line!"
+    },
+    {
+      "canonical": "Lily Pad Doubling",
+      "tier": "plankton",
+      "aliases": [
+        "exponential doubling",
+        "bacteria doubling"
+      ],
+      "detail": "Doubles every day and fills the pond on Day 30 — when was it HALF full? Day 29!"
+    },
+    {
+      "canonical": "Snail Climbing a Well",
+      "tier": "plankton",
+      "aliases": [
+        "frog in a well"
+      ],
+      "detail": "Climbs 3 ft by day, slips 2 ft at night — escapes on Day 8 of a 10-ft well, not Day 10!"
+    },
+    {
+      "canonical": "Water Jug Problem",
+      "tier": "plankton",
+      "aliases": [
+        "water jugs",
+        "die hard jug puzzle",
+        "3 and 5 gallon jugs"
+      ],
+      "detail": "Measure exactly 4L using a 3L and 5L jug — Bézout's Identity in disguise!"
+    },
+    {
+      "canonical": "Bridge and Torch Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "flashlight bridge",
+        "1 2 5 10 bridge"
+      ],
+      "detail": "Send the two slowest together (1+2, 1 back, 5+10, 2 back, 1+2 = 17 min, beating greedy 19!)!"
+    },
+    {
+      "canonical": "Wolf, Goat, and Cabbage",
+      "tier": "plankton",
+      "aliases": [
+        "river crossing",
+        "missionaries and cannibals"
+      ],
+      "detail": "Classic state-graph river-crossing puzzle (requires bringing the goat BACK once!)!"
+    },
+    {
+      "canonical": "Counterfeit Coin Weighing",
+      "tier": "too_clever",
+      "aliases": [
+        "12 coins puzzle",
+        "balance scale problem"
+      ],
+      "detail": "Each balance-scale weighing has 3 outcomes (<, =, >), so k weighings distinguish up to 3^k coins!"
+    },
+    {
+      "canonical": "Circular Track Runners",
+      "tier": "plankton",
+      "aliases": [
+        "runners meeting",
+        "lapping problem"
+      ],
+      "detail": "Two runners on a circular loop meet whenever their distance difference is a multiple of track length L!"
+    },
+    {
+      "canonical": "Escalator Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "moving walkway"
+      ],
+      "detail": "Classic AMC/AIME favorite: count steps while walking up vs running up to find hidden escalator length!"
+    },
+    {
+      "canonical": "Candle Burning Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "two candles"
+      ],
+      "detail": "Two candles of different heights and burn rates — when is one twice as tall as the other?"
+    },
+    {
+      "canonical": "Fly Between Two Trains",
+      "tier": "too_clever",
+      "aliases": [
+        "von neumann fly puzzle",
+        "bee between bikes"
+      ],
+      "detail": "Skip the infinite geometric series — just multiply fly speed × total collision time!"
+    },
+    {
+      "canonical": "Goat Tethered to a Barn",
+      "tier": "schooler",
+      "aliases": [
+        "grazing goat problem"
+      ],
+      "detail": "Rope wraps around corners of a rectangular barn (or inside a circular silo — transcendental equation!)!"
+    },
+    {
+      "canonical": "Mowing a Meadow",
+      "tier": "rare",
+      "aliases": [
+        "newton's cows and grass"
+      ],
+      "detail": "Isaac Newton's classic problem: grass keeps GROWING at a constant rate while cows eat it!"
+    },
+    {
+      "canonical": "100 Lightbulbs Locker Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "locker problem",
+        "100 lockers"
+      ],
+      "detail": "Toggle every k-th locker for k = 1..100 — ONLY perfect-square lockers remain open!"
+    },
+    {
+      "canonical": "Jeep / Desert Crossing Problem",
+      "tier": "deep_cut",
+      "aliases": [
+        "desert crossing",
+        "camel and bananas"
+      ],
+      "detail": "Leave fuel caches in the desert — maximum range grows like the Harmonic Series ½ H_n!"
+    },
+    {
+      "canonical": "Three-Body / Pursuit Curve Problem",
+      "tier": "krillion",
+      "aliases": [
+        "four bugs on a square",
+        "mice on a square"
+      ],
+      "detail": "Four bugs at corners of a unit square chase each other clockwise — each spirals a total distance of EXACTLY 1!"
+    }
+  ]
+}
