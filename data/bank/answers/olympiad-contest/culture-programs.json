@@ -1,0 +1,302 @@
+[
+  {
+    "canonical": "PROMYS Europe",
+    "tier": "rare",
+    "detail": "European branch of the PROMYS number-theory summer program at Oxford.",
+    "aliases": [
+      "promys oxford"
+    ],
+    "source": "https://www.promys-europe.org"
+  },
+  {
+    "canonical": "PROMYS India",
+    "tier": "rare",
+    "detail": "Indian branch of the PROMYS summer number-theory program.",
+    "aliases": [
+      "promys in india"
+    ],
+    "source": "https://promys.org/programs/promys-india/"
+  },
+  {
+    "canonical": "PROMYS Italia",
+    "tier": "deep_cut",
+    "detail": "Italian branch of the PROMYS mathematics program.",
+    "aliases": [
+      "promys italy"
+    ],
+    "source": "https://promysitalia.math.unipd.it/"
+  },
+  {
+    "canonical": "PROMYS for Teachers",
+    "tier": "deep_cut",
+    "detail": "PROMYS's summer mathematics program for secondary-school teachers.",
+    "aliases": [
+      "pft"
+    ],
+    "source": "https://promys.org/programs/for-teachers/"
+  },
+  {
+    "canonical": "PROMYS Pathways",
+    "tier": "deep_cut",
+    "detail": "PROMYS outreach program for Boston-area students.",
+    "aliases": [
+      "promys pathways"
+    ],
+    "source": "https://promys.org/programs/pathways/"
+  },
+  {
+    "canonical": "MathILy",
+    "tier": "schooler",
+    "detail": "Five-week residential summer mathematics program for talented high-school students.",
+    "aliases": [
+      "mathily"
+    ],
+    "source": "http://www.mathily.org/"
+  },
+  {
+    "canonical": "MathILy-Er",
+    "tier": "rare",
+    "detail": "MathILy variant for students not yet ready for the main MathILy program.",
+    "aliases": [
+      "mathily er"
+    ],
+    "source": "http://www.mathily.org/"
+  },
+  {
+    "canonical": "MathILy-EST",
+    "tier": "deep_cut",
+    "detail": "MathILy program for exceptional younger students.",
+    "aliases": [
+      "mathily est"
+    ],
+    "source": "http://www.mathily.org/"
+  },
+  {
+    "canonical": "MathPath",
+    "tier": "schooler",
+    "detail": "Residential summer mathematics camp for students ages 11-14.",
+    "aliases": [
+      "mathpath camp"
+    ],
+    "source": "https://www.mathpath.org/"
+  },
+  {
+    "canonical": "Mathroots",
+    "tier": "rare",
+    "detail": "MIT's summer program for mathematically talented students from underrepresented backgrounds.",
+    "aliases": [
+      "mit mathroots",
+      "√mathroots"
+    ],
+    "source": "https://mathroots.mit.edu/"
+  },
+  {
+    "canonical": "G2 Math Program",
+    "tier": "deep_cut",
+    "detail": "Girls Together mathematics program for high-school students.",
+    "aliases": [
+      "g2 girls together"
+    ],
+    "source": "https://www.g2mathprogram.org/"
+  },
+  {
+    "canonical": "SigmaCamp",
+    "tier": "rare",
+    "detail": "Math-and-science residential camp for students ages 12-16.",
+    "aliases": [
+      "sigma camp"
+    ],
+    "source": "https://sigmacamp.org/"
+  },
+  {
+    "canonical": "SigmaCamp Next",
+    "tier": "deep_cut",
+    "detail": "SigmaCamp program for students ages 14-17.",
+    "aliases": [
+      "sigma next"
+    ],
+    "source": "https://sigmacamp.org/"
+  },
+  {
+    "canonical": "Texas Honors Summer Math Camp",
+    "tier": "rare",
+    "detail": "Mathworks residential summer mathematics camp at Texas State University.",
+    "aliases": [
+      "HSSC",
+      "mathworks hsmc"
+    ],
+    "source": "https://www.txst.edu/mathworks/mathworks-camps/hsmc.html"
+  },
+  {
+    "canonical": "PZMC Number Theory Camp",
+    "tier": "rare",
+    "detail": "PZ Math Camp, a selective number-theory summer camp.",
+    "aliases": [
+      "PZMC",
+      "pz math camp"
+    ],
+    "source": "https://pzmath.com/pzmc/"
+  },
+  {
+    "canonical": "National Math Camps",
+    "tier": "deep_cut",
+    "detail": "Network of mathematics camps for students ages 11-14.",
+    "aliases": [
+      "nmc camps"
+    ],
+    "source": "https://nationalmathcamps.org/"
+  },
+  {
+    "canonical": "Math In the Mountains",
+    "tier": "deep_cut",
+    "detail": "Montana summer mathematics camp for ages 10-14.",
+    "aliases": [
+      "mim math camp"
+    ],
+    "source": "https://www.mathmountains.org/"
+  },
+  {
+    "canonical": "Math Circles of Chicago Summer Camps",
+    "tier": "deep_cut",
+    "detail": "Chicago math-circle summer camp programs.",
+    "aliases": [
+      "mc2 summer camps"
+    ],
+    "source": "https://www.mathcirclesofchicago.org/programs"
+  },
+  {
+    "canonical": "Bridge to Enter Advanced Mathematics",
+    "tier": "rare",
+    "detail": "BEAM's mathematics enrichment pathway, including summer programs for students.",
+    "aliases": [
+      "BEAM"
+    ],
+    "source": "https://www.beammath.org/"
+  },
+  {
+    "canonical": "AGAM Nebraska Cryptography Camp",
+    "tier": "deep_cut",
+    "detail": "University of Nebraska mathematics and cryptography camp.",
+    "aliases": [
+      "AGAM"
+    ],
+    "source": "http://www.math.unl.edu/programs/agam/"
+  },
+  {
+    "canonical": "All Girls/All Math",
+    "tier": "deep_cut",
+    "detail": "University of Nebraska-Lincoln summer mathematics camp for girls.",
+    "aliases": [
+      "AGAM all girls all math"
+    ],
+    "source": "https://math.unl.edu/agam"
+  },
+  {
+    "canonical": "Prove it! Math Academy",
+    "tier": "deep_cut",
+    "detail": "Former Colorado State summer academy focused on proof writing.",
+    "aliases": [
+      "prove it math academy"
+    ],
+    "source": "https://www.math.colostate.edu/~mbudge/prove-it-math-academy/"
+  },
+  {
+    "canonical": "Williams College Math Camp",
+    "tier": "deep_cut",
+    "detail": "Small summer mathematics camp at Williams College.",
+    "aliases": [
+      "WCMC"
+    ],
+    "source": "https://math.williams.edu/wcmc/"
+  },
+  {
+    "canonical": "Young Scholars Program in Discrete Mathematics",
+    "tier": "deep_cut",
+    "detail": "Rutgers summer program introducing high-school students to discrete mathematics.",
+    "aliases": [
+      "YSPDM"
+    ],
+    "source": "https://dimacs.rutgers.edu/archive/ysp/"
+  },
+  {
+    "canonical": "C&! Campersand",
+    "tier": "krillion",
+    "detail": "Albuquerque mathematics camp blending serious mathematics with camp culture.",
+    "aliases": [
+      "campersand"
+    ],
+    "source": "https://www.campersand.org/"
+  },
+  {
+    "canonical": "Maths Beyond Limits",
+    "tier": "rare",
+    "detail": "Polish international mathematics camp for talented secondary-school students.",
+    "aliases": [
+      "MBL"
+    ],
+    "source": "https://mathsbeyondlimits.eu/"
+  },
+  {
+    "canonical": "MathZoom",
+    "tier": "deep_cut",
+    "detail": "Summer mathematics camp and contest-preparation program founded by olympiad coaches.",
+    "aliases": [
+      "math zoom"
+    ],
+    "source": "https://www.mathzoom.org/"
+  },
+  {
+    "canonical": "IDEA MATH",
+    "tier": "rare",
+    "detail": "US contest-training program and summer camp founded by Zuming Feng.",
+    "aliases": [
+      "ideamath"
+    ],
+    "source": "https://ideamath.org/"
+  },
+  {
+    "canonical": "AlphaStar Summer Math Camp",
+    "tier": "deep_cut",
+    "detail": "Contest-mathematics summer camp run by AlphaStar Academy.",
+    "aliases": [
+      "alphastar camp"
+    ],
+    "source": "https://alphastar.academy/"
+  },
+  {
+    "canonical": "Areteem Summer Camp",
+    "tier": "deep_cut",
+    "detail": "Contest-mathematics summer camp run by Areteem Institute.",
+    "aliases": [
+      "areteem camp"
+    ],
+    "source": "https://areteem.org/summer-camps/"
+  },
+  {
+    "canonical": "CTY Mathematics",
+    "tier": "schooler",
+    "detail": "Johns Hopkins Center for Talented Youth mathematics courses and residential programs.",
+    "aliases": [
+      "cty"
+    ],
+    "source": "https://cty.jhu.edu/"
+  },
+  {
+    "canonical": "MIT PRIMES-USA",
+    "tier": "rare",
+    "detail": "MIT's year-round research and mentoring program for advanced high-school mathematicians.",
+    "aliases": [
+      "primes usa"
+    ],
+    "source": "https://math.mit.edu/research/highschool/primes/"
+  },
+  {
+    "canonical": "Mathworks Junior Summer Math Camp",
+    "tier": "deep_cut",
+    "detail": "Texas State Mathworks camp for younger students.",
+    "aliases": [
+      "JSMC"
+    ],
+    "source": "https://www.txst.edu/mathworks/mathworks-camps/jsmc.html"
+  }
+]

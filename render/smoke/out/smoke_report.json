@@ -1,0 +1,217 @@
+{
+ "blender_version_pinned": "4.5.16",
+ "gpus": [
+  "0, Tesla T4, 15360 MiB, 580.178.04",
+  "1, Tesla T4, 15360 MiB, 580.178.04"
+ ],
+ "nvidia_smi_ok": true,
+ "cpu_ram_disk": [
+  "4",
+  "Mem:              31           0          25           0           4          30",
+  "/dev/loop2       20G  128K   20G   1% /kaggle/working",
+  "overlay         8.0T  5.6T  2.5T  70% /"
+ ],
+ "blender_sha256_ok": true,
+ "blender_download_s": 2.4,
+ "blender_extract_rc": 0,
+ "blender_extract_s": 24.1,
+ "missing_libs_before": [],
+ "blender_runs": true,
+ "blender_version_line": "Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:31:21)",
+ "cycles": {
+  "OPTIX": {
+   "process_rc": 0,
+   "wall_s": 12.8,
+   "gpu_peak": {
+    "0": {
+     "util_pct": 98,
+     "mem_mib": 857
+    },
+    "1": {
+     "util_pct": 99,
+     "mem_mib": 809
+    }
+   },
+   "backend": "OPTIX",
+   "blender": "4.5.16 LTS",
+   "ok": false,
+   "all_devices": [
+    {
+     "name": "Tesla T4",
+     "type": "CUDA"
+    },
+    {
+     "name": "Tesla T4",
+     "type": "CUDA"
+    },
+    {
+     "name": "Intel Xeon CPU @ 2.00GHz",
+     "type": "CPU"
+    },
+    {
+     "name": "Tesla T4",
+     "type": "OPTIX"
+    },
+    {
+     "name": "Tesla T4",
+     "type": "OPTIX"
+    }
+   ],
+   "gpu_devices_enabled": [
+    "Tesla T4",
+    "Tesla T4"
+   ],
+   "denoiser": "OPTIX",
+   "frames": [
+    {
+     "frame": 0,
+     "seconds": 9.58,
+     "mean_rgb": null,
+     "ok": false,
+     "error": "RuntimeError('Error: Failed to create OptiX denoiser\\nError: Failed to create OptiX denoiser\\n')"
+    }
+   ],
+   "log_tail": [
+    "Fra:1 Mem:17.43M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure",
+    "Fra:1 Mem:17.43M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device",
+    "Fra:1 Mem:17.43M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Mesh | Computing normals",
+    "Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device",
+    "Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Objects Flags",
+    "Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Primitive Offsets",
+    "Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Images",
+    "Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Images | Loading sky_nishita",
+    "Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.43M, Peak:2.43M | Scene, ViewLayer | Updating Camera Volume",
+    "Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.43M, Peak:2.43M | Scene, ViewLayer | Updating Lookup Tables",
+    "Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.51M, Peak:2.51M | Scene, ViewLayer | Updating Lights",
+    "Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.51M, Peak:2.51M | Scene, ViewLayer | Updating Lights | Importance map",
+    "Fra:1 Mem:20.62M (Peak 44.46M) | Time:00:05.73 | Mem:3.51M, Peak:3.51M | Scene, ViewLayer | Updating Lights | Computing tree",
+    "Fra:1 Mem:20.62M (Peak 44.46M) | Time:00:05.73 | Mem:3.51M, Peak:3.51M | Scene, ViewLayer | Updating Integrator",
+    "Fra:1 Mem:20.62M (Peak 44.46M) | Time:00:05.73 | Mem:3.51M, Peak:3.51M | Scene, ViewLayer | Updating Film",
+    "Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.43M, Peak:3.51M | Scene, ViewLayer | Updating Lookup Tables",
+    "Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Updating Baking",
+    "Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Updating Device | Writing constant memory",
+    "Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)",
+    "Fra:1 Mem:28.63M (Peak 44.46M) | Time:00:05.75 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Sample 0/128",
+    "Fra:1 Mem:178.93M (Peak 178.93M) | Time:00:05.81 | Remaining:00:07.67 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Sample 1/128",
+    "Fra:1 Mem:178.94M (Peak 329.23M) | Time:00:06.17 | Remaining:00:07.27 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 7/128",
+    "Fra:1 Mem:178.95M (Peak 329.23M) | Time:00:06.63 | Remaining:00:04.78 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 20/128",
+    "Fra:1 Mem:178.95M (Peak 329.23M) | Time:00:07.22 | Remaining:00:02.91 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 43/128",
+    "Fra:1 Mem:178.95M (Peak 329.23M) | Time:00:07.76 | Remaining:00:02.01 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 64/128",
+    "Fra:1 Mem:178.95M (Peak 329.24M) | Time:00:08.24 | Remaining:00:01.49 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 80/128",
+    "Fra:1 Mem:178.95M (Peak 329.24M) | Time:00:08.66 | Remaining:00:00.97 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 96/128",
+    "Fra:1 Mem:178.95M (Peak 329.24M) | Time:00:09.03 | Remaining:00:00.46 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 112/128",
+    "Failed to create OptiX denoiser",
+    "",
+    "Refer to the Cycles GPU rendering documentation for possible solutions:",
+    "https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html",
+    "",
+    "E1130 01:52:40.074185    72 denoiser_gpu.cpp:123] GPU denoiser creation has failed.",
+    "Fra:1 Mem:392.53M (Peak 487.45M) | Time:00:09.57 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 128/128",
+    "Fra:1 Mem:392.53M (Peak 487.45M) | Time:00:09.57 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Failed to create OptiX denoiser",
+    "Error: Failed to create OptiX denoiser",
+    "Error: Failed to create OptiX denoiser",
+    "SMOKE_FRAME OPTIX 0 9.58s ok=False",
+    "SMOKE_BLENDER_JSON {\"backend\": \"OPTIX\", \"blender\": \"4.5.16 LTS\", \"ok\": false, \"all_devices\": [{\"name\": \"Tesla T4\", \"type\": \"CUDA\"}, {\"name\": \"Tesla T4\", \"type\": \"CUDA\"}, {\"name\": \"Intel Xeon CPU @ 2.00GHz\", \"type\": \"CPU\"}, {\"name\": \"Tesla T4\", \"type\": \"OPTIX\"}, {\"name\": \"Tesla T4\", \"type\": \"OPTIX\"}], \"gpu_devices_enabled\": [\"Tesla T4\", \"Tesla T4\"], \"denoiser\": \"OPTIX\", \"frames\": [{\"frame\": 0, \"seconds\": 9.58, \"mean_rgb\": null, \"ok\": false, \"error\": \"RuntimeError('Error: Failed to create OptiX denoiser\\\\nError: Failed to create OptiX denoiser\\\\n')\"}]}"
+   ],
+   "gpu_was_used": true
+  },
+  "CUDA": {
+   "process_rc": 0,
+   "wall_s": 15.9,
+   "gpu_peak": {
+    "0": {
+     "util_pct": 99,
+     "mem_mib": 851
+    },
+    "1": {
+     "util_pct": 99,
+     "mem_mib": 1667
+    }
+   },
+   "backend": "CUDA",
+   "blender": "4.5.16 LTS",
+   "ok": true,
+   "all_devices": [
+    {
+     "name": "Tesla T4",
+     "type": "CUDA"
+    },
+    {
+     "name": "Tesla T4",
+     "type": "CUDA"
+    },
+    {
+     "name": "Intel Xeon CPU @ 2.00GHz",
+     "type": "CPU"
+    },
+    {
+     "name": "Tesla T4",
+     "type": "OPTIX"
+    },
+    {
+     "name": "Tesla T4",
+     "type": "OPTIX"
+    }
+   ],
+   "gpu_devices_enabled": [
+    "Tesla T4",
+    "Tesla T4"
+   ],
+   "denoiser": "OPENIMAGEDENOISE",
+   "frames": [
+    {
+     "frame": 0,
+     "seconds": 5.39,
+     "mean_rgb": 0.7181,
+     "ok": true,
+     "error": null
+    },
+    {
+     "frame": 1,
+     "seconds": 4.55,
+     "mean_rgb": 0.7066,
+     "ok": true,
+     "error": null
+    },
+    {
+     "frame": 2,
+     "seconds": 4.38,
+     "mean_rgb": 0.6924,
+     "ok": true,
+     "error": null
+    }
+   ],
+   "gpu_was_used": true
+  }
+ },
+ "ffmpeg_path": "/usr/bin/ffmpeg",
+ "ffmpeg_version": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+ "ffmpeg_encoders": [
+  "libaom-av1",
+  "libsvtav1",
+  "libx264",
+  "libx264rgb",
+  "h264_nvenc",
+  "libx265",
+  "hevc_nvenc",
+  "libvpx-vp9"
+ ],
+ "polyhaven": {
+  "api": {
+   "status": 200,
+   "bytes": 29
+  },
+  "cdn": {
+   "status": 200,
+   "bytes": 305029
+  }
+ },
+ "verdict": {
+  "gpu_present": true,
+  "blender_ok": true,
+  "optix_ok": false,
+  "cuda_ok": true,
+  "ffmpeg_ok": true,
+  "assets_reachable": true
+ }
+}

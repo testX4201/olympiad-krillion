@@ -1,0 +1,18 @@
+{
+ "generatedAt": "2026-11-30T09:24:49.390097+00:00",
+ "promptCount": 36,
+ "totalAnswers": 3593,
+ "imoslProblemCount": 540,
+ "imoProblemCount": 396,
+ "usamoProblemCount": 295,
+ "imoGoldMedalistCount": 1512,
+ "imoEditionCount": 66,
+ "imoTeamFirstCountryCount": 12,
+ "imoPerfectScorerCount": 211,
+ "imoSpecialPrizeCount": 43,
+ "sources": [
+  "IMO Official Mirror (ryanbai1412/imo-mirror, MIT) — timeline, individual & country results, year statistics",
+  "Project Numina olympiads dataset — IMO Shortlist 2006–2023, IMO compendium & notes, USAMO",
+  "Curated Olympiad Bank — hand-written theorems, theory & culture prompts"
+ ]
+}

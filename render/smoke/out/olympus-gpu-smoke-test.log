@@ -1,0 +1,220 @@
+[{"stream_name":"stdout","time":0.86681695,"data":"\n"}
+,{"stream_name":"stdout","time":0.866860182,"data":"===== machine =====\n"}
+,{"stream_name":"stdout","time":0.910096137,"data":"0, Tesla T4, 15360 MiB, 580.178.04\n"}
+,{"stream_name":"stdout","time":0.910131517,"data":"1, Tesla T4, 15360 MiB, 580.178.04\n"}
+,{"stream_name":"stdout","time":0.910135592,"data":"\n"}
+,{"stream_name":"stdout","time":0.960214703,"data":"4\n"}
+,{"stream_name":"stdout","time":0.960239091,"data":"Mem:              31           0          25           0           4          30\n"}
+,{"stream_name":"stdout","time":0.960244208,"data":"/dev/loop2       20G  128K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":0.960248444,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":0.960252638,"data":"\n"}
+,{"stream_name":"stdout","time":0.960256518,"data":"\n"}
+,{"stream_name":"stdout","time":0.960260392,"data":"===== blender download + verify =====\n"}
+,{"stream_name":"stdout","time":3.371085655,"data":"{\"blender_version_pinned\": \"4.5.16\", \"blender_sha256_ok\": true, \"blender_download_s\": 2.4}\n"}
+,{"stream_name":"stdout","time":27.517835124,"data":"\n"}
+,{"stream_name":"stdout","time":27.517880168,"data":"===== blender shared libraries =====\n"}
+,{"stream_name":"stdout","time":27.554525929,"data":"missing: []\n"}
+,{"stream_name":"stdout","time":27.706915051,"data":"Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:31:21)\n"}
+,{"stream_name":"stdout","time":27.706940879,"data":"Blender 4.5.16 LTS\n"}
+,{"stream_name":"stdout","time":27.706946391,"data":"\tbuild date: 2026-11-10\n"}
+,{"stream_name":"stdout","time":27.706951194,"data":"\tbuild time: 01:31:21\n"}
+,{"stream_name":"stdout","time":27.706955515,"data":"\tbuild commit date: 2026-11-09\n"}
+,{"stream_name":"stdout","time":27.706959986,"data":"\tbuild commit time: 14:39\n"}
+,{"stream_name":"stdout","time":27.706964649,"data":"\tbuild hash: 3f6797307da5\n"}
+,{"stream_name":"stdout","time":27.706969233,"data":"\tbuild branch: blender-v4.5-release\n"}
+,{"stream_name":"stdout","time":27.706973549,"data":"\tbuild platform: Linux\n"}
+,{"stream_name":"stdout","time":27.706978017,"data":"\tbuild type: Release\n"}
+,{"stream_name":"stdout","time":27.706982459,"data":"\tbuild c flags:  -Wall -Werror=implicit-function-declaration -Wstrict-prototypes -Werror=return-type -Werro\n"}
+,{"stream_name":"stdout","time":27.707098793,"data":"\n"}
+,{"stream_name":"stdout","time":27.707124847,"data":"===== cycles render on OPTIX =====\n"}
+,{"stream_name":"stdout","time":40.470758941,"data":"{\n"}
+,{"stream_name":"stdout","time":40.470799537,"data":" \"process_rc\": 0,\n"}
+,{"stream_name":"stdout","time":40.470805162,"data":" \"wall_s\": 12.8,\n"}
+,{"stream_name":"stdout","time":40.470809715,"data":" \"gpu_peak\": {\n"}
+,{"stream_name":"stdout","time":40.470814708,"data":"  \"0\": {\n"}
+,{"stream_name":"stdout","time":40.47081997,"data":"   \"util_pct\": 98,\n"}
+,{"stream_name":"stdout","time":40.470825013,"data":"   \"mem_mib\": 857\n"}
+,{"stream_name":"stdout","time":40.470829855,"data":"  },\n"}
+,{"stream_name":"stdout","time":40.470834021,"data":"  \"1\": {\n"}
+,{"stream_name":"stdout","time":40.47083817,"data":"   \"util_pct\": 99,\n"}
+,{"stream_name":"stdout","time":40.470842255,"data":"   \"mem_mib\": 809\n"}
+,{"stream_name":"stdout","time":40.470846968,"data":"  }\n"}
+,{"stream_name":"stdout","time":40.470850941,"data":" },\n"}
+,{"stream_name":"stdout","time":40.470855022,"data":" \"backend\": \"OPTIX\",\n"}
+,{"stream_name":"stdout","time":40.470873988,"data":" \"blender\": \"4.5.16 LTS\",\n"}
+,{"stream_name":"stdout","time":40.470881647,"data":" \"ok\": false,\n"}
+,{"stream_name":"stdout","time":40.470884043,"data":" \"all_devices\": [\n"}
+,{"stream_name":"stdout","time":40.47088635,"data":"  {\n"}
+,{"stream_name":"stdout","time":40.470888585,"data":"   \"name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":40.470890901,"data":"   \"type\": \"CUDA\"\n"}
+,{"stream_name":"stdout","time":40.470893852,"data":"  },\n"}
+,{"stream_name":"stdout","time":40.470908721,"data":"  {\n"}
+,{"stream_name":"stdout","time":40.470912698,"data":"   \"name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":40.470916594,"data":"   \"type\": \"CUDA\"\n"}
+,{"stream_name":"stdout","time":40.470920241,"data":"  },\n"}
+,{"stream_name":"stdout","time":40.470924008,"data":"  {\n"}
+,{"stream_name":"stdout","time":40.470927713,"data":"   \"name\": \"Intel Xeon CPU @ 2.00GHz\",\n"}
+,{"stream_name":"stdout","time":40.47093119,"data":"   \"type\": \"CPU\"\n"}
+,{"stream_name":"stdout","time":40.470934494,"data":"  },\n"}
+,{"stream_name":"stdout","time":40.470937618,"data":"  {\n"}
+,{"stream_name":"stdout","time":40.470940735,"data":"   \"name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":40.470944065,"data":"   \"type\": \"OPTIX\"\n"}
+,{"stream_name":"stdout","time":40.47094724,"data":"  },\n"}
+,{"stream_name":"stdout","time":40.470950311,"data":"  {\n"}
+,{"stream_name":"stdout","time":40.470953385,"data":"   \"name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":40.470956618,"data":"   \"type\": \"OPTIX\"\n"}
+,{"stream_name":"stdout","time":40.470959848,"data":"  }\n"}
+,{"stream_name":"stdout","time":40.470962952,"data":" ],\n"}
+,{"stream_name":"stdout","time":40.470966051,"data":" \"gpu_devices_enabled\": [\n"}
+,{"stream_name":"stdout","time":40.470969215,"data":"  \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":40.470972418,"data":"  \"Tesla T4\"\n"}
+,{"stream_name":"stdout","time":40.470975622,"data":" ],\n"}
+,{"stream_name":"stdout","time":40.470978678,"data":" \"denoiser\": \"OPTIX\",\n"}
+,{"stream_name":"stdout","time":40.470983812,"data":" \"frames\": [\n"}
+,{"stream_name":"stdout","time":40.471006188,"data":"  {\n"}
+,{"stream_name":"stdout","time":40.471010367,"data":"   \"frame\": 0,\n"}
+,{"stream_name":"stdout","time":40.47101421,"data":"   \"seconds\": 9.58,\n"}
+,{"stream_name":"stdout","time":40.471018225,"data":"   \"mean_rgb\": null,\n"}
+,{"stream_name":"stdout","time":40.471022255,"data":"   \"ok\": false,\n"}
+,{"stream_name":"stdout","time":40.471025625,"data":"   \"error\": \"RuntimeError('Error: Failed to create OptiX denoiser\\\\nError: Failed to create OptiX denoiser\\\\n')\"\n"}
+,{"stream_name":"stdout","time":40.471029452,"data":"  }\n"}
+,{"stream_name":"stdout","time":40.471032592,"data":" ],\n"}
+,{"stream_name":"stdout","time":40.471035713,"data":" \"log_tail\": [\n"}
+,{"stream_name":"stdout","time":40.471039028,"data":"  \"Fra:1 Mem:17.43M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure\",\n"}
+,{"stream_name":"stdout","time":40.471042807,"data":"  \"Fra:1 Mem:17.43M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device\",\n"}
+,{"stream_name":"stdout","time":40.471046484,"data":"  \"Fra:1 Mem:17.43M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Mesh | Computing normals\",\n"}
+,{"stream_name":"stdout","time":40.47106674,"data":"  \"Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device\",\n"}
+,{"stream_name":"stdout","time":40.471070475,"data":"  \"Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Objects Flags\",\n"}
+,{"stream_name":"stdout","time":40.471074014,"data":"  \"Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Primitive Offsets\",\n"}
+,{"stream_name":"stdout","time":40.471079573,"data":"  \"Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Images\",\n"}
+,{"stream_name":"stdout","time":40.471085973,"data":"  \"Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Images | Loading sky_nishita\",\n"}
+,{"stream_name":"stdout","time":40.471100127,"data":"  \"Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.43M, Peak:2.43M | Scene, ViewLayer | Updating Camera Volume\",\n"}
+,{"stream_name":"stdout","time":40.471106084,"data":"  \"Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.43M, Peak:2.43M | Scene, ViewLayer | Updating Lookup Tables\",\n"}
+,{"stream_name":"stdout","time":40.471110255,"data":"  \"Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.51M, Peak:2.51M | Scene, ViewLayer | Updating Lights\",\n"}
+,{"stream_name":"stdout","time":40.471114879,"data":"  \"Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.51M, Peak:2.51M | Scene, ViewLayer | Updating Lights | Importance map\",\n"}
+,{"stream_name":"stdout","time":40.471128592,"data":"  \"Fra:1 Mem:20.62M (Peak 44.46M) | Time:00:05.73 | Mem:3.51M, Peak:3.51M | Scene, ViewLayer | Updating Lights | Computing tree\",\n"}
+,{"stream_name":"stdout","time":40.47113224,"data":"  \"Fra:1 Mem:20.62M (Peak 44.46M) | Time:00:05.73 | Mem:3.51M, Peak:3.51M | Scene, ViewLayer | Updating Integrator\",\n"}
+,{"stream_name":"stdout","time":40.471135663,"data":"  \"Fra:1 Mem:20.62M (Peak 44.46M) | Time:00:05.73 | Mem:3.51M, Peak:3.51M | Scene, ViewLayer | Updating Film\",\n"}
+,{"stream_name":"stdout","time":40.471139215,"data":"  \"Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.43M, Peak:3.51M | Scene, ViewLayer | Updating Lookup Tables\",\n"}
+,{"stream_name":"stdout","time":40.471142736,"data":"  \"Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Updating Baking\",\n"}
+,{"stream_name":"stdout","time":40.471146282,"data":"  \"Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Updating Device | Writing constant memory\",\n"}
+,{"stream_name":"stdout","time":40.471149909,"data":"  \"Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)\",\n"}
+,{"stream_name":"stdout","time":40.471153716,"data":"  \"Fra:1 Mem:28.63M (Peak 44.46M) | Time:00:05.75 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Sample 0/128\",\n"}
+,{"stream_name":"stdout","time":40.471157239,"data":"  \"Fra:1 Mem:178.93M (Peak 178.93M) | Time:00:05.81 | Remaining:00:07.67 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Sample 1/128\",\n"}
+,{"stream_name":"stdout","time":40.471160904,"data":"  \"Fra:1 Mem:178.94M (Peak 329.23M) | Time:00:06.17 | Remaining:00:07.27 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 7/128\",\n"}
+,{"stream_name":"stdout","time":40.471164598,"data":"  \"Fra:1 Mem:178.95M (Peak 329.23M) | Time:00:06.63 | Remaining:00:04.78 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 20/128\",\n"}
+,{"stream_name":"stdout","time":40.471168227,"data":"  \"Fra:1 Mem:178.95M (Peak 329.23M) | Time:00:07.22 | Remaining:00:02.91 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 43/128\",\n"}
+,{"stream_name":"stdout","time":40.471177389,"data":"  \"Fra:1 Mem:178.95M (Peak 329.23M) | Time:00:07.76 | Remaining:00:02.01 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 64/128\",\n"}
+,{"stream_name":"stdout","time":40.471184838,"data":"  \"Fra:1 Mem:178.95M (Peak 329.24M) | Time:00:08.24 | Remaining:00:01.49 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 80/128\",\n"}
+,{"stream_name":"stdout","time":40.471200128,"data":"  \"Fra:1 Mem:178.95M (Peak 329.24M) | Time:00:08.66 | Remaining:00:00.97 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 96/128\",\n"}
+,{"stream_name":"stdout","time":40.471204358,"data":"  \"Fra:1 Mem:178.95M (Peak 329.24M) | Time:00:09.03 | Remaining:00:00.46 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 112/128\",\n"}
+,{"stream_name":"stdout","time":40.471208674,"data":"  \"Failed to create OptiX denoiser\",\n"}
+,{"stream_name":"stdout","time":40.471212554,"data":"  \"\",\n"}
+,{"stream_name":"stdout","time":40.471216148,"data":"  \"Refer to the Cycles GPU rendering documentation for possible solutions:\",\n"}
+,{"stream_name":"stdout","time":40.471219609,"data":"  \"https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html\",\n"}
+,{"stream_name":"stdout","time":40.471223006,"data":"  \"\",\n"}
+,{"stream_name":"stdout","time":40.471226096,"data":"  \"E1130 01:52:40.074185    72 denoiser_gpu.cpp:123] GPU denoiser creation has failed.\",\n"}
+,{"stream_name":"stdout","time":40.471229667,"data":"  \"Fra:1 Mem:392.53M (Peak 487.45M) | Time:00:09.57 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 128/128\",\n"}
+,{"stream_name":"stdout","time":40.471233151,"data":"  \"Fra:1 Mem:392.53M (Peak 487.45M) | Time:00:09.57 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Failed to create OptiX denoiser\",\n"}
+,{"stream_name":"stdout","time":40.471236801,"data":"  \"Error: Failed to create OptiX denoiser\",\n"}
+,{"stream_name":"stdout","time":40.471240202,"data":"  \"Error: Failed to create OptiX denoiser\",\n"}
+,{"stream_name":"stdout","time":40.47124354,"data":"  \"SMOKE_FRAME OPTIX 0 9.58s ok=False\",\n"}
+,{"stream_name":"stdout","time":40.471251221,"data":"  \"SMOKE_BLENDER_JSON {\\\"backend\\\": \\\"OPTIX\\\", \\\"blender\\\": \\\"4.5.16 LTS\\\", \\\"ok\\\": false, \\\"all_devices\\\": [{\\\"name\\\": \\\"Tesla T4\\\", \\\"type\\\": \\\"CUDA\\\"}, {\\\"name\\\": \\\"Tesla T4\\\", \\\"type\\\": \\\"CUDA\\\"}, {\\\"name\\\": \\\"Intel Xeon CPU @ 2.00GHz\\\", \\\"type\\\": \\\"CPU\\\"}, {\\\"name\\\": \\\"Tesla T4\\\", \\\"type\\\": \\\"OPTIX\\\"}, {\\\"name\\\": \\\"Tesla T4\\\", \\\"type\\\": \\\"OPTIX\\\"}], \\\"gpu_devices_enabled\\\": [\\\"Tesla T4\\\", \\\"Tesla T4\\\"], \\\"denoiser\\\": \\\"OPTIX\\\", \\\"frames\\\": [{\\\"frame\\\": 0, \\\"seconds\\\": 9.58, \\\"mean_rgb\\\": null, \\\"ok\\\": false, \\\"error\\\": \\\"RuntimeError('Error: Failed to create OptiX denoiser\\\\\\\\nError: Failed to create OptiX denoiser\\\\\\\\n')\\\"}]}\"\n"}
+,{"stream_name":"stdout","time":40.471266783,"data":" ],\n"}
+,{"stream_name":"stdout","time":40.471271564,"data":" \"gpu_was_used\": true\n"}
+,{"stream_name":"stdout","time":40.471309145,"data":"}\n"}
+,{"stream_name":"stdout","time":40.471313226,"data":"\n"}
+,{"stream_name":"stdout","time":40.4713166,"data":"===== cycles render on CUDA =====\n"}
+,{"stream_name":"stdout","time":56.346171834,"data":"{\n"}
+,{"stream_name":"stdout","time":56.346207803,"data":" \"process_rc\": 0,\n"}
+,{"stream_name":"stdout","time":56.346212628,"data":" \"wall_s\": 15.9,\n"}
+,{"stream_name":"stdout","time":56.346222587,"data":" \"gpu_peak\": {\n"}
+,{"stream_name":"stdout","time":56.346225847,"data":"  \"0\": {\n"}
+,{"stream_name":"stdout","time":56.346238997,"data":"   \"util_pct\": 99,\n"}
+,{"stream_name":"stdout","time":56.346241582,"data":"   \"mem_mib\": 851\n"}
+,{"stream_name":"stdout","time":56.346244061,"data":"  },\n"}
+,{"stream_name":"stdout","time":56.346246393,"data":"  \"1\": {\n"}
+,{"stream_name":"stdout","time":56.346249114,"data":"   \"util_pct\": 99,\n"}
+,{"stream_name":"stdout","time":56.346251501,"data":"   \"mem_mib\": 1667\n"}
+,{"stream_name":"stdout","time":56.3462539,"data":"  }\n"}
+,{"stream_name":"stdout","time":56.346256183,"data":" },\n"}
+,{"stream_name":"stdout","time":56.346258538,"data":" \"backend\": \"CUDA\",\n"}
+,{"stream_name":"stdout","time":56.346261019,"data":" \"blender\": \"4.5.16 LTS\",\n"}
+,{"stream_name":"stdout","time":56.346263541,"data":" \"ok\": true,\n"}
+,{"stream_name":"stdout","time":56.346265886,"data":" \"all_devices\": [\n"}
+,{"stream_name":"stdout","time":56.346268374,"data":"  {\n"}
+,{"stream_name":"stdout","time":56.346270652,"data":"   \"name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":56.346301737,"data":"   \"type\": \"CUDA\"\n"}
+,{"stream_name":"stdout","time":56.346309622,"data":"  },\n"}
+,{"stream_name":"stdout","time":56.346313287,"data":"  {\n"}
+,{"stream_name":"stdout","time":56.346316598,"data":"   \"name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":56.346320129,"data":"   \"type\": \"CUDA\"\n"}
+,{"stream_name":"stdout","time":56.34632359,"data":"  },\n"}
+,{"stream_name":"stdout","time":56.346326981,"data":"  {\n"}
+,{"stream_name":"stdout","time":56.346330374,"data":"   \"name\": \"Intel Xeon CPU @ 2.00GHz\",\n"}
+,{"stream_name":"stdout","time":56.346333949,"data":"   \"type\": \"CPU\"\n"}
+,{"stream_name":"stdout","time":56.34633742,"data":"  },\n"}
+,{"stream_name":"stdout","time":56.346340776,"data":"  {\n"}
+,{"stream_name":"stdout","time":56.346344003,"data":"   \"name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":56.346347606,"data":"   \"type\": \"OPTIX\"\n"}
+,{"stream_name":"stdout","time":56.346351087,"data":"  },\n"}
+,{"stream_name":"stdout","time":56.346354534,"data":"  {\n"}
+,{"stream_name":"stdout","time":56.346363655,"data":"   \"name\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":56.346366342,"data":"   \"type\": \"OPTIX\"\n"}
+,{"stream_name":"stdout","time":56.346368851,"data":"  }\n"}
+,{"stream_name":"stdout","time":56.346371124,"data":" ],\n"}
+,{"stream_name":"stdout","time":56.346373417,"data":" \"gpu_devices_enabled\": [\n"}
+,{"stream_name":"stdout","time":56.346375853,"data":"  \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":56.346378255,"data":"  \"Tesla T4\"\n"}
+,{"stream_name":"stdout","time":56.346380592,"data":" ],\n"}
+,{"stream_name":"stdout","time":56.34638289,"data":" \"denoiser\": \"OPENIMAGEDENOISE\",\n"}
+,{"stream_name":"stdout","time":56.346385397,"data":" \"frames\": [\n"}
+,{"stream_name":"stdout","time":56.346387772,"data":"  {\n"}
+,{"stream_name":"stdout","time":56.346390073,"data":"   \"frame\": 0,\n"}
+,{"stream_name":"stdout","time":56.346392459,"data":"   \"seconds\": 5.39,\n"}
+,{"stream_name":"stdout","time":56.346394882,"data":"   \"mean_rgb\": 0.7181,\n"}
+,{"stream_name":"stdout","time":56.346397413,"data":"   \"ok\": true,\n"}
+,{"stream_name":"stdout","time":56.346411589,"data":"   \"error\": null\n"}
+,{"stream_name":"stdout","time":56.346413846,"data":"  },\n"}
+,{"stream_name":"stdout","time":56.346415995,"data":"  {\n"}
+,{"stream_name":"stdout","time":56.346418122,"data":"   \"frame\": 1,\n"}
+,{"stream_name":"stdout","time":56.346423873,"data":"   \"seconds\": 4.55,\n"}
+,{"stream_name":"stdout","time":56.346426165,"data":"   \"mean_rgb\": 0.7066,\n"}
+,{"stream_name":"stdout","time":56.346428403,"data":"   \"ok\": true,\n"}
+,{"stream_name":"stdout","time":56.346430602,"data":"   \"error\": null\n"}
+,{"stream_name":"stdout","time":56.346432826,"data":"  },\n"}
+,{"stream_name":"stdout","time":56.346434973,"data":"  {\n"}
+,{"stream_name":"stdout","time":56.346437175,"data":"   \"frame\": 2,\n"}
+,{"stream_name":"stdout","time":56.346439371,"data":"   \"seconds\": 4.38,\n"}
+,{"stream_name":"stdout","time":56.346441584,"data":"   \"mean_rgb\": 0.6924,\n"}
+,{"stream_name":"stdout","time":56.346443793,"data":"   \"ok\": true,\n"}
+,{"stream_name":"stdout","time":56.346463837,"data":"   \"error\": null\n"}
+,{"stream_name":"stdout","time":56.346466363,"data":"  }\n"}
+,{"stream_name":"stdout","time":56.346472215,"data":" ],\n"}
+,{"stream_name":"stdout","time":56.346474572,"data":" \"gpu_was_used\": true\n"}
+,{"stream_name":"stdout","time":56.346477079,"data":"}\n"}
+,{"stream_name":"stdout","time":56.346479378,"data":"\n"}
+,{"stream_name":"stdout","time":56.346481695,"data":"===== ffmpeg =====\n"}
+,{"stream_name":"stdout","time":56.949752099,"data":"ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers\n"}
+,{"stream_name":"stdout","time":56.949787964,"data":"libaom-av1\n"}
+,{"stream_name":"stdout","time":56.949792746,"data":"libsvtav1\n"}
+,{"stream_name":"stdout","time":56.949796248,"data":"libx264\n"}
+,{"stream_name":"stdout","time":56.949799666,"data":"libx264rgb\n"}
+,{"stream_name":"stdout","time":56.949803115,"data":"h264_nvenc\n"}
+,{"stream_name":"stdout","time":56.949806417,"data":"libx265\n"}
+,{"stream_name":"stdout","time":56.949811724,"data":"hevc_nvenc\n"}
+,{"stream_name":"stdout","time":56.949819135,"data":"libvpx-vp9\n"}
+,{"stream_name":"stdout","time":56.949821602,"data":"\n"}
+,{"stream_name":"stdout","time":56.949823875,"data":"\n"}
+,{"stream_name":"stdout","time":56.949826196,"data":"===== poly haven reachability =====\n"}
+,{"stream_name":"stdout","time":57.06960242,"data":"{\"api\": {\"status\": 200, \"bytes\": 29}, \"cdn\": {\"status\": 200, \"bytes\": 305029}}\n"}
+,{"stream_name":"stdout","time":57.070097697,"data":"\n"}
+,{"stream_name":"stdout","time":57.070110242,"data":"===== report =====\n"}
+,{"stream_name":"stdout","time":57.070329513,"data":"SMOKE_REPORT_JSON {\"blender_version_pinned\": \"4.5.16\", \"gpus\": [\"0, Tesla T4, 15360 MiB, 580.178.04\", \"1, Tesla T4, 15360 MiB, 580.178.04\"], \"nvidia_smi_ok\": true, \"cpu_ram_disk\": [\"4\", \"Mem:              31           0          25           0           4          30\", \"/dev/loop2       20G  128K   20G   1% /kaggle/working\", \"overlay         8.0T  5.6T  2.5T  70% /\"], \"blender_sha256_ok\": true, \"blender_download_s\": 2.4, \"blender_extract_rc\": 0, \"blender_extract_s\": 24.1, \"missing_libs_before\": [], \"blender_runs\": true, \"blender_version_line\": \"Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:31:21)\", \"cycles\": {\"OPTIX\": {\"process_rc\": 0, \"wall_s\": 12.8, \"gpu_peak\": {\"0\": {\"util_pct\": 98, \"mem_mib\": 857}, \"1\": {\"util_pct\": 99, \"mem_mib\": 809}}, \"backend\": \"OPTIX\", \"blender\": \"4.5.16 LTS\", \"ok\": false, \"all_devices\": [{\"name\": \"Tesla T4\", \"type\": \"CUDA\"}, {\"name\": \"Tesla T4\", \"type\": \"CUDA\"}, {\"name\": \"Intel Xeon CPU @ 2.00GHz\", \"type\": \"CPU\"}, {\"name\": \"Tesla T4\", \"type\": \"OPTIX\"}, {\"name\": \"Tesla T4\", \"type\": \"OPTIX\"}], \"gpu_devices_enabled\": [\"Tesla T4\", \"Tesla T4\"], \"denoiser\": \"OPTIX\", \"frames\": [{\"frame\": 0, \"seconds\": 9.58, \"mean_rgb\": null, \"ok\": false, \"error\": \"RuntimeError('Error: Failed to create OptiX denoiser\\\\nError: Failed to create OptiX denoiser\\\\n')\"}], \"log_tail\": [\"Fra:1 Mem:17.43M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure\", \"Fra:1 Mem:17.43M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device\", \"Fra:1 Mem:17.43M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Mesh | Computing normals\", \"Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.51 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device\", \"Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Objects Flags\", \"Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Primitive Offsets\", \"Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Images\", \"Fra:1 Mem:18.60M (Peak 44.46M) | Time:00:05.52 | Mem:1.43M, Peak:1.43M | Scene, ViewLayer | Updating Images | Loading sky_nishita\", \"Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.43M, Peak:2.43M | Scene, ViewLayer | Updating Camera Volume\", \"Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.43M, Peak:2.43M | Scene, ViewLayer | Updating Lookup Tables\", \"Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.51M, Peak:2.51M | Scene, ViewLayer | Updating Lights\", \"Fra:1 Mem:19.62M (Peak 44.46M) | Time:00:05.72 | Mem:2.51M, Peak:2.51M | Scene, ViewLayer | Updating Lights | Importance map\", \"Fra:1 Mem:20.62M (Peak 44.46M) | Time:00:05.73 | Mem:3.51M, Peak:3.51M | Scene, ViewLayer | Updating Lights | Computing tree\", \"Fra:1 Mem:20.62M (Peak 44.46M) | Time:00:05.73 | Mem:3.51M, Peak:3.51M | Scene, ViewLayer | Updating Integrator\", \"Fra:1 Mem:20.62M (Peak 44.46M) | Time:00:05.73 | Mem:3.51M, Peak:3.51M | Scene, ViewLayer | Updating Film\", \"Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.43M, Peak:3.51M | Scene, ViewLayer | Updating Lookup Tables\", \"Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Updating Baking\", \"Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Updating Device | Writing constant memory\", \"Fra:1 Mem:20.63M (Peak 44.46M) | Time:00:05.73 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)\", \"Fra:1 Mem:28.63M (Peak 44.46M) | Time:00:05.75 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Sample 0/128\", \"Fra:1 Mem:178.93M (Peak 178.93M) | Time:00:05.81 | Remaining:00:07.67 | Mem:3.52M, Peak:3.52M | Scene, ViewLayer | Sample 1/128\", \"Fra:1 Mem:178.94M (Peak 329.23M) | Time:00:06.17 | Remaining:00:07.27 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 7/128\", \"Fra:1 Mem:178.95M (Peak 329.23M) | Time:00:06.63 | Remaining:00:04.78 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 20/128\", \"Fra:1 Mem:178.95M (Peak 329.23M) | Time:00:07.22 | Remaining:00:02.91 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 43/128\", \"Fra:1 Mem:178.95M (Peak 329.23M) | Time:00:07.76 | Remaining:00:02.01 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 64/128\", \"Fra:1 Mem:178.95M (Peak 329.24M) | Time:00:08.24 | Remaining:00:01.49 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 80/128\", \"Fra:1 Mem:178.95M (Peak 329.24M) | Time:00:08.66 | Remaining:00:00.97 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 96/128\", \"Fra:1 Mem:178.95M (Peak 329.24M) | Time:00:09.03 | Remaining:00:00.46 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 112/128\", \"Failed to create OptiX denoiser\", \"\", \"Refer to the Cycles GPU rendering documentation for possible solutions:\", \"https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html\", \"\", \"E1130 01:52:40.074185    72 denoiser_gpu.cpp:123] GPU denoiser creation has failed.\", \"Fra:1 Mem:392.53M (Peak 487.45M) | Time:00:09.57 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Sample 128/128\", \"Fra:1 Mem:392.53M (Peak 487.45M) | Time:00:09.57 | Mem:3.52M, Peak:153.81M | Scene, ViewLayer | Failed to create OptiX denoiser\", \"Error: Failed to create OptiX denoiser\", \"Error: Failed to create OptiX denoiser\", \"SMOKE_FRAME OPTIX 0 9.58s ok=False\", \"SMOKE_BLENDER_JSON {\\\"backend\\\": \\\"OPTIX\\\", \\\"blender\\\": \\\"4.5.16 LTS\\\", \\\"ok\\\": false, \\\"all_devices\\\": [{\\\"name\\\": \\\"Tesla T4\\\", \\\"type\\\": \\\"CUDA\\\"}, {\\\"name\\\": \\\"Tesla T4\\\", \\\"type\\\": \\\"CUDA\\\"}, {\\\"name\\\": \\\"Intel Xeon CPU @ 2.00GHz\\\", \\\"type\\\": \\\"CPU\\\"}, {\\\"name\\\": \\\"Tesla T4\\\", \\\"type\\\": \\\"OPTIX\\\"}, {\\\"name\\\": \\\"Tesla T4\\\", \\\"type\\\": \\\"OPTIX\\\"}], \\\"gpu_devices_enabled\\\": [\\\"Tesla T4\\\", \\\"Tesla T4\\\"], \\\"denoiser\\\": \\\"OPTIX\\\", \\\"frames\\\": [{\\\"frame\\\": 0, \\\"seconds\\\": 9.58, \\\"mean_rgb\\\": null, \\\"ok\\\": false, \\\"error\\\": \\\"RuntimeError('Error: Failed to create OptiX denoiser\\\\\\\\nError: Failed to create OptiX denoiser\\\\\\\\n')\\\"}]}\"], \"gpu_was_used\": true}, \"CUDA\": {\"process_rc\": 0, \"wall_s\": 15.9, \"gpu_peak\": {\"0\": {\"util_pct\": 99, \"mem_mib\": 851}, \"1\": {\"util_pct\": 99, \"mem_mib\": 1667}}, \"backend\": \"CUDA\", \"blender\": \"4.5.16 LTS\", \"ok\": true, \"all_devices\": [{\"name\": \"Tesla T4\", \"type\": \"CUDA\"}, {\"name\": \"Tesla T4\", \"type\": \"CUDA\"}, {\"name\": \"Intel Xeon CPU @ 2.00GHz\", \"type\": \"CPU\"}, {\"name\": \"Tesla T4\", \"type\": \"OPTIX\"}, {\"name\": \"Tesla T4\", \"type\": \"OPTIX\"}], \"gpu_devices_enabled\": [\"Tesla T4\", \"Tesla T4\"], \"denoiser\": \"OPENIMAGEDENOISE\", \"frames\": [{\"frame\": 0, \"seconds\": 5.39, \"mean_rgb\": 0.7181, \"ok\": true, \"error\": null}, {\"frame\": 1, \"seconds\": 4.55, \"mean_rgb\": 0.7066, \"ok\": true, \"error\": null}, {\"frame\": 2, \"seconds\": 4.38, \"mean_rgb\": 0.6924, \"ok\": true, \"error\": null}], \"gpu_was_used\": true}}, \"ffmpeg_path\": \"/usr/bin/ffmpeg\", \"ffmpeg_version\": \"ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers\", \"ffmpeg_encoders\": [\"libaom-av1\", \"libsvtav1\", \"libx264\", \"libx264rgb\", \"h264_nvenc\", \"libx265\", \"hevc_nvenc\", \"libvpx-vp9\"], \"polyhaven\": {\"api\": {\"status\": 200, \"bytes\": 29}, \"cdn\": {\"status\": 200, \"bytes\": 305029}}, \"verdict\": {\"gpu_present\": true, \"blender_ok\": true, \"optix_ok\": false, \"cuda_ok\": true, \"ffmpeg_ok\": true, \"assets_reachable\": true}}\n"}
+,{"stream_name":"stderr","time":59.339227883,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":59.339258081,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":59.660089535,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":59.660115337,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":61.268254058,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":62.294785616,"data":"[NbConvertApp] Writing 326036 bytes to __results__.html\n"}
+]

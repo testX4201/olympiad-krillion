@@ -1,0 +1,108 @@
+{"ts":"2026-11-30T09:42:59.105Z","who":"usamo-a","prompt":"geo-theorem","input":"Pythagorean theorem","status":"accepted","canonical":"Pythagorean Theorem","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:02.192Z","who":"usamo-a","prompt":"geo-theorem","input":"Ptolemy's theorem","status":"accepted","canonical":"Ptolemy's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:02.420Z","who":"usamo-a","prompt":"geo-theorem","input":"Ceva's theorem","status":"accepted","canonical":"Ceva's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:02.668Z","who":"usamo-a","prompt":"geo-theorem","input":"Menelaus's theorem","status":"accepted","canonical":"Menelaus's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:02.928Z","who":"usamo-a","prompt":"geo-theorem","input":"Stewart's theorem","status":"accepted","canonical":"Stewart's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:03.177Z","who":"usamo-a","prompt":"geo-theorem","input":"Power of a point","status":"accepted","canonical":"Power of a Point","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:03.687Z","who":"usamo-a","prompt":"geo-theorem","input":"Radical axis theorem","status":"accepted","canonical":"Radical Axis Theorem","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:03.958Z","who":"usamo-a","prompt":"geo-theorem","input":"Simson line theorem","status":"accepted","canonical":"Simson Line Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:04.196Z","who":"usamo-a","prompt":"geo-theorem","input":"Miquel's theorem","status":"accepted","canonical":"Miquel's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:04.424Z","who":"usamo-a","prompt":"geo-theorem","input":"Pascal's theorem","status":"accepted","canonical":"Pascal's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:04.651Z","who":"usamo-a","prompt":"geo-theorem","input":"Brianchon's theorem","status":"accepted","canonical":"Brianchon's Theorem","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:04.863Z","who":"usamo-a","prompt":"geo-theorem","input":"Casey's theorem","status":"accepted","canonical":"Casey's Theorem","tier":"rare","kind":"exact"}
+{"ts":"2026-11-30T09:43:07.372Z","who":"usamo-a","prompt":"alg-theorem","input":"Cauchy-Schwarz","status":"accepted","canonical":"Cauchy-Schwarz Inequality","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:07.581Z","who":"usamo-a","prompt":"alg-theorem","input":"AM-GM","status":"accepted","canonical":"AM-GM Inequality","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:07.797Z","who":"usamo-a","prompt":"alg-theorem","input":"Schur's inequality","status":"accepted","canonical":"Schur's Inequality","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:08.014Z","who":"usamo-a","prompt":"alg-theorem","input":"Muirhead's inequality","status":"accepted","canonical":"Muirhead's Inequality","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:08.223Z","who":"usamo-a","prompt":"alg-theorem","input":"Holder's inequality","status":"accepted","canonical":"Hölder's Inequality","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:08.467Z","who":"usamo-a","prompt":"alg-theorem","input":"Jensen's inequality","status":"accepted","canonical":"Jensen's Inequality","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:08.777Z","who":"usamo-a","prompt":"alg-theorem","input":"Chebyshev's inequality","status":"accepted","canonical":"Chebyshev's Sum Inequality","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:09.083Z","who":"usamo-a","prompt":"alg-theorem","input":"Rearrangement inequality","status":"accepted","canonical":"Rearrangement Inequality","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:09.389Z","who":"usamo-a","prompt":"alg-theorem","input":"Power mean inequality","status":"accepted","canonical":"Power Mean Inequality","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:09.776Z","who":"usamo-a","prompt":"alg-theorem","input":"Nesbitt's inequality","status":"accepted","canonical":"Nesbitt's Inequality","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:10.044Z","who":"usamo-a","prompt":"alg-theorem","input":"Eisenstein's criterion","status":"accepted","canonical":"Eisenstein's Criterion","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:10.316Z","who":"usamo-a","prompt":"alg-theorem","input":"Fundamental theorem of algebra","status":"accepted","canonical":"Fundamental Theorem of Algebra","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:13.424Z","who":"usamo-a","prompt":"combo-theorem","input":"Hall's marriage theorem","status":"accepted","canonical":"Hall's Marriage Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:13.709Z","who":"usamo-a","prompt":"combo-theorem","input":"Ramsey's theorem","status":"accepted","canonical":"Ramsey's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:14.041Z","who":"usamo-a","prompt":"combo-theorem","input":"Erdos-Ko-Rado theorem","status":"accepted","canonical":"Erdős-Ko-Rado Theorem","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:14.377Z","who":"usamo-a","prompt":"combo-theorem","input":"Dilworth's theorem","status":"accepted","canonical":"Dilworth's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:14.642Z","who":"usamo-a","prompt":"combo-theorem","input":"Turan's theorem","status":"accepted","canonical":"Turán's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:14.907Z","who":"usamo-a","prompt":"combo-theorem","input":"Sperner's theorem","status":"accepted","canonical":"Sperner's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:15.159Z","who":"usamo-a","prompt":"combo-theorem","input":"Pigeonhole principle","status":"accepted","canonical":"Pigeonhole Principle","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:15.420Z","who":"usamo-a","prompt":"combo-theorem","input":"Cayley's formula","status":"accepted","canonical":"Cayley's Formula","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:15.711Z","who":"usamo-a","prompt":"combo-theorem","input":"Mantel's theorem","status":"accepted","canonical":"Mantel's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:16.166Z","who":"usamo-a","prompt":"combo-theorem","input":"Konig's theorem","status":"accepted","canonical":"König's Theorem","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:16.726Z","who":"usamo-a","prompt":"combo-theorem","input":"Menger's theorem","status":"accepted","canonical":"Menger's Theorem","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:17.196Z","who":"usamo-a","prompt":"combo-theorem","input":"Burnside's lemma","status":"accepted","canonical":"Burnside's Lemma","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:20.544Z","who":"usamo-a","prompt":"nt-theorem","input":"Fermat's little theorem","status":"accepted","canonical":"Fermat's Little Theorem","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:21.128Z","who":"usamo-a","prompt":"nt-theorem","input":"Euler's theorem","status":"accepted","canonical":"Euler's Totient Theorem","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:21.517Z","who":"usamo-a","prompt":"nt-theorem","input":"Chinese remainder theorem","status":"accepted","canonical":"Chinese Remainder Theorem","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:21.869Z","who":"usamo-a","prompt":"nt-theorem","input":"Wilson's theorem","status":"accepted","canonical":"Wilson's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:22.213Z","who":"usamo-a","prompt":"nt-theorem","input":"Lifting the exponent","status":"accepted","canonical":"Lifting the Exponent Lemma","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:22.722Z","who":"usamo-a","prompt":"nt-theorem","input":"Quadratic reciprocity","status":"accepted","canonical":"Quadratic Reciprocity","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:23.117Z","who":"usamo-a","prompt":"nt-theorem","input":"Bezout's identity","status":"accepted","canonical":"Bézout's Identity","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:23.479Z","who":"usamo-a","prompt":"nt-theorem","input":"Fundamental theorem of arithmetic","status":"accepted","canonical":"Fundamental Theorem of Arithmetic","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:23.874Z","who":"usamo-a","prompt":"nt-theorem","input":"Legendre's formula","status":"accepted","canonical":"Legendre's Formula","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:24.280Z","who":"usamo-a","prompt":"nt-theorem","input":"Zsigmondy's theorem","status":"accepted","canonical":"Zsigmondy's Theorem","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:24.683Z","who":"usamo-a","prompt":"nt-theorem","input":"Hensel's lemma","status":"accepted","canonical":"Hensel's Lemma","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:25.459Z","who":"usamo-a","prompt":"nt-theorem","input":"Sophie Germain identity","status":"accepted","canonical":"Sophie Germain's Identity","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:28.197Z","who":"usamo-a","prompt":"named-inequality","input":"AM-GM","status":"accepted","canonical":"AM-GM Inequality","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:28.493Z","who":"usamo-a","prompt":"named-inequality","input":"Cauchy-Schwarz","status":"accepted","canonical":"Cauchy-Schwarz Inequality","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:28.839Z","who":"usamo-a","prompt":"named-inequality","input":"Schur's inequality","status":"accepted","canonical":"Schur's Inequality","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:29.206Z","who":"usamo-a","prompt":"named-inequality","input":"Muirhead's inequality","status":"accepted","canonical":"Muirhead's Inequality","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:29.606Z","who":"usamo-a","prompt":"named-inequality","input":"Holder's inequality","status":"accepted","canonical":"Holder's Inequality","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:30.042Z","who":"usamo-a","prompt":"named-inequality","input":"Jensen's inequality","status":"accepted","canonical":"Jensen's Inequality","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:30.396Z","who":"usamo-a","prompt":"named-inequality","input":"Chebyshev's inequality","status":"accepted","canonical":"Chebyshev's Inequality","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:30.778Z","who":"usamo-a","prompt":"named-inequality","input":"Rearrangement inequality","status":"accepted","canonical":"Rearrangement Inequality","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:31.201Z","who":"usamo-a","prompt":"named-inequality","input":"Nesbitt's inequality","status":"accepted","canonical":"Nesbitt's Inequality","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:31.625Z","who":"usamo-a","prompt":"named-inequality","input":"Weitzenbock's inequality","status":"accepted","canonical":"Weitzenbock's Inequality","tier":"rare","kind":"exact"}
+{"ts":"2026-11-30T09:43:32.034Z","who":"usamo-a","prompt":"named-inequality","input":"Euler's inequality","status":"accepted","canonical":"Euler's Inequality","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:32.401Z","who":"usamo-a","prompt":"named-inequality","input":"Hadwiger-Finsler inequality","status":"accepted","canonical":"Hadwiger-Finsler Inequality","tier":"rare","kind":"exact"}
+{"ts":"2026-11-30T09:43:35.468Z","who":"usamo-a","prompt":"triangle-center","input":"centroid","status":"accepted","canonical":"Centroid","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:36.091Z","who":"usamo-a","prompt":"triangle-center","input":"circumcenter","status":"accepted","canonical":"Circumcenter","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:36.608Z","who":"usamo-a","prompt":"triangle-center","input":"incenter","status":"accepted","canonical":"Incenter","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:37.009Z","who":"usamo-a","prompt":"triangle-center","input":"orthocenter","status":"accepted","canonical":"Orthocenter","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:37.642Z","who":"usamo-a","prompt":"triangle-center","input":"nine-point center","status":"accepted","canonical":"Nine-Point Center","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:38.113Z","who":"usamo-a","prompt":"triangle-center","input":"symmedian point","status":"accepted","canonical":"Symmedian Point","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:38.540Z","who":"usamo-a","prompt":"triangle-center","input":"Gergonne point","status":"accepted","canonical":"Gergonne Point","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:39.039Z","who":"usamo-a","prompt":"triangle-center","input":"Nagel point","status":"accepted","canonical":"Nagel Point","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:39.461Z","who":"usamo-a","prompt":"triangle-center","input":"Fermat point","status":"accepted","canonical":"Fermat Point","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:39.910Z","who":"usamo-a","prompt":"triangle-center","input":"isodynamic point","status":"accepted","canonical":"Isodynamic Point","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:40.339Z","who":"usamo-a","prompt":"triangle-center","input":"Spieker center","status":"accepted","canonical":"Spieker Center","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:40.838Z","who":"usamo-a","prompt":"triangle-center","input":"de Longchamps point","status":"accepted","canonical":"de Longchamps Point","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:44.020Z","who":"usamo-a","prompt":"triangle-line-circle","input":"Euler line","status":"accepted","canonical":"Euler Line","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:44.584Z","who":"usamo-a","prompt":"triangle-line-circle","input":"nine-point circle","status":"accepted","canonical":"Nine-Point Circle","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:45.168Z","who":"usamo-a","prompt":"triangle-line-circle","input":"incircle","status":"accepted","canonical":"Incircle","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:45.694Z","who":"usamo-a","prompt":"triangle-line-circle","input":"circumcircle","status":"accepted","canonical":"Circumcircle","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:46.231Z","who":"usamo-a","prompt":"triangle-line-circle","input":"Lemoine axis","status":"accepted","canonical":"Lemoine Axis","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:46.711Z","who":"usamo-a","prompt":"triangle-line-circle","input":"Brocard axis","status":"accepted","canonical":"Brocard Axis","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:47.120Z","who":"usamo-a","prompt":"triangle-line-circle","input":"Simson line","status":"accepted","canonical":"Simson Line","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:47.526Z","who":"usamo-a","prompt":"triangle-line-circle","input":"Droz-Farny line","status":"accepted","canonical":"Droz-Farny Line","tier":"rare","kind":"exact"}
+{"ts":"2026-11-30T09:43:48.023Z","who":"usamo-a","prompt":"triangle-line-circle","input":"Nagel line","status":"accepted","canonical":"Nagel Line","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:48.526Z","who":"usamo-a","prompt":"triangle-line-circle","input":"Spieker circle","status":"accepted","canonical":"Spieker Circle","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:49.017Z","who":"usamo-a","prompt":"triangle-line-circle","input":"Tucker circle","status":"accepted","canonical":"Tucker Circle","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:49.501Z","who":"usamo-a","prompt":"triangle-line-circle","input":"Taylor circle","status":"accepted","canonical":"Taylor Circle","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:53.837Z","who":"usamo-a","prompt":"geo-config-lemma","input":"Incenter-excenter lemma","status":"accepted","canonical":"Incenter-Excenter Lemma","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:54.556Z","who":"usamo-a","prompt":"geo-config-lemma","input":"spiral similarity","status":"accepted","canonical":"Spiral Similarity","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:55.210Z","who":"usamo-a","prompt":"geo-config-lemma","input":"radical axis","status":"accepted","canonical":"Radical Axis","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:43:55.881Z","who":"usamo-a","prompt":"geo-config-lemma","input":"isogonal conjugate","status":"accepted","canonical":"Isogonal Conjugate","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:56.552Z","who":"usamo-a","prompt":"geo-config-lemma","input":"Miquel point","status":"accepted","canonical":"Miquel Point","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:57.169Z","who":"usamo-a","prompt":"geo-config-lemma","input":"Simson line","status":"accepted","canonical":"Simson Line","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:43:58.125Z","who":"usamo-a","prompt":"geo-config-lemma","input":"pole-polar","status":"rejected","hint":"Not quite — check the scope and try again!"}
+{"ts":"2026-11-30T09:43:59.078Z","who":"usamo-a","prompt":"geo-config-lemma","input":"complete quadrilateral","status":"accepted","canonical":"Complete Quadrilateral","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:43:59.671Z","who":"usamo-a","prompt":"geo-config-lemma","input":"homothety at excenter","status":"rejected","hint":"Not quite — check the scope and try again!"}
+{"ts":"2026-11-30T09:44:00.477Z","who":"usamo-a","prompt":"geo-config-lemma","input":"power of a point","status":"accepted","canonical":"Power of a Point","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:44:01.082Z","who":"usamo-a","prompt":"geo-config-lemma","input":"ratio lemma","status":"rejected","hint":"Not quite — check the scope and try again!"}
+{"ts":"2026-11-30T09:44:01.880Z","who":"usamo-a","prompt":"geo-config-lemma","input":"phantom point","status":"accepted","canonical":"Phantom Point","tier":"schooler","kind":"exact"}
+{"ts":"2026-11-30T09:44:17.420Z","who":"usamo-a","prompt":"proof-technique","input":"Vieta jumping","status":"accepted","canonical":"Vieta Jumping","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:44:19.358Z","who":"usamo-a","prompt":"proof-technique","input":"induction","status":"accepted","canonical":"Induction","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:44:20.661Z","who":"usamo-a","prompt":"proof-technique","input":"infinite descent","status":"accepted","canonical":"Infinite Descent","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:44:21.532Z","who":"usamo-a","prompt":"proof-technique","input":"proof by contradiction","status":"accepted","canonical":"Contradiction","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:44:22.553Z","who":"usamo-a","prompt":"proof-technique","input":"pigeonhole principle","status":"accepted","canonical":"Pigeonhole Principle","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:44:23.433Z","who":"usamo-a","prompt":"proof-technique","input":"extremal principle","status":"accepted","canonical":"Extremal Principle","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:44:24.192Z","who":"usamo-a","prompt":"proof-technique","input":"invariant","status":"accepted","canonical":"Invariant","tier":"plankton","kind":"exact"}
+{"ts":"2026-11-30T09:44:24.947Z","who":"usamo-a","prompt":"proof-technique","input":"monovariant","status":"accepted","canonical":"Monovariant","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:44:25.599Z","who":"usamo-a","prompt":"proof-technique","input":"double counting","status":"accepted","canonical":"Double Counting","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:44:28.348Z","who":"usamo-a","prompt":"proof-technique","input":"generating functions","status":"accepted","canonical":"Generating Functions","tier":"too_clever","kind":"exact"}
+{"ts":"2026-11-30T09:44:29.878Z","who":"usamo-a","prompt":"proof-technique","input":"angle chasing","status":"rejected","hint":"Not quite — check the scope and try again!"}
+{"ts":"2026-11-30T09:44:31.290Z","who":"usamo-a","prompt":"proof-technique","input":"Simon's favorite factoring trick","status":"rejected","hint":"Not quite — check the scope and try again!"}

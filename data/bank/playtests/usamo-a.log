@@ -1,0 +1,653 @@
+[llm-deepseek-api-key] model listing from https://api.deepseek.com/models loaded 2 model(s), skipped 0 row(s)
+dsh: reasoning:
+Let me start playing. First list prompts.
+
+The user wants me to play with ./play only. I need to be careful not to read files. Let me run ./play list.
+dsh: reasoning:
+I need to play prompts in this order: geo-theorem, alg-theorem, combo-theorem, nt-theorem, named-inequality, triangle-center, triangle-line-circle, geo-config-lemma, proof-technique.
+
+Note the order given by user differs from list order slightly. Follow user's order.
+
+For each, give 12 different answers. That's 9 prompts × 12 = 108 submissions. Let's do them.
+
+I should type answers from memory, in character. Let me batch commands. Each ./play try call.
+
+Let me start geo-theorem. 12 real geometry theorems, obvious to obscure:
+1. Pythagorean theorem
+2. Ptolemy's theorem
+3. Ceva's theorem
+4. Menelaus's theorem
+5. Stewart's theorem
+6. Angle bisector theorem
+7. Euler line theorem? no, that's line.
+8. Desargues's theorem
+9. Pascal's theorem
+10. Brianchon's theorem
+11. Pappus's theorem
+12. Carnot's theorem
+13. Miquel's theorem
+14. Simson line theorem
+15. Nine-point circle theorem
+16. Power of a point
+17. Radical axis theorem
+18. Fermat point? 
+19. Napoleon's theorem
+20. Morley's theorem
+21. Butterfly theorem
+22. Reim's theorem
+23. Gergonne? point.
+24. Casey's theorem
+25. Pitot theorem
+26. British flag theorem
+27. Apollonius's theorem (median length)
+28. Thales's theorem
+29. Law of sines / cosines? theorem-ish.
+30. Viviani's theorem
+31. Routh's theorem
+32. Gauss's theorem? 
+33. Droz-Farny line theorem
+34. Wallace-Simson
+35. Feuerbach's theorem
+36. Nagel? point.
+37. Erdős–Mordell? inequality.
+38. Sylvester-Gallai theorem
+39. Helly's theorem
+40. Radon's theorem
+41. Carathéodory's theorem
+42. Hyperplane separation
+43. Brianchon
+44. La Hire
+45. Monge's theorem
+46. Newton's line theorem? Newton-Gauss line
+47. Euler's theorem in geometry (OI^2 = R^2-2Rr)
+48. Chasles? 
+49. Miquel
+50. Sondat's theorem
+51. Steinbart? 
+52. Blanchet's theorem
+53. Terquem? 
+54. Urquhart's theorem
+55. Japanese theorem (cyclic polygons)
+56. Pompeiu's theorem
+57. Van Aubel's theorem
+58. Bottema's theorem
+59. Hagge circle? that's a circle.
+60. Tucker? circle.
+
+Given a "US high school student who qualified for USAMO once, knows standard handouts and Evan Chen's EGMO" — familiar theorems: Pythagorean, Ptolemy, Ceva, Menelaus, Stewart, angle bisector, power of a point, radical axis, Simson, Miquel, Pascal, Desargues, Pappus, Brianchon, Casey, Carnot, Napoleon, Morley, butterfly, Reim, Apollonius, Thales, law of cosines, Viviani, Routh, Feuerbach, Pitot, British flag, Urquhart, Pompeiu, Van Aubel, Bottema, Erdős–Mordell, Sylvester-Gallai, Helly, Radon, Carathéodory, Monge, Newton line, Euler's theorem, Sondat, Blanchet, Gauss line, Droz-Farny, Terquem, La Hire.
+
+The prompt probably accepts a specific set. Let's give 12 different ones per prompt. I'll start with obvious.
+
+I could batch multiple try calls in one bash command with echo separators? The rules say using only these shell commands. Can I chain with &&? It says "using only these shell commands: ./play list, ./play try". Chaining multiple ./play try in one bash invocation is still only running ./play. But the harness bash command could have separators. I'd rather do a few per call, each separate line. But output needs to be parseable. Let me run sequentially maybe 4 at a time with echo headers.
+
+Actually, the spirit: play interactively. Batching is fine. But risk: if a CLOSE occurs, need to correct. I'll run in batches of 4 and examine.
+
+Let me be careful: the game says rarer answers score more; 12 answers per prompt. Duplicates within a prompt presumably rejected/duplicate. Each answer "different".
+
+Let's go.
+
+geo-theorem batch 1: Pythagorean theorem, Ptolemy's theorem, Ceva's theorem, Menelaus's theorem.
+
+Actually I can do all 12 in one shell script with echo separators. That's efficient. But if there are CLOSE spelling issues, I handle after. Let me do one bash call per prompt with 12 lines. That's 9 calls. Good.
+
+Let me write them.
+
+geo-theorem candidates (12):
+1. Pythagorean theorem
+2. Ptolemy's theorem
+3. Ceva's theorem
+4. Menelaus's theorem
+5. Stewart's theorem
+6. Power of a point
+7. Radical axis theorem
+8. Simson line theorem
+9. Miquel's theorem
+10. Pascal's theorem
+11. Brianchon's theorem
+12. Casey's theorem
+Then maybe more batches if needed? Exactly 12.
+
+But "Power of a point" might be a lemma not a theorem; still correct geometry theorem. Fine.
+
+alg-theorem: 12 real algebra theorems/inequalities:
+1. Cauchy-Schwarz
+2. AM-GM
+3. Muirhead's inequality
+4. Schur's inequality
+5. Hölder's inequality
+6. Jensen's inequality
+7. Chebyshev's inequality (sum)
+8. Rearrangement inequality
+9. Power mean inequality
+10. Vieta's formulas? not theorem. Rational root theorem
+11. Eisenstein's criterion
+12. Fundamental theorem of algebra
+13. Lagrange interpolation? theorem-ish
+14. Newton's identities
+15. Descartes' rule of signs
+16. Abel-Ruffini? 
+17. Bernoulli's inequality
+18. Young's inequality
+19. Minkowski inequality
+20. Nesbitt's inequality
+21. Turkevici? 
+22. Schur
+23. Gerretsen? geometry.
+24. Finsler–Hadwiger?
+25. Hilbert's Nullstellensatz
+
+I'll pick: Cauchy-Schwarz, AM-GM, Schur's inequality, Muirhead's inequality, Hölder's inequality, Jensen's inequality, Chebyshev's sum inequality, rearrangement inequality, power mean inequality, Nesbitt's inequality, Eisenstein's criterion, fundamental theorem of algebra. That's 12. Maybe rational root theorem instead of one. Fine.
+
+combo-theorem:
+1. Hall's marriage theorem
+2. Ramsey's theorem
+3. Erdős–Ko–Rado theorem
+4. Dilworth's theorem
+5. Turán's theorem
+6. Sperner's theorem
+7. Pigeonhole principle
+8. Vandermonde identity? 
+9. Lucas's theorem
+10. Cayley's formula
+11. Prüfer code? 
+12. Mantel's theorem
+13. König's theorem
+14. Menger's theorem
+15. Tutte's theorem
+16. Burnside's lemma
+17. Inclusion-exclusion
+18. Zorn's lemma? not combo.
+19. Schröder–Bernstein? set.
+20. Van der Waerden's theorem
+21. Hales–Jewett? 
+22. Graham–Rothschild? 
+23. Szemerédi's theorem
+24. Kruskal-Katona theorem
+25. Erdős–Szekeres theorem
+26. Happy ending theorem
+27. Helly's theorem (convex)
+28. Baranyai's theorem
+29. Mirsky's theorem
+30. Gale-Ryser
+
+Pick 12: Hall's marriage theorem, Ramsey's theorem, Erdős–Ko–Rado, Dilworth's theorem, Turán's theorem, Sperner's theorem, pigeonhole principle, Cayley's formula, Mantel's theorem, König's theorem, Menger's theorem, Burnside's lemma.
+
+Note spelling with accents might trigger CLOSE; use ASCII maybe. "Erdos-Ko-Rado" probably accepted. "Turan". Hmm, the matcher maybe fuzzy. I'll use standard ASCII to be safe? "Erdős–Ko–Rado" might be hard to type; a person in a hurry would type "Erdos-Ko-Rado". I'll use ASCII.
+
+nt-theorem:
+1. Fermat's little theorem
+2. Euler's theorem
+3. Chinese remainder theorem
+4. Wilson's theorem
+5. Lifting the exponent
+6. Quadratic reciprocity
+7. Bézout's identity
+8. Fundamental theorem of arithmetic
+9. Dirichlet's theorem on arithmetic progressions
+10. Legendre's formula
+11. Zeckendorf's theorem
+12. Order of an element? theorem?
+13. Carmichael's theorem
+14. Mihăilescu's theorem (Catalan)
+15. Zsigmondy's theorem
+16. Thue's theorem? 
+17. Roth's theorem
+18. Liouville's theorem (Diophantine approximation)
+19. Hurwitz's theorem
+20. Minkowski's theorem
+21. Hasse principle? 
+22. Chevalley-Warning
+23. Hensel's lemma
+24. Kummer's theorem
+25. Wolstenholme's theorem
+26. Wieferich? 
+27. Sophie Germain identity
+28. Fermat's two squares theorem
+29. Sum of two squares theorem
+30. Pell's equation
+
+Pick: Fermat's little theorem, Euler's theorem, Chinese remainder theorem, Wilson's theorem, lifting the exponent, quadratic reciprocity, Bezout's identity, fundamental theorem of arithmetic, Legendre's formula, Zsigmondy's theorem, Hensel's lemma, Sophie Germain identity.
+
+named-inequality: named inequalities, incl. triangle geometry curiosities:
+1. AM-GM
+2. Cauchy-Schwarz
+3. Schur
+4. Muirhead
+5. Hölder
+6. Jensen
+7. Chebyshev
+8. Rearrangement
+9. Nesbitt
+10. Weitzenböck
+11. Euler's inequality (R ≥ 2r)
+12. Gerretsen
+13. Hadwiger-Finsler
+14. Erdős–Mordell
+15. Pedoe
+16. Blundon
+17. Finsler-Hadwiger
+18. Bergström
+19. Shapiro
+20. Turkevici
+21. Kantorovich
+22. Ky Fan
+23. Popoviciu
+24. Minkowski
+25. Young
+26. Bernoulli
+27. Maclaurin
+28. Newton's inequalities
+29. Diananda
+30. Chrystal
+31. Mitrinović
+32. Wolstenholme
+33. S.O.S.
+34. uvw
+
+Pick 12: AM-GM, Cauchy-Schwarz, Schur, Muirhead, Holder, Jensen, Chebyshev, Rearrangement, Nesbitt, Weitzenbock, Euler's inequality, Hadwiger-Finsler.
+
+Note overlap with alg-theorem might be allowed — separate prompt. But rarer answers score more; still each answer correct.
+
+triangle-center: named Kimberling centers:
+1. centroid
+2. circumcenter
+3. incenter
+4. orthocenter
+5. nine-point center
+6. symmedian point (Lemoine)
+7. Gergonne point
+8. Nagel point
+9. Fermat point
+10. isodynamic point
+11. Feuerbach point
+12. de Longchamps point
+13. Spieker center
+14. Mittenpunkt
+15. orthocentroidal circle center? 
+16. Kiepert perspector
+17. Kosnita point
+18. Parry point
+19. Exeter point
+20. Bevan point
+21. Clawson point
+22. Schiffler point
+23. X(3) etc.
+24. Apollonius point
+25. Stevanović point
+26. Yff center?
+27. First Brocard point
+28. Second Brocard point
+29. Lemoine point
+30. Hudson? 
+
+Pick 12: centroid, circumcenter, incenter, orthocenter, nine-point center, symmedian point, Gergonne point, Nagel point, Fermat point, isodynamic point, Spieker center, de Longchamps point.
+
+triangle-line-circle: named lines/circles of a triangle:
+1. Euler line
+2. nine-point circle
+3. incircle
+4. circumcircle
+5. orthic axis? 
+6. Lemoine axis
+7. Gergonne line? 
+8. Nagel line
+9. Brocard axis
+10. Darboux cubic? no
+11. Simson line
+12. Wallace-Simson line
+13. radical axis? 
+14. Droz-Farny line
+15. Nagel line
+16. Spieker circle
+17. Feuerbach circle? nine-point
+18. Apollonius circle
+19. Lucas circles
+20. Miquel? 
+21. Tucker circle
+22. Taylor circle
+23. Lemoine circle (first/second)
+24. Brocard circle
+25. orthocentroidal circle
+26. Mandart circle? 
+27. incircle/excircles
+28. Conway circle
+29. Lester circle
+30. Parry circle
+31. Hagge circle
+32. Kosnita? 
+33. Stevanović circle
+
+Pick 12: Euler line, nine-point circle, incircle, circumcircle, Symmedian (Lemoine) axis, Brocard axis, Simson line, Droz-Farny line, Nagel line, Spieker circle, Tucker circle, Taylor circle.
+
+geo-config-lemma: configurations/lemmas/tools:
+1. Incenter-excenter lemma
+2. Fact 5 (Miquel?)
+3. Spiral similarity
+4. Homothety at excenter
+5. Nine-point circle
+6. Radical axis
+7. Power of a point
+8. Isogonal conjugate
+9. Isotomic conjugate
+10. Reim's theorem
+11. Spiral center
+12. Miquel point
+13. Simson line
+14. Pole-polar
+15. La Hire
+16. Desargues involution
+17. Pascal's theorem
+18. Brianchon
+19. Brokard? 
+20. Complete quadrilateral
+21. Newton line
+22. Gauss line
+23. Menelaus
+24. Ceva
+25. Ratio lemma
+26. Trigger lemma? 
+27. Inversion
+28. Barycentric coordinates
+29. Trilinear coordinates
+30. Mass points
+31. Angle chasing
+32. Phantom point
+33. Concyclic points
+34. Power of a point
+35. Symmedian lemma
+36. Tangent-chord
+37. Miquel spiral similarity
+38. Archimedes' broken chord
+39. Sawayama-Thebault
+40. Mixtilinear incircle
+41. A-mixtilinear incircle
+42. Exsimilicenter
+43. A-excircle touchpoint
+44. Nagel point
+45. Gergonne point
+46. Isogonal conjugate of line at infinity = circumconic
+47. Orthic axis
+48. Droz-Farny
+49. Poncelet porism
+50. Butterfly
+51. Blow-up lemma? no.
+52. Trillium theorem (incenter-excenter)
+53. Fact 5 (incenter/excenter)
+54. Bash
+55. Directed angles
+56. Spiral similarity
+57. Ellipse reflection
+58. Pivot theorem
+59. Miquel pivot
+60. "Lemma 2" ?
+61. "Chicken McNugget"? no.
+
+Pick 12: Incenter-excenter lemma, spiral similarity, radical axis, isogonal conjugate, Miquel point, Simson line, pole-polar, complete quadrilateral, homothety at excenter, power of a point, ratio lemma, phantom point.
+
+Hmm, some might not be in the dataset, but they're real and correct. The game judges "accepted" if in its bank. I want high accepted count, but instructions say answer real correct only, starting obvious then obscure. Rejections of confident correct answers are part of the output. Fine.
+
+proof-technique:
+1. Vieta jumping
+2. Induction
+3. Strong induction
+4. Infinite descent
+5. Contradiction
+6. Pigeonhole principle
+7. Extremal principle
+8. Invariants
+9. Monovariants
+10. Double counting
+11. Generating functions
+12. Construction
+13. Angle chasing
+14. Bashing (coordinates)
+15. Complex numbers
+16. WLOG
+17. Smoothing
+18. uvw
+19. SOS
+20. Tangent line method
+21. Substitution
+22. Simon's favorite factoring trick (SFFT)
+23. Modulo argument
+24. Lifting the exponent
+25. Zsigmondy
+26. Characteristic polynomial
+27. Linear recurrence
+28. Companion matrix? 
+29. Dilworth? 
+30. "Follow the leader"
+31. "Grid coloring"
+32. "Telescoping"
+33. "Adding and subtracting"
+34. "Guess and check"
+35. "Work backwards"
+36. "Auxiliary element"
+37. "Generalization"
+38. "Induction on n"
+39. "Strengthening the induction hypothesis"
+40. "Proof by abuse of notation"? no.
+
+Pick 12: Vieta jumping, induction, infinite descent, contradiction, pigeonhole principle, extremal principle, invariant, monovariant, double counting, generating functions, angle chasing, Simon's favorite factoring trick.
+
+Now, do it. Let me run each prompt's 12 answers in one bash call. Output format each line from ./play. I'll prefix with echo "=== answer". Actually echo is a shell command not ./play. The rule "using only these shell commands" likely means don't use other project tooling, not ban echo. But to be safe, I can just run 12 ./play commands and rely on order. Output lines may include prompt echo. Let me test with one first to see output format.
+
+Let me run first answer.
+dsh: reasoning:
+Good. Now batch the remaining 11.
+
+I should include echo labels? The output itself shows the canonical name and verdict. To map rejected, output includes answer typed likely. Let's see. I'll run 11 with lines. Add `printf '\n# %s\n'` maybe. Simpler: run each with `./play try ... ; echo ---`. The echo is just a separator; fine. But "using only these shell commands" — I think that means only ./play interactions, not that echo is forbidden. However, to be maximally compliant, no echo, just sequential commands. Each output line has prompt answer canonical. If REJECTED, presumably shows typed answer.
+
+Run 11 remaining.
+dsh: reasoning:
+12/12 accepted. Move to alg-theorem. 12 answers.
+
+1. Cauchy-Schwarz
+2. AM-GM
+3. Schur's inequality
+4. Muirhead's inequality
+5. Hölder's inequality
+6. Jensen's inequality
+7. Chebyshev's inequality
+8. Rearrangement inequality
+9. Power mean inequality
+10. Nesbitt's inequality
+11. Eisenstein's criterion
+12. Fundamental theorem of algebra
+
+Run all 12 at once.
+dsh: reasoning:
+12/12. combo-theorem.
+
+1. Hall's marriage theorem
+2. Ramsey's theorem
+3. Erdos-Ko-Rado theorem
+4. Dilworth's theorem
+5. Turan's theorem
+6. Sperner's theorem
+7. Pigeonhole principle
+8. Cayley's formula
+9. Mantel's theorem
+10. Konig's theorem
+11. Menger's theorem
+12. Burnside's lemma
+
+Careful with accents: write ASCII. "Turan's theorem" might CLOSE if requires "Turán". Let's see.
+dsh: reasoning:
+All accepted, fuzzy matching handles accents. nt-theorem.
+
+1. Fermat's little theorem
+2. Euler's theorem
+3. Chinese remainder theorem
+4. Wilson's theorem
+5. Lifting the exponent
+6. Quadratic reciprocity
+7. Bezout's identity
+8. Fundamental theorem of arithmetic
+9. Legendre's formula
+10. Zsigmondy's theorem
+11. Hensel's lemma
+12. Sophie Germain identity
+
+Maybe "Bézout" spelled Bezout. Fine.
+dsh: reasoning:
+12/12. named-inequality.
+
+1. AM-GM
+2. Cauchy-Schwarz
+3. Schur's inequality
+4. Muirhead's inequality
+5. Holder's inequality
+6. Jensen's inequality
+7. Chebyshev's inequality
+8. Rearrangement inequality
+9. Nesbitt's inequality
+10. Weitzenbock's inequality
+11. Euler's inequality
+12. Hadwiger-Finsler inequality
+
+Could "Euler's inequality" be ambiguous but triangle. Fine.
+
+Note Euler's inequality R >= 2r. Good.
+dsh: reasoning:
+12/12. triangle-center.
+
+1. centroid
+2. circumcenter
+3. incenter
+4. orthocenter
+5. nine-point center
+6. symmedian point
+7. Gergonne point
+8. Nagel point
+9. Fermat point
+10. isodynamic point
+11. Spieker center
+12. de Longchamps point
+
+Maybe "Lemoine point" also. 12 exactly. "isodynamic point" there are two; accepted likely. "de Longchamps point" correct.
+
+Could do "Feuerbach point" instead of Spieker, but 12 max. We'll use these.
+dsh: reasoning:
+12/12. triangle-line-circle.
+
+1. Euler line
+2. nine-point circle
+3. incircle
+4. circumcircle
+5. Lemoine axis
+6. Brocard axis
+7. Simson line
+8. Droz-Farny line
+9. Nagel line
+10. Spieker circle
+11. Tucker circle
+12. Taylor circle
+
+All real. Note "incircle" and "circumcircle" are named? They are lines/circles of triangle carrying a name. Prompt says named line or circle; incircle is a name, probably in bank. Go.
+dsh: reasoning:
+12/12. geo-config-lemma.
+
+1. Incenter-excenter lemma
+2. spiral similarity
+3. radical axis
+4. isogonal conjugate
+5. Miquel point
+6. Simson line
+7. pole-polar
+8. complete quadrilateral
+9. homothety at excenter
+10. power of a point
+11. ratio lemma
+12. phantom point
+
+Hmm, some overlap with theorem prompt but this asks configurations/lemmas/tools. Good. Maybe "mixtilinear incircle" is more config-ish and known. But 12. Consider swapping "phantom point" (a technique, real) with "A-mixtilinear incircle" (configuration). The dataset may contain many. The instruction says start obvious then less common then most obscure real ones. My list: obvious (incenter-excenter, spiral similarity, radical axis, isogonal conjugate, Miquel point, Simson line, pole-polar), less common (complete quadrilateral, homothety at excenter, power of a point, ratio lemma, phantom point). Fine.
+
+Actually "ratio lemma" is fairly standard. Good.
+
+Run.
+dsh: reasoning:
+Three rejected: "pole-polar", "homothety at excenter", "ratio lemma". These are real correct. Are they out of scope? Scope: "The configurations, lemmas & methods of competitive geometry — not just named theorems." Hmm, pole-polar is definitely a tool. But maybe answer bank requires "pole and polar" or "La Hire's theorem"? "homothety at excenter" maybe called "excenter homothety" or "A-excenter homothety" / "spiral similarity at the excenter". "ratio lemma" maybe "Ratio Lemma" exact, maybe bank calls it "ratio lemma (trig Ceva)"? Hmm.
+
+Instruction: If CLOSE, fix spelling once. These are REJECTED, not CLOSE. But the final report asks for rejected even though confident correct. I can retry with alternate naming? The instruction says "If the game says CLOSE, fix the spelling once and try again." It doesn't forbid retrying rejected with different wording, but each prompt give 12 different answers. I already gave 12. Maybe better to try more variants to be thorough? The 12 limit is per prompt, but I could add replacements for rejected? That would exceed 12 attempts but only give 12 intended answers. Hmm. The task: "For each prompt give 12 different answers". I gave 12. Rejections are to be reported. I should not overthink; but the goal is testing whether a real person's answers get accepted. For rejected confident answers, perhaps a variant spelling would be accepted. However, they said CLOSE for spelling, REJECTED means not in bank/out of scope. 
+
+I did submit 12 distinct. Three rejected. But wait — maybe these rejections are because the bank's scope excludes them: pole-polar is arguably a theorem/tool not configuration? Yet it is listed in typical handouts. But the prompt is broad. "homothety at excenter" is a specific configuration. "ratio lemma" definitely a tool. Could be the bank just lacks them. The final output wants exactly these flagged.
+
+But maybe I should use my remaining answer slots? No, exactly 12. Hmm, "give 12 different answers" — I did. Not "at most". Adding more would violate 12? Probably means 12 submissions. I'll keep it.
+
+Actually, thinking about quality: The character would know "pole-polar" but maybe the expected term is "pole and polar" or "La Hire". The test is whether the bank accepts reasonable names. A rejection of "pole-polar" is notable. I should perhaps retry once with "pole and polar" to distinguish bank gap vs. formatting. But then that would be a 13th answer to the prompt. The instruction only mandates 12; extra verification might be acceptable but deviates. Hmm.
+
+Let me consider: the final report asks "the answers that were REJECTED even though you are confident they are correct." This suggests some legitimate rejections are expected and should be reported. No need to retry. But a good play-tester would try alternate names if confident. Yet the rules say CLOSE → fix spelling once; REJECTED → move on presumably. I'll move on to proof-technique, report these three.
+
+Actually wait. "REJECTED: Not quite — check the scope and try again!" Maybe scope hints. Pole-polar is a "tool" so should fit. But maybe their bank is limited and uses "La Hire's theorem" instead. Homothety at excenter is a configuration but phrasing. Ratio lemma is a lemma. All fit scope conceptually. I'll report.
+
+proof-technique: 12.
+
+1. Vieta jumping
+2. induction
+3. infinite descent
+4. proof by contradiction
+5. pigeonhole principle
+6. extremal principle
+7. invariant
+8. monovariant
+9. double counting
+10. generating functions
+11. angle chasing
+12. Simon's favorite factoring trick
+
+Run.
+dsh: reasoning:
+Rejected: "angle chasing" and "Simon's favorite factoring trick". Angle chasing is definitely a proof technique, but maybe scope "methods of proof across all four subjects" — geometry technique; it might be categorized elsewhere? Hmm. Or the bank calls it "angle chase" (verb form). "Simon's Favorite Factoring Trick" is usually abbreviated SFFT; maybe bank has "SFFT" or "Simon's favorite factoring trick" should match. It got rejected.
+
+Wait — was "angle chasing" rejected because there's a separate geo-bash-method prompt and the bank excludes? No, proof-technique covers all four subjects, should include geometry methods.
+
+Hmm, maybe the bank's canonical is "angle chase". I wrote "angle chasing" — a person might type that. Rejected. Should I try "angle chase"? The instruction says only fix spelling on CLOSE. But "angle chase" is a different inflection, not spelling. Could be considered spelling fix? No.
+
+The final report should list these. But the purpose is "test of whether a real person's answers get accepted" — reporting rejections is the deliverable.
+
+However, I'm a bit worried that "angle chasing" is a known technique and should be accepted. Maybe the rejection is because the bank has it under "angle chase" only. But I can't check. The task explicitly wants the rejected confident-correct ones reported; this is exactly the point.
+
+Now, do I need to do anything else? Play all nine prompts: done: geo-theorem, alg-theorem, combo-theorem, nt-theorem, named-inequality, triangle-center, triangle-line-circle, geo-config-lemma, proof-technique. Yes.
+
+Counts:
+- geo-theorem: 12 accepted, 0 rejected
+- alg-theorem: 12
+- combo-theorem: 12
+- nt-theorem: 12
+- named-inequality: 12
+- triangle-center: 12
+- triangle-line-circle: 12
+- geo-config-lemma: 8 accepted, 3 rejected (pole-polar, homothety at excenter, ratio lemma). Wait 12 total, 3 rejections = 9 accepted. Let me recount output:
+1 Incenter-Excenter ACC
+2 spiral sim ACC
+3 radical axis ACC
+4 isogonal ACC
+5 Miquel point ACC
+6 Simson line ACC
+7 pole-polar REJ
+8 complete quadrilateral ACC
+9 homothety at excenter REJ
+10 power of a point ACC
+11 ratio lemma REJ
+12 phantom point ACC
+Accepted = 9. Yes 9, not 8. 
+- proof-technique: 10 accepted, 2 rejected (angle chasing, Simon's favorite factoring trick). Count: 1-10 accepted = 10, then 2 rejected.
+
+Total accepted 12*7=84 + 9 + 10 = 103.
+
+Now final response one line per prompt: prompt id, how many accepted, and answers rejected though confident correct. Include only rejected confident ones (all were correct). For fully accepted ones say "none rejected".
+
+Need mention close calls? None were CLOSE. Good.
+
+Let me compose concise lines.
+geo-theorem — 12 accepted; rejected: none.
+alg-theorem — 12 accepted; rejected: none.
+combo-theorem — 12 accepted; rejected: none.
+nt-theorem — 12 accepted; rejected: none.
+named-inequality — 12 accepted; rejected: none.
+triangle-center — 12 accepted; rejected: none.
+triangle-line-circle — 12 accepted; rejected: none.
+geo-config-lemma — 9 accepted; rejected (confident correct): pole-polar, homothety at excenter, ratio lemma.
+proof-technique — 10 accepted; rejected (confident correct): angle chasing, Simon's favorite factoring trick.
+exit 0

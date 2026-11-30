@@ -1,0 +1,33 @@
+# dependencies and build output
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+
+# render: local tooling and things pulled back from Kaggle (re-creatable from the Kaggle notebooks)
+render/.venv/
+render/out/
+render/_build/
+render/climb_run.log
+render/smoke/**/*.png
+render/smoke/**/*.jpg
+render/smoke/**/*.exr
+render/smoke/**/*.mp4
+render/smoke/**/*.tar*
+render/smoke/**/*.zip
+render/smoke/**/*.blend
+
+# answer bank: raw downloads are large and re-downloadable; keep the harvest scripts and notes
+data/bank/raw/**
+!data/bank/raw/**/
+!data/bank/raw/**/*.py
+!data/bank/raw/**/*.sh
+!data/bank/raw/**/*.md
+
+# the retired three.js scene and its textures (not imported anywhere)
+_archive/
+
+# repositories the workers cloned as source material (anything under raw/ that has its own .git)
+data/bank/raw/*/*/
+!data/bank/raw/*/*.py

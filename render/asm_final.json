@@ -1,0 +1,29 @@
+{
+ "frame_list": {
+  "start": 0,
+  "end": 1541,
+  "step": 1
+ },
+ "frames_total": 1541,
+ "fps": 30,
+ "width": 1280,
+ "height": 720,
+ "h264": {
+  "crf": 21,
+  "preset": "slow"
+ },
+ "av1": {
+  "crf": 32,
+  "preset": 6
+ },
+ "probe_frames": [
+  0,
+  150,
+  420,
+  640,
+  700,
+  900,
+  1200,
+  1540
+ ]
+}

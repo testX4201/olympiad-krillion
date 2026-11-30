@@ -1,0 +1,7 @@
+{
+ "backend": "OPTIX",
+ "variants": [
+  {"name": "", "hide": []},
+  {"name": "nocliffs", "hide": ["cliffs"], "stations": [0.5, 0.6, 0.7, 0.8]}
+ ]
+}

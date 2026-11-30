@@ -1,0 +1,92 @@
+import { describe, it, expect } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+import type { ProblemLookup, Prompt, Tier } from '../types';
+import { matchAnswer } from '../matcher';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const root = join(here, '../../..');
+const prompts: Prompt[] = JSON.parse(readFileSync(join(root, 'public/data/prompts.json'), 'utf-8'));
+const lookup: ProblemLookup = JSON.parse(readFileSync(join(root, 'public/data/problem_lookup.json'), 'utf-8'));
+
+const TIERS: Tier[] = ['plankton', 'too_clever', 'schooler', 'rare', 'deep_cut', 'krillion'];
+
+describe('dataset integrity', () => {
+  it('has at least 36 prompts with unique ids', () => {
+    expect(prompts.length).toBeGreaterThanOrEqual(36);
+    expect(new Set(prompts.map(p => p.id)).size).toBe(prompts.length);
+  });
+  it('every prompt schema valid with answers and tier coverage', () => {
+    for (const p of prompts) {
+      expect(p.id).toBeTruthy();
+      expect(p.title).toBeTruthy();
+      expect(p.scopeNote).toBeTruthy();
+      expect(p.answers.length).toBeGreaterThanOrEqual(10);
+      const tiers = new Set(p.answers.map(a => a.tier));
+      for (const t of TIERS) expect(tiers, `${p.id} missing tier ${t}`).toContain(t);
+      for (const a of p.answers) {
+        expect(a.canonical).toBeTruthy();
+        expect(TIERS).toContain(a.tier);
+      }
+    }
+  });
+  it('exactly 7 featured classics', () => {
+    expect(prompts.filter(p => p.featuredClassic).length).toBe(7);
+  });
+  it('lookup populated', () => {
+    expect(Object.keys(lookup.imosl).length).toBeGreaterThan(400);
+    expect(Object.keys(lookup.imo).length).toBeGreaterThan(300);
+    expect(Object.keys(lookup.usamo).length).toBeGreaterThan(200);
+  });
+});
+
+describe('end-to-end matches on real data', () => {
+  const byId = (id: string) => prompts.find(p => p.id === id)!;
+
+  it('Pythagorean theorem', () => {
+    const r = matchAnswer(byId('geo-theorem'), 'Pythagorean');
+    expect(r.status).toBe('accepted');
+    if (r.status === 'accepted') expect(r.entry.tier).toBe('plankton');
+  });
+  it('cauchy continuous at 0', () => {
+    const r = matchAnswer(byId('cauchy-fe'), 'continuous at 0');
+    expect(r.status).toBe('accepted');
+  });
+  it('Romania 1959', () => {
+    const r = matchAnswer(byId('imo-host-year'), 'Romania 1959');
+    expect(r.status).toBe('accepted');
+    if (r.status === 'accepted') expect(r.entry.tier).toBe('plankton');
+  });
+  it('Terence Tao gold', () => {
+    const r = matchAnswer(byId('imo-gold-medalist'), 'Terence Tao');
+    expect(r.status).toBe('accepted');
+    if (r.status === 'accepted') expect(r.entry.tier).toBe('plankton');
+  });
+  it('real orthocenter IMOSL code', () => {
+    const p = byId('imosl-geo-orthocenter');
+    const anyAnswer = p.answers[0].canonical;
+    const r = matchAnswer(p, anyAnswer, lookup);
+    expect(r.status).toBe('accepted');
+  });
+  it('xooks slang', () => {
+    const r = matchAnswer(byId('oly-slang-degen'), 'xooks');
+    expect(r.status).toBe('accepted');
+    if (r.status === 'accepted') expect(r.entry.tier).toBe('too_clever');
+  });
+  it('proset camp game', () => {
+    const r = matchAnswer(byId('camp-games'), 'ProSet');
+    expect(r.status).toBe('accepted');
+    if (r.status === 'accepted') expect(r.entry.tier).toBe('krillion');
+  });
+  it('hard problem 1988 P6', () => {
+    const r = matchAnswer(byId('imo-hard-problems'), '1988 P6', lookup);
+    expect(r.status).toBe('accepted');
+    if (r.status === 'accepted') expect(r.entry.statement).toBeTruthy();
+  });
+  it('easy problem rejection with solve count', () => {
+    const r = matchAnswer(byId('imo-hard-problems'), '2024 P1', lookup);
+    expect(r.status).toBe('rejected');
+    if (r.status === 'rejected') expect(r.hint).toContain('perfect scores');
+  });
+});

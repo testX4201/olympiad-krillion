@@ -1,0 +1,300 @@
+[llm-deepseek-api-key] model listing from https://api.deepseek.com/models loaded 2 model(s), skipped 0 row(s)
+dsh: reasoning:
+Let me start by running ./play list to see the prompts.
+dsh: reasoning:
+The task says play these prompts in order: geo-theorem alg-theorem combo-theorem nt-theorem named-inequality triangle-center triangle-line-circle geo-config-lemma proof-technique. 9 prompts, 12 answers each = 108 submissions. Note "cauchy-fe" is in the list but the order given is: geo-theorem alg-theorem combo-theorem nt-theorem named-inequality triangle-center triangle-line-circle geo-config-lemma proof-technique. So 9 prompts. Let me do it.
+
+I need to type answers in character, 12 per prompt, varied. Let me batch commands per prompt (multiple `./play try` in one bash call). That's efficient.
+
+Let me start with geo-theorem. 12 geometry theorems, from obvious to obscure.
+
+1. Pythagorean theorem
+2. Ptolemy's theorem
+3. Stewart's theorem
+4. Ceva's theorem
+5. Menelaus's theorem
+6. Desargues's theorem
+7. Pascal's theorem
+8. Pappus's theorem
+9. Brianchon's theorem
+10. Butterfly theorem
+11. Simson line theorem (Simson's theorem)
+12. Carnot's theorem
+13. Miquel's theorem
+14. Morley's theorem
+15. Viviani's theorem
+
+Let me pick 12: Pythagorean, Ptolemy, Stewart, Ceva, Menelaus, Desargues, Pascal, Pappus, Brianchon, Butterfly, Simson, Carnot. Then extras if rejected.
+
+Let me run.
+dsh: reasoning:
+All 12 accepted. But wait — I should give 12 different answers starting obvious then less common then most obscure. All accepted but I chose fairly common ones. The instructions ask 12 per prompt. All 12 accepted. Fine. But maybe I should have gone more obscure. The task says give 12 different answers that character would really know. I did 12 and all accepted. Good.
+
+Now alg-theorem. 12:
+1. Cauchy-Schwarz
+2. AM-GM
+3. Jensen's inequality? that's also named-inequality, but alg-theorem includes inequalities.
+4. Schur's inequality
+5. Muirhead's inequality
+6. Hölder's inequality
+7. Power mean inequality
+8. Rearrangement inequality
+9. Newton's inequality
+10. Chebyshev's inequality (sum)
+11. Eisenstein's criterion
+12. Rational root theorem
+13. Von Neumann trace inequality? maybe too obscure
+14. Fundamental theorem of symmetric polynomials
+15. Lagrange's identity
+16. Sophie Germain identity
+17. Ravi substitution? that's technique
+18. Turan's inequality? 
+
+Let me do: Cauchy-Schwarz, AM-GM, Hölder, Schur, Muirhead, Rearrangement, Chebyshev, Newton's inequality, Power mean, Jensen, Eisenstein's criterion, Rational root theorem.
+dsh: reasoning:
+Newton's inequality rejected — hmm, it's real (Newton's inequalities for elementary symmetric means). But maybe the bank has it under a different name, or excluded. The instruction: only give answers real and correct. It is real and correct. It got rejected. I should note it as a rejected-but-confident answer. But also need 12 accepted-ish? The task asks 12 different answers per prompt. I gave 12, one rejected. I could try one more to keep going? The rule says 12 answers. I'll note rejection. Maybe try "Newton's inequalities" as a spelling variant? It's not CLOSE, it's REJECTED. Not spelling. I'll leave it noted. But maybe the bank genuinely doesn't have Newton's inequality and wants something else. I'll continue and maybe add a 13th answer to get 12 accepted? The instruction says "give 12 different answers". I gave 12. Adding a 13th is fine though? Hmm, it says for each prompt give 12 different answers. Extra submissions may be acceptable but could distort. I'll just note the rejection. Actually better: to have 12 attempts is the spec; done. But it might be nice to add one more real one to compensate—no, keep to spec.
+
+Next combo-theorem: 12.
+1. Hall's marriage theorem
+2. Ramsey's theorem
+3. Erdős–Ko–Rado
+4. Dilworth's theorem
+5. Mirsky's theorem
+6. Sperner's theorem
+7. Turán's theorem
+8. König's theorem
+9. Menger's theorem
+10. Cayley's formula
+11. Vandermonde identity
+12. Lucas's theorem
+13. Burnside's lemma
+14. Pólya enumeration
+15. Mantel's theorem
+16. Szemerédi's theorem
+17. Van der Waerden's theorem
+18. Hales–Jewett
+
+Do: Hall's marriage, Ramsey, Erdős-Ko-Rado, Dilworth, Sperner, Turán, König, Menger, Cayley's formula, Vandermonde identity, Burnside's lemma, Mantel's theorem.
+dsh: reasoning:
+All 12 accepted. Next nt-theorem:
+1. Lifting the Exponent
+2. Fermat's little theorem
+3. Euler's theorem
+4. Wilson's theorem
+5. Chinese remainder theorem
+6. Quadratic reciprocity
+7. Zsigmondy's theorem
+8. Mihăilescu's theorem (Catalan)
+9. Dirichlet's theorem on arithmetic progressions
+10. Lagrange's four square theorem
+11. Sophie Germain identity? that's alg
+12. Legendre's formula
+13. Wolstenholme's theorem
+14. Kummer's theorem
+15. Hensel's lemma
+16. Birkhoff–Vandiver
+17. Erdős–Ginzburg–Ziv
+18. Vinogradov's theorem
+19. Chebotarev density
+20. Hasse–Minkowski
+
+Do: Lifting the Exponent, Fermat's little theorem, Euler's theorem, Wilson's, CRT, quadratic reciprocity, Zsigmondy, Catalan/Mihăilescu, Dirichlet, Lagrange four squares, Legendre's formula, Wolstenholme.
+dsh: reasoning:
+All accepted. Next named-inequality. 12:
+1. AM-GM
+2. Cauchy-Schwarz
+3. Schur
+4. Muirhead
+5. Hölder
+6. Jensen
+7. Chebyshev
+8. Minkowski
+9. Bernoulli's inequality
+10. Nesbitt's inequality
+11. Weitzenböck's inequality
+12. Euler's inequality (R >= 2r)
+13. Gerretsen's inequality
+14. Hadwiger–Finsler
+15. Mitrinović's inequality
+16. Popoviciu's inequality
+17. Blundon's inequality
+18. Ky Fan inequality
+19. Bergström's inequality
+20. Radon's inequality
+21. Shapiro's inequality
+22. Turán's inequality
+
+Do: AM-GM, Cauchy-Schwarz, Schur, Muirhead, Hölder, Minkowski, Bernoulli, Nesbitt, Weitzenböck, Euler's inequality, Gerretsen, Hadwiger-Finsler.
+dsh: reasoning:
+Gerretsen's inequality rejected — that's real (s² ≥ 16Rr − 5r², s² ≤ 4R² + 4Rr + 3r²). Noted. Maybe try variant "Gerretsen" without "inequality"? It said REJECTED not CLOSE, so likely bank doesn't have it or names differ. I could try "Gerretsen's inequalities" but it's rejected, likely absent. Keep as noted.
+
+Next triangle-center. 12 named Kimberling centers:
+1. Centroid (X2)
+2. Circumcenter (X3)
+3. Orthocenter (X4)
+4. Incenter (X1)
+5. Nine-point center (X5)
+6. Symmedian point (X6) / Lemoine point
+7. Gergonne point (X7)
+8. Nagel point (X8)
+9. Mittenpunkt (X9)
+10. Spieker center (X10)
+11. Feuerbach point (X11)
+12. de Longchamps point (X20)
+13. Clawson point
+14. Schiffler point (X21)
+15. Exeter point
+16. Kosnita point
+17. Parry point
+18. Eppstein point
+19. Fermat point (X13)
+20. Isodynamic point (X15/X16)
+21. Brocard point (X3? no, X3 is circumcenter; Brocard points X3?? actually first Brocard point X3? No: X(3) is circumcenter. First Brocard point is X(3)? Let me recall: X(1) incenter, X(2) centroid, X(3) circumcenter, X(4) orthocenter, X(5) nine-point center, X(6) symmedian point, X(7) Gergonne, X(8) Nagel, X(9) mittenpunkt, X(10) Spieker, X(11) Feuerbach, X(12)?? , X(13) Fermat, X(14) 2nd Fermat, X(15) 1st isodynamic, X(16) 2nd isodynamic, X(17) 1st Napoleon, X(18) 2nd Napoleon, X(19) Clawson? X(20) Longchamps, X(21) Schiffler, X(22) Exeter, X(23)??, X(25)??, X(39) Brocard? Actually Brocard points: first Brocard point is X(3)?? No. Brocard point is X(3)... I recall first Brocard point X(3)? Hmm no, definitely X(3) is circumcenter. First Brocard point = X(3)? Let me think: ETC X(3) is circumcenter, X(6) symmedian. Brocard points are X(3)?? Not. I believe first Brocard point is X(3)?? no. I recall Brocard midpoint X(39). First Brocard point X(3) is wrong. It's X(3)? No. Let me just recall: X(3) circumcenter, X(4) orthocenter. Brocard points: X(3)?? No, they are X(3)? I'm quite sure they're X(3)?? no. First Brocard point = X(3)?? Forget index; name alone suffices.
+
+Do: Centroid, Circumcenter, Orthocenter, Incenter, Nine-point center, Symmedian point, Gergonne point, Nagel point, Spieker center, Feuerbach point, Fermat point, de Longchamps point.
+dsh: reasoning:
+All 12 accepted. Next triangle-line-circle. Named lines/circles:
+1. Euler line
+2. Nine-point circle
+3. Simson line
+4. Nagel line
+5. Gergonne line? Maybe.
+6. Lemoine axis
+7. Brocard axis
+8. Orthic axis
+9. Droz-Farny line
+10. Newton line (in quadrilateral) — maybe not triangle.
+11. Steiner line
+12. Wallace line (=Simson)
+13. de Longchamps line? no
+14. Eppstein line?
+15. Kiepert hyperbola not line.
+16. Circumcircle
+17. Incircle
+18. Orthocentroidal circle
+19. Taylor circle
+20. Tucker circle
+21. Apollonius circle
+22. Miquel circle? 
+23. Fuhrmann circle
+24. Hagge circle
+25. Schoute circle
+26. Lucas circles
+27. Droz-Farny circle? 
+28. Mandart circle? maybe.
+29. Parry circle
+30. Brocard circle
+
+Do: Euler line, Nine-point circle, Simson line, Nagel line, Lemoine axis, Brocard axis, Droz-Farny line, Orthic axis, Circumcircle, Incircle, Taylor circle, Tucker circle.
+dsh: reasoning:
+All accepted. Next geo-config-lemma:
+1. Incenter-Excenter Lemma (fact 5)
+2. Miquel's theorem / Miquel point
+3. Spiral similarity
+4. Radical axis
+5. Power of a point
+6. Reim's theorem
+7. Pole and polar
+8. Isogonal conjugate
+9. Complete quadrilateral
+10. Orthic triangle
+11. Mixtilinear incircle
+12. Poncelet's porism? 
+13. Sondat's theorem
+14. Carnot's theorem (already used)
+15. Gergonne point configuration
+16. Brocard point / symmedian
+17. Monge's theorem
+18. Desargues involution
+19. La Hire's theorem
+20. Casey's theorem
+21. Pitot theorem
+22. Newton line
+23. Gauss line
+24. Simson line already.
+
+Do: Incenter-Excenter Lemma, Miquel point, Spiral similarity, Radical axis, Power of a point, Reim's theorem, Isogonal conjugate, Complete quadrilateral, Orthic triangle, Mixtilinear incircle, Sondat's theorem, Casey's theorem.
+
+"Power of a point" is a lemma/tool. Good.
+dsh: reasoning:
+3 rejections here: Reim's theorem, Sondat's theorem, Casey's theorem. All real. Hmm, Reim's theorem is definitely real (if two circles intersect at A, B and lines through A meet circles at C, D, then CD ∥ ... actually Reim's theorem: if two circles intersect at A and B, and a line through A meets circles again at C and D, and line through B meets them at E and F, then CD ∥ EF iff ... ). Yes real. But bank may not have it. Casey is real (generalization of Ptolemy). Sondat's theorem real (orthology). Noted.
+
+Now proof-technique. 12:
+1. Vieta jumping
+2. Infinite descent
+3. Mathematical induction
+4. Contradiction
+5. Pigeonhole principle
+6. Extremal principle
+7. WLOG / symmetry
+8. Double counting
+9. Generating functions
+10. Invariant / monovariant
+11. Constructive proof
+12. Proof by contrapositive
+13. Induction on n
+14. Strong induction
+15. Minimal counterexample
+16. Polynomial method
+17. Linear algebra method
+18. Probabilistic method
+19. Smoothing
+20. uvw method
+21. SOS (sum of squares)
+22. Tangent line trick
+23. pqr method
+24. Shooting method? no
+25. Angle chasing
+26. Barycentric coordinates? that's bash
+27. Complex numbers? bash
+28. Casework
+29. Auxiliary construction
+
+Do: Vieta jumping, Infinite descent, Mathematical induction, Proof by contradiction, Pigeonhole principle, Extremal principle, Double counting, Generating functions, Invariant, Monovariant, Probabilistic method, Polynomial method.
+
+Maybe "Extremal principle" might be accepted. Let's go.
+dsh: reasoning:
+All 12 accepted.
+
+Wait — the prompt list included cauchy-fe, but the task said play these prompts in order: geo-theorem alg-theorem combo-theorem nt-theorem named-inequality triangle-center triangle-line-circle geo-config-lemma proof-technique. That's 9 prompts. I did all 9. Note cauchy-fe not requested.
+
+Now, the user asked for one line per prompt: prompt id, how many accepted, and the answers that were REJECTED even though confident they are correct.
+
+Counts: each 9 prompts had 12 attempts except let me count accepted:
+- geo-theorem: 12/12 accepted, none rejected.
+- alg-theorem: 11/12, Newton's inequality rejected.
+- combo-theorem: 12/12.
+- nt-theorem: 12/12.
+- named-inequality: 11/12, Gerretsen's inequality rejected.
+- triangle-center: 12/12.
+- triangle-line-circle: 12/12.
+- geo-config-lemma: 9/12, Reim's theorem, Sondat's theorem, Casey's theorem rejected.
+- proof-technique: 12/12.
+
+Should I consider the "CLOSE" rule? None said CLOSE. Only ACCEPTED/REJECTED. Good.
+
+Total accepted: 12+11+12+12+11+12+12+9+12 = 103.
+
+I should report. Maybe mention that Newton's inequality could be banked under "Newton's inequalities" — but not necessary. Keep concise one line per prompt.
+
+The user asked "how many accepted, and the answers that were REJECTED even though you are confident they are correct." So format:
+
+geo-theorem — 12/12 accepted; rejected: none
+
+Note that the instruction says "Only give answers that are real and correct." All rejected ones are real and correct, so I list them. Should I hedge on Sondat? Sondat's theorem is real (if two triangles are orthologic in both directions, the line... centre of orthology collinear). Yes. Casey's theorem real. Reim's real. Gerretsen real. Newton's inequality real (elementary symmetric means log-concave: e_k² ≥ e_{k−1} e_{k+1}). Confident.
+
+One nuance: should I note that Newton's inequality may be out of scope because "alg-theorem" bank might only include olympiad inequalities? It says "Olympiad algebra theorems, inequalities & irreducibility criteria." Newton's inequality is arguably advanced but real. Fine.
+
+I'll deliver final lines.
+Played all nine prompts, 12 answers each (108 submissions, 103 accepted, no CLOSE results).
+
+- **geo-theorem** — 12/12 accepted; rejected: none
+- **alg-theorem** — 11/12 accepted; rejected: Newton's inequality
+- **combo-theorem** — 12/12 accepted; rejected: none
+- **nt-theorem** — 12/12 accepted; rejected: none
+- **named-inequality** — 11/12 accepted; rejected: Gerretsen's inequality
+- **triangle-center** — 12/12 accepted; rejected: none
+- **triangle-line-circle** — 12/12 accepted; rejected: none
+- **geo-config-lemma** — 9/12 accepted; rejected: Reim's theorem, Sondat's theorem, Casey's theorem
+- **proof-technique** — 12/12 accepted; rejected: none
+exit 0

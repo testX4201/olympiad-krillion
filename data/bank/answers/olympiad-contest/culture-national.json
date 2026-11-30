@@ -1,0 +1,834 @@
+[
+  {
+    "canonical": "Olimpíada Matemática Argentina",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Argentina, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "OMA",
+      "Argentine Mathematical Olympiad"
+    ],
+    "source": "http://www.oma.org.ar/"
+  },
+  {
+    "canonical": "Olimpiada Kombëtare e Matematikës",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Albania, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "OKM",
+      "Albanian Mathematical Olympiad"
+    ],
+    "source": "https://www.ama.org.al/olympiads/"
+  },
+  {
+    "canonical": "Olimpiada Matematike Kosovë-Shqipëri",
+    "tier": "krillion",
+    "detail": "Albanian/Kosovar regional olympiad for students in Albanian-speaking areas.",
+    "aliases": [
+      "EMO Kosove Shqiperi"
+    ],
+    "source": "https://www.ama.org.al/olympiads/"
+  },
+  {
+    "canonical": "Österreichische Mathematik-Olympiade",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Austria, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Austrian Mathematical Olympiad",
+      "OeMO Austria"
+    ],
+    "source": "https://www.oemo.at"
+  },
+  {
+    "canonical": "Bangladesh Mathematical Olympiad",
+    "tier": "schooler",
+    "detail": "National mathematical olympiad of Bangladesh, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "BdMO",
+      "Jatiyo Gonit Utshob"
+    ],
+    "source": "http://www.matholympiad.org.bd/"
+  },
+  {
+    "canonical": "Vlaamse Wiskunde Olympiade",
+    "tier": "rare",
+    "detail": "Belgium's Dutch-language olympiad, selecting three of Belgium's IMO students.",
+    "aliases": [
+      "VWO",
+      "Flemish Mathematical Olympiad"
+    ],
+    "source": "https://www.vwo.be/"
+  },
+  {
+    "canonical": "Olympiade Mathématique Belge",
+    "tier": "rare",
+    "detail": "Belgium's French-language mathematical olympiad.",
+    "aliases": [
+      "OMB",
+      "Belgian Mathematical Olympiad"
+    ],
+    "source": "https://www.vwo.be/vwo/belgianmatholympiads"
+  },
+  {
+    "canonical": "Olimpíada Brasileira de Matemática",
+    "tier": "schooler",
+    "detail": "National mathematical olympiad of Brazil, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "OBM",
+      "Brazilian Mathematical Olympiad"
+    ],
+    "source": "http://www.obm.org.br/"
+  },
+  {
+    "canonical": "Olimpíada Brasileira de Matemática das Escolas Públicas",
+    "tier": "rare",
+    "detail": "Brazil's enormous national olympiad for public-school students.",
+    "aliases": [
+      "OBMEP"
+    ],
+    "source": "http://www.obmep.org.br/"
+  },
+  {
+    "canonical": "Olimpiada Matemática Boliviana",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Bolivia, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Bolivian Mathematical Olympiad",
+      "OMAT Bolivia"
+    ],
+    "source": "https://www.omatbol.org"
+  },
+  {
+    "canonical": "Canadian Open Mathematics Challenge",
+    "tier": "schooler",
+    "detail": "Canada's open national contest and principal gateway to the Canadian Mathematical Olympiad.",
+    "aliases": [
+      "COMC"
+    ],
+    "source": "https://cms.math.ca/competitions/comc/"
+  },
+  {
+    "canonical": "Canadian Junior Mathematical Olympiad",
+    "tier": "rare",
+    "detail": "Canada's proof olympiad for younger students.",
+    "aliases": [
+      "CJMO"
+    ],
+    "source": "https://cms.math.ca/competitions/cmo/"
+  },
+  {
+    "canonical": "Euclid Contest",
+    "tier": "schooler",
+    "detail": "University of Waterloo CEMC written contest for senior secondary students.",
+    "aliases": [
+      "euclid mathematics contest",
+      "cemc euclid"
+    ],
+    "source": "https://cemc.uwaterloo.ca/contests/euclid.html"
+  },
+  {
+    "canonical": "Pascal Contest",
+    "tier": "deep_cut",
+    "detail": "University of Waterloo CEMC contest for grade 9 students.",
+    "aliases": [
+      "cemc pascal"
+    ],
+    "source": "https://cemc.uwaterloo.ca/contests/pcf.html"
+  },
+  {
+    "canonical": "Cayley Contest",
+    "tier": "deep_cut",
+    "detail": "University of Waterloo CEMC contest for grade 10 students.",
+    "aliases": [
+      "cemc cayley"
+    ],
+    "source": "https://cemc.uwaterloo.ca/contests/pcf.html"
+  },
+  {
+    "canonical": "Fermat Contest",
+    "tier": "deep_cut",
+    "detail": "University of Waterloo CEMC contest for grade 11 students.",
+    "aliases": [
+      "cemc fermat"
+    ],
+    "source": "https://cemc.uwaterloo.ca/contests/pcf.html"
+  },
+  {
+    "canonical": "Fryer Contest",
+    "tier": "deep_cut",
+    "detail": "University of Waterloo CEMC full-solution contest for grade 9 students.",
+    "aliases": [
+      "cemc fryer"
+    ],
+    "source": "https://cemc.uwaterloo.ca/contests/fgh.html"
+  },
+  {
+    "canonical": "Galois Contest",
+    "tier": "deep_cut",
+    "detail": "University of Waterloo CEMC full-solution contest for grade 10 students.",
+    "aliases": [
+      "cemc galois"
+    ],
+    "source": "https://cemc.uwaterloo.ca/contests/fgh.html"
+  },
+  {
+    "canonical": "Hypatia Contest",
+    "tier": "deep_cut",
+    "detail": "University of Waterloo CEMC full-solution contest for grade 11 students.",
+    "aliases": [
+      "cemc hypatia"
+    ],
+    "source": "https://cemc.uwaterloo.ca/contests/fgh.html"
+  },
+  {
+    "canonical": "Gauss Contest",
+    "tier": "deep_cut",
+    "detail": "University of Waterloo CEMC contest for grade 7 and 8 students.",
+    "aliases": [
+      "cemc gauss"
+    ],
+    "source": "https://cemc.uwaterloo.ca/contests/gauss.html"
+  },
+  {
+    "canonical": "Canadian Team Mathematics Contest",
+    "tier": "deep_cut",
+    "detail": "University of Waterloo team mathematics contest for secondary schools.",
+    "aliases": [
+      "CTMC"
+    ],
+    "source": "https://cemc.uwaterloo.ca/contests/ctmc.html"
+  },
+  {
+    "canonical": "Canadian Mathematical Gray Jay Competition",
+    "tier": "deep_cut",
+    "detail": "Canadian Mathematical Society multiple-choice competition for younger students.",
+    "aliases": [
+      "CMGC",
+      "gray jay competition"
+    ],
+    "source": "https://cms.math.ca/competitions/cmgc/"
+  },
+  {
+    "canonical": "Chinese Mathematical Olympiad",
+    "tier": "schooler",
+    "detail": "China's national proof olympiad and IMO-selection contest.",
+    "aliases": [
+      "china cmo",
+      "chinese mo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chinese_Mathematical_Olympiad"
+  },
+  {
+    "canonical": "National High School Mathematics Competition",
+    "tier": "rare",
+    "detail": "China's first-stage national high-school contest leading into the Chinese Mathematical Olympiad.",
+    "aliases": [
+      "chinese national high school math competition",
+      "nhsmc"
+    ],
+    "source": "https://en.wikipedia.org/wiki/International_Mathematical_Olympiad_selection_process"
+  },
+  {
+    "canonical": "China Western Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "Chinese invitational olympiad originally created to encourage western-region participation.",
+    "aliases": [
+      "CWMO"
+    ],
+    "source": "https://artofproblemsolving.com/community/c3152_china_western_mathematical_olympiad"
+  },
+  {
+    "canonical": "China Southeast Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "Chinese regional invitational mathematical olympiad.",
+    "aliases": [
+      "CSMO",
+      "china south east mo"
+    ],
+    "source": "https://artofproblemsolving.com/community/c3151_china_southeast_mathematical_olympiad"
+  },
+  {
+    "canonical": "Croatian Mathematical Olympiad",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Croatia, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Hrvatska matematička olimpijada",
+      "HMO"
+    ],
+    "source": "http://www.matematika.hr/index.php/natjecanja/"
+  },
+  {
+    "canonical": "Cyprus Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Cyprus, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Pancyprian Mathematics Competition"
+    ],
+    "source": "http://www.cms.org.cy"
+  },
+  {
+    "canonical": "Matematická olympiáda",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of the Czech Republic, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Czech Mathematical Olympiad"
+    ],
+    "source": "http://www.matematickaolympiada.cz/"
+  },
+  {
+    "canonical": "Georg Mohr-Konkurrencen",
+    "tier": "rare",
+    "detail": "Denmark's national mathematics competition named for geometer Georg Mohr.",
+    "aliases": [
+      "Georg Mohr Competition",
+      "Danish Math Competition"
+    ],
+    "source": "http://www.georgmohr.dk/"
+  },
+  {
+    "canonical": "Eesti matemaatikaolümpiaad",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Estonia, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Estonian Mathematical Olympiad"
+    ],
+    "source": "http://www.math.olympiaadid.ut.ee/"
+  },
+  {
+    "canonical": "Matematiikan olympialaiset",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Finland, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Finnish Mathematical Olympiad"
+    ],
+    "source": "http://matematiikkakilpailut.fi/"
+  },
+  {
+    "canonical": "Olympiades académiques de mathématiques",
+    "tier": "deep_cut",
+    "detail": "France's academic mathematics olympiads for upper-secondary students.",
+    "aliases": [
+      "French Academic Mathematics Olympiad",
+      "olympiades de maths"
+    ],
+    "source": "https://www.education.gouv.fr/les-olympiades-de-mathematiques-3296"
+  },
+  {
+    "canonical": "Bundeswettbewerb Mathematik",
+    "tier": "rare",
+    "detail": "Germany's multi-round federal mathematics competition.",
+    "aliases": [
+      "German Federal Mathematics Competition",
+      "BWM"
+    ],
+    "source": "https://www.mathe-wettbewerbe.de/bundeswettbewerb-mathematik"
+  },
+  {
+    "canonical": "Mathematik-Olympiade Germany",
+    "tier": "deep_cut",
+    "detail": "Germany's long-running multi-round mathematical olympiad tradition.",
+    "aliases": [
+      "German Mathematical Olympiad"
+    ],
+    "source": "https://www.mathematik-olympiaden.de/"
+  },
+  {
+    "canonical": "Hellenic Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Greece, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Greek Mathematical Olympiad"
+    ],
+    "source": "http://www.hms.gr"
+  },
+  {
+    "canonical": "National Secondary School Academic Competition in Mathematics",
+    "tier": "rare",
+    "detail": "Hungary's national academic subject competition in mathematics.",
+    "aliases": [
+      "OKTV mathematics",
+      "Hungarian National Mathematics Competition"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "György Hajós Mathematics Competition",
+    "tier": "deep_cut",
+    "detail": "Hungarian university-level mathematics competition named after György Hajós.",
+    "aliases": [
+      "Hajos competition"
+    ],
+    "source": "https://www.wikidata.org/wiki/Q124038614"
+  },
+  {
+    "canonical": "Indian Olympiad Qualifier in Mathematics",
+    "tier": "schooler",
+    "detail": "India's first-stage national olympiad qualifier in mathematics.",
+    "aliases": [
+      "IOQM",
+      "PRMO"
+    ],
+    "source": "https://olympiads.hbcse.tifr.res.in/"
+  },
+  {
+    "canonical": "Regional Mathematical Olympiad",
+    "tier": "schooler",
+    "detail": "India's regional proof contest between IOQM and the INMO.",
+    "aliases": [
+      "RMO"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Regional_Mathematical_Olympiad"
+  },
+  {
+    "canonical": "Olimpiade Sains Nasional",
+    "tier": "rare",
+    "detail": "Indonesia's National Science Olympiad, whose mathematics branch feeds international selection.",
+    "aliases": [
+      "OSN Matematika",
+      "Indonesian National Science Olympiad"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "Irish Mathematical Olympiad",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Ireland, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "IrMO"
+    ],
+    "source": "https://www.irmo.ie"
+  },
+  {
+    "canonical": "Gillis Olympiad",
+    "tier": "deep_cut",
+    "detail": "Israeli mathematical olympiad run at the Weizmann Institute of Science.",
+    "aliases": [
+      "Gillis competition"
+    ],
+    "source": "http://www.weizmann.ac.il/zemed/gillis"
+  },
+  {
+    "canonical": "Grossman Math Olympiad",
+    "tier": "deep_cut",
+    "detail": "Israeli mathematical olympiad run at the Technion.",
+    "aliases": [
+      "Grossman olympiad"
+    ],
+    "source": "https://en.wikipedia.org/wiki/International_Mathematical_Olympiad_selection_process"
+  },
+  {
+    "canonical": "Italian Mathematical Olympiad",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Italy, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Olimpiadi Italiane della Matematica",
+      "Italy MO"
+    ],
+    "source": "http://olimpiadi.dm.unibo.it/"
+  },
+  {
+    "canonical": "Archimedean Games",
+    "tier": "deep_cut",
+    "detail": "The multiple-choice first round of the Italian Mathematical Olympiad system.",
+    "aliases": [
+      "Giochi di Archimede",
+      "Archimedes games"
+    ],
+    "source": "http://olimpiadi.dm.unibo.it/"
+  },
+  {
+    "canonical": "Japan Mathematical Olympiad",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Japan, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "japan mo",
+      "jmo japan"
+    ],
+    "source": "http://www.imojp.org"
+  },
+  {
+    "canonical": "Junior Japan Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "Japan's mathematical olympiad for middle-school students.",
+    "aliases": [
+      "JJMO"
+    ],
+    "source": "http://www.imojp.org"
+  },
+  {
+    "canonical": "Kosovar Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Kosovo, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "OMK"
+    ],
+    "source": "http://www.kms-ks.org"
+  },
+  {
+    "canonical": "Latvian Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Latvia, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Latvian MO"
+    ],
+    "source": "http://nms.lu.lv"
+  },
+  {
+    "canonical": "Matematikos olimpiados",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Lithuania, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Lithuanian Mathematical Olympiad"
+    ],
+    "source": "https://mif.vu.lt/matematikos-olimpiados/"
+  },
+  {
+    "canonical": "Olimpiada Mexicana de Matemáticas",
+    "tier": "schooler",
+    "detail": "National mathematical olympiad of Mexico, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Mexican Mathematical Olympiad",
+      "OMM"
+    ],
+    "source": "http://www.ommenlinea.org"
+  },
+  {
+    "canonical": "New Zealand Mathematical Olympiad",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of New Zealand, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "NZMO"
+    ],
+    "source": "https://www.mathsolympiad.org.nz"
+  },
+  {
+    "canonical": "Niels Henrik Abels Matematikkonkurranse",
+    "tier": "rare",
+    "detail": "Norway's national mathematics competition, commonly called the Abel Competition.",
+    "aliases": [
+      "Abel Competition",
+      "Norwegian Math Competition"
+    ],
+    "source": "https://www.abelkonkurransen.no"
+  },
+  {
+    "canonical": "Philippine Mathematical Olympiad",
+    "tier": "schooler",
+    "detail": "National mathematical olympiad of the Philippines, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "PMO"
+    ],
+    "source": "https://pmo.ph"
+  },
+  {
+    "canonical": "Polish Junior Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "Poland's mathematical olympiad for primary-school students.",
+    "aliases": [
+      "polish junior mo"
+    ],
+    "source": "https://www.wikidata.org/wiki/Q11797998"
+  },
+  {
+    "canonical": "Olimpíadas Portuguesas da Matemática",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Portugal, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "OPM",
+      "Portuguese Mathematical Olympiad"
+    ],
+    "source": "http://www.spm.pt/olimpiadas"
+  },
+  {
+    "canonical": "Romanian National Mathematical Olympiad",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Romania, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Olimpiada Națională de Matematică",
+      "romanian mo"
+    ],
+    "source": "http://rms.unibuc.ro"
+  },
+  {
+    "canonical": "South African Mathematics Olympiad",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of South Africa, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "SAMO"
+    ],
+    "source": "http://www.samf.ac.za"
+  },
+  {
+    "canonical": "Olimpiada Matemática Española",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Spain, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "OME",
+      "Spanish Mathematical Olympiad"
+    ],
+    "source": "https://www.rsme.es/olimpiada-matematica-espanola"
+  },
+  {
+    "canonical": "Skolornas matematiktävling",
+    "tier": "deep_cut",
+    "detail": "Sweden's Schools' Mathematics Competition, its national secondary-school contest.",
+    "aliases": [
+      "Swedish Schools Mathematics Competition"
+    ],
+    "source": "http://www.mattetavling.se"
+  },
+  {
+    "canonical": "Swiss Mathematical Olympiad",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Switzerland, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "SMO Switzerland",
+      "Mathematical Olympiad Switzerland"
+    ],
+    "source": "https://mathematical.olympiad.ch/en/"
+  },
+  {
+    "canonical": "POSN Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "Thailand's Promotion of Academic Olympiad mathematics selection pathway.",
+    "aliases": [
+      "Thailand POSN",
+      "Thai Mathematical Olympiad"
+    ],
+    "source": "https://www.posn.or.th/"
+  },
+  {
+    "canonical": "TÜBİTAK Mathematics Olympiad",
+    "tier": "rare",
+    "detail": "Turkey's national mathematics olympiad administered within the TÜBİTAK science olympiads.",
+    "aliases": [
+      "Turkish Mathematical Olympiad",
+      "TUBITAK olympiad"
+    ],
+    "source": "https://bilimolimpiyatlari.tubitak.gov.tr/"
+  },
+  {
+    "canonical": "Ukrainian Mathematical Olympiad",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Ukraine, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Ukraine MO"
+    ],
+    "source": "http://matholymp.com.ua/"
+  },
+  {
+    "canonical": "Senior Mathematical Challenge",
+    "tier": "schooler",
+    "detail": "UKMT's national multiple-choice challenge for senior secondary students.",
+    "aliases": [
+      "SMC",
+      "ukmt smc"
+    ],
+    "source": "https://www.ukmt.org.uk/competitions/solo/senior-mathematical-challenge"
+  },
+  {
+    "canonical": "Intermediate Mathematical Challenge",
+    "tier": "schooler",
+    "detail": "UKMT's national multiple-choice challenge for intermediate-age students.",
+    "aliases": [
+      "ukmt imc"
+    ],
+    "source": "https://www.ukmt.org.uk/competitions/solo/intermediate-mathematical-challenge"
+  },
+  {
+    "canonical": "Junior Mathematical Challenge",
+    "tier": "rare",
+    "detail": "UKMT's national multiple-choice challenge for younger students.",
+    "aliases": [
+      "JMC",
+      "ukmt jmc"
+    ],
+    "source": "https://www.ukmt.org.uk/competitions/solo/junior-mathematical-challenge"
+  },
+  {
+    "canonical": "Junior Mathematical Olympiad UK",
+    "tier": "rare",
+    "detail": "UKMT's proof olympiad following the Junior Mathematical Challenge.",
+    "aliases": [
+      "uk jmo"
+    ],
+    "source": "https://www.ukmt.org.uk/competitions/solo/junior-mathematical-olympiad"
+  },
+  {
+    "canonical": "Junior Kangaroo",
+    "tier": "deep_cut",
+    "detail": "UKMT follow-on multiple-choice contest for high scorers in the Junior Mathematical Challenge.",
+    "aliases": [
+      "ukmt junior kangaroo"
+    ],
+    "source": "https://www.ukmt.org.uk/"
+  },
+  {
+    "canonical": "Grey Kangaroo",
+    "tier": "deep_cut",
+    "detail": "UKMT follow-on contest for high scorers in the Intermediate Mathematical Challenge.",
+    "aliases": [
+      "ukmt grey kangaroo"
+    ],
+    "source": "https://www.ukmt.org.uk/"
+  },
+  {
+    "canonical": "Pink Kangaroo",
+    "tier": "deep_cut",
+    "detail": "UKMT follow-on contest for high scorers in the Intermediate Mathematical Challenge.",
+    "aliases": [
+      "ukmt pink kangaroo"
+    ],
+    "source": "https://www.ukmt.org.uk/"
+  },
+  {
+    "canonical": "Olimpiadas Colombianas de Matemáticas",
+    "tier": "rare",
+    "detail": "National mathematical olympiad of Colombia, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Colombian Mathematical Olympiad",
+      "OCM"
+    ],
+    "source": "http://oc.uan.edu.co"
+  },
+  {
+    "canonical": "Olimpiada de Matemática de Chile",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Chile, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Chilean Mathematical Olympiad",
+      "ONM Chile"
+    ],
+    "source": "https://www.olimpiadadematematica.cl/"
+  },
+  {
+    "canonical": "IMONST",
+    "tier": "deep_cut",
+    "detail": "Malaysia's International Math Olympiad National Selection Test, the gateway to its IMO training camps.",
+    "aliases": [
+      "International Math Olympiad National Selection Test"
+    ],
+    "source": "https://imo-malaysia.org/"
+  },
+  {
+    "canonical": "Olimpiadas Costarricenses de Matemáticas",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Costa Rica, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "OLCOMA",
+      "Costa Rican Mathematical Olympiad"
+    ],
+    "source": "http://olcoma.ac.cr/"
+  },
+  {
+    "canonical": "Olimpíada Panameña de Matemática",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Panama, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Panamanian Mathematical Olympiad"
+    ],
+    "source": "http://www.opm.org.pa/"
+  },
+  {
+    "canonical": "Olimpiadas Matemáticas de Puerto Rico",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Puerto Rico, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Puerto Rico Mathematical Olympiad",
+      "OMPR"
+    ],
+    "source": "http://om.pr"
+  },
+  {
+    "canonical": "Olimpiada Nacional Escolar de Matemática",
+    "tier": "deep_cut",
+    "detail": "Peru's national school mathematical olympiad.",
+    "aliases": [
+      "ONEM",
+      "Peruvian Mathematical Olympiad"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Olimpiada_Nacional_Escolar_de_Matem%C3%A1tica"
+  },
+  {
+    "canonical": "Sri Lanka Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Sri Lanka, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "SLMO"
+    ],
+    "source": "http://www.slmathsolympiad.org/"
+  },
+  {
+    "canonical": "Mongolian Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Mongolia, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "MMO Mongolia"
+    ],
+    "source": "http://www.mmo.mn"
+  },
+  {
+    "canonical": "Namibian Mathematics Olympiad",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Namibia, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "NMO Namibia"
+    ],
+    "source": "https://nmo.ncrst.na/"
+  },
+  {
+    "canonical": "Venezuelan Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Venezuela, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Olimpíada Matemática Venezolana"
+    ],
+    "source": "https://www.acmven.org"
+  },
+  {
+    "canonical": "Kì thi Học sinh giỏi Quốc gia môn Toán",
+    "tier": "deep_cut",
+    "detail": "Vietnam's national scholastic competition in mathematics, used for international-team selection.",
+    "aliases": [
+      "Vietnamese National Mathematics Competition",
+      "HSGQG math"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "Kapek Kenya Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "Kenya's annual secondary-school olympiad selecting teams for the IMO and PAMO.",
+    "aliases": [
+      "KKMO",
+      "Kenya Mathematical Olympiad"
+    ],
+    "source": "http://kkmo-official.com"
+  },
+  {
+    "canonical": "Cameroon Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Cameroon, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Olympiad Cameroun"
+    ],
+    "source": "https://olympiad.cm/"
+  },
+  {
+    "canonical": "Rwanda Mathematics Competition",
+    "tier": "deep_cut",
+    "detail": "Rwanda's nationwide mathematics competition feeding olympiad training and selection.",
+    "aliases": [
+      "RMC Rwanda"
+    ],
+    "source": "https://www.africaeuropecoremath.org/programmes/mathematics-competitions/"
+  },
+  {
+    "canonical": "Uganda Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "National mathematical olympiad of Uganda, used in its mathematics-olympiad selection system.",
+    "aliases": [
+      "Uganda MO"
+    ],
+    "source": "https://ums.ug/"
+  }
+]

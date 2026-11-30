@@ -1,0 +1,478 @@
+[
+  {
+    "canonical": "International Mathematical Modeling Challenge",
+    "tier": "rare",
+    "detail": "International team mathematical-modelling contest for secondary-school students.",
+    "aliases": [
+      "IM2C",
+      "IMMC"
+    ],
+    "source": "https://www.immchallenge.org/"
+  },
+  {
+    "canonical": "Mathematical Contest in Modeling",
+    "tier": "schooler",
+    "detail": "COMAP's international undergraduate team contest in mathematical modelling.",
+    "aliases": [
+      "MCM",
+      "comap mcm"
+    ],
+    "source": "https://www.comap.com/contests/mcm-icm"
+  },
+  {
+    "canonical": "Interdisciplinary Contest in Modeling",
+    "tier": "rare",
+    "detail": "COMAP's undergraduate interdisciplinary sibling contest to the MCM.",
+    "aliases": [
+      "ICM",
+      "comap icm"
+    ],
+    "source": "https://www.comap.com/contests/mcm-icm"
+  },
+  {
+    "canonical": "High School Mathematical Contest in Modeling",
+    "tier": "schooler",
+    "detail": "COMAP's team modelling contest for high-school students.",
+    "aliases": [
+      "HiMCM",
+      "high school mcm"
+    ],
+    "source": "https://www.comap.com/contests/himcm-midmcm"
+  },
+  {
+    "canonical": "MathWorks Math Modeling Challenge",
+    "tier": "schooler",
+    "detail": "SIAM's internet-based high-school modelling contest, formerly the Moody's Mega Math Challenge.",
+    "aliases": [
+      "M3 Challenge",
+      "moodys mega math",
+      "mega math challenge"
+    ],
+    "source": "https://m3challenge.siam.org/"
+  },
+  {
+    "canonical": "International Tournament of Young Mathematicians",
+    "tier": "rare",
+    "detail": "International team tournament in which students present and defend research-style solutions.",
+    "aliases": [
+      "ITYM"
+    ],
+    "source": "https://www.itym.org/"
+  },
+  {
+    "canonical": "International Olympiad of Metropolises",
+    "tier": "rare",
+    "detail": "Team olympiad for large-city delegations, including a mathematics round.",
+    "aliases": [
+      "IOM metropolises",
+      "olympiad of metropolises"
+    ],
+    "source": "https://www.olympiad.ru/en/"
+  },
+  {
+    "canonical": "BRICS+ International Olympiad in Mathematics",
+    "tier": "deep_cut",
+    "detail": "International mathematics olympiad associated with the BRICS+ countries.",
+    "aliases": [
+      "BRICS math olympiad"
+    ],
+    "source": "https://en.wikipedia.org/wiki/BRICS%2B_International_Olympiad_in_Mathematics"
+  },
+  {
+    "canonical": "Formula of Unity Olympiad",
+    "tier": "rare",
+    "detail": "International Russian correspondence olympiad formally called Formula of Unity / The Third Millennium.",
+    "aliases": [
+      "formula of unity",
+      "foto olympiad",
+      "third millennium olympiad"
+    ],
+    "source": "https://www.formulo.org/en/"
+  },
+  {
+    "canonical": "Mathematical Holiday",
+    "tier": "deep_cut",
+    "detail": "Russian team oral mathematics tournament, also translated as Mathematical Festival.",
+    "aliases": [
+      "mathematical festival"
+    ],
+    "source": "https://olimpiada.ru/en/activity/72"
+  },
+  {
+    "canonical": "Mediterranean Mathematics Competition",
+    "tier": "rare",
+    "detail": "Proof olympiad for countries around the Mediterranean.",
+    "aliases": [
+      "MMC mediterranean"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "Mediterranean Youth Mathematical Championship",
+    "tier": "deep_cut",
+    "detail": "Team mathematics championship for students from Mediterranean countries.",
+    "aliases": [
+      "MYMC"
+    ],
+    "source": "https://www.mathematica.gr/forum/viewtopic.php?f=82&t=57049"
+  },
+  {
+    "canonical": "Centroamerican and Caribbean Mathematical Olympiad",
+    "tier": "schooler",
+    "detail": "Regional olympiad for Central American and Caribbean countries.",
+    "aliases": [
+      "OMCC",
+      "central american and caribbean mo"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Centroamerican_and_Caribbean_Mathematical_Olympiad"
+  },
+  {
+    "canonical": "Asia International Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "Asia-wide olympiad organised by the Hong Kong Mathematical Olympiad Association.",
+    "aliases": [
+      "AIMO"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "South East Asian Mathematics Competition",
+    "tier": "rare",
+    "detail": "Team-and-individual mathematics competition for schools in South-East Asia.",
+    "aliases": [
+      "SEAMC"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "North East Asian Mathematics Competition",
+    "tier": "deep_cut",
+    "detail": "Regional mathematics competition for schools in North-East Asia.",
+    "aliases": [
+      "NEAMC"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "Southeast Asian Mathematical Olympiad",
+    "tier": "deep_cut",
+    "detail": "Asia-Pacific olympiad papers written by Terry Chew and administered internationally.",
+    "aliases": [
+      "SEAMO"
+    ],
+    "source": "https://seamo-official.org/"
+  },
+  {
+    "canonical": "Singapore and Asian Schools Math Olympiad",
+    "tier": "deep_cut",
+    "detail": "Large Asia-Pacific multiple-round school mathematics olympiad founded in 2006.",
+    "aliases": [
+      "SASMO"
+    ],
+    "source": "https://sasmo.sg/"
+  },
+  {
+    "canonical": "World Mathematics Invitational",
+    "tier": "deep_cut",
+    "detail": "Taiwan-based international K-12 mathematics invitational with English and Chinese papers.",
+    "aliases": [
+      "WMI"
+    ],
+    "source": "https://wminv.org/"
+  },
+  {
+    "canonical": "SUPERTMATIK Mental Math International Competition",
+    "tier": "deep_cut",
+    "detail": "Worldwide mental-arithmetic competition for grades 1 through 9.",
+    "aliases": [
+      "supertmatik"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "Championnat International de Jeux Mathématiques et Logiques",
+    "tier": "deep_cut",
+    "detail": "International mathematical and logical games championship centred on the French-speaking world.",
+    "aliases": [
+      "CIJML",
+      "international mathematical games championship"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "Mental Calculation World Cup",
+    "tier": "deep_cut",
+    "detail": "International contest for elite mental calculators.",
+    "aliases": [
+      "mental math world cup"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mental_Calculation_World_Cup"
+  },
+  {
+    "canonical": "Integration Bee",
+    "tier": "schooler",
+    "detail": "Timed integral-calculus bee run at MIT and many other universities.",
+    "aliases": [
+      "integration bee competition"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Integration_Bee"
+  },
+  {
+    "canonical": "Purple Comet! Math Meet",
+    "tier": "schooler",
+    "detail": "Free international online team contest for middle- and high-school students.",
+    "aliases": [
+      "purple comet",
+      "pcmm"
+    ],
+    "source": "https://purplecomet.org/"
+  },
+  {
+    "canonical": "Girls' Adventures in Math",
+    "tier": "deep_cut",
+    "detail": "Team mathematics competition for girls, run in person and online.",
+    "aliases": [
+      "GAIM",
+      "girls adventures in math"
+    ],
+    "source": "https://www.girlsadventuresinmath.com/"
+  },
+  {
+    "canonical": "Hong Kong Mathematical High Achievers Selection Contest",
+    "tier": "deep_cut",
+    "detail": "Hong Kong selection contest for younger high-achieving students in Forms 1-3.",
+    "aliases": [
+      "HKMHASC"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "Pui Ching Invitational Mathematics Competition",
+    "tier": "deep_cut",
+    "detail": "Hong Kong invitational school mathematics competition hosted by Pui Ching.",
+    "aliases": [
+      "PCIMC"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "Primary Mathematics World Contest",
+    "tier": "deep_cut",
+    "detail": "International primary-school team mathematics contest based in Hong Kong.",
+    "aliases": [
+      "PMWC"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "Kangaroo Math Thailand",
+    "tier": "deep_cut",
+    "detail": "Thailand's national round of the international Mathematical Kangaroo.",
+    "aliases": [
+      "math kangaroo thailand"
+    ],
+    "source": "https://www.mathkangaroo.in.th/"
+  },
+  {
+    "canonical": "Australian Intermediate Mathematics Olympiad",
+    "tier": "rare",
+    "detail": "Australian Maths Trust olympiad for younger students in the Challenge and Enrichment pathway.",
+    "aliases": [
+      "AIMO australia"
+    ],
+    "source": "https://amt.edu.au/"
+  },
+  {
+    "canonical": "Mathematics Challenge for Young Australians",
+    "tier": "deep_cut",
+    "detail": "Australian Maths Trust multi-stage challenge and enrichment program ending in olympiad problems.",
+    "aliases": [
+      "MCYA"
+    ],
+    "source": "https://amt.edu.au/"
+  },
+  {
+    "canonical": "Australian Mathematics Competition",
+    "tier": "rare",
+    "detail": "Mass-participation Australian Maths Trust multiple-choice competition.",
+    "aliases": [
+      "AMC australia",
+      "australian amc"
+    ],
+    "source": "https://amt.edu.au/"
+  },
+  {
+    "canonical": "Noetic Learning Math Contest",
+    "tier": "deep_cut",
+    "detail": "Semiannual elementary and middle-school problem-solving contest in the US and Canada.",
+    "aliases": [
+      "noetic math contest"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "Pi Math Contest",
+    "tier": "deep_cut",
+    "detail": "US mathematics contest with elementary, middle-school and high-school divisions.",
+    "aliases": [
+      "pimc"
+    ],
+    "source": "https://pimathcontest.com/"
+  },
+  {
+    "canonical": "iTest",
+    "tier": "deep_cut",
+    "detail": "Former American online mathematics competition aimed at high-school problem solvers.",
+    "aliases": [
+      "the itest"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "Math-O-Vision",
+    "tier": "deep_cut",
+    "detail": "Former US video-based applied-mathematics competition for high-school students.",
+    "aliases": [
+      "mathovision"
+    ],
+    "source": "https://en.wikipedia.org/wiki/List_of_mathematics_competitions"
+  },
+  {
+    "canonical": "AMATYC Mathematics Contest",
+    "tier": "deep_cut",
+    "detail": "American Mathematical Association of Two-Year Colleges student mathematics contest.",
+    "aliases": [
+      "amatyc math contest"
+    ],
+    "source": "https://amatyc.org/page/student-math-league"
+  },
+  {
+    "canonical": "Mu Alpha Theta National Convention Contest",
+    "tier": "deep_cut",
+    "detail": "Contest program of the US high-school mathematics honor society Mu Alpha Theta.",
+    "aliases": [
+      "mu alpha theta contest",
+      "mao national convention"
+    ],
+    "source": "https://mao-west.org/"
+  },
+  {
+    "canonical": "AMC 8",
+    "tier": "schooler",
+    "detail": "The American Mathematics Competition for middle-school students, formerly the AJHSME.",
+    "aliases": [
+      "american mathematics contest 8",
+      "amc8"
+    ],
+    "source": "https://maa.org/student-programs/amc-8/"
+  },
+  {
+    "canonical": "American High School Mathematics Examination",
+    "tier": "deep_cut",
+    "detail": "The historical precursor of AMC 12, replaced by the modern AMC series.",
+    "aliases": [
+      "AHSME"
+    ],
+    "source": "https://maa.org/student-programs/amc-1012/"
+  },
+  {
+    "canonical": "American Junior High School Mathematics Examination",
+    "tier": "deep_cut",
+    "detail": "The historical precursor of the AMC 8.",
+    "aliases": [
+      "AJHSME"
+    ],
+    "source": "https://maa.org/student-programs/amc-8/"
+  },
+  {
+    "canonical": "Math League",
+    "tier": "schooler",
+    "detail": "Long-running US contest series for grades 4-12, with state and regional leagues.",
+    "aliases": [
+      "mathleague.com contests"
+    ],
+    "source": "https://www.mathleague.com"
+  },
+  {
+    "canonical": "Mathematical Olympiads for Elementary and Middle Schools",
+    "tier": "schooler",
+    "detail": "US elementary and middle-school problem-solving olympiad series.",
+    "aliases": [
+      "MOEMS"
+    ],
+    "source": "https://moems.org/"
+  },
+  {
+    "canonical": "Mandelbrot Competition",
+    "tier": "rare",
+    "detail": "American high-school contest historically run in national and regional formats.",
+    "aliases": [
+      "mandelbrot"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mandelbrot_Competition"
+  },
+  {
+    "canonical": "Caribou Mathematics Competition",
+    "tier": "deep_cut",
+    "detail": "International online mathematics contest series offered in several languages.",
+    "aliases": [
+      "caribou contest"
+    ],
+    "source": "https://cariboutests.com/"
+  },
+  {
+    "canonical": "Continental Mathematics League",
+    "tier": "deep_cut",
+    "detail": "US school mathematics league running grade-level contest meets.",
+    "aliases": [
+      "CML"
+    ],
+    "source": "https://continentalmathematicsleague.com/"
+  },
+  {
+    "canonical": "East African Mathematical Olympiad",
+    "tier": "rare",
+    "detail": "Regional mathematical olympiad for East African countries, first held in 2023.",
+    "aliases": [
+      "EAMO"
+    ],
+    "source": "https://www.africaeuropecoremath.org/programmes/mathematics-competitions/"
+  },
+  {
+    "canonical": "Pan American Girls' Mathematical Olympiad",
+    "tier": "rare",
+    "detail": "Pan-American olympiad for girls' national delegations.",
+    "aliases": [
+      "PAGMO",
+      "olimpiada panamericana femenil"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pan_American_Girls%27_Mathematical_Olympiad"
+  },
+  {
+    "canonical": "World Mathematics Team Championship",
+    "tier": "deep_cut",
+    "detail": "International team mathematics championship for school students.",
+    "aliases": [
+      "WMTC"
+    ],
+    "source": "https://wmtc-online.com/"
+  },
+  {
+    "canonical": "Ontario Mathematics Olympiad",
+    "tier": "deep_cut",
+    "detail": "Annual mathematics olympiad for students in Ontario.",
+    "aliases": [
+      "OMO Ontario"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ontario_Mathematics_Olympiad"
+  },
+  {
+    "canonical": "Olimpíada de Matemática do Grande ABC",
+    "tier": "krillion",
+    "detail": "Regional Brazilian mathematical olympiad in the Grande ABC area.",
+    "aliases": [
+      "grande abc math olympiad"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Olimp%C3%ADada_de_Matem%C3%A1tica_do_Grande_ABC"
+  }
+]

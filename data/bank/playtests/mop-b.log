@@ -1,0 +1,1400 @@
+[llm-deepseek-api-key] model listing from https://api.deepseek.com/models loaded 2 model(s), skipped 0 row(s)
+dsh: reasoning:
+The user wants me to play-test a quiz game using only ./play commands. This is a legitimate task - they explicitly told me not to read project files, only run ./play. Let me start by listing the prompts.
+
+I should not open/read/grep/list any file in this project. Only run ./play. Let me do that.
+
+Let me start with ./play list.
+
+I need to give a written reply first before tool calls per AGENTS.md. Let me write a short line.
+dsh: reasoning:
+Now let me play the prompts in order. I need to give 12 answers each.
+
+Let me start with olympiad-contest. I need 12 different competitions/olympiads that a MOP attendee from USA would know.
+
+Obvious:
+1. IMO
+2. USAMO
+3. USAJMO
+4. MOP (Math Olympiad Program)
+5. Putnam
+6. EGMO
+7. RMM (Romanian Masters of Mathematics)
+8. APMO
+9. BAMO
+10. HMMT
+11. ARML
+12. Mathcounts
+13. PUMaC
+14. CMIMC
+15. Iberoamerican
+16. Balkan MO
+17. China TST
+18. Canada MO / CMO
+19. USAMTS
+20. Mathcamp
+
+I should pick 12 and try. Rarer correct answers score more, so I should include some obscure ones. But accepted is the goal. Let me do 12 answers, mixing.
+
+Let me start with the most obvious:
+1. IMO
+2. USAMO
+3. USAJMO
+4. MOP
+5. Putnam
+6. EGMO
+7. RMM
+8. APMO
+9. BAMO
+10. HMMT
+11. ARML
+12. MATHCOUNTS
+
+Actually the prompt says start with obvious, then less common, then most obscure. But the score rewards rare answers. I'll just do a spread. Let me run them one at a time and record results.
+
+Let me batch several ./play try commands in one bash call? The rules say using only these shell commands. I can run multiple in one bash command separated by newlines, but each is a separate command. That's fine - still only ./play. But I need to see individual outputs. Better to run them sequentially in one bash call with echo separators, or separate calls. Let me do one call per prompt with 12 invocations, capturing output.
+
+Actually the risk: if one command fails, exit code nonzero. Let me use a loop-like series. I'll run each and capture.
+
+Let me just do batches. I'll write a bash command that runs ./play try for each answer with the prompt id. But careful with quoting.
+
+Let me do first prompt with 12 answers in a single bash call, each on its own line so output is clear. I'll add echo markers.
+
+Let me be careful: the game may rate-limit? Probably not. Let's go.
+
+I'll run:
+
+./play try olympiad-contest "IMO"
+...
+
+Let me do it.
+
+Note: answers should be typed as a person in a hurry. Abbreviations accepted.
+
+Let me think about 12 real correct ones for olympiad-contest. The list includes "math olympiads, tournaments & summer programs worldwide". So summer programs count (MOP, Mathcamp, PROMYS, Ross). Good.
+
+Candidates:
+- IMO
+- USAMO
+- USAJMO
+- MOP
+- Putnam
+- EGMO
+- RMM
+- APMO
+- BAMO
+- HMMT
+- ARML
+- MATHCOUNTS
+- PUMaC
+- CMIMC
+- USAMTS
+- Mathcamp
+- PROMYS
+- Ross
+- Canada MO
+- Balkan MO
+- Iberoamerican
+- China TST
+- ISL (IMO Shortlist?) maybe not a contest
+- TST
+- USAMO
+
+Rarer: "Balkan MO", "Iberoamerican", "USAMTS", "PUMaC", "CMIMC", "Math Prize for Girls", "SMT", "BMT", "Duke Math Meet", "NIMO", "OMO", "ELMO", "TSTST".
+
+Let me pick a good spread of 12:
+1. IMO
+2. USAMO
+3. USAJMO
+4. MOP
+5. Putnam
+6. EGMO
+7. RMM
+8. APMO
+9. BAMO
+10. HMMT
+11. ARML
+12. MATHCOUNTS
+
+Then maybe I'm done with 12. But the instructions say "start with the obvious ones, then the less common ones, then the most obscure real ones you know." Since only 12 total per prompt, I should distribute. Let me instead do:
+1. IMO
+2. USAMO
+3. MOP
+4. Putnam
+5. EGMO
+6. APMO
+7. RMM
+8. BAMO
+9. HMMT
+10. ARML
+11. USAMTS
+12. ELMO
+
+Hmm, ELMO (Experimental Lincoln Math Olympiad) is a real thing, might be in dataset. Let me include it. Or "Math Prize for Girls". I'll go with ELMO.
+
+Actually, let me include "USAJMO" because it's very known. Balance: obvious 6, less common 4, obscure 2.
+
+1. IMO
+2. USAMO
+3. USAJMO
+4. MOP
+5. Putnam
+6. EGMO
+7. APMO
+8. RMM
+9. BAMO
+10. HMMT
+11. ARML
+12. USAMTS
+
+Let me run and see. Then adjust remaining? No, exactly 12 per prompt. Once I use 12, done. But if some rejected, I can't add more? The task says give 12 different answers. I'll stick to 12. Actually if rejected I might want to try alternate spellings (CLOSE). That's allowed. But rejected answers aren't re-tried unless CLOSE.
+
+Hmm, but the report wants "answers that were REJECTED even though you are confident they are correct." So I should try answers I'm confident in.
+
+Let me go.
+
+I'll run all 12 in one bash call with echo separators. Let me make sure the output format shows ACCEPTED etc.
+
+Let me do it.
+dsh: reasoning:
+All 12 accepted. Good.
+
+Next: olympiad-book-author. 12 answers. Books/handouts/authors.
+
+Obvious:
+1. Evan Chen
+2. EGMO (the book "Euclidean Geometry in Mathematical Olympiads" by Evan Chen)
+3. Yufei Zhao
+4. Po-Shen Loh
+5. Andreescu ("Problems from the Book"?)
+6. Engel ("Problem-Solving Strategies")
+7. Lovasz ("Combinatorial Problems and Exercises")
+8. Larson ("Problem-Solving Through Problems")
+9. Zeitz ("The Art and Craft of Problem Solving")
+10. Po-Shen Loh
+11. Titu Andreescu
+12. Paul Zeitz
+13. EGMO
+14. OTIS (Evan Chen's Olympiad Training for Individual Study)
+15. "102 Combinatorial Problems"
+16. Richard Rusczyk (AoPS)
+17. Harold Jacobs? no.
+18. MOP handout? "MOP" maybe.
+
+Also: "Problems from the Book" by Andreescu and Dospinescu. "Straight from the Book". "Number Theory: Concepts and Problems" by Andreescu/Dospinescu.
+
+Authors: Kiran Kedlaya (Putnam and Beyond?), no.
+
+Let me think of olympiad canon:
+- Evan Chen — EGMO book, OTIS
+- Titu Andreescu — many books
+- Paul Zeitz — Art and Craft
+- Arthur Engel — Problem-Solving Strategies
+- Dmitri Fomin, Sergey Genkin, Ilia Itenberg — Mathematical Circles (Russian Experience)
+- Yufei Zhao — "Combinatorics and Graph Theory" handouts? Actually Yufei Zhao has "The IMO Compendium"? No. Yufei Zhao authored handouts at MOP.
+- Po-Shen Loh — MOP, expii
+- AoPS (Richard Rusczyk) — Art of Problem Solving books
+- Harold R. Jacobs
+- George Pólya — How to Solve It
+- Loren Larson — Problem-Solving Through Problems
+- Ross Honsberger
+- Niven/Zuckerman/Montgomery
+- "The IMO Compendium" — Dušan Djukić, Vladimir Janković, Ivan Matić, Nikola Petrović
+- "102 Combinatorial Problems" — Andreescu & Feng
+- "Problems in Plane Geometry" — Sharygin
+- "Geometry Revisited" — Coxeter & Greitzer
+- "Episodes in Nineteenth and Twentieth Century Euclidean Geometry" — Ross Honsberger
+- "Mathematical Olympiad Challenges" — Andreescu & Gelca
+
+The prompt wants "book, handout, or author". So I can give book titles, handout names, authors.
+
+12 picks:
+1. Evan Chen
+2. EGMO
+3. OTIS
+4. Yufei Zhao
+5. Po-Shen Loh
+6. Titu Andreescu
+7. Arthur Engel
+8. Problem-Solving Strategies
+9. Paul Zeitz
+10. The Art and Craft of Problem Solving
+11. IMO Compendium
+12. Geometry Revisited
+
+Hmm, "EGMO" is the book abbreviation (Euclidean Geometry in Mathematical Olympiads). Good.
+
+Let me maybe include "Rusczyk" and "Mathematical Circles". But that would exceed 12. Let me prioritize rarer but real.
+
+The scoring: rarer correct answers score more. But acceptance is key. "Evan Chen" trivial +10, "OTIS" maybe too clever +15, "Geometry Revisited" obscure +30.
+
+Let me go:
+1. Evan Chen
+2. EGMO
+3. Yufei Zhao
+4. Po-Shen Loh
+5. Titu Andreescu
+6. Arthur Engel
+7. Paul Zeitz
+8. Problem-Solving Strategies
+9. IMO Compendium
+10. Geometry Revisited
+11. OTIS
+12. Mathematical Circles
+
+Hmm "Mathematical Circles" by Fomin/Genkin/Itenberg is real. Good.
+
+Let me run.
+dsh: reasoning:
+Interesting: "EGMO" was interpreted as "Euclidean Geometry in Mathematical Olympiads" (accepted). Good.
+
+"OTIS" rejected. Hmm, OTIS is Evan Chen's Olympiad Training for Individual Study - a real olympiad program/handout. But the scope is books/handouts/authors. Maybe OTIS accepted as... it was rejected. That's a rejection I'm confident is correct-ish? OTIS is a training program, not exactly a book/handout/author. But the category includes "handouts" and OTIS produces handouts. Still, borderline. The task asks to report "answers that were REJECTED even though you are confident they are correct." I'm moderately confident OTIS is real and relevant, but it's a program not a book. I'll note it but not necessarily as "confident correct". Let me note it as borderline.
+
+Also note the duplicate "Problem-Solving Strategies" accepted twice; that's fine.
+
+Next: camp-games. 12 classic math camp games. Card games, board games, party games & abstract games of MOP, Mathcamp, PROMYS, Ross & IMO.
+
+Obvious:
+1. Contact
+2. Mao
+3. Set
+4. Coup
+5. Avalon (The Resistance: Avalon)
+6. Werewolf
+7. Mafia
+8. Bridge
+9. Poker
+10. Hearts
+11. Spades
+12. Chess
+13. Go
+14. Magic: The Gathering
+15. Dominion
+16. Catan (Settlers of Catan)
+17. Bang!
+18. Fluxx
+19. Bohnanza
+20. Hanabi
+21. The Mind
+22. Codenames
+23. Secret Hitler
+24. Munchkin
+25. Nerts
+26. Egyptian Ratscrew
+27. Big 2
+28. President
+29. Asshole
+30. Ninja
+31. Wink murder
+32. Mafia
+33. Ultimate Frisbee (not a game?)
+34. Mao
+35. Contact
+36. Set
+37. 24 game
+38. Nim
+39. Hackenbush
+40. Sprouts
+41. Dots and Boxes
+42. Tic-tac-toe? too trivial.
+
+Mathcamp specific: "Contact", "Mao", "Set", "Nerts", "Coup", "Avalon", "Werewolf", "Mafia", "Big 2", "Egyptian Ratscrew", "Ninja", "Catan", "Magic".
+
+PROMYS: "Mafia", "Contact".
+
+Let me pick 12 with a spread:
+1. Contact
+2. Mao
+3. Set
+4. Coup
+5. Avalon
+6. Werewolf
+7. Mafia
+8. Nerts
+9. Egyptian Ratscrew
+10. Big 2
+11. Catan
+12. Hanabi
+
+Hmm, "Ninja" is a real camp game (physical). "Wink murder" also. "Asshole" card game.
+
+Scoring rarer = more. Let me include some rarer: Nerts, Egyptian Ratscrew, Big 2, Mao, Hanabi.
+
+But I also want acceptance. All these are real.
+
+Actually "Avalon" - The Resistance: Avalon. Might need full name? Could be accepted as Avalon.
+
+Let me go with a good list. Maybe replace Hanabi with "Ninja" or "Codenames". I'll go:
+
+1. Contact
+2. Mao
+3. Set
+4. Coup
+5. Avalon
+6. Werewolf
+7. Mafia
+8. Nerts
+9. Egyptian Ratscrew
+10. Big 2
+11. Catan
+12. Hanabi
+
+Let me run.
+dsh: reasoning:
+"Nerts" got CLOSE. Need to fix spelling once and try again. Hmm, "Nerts" is correct spelling. Maybe the dataset has "Nertz"? Nerts is a real spelling. Let me try "Nertz" since CLOSE indicates spelling variant. Note "Big 2" accepted as "Big Two".
+
+Let me try "Nertz".
+dsh: reasoning:
+12 accepted for camp-games (Nerts→Nertz accepted). Note the CLOSE was for Nerts, and Nertz accepted.
+
+Next: cauchy-fe. "Name a condition forcing Cauchy's FE to be linear". Sufficient conditions for additive f: R→R with f(x+y)=f(x)+f(y) to equal cx. Type the condition.
+
+Conditions:
+1. continuous
+2. bounded on an interval
+3. monotonic
+4. measurable
+5. bounded above on a set of positive measure
+6. locally bounded
+7. continuous at a point
+8. bounded on a set of positive measure
+9. nonnegative on an interval? 
+10. f(x) ≥ 0 for all x? If additive and nonnegative everywhere then linear (f(x)≥0 for x>0 implies monotone).
+11. bounded from below on a set of positive measure
+12. Lebesgue measurable
+13. Baire measurable / has the Baire property
+14. integrable (Riemann integrable)
+15. continuous at one point
+16. bounded above on an interval
+17. monotone increasing
+18. monotone decreasing
+19. bounded on a bounded interval
+20. f is a polynomial
+21. f is differentiable
+22. f is continuous at 0
+23. graph not dense? 
+24. f(x) = cx on some interval? 
+25. f(q)=cq for rationals and continuous at 0.
+
+Obvious ones: continuous, monotonic, bounded on an interval, measurable, bounded above on a set of positive measure.
+
+Let me pick 12:
+1. continuous
+2. monotonic
+3. bounded on an interval
+4. measurable
+5. continuous at a point
+6. bounded above on a set of positive measure
+7. locally bounded
+8. differentiable
+9. Riemann integrable
+10. bounded below on a set of positive measure
+11. has the Baire property
+12. polynomial
+
+Hmm "polynomial" - if f is a polynomial and additive, then f(x)=cx, yes.
+
+"Riemann integrable" - an additive function that is Riemann integrable on an interval is linear. Yes.
+
+"Has the Baire property" - yes, additive + Baire property implies continuous.
+
+"Differentiable" - yes, additive differentiable implies linear (derivative constant).
+
+Let me start with obvious. The prompt wants conditions. "continuous" is example. Let me go.
+
+Actually the scoring: rarer correct answers score more. But acceptance matters.
+
+Let me run 12:
+1. continuous
+2. monotonic
+3. bounded on an interval
+4. measurable
+5. continuous at a point
+6. locally bounded
+7. bounded above on a set of positive measure
+8. differentiable
+9. Riemann integrable
+10. has the Baire property
+11. polynomial
+12. bounded below on a set of positive measure
+
+Let me run.
+dsh: reasoning:
+11/12. Last "bounded below on a set of positive measure" rejected. Hmm, is that actually a valid sufficient condition? If f is additive and bounded below on a set of positive measure, does it force linearity? Let me think.
+
+Ostrowski's theorem: if an additive function is bounded above on a set of positive measure, it's linear. What about bounded below? If f is bounded below on a set E of positive measure, then -f is bounded above on E, and -f is additive, so -f is linear, hence f is linear. So yes, "bounded below on a set of positive measure" is also sufficient. So it's a confident-correct rejection? The game says REJECTED. Hmm. But maybe the intended answer is only "bounded above". Still, mathematically bounded below is valid (just negate). I'm confident. I should note this.
+
+Wait, but maybe the rejection is because the phrase is too similar/duplicate or dataset only has "bounded below on a set of positive measure" not included. Either way, it's a confident correct rejection.
+
+Now next: geo-transformation. "Name a geometric transformation" - maps of the plane used in olympiad geometry.
+
+Obvious:
+1. inversion
+2. reflection
+3. rotation
+4. translation
+5. homothety
+6. dilation
+7. spiral similarity
+8. affine transformation
+9. projective transformation
+10. Möbius transformation
+11. isometry
+12. similarity
+13. glide reflection
+14. shear
+15. squeeze
+16. complex conjugation
+17. radial inversion? 
+18. circular inversion
+19. inversion in a circle
+20. stereographic projection
+21. central projection
+22. perspective projection
+23. anti-inversion? 
+24. Reim's? no.
+
+Olympiad-specific: spiral similarity, homothety, inversion, reflection, rotation, translation, dilation, Möbius, affine, projective, isogonal conjugation? That's not a map of the plane exactly (maps lines to... isogonal conjugate is a map). Isotomic conjugation. Complementation. 
+
+"Name a geometric transformation" - maps of the plane.
+
+Let me pick 12:
+1. inversion
+2. reflection
+3. rotation
+4. translation
+5. homothety
+6. dilation
+7. spiral similarity
+8. affine transformation
+9. projective transformation
+10. Möbius transformation
+11. isometry
+12. glide reflection
+
+Hmm, I want a spread. Maybe include "isogonal conjugation", "isotomic conjugation", "stereographic projection", "similarity", "shear".
+
+Let me do:
+1. inversion
+2. reflection
+3. rotation
+4. translation
+5. homothety
+6. dilation
+7. spiral similarity
+8. affine transformation
+9. projective transformation
+10. Möbius transformation
+11. isogonal conjugation
+12. stereographic projection
+
+That's a good spread. "dilation" might be same as homothety; could be accepted as synonym. Fine.
+
+Actually let me include "glide reflection" instead of stereographic? Stereographic projection is a map from sphere to plane, used in geometry. Hmm.
+
+I'll go with the list above. Let me run.
+dsh: reasoning:
+12/12 accepted.
+
+Next: special-quadrilateral. "Name a special kind of quadrilateral" - quadrilaterals with a name or a defining property.
+
+Obvious:
+1. square
+2. rectangle
+3. rhombus
+4. parallelogram
+5. trapezoid
+6. kite
+7. cyclic quadrilateral
+8. tangential quadrilateral
+9. isosceles trapezoid
+10. right trapezoid
+11. bicentric quadrilateral
+12. orthodiagonal quadrilateral
+13. equidiagonal quadrilateral
+14. harmonic quadrilateral
+15. complete quadrilateral
+16. antigonal? 
+17. extangential quadrilateral
+18. ex-tangential quadrilateral
+19. tangential trapezoid
+20. dart
+21. rhomboid
+22. lozenge
+23. rectangle
+24. golden rectangle
+25. square
+26. Varignon parallelogram? 
+27. Brahmagupta quadrilateral (cyclic with integer sides)
+28. Heronian? 
+29. equiangular quadrilateral
+30. equilateral quadrilateral
+
+Let me pick 12:
+1. square
+2. rectangle
+3. rhombus
+4. parallelogram
+5. trapezoid
+6. kite
+7. cyclic quadrilateral
+8. tangential quadrilateral
+9. isosceles trapezoid
+10. bicentric quadrilateral
+11. harmonic quadrilateral
+12. orthodiagonal quadrilateral
+
+Good spread. Let me run.
+
+Note "trapezoid" US vs "trapezium" UK. I'll use trapezoid.
+
+Let me run.
+dsh: reasoning:
+12/12.
+
+Next: geo-bash-method. "Name a way to bash a geometry problem" - computational methods when synthesis fails.
+
+Obvious:
+1. complex numbers
+2. barycentric coordinates
+3. Cartesian coordinates
+4. trigonometry
+5. trig bash
+6. vectors
+7. analytic geometry
+8. coordinate geometry
+9. power of a point? that's not bash
+10. inversion? not really bash
+11. trilinear coordinates
+12. areal coordinates
+13. mass points
+14. Euclidean coordinates? 
+15. symbolic computation
+16. polynomial method? 
+17. spiral similarity? no
+18. Menelaus? that's a theorem
+19. Stewart's theorem? 
+20. Cartesian bash
+21. sines and cosines
+22. law of cosines
+23. ptolemy? no
+
+Common ones at MOP: "complex numbers", "barycentrics", "Cartesian coordinates", "trig", "vectors", "trilinears", "mass points", "areal coordinates", "analytic geometry", "coordinate bash", "trig bash", "inversion" (not bash), "spiral similarity" (synthetic).
+
+Let me pick 12:
+1. complex numbers
+2. barycentric coordinates
+3. Cartesian coordinates
+4. trigonometry
+5. vectors
+6. analytic geometry
+7. trilinear coordinates
+8. mass points
+9. areal coordinates
+10. coordinate bash
+11. trig bash
+12. law of cosines
+
+Hmm "trigonometry" and "trig bash" might duplicate. "Cartesian coordinates" and "coordinate bash" might duplicate. Let me diversify:
+1. complex numbers
+2. barycentric coordinates
+3. Cartesian coordinates
+4. trigonometry
+5. vectors
+6. analytic geometry
+7. trilinear coordinates
+8. mass points
+9. areal coordinates
+10. inversion? no
+11. symbolic computation
+12. Stewart's theorem? no
+
+Bashing methods include "Menelaus/Ceva" maybe not bash.
+
+Let me include "complex bash", "coordinate bash", "trig bash" as separate. Might all map to same.
+
+Better list:
+1. complex numbers
+2. barycentric coordinates
+3. Cartesian coordinates
+4. trigonometry
+5. vectors
+6. trilinear coordinates
+7. mass points
+8. areal coordinates
+9. analytic geometry
+10. coordinate bash
+11. trig bash
+12. symbolic computation
+
+I'll run. "symbolic computation" might be too obscure but real (using CAS). Hmm, maybe "power of a point" isn't bash.
+
+Actually "Euclidean distance formula" real? no.
+
+Let me use "distance formula" maybe. Or "law of sines". I'll swap symbolic computation for "law of sines"? That's trig.
+
+Let me keep "symbolic computation" - real method.
+
+Run.
+dsh: reasoning:
+11/12. "symbolic computation" rejected. Hmm, is symbolic computation a real way to bash geometry? Yes, using a CAS (e.g., SymPy, Mathematica) to eliminate variables. But maybe out of scope. It's a legitimate method though. Borderline.
+
+Note "areal coordinates" mapped to barycentric, "analytic geometry"/"coordinate bash" mapped to Coordinates.
+
+Next: triangle-cubic. "Name a triangle cubic" - cubic curves of triangle geometry. Names or catalogue numbers like K001.
+
+This is hard. Let me recall triangle cubics from Bernard Gibert's catalogue.
+
+Famous triangle cubics:
+- Neuberg cubic (K001)
+- Thomson cubic (K002)
+- Darboux cubic (K004)
+- Lucas cubic (K007)
+- Brocard cubic (K018? or K?)
+- Kiepert cubic (K? maybe K? "Kiepert hyperbola" is a conic)
+- McCay cubic (K003)
+- Orthocubic (K? maybe K? "orthocubic" = K? )
+- Neuberg
+- Thomson
+- McCay
+- Darboux
+- Lucas
+- Brocard
+- Lemoine cubic (K? )
+- cevian cubic? 
+- pivotal isocubic
+- isogonal cubic
+- circumcubic
+- K001 Neuberg
+- K002 Thomson
+- K003 McCay
+- K004 Darboux
+- K005 Lucas? 
+- K006? 
+- K007 Lucas
+- K008? 
+- K009? 
+- K010? 
+- K011? 
+- K012? 
+- K013? 
+- K014? 
+- K015? 
+- K016? 
+- K017? 
+- K018? 
+- K019? 
+- K020? 
+- K021? 
+- K022? 
+- K023? 
+- K024? 
+- K025? 
+- K026? 
+- K027? 
+- K028? 
+- K029? 
+- K030? 
+- K031? 
+- K032? 
+- K033? 
+- K034? 
+- K035? 
+- K036? 
+- K037? 
+- K038? 
+- K039? 
+- K040? 
+- K041? 
+- K042? 
+- K043? 
+- K044? 
+- K045? 
+- K046? 
+- K047? 
+- K048? 
+- K049? 
+- K050? 
+
+Known ones:
+- K001 Neuberg cubic
+- K002 Thomson cubic
+- K003 McCay cubic
+- K004 Darboux cubic
+- K005 Napoleon cubic? 
+- K006? 
+- K007 Lucas cubic
+- K008? 
+- K009? 
+- K010? 
+- K011? 
+- K012? 
+- K013? 
+- K014? 
+- K015? 
+- K016? 
+- K017? 
+- K018? 
+- K019? 
+- K020? 
+- K021? 
+- K022? 
+- K023? 
+- K024? 
+- K025? 
+- K026? 
+- K027? 
+- K028? 
+- K029? 
+- K030? 
+- K031? 
+- K032? 
+- K033? 
+- K034? 
+- K035? 
+- K036? 
+- K037? 
+- K038? 
+- K039? 
+- K040? 
+- K041? 
+- K042? 
+- K043? 
+- K044? 
+- K045? 
+- K046? 
+- K047? 
+- K048? 
+- K049? 
+- K050? 
+
+I need real names I'm confident about. Let me think of the ETC (Encyclopedia of Triangle Centers) and Bernard Gibert's "Cubics in the Triangle Plane".
+
+Named cubics:
+- Neuberg cubic K001
+- Thomson cubic K002
+- McCay cubic K003
+- Darboux cubic K004
+- Lucas cubic K007
+- Brocard cubic K018? Actually "Brocard cubic" is K018 maybe.
+- Kiepert? Kiepert hyperbola is a conic, but there might be a Kiepert cubic.
+- Lemoine cubic K? 
+- Napoleon cubic K? 
+- cevian cubic
+- orthocubic
+- isogonal cubic
+- pivotal isocubic
+- non-pivotal isocubic
+- circumcubic
+- spieker? 
+- Apollonius cubic? 
+- de Longchamps cubic? 
+- Euler cubic? 
+- Hesse cubic? 
+- Hessian
+- Salmon cubic? 
+
+Let me recall from memory of Gibert's list:
+K001 Neuberg
+K002 Thomson
+K003 McCay
+K004 Darboux
+K005 Napoleon
+K006? 
+K007 Lucas
+K008? 
+K009? 
+K010? 
+K011? 
+K012? 
+K013? 
+K014? 
+K015? 
+K016? 
+K017? 
+K018? 
+K019? 
+K020? 
+K021? 
+K022? 
+K023? 
+K024? 
+K025? 
+K026? 
+K027? 
+K028? 
+K029? 
+K030? 
+K031? 
+K032? 
+K033? 
+K034? 
+K035? 
+K036? 
+K037? 
+K038? 
+K039? 
+K040? 
+K041? 
+K042? 
+K043? 
+K044? 
+K045? 
+K046? 
+K047? 
+K048? 
+K049? 
+K050? 
+
+Other named: "Kiepert cubic" maybe K? "Lemoine cubic" K? "Orthocubic" K? "Hagge cubic"? "Van Aubel cubic"? "Droz-Farny cubic"? 
+
+Also "circumcevian cubic"? 
+
+Hmm. I know some:
+- K001 Neuberg
+- K002 Thomson
+- K003 McCay
+- K004 Darboux
+- K005 Napoleon
+- K006? maybe "Lucas" is K007
+- K007 Lucas
+- K008? 
+- K009? 
+- K010? 
+- K011? 
+- K012? 
+- K013? 
+- K014? 
+- K015? 
+- K016? 
+- K017? 
+- K018 "Brocard" maybe
+- K019? 
+- K020? 
+- K021? 
+- K022? 
+- K023? 
+- K024? 
+- K025? 
+- K026? 
+- K027? 
+- K028? 
+- K029? 
+- K030? 
+- K031? 
+- K032? 
+- K033? 
+- K034? 
+- K035? 
+- K036? 
+- K037? 
+- K038? 
+- K039? 
+- K040? 
+- K041? 
+- K042? 
+- K043? 
+- K044? 
+- K045? 
+- K046? 
+- K047? 
+- K048? 
+- K049? 
+- K050? 
+
+The prompt gives K001 as example (Neuberg). I can give names and catalogue numbers. I should give ones I actually remember. I'm confident about:
+1. Neuberg cubic (K001)
+2. Thomson cubic (K002)
+3. McCay cubic (K003)
+4. Darboux cubic (K004)
+5. Lucas cubic (K007)
+6. Napoleon cubic (K005)
+7. Brocard cubic (K018?)
+8. Orthocubic
+9. Isogonal cubic
+10. Pivotal isocubic
+11. Cevian cubic
+12. Kiepert cubic?
+
+Hmm, but if I give "isogonal cubic" it's a class, might be accepted. "pivotal isocubic" also class.
+
+I need 12 different answers. I should be careful not to give a wrong catalogue number. If I give "K005" and it's actually Napoleon, fine. But if wrong, rejected.
+
+Actually, I'm not 100% sure K005 is Napoleon. Let me think. Gibert's list:
+K001 Neuberg cubic
+K002 Thomson cubic
+K003 McCay cubic
+K004 Darboux cubic
+K005 Napoleon cubic
+K006 ... maybe "Kiepert cubic"? 
+K007 Lucas cubic
+K008 ... 
+K009 ... 
+K010 ... 
+K011 ... 
+K012 ... 
+K013 ... 
+K014 ... 
+K015 ... 
+K016 ... 
+K017 ... 
+K018 ... 
+K019 ... 
+K020 ... 
+
+I recall "K005 Napoleon cubic" fairly strongly. Also "K006" might be "Lemoine cubic"? Hmm.
+
+Actually, let me recall the first several from Gibert:
+K001 Neuberg
+K002 Thomson
+K003 McCay
+K004 Darboux
+K005 Napoleon
+K006 ...
+K007 Lucas
+K008 ...
+K009 ...
+K010 ...
+K011 ...
+K012 ...
+K013 ...
+K014 ...
+K015 ...
+K016 ...
+K017 ...
+K018 ...
+K019 ...
+K020 ...
+K021 ...
+K022 ...
+K023 ...
+K024 ...
+K025 ...
+K026 ...
+K027 ...
+K028 ...
+K029 ...
+K030 ...
+
+I also recall:
+- K018 is "Brocard cubic" maybe.
+- K019? 
+- K020? 
+- K021? 
+- K022? 
+- K023? 
+- K024? 
+- K025? 
+- K026? 
+- K027? 
+- K028? 
+- K029? 
+- K030? 
+
+Other named cubics: "Kiepert cubic" might be K? Actually there is a "Kiepert hyperbola" (conic) and "Kiepert parabola" (conic). Not sure about cubic.
+
+"Lemoine cubic" - maybe K? 
+"Orthocubic" - the locus of P such that... it's a named cubic, maybe K? 
+"de Longchamps cubic"? 
+"Tarry point"? no.
+
+I think safest to give names I'm confident are real:
+1. Neuberg cubic
+2. Thomson cubic
+3. McCay cubic
+4. Darboux cubic
+5. Lucas cubic
+6. Napoleon cubic
+7. Brocard cubic
+8. Orthocubic
+9. Isogonal cubic
+10. Pivotal isocubic
+11. Cevian cubic
+12. Kiepert cubic
+
+But "Kiepert cubic" might not exist. Hmm. Let me think of other real ones:
+- "Hesse cubic" (Hessian of a cubic) - yes, a real cubic but not specifically triangle.
+- "Salmon cubic"? 
+- "Cayley cubic"? 
+- "Sylvester cubic"? 
+- "Euler cubic"? 
+- "Steiner cubic"? 
+- "Droz-Farny cubic"? 
+
+In triangle geometry, known cubics:
+- Neuberg
+- Thomson
+- McCay
+- Darboux
+- Lucas
+- Napoleon
+- Brocard
+- Lemoine
+- Kiepert? 
+- "Orthocubic"
+- "Circumcevian cubic"
+- "Cevian cubic"
+- "Pivotal isocubic"
+- "Isogonal cubic"
+
+Actually, "Lemoine cubic" is a thing, I believe. And "Kiepert cubic" maybe.
+
+Let me be strategic: the game accepts names; if slightly off it might give CLOSE (spelling). I can try 12 and note rejections.
+
+Given the difficulty, maybe I should include catalogue numbers for the ones I know: K001, K002, K003, K004, K005, K007. That's 6. Plus names: Brocard cubic, Lemoine cubic, Orthocubic, Isogonal cubic, Pivotal isocubic, Cevian cubic.
+
+That's 12:
+1. Neuberg cubic
+2. Thomson cubic
+3. McCay cubic
+4. Darboux cubic
+5. Napoleon cubic
+6. Lucas cubic
+7. Brocard cubic
+8. Lemoine cubic
+9. Orthocubic
+10. Isogonal cubic
+11. Pivotal isocubic
+12. Cevian cubic
+
+Hmm, but "K001" as example is Neuberg, so Neuberg accepted likely.
+
+Let me run and see. If some rejected, okay.
+
+Actually, maybe I should give K-numbers for the ones I'm sure: K001, K002, K003, K004, K005, K007. But the game might match by name primarily. I'll give names.
+
+Let me be more confident on K005 = Napoleon. I'll include it as name "Napoleon cubic".
+
+I recall "K006" is maybe "the Lucas cubic"? No, K007 is Lucas. Hmm.
+
+Let me just run.
+
+Next prompts: triangle-conic.
+
+Triangle conics:
+- Kiepert hyperbola
+- Feuerbach hyperbola
+- Jerabek hyperbola
+- Kiepert parabola
+- Steiner inellipse
+- Steiner circumellipse
+- Steiner deltoid? no
+- Brocard ellipse
+- Droz-Farny? 
+- nine-point circle? that's a circle not conic
+- circumcircle
+- incircle
+- excircles
+- Euler circle
+- orthic axis? 
+- Lemoine ellipse? 
+- Mandart inellipse
+- Mandart ellipse
+- Brocard inellipse
+- Brocard ellipse
+- Kiepert hyperbola
+- Jerabek hyperbola
+- Feuerbach hyperbola
+- rectangular hyperbola (class)
+- circumconic
+- inconic
+- Darboux cubic? no
+
+Named triangle conics:
+- Kiepert hyperbola
+- Jerabek hyperbola
+- Feuerbach hyperbola
+- Steiner inellipse
+- Steiner circumellipse
+- Brocard inellipse
+- Brocard ellipse
+- Mandart inellipse
+- Mandart ellipse? 
+- Lemoine ellipse? 
+- Taylor circle? (circle)
+- Tucker circles? (circles)
+- Apollonius circle? 
+
+Prompt says "Circles, ellipses, parabolas and hyperbolas of triangle geometry." So circles count.
+
+Circles:
+- circumcircle
+- incircle
+- nine-point circle
+- Euler circle
+- excircle
+- Apollonius circle
+- Taylor circle
+- Tucker circle
+- Schoute circle? 
+- Fuhrmann circle
+- Droz-Farny circle
+- Orthocentroidal circle
+- Spieker circle
+- Miquel circle? 
+- Hagge circle
+- Lucas circle
+- Longchamps? 
+
+Parabolas:
+- Kiepert parabola
+- inscribed parabola
+- Steiner parabola? 
+- orthic axis? no
+
+Ellipses:
+- Steiner inellipse
+- Steiner circumellipse
+- Brocard inellipse
+- Brocard ellipse
+- Mandart inellipse
+- Lemoine ellipse? 
+- inscribed ellipse
+- circumellipse
+
+Hyperbolas:
+- Kiepert hyperbola
+- Jerabek hyperbola
+- Feuerbach hyperbola
+- orthic axis? no
+
+Let me pick 12:
+1. Kiepert hyperbola
+2. Jerabek hyperbola
+3. Feuerbach hyperbola
+4. Steiner inellipse
+5. Steiner circumellipse
+6. Brocard inellipse
+7. Mandart inellipse
+8. nine-point circle
+9. circumcircle
+10. incircle
+11. Kiepert parabola
+12. Fuhrmann circle
+
+Hmm "circumcircle" and "incircle" might be too trivial but accepted. Since rarer scores more, maybe better to include rarer ones. But 12 slots.
+
+Let me think which are real and confident:
+- Kiepert hyperbola ✓
+- Jerabek hyperbola ✓
+- Feuerbach hyperbola ✓
+- Steiner inellipse ✓
+- Steiner circumellipse ✓
+- Brocard inellipse ✓ (Brocard inellipse)
+- Mandart inellipse ✓
+- nine-point circle ✓
+- Kiepert parabola ✓
+- Fuhrmann circle ✓
+- Taylor circle ✓
+- Tucker circle ✓
+
+Let me use these 12, mostly rarer. But I want some obvious ones. Let me do:
+1. circumcircle
+2. incircle
+3. nine-point circle
+4. Kiepert hyperbola
+5. Jerabek hyperbola
+6. Feuerbach hyperbola
+7. Steiner inellipse
+8. Brocard inellipse
+9. Mandart inellipse
+10. Kiepert parabola
+11. Fuhrmann circle
+12. Taylor circle
+
+Good.
+
+Let me run triangle-cubic first.
+dsh: reasoning:
+9 accepted. "isogonal cubic", "pivotal isocubic", "cevian cubic" rejected. These are classes of cubics, not named individual cubics. Fair.
+
+Interesting: K005 is Napoleon-Feuerbach, K006 orthocubic, K007 Lucas, K009 Lemoine, K017 First Brocard. Good.
+
+I have 15 accepted for triangle-cubic — I did 12 answers, 9 accepted, 3 rejected. That's the 12. I cannot add more since I already gave 12. The task says 12 different answers. So 9/12.
+
+Hmm, but I could have given K-numbers. But already 12. Stick.
+
+Wait — the instruction says "give 12 different answers". I gave 12. Done. 9 accepted.
+
+Next: triangle-conic.
+
+Let me run my list.
+
+Actually, I realize for triangle-cubic I could have used more obscure real names. But 9/12 is fine.
+
+Now triangle-conic. 12 answers.
+
+List:
+1. circumcircle
+2. incircle
+3. nine-point circle
+4. Kiepert hyperbola
+5. Jerabek hyperbola
+6. Feuerbach hyperbola
+7. Steiner inellipse
+8. Brocard inellipse
+9. Mandart inellipse
+10. Kiepert parabola
+11. Fuhrmann circle
+12. Taylor circle
+
+Let me run.
+dsh: reasoning:
+10 accepted. Fuhrmann circle and Taylor circle rejected. Hmm, both are real triangle circles. Fuhrmann circle: circle with diameter between orthocenter and Nagel point? Actually Fuhrmann circle passes through the orthocenter, Nagel point, and... yes real. Taylor circle: the six pedal points of the projections... real. But maybe dataset only includes conics tied as circumconic/inconic, or their circle list differs.
+
+Wait, maybe "Fuhrmann circle" is real but not in the dataset. "Taylor circle" is real too. These are confident correct rejections? They're valid named triangle circles. The prompt says "Circles, ellipses, parabolas and hyperbolas of triangle geometry." So both qualify. I'm confident they're real named triangle circles. I'll note them as rejections I'm confident about.
+
+Hmm, but maybe they'd be CLOSE if spelling. They were outright rejected. Could be dataset omission.
+
+Next: geo-transformation done. special-quadrilateral done. geo-bash done. triangle-cubic done. triangle-conic done.
+
+Remaining order: olympiad-contest ✓, olympiad-book-author ✓, camp-games ✓, cauchy-fe ✓, geo-transformation ✓, special-quadrilateral ✓, geo-bash-method ✓, triangle-cubic ✓, triangle-conic ✓.
+
+That's all 9. Wait, the order given:
+1. olympiad-contest ✓
+2. olympiad-book-author ✓
+3. camp-games ✓
+4. cauchy-fe ✓
+5. geo-transformation ✓
+6. special-quadrilateral ✓
+7. geo-bash-method ✓
+8. triangle-cubic ✓
+9. triangle-conic ✓
+
+All done! Wait, I did them in order: olympiad-contest, olympiad-book-author, camp-games, cauchy-fe, geo-transformation, special-quadrilateral, geo-bash-method, triangle-cubic, triangle-conic. Yes matches.
+
+Now I need to produce the report: one line per prompt: prompt id, how many accepted, and the answers that were REJECTED even though confident they're correct.
+
+Let me compile:
+
+olympiad-contest: 12/12 accepted, none rejected.
+
+olympiad-book-author: 12 answers, 11 accepted, 1 rejected: OTIS. Am I "confident it's correct"? OTIS is a training program (Olympiad Training for Individual Study) that produces handouts, run by Evan Chen. The category includes "books, handouts, journals & their authors". OTIS is arguably a handout source/program, not a book/handout/author. I'd say borderline; I'll list it as rejected but flag borderline. Actually the report asks specifically "answers that were REJECTED even though you are confident they are correct." I should list only confident ones. OTIS I'm confident it's a real thing but not confident it fits the scope. I'll mention it as rejected, noting borderline. Hmm, the requested one-line format: prompt id, how many accepted, and the answers that were REJECTED even though confident. I can include a parenthetical.
+
+Let me be honest: I'll list rejections and mark confidence.
+
+- olympiad-book-author: 11/12. Rejected: OTIS (real program/handout series, but arguably outside "book/author" scope).
+
+- camp-games: after retry, 12/12. Nerts → CLOSE, Nertz accepted. So 12 accepted. No confident rejections.
+
+- cauchy-fe: 11/12. Rejected: "bounded below on a set of positive measure" — confident correct (negate and apply Ostrowski). This is a genuine dataset miss.
+
+- geo-transformation: 12/12.
+
+- special-quadrilateral: 12/12.
+
+- geo-bash-method: 11/12. Rejected: "symbolic computation" — confident it's a real computational method but arguably not a classic hand method. Borderline. Actually is it "a way to bash a geometry problem"? Yes, using a CAS to eliminate is a real method. Moderately confident.
+
+- triangle-cubic: 9/12. Rejected: "isogonal cubic", "pivotal isocubic", "cevian cubic". These are real classes/descriptions but the prompt wants named individual cubics, so rejection is arguably correct scope-wise. Not "confident correct" in the sense of dataset miss. I'll list them as scope rejections.
+
+- triangle-conic: 10/12. Rejected: "Fuhrmann circle", "Taylor circle". Both real named triangle circles — confident correct. Dataset miss.
+
+Let me double check Fuhrmann circle and Taylor circle reality.
+
+Fuhrmann circle: Given triangle ABC with orthocenter H and Nagel point N, the circle with diameter HN is the Fuhrmann circle. It passes through... yes, it's a known triangle circle. Real.
+
+Taylor circle: The Taylor circle of a triangle is the circle through the six projections of the feet of the altitudes onto the other sides... Actually Taylor circle: Let the feet of the altitudes be D, E, F. Through the projection of D onto AB and AC, etc. The six points lie on a circle, the Taylor circle. Real.
+
+So yes, confident.
+
+Now, should I double-check that "bounded below on a set of positive measure" is indeed valid? If f additive and bounded below on a set E of positive measure: there is M such that f(x) ≥ M for x in E. Then -f(x) ≤ -M on E, and -f is additive, so -f is bounded above on E, so by Ostrowski -f(x)=cx, hence f(x)=-cx linear. Yes valid. Confident.
+
+Similarly "symbolic computation" — using a computer algebra system to bash. Is it "a way to bash a geometry problem"? Yes. But maybe the dataset is about hand methods. I'll mention as borderline.
+
+Also should I count the CLOSE for Nerts? The instruction: "If the game says CLOSE, fix the spelling once and try again." I did. So camp-games accepted 12.
+
+Wait, camp-games had 11 ACCEPTED then CLOSE (Nerts), then Nertz ACCEPTED = 12 accepted. Yes.
+
+Let me also verify olympiad-book-author: 12 attempts, accepted: Evan Chen, EGMO (expanded), Yufei Zhao, Po-Shen Loh, Titu Andreescu, Problem-Solving Strategies, Art and Craft, Problem-Solving Strategies (dup), IMO Compendium, Geometry Revisited, [OTIS rejected], Mathematical Circles. So 11 accepted. Yes.
+
+But note "Problem-Solving Strategies" was accepted twice — I gave it once, and "The Art and Craft..." is different. Wait the list:
+1. Evan Chen ✓
+2. EGMO ✓
+3. Yufei Zhao ✓
+4. Po-Shen Loh ✓
+5. Titu Andreescu ✓
+6. Arthur Engel → responded "Problem-Solving Strategies" ✓ (Arthur Engel expanded to his book)
+7. Paul Zeitz → "The Art and Craft..." ✓
+8. Problem-Solving Strategies ✓ (duplicate of 6)
+9. IMO Compendium ✓
+10. Geometry Revisited ✓
+11. OTIS ✗
+12. Mathematical Circles ✓
+
+So 11 accepted. Good.
+
+Hmm, I gave both "Arthur Engel" and "Problem-Solving Strategies" which resolved to same entry — duplicate but accepted. Fine.
+
+Now let me double check cauchy-fe count: 12 attempts, 11 accepted, last rejected. Accepted: continuous, monotonic, bounded on interval, measurable, continuous at a point, locally bounded (mapped to bounded on interval), bounded above on positive measure, differentiable, Riemann integrable, Baire, polynomial = 11. Rejected: bounded below = 1. Yes.
+
+geo-bash: 12 attempts, 11 accepted, 1 rejected. Yes.
+
+triangle-cubic: 12 attempts, 9 accepted, 3 rejected. Yes.
+
+triangle-conic: 12 attempts, 10 accepted, 2 rejected. Yes.
+
+Let me also reconsider whether I should have tried K-numbers for triangle-cubic. But I already used 12. The task said 12 different answers. Fine.
+
+Now, the report line per prompt. Format:
+
+olympiad-contest — 12/12 accepted; no confident rejections.
+olympiad-book-author — 11/12; rejected: OTIS (real, but a program/handout series rather than a book/author).
+camp-games — 12/12 (Nerts→CLOSE, Nertz accepted); none.
+cauchy-fe — 11/12; rejected: "bounded below on a set of positive measure" (valid: negate f, apply Ostrowski).
+geo-transformation — 12/12.
+special-quadrilateral — 12/12.
+geo-bash-method — 11/12; rejected: "symbolic computation" (real CAS method, arguably out of scope).
+triangle-cubic — 9/12; rejected: isogonal cubic, pivotal isocubic, cevian cubic (real classes, not named individual cubics — scope call).
+triangle-conic — 10/12; rejected: Fuhrmann circle, Taylor circle (both genuine named triangle circles).
+
+Wait, I should double check the "triangle-cubic" rejects: "isogonal cubic" etc. The prompt says "Cubic curves of triangle geometry. Names or catalogue numbers such as K001." Isogonal cubic is a class not a specific curve, so rejection is reasonable. But is "orthocubic" a specific cubic? It was accepted as K006. Yes.
+
+I think the report should distinguish confident dataset misses from scope rejections. The user asked: "the answers that were REJECTED even though you are confident they are correct." So for triangle-cubic I should say no confident ones (they're classes). For olympiad-book-author OTIS borderline. For geo-bash symbolic computation borderline.
+
+I'll present clear one-liners.
+
+Should I also verify no more prompts? The list showed more prompts, but the user only asked for the 9. Done.
+
+Let me also reflect: did I follow "Do NOT open, read, grep or list any file"? Yes, only ./play. Good.
+
+One more: "For prompts that want a code (a year plus a problem label), give ones you actually remember." None of the 9 prompts were code prompts. Fine.
+
+Let me write the final answer. Keep it as one line per prompt plus maybe a short header. The user said "reply with one line per prompt: prompt id, how many accepted, and the answers that were REJECTED even though you are confident they are correct."
+
+I'll do exactly that.
+
+Need to decide how to phrase counts. "12/12", etc.
+
+Let me write:
+
+olympiad-contest — 12/12 accepted; no rejections.
+olympiad-book-author — 11/12; rejected: OTIS (real program/handout series, but arguably not a book/author — borderline, not a hard miss).
+camp-games — 12/12 (Nerts CLOSE → Nertz accepted); no rejections.
+cauchy-fe — 11/12; rejected: "bounded below on a set of positive measure" — confident correct (negate f, apply Ostrowski).
+geo-transformation — 12/12.
+special-quadrilateral — 12/12.
+geo-bash-method — 11/12; rejected: "symbolic computation" (real CAS bash, borderline scope).
+triangle-cubic — 9/12; rejected: isogonal cubic, pivotal isocubic, cevian cubic — real classes but not named individual cubics, so scope rejection rather than a confident miss.
+triangle-conic — 10/12; rejected: Fuhrmann circle, Taylor circle — both real named triangle circles, confident misses.
+
+That's good. Maybe add total? Not needed but nice. Keep it concise.
+
+Double-check "Nertz" is a spelling of Nerts. Yes, Nertz is the common spelling (Dutch Blitz variant). The game had "Nerts" as CLOSE, "Nertz" accepted +85.
+
+I think final answer is ready. But wait — the AGENTS.md says "When the user sends a message, the first thing you produce is a written reply to it, before any tool call." I already did a line before the first tool call. Fine.
+
+Let me produce final.
+All nine prompts played, in order, 12 answers each.
+
+- **olympiad-contest** — 12/12 accepted; no rejections.
+- **olympiad-book-author** — 11/12; rejected: **OTIS** (real program/handout series, but arguably outside "book/author" — borderline, not a hard miss).
+- **camp-games** — 12/12 (Nerts → CLOSE, retried as Nertz → accepted); no rejections.
+- **cauchy-fe** — 11/12; rejected: **"bounded below on a set of positive measure"** — confident it's correct: negate f and apply Ostrowski.
+- **geo-transformation** — 12/12 accepted; no rejections.
+- **special-quadrilateral** — 12/12 accepted; no rejections.
+- **geo-bash-method** — 11/12; rejected: **"symbolic computation"** (a real CAS bash, but arguably outside their hand-method scope).
+- **triangle-cubic** — 9/12; rejected: **isogonal cubic, pivotal isocubic, cevian cubic** — these are genuine classes/descriptions, not named individual cubics, so I'd call this a scope rejection rather than a confident miss.
+- **triangle-conic** — 10/12; rejected: **Fuhrmann circle, Taylor circle** — both are genuine named triangle circles, so these are confident misses.
+
+Overall: **100/108 accepted**, with two likely dataset gaps (`bounded below on a set of positive measure`, Fuhrmann/Taylor circles) and three scope-call rejections.
+exit 0

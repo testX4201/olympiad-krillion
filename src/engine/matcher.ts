@@ -1,0 +1,417 @@
+import type { AnswerEntry, ProblemLookup, Prompt } from './types';
+
+export type MatchResult =
+  | { status: 'accepted'; entry: AnswerEntry; matchKind: 'exact' | 'typo' }
+  | { status: 'close'; hint: string }
+  | { status: 'rejected'; hint: string };
+
+/** Lowercase, strip diacritics, normalize quotes/hyphens, strip punctuation. */
+export function normalizeText(s: string): string {
+  let t = s.normalize('NFD').replace(/[̀-ͯ]/g, '');
+  t = t.toLowerCase();
+  t = t.replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/[‐-―]/g, '-');
+  t = t.replace(/[^a-z0-9]+/g, ' ');
+  return t.replace(/\s+/g, ' ').trim();
+}
+
+/** Raw lowercase trimmed — for symbolic answers (v|^, f(x^2)=f(x)^2, im -> hi). */
+function rawLower(s: string): string {
+  return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+}
+
+/** Damerau–Levenshtein (optimal string alignment) distance. */
+export function damerauLevenshtein(a: string, b: string): number {
+  const la = a.length, lb = b.length;
+  if (la === 0) return lb;
+  if (lb === 0) return la;
+  const d: number[][] = [];
+  for (let i = 0; i <= la; i++) d.push([i]);
+  for (let j = 0; j <= lb; j++) d[0][j] = j;
+  for (let i = 1; i <= la; i++) {
+    for (let j = 1; j <= lb; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      d[i][j] = Math.min(
+        d[i - 1][j] + 1,
+        d[i][j - 1] + 1,
+        d[i - 1][j - 1] + cost,
+      );
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + cost);
+      }
+    }
+  }
+  return d[la][lb];
+}
+
+interface Candidate {
+  key: string;      // normalized key
+  raw: string;      // raw-lower form for symbolic exact match
+  entry: AnswerEntry;
+  idx: number;
+}
+
+/** What players type for an entry spelled "... MO". */
+const LONG_MO = ['Mathematical Olympiad', 'Math Olympiad', 'Mathematics Olympiad', 'Olympiad'];
+
+const candidateCache = new WeakMap<Prompt, Candidate[]>();
+
+function buildCandidates(prompt: Prompt): Candidate[] {
+  const cached = candidateCache.get(prompt);
+  if (cached) return cached;
+  const out: Candidate[] = [];
+  const seenKeys = new Set<string>();
+  prompt.answers.forEach((entry, idx) => {
+    const forms = [entry.canonical, ...(entry.aliases ?? [])];
+    for (const f of forms) {
+      const variants = new Set<string>();
+      variants.add(f);
+      // suffix-stripped variants for text mode
+      if (prompt.stripSuffixes) {
+        let base = f.toLowerCase().replace(/^the\s+/, '');
+        for (const suf of prompt.stripSuffixes) {
+          const sfx = suf.toLowerCase();
+          if (base.endsWith(' ' + sfx)) {
+            const cut = base.slice(0, base.length - sfx.length).trim();
+            variants.add(cut);
+            variants.add(cut.replace(/'s$/, ''));
+            variants.add(cut.replace(/s$/, ''));
+          }
+        }
+        // possessive strip on full canonical
+        if (base.endsWith("'s")) variants.add(base.slice(0, -2));
+      }
+      for (const v of [...variants]) {
+        const m = v.match(/^(.*\S)\s+MO$/);
+        if (m) for (const long of LONG_MO) variants.add(m[1] + ' ' + long);
+      }
+      for (const v of variants) {
+        const key = normalizeText(v);
+        if (key && !seenKeys.has(key + '|' + idx)) {
+          seenKeys.add(key + '|' + idx);
+          out.push({ key, raw: rawLower(v), entry, idx });
+        }
+      }
+    }
+  });
+  candidateCache.set(prompt, out);
+  return out;
+}
+
+function fuzzyText(prompt: Prompt, input: string, cands: Candidate[]): MatchResult {
+  const inLen = input.length;
+  if (inLen < 4) return { status: 'rejected', hint: 'Not quite — check the scope and try again!' };
+  let best: { dist: number; entries: Set<number>; candLen: number } | null = null;
+  for (const c of cands) {
+    const candLen = c.key.length;
+    if (candLen < 4) continue;
+    if (Math.abs(candLen - inLen) > 3) continue;
+    const dist = damerauLevenshtein(input, c.key);
+    const minLen = Math.min(inLen, candLen);
+    const maxLen = Math.max(inLen, candLen);
+    const ratio = dist / maxLen;
+    const ok = (dist === 1 && minLen >= 5 && ratio <= 0.22) ||
+               (dist === 2 && minLen >= 9 && ratio <= 0.22);
+    if (!ok) continue;
+    if (!best || dist < best.dist) {
+      best = { dist, entries: new Set([c.idx]), candLen };
+    } else if (dist === best.dist) {
+      best.entries.add(c.idx);
+    }
+  }
+  if (!best) {
+    // near-miss guardrail probe: short obscure high-tier keys almost spelled right
+    for (const c of cands) {
+      if (c.key.length > 7 || c.key.length < 3) continue;
+      const tier = prompt.answers[c.idx].tier;
+      if (tier !== 'deep_cut' && tier !== 'krillion') continue;
+      if (Math.abs(c.key.length - inLen) > 1) continue;
+      if (damerauLevenshtein(input, c.key) <= 1 && Math.min(inLen, c.key.length) >= 3) {
+        return { status: 'close', hint: 'Close — check your spelling!' };
+      }
+    }
+    return { status: 'rejected', hint: 'Not quite — check the scope and try again!' };
+  }
+  if (best.entries.size > 1) return { status: 'close', hint: 'Close — check your spelling!' };
+  const idx = [...best.entries][0];
+  const entry = prompt.answers[idx];
+  // anti-exploit guardrail: short high-tier keys don't auto-accept typos
+  if ((entry.tier === 'deep_cut' || entry.tier === 'krillion') && best.candLen <= 7) {
+    return { status: 'close', hint: 'Close — check your spelling!' };
+  }
+  if (best.candLen >= 8 || entry.tier === 'plankton' || entry.tier === 'too_clever' || entry.tier === 'schooler' || entry.tier === 'rare') {
+    return { status: 'accepted', entry, matchKind: 'typo' };
+  }
+  return { status: 'close', hint: 'Close — check your spelling!' };
+}
+
+function matchText(prompt: Prompt, rawInput: string): MatchResult {
+  const cands = buildCandidates(prompt);
+  const nIn = normalizeText(rawInput);
+  const rIn = rawLower(rawInput);
+  if (!nIn && !rIn) return { status: 'rejected', hint: 'Type an answer first!' };
+  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized
+  for (const c of cands) {
+    if (c.raw === rIn || c.key === nIn) {
+      return { status: 'accepted', entry: c.entry, matchKind: 'exact' };
+    }
+  }
+  return fuzzyText(prompt, nIn, cands);
+}
+
+function personKeys(prompt: Prompt): Candidate[] {
+  const out: Candidate[] = [];
+  prompt.answers.forEach((entry, idx) => {
+    const forms = new Set<string>();
+    const canon = entry.canonical;
+    forms.add(canon);
+    const noparen = canon.replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+    forms.add(noparen);
+    const pm = canon.match(/\(([^)]*)\)/);
+    const toks = noparen.split(/\s+/);
+    if (pm && toks.length >= 1) {
+      forms.add(pm[1] + ' ' + toks[toks.length - 1]); // nickname + last
+    }
+    if (toks.length >= 3) {
+      forms.add(toks[0] + ' ' + toks[toks.length - 1]); // first last
+    }
+    if (toks.length >= 2) {
+      forms.add(toks[toks.length - 1] + ' ' + toks[0]); // last first
+    }
+    if (toks.length >= 3) {
+      for (const given of toks.slice(1, -1)) {
+        if (given.length >= 3) forms.add(given + ' ' + toks[toks.length - 1]); // middle name + last
+      }
+    }
+    for (const a of entry.aliases ?? []) forms.add(a);
+    for (const f of forms) {
+      if (!f) continue;
+      out.push({ key: normalizeText(f), raw: rawLower(f), entry, idx });
+    }
+  });
+  return out;
+}
+
+function matchPerson(prompt: Prompt, rawInput: string): MatchResult {
+  const nIn = normalizeText(rawInput);
+  if (!nIn) return { status: 'rejected', hint: 'Type a name first!' };
+  const cands = personKeys(prompt);
+  const seenExact = new Set<number>();
+  for (const c of cands) {
+    if (c.key === nIn) {
+      if (!seenExact.has(c.idx)) return { status: 'accepted', entry: c.entry, matchKind: 'exact' };
+    }
+  }
+  // typo tolerance
+  const inLen = nIn.length;
+  let bestDist = Infinity;
+  let bestIdxs = new Set<number>();
+  for (const c of cands) {
+    const candLen = c.key.length;
+    if (Math.abs(candLen - inLen) > 3) continue;
+    const minLen = Math.min(inLen, candLen);
+    const maxLen = Math.max(inLen, candLen);
+    if (minLen < 6) continue;
+    const dist = damerauLevenshtein(nIn, c.key);
+    const ratio = dist / maxLen;
+    const ok = (dist === 1 && minLen >= 6 && ratio <= 0.20) ||
+               (dist === 2 && minLen >= 10 && ratio <= 0.20);
+    if (!ok) continue;
+    if (dist < bestDist) {
+      bestDist = dist;
+      bestIdxs = new Set([c.idx]);
+    } else if (dist === bestDist) {
+      bestIdxs.add(c.idx);
+    }
+  }
+  if (bestIdxs.size === 1) {
+    const idx = [...bestIdxs][0];
+    return { status: 'accepted', entry: prompt.answers[idx], matchKind: 'typo' };
+  }
+  if (bestIdxs.size > 1) return { status: 'close', hint: 'Close — check your spelling!' };
+  return { status: 'rejected', hint: 'Not a matching name — try again!' };
+}
+
+function matchHostYear(prompt: Prompt, rawInput: string): MatchResult {
+  const ym = rawInput.match(/(19\d{2}|20\d{2})/);
+  if (!ym) {
+    return { status: 'rejected', hint: 'Include both host country and year (e.g. Romania 1959).' };
+  }
+  const year = parseInt(ym[1], 10);
+  if (year === 1980) {
+    return { status: 'rejected', hint: 'No IMO was held in 1980 (cancelled in Mongolia)!' };
+  }
+  const rest = normalizeText(rawInput.replace(ym[1], ' '));
+  // find entry for this year
+  const entry = prompt.answers.find(a => a.canonical.endsWith(' ' + year) || normalizeText(a.canonical).endsWith(' ' + year));
+  if (!entry) {
+    if (year >= 1959 && year <= 2025) {
+      return { status: 'rejected', hint: `No completed IMO in our records for ${year}.` };
+    }
+    return { status: 'rejected', hint: `Completed IMOs run 1959–2025.` };
+  }
+  // match remaining country string against that entry's country forms
+  const canonNorm = normalizeText(entry.canonical);
+  const countryCanon = canonNorm.replace(new RegExp('\\s*' + year + '$'), '').replace(new RegExp('^' + year + '\\s*'), '');
+  const forms: string[] = [countryCanon];
+  for (const a of entry.aliases ?? []) {
+    const an = normalizeText(a);
+    const stripped = an.replace(new RegExp('\\s*' + year + '$'), '').replace(new RegExp('^' + year + '\\s*'), '');
+    if (stripped !== String(year)) forms.push(stripped);
+  }
+  if (!rest) {
+    return { status: 'rejected', hint: `Include the host country along with ${year}.` };
+  }
+  for (const f of forms) {
+    if (f && f === rest) return { status: 'accepted', entry, matchKind: 'exact' };
+  }
+  // fuzz country only
+  let ok = false;
+  for (const f of forms) {
+    if (!f || f.length < 3) continue;
+    const dist = damerauLevenshtein(rest, f);
+    const minLen = Math.min(rest.length, f.length);
+    if ((dist <= 1 && minLen >= 5) || (dist <= 2 && minLen >= 9)) { ok = true; break; }
+  }
+  if (ok) return { status: 'accepted', entry, matchKind: 'typo' };
+  if (year >= 1959 && year <= 2025) {
+    return { status: 'rejected', hint: `Wrong host country for ${year} — try again!` };
+  }
+  return { status: 'rejected', hint: 'Not a matching host — try again!' };
+}
+
+/** Parse an IMOSL code input to canonical "YYYY LN" or null. */
+export function parseImoslCode(rawInput: string): { year: number; code: string } | null {
+  let t = rawInput.trim().toUpperCase();
+  t = t.replace(/IMO[\s-]?SL|SHORTLIST|IMOSL|IMO|SL/g, ' ');
+  t = t.replace(/[\s\-_/]+/g, ' ').replace(/\s+/g, ' ').trim();
+  let year: number | null = null;
+  let letter: string | null = null;
+  let num: number | null = null;
+  // year-first forms: "2019 G3", "2019G3", "19G3", "19 G3"
+  let m = t.replace(/\s/g, '').match(/^(\d{4})([ACGN])(\d{1,2})$/);
+  if (!m) m = t.replace(/\s/g, '').match(/^(\d{2})([ACGN])(\d{1,2})$/);
+  if (m) {
+    year = parseInt(m[1], 10);
+    letter = m[2];
+    num = parseInt(m[3], 10);
+  } else {
+    const m2 = t.match(/\b(\d{4})\s+([ACGN])\s*(\d{1,2})\b/) || t.match(/\b(\d{2})\s+([ACGN])\s*(\d{1,2})\b/);
+    if (m2) {
+      year = parseInt(m2[1], 10);
+      letter = m2[2];
+      num = parseInt(m2[3], 10);
+    } else {
+      // label-first: "G3 2019", "G3 19"
+      const m3 = t.match(/\b([ACGN])\s*(\d{1,2})\s+(\d{4})\b/) || t.match(/\b([ACGN])\s*(\d{1,2})\s+(\d{2})\b/);
+      if (m3) {
+        letter = m3[1];
+        num = parseInt(m3[2], 10);
+        year = parseInt(m3[3], 10);
+      }
+    }
+  }
+  if (year === null || letter === null || num === null) return null;
+  if (year < 100) year += year <= 25 ? 2000 : 1900;
+  if (num < 1 || num > 12) return null;
+  return { year, code: `${letter}${num}` };
+}
+
+function matchImoslCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup): MatchResult {
+  const parsed = parseImoslCode(rawInput);
+  if (!parsed) {
+    return { status: 'rejected', hint: 'Format: year + label, e.g. "2019 G3".' };
+  }
+  const canonical = `${parsed.year} ${parsed.code}`;
+  const entry = prompt.answers.find(a => a.canonical === canonical);
+  if (entry) return { status: 'accepted', entry, matchKind: 'exact' };
+  if (parsed.year < 2006 || parsed.year > 2023) {
+    return { status: 'rejected', hint: 'Shortlist bank covers 2006–2023.' };
+  }
+  const le = lookup?.imosl?.[canonical];
+  if (le) {
+    const wantSubject = prompt.id.includes('geo') ? 'Geometry'
+      : prompt.id.includes('alg') ? 'Algebra'
+      : prompt.id.includes('nt') ? 'Number Theory'
+      : prompt.id.includes('combo') ? 'Combinatorics' : null;
+    if (wantSubject && le.subject !== wantSubject) {
+      return { status: 'rejected', hint: `${canonical} is ${le.subject} — this prompt asks for ${wantSubject}.` };
+    }
+    return { status: 'rejected', hint: `${canonical} doesn't match this prompt's criteria — try another!` };
+  }
+  return { status: 'rejected', hint: `${canonical} isn't in the 2006–2023 Shortlist bank.` };
+}
+
+/** Parse an IMO/USAMO-style problem code: "2011 P6", "2011/6", "IMO 2011 #6". */
+export function parseProbCode(rawInput: string): { year: number; num: number } | null {
+  let t = rawInput.trim().toUpperCase();
+  t = t.replace(/\b(IMO|USAMO|USAJMO|JMO|PROBLEM)\b/g, ' ');
+  t = t.replace(/[\s#/]+/g, ' ').replace(/\s+/g, ' ').trim();
+  // patterns: "2011 P6", "2011 6", "P6 2011", "6 2011"
+  let m = t.match(/^(\d{4})\s*P?\s*(\d)$/);
+  if (!m) m = t.match(/^P?\s*(\d)\s+(\d{4})$/);
+  if (!m) {
+    // 2-digit year
+    const m2 = t.match(/^(\d{2})\s*P?\s*(\d)$/);
+    if (m2) {
+      let yr = parseInt(m2[1], 10);
+      yr += yr <= 25 ? 2000 : 1900;
+      return { year: yr, num: parseInt(m2[2], 10) };
+    }
+    return null;
+  }
+  if (m[1].length === 4) {
+    return { year: parseInt(m[1], 10), num: parseInt(m[2], 10) };
+  }
+  return { year: parseInt(m[2], 10), num: parseInt(m[1], 10) };
+}
+
+function matchImoCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup): MatchResult {
+  const parsed = parseProbCode(rawInput);
+  if (!parsed) return { status: 'rejected', hint: 'Format: year + problem number, e.g. "2011 P6".' };
+  if (parsed.num < 1 || parsed.num > 6) {
+    return { status: 'rejected', hint: 'IMO problems are numbered 1–6.' };
+  }
+  const canonical = `${parsed.year} P${parsed.num}`;
+  const entry = prompt.answers.find(a => a.canonical === canonical);
+  if (entry) return { status: 'accepted', entry, matchKind: 'exact' };
+  const le = lookup?.imo?.[canonical];
+  if (le) {
+    if (le.perfectSolves != null) {
+      return { status: 'rejected', hint: `IMO ${canonical} had ${le.perfectSolves} perfect scores (need < 15).` };
+    }
+    return { status: 'rejected', hint: `IMO ${canonical} doesn't match this prompt's criteria.` };
+  }
+  if (parsed.year >= 1959 && parsed.year <= 2025) {
+    return { status: 'rejected', hint: `IMO ${canonical} doesn't match this prompt's criteria.` };
+  }
+  return { status: 'rejected', hint: 'IMO years run 1959–2025.' };
+}
+
+function matchUsamoCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup): MatchResult {
+  const parsed = parseProbCode(rawInput);
+  if (!parsed) return { status: 'rejected', hint: 'Format: year + problem number, e.g. "2019 P2".' };
+  if (parsed.num < 1 || parsed.num > 6) {
+    return { status: 'rejected', hint: 'USAMO problems are numbered 1–6.' };
+  }
+  const canonical = `${parsed.year} P${parsed.num}`;
+  const entry = prompt.answers.find(a => a.canonical === canonical);
+  if (entry) return { status: 'accepted', entry, matchKind: 'exact' };
+  const le = lookup?.usamo?.[canonical];
+  if (le) {
+    return { status: 'rejected', hint: `USAMO ${canonical} doesn't contain 'prime' in its statement — try another!` };
+  }
+  return { status: 'rejected', hint: `${canonical} isn't in the USAMO bank (1972–2025).` };
+}
+
+export function matchAnswer(prompt: Prompt, rawInput: string, lookup?: ProblemLookup): MatchResult {
+  const input = rawInput.trim();
+  if (!input) return { status: 'rejected', hint: 'Type an answer first!' };
+  switch (prompt.matchMode) {
+    case 'text': return matchText(prompt, input);
+    case 'person': return matchPerson(prompt, input);
+    case 'host_year': return matchHostYear(prompt, input);
+    case 'imosl_code': return matchImoslCode(prompt, input, lookup);
+    case 'imo_code': return matchImoCode(prompt, input, lookup);
+    case 'usamo_code': return matchUsamoCode(prompt, input, lookup);
+  }
+}

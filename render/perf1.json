@@ -1,0 +1,21 @@
+{
+ "mode": "perf",
+ "probe": true,
+ "configs": [
+  {"name": "base", "stations": [0.2, 0.42, 0.7]},
+  {"name": "syncfull", "stations": [0.4, 0.404, 0.408], "cycles": {"samples": 8, "adaptive_min_samples": 8}, "state": "full"},
+  {"name": "synclean", "stations": [0.41, 0.414, 0.418], "cycles": {"samples": 8, "adaptive_min_samples": 8}, "state": "lean"},
+  {"name": "synccam", "stations": [0.2, 0.2004, 0.2008], "cycles": {"samples": 8, "adaptive_min_samples": 8}, "state": "camera"},
+  {"name": "vb0", "stations": [0.2, 0.42], "cycles": {"volume_bounces": 0}},
+  {"name": "b4", "stations": [0.2, 0.42], "cycles": {"max_bounces": 4, "diffuse_bounces": 2, "glossy_bounces": 2, "transmission_bounces": 2, "volume_bounces": 1, "transparent_max_bounces": 8}},
+  {"name": "step4", "stations": [0.2, 0.42], "cycles": {"volume_step_rate": 4.0, "volume_max_steps": 96}},
+  {"name": "nohaze", "stations": [0.2, 0.42], "hide": ["haze_low", "haze_high"]},
+  {"name": "noclouds", "stations": [0.2, 0.42, 0.7], "hide": ["cloud_belt", "cloud_sea"]},
+  {"name": "noflames", "stations": [0.2, 0.42], "hide": ["flame_*"]},
+  {"name": "noplants", "stations": [0.2], "hide": ["plants"]},
+  {"name": "ao1", "stations": [0.2, 0.42], "ao_samples": 1},
+  {"name": "combo", "stations": [0.2, 0.42, 0.7], "ao_samples": 1, "cycles": {"max_bounces": 4, "diffuse_bounces": 2, "glossy_bounces": 2, "transmission_bounces": 2, "volume_bounces": 1, "transparent_max_bounces": 8, "volume_step_rate": 4.0, "volume_max_steps": 96, "adaptive_threshold": 0.06}},
+  {"name": "onegpu", "stations": [0.2, 0.42], "devices": {"kind": "CUDA", "limit": 1}},
+  {"name": "optix", "stations": [0.2, 0.42, 0.7], "devices": {"kind": "OPTIX"}}
+ ]
+}

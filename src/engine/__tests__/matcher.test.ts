@@ -1,0 +1,264 @@
+import { describe, it, expect } from 'vitest';
+import { matchAnswer, normalizeText, damerauLevenshtein, parseImoslCode, parseProbCode } from '../matcher';
+import type { Prompt, ProblemLookup } from '../types';
+
+function mkPrompt(partial: Partial<Prompt>): Prompt {
+  return {
+    id: 'test', pack: 'theorems', dailySlot: 'subject_theorem',
+    title: 't', scopeNote: 's', placeholder: 'p', matchMode: 'text',
+    sourceLabel: 'test', answers: [], ...partial,
+  };
+}
+
+function ans(canonical: string, tier: Prompt['answers'][number]['tier'], aliases: string[] = []): Prompt['answers'][number] {
+  return { id: 'a-' + canonical, canonical, tier, aliases };
+}
+
+describe('normalizeText / damerauLevenshtein', () => {
+  it('strips diacritics and punctuation', () => {
+    expect(normalizeText('Erdős–Mordell Inequality')).toBe('erdos mordell inequality');
+    expect(normalizeText('Brașov')).toBe('brasov');
+    expect(normalizeText('  Ptolemy’s  Theorem ')).toBe("ptolemy s theorem");
+  });
+  it('computes edit distance with transposition', () => {
+    expect(damerauLevenshtein('abc', 'abc')).toBe(0);
+    expect(damerauLevenshtein('abc', 'acb')).toBe(1); // transposition
+    expect(damerauLevenshtein('ptolemy', 'ptolmey')).toBe(1);
+    expect(damerauLevenshtein('abc', 'xyz')).toBe(3);
+  });
+});
+
+describe('text mode', () => {
+  const prompt = mkPrompt({
+    stripSuffixes: ['theorem', 'inequality', "'s"],
+    answers: [
+      ans("Ptolemy's Theorem", 'too_clever', ['Ptolemy theorem', 'ptolemy']),
+      ans('Pythagorean Theorem', 'plankton', ['pythagoras theorem']),
+      ans('Hjelmslev\u2019s Theorem', 'krillion', ['hjelmslev theorem']),
+    ],
+  });
+
+  it('exact canonical and alias', () => {
+    expect(matchAnswer(prompt, "Ptolemy's Theorem").status).toBe('accepted');
+    expect(matchAnswer(prompt, 'ptolemy').status).toBe('accepted');
+    expect(matchAnswer(prompt, 'Pythagoras theorem').status).toBe('accepted');
+  });
+  it('suffix stripping matches bare name', () => {
+    const r = matchAnswer(prompt, 'Ptolemy');
+    expect(r.status).toBe('accepted');
+  });
+  it('typo tolerance dist 1', () => {
+    const r = matchAnswer(prompt, 'ptolmey');
+    expect(r.status).toBe('accepted');
+    if (r.status === 'accepted') expect(r.matchKind).toBe('typo');
+    expect(matchAnswer(prompt, 'pythagorian').status).toBe('accepted');
+  });
+  it('hjelmslev (long krillion) typo accepted, short krillion guarded', () => {
+    const r = matchAnswer(prompt, 'hjelmslevs');
+    expect(['accepted', 'close']).toContain(r.status);
+  });
+  it('rejections for unrelated input', () => {
+    expect(matchAnswer(prompt, 'zqxwv').status).toBe('rejected');
+  });
+});
+
+describe('text mode anti-exploit guardrail', () => {
+  const prompt = mkPrompt({
+    answers: [ans('xonk', 'krillion', ['xonks']), ans('orz', 'plankton', [])],
+  });
+  it('short krillion typo -> close not accepted', () => {
+    const r = matchAnswer(prompt, 'xonx');
+    // xonx -> xonk dist 1, but candLen 4 <= 7 and krillion -> close
+    expect(r.status).toBe('close');
+  });
+  it('exact short krillion accepted', () => {
+    expect(matchAnswer(prompt, 'xonk').status).toBe('accepted');
+  });
+});
+
+describe('symbolic meme answers', () => {
+  const prompt = mkPrompt({
+    answers: [ans('v|^ and ^|v', 'rare', ['v|^', '^|v']), ans('im -> hi', 'deep_cut', ['im hi', 'hi hungry'])],
+  });
+  it('raw exact symbolic match', () => {
+    expect(matchAnswer(prompt, 'v|^').status).toBe('accepted');
+    expect(matchAnswer(prompt, '^|v').status).toBe('accepted');
+    expect(matchAnswer(prompt, 'im -> hi').status).toBe('accepted');
+  });
+});
+
+describe('cauchy-fe style short aliases', () => {
+  const prompt = mkPrompt({
+    answers: [ans('Continuous at a single point', 'too_clever', ['continuous at 0', 'continuous at a point', 'continuous at one point'])],
+  });
+  it('alias exact', () => {
+    expect(matchAnswer(prompt, 'continuous at 0').status).toBe('accepted');
+  });
+  it('alias typo tolerated', () => {
+    expect(matchAnswer(prompt, 'continous at 0').status).toBe('accepted');
+  });
+});
+
+describe('person mode', () => {
+  const prompt = mkPrompt({
+    matchMode: 'person',
+    answers: [
+      ans('Terence Tao', 'plankton', ['Terry Tao']),
+      ans('Zhuo Qun (Alex) Song', 'too_clever', ['Alex Song', 'Zhuo Qun Song']),
+      ans('Ngô Bào Châu', 'plankton', []),
+    ],
+  });
+  it('exact full name', () => {
+    expect(matchAnswer(prompt, 'Terence Tao').status).toBe('accepted');
+  });
+  it('typo terrence tao', () => {
+    const r = matchAnswer(prompt, 'terrence tao');
+    expect(r.status).toBe('accepted');
+    if (r.status === 'accepted') expect(r.matchKind).toBe('typo');
+  });
+  it('nickname parenthetical Alex Song', () => {
+    expect(matchAnswer(prompt, 'alex song').status).toBe('accepted');
+    expect(matchAnswer(prompt, 'Zhuo Qun Song').status).toBe('accepted');
+  });
+  it('diacritic folding', () => {
+    expect(matchAnswer(prompt, 'Ngo Bao Chau').status).toBe('accepted');
+  });
+  it('last-first order for two-token names', () => {
+    expect(matchAnswer(prompt, 'Tao Terence').status).toBe('accepted');
+  });
+});
+
+describe('host_year mode', () => {
+  const prompt = mkPrompt({
+    matchMode: 'host_year',
+    answers: [
+      { ...ans('Romania 1959', 'plankton', ['1959 Romania', 'Romania 1959', 'ROU 1959', '1959 ROU']), detail: 'x' },
+      { ...ans('Australia 2025', 'plankton', ['2025 Australia', 'Australia 2025', 'AUS 2025']), detail: 'y' },
+      { ...ans('United Kingdom 2024', 'plankton', ['2024 United Kingdom', '2024 UK', 'UK 2024', 'United Kingdom 2024']), detail: 'z' },
+    ],
+  });
+  it('exact country year orders', () => {
+    expect(matchAnswer(prompt, 'Romania 1959').status).toBe('accepted');
+    expect(matchAnswer(prompt, '1959 Romania').status).toBe('accepted');
+  });
+  it('alias form 2024 UK', () => {
+    expect(matchAnswer(prompt, '2024 UK').status).toBe('accepted');
+  });
+  it('typo country accepted', () => {
+    const r = matchAnswer(prompt, 'austrailia 2025');
+    expect(r.status).toBe('accepted');
+  });
+  it('missing year rejected', () => {
+    const r = matchAnswer(prompt, 'Romania');
+    expect(r.status).toBe('rejected');
+    if (r.status === 'rejected') expect(r.hint).toContain('Romania 1959');
+  });
+  it('1980 cancelled message', () => {
+    const r = matchAnswer(prompt, 'Mongolia 1980');
+    expect(r.status).toBe('rejected');
+    if (r.status === 'rejected') expect(r.hint).toContain('1980');
+  });
+  it('wrong country for valid year', () => {
+    const r = matchAnswer(prompt, 'France 1959');
+    expect(r.status).toBe('rejected');
+    if (r.status === 'rejected') expect(r.hint).toContain('Wrong host country');
+  });
+});
+
+describe('code parsers', () => {
+  it('imosl parsing', () => {
+    expect(parseImoslCode('2019 G3')).toEqual({ year: 2019, code: 'G3' });
+    expect(parseImoslCode('IMOSL 2019 G3')).toEqual({ year: 2019, code: 'G3' });
+    expect(parseImoslCode('SL19 G3')).toEqual({ year: 2019, code: 'G3' });
+    expect(parseImoslCode('2019G3')).toEqual({ year: 2019, code: 'G3' });
+    expect(parseImoslCode('G3 2019')).toEqual({ year: 2019, code: 'G3' });
+  });
+  it('problem code parsing', () => {
+    expect(parseProbCode('2011 P6')).toEqual({ year: 2011, num: 6 });
+    expect(parseProbCode('IMO 2011 P6')).toEqual({ year: 2011, num: 6 });
+    expect(parseProbCode('2011/6')).toEqual({ year: 2011, num: 6 });
+    expect(parseProbCode('2011 #6')).toEqual({ year: 2011, num: 6 });
+    expect(parseProbCode('P6 2011')).toEqual({ year: 2011, num: 6 });
+    expect(parseProbCode('11 P6')).toEqual({ year: 2011, num: 6 });
+  });
+});
+
+describe('imosl_code mode', () => {
+  const lookup: ProblemLookup = {
+    imosl: {
+      '2019 G3': { subject: 'Geometry', year: 2019, code: 'G3' },
+      '2019 G1': { subject: 'Geometry', year: 2019, code: 'G1' },
+      '2019 A1': { subject: 'Algebra', year: 2019, code: 'A1' },
+    },
+    imo: {}, usamo: {},
+  };
+  const prompt = mkPrompt({
+    matchMode: 'imosl_code',
+    answers: [{ ...ans('2019 G3', 'schooler'), statement: 'x' }],
+  });
+  it('exact accepted', () => {
+    expect(matchAnswer(prompt, '2019 G3', lookup).status).toBe('accepted');
+    expect(matchAnswer(prompt, 'imosl 2019 g3', lookup).status).toBe('accepted');
+  });
+  it('never fuzzes G2 to G3', () => {
+    const r = matchAnswer(prompt, '2019 G2', lookup);
+    expect(r.status).toBe('rejected');
+  });
+  it('wrong subject hint', () => {
+    const geoPrompt = { ...prompt, id: 'imosl-geo-test' };
+    const r = matchAnswer(geoPrompt, '2019 A1', lookup);
+    expect(r.status).toBe('rejected');
+    if (r.status === 'rejected') expect(r.hint).toContain('Algebra');
+  });
+  it('non-matching same-subject hint', () => {
+    const geoPrompt = { ...prompt, id: 'imosl-geo-test' };
+    const r = matchAnswer(geoPrompt, '2019 G1', lookup);
+    expect(r.status).toBe('rejected');
+    if (r.status === 'rejected') expect(r.hint).toContain("doesn't match");
+  });
+  it('out of range year', () => {
+    const r = matchAnswer(prompt, '2005 G1', lookup);
+    expect(r.status).toBe('rejected');
+    if (r.status === 'rejected') expect(r.hint).toContain('2006–2023');
+  });
+});
+
+describe('imo_code mode', () => {
+  const lookup: ProblemLookup = {
+    imosl: {},
+    imo: { '2024 P1': { year: 2024, num: 1, perfectSolves: 395, proposerCountry: 'COL' } },
+    usamo: {},
+  };
+  const prompt = mkPrompt({
+    matchMode: 'imo_code',
+    answers: [{ ...ans('2011 P6', 'plankton'), statement: 'x' }],
+  });
+  it('exact accepted', () => {
+    expect(matchAnswer(prompt, '2011 P6', lookup).status).toBe('accepted');
+    expect(matchAnswer(prompt, 'imo 2011/6', lookup).status).toBe('accepted');
+  });
+  it('solve count feedback', () => {
+    const r = matchAnswer(prompt, '2024 P1', lookup);
+    expect(r.status).toBe('rejected');
+    if (r.status === 'rejected') expect(r.hint).toContain('395 perfect scores');
+  });
+});
+
+describe('usamo_code mode', () => {
+  const lookup: ProblemLookup = {
+    imosl: {}, imo: {},
+    usamo: { '2019 P2': { year: 2019, num: 2 } },
+  };
+  const prompt = mkPrompt({
+    matchMode: 'usamo_code',
+    answers: [{ ...ans('1986 P1', 'too_clever'), statement: 'x' }],
+  });
+  it('exact accepted', () => {
+    expect(matchAnswer(prompt, '1986 P1', lookup).status).toBe('accepted');
+  });
+  it('non-matching real usamo problem hint', () => {
+    const r = matchAnswer(prompt, '2019 P2', lookup);
+    expect(r.status).toBe('rejected');
+    if (r.status === 'rejected') expect(r.hint).toContain('prime');
+  });
+});
