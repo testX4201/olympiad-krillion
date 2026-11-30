@@ -242,5 +242,6 @@
       ],
       "detail": "Number of permutations of n elements with exactly k fixed points."
     }
-  ]
+  ],
+  "matchMode": "fuzzy"
 }
