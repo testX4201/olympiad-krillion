@@ -45,7 +45,9 @@
       "tier": "plankton",
       "aliases": [
         "gauss's area formula",
-        "surveyor's formula"
+        "surveyor's formula",
+        "area by coordinates formula",
+        "area by coordinates"
       ],
       "detail": "1/2 |∑ (x_i y_{i+1} − x_{i+1} y_i)| computes ANY polygon's area from its vertex coordinates!"
     },
@@ -71,7 +73,9 @@
       "tier": "plankton",
       "aliases": [
         "(a+b+c)/3",
-        "centroid (a+b+c)/3"
+        "centroid (a+b+c)/3",
+        "centroid formula (a+b+c)/3",
+        "centroid formula"
       ],
       "detail": "G = (A + B + C)/3 in Cartesian, complex, AND barycentric coordinates!"
     },

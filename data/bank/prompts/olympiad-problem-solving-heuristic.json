@@ -127,7 +127,9 @@
       "tier": "too_clever",
       "aliases": [
         "pick the max or min",
-        "take the largest"
+        "take the largest",
+        "consider extreme cases",
+        "extreme cases"
       ],
       "detail": "Focus on the maximum, minimum, leftmost, or closest object."
     },

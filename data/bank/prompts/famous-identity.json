@@ -24,7 +24,11 @@
     {
       "canonical": "Pythagorean Identity",
       "tier": "plankton",
-      "detail": "sin^2(x) + cos^2(x) = 1."
+      "detail": "sin^2(x) + cos^2(x) = 1.",
+      "aliases": [
+        "sin^2x+cos^2x=1",
+        "sin^2+cos^2=1"
+      ]
     },
     {
       "canonical": "Difference of Squares",
@@ -227,6 +231,16 @@
         "double angle cosine"
       ],
       "detail": "cos(2θ) = cos²θ − sin²θ = 2cos²θ − 1 = 1 − 2sin²θ!"
+    },
+    {
+      "canonical": "Newton's Identities (Newton's Sums)",
+      "tier": "schooler",
+      "aliases": [
+        "newton's identities",
+        "newtons identities",
+        "newton sums"
+      ],
+      "detail": "Recurrence linking power sums p_k = Σ x_i^k to elementary symmetric polynomials e_k!"
     }
   ]
 }

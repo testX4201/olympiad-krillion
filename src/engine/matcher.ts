@@ -224,7 +224,9 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
     .replace(/\bcal\b/gi, 'calendar')
     .replace(/\binfo\b/gi, 'information')
     .replace(/\bsynth\b/gi, 'synthetic')
-    .replace(/\bgeo\b/gi, 'geometry');
+    .replace(/\bgeo\b/gi, 'geometry')
+    .replace(/\bisos\b/gi, 'isosceles')
+    .replace(/\bquad\b/gi, 'quadrilateral');
   const altIn = normalizeText(expandedRaw);
   const altInProb = /\bprob\b/i.test(rawInput) ? normalizeText(expandedRaw.replace(/\bprobability\b/gi, 'problem')) : '';
   const colonPrefix = rawInput.includes(':') ? normalizeText(expandedRaw.split(':')[0]) : '';

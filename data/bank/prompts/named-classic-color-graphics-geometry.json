@@ -302,6 +302,24 @@
         "moller-trumbore"
       ],
       "detail": "Fast barycentric-coordinate test deciding where a 3D light ray pierces a mesh triangle!"
+    },
+    {
+      "canonical": "Barycentric Coordinates (Triangle Rasterization)",
+      "tier": "plankton",
+      "aliases": [
+        "barycentric coordinates",
+        "barycentric interpolation"
+      ],
+      "detail": "Every GPU rasterizer interpolates colors, normals, and UVs across triangles using barycentric weights!"
+    },
+    {
+      "canonical": "Blinn-Phong Reflection Model",
+      "tier": "schooler",
+      "aliases": [
+        "blinn-phong reflection",
+        "blinn phong"
+      ],
+      "detail": "Halfway-vector specular shading optimization over Phong reflection used in OpenGL and Direct3D!"
     }
   ],
   "stripSuffixes": [

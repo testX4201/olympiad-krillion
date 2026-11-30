@@ -113,7 +113,8 @@
         "check boundary values",
         "check extremal case",
         "check endpoints",
-        "endpoints"
+        "endpoints",
+        "test endpoints"
       ],
       "detail": "Test a = 0, a → ∞, or n = 1 to spot hidden constraints!"
     },

@@ -333,6 +333,14 @@
         "bragg diffraction"
       ],
       "detail": "X-ray crystal diffraction condition that revealed the double-helix structure of DNA!"
+    },
+    {
+      "canonical": "Fresnel Equations",
+      "tier": "schooler",
+      "aliases": [
+        "fresnel reflection"
+      ],
+      "detail": "Exact s- and p-polarized reflection/transmission amplitudes at an optical interface!"
     }
   ],
   "stripSuffixes": [

@@ -21,7 +21,9 @@
       "tier": "plankton",
       "aliases": [
         "logarithmic time",
-        "log n"
+        "log n",
+        "o(logn)",
+        "ologn"
       ],
       "detail": "Halves the problem every step (Binary Search, balanced BST lookup, GCD)!"
     },

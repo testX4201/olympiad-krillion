@@ -423,6 +423,16 @@
         "abs"
       ],
       "detail": "Distance from zero — continuous everywhere, non-differentiable at x = 0!"
+    },
+    {
+      "canonical": "Sign Function (sgn(x))",
+      "tier": "plankton",
+      "aliases": [
+        "sign function",
+        "signum",
+        "sgn"
+      ],
+      "detail": "Returns −1, 0, or +1 according to the sign of x!"
     }
   ]
 }

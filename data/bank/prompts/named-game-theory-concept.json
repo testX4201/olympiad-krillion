@@ -48,7 +48,11 @@
     {
       "canonical": "Mixed Strategy",
       "tier": "too_clever",
-      "detail": "Probability distribution over pure strategies."
+      "detail": "Probability distribution over pure strategies.",
+      "aliases": [
+        "mixed strategy nash",
+        "mixed nash"
+      ]
     },
     {
       "canonical": "Strategy Stealing",

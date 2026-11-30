@@ -507,6 +507,14 @@
         "reptile"
       ],
       "detail": "Polygon that can be dissected into smaller congruent copies of itself (like the L-tromino or Sphinx)!"
+    },
+    {
+      "canonical": "Fundamental Domain",
+      "tier": "schooler",
+      "aliases": [
+        "fundamental region"
+      ],
+      "detail": "Minimal region whose images under a symmetry group tile the space with no overlaps!"
     }
   ],
   "stripSuffixes": [
