@@ -275,3 +275,23 @@ The second tab only inspected the project; it changed nothing except this sectio
 8. **Cloud handoff failed with "No git remote found"** because the tab was opened on `~/Documents/Devin`, which is not
    a git repository. Hand off only from a tab opened on the `olympiad-krillion` folder, and commit and push the
    uncommitted work first (ask the user before pushing).
+
+## Update 22:22 (local session, after the cloud handoff)
+
+- **All four local workers are finished or dead; none is running.** Final output is on `main`.
+  Reports: `data/bank/reports/centers.md`, `culture.md`, `theorems.md`. The labels worker died with nothing written.
+- **Mac render queue stopped at 22:18** so the cloud session can run it. `render/climb_state.json` was current at
+  that moment: v0, v1 done; v2, v3 running on Kaggle; sa, sb pending. Only one queue may run at a time.
+- **Bank totals after merge (unaudited, not built into `public/data`):** triangle-center 3,465; alg-theorem 731;
+  geo-theorem 460; camp-games 415; olympiad-contest 366; nt-theorem 363; combo-theorem 312; olympiad-book-author 311;
+  geo-config-lemma 237; named-inequality 233; proof-technique 219; cauchy-fe 44; geo-transformation 38;
+  special-quadrilateral 37; geo-bash-method 33.
+- **Lead's spot check, things to fix in the audit:**
+  - triangle-center: 1,940 of 3,447 entries are parameter families (`Gibert(negative 24,7,32) Point`), real ETC names
+    but not something a player types; the krillion tier is mostly `NNNth Tran Viet Hung-Lozada Center`.
+  - theorems: every entry has a Wikipedia or MathWorld URL, none looked invented, but topics are misfiled and
+    university-level: geo-theorem contains Krein-Milman, Principal Orbit Type, Kepler Conjecture; combo-theorem
+    contains Josephus Problem and Leftover Hash Lemma. 85-95% of each file is tier `deep_cut`.
+  - Not started by any worker: triangle-cubic, triangle-conic, triangle-line-circle.
+- `scripts/check_bank.py` prints `data/bank/NOTICE.md` when that file exists (gitignored): the only way to reach a
+  worker that is mid-run, since a running subagent cannot be messaged.
