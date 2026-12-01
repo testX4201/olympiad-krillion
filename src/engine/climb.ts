@@ -42,7 +42,19 @@ export function carried(pictureNow: number, pictureFrom: number, pictureTo: numb
 }
 
 /** longest a single move may take on screen, and the fastest the video may be played to keep to it */
-export const TRAVEL = { maxSeconds: 4.2, maxRate: 3 } as const;
+export const TRAVEL = { maxSeconds: 2.2, maxRate: 5 } as const;
+
+/**
+ * Smooth ease-in-out acceleration gradient for video playbackRate across a climb leg (`progress` in [0, 1]).
+ * Ramps up through the middle of long climbs (Shortlist / Special Prize) and eases gently into the landing still.
+ */
+export function playbackRateAt(progress: number, baseRate: number): number {
+  const p = Math.min(1, Math.max(0, progress));
+  const boost = Math.sin(Math.PI * p); // 0 at ends, 1 at midpoint
+  const floor = Math.max(0.95, baseRate * 0.62);
+  const peak = Math.min(6, Math.max(baseRate * 1.45, baseRate + 0.45));
+  return floor + (peak - floor) * boost;
+}
 
 /**
  * Staging of a result: after an answer the mountain has the screen while the picture travels, and the result

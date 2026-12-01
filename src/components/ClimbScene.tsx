@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { MAX_UNITS } from '../theme/world';
-import { carried, isClimbManifest, planMove, restUnits, stillIndex, timeOf, unitsOf, type ClimbManifest, type Move } from '../engine/climb';
+import { carried, isClimbManifest, planMove, playbackRateAt, restUnits, stillIndex, timeOf, unitsOf, type ClimbManifest, type Move } from '../engine/climb';
 
 interface Props {
   /** progress the climb should be at, in units (0..MAX_UNITS) */
@@ -153,17 +153,22 @@ export default function ClimbScene({ target, onProgress, plungePulse, plungePoin
       else settle();
     };
 
+    let playFromTime = 0;
+    let playBaseRate = 1;
+
     const startPlay = (rate: number) => {
       if (!video) return;
       playing = true;
       settling = false;
       lastAdvance = performance.now();
-      video.playbackRate = rate;
+      playFromTime = video.currentTime;
+      playBaseRate = rate;
+      video.playbackRate = playbackRateAt(0, rate);
       // Animation frames stop the video to the frame. Where the browser is rationing them (a window that is
       // covered, a throttled tab) this timer still stops it close, and settle() hides the difference.
       window.clearTimeout(stopTimer);
       stopTimer = window.setTimeout(() => { if (!disposed && playing && video.currentTime >= targetTime - 0.05) stopAt(); },
-        Math.max(0, ((targetTime - video.currentTime) / rate) * 1000 - 15));
+        Math.max(0, ((targetTime - video.currentTime) / rate) * 1000 + 200));
       const p = video.play();
       if (p && typeof p.catch === 'function') {
         p.catch(() => {                       // autoplay refused: this browser gets cuts instead of motion
@@ -241,6 +246,9 @@ export default function ClimbScene({ target, onProgress, plungePulse, plungePoin
         if (playing) {
           const t = video.currentTime;
           if (t !== lastTime) { lastTime = t; lastAdvance = now; }
+          const span = Math.max(0.001, targetTime - playFromTime);
+          const legProgress = (t - playFromTime) / span;
+          video.playbackRate = playbackRateAt(legProgress, playBaseRate);
           const lead = (video.playbackRate * 1.2) / 60;          // stop a frame of screen time early, then land exactly
           if (t >= targetTime - lead) stopAt();
           else {

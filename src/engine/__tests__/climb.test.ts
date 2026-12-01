@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ASCENT, TRAVEL, ascentWait, carried, isClimbManifest, planMove, restUnits, stillIndex, timeOf, unitsOf } from '../climb';
+import { ASCENT, TRAVEL, ascentWait, carried, isClimbManifest, planMove, playbackRateAt, restUnits, stillIndex, timeOf, unitsOf } from '../climb';
 
 const m = { frames: 1801, fps: 30 };
 const MAX = 7000;
@@ -41,9 +41,17 @@ describe('planMove', () => {
     expect(planMove(0, TRAVEL.maxSeconds, fps)).toEqual({ kind: 'play', rate: 1 });
   });
   it('speeds up long moves so they take the maximum travel time', () => {
-    const mv = planMove(5, 5 + 8.4, fps);
+    const mv = planMove(5, 5 + TRAVEL.maxSeconds * 2, fps);
     expect(mv.kind).toBe('play');
     if (mv.kind === 'play') expect(mv.rate).toBeCloseTo(2, 6);
+  });
+  it('accelerates through the middle of a leg and eases into the landing', () => {
+    const start = playbackRateAt(0, 3);
+    const mid = playbackRateAt(0.5, 3);
+    const end = playbackRateAt(1, 3);
+    expect(mid).toBeGreaterThan(start);
+    expect(mid).toBeGreaterThan(end);
+    expect(mid).toBeLessThanOrEqual(6);
   });
   it('never plays faster than the cap: cuts ahead first', () => {
     const mv = planMove(0, 40, fps);
