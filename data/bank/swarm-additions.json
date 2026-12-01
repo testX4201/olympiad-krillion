@@ -1070,6 +1070,25 @@
         "aliases": [
           "Mixtilinear Lemma"
         ]
+      },
+      {
+        "canonical": "Liang-Zelich Theorem",
+        "tier": "deep_cut",
+        "aliases": [
+          "liang zelich",
+          "liang-zelich",
+          "liang zelich theorem"
+        ],
+        "detail": "Olympiad geometry theorem (Liang & Zelich, 2015) on isogonal conjugates, reflections, and the Sharky-Devil configuration."
+      },
+      {
+        "canonical": "Zack's Lemma",
+        "tier": "deep_cut",
+        "aliases": [
+          "zacks lemma",
+          "zack lemma"
+        ],
+        "detail": "Well-known olympiad geometry lemma (Zack Chroman) on circumcenters, orthocenters, and concurrency."
       }
     ],
     "geo-theorem": [
@@ -1105,6 +1124,25 @@
         "canonical": "Iran Incenter Lemma",
         "tier": "rare",
         "detail": "Famous IMO/Iran lemma: the Miquel/incenter projection onto the A-excenter-style bisector yields a right angle."
+      },
+      {
+        "canonical": "Liang-Zelich Theorem",
+        "tier": "deep_cut",
+        "aliases": [
+          "liang zelich",
+          "liang-zelich",
+          "liang zelich theorem"
+        ],
+        "detail": "Olympiad geometry theorem (Liang & Zelich, 2015) on isogonal conjugates, reflections, and the Sharky-Devil configuration."
+      },
+      {
+        "canonical": "Zack's Lemma",
+        "tier": "deep_cut",
+        "aliases": [
+          "zacks lemma",
+          "zack lemma"
+        ],
+        "detail": "Well-known olympiad geometry lemma (Zack Chroman) on circumcenters, orthocenters, and concurrency."
       }
     ],
     "olympiad-geo-slang": [
@@ -1212,61 +1250,5 @@
       "Titu's Lemma": "schooler",
       "Isolated Fudging": "rare"
     }
-  },
-  "additions": {
-    "geo-theorem": [
-      {
-        "canonical": "Liang-Zelich Theorem",
-        "tier": "deep_cut",
-        "aliases": [
-          "liang zelich",
-          "liang-zelich",
-          "liang zelich theorem"
-        ],
-        "detail": "Olympiad geometry theorem (Liang & Zelich, 2015) on isogonal conjugates, reflections, and the Sharky-Devil configuration."
-      },
-      {
-        "canonical": "Zack's Lemma",
-        "tier": "deep_cut",
-        "aliases": [
-          "zacks lemma",
-          "zack lemma"
-        ],
-        "detail": "Well-known olympiad geometry lemma (Zack Chroman) on circumcenters, orthocenters, and concurrency."
-      }
-    ],
-    "geo-config-lemma": [
-      {
-        "canonical": "Liang-Zelich Theorem",
-        "tier": "deep_cut",
-        "aliases": [
-          "liang zelich",
-          "liang-zelich",
-          "liang zelich theorem"
-        ],
-        "detail": "Olympiad geometry theorem (Liang & Zelich, 2015) on isogonal conjugates, reflections, and the Sharky-Devil configuration."
-      },
-      {
-        "canonical": "Zack's Lemma",
-        "tier": "deep_cut",
-        "aliases": [
-          "zacks lemma",
-          "zack lemma"
-        ],
-        "detail": "Well-known olympiad geometry lemma (Zack Chroman) on circumcenters, orthocenters, and concurrency."
-      }
-    ],
-    "combo-theorem": [
-      {
-        "canonical": "Grinberg's Theorem",
-        "tier": "deep_cut",
-        "aliases": [
-          "grinberg theorem",
-          "grinbergs theorem",
-          "grinberg"
-        ],
-        "detail": "Necessary condition (Emanuel Grinberg, 1968) on face degrees for a planar graph to contain a Hamiltonian cycle."
-      }
-    ]
   }
 }
