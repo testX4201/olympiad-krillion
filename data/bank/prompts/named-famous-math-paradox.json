@@ -21,7 +21,10 @@
       "tier": "plankton",
       "aliases": [
         "achilles and the tortoise",
-        "zeno's dichotomy"
+        "zeno's dichotomy",
+        "dichotomy",
+        "arrow paradox",
+        "stadium paradox"
       ],
       "detail": "Infinitely many shrinking steps can still sum to a finite distance (convergent geometric series)."
     },
@@ -73,7 +76,8 @@
       "tier": "plankton",
       "aliases": [
         "epimenides paradox",
-        "this sentence is false"
+        "this sentence is false",
+        "liar's paradox"
       ],
       "detail": "'This statement is false' — inspired Gödel's incompleteness theorem and Tarski's undefinability theorem."
     },
@@ -138,7 +142,9 @@
       "canonical": "Unexpected Hanging Paradox",
       "tier": "schooler",
       "aliases": [
-        "surprise examination paradox"
+        "surprise examination paradox",
+        "surprise exam",
+        "the Unexpected Hanging"
       ],
       "detail": "Backward-induction puzzle about a surprise test next week."
     },
@@ -298,6 +304,94 @@
         "richards paradox"
       ],
       "detail": "Self-referential diagonalization of all English-definable real numbers (precursor to Gödel's theorem)!"
+    },
+    {
+      "canonical": "Berkson's Paradox",
+      "tier": "rare",
+      "detail": "Selection bias causing spurious negative correlation in observational data.",
+      "aliases": [
+        "Berkson's bias"
+      ]
+    },
+    {
+      "canonical": "Ellsberg Paradox",
+      "tier": "rare",
+      "detail": "Ambiguity aversion leads to choices violating expected utility theory."
+    },
+    {
+      "canonical": "Löb's Paradox",
+      "tier": "deep_cut",
+      "detail": "If a statement is true when provable, then it is provable."
+    },
+    {
+      "canonical": "Doomsday Argument",
+      "tier": "rare",
+      "detail": "Probabilistic argument predicting human extinction based on birth rank.",
+      "aliases": [
+        "Carter's doomsday argument"
+      ]
+    },
+    {
+      "canonical": "Omnipotence Paradox",
+      "tier": "schooler",
+      "detail": "Can an omnipotent being create a stone too heavy to lift?"
+    },
+    {
+      "canonical": "Tarski's Paradox",
+      "tier": "deep_cut",
+      "detail": "Undefinability of truth within a sufficiently expressive formal language.",
+      "aliases": [
+        "Tarski's undefinability theorem"
+      ]
+    },
+    {
+      "canonical": "Crocodile Dilemma",
+      "tier": "rare",
+      "detail": "Crocodile promises to return child if and only if parent guesses correctly.",
+      "aliases": [
+        "Crocodile paradox"
+      ]
+    },
+    {
+      "canonical": "Goodman's Paradox",
+      "tier": "rare",
+      "detail": "Grue paradox challenges inductive reasoning with artificial color predicates.",
+      "aliases": [
+        "Grue paradox",
+        "New riddle of induction"
+      ]
+    },
+    {
+      "canonical": "Hempel's Paradox",
+      "tier": "rare",
+      "detail": "Confirmation paradox: a red herring confirms all ravens are black.",
+      "aliases": [
+        "Raven paradox"
+      ]
+    },
+    {
+      "canonical": "Meno's Paradox",
+      "tier": "rare",
+      "detail": "Inquiry paradox: how can you search for what you do not know?",
+      "aliases": [
+        "Paradox of inquiry"
+      ]
+    },
+    {
+      "canonical": "Arrow's Impossibility Theorem",
+      "tier": "rare",
+      "detail": "No ranked voting system satisfies all fairness criteria simultaneously.",
+      "aliases": [
+        "Arrow's paradox"
+      ]
+    },
+    {
+      "canonical": "Condorcet Paradox",
+      "tier": "rare",
+      "detail": "Majority preferences can be cyclic, preventing a clear winner.",
+      "aliases": [
+        "Voting paradox"
+      ]
     }
   ],
   "stripSuffixes": [

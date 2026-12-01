@@ -40,7 +40,8 @@
       "tier": "too_clever",
       "detail": "Impossible: pi is transcendental (Lindemann, 1882).",
       "aliases": [
-        "square the circle"
+        "square the circle",
+        "circle quadrature"
       ]
     },
     {
@@ -93,7 +94,10 @@
     {
       "canonical": "Tangent to a Circle",
       "tier": "schooler",
-      "detail": "Constructing tangent lines from an external point via Thales's circle."
+      "detail": "Constructing tangent lines from an external point via Thales's circle.",
+      "aliases": [
+        "construct a tangent to a circle"
+      ]
     },
     {
       "canonical": "Golden Rectangle",

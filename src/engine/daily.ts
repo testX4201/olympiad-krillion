@@ -112,7 +112,9 @@ export function getPackDive(prompts: Prompt[], packId: string): Prompt[] {
 }
 
 export function getRandomDive(prompts: Prompt[], count = 7): Prompt[] {
-  const shuffled = [...prompts];
+  // Exclude niche IMOSL keyword-hunt prompts from Random Ascent (still playable in Problem Hunter pack)
+  const eligible = prompts.filter(p => p.matchMode !== 'imosl_code');
+  const shuffled = [...(eligible.length >= count ? eligible : prompts)];
   for (let i = shuffled.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];

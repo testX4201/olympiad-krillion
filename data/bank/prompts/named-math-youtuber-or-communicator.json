@@ -12,7 +12,10 @@
       "tier": "plankton",
       "aliases": [
         "grant sanderson",
-        "3b1b"
+        "3b1b",
+        "3Blue1Brown's manim",
+        "Manim",
+        "Grant's videos"
       ],
       "detail": "Grant Sanderson's iconic Manim-animated visual mathematics channel."
     },
@@ -20,7 +23,8 @@
       "canonical": "Numberphile",
       "tier": "plankton",
       "aliases": [
-        "brady haran"
+        "brady haran",
+        "Numberphile2"
       ],
       "detail": "Brady Haran's legendary YouTube channel featuring mathematicians on brown paper."
     },
@@ -29,7 +33,8 @@
       "tier": "plankton",
       "aliases": [
         "vEnhance",
-        "otis"
+        "otis",
+        "Evan Chen's blog"
       ],
       "detail": "Olympiad coach, EGMO author, OTIS founder, and prolific math blogger."
     },
@@ -37,7 +42,10 @@
       "canonical": "Khan Academy",
       "tier": "plankton",
       "aliases": [
-        "sal khan"
+        "sal khan",
+        "Khan",
+        "Khan Academy's Sal",
+        "Salman Khan"
       ],
       "detail": "Sal Khan's free global math education platform."
     },
@@ -61,7 +69,10 @@
       "canonical": "Stand-up Maths",
       "tier": "too_clever",
       "aliases": [
-        "matt parker"
+        "matt parker",
+        "Matt Parker's standup",
+        "Matt Parker's Humble Pi",
+        "Humble Pi"
       ],
       "detail": "Matt Parker — 'stand-up mathematician' and author of Humble Pi."
     },
@@ -78,7 +89,13 @@
       "canonical": "Mathologer",
       "tier": "too_clever",
       "aliases": [
-        "burkard polster"
+        "burkard polster",
+        "Mathologer's videos",
+        "Mathologer's board",
+        "Mathologer Polster",
+        "Mathologer's spiral",
+        "Mathologer's second channel",
+        "Mathologer's main man"
       ],
       "detail": "Monash University's Burkard Polster — deep visual proofs of Ramanujan, cubics, and juggling."
     },
@@ -94,7 +111,10 @@
       "canonical": "Terence Tao",
       "tier": "plankton",
       "aliases": [
-        "what's new blog"
+        "what's new blog",
+        "Tao's blog",
+        "Tao",
+        "Terry Tao"
       ],
       "detail": "Fields Medalist and author of the famous 'What's New' math blog."
     },
@@ -102,7 +122,9 @@
       "canonical": "Vi Hart",
       "tier": "too_clever",
       "aliases": [
-        "vihart"
+        "vihart",
+        "Vihart doodles",
+        "Vi Heart"
       ],
       "detail": "Doodling in Math Class, hexaflexagons, and Fibonacci spirals."
     },
@@ -126,7 +148,8 @@
       "canonical": "Eddie Woo",
       "tier": "too_clever",
       "aliases": [
-        "wootube"
+        "wootube",
+        "Eddie Woo's classroom"
       ],
       "detail": "Australia's beloved high-school math teacher and WooTube creator."
     },
@@ -158,7 +181,8 @@
       "canonical": "Hannah Fry",
       "tier": "schooler",
       "aliases": [
-        "fry"
+        "fry",
+        "Numberphile's Hannah Fry"
       ],
       "detail": "UCL/Cambridge mathematician, author, and Numberphile regular."
     },
@@ -270,7 +294,8 @@
       "canonical": "Ben Sparks",
       "tier": "deep_cut",
       "aliases": [
-        "ben sparks math"
+        "ben sparks math",
+        "Numberphile Ben Sparks"
       ],
       "detail": "Numberphile regular famous for GeoGebra demos of the Mandelbrot set and musical math."
     },
@@ -357,6 +382,141 @@
         "cut-the-knot"
       ],
       "detail": "Creator of Cut-the-Knot.org, housing over 100 proofs of the Pythagorean theorem and thousands of geometry gems!"
+    },
+    {
+      "canonical": "Paul's Online Math Notes",
+      "tier": "rare",
+      "detail": "Popular free calculus and algebra notes by Paul Dawkins",
+      "aliases": [
+        "Paul Dawkins",
+        "Paul Dawkins notes"
+      ]
+    },
+    {
+      "canonical": "Brilliant",
+      "tier": "rare",
+      "detail": "Interactive STEM learning platform with math problem courses",
+      "aliases": [
+        "Brilliant.org"
+      ]
+    },
+    {
+      "canonical": "Dr. Peyam",
+      "tier": "rare",
+      "detail": "Math YouTuber known for calculus and analysis videos",
+      "aliases": [
+        "Peyam"
+      ]
+    },
+    {
+      "canonical": "Math Antics",
+      "tier": "rare",
+      "detail": "Animated elementary math YouTube channel by Rob Cozzens",
+      "aliases": [
+        "Rob Cozzens"
+      ]
+    },
+    {
+      "canonical": "Gilbert Strang",
+      "tier": "rare",
+      "detail": "MIT linear algebra professor with famous OCW lectures"
+    },
+    {
+      "canonical": "PatrickJMT",
+      "tier": "rare",
+      "detail": "Math YouTuber known for clear calculus tutorials",
+      "aliases": [
+        "Patrick JMT"
+      ]
+    },
+    {
+      "canonical": "NancyPi",
+      "tier": "rare",
+      "detail": "Math YouTuber offering calculus and algebra tutorials"
+    },
+    {
+      "canonical": "Brian McLogan",
+      "tier": "rare",
+      "detail": "Math teacher with large algebra and calculus YouTube channel"
+    },
+    {
+      "canonical": "Tibees",
+      "tier": "rare",
+      "detail": "Toby Hendy's math and physics YouTube channel",
+      "aliases": [
+        "Toby Hendy"
+      ]
+    },
+    {
+      "canonical": "The Math Sorcerer",
+      "tier": "rare",
+      "detail": "Math YouTuber known for book recommendations and motivation",
+      "aliases": [
+        "Math Sorcerer"
+      ]
+    },
+    {
+      "canonical": "Randall Munroe",
+      "tier": "rare",
+      "detail": "xkcd creator and author of What If?",
+      "aliases": [
+        "xkcd"
+      ]
+    },
+    {
+      "canonical": "Mathigon",
+      "tier": "rare",
+      "detail": "Interactive math website by Philipp Legner",
+      "aliases": [
+        "Philipp Legner"
+      ]
+    },
+    {
+      "canonical": "Cliff Stoll",
+      "tier": "rare",
+      "detail": "Klein bottle maker featured on Numberphile",
+      "aliases": [
+        "Klein bottle guy"
+      ]
+    },
+    {
+      "canonical": "PBS Infinite Series",
+      "tier": "rare",
+      "detail": "PBS Digital Studios math YouTube series",
+      "aliases": [
+        "Infinite Series"
+      ]
+    },
+    {
+      "canonical": "Tai-Danae Bradley",
+      "tier": "rare",
+      "detail": "Mathematician and Math3ma blog author",
+      "aliases": [
+        "Math3ma"
+      ]
+    },
+    {
+      "canonical": "Eugenia Cheng",
+      "tier": "rare",
+      "detail": "Mathematician and popular math author on category theory"
+    },
+    {
+      "canonical": "Simon Singh",
+      "tier": "rare",
+      "detail": "Science writer and author of Fermat's Enigma"
+    },
+    {
+      "canonical": "Math with Mr. J",
+      "tier": "rare",
+      "detail": "Elementary and middle school math YouTube teacher",
+      "aliases": [
+        "Mr. J"
+      ]
+    },
+    {
+      "canonical": "Edward Frenkel",
+      "tier": "rare",
+      "detail": "Mathematician and author of Love and Math"
     }
   ]
 }

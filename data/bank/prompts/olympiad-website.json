@@ -13,7 +13,8 @@
       "tier": "plankton",
       "detail": "The main math olympiad forum, wiki, and contest archive.",
       "aliases": [
-        "AoPS"
+        "AoPS",
+        "aops.com"
       ]
     },
     {
@@ -44,7 +45,10 @@
       "canonical": "Alcumus",
       "tier": "too_clever",
       "detail": "AoPS adaptive practice system.",
-      "aliases": []
+      "aliases": [
+        "AoPS Alcumus",
+        "Alcumus AoPS"
+      ]
     },
     {
       "canonical": "Project Euler",
@@ -58,7 +62,9 @@
       "detail": "imo-official.org, the official IMO results and statistics archive.",
       "aliases": [
         "imo-official.org",
-        "imo official website"
+        "imo official website",
+        "IMO website",
+        "imoofficial.org"
       ]
     },
     {
@@ -70,7 +76,10 @@
         "web.evanchen.cc",
         "Evan Chen's site",
         "Evan Chen",
-        "OTIS"
+        "OTIS",
+        "Evan Chen handout",
+        "Evan Chen OTIS",
+        "Evan Chen geometry"
       ]
     },
     {
@@ -125,7 +134,9 @@
       "canonical": "Cut-the-Knot",
       "tier": "rare",
       "detail": "Alexander Bogomolny's classic interactive math miscellany.",
-      "aliases": []
+      "aliases": [
+        "cut-the-knot.org"
+      ]
     },
     {
       "canonical": "ProofWiki",
@@ -161,7 +172,9 @@
       "canonical": "IMO Compendium",
       "tier": "deep_cut",
       "detail": "Archive of IMO and shortlist problems (also a famous book).",
-      "aliases": []
+      "aliases": [
+        "The IMO Compendium"
+      ]
     },
     {
       "canonical": "Cubic in the Triangle Plane",
@@ -197,7 +210,8 @@
       "tier": "schooler",
       "detail": "Mathematical Association of America competition portal.",
       "aliases": [
-        "MAA"
+        "MAA",
+        "maa.org"
       ]
     },
     {
@@ -206,7 +220,8 @@
       "detail": "MIT professor's classic olympiad geometry and combinatorics handouts.",
       "aliases": [
         "Yufei Zhao's site",
-        "yufeizhao.com"
+        "yufeizhao.com",
+        "Yufei Zhao olympiad"
       ]
     },
     {
@@ -490,7 +505,8 @@
       "canonical": "MathLinks",
       "tier": "too_clever",
       "aliases": [
-        "mathlinks.ro"
+        "mathlinks.ro",
+        "MathLinks forum"
       ],
       "detail": "The iconic European/international mirror of the AoPS olympiad community forums!"
     },

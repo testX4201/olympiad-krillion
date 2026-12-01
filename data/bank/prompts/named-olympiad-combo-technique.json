@@ -22,7 +22,9 @@
       "detail": "Base case + inductive step P(n) => P(n+1).",
       "aliases": [
         "Induction",
-        "Strong induction"
+        "Strong induction",
+        "Induct on n",
+        "Induction on the number of elements"
       ]
     },
     {
@@ -30,13 +32,19 @@
       "tier": "plankton",
       "detail": "Chessboard / modular / periodic coloring to obstruct tilings or moves.",
       "aliases": [
-        "Checkerboard coloring"
+        "Checkerboard coloring",
+        "Coloring argument",
+        "Colour the board",
+        "Chessboard coloring"
       ]
     },
     {
       "canonical": "Parity",
       "tier": "plankton",
-      "detail": "Even/odd invariant arguments."
+      "detail": "Even/odd invariant arguments.",
+      "aliases": [
+        "Parity argument"
+      ]
     },
     {
       "canonical": "Invariant",
@@ -44,7 +52,8 @@
       "detail": "Quantity unchanged by every legal move, proving a target state is unreachable.",
       "aliases": [
         "Invariants",
-        "invariant/monovariant"
+        "invariant/monovariant",
+        "Invariants and monovariants"
       ]
     },
     {
@@ -53,20 +62,25 @@
       "detail": "Quantity that strictly increases or decreases every move, proving termination.",
       "aliases": [
         "Semi-invariant",
-        "Monovariants"
+        "Monovariants",
+        "Monovariant argument"
       ]
     },
     {
       "canonical": "Extremal Principle",
       "tier": "too_clever",
-      "detail": "Consider the smallest, largest, or closest object to force a contradiction or structure."
+      "detail": "Consider the smallest, largest, or closest object to force a contradiction or structure.",
+      "aliases": [
+        "Take the extremal element"
+      ]
     },
     {
       "canonical": "Double Counting",
       "tier": "too_clever",
       "detail": "Counting a bipartite incidence relation from both sides.",
       "aliases": [
-        "double count"
+        "double count",
+        "Count in two ways"
       ]
     },
     {
@@ -82,13 +96,18 @@
       "tier": "schooler",
       "detail": "Translating relationships into vertices and edges.",
       "aliases": [
-        "Graph theory"
+        "Graph theory",
+        "Build a graph"
       ]
     },
     {
       "canonical": "Bijection",
       "tier": "schooler",
-      "detail": "1-to-1 correspondence between two combinatorial sets."
+      "detail": "1-to-1 correspondence between two combinatorial sets.",
+      "aliases": [
+        "Bijective proof",
+        "Construct a bijection"
+      ]
     },
     {
       "canonical": "Probabilistic Method",
@@ -97,7 +116,8 @@
       "aliases": [
         "Linearity of expectation",
         "probability method",
-        "prob method"
+        "prob method",
+        "Randomization"
       ]
     },
     {
@@ -111,13 +131,19 @@
       "detail": "Partitioning board cells into pairs so Player 2 mirrors Player 1.",
       "aliases": [
         "Tweedledum-Tweedledee",
-        "Symmetry strategy"
+        "Symmetry strategy",
+        "Pair up elements",
+        "Pairing argument"
       ]
     },
     {
       "canonical": "Generating Functions",
       "tier": "rare",
-      "detail": "Turning combinatorial structures into formal power series."
+      "detail": "Turning combinatorial structures into formal power series.",
+      "aliases": [
+        "Generating function",
+        "GF"
+      ]
     },
     {
       "canonical": "Smoothing",
@@ -194,7 +220,8 @@
       "tier": "plankton",
       "aliases": [
         "complement counting",
-        "counting the complement"
+        "counting the complement",
+        "Count the complement"
       ],
       "detail": "Count total outcomes minus bad outcomes."
     },
@@ -230,7 +257,9 @@
       "aliases": [
         "recurrence",
         "recursion",
-        "dynamic programming"
+        "dynamic programming",
+        "Recurrence relation",
+        "Recurrences"
       ],
       "detail": "Express a_n in terms of a_{n−1}, a_{n−2} by conditioning on the last step!"
     },
@@ -337,7 +366,10 @@
       "tier": "plankton",
       "aliases": [
         "symmetry",
-        "pairing by symmetry"
+        "pairing by symmetry",
+        "WLOG",
+        "Without loss of generality",
+        "Symmetrize"
       ],
       "detail": "Pair up states or copycat opponent moves to force exact cancellation or winning strategies!"
     },
@@ -347,7 +379,8 @@
       "aliases": [
         "partition into cases",
         "case analysis",
-        "casework"
+        "casework",
+        "Split into cases"
       ],
       "detail": "Split the counting space cleanly into disjoint exhaustive cases!"
     },
@@ -411,6 +444,31 @@
         "sign-reversing involution"
       ],
       "detail": "Pair off unwanted objects with a fixed-point-free involution — powers Zagier's one-sentence proof of Fermat's two-squares theorem!"
+    },
+    {
+      "canonical": "Roots of Unity Filter",
+      "tier": "rare",
+      "detail": "Uses complex roots of unity to extract residue-class sums",
+      "aliases": [
+        "Root of unity filter"
+      ]
+    },
+    {
+      "canonical": "Burnside's Lemma",
+      "tier": "rare",
+      "detail": "Counts orbits of a group action via fixed points",
+      "aliases": [
+        "Cauchy-Frobenius",
+        "Orbit counting"
+      ]
+    },
+    {
+      "canonical": "Pólya Enumeration Theorem",
+      "tier": "rare",
+      "detail": "Counts colorings up to symmetry using cycle index",
+      "aliases": [
+        "Polya"
+      ]
     }
   ],
   "stripSuffixes": [

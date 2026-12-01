@@ -11,7 +11,10 @@
     {
       "canonical": "Compass",
       "tier": "plankton",
-      "detail": "Euclidean circle-drawing instrument."
+      "detail": "Euclidean circle-drawing instrument.",
+      "aliases": [
+        "drafting compass"
+      ]
     },
     {
       "canonical": "Ruler",
@@ -31,7 +34,11 @@
     {
       "canonical": "Calculator",
       "tier": "plankton",
-      "detail": "Electronic or mechanical arithmetic device."
+      "detail": "Electronic or mechanical arithmetic device.",
+      "aliases": [
+        "graphing calculator",
+        "scientific calculator"
+      ]
     },
     {
       "canonical": "Straightedge",
@@ -197,6 +204,61 @@
         "Geometry Template"
       ],
       "detail": "Geometric drawing template beloved in Australian classrooms — banned at the IMO alongside protractors."
+    },
+    {
+      "canonical": "Caliper",
+      "tier": "schooler",
+      "detail": "Measuring instrument with adjustable jaws for internal and external distances",
+      "aliases": [
+        "Vernier Caliper",
+        "Slide Caliper"
+      ]
+    },
+    {
+      "canonical": "Micrometer",
+      "tier": "rare",
+      "detail": "Precision screw-gauge measuring instrument for small lengths and thicknesses",
+      "aliases": [
+        "Micrometer Screw Gauge"
+      ]
+    },
+    {
+      "canonical": "Measuring Tape",
+      "tier": "schooler",
+      "detail": "Flexible marked strip used to measure length and distance",
+      "aliases": [
+        "Tape Measure"
+      ]
+    },
+    {
+      "canonical": "Plumb Line",
+      "tier": "schooler",
+      "detail": "Weighted cord giving a vertical reference line",
+      "aliases": [
+        "Plumb Bob"
+      ]
+    },
+    {
+      "canonical": "Spirit Level",
+      "tier": "schooler",
+      "detail": "Bubble-containing device for checking horizontal or vertical alignment",
+      "aliases": [
+        "Bubble Level"
+      ]
+    },
+    {
+      "canonical": "Quadrant",
+      "tier": "rare",
+      "detail": "Quarter-circle instrument for measuring angles and altitudes"
+    },
+    {
+      "canonical": "Graph Paper",
+      "tier": "schooler",
+      "detail": "Grid-lined paper used for plotting graphs and geometric drawing",
+      "aliases": [
+        "Grid Paper",
+        "Squared Paper"
+      ]
     }
   ]
 }

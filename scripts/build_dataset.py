@@ -1389,6 +1389,72 @@ for p in PROMPTS:
     if p["matchMode"] in ("imosl_code", "usamo_code", "imo_code"):
         ensure_coverage(p)
 
+# ---------------------------------------------------------------- IMO statement word frequency prompt
+def build_imo_statement_word_prompt():
+    from collections import defaultdict
+    COMMON_2 = {
+        "in", "on", "of", "to", "is", "be", "at", "by", "or", "an", "as",
+        "if", "we", "no", "so", "up", "do", "go", "it", "he", "us", "me",
+        "my", "ok", "pi", "am",
+    }
+    word_probs = defaultdict(list)
+    for (y, num), r in sorted(imo_rows.items()):
+        text = r.get("problem", "")
+        if not text:
+            continue
+        no_math = re.sub(r"\$\$.*?\$\$", " ", text, flags=re.S)
+        no_math = re.sub(r"\\\[.*?\\\]", " ", no_math, flags=re.S)
+        no_math = re.sub(r"\$.*?\$", " ", no_math, flags=re.S)
+        no_math = re.sub(r"\\[a-zA-Z]+", " ", no_math)
+        seen_here = set()
+        for w in re.findall(r"[A-Za-z]+", no_math):
+            wl = w.lower()
+            if len(wl) == 1:
+                continue
+            if len(wl) == 2 and wl not in COMMON_2:
+                continue
+            if w.isupper() and len(w) <= 6 and wl not in {"imo", "gcd", "lcm"}:
+                continue
+            if wl not in seen_here:
+                seen_here.add(wl)
+                word_probs[wl].append((y, num))
+    ans_list = []
+    for wl, probs in sorted(word_probs.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        cnt = len(probs)
+        if cnt >= 40:
+            tier = "plankton"
+        elif cnt >= 12:
+            tier = "schooler"
+        elif cnt >= 4:
+            tier = "rare"
+        elif cnt >= 2:
+            tier = "deep_cut"
+        else:
+            tier = "krillion"
+        if cnt == 1:
+            y, num = probs[0]
+            detail = f"Appears in 1 IMO problem (IMO {y} P{num})"
+        elif cnt <= 3:
+            sample = ", ".join(f"IMO {y} P{num}" for y, num in probs[:3])
+            detail = f"Appears in {cnt} IMO problems ({sample})"
+        else:
+            detail = f"Appears in {cnt} IMO problem statements"
+        ans_list.append(dict(canonical=wl, tier=tier, detail=detail))
+    return dict(
+        id="imo-statement-word",
+        pack="imo_lore",
+        dailySlot="imo_history",
+        title="Name a word that appears in an IMO problem statement",
+        scopeNote="Any English word from official IMO statements (1959–2025). Scored by rarity across problems.",
+        placeholder="Your guess…",
+        matchMode="text",
+        featuredClassic=False,
+        sourceLabel="Official IMO problem statements (1959–2025)",
+        answers=ans_list,
+    )
+
+add_prompt(build_imo_statement_word_prompt())
+
 # ---------------------------------------------------------------- auto short aliases for text prompts
 def auto_aliases(prompt):
     suffixes = [s.lower() for s in prompt.get("stripSuffixes", [])]
@@ -1437,6 +1503,50 @@ if overlay_path.exists():
         print("discord_custom.json overlay merged")
     except Exception as ex:
         print(f"WARN: discord_custom.json failed to merge: {ex}")
+
+# ---------------------------------------------------------------- DeepSeek swarm verified additions
+swarm_path = ROOT / "data" / "bank" / "swarm-additions.json"
+if swarm_path.exists():
+    swarm_data = json.load(open(swarm_path))
+    pmap_tmp = {p["id"]: p for p in PROMPTS}
+    for pid, al_list in swarm_data.get("aliases", {}).items():
+        p = pmap_tmp.get(pid)
+        if not p:
+            continue
+        used = {norm(a["canonical"]) for a in p["answers"]}
+        for a in p["answers"]:
+            used.update(norm(x) for x in a.get("aliases", []))
+        by_canon = {a["canonical"]: a for a in p["answers"]}
+        for item in al_list:
+            c, al = item["canonical"], item["alias"]
+            nal = norm(al)
+            if c in by_canon and nal and nal not in used:
+                by_canon[c].setdefault("aliases", []).append(al)
+                used.add(nal)
+    for pid, nw_list in swarm_data.get("newAnswers", {}).items():
+        p = pmap_tmp.get(pid)
+        if not p:
+            continue
+        used = {norm(a["canonical"]) for a in p["answers"]}
+        for a in p["answers"]:
+            used.update(norm(x) for x in a.get("aliases", []))
+        for idx_s, item in enumerate(nw_list):
+            nc = norm(item["canonical"])
+            if not nc or nc in used:
+                continue
+            clean_al = []
+            for x in item.get("aliases", []):
+                nx = norm(x)
+                if nx and nx != nc and nx not in used:
+                    clean_al.append(x)
+                    used.add(nx)
+            ans_obj = dict(id=f"swarm-{pid}-{idx_s}", canonical=item["canonical"], tier=item["tier"])
+            if item.get("detail"):
+                ans_obj["detail"] = item["detail"]
+            if clean_al:
+                ans_obj["aliases"] = clean_al
+            p["answers"].append(ans_obj)
+            used.add(nc)
 
 # Rebalance daily slots: broad theorem/inequality prompts fill `broad_theorem` instead of a second problem-hunter slot
 for p in PROMPTS:
