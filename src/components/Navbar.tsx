@@ -1,4 +1,4 @@
-import { Flame, Trophy, Users, Volume2, VolumeX } from 'lucide-react';
+import { Bug, Flame, Trophy, Users, Volume2, VolumeX } from 'lucide-react';
 import type { KrillionStats } from '../engine/storage';
 import { COPY, formatUnitsShort } from '../theme/world';
 import OlyMark from './OlyMark';
@@ -10,11 +10,12 @@ interface Props {
   onToggleMute: () => void;
   onHome: () => void;
   onOpenParty?: () => void;
+  onReportBug?: () => void;
   playing?: { current: number; total: number } | null;
   showDepth?: boolean;
 }
 
-export default function Navbar({ stats, depth, muted, onToggleMute, onHome, onOpenParty, playing, showDepth }: Props) {
+export default function Navbar({ stats, depth, muted, onToggleMute, onHome, onOpenParty, onReportBug, playing, showDepth }: Props) {
   return (
     <nav className="navbar">
       <div className="navbar-inner">
@@ -46,6 +47,11 @@ export default function Navbar({ stats, depth, muted, onToggleMute, onHome, onOp
           )}
           {showDepth && (
             <span className="nav-chip depth-chip">{COPY.hudProgressLabel} {formatUnitsShort(depth).replace('M','')}</span>
+          )}
+          {onReportBug && (
+            <button className="icon-btn" onClick={onReportBug} aria-label="Report bug" title="Report bug or missing answer">
+              <Bug size={15} strokeWidth={1.75} />
+            </button>
           )}
           <button className="icon-btn" onClick={onToggleMute} aria-label="Toggle sound">
             {muted ? <VolumeX size={15} strokeWidth={1.75} /> : <Volume2 size={15} strokeWidth={1.75} />}
