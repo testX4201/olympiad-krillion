@@ -1453,7 +1453,8 @@ def build_imo_statement_word_prompt():
         answers=ans_list,
     )
 
-add_prompt(build_imo_statement_word_prompt())
+# Disabled: imo-statement-word (1,199 random English words) is spammable/low-signal.
+# add_prompt(build_imo_statement_word_prompt())
 
 # ---------------------------------------------------------------- auto short aliases for text prompts
 def auto_aliases(prompt):

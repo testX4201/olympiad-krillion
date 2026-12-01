@@ -60,6 +60,7 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
   const [sandboxRejected, setSandboxRejected] = useState<string | null>(null);
   const [sandboxOpen, setSandboxOpen] = useState(false);
   const [rejectedInput, setRejectedInput] = useState<string | null>(null);
+  const [pendingTypo, setPendingTypo] = useState<{ input: string; entry: Extract<MatchResult, { status: 'accepted' }>['entry'] } | null>(null);
   const [reportState, setReportState] = useState<{ text: string; status: 'idle' | 'sending' | 'sent' | 'err'; bugId?: string } | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const sandboxRef = useRef<HTMLInputElement>(null);
@@ -98,6 +99,7 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
       setSandboxRejected(null);
       setSandboxOpen(false);
       setRejectedInput(null);
+      setPendingTypo(null);
       setReportState(null);
       setTimeLeft(ROUND_SECONDS);
     }
@@ -179,11 +181,48 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
     }
   };
 
+  const acceptPendingTypo = () => {
+    if (!pendingTypo || phase !== 'guessing') return;
+    const { input: typed, entry } = pendingTypo;
+    setPendingTypo(null);
+    trackEvent('prompt_answer', {
+      promptId: prompt.id,
+      promptTitle: prompt.title,
+      input: typed,
+      status: 'accepted',
+      tier: entry.tier,
+      canonical: entry.canonical,
+    });
+    finishRound({ prompt, tier: entry.tier, answer: entry.canonical, detail: entry.detail, matchKind: 'typo' });
+  };
+
+  const dismissPendingTypo = () => {
+    if (!pendingTypo) return;
+    const typed = pendingTypo.input;
+    setPendingTypo(null);
+    if (typed) {
+      setRejectedInput(typed);
+      setReportState(null);
+    }
+    inputRef.current?.focus();
+  };
+
   const submit = () => {
     if (phase !== 'guessing') return;
     const trimmed = input.trim();
+    if (pendingTypo && pendingTypo.input === trimmed) {
+      acceptPendingTypo();
+      return;
+    }
+    setPendingTypo(null);
     const res: MatchResult = matchAnswer(prompt, input, lookup ?? undefined);
     if (res.status === 'accepted') {
+      if (res.matchKind === 'typo') {
+        setPendingTypo({ input: trimmed, entry: res.entry });
+        setHint(null);
+        setRejectedInput(null);
+        return;
+      }
       trackEvent('prompt_answer', {
         promptId: prompt.id,
         promptTitle: prompt.title,
@@ -306,7 +345,10 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
               ref={inputRef}
               className={'answer-input' + (shaking ? ' shake' : '')}
               value={input}
-              onChange={e => setInput(e.target.value)}
+              onChange={e => {
+                setInput(e.target.value);
+                if (pendingTypo) setPendingTypo(null);
+              }}
               onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); submit(); } }}
               placeholder={prompt.placeholder}
               autoCapitalize="off"
@@ -319,6 +361,21 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
             <span className={'hint-text ' + (hint ? (hint.close ? 'hint-close' : 'hint-rejected') : '')}>{hint?.text ?? ''}</span>
             <button className="pass-btn" onClick={pass}>Pass <span className="keycap">Esc ×2</span></button>
           </div>
+          {pendingTypo && (
+            <div className="typo-confirm-bar">
+              <span className="typo-confirm-text">
+                Did you mean <strong><MathText text={pendingTypo.entry.canonical} /></strong>?
+              </span>
+              <div className="typo-confirm-actions">
+                <button type="button" className="typo-confirm-yes" onClick={acceptPendingTypo}>
+                  <Check size={13} strokeWidth={2} /> Yes <span className="keycap">Enter</span>
+                </button>
+                <button type="button" className="typo-confirm-no" onClick={dismissPendingTypo}>
+                  No, keep typing
+                </button>
+              </div>
+            </div>
+          )}
           {rejectedInput && (
             <div className="inline-report-bar">
               {reportState?.status === 'sent' && reportState.text === rejectedInput ? (

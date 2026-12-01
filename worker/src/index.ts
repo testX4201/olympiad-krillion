@@ -39,11 +39,15 @@ function jsonResp(data: unknown, status = 200, extra: Record<string, string> = {
 
 function getClientMeta(req: Request) {
   const ip = req.headers.get('CF-Connecting-IP') || req.headers.get('X-Forwarded-For')?.split(',')[0]?.trim() || 'unknown';
-  const cf = (req as unknown as { cf?: { country?: string; asn?: number } }).cf;
+  const cf = (req as unknown as {
+    cf?: { country?: string; region?: string; regionCode?: string; city?: string; asn?: number };
+  }).cf;
   const country = cf?.country || req.headers.get('CF-IPCountry') || '';
+  const region = (cf?.region || cf?.regionCode || '').slice(0, 64);
+  const city = (cf?.city || '').slice(0, 64);
   const asn = cf?.asn ? `AS${cf.asn}` : '';
   const ua = (req.headers.get('User-Agent') || '').slice(0, 180);
-  return { ip, country, asn, ua };
+  return { ip, country, region, city, asn, ua };
 }
 
 async function isBanned(db: D1Database, ip: string, uid: string, deviceSig: string): Promise<string | null> {
@@ -92,7 +96,7 @@ async function handleEvent(req: Request, env: Env, cors: Record<string, string>)
   if (!uid || !event) return jsonResp({ error: 'missing uid/event' }, 400, cors);
 
   const now = Date.now();
-  const { ip, country, asn, ua } = getClientMeta(req);
+  const { ip, country, region, city, asn, ua } = getClientMeta(req);
 
   const banHit = await isBanned(env.DB, ip, uid, deviceSig);
   if (banHit) return jsonResp({ error: 'blocked', detail: banHit }, 403, cors);
@@ -117,12 +121,14 @@ async function handleEvent(req: Request, env: Env, cors: Record<string, string>)
 
   await env.DB
     .prepare(
-      `INSERT INTO users (uid, first_seen, last_seen, last_ip, country, asn, device_sig, last_handle, sessions, games, bugs, events, status, flag_reason)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, 1, 'ok', '')
+      `INSERT INTO users (uid, first_seen, last_seen, last_ip, country, region, city, asn, device_sig, last_handle, sessions, games, bugs, events, status, flag_reason)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, 1, 'ok', '')
        ON CONFLICT(uid) DO UPDATE SET
          last_seen = excluded.last_seen,
          last_ip = excluded.last_ip,
          country = COALESCE(NULLIF(excluded.country, ''), users.country),
+         region = COALESCE(NULLIF(excluded.region, ''), users.region),
+         city = COALESCE(NULLIF(excluded.city, ''), users.city),
          asn = COALESCE(NULLIF(excluded.asn, ''), users.asn),
          device_sig = COALESCE(NULLIF(excluded.device_sig, ''), users.device_sig),
          last_handle = COALESCE(NULLIF(excluded.last_handle, ''), users.last_handle),
@@ -130,12 +136,12 @@ async function handleEvent(req: Request, env: Env, cors: Record<string, string>)
          games = users.games + excluded.games,
          events = users.events + 1`,
     )
-    .bind(uid, now, now, ip, country, asn, deviceSig, handle, incSess, incGame)
+    .bind(uid, now, now, ip, country, region, city, asn, deviceSig, handle, incSess, incGame)
     .run();
 
   await env.DB
-    .prepare(`INSERT INTO events (ts, uid, sid, event, payload, ip, country, device_sig, ua) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`)
-    .bind(now, uid, sid, event, payloadStr, ip, country, deviceSig, ua)
+    .prepare(`INSERT INTO events (ts, uid, sid, event, payload, ip, country, region, city, device_sig, ua) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`)
+    .bind(now, uid, sid, event, payloadStr, ip, country, region, city, deviceSig, ua)
     .run();
 
   return jsonResp({ ok: true }, 200, cors);
@@ -157,7 +163,7 @@ async function handleBug(req: Request, env: Env, cors: Record<string, string>): 
   if (!bugId || !uid || !message) return jsonResp({ error: 'missing fields' }, 400, cors);
 
   const now = Date.now();
-  const { ip, country, asn } = getClientMeta(req);
+  const { ip, country, region, city, asn } = getClientMeta(req);
 
   const banHit = await isBanned(env.DB, ip, uid, deviceSig);
   if (banHit) return jsonResp({ error: 'blocked', detail: banHit }, 403, cors);
@@ -177,17 +183,19 @@ async function handleBug(req: Request, env: Env, cors: Record<string, string>): 
 
   await env.DB
     .prepare(
-      `INSERT INTO users (uid, first_seen, last_seen, last_ip, country, asn, device_sig, last_handle, sessions, games, bugs, events, status, flag_reason)
-       VALUES (?, ?, ?, ?, ?, ?, ?, '', 0, 0, 1, 1, 'ok', '')
+      `INSERT INTO users (uid, first_seen, last_seen, last_ip, country, region, city, asn, device_sig, last_handle, sessions, games, bugs, events, status, flag_reason)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, '', 0, 0, 1, 1, 'ok', '')
        ON CONFLICT(uid) DO UPDATE SET
          last_seen = excluded.last_seen,
          last_ip = excluded.last_ip,
          country = COALESCE(NULLIF(excluded.country, ''), users.country),
+         region = COALESCE(NULLIF(excluded.region, ''), users.region),
+         city = COALESCE(NULLIF(excluded.city, ''), users.city),
          device_sig = COALESCE(NULLIF(excluded.device_sig, ''), users.device_sig),
          bugs = users.bugs + 1,
          events = users.events + 1`,
     )
-    .bind(uid, now, now, ip, country, asn, deviceSig)
+    .bind(uid, now, now, ip, country, region, city, asn, deviceSig)
     .run();
 
   await env.DB
@@ -239,11 +247,11 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
     q(`SELECT CAST((ts - ?) / 3600000 AS INTEGER) AS h, COUNT(*) AS c, COUNT(DISTINCT uid) AS u
        FROM events WHERE ts > ? GROUP BY h`, dayAgo, dayAgo).all<{ h: number; c: number; u: number }>(),
     q(`SELECT event, COUNT(*) AS c FROM events WHERE ts > ? GROUP BY event ORDER BY c DESC LIMIT 8`, dayAgo).all<{ event: string; c: number }>(),
-    q(`SELECT country, COUNT(*) AS c FROM users WHERE last_seen > ? GROUP BY country ORDER BY c DESC LIMIT 8`, now - 30 * DAY).all<{ country: string; c: number }>(),
+    q(`SELECT country, region, COUNT(*) AS c FROM users WHERE last_seen > ? GROUP BY country, region ORDER BY c DESC LIMIT 12`, now - 30 * DAY).all<{ country: string; region: string; c: number }>(),
     env.DB.prepare(`SELECT * FROM users ORDER BY last_seen DESC LIMIT 250`).all(),
     env.DB.prepare(`SELECT * FROM bugs ORDER BY ts DESC LIMIT 200`).all(),
     env.DB.prepare(`SELECT * FROM bans ORDER BY created_at DESC LIMIT 200`).all(),
-    env.DB.prepare(`SELECT ts, uid, event, country, payload FROM events ORDER BY ts DESC LIMIT 80`).all(),
+    env.DB.prepare(`SELECT ts, uid, event, country, region, city, payload FROM events ORDER BY ts DESC LIMIT 80`).all(),
     env.DB.prepare(`SELECT device_sig AS v, COUNT(*) AS c, GROUP_CONCAT(uid, ', ') AS uids FROM users
        WHERE device_sig != '' GROUP BY device_sig HAVING c > 1 ORDER BY c DESC LIMIT 20`).all<{ v: string; c: number; uids: string }>(),
     env.DB.prepare(`SELECT last_ip AS v, COUNT(*) AS c, GROUP_CONCAT(uid, ', ') AS uids FROM users
@@ -280,12 +288,31 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
   const btn = (action: string, attrs: Record<string, unknown>, label: string, cls = '') =>
     `<button class="act ${cls}" data-action="${action}" ${Object.entries(attrs).map(([k, v]) => `data-${k}="${esc(v)}"`).join(' ')}>${label}</button>`;
 
+  const fmtRegionKey = (country: unknown, region: unknown) => {
+    const c = String(country || '').trim();
+    const r = String(region || '').trim();
+    if (c && r) return `${c} · ${r}`;
+    return c || r || 'Unknown';
+  };
+
+  const regionCounts = new Map<string, number>();
+  for (const u of usersRes.results as Record<string, unknown>[]) {
+    const rk = fmtRegionKey(u.country, u.region);
+    regionCounts.set(rk, (regionCounts.get(rk) ?? 0) + 1);
+  }
+  const regionOptions = Array.from(regionCounts.entries())
+    .sort((a, b) => b[1] - a[1])
+    .map(([rk, c]) => `<option value="${esc(rk.toLowerCase())}">${esc(rk)} (${c})</option>`)
+    .join('');
+
   const userRows = usersRes.results.map((u: Record<string, unknown>) => {
     const status = String(u.status || 'ok');
-    const search = [u.uid, u.last_handle, u.last_ip, u.country, u.asn, u.device_sig, u.flag_reason].join(' ').toLowerCase();
-    return `<tr data-status="${esc(status)}" data-search="${esc(search)}">
+    const rk = fmtRegionKey(u.country, u.region);
+    const loc = [u.city, u.region, u.country].filter(Boolean).join(', ') || '—';
+    const search = [u.uid, u.last_handle, u.last_ip, u.country, u.region, u.city, u.asn, u.device_sig, u.flag_reason].join(' ').toLowerCase();
+    return `<tr data-status="${esc(status)}" data-region="${esc(rk.toLowerCase())}" data-search="${esc(search)}">
       <td><div class="mono primary-cell">${esc(u.uid)}</div><div class="sub">${esc(u.last_handle || 'anonymous')}</div></td>
-      <td><div class="mono">${esc(u.last_ip)}</div><div class="sub">${esc(u.country || '—')} · ${esc(u.asn || '—')}</div></td>
+      <td><div class="mono">${esc(u.last_ip)}</div><div class="sub">${esc(loc)} · ${esc(u.asn || '—')}</div></td>
       <td class="mono muted">${esc(u.device_sig)}</td>
       <td class="num">${esc(u.sessions)}</td>
       <td class="num">${esc(u.games)}</td>
@@ -327,12 +354,15 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
       <td>${fmtTs(x.created_at)}</td>
       <td class="actions">${btn('unban', { kind: x.kind, value: x.value }, 'Revoke')}</td></tr>`).join('');
 
-  const eventRows = eventsRes.results.map((e: Record<string, unknown>) => `<tr data-search="${esc([e.uid, e.event, e.country, e.payload].join(' ').toLowerCase())}">
+  const eventRows = eventsRes.results.map((e: Record<string, unknown>) => {
+    const loc = [e.city, e.region, e.country].filter(Boolean).join(', ') || '—';
+    return `<tr data-search="${esc([e.uid, e.event, e.country, e.region, e.city, e.payload].join(' ').toLowerCase())}">
       <td>${fmtTs(e.ts)}</td>
       <td><span class="mono event-name">${esc(e.event)}</span></td>
       <td class="mono">${esc(e.uid)}</td>
-      <td class="mono muted">${esc(e.country || '—')}</td>
-      <td class="mono muted payload">${esc(e.payload)}</td></tr>`).join('');
+      <td class="mono muted">${esc(loc)}</td>
+      <td class="mono muted payload">${esc(e.payload)}</td></tr>`;
+  }).join('');
 
   const clusterRows = (rows: { v: string; c: number; uids: string }[], kind: string) =>
     rows.length
@@ -584,8 +614,8 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
             ${barList(eventMixRes.results.map(r => ({ label: r.event, c: r.c })), 'No events recorded in the last 24h.')}
           </div>
           <div>
-            <div class="band-title"><h2>Regions (30d)</h2></div>
-            ${barList(countryRes.results.map(r => ({ label: r.country || 'Unknown', c: r.c })), 'No geo traffic recorded yet.')}
+            <div class="band-title"><h2>Regions &amp; States (30d)</h2></div>
+            ${barList(countryRes.results.map(r => ({ label: fmtRegionKey(r.country, r.region), c: r.c })), 'No geo traffic recorded yet.')}
           </div>
         </div>
       </div>
@@ -608,7 +638,13 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
           <button data-status="flagged">Flagged</button>
           <button data-status="banned">Banned</button>
         </div>
-        <input class="search" data-search="users" placeholder="Filter UID, handle, IP, country, device…">
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+          <select id="region-filter" aria-label="Filter by state or region">
+            <option value="all">All regions / states</option>
+            ${regionOptions}
+          </select>
+          <input class="search" data-search="users" placeholder="Filter UID, IP, state, city, device…">
+        </div>
       </div>
       <div class="tbl-wrap"><table id="tbl-users">
         <thead><tr><th>User ID</th><th>IP &amp; Network</th><th>Device Sig</th><th class="num-h">Sess</th><th class="num-h">Games</th><th class="num-h">Events</th><th class="num-h">Bugs</th><th>Last Seen</th><th>Status</th><th></th></tr></thead>
@@ -716,14 +752,19 @@ if (location.hash && $('#tab-' + location.hash.slice(1))) showTab(location.hash.
 const filters = {};
 function applyFilter(name) {
   const tbl = $('#tbl-' + name); if (!tbl) return;
-  const f = filters[name] || { q: '', status: 'all' };
+  const f = filters[name] || { q: '', status: 'all', region: 'all' };
   $$('tbody tr', tbl).forEach(tr => {
     if (!tr.dataset.search) return;
     const okQ = !f.q || tr.dataset.search.includes(f.q);
     const okS = f.status === 'all' || (f.status === 'missing' ? tr.dataset.search.includes('missing answer') : tr.dataset.status === f.status);
-    tr.style.display = okQ && okS ? '' : 'none';
+    const okR = !f.region || f.region === 'all' || tr.dataset.region === f.region;
+    tr.style.display = okQ && okS && okR ? '' : 'none';
   });
 }
+$('#region-filter')?.addEventListener('change', e => {
+  filters.users = { ...(filters.users || { q: '', status: 'all' }), region: e.target.value };
+  applyFilter('users');
+});
 $$('input.search').forEach(inp => inp.addEventListener('input', () => {
   const n = inp.dataset.search; filters[n] = { ...(filters[n] || { status: 'all' }), q: inp.value.trim().toLowerCase() }; applyFilter(n);
 }));
@@ -785,7 +826,7 @@ async function openUserDrawer(uid) {
       '<div class="drawer-head"><div><div class="page-eyebrow">User Inspector</div><h2 class="mono">' + escHtml(u.uid || uid) + '</h2></div>' +
       '<button class="btn" id="close-drawer">Close</button></div>' +
       '<div class="drawer-meta">' +
-        '<div><div class="kpi-lbl">IP &amp; Region</div><div class="mono">' + escHtml(u.last_ip || '—') + '</div><div class="sub">' + escHtml(u.country || '—') + ' · ' + escHtml(u.asn || '—') + '</div></div>' +
+        '<div><div class="kpi-lbl">IP &amp; Location</div><div class="mono">' + escHtml(u.last_ip || '—') + '</div><div class="sub">' + escHtml([u.city, u.region, u.country].filter(Boolean).join(', ') || '—') + ' · ' + escHtml(u.asn || '—') + '</div></div>' +
         '<div><div class="kpi-lbl">Device Sig</div><div class="mono">' + escHtml(u.device_sig || '—') + '</div><div class="sub">' + escHtml(u.last_handle || 'anonymous') + '</div></div>' +
         '<div><div class="kpi-lbl">Activity</div><div class="mono">' + escHtml(u.games ?? 0) + ' games · ' + escHtml(u.events ?? 0) + ' events</div><div class="sub">' + escHtml(u.bugs ?? 0) + ' reports · status ' + escHtml(u.status || 'ok') + '</div></div>' +
       '</div>' +

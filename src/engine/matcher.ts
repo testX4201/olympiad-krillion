@@ -434,8 +434,9 @@ function matchPerson(prompt: Prompt, rawInput: string): MatchResult {
       if (!seenExact.has(c.idx)) return { status: 'accepted', entry: c.entry, matchKind: 'exact' };
     }
   }
-  // typo tolerance
+  // typo tolerance (with independent surname guard so different people with the same first name never cross-match)
   const inLen = nIn.length;
+  const inToks = nIn.split(' ').filter(Boolean);
   let bestDist = Infinity;
   let bestIdxs = new Set<number>();
   for (const c of cands) {
@@ -450,6 +451,28 @@ function matchPerson(prompt: Prompt, rawInput: string): MatchResult {
                (dist === 2 && minLen >= 9 && ratio <= 0.26) ||
                (dist === 3 && minLen >= 13 && ratio <= 0.25);
     if (!ok) continue;
+    // Guard multi-word person names so a matching first name (e.g. "Alexander") never lets a short surname ("Wang") fuzzy-match another surname ("Song")
+    const candToks = c.key.split(' ').filter(Boolean);
+    if (inToks.length >= 2 && candToks.length >= 2) {
+      const inLast = inToks[inToks.length - 1];
+      const candLast = candToks[candToks.length - 1];
+      const lastMin = Math.min(inLast.length, candLast.length);
+      const lastDist = damerauLevenshtein(inLast, candLast);
+      const lastOk =
+        lastDist === 0 ||
+        (lastDist === 1 && lastMin >= 5) ||
+        (lastDist === 2 && lastMin >= 8);
+      if (!lastOk) continue;
+      const inFirst = inToks[0];
+      const candFirst = candToks[0];
+      const firstMin = Math.min(inFirst.length, candFirst.length);
+      const firstDist = damerauLevenshtein(inFirst, candFirst);
+      const firstOk =
+        firstDist === 0 ||
+        (firstDist === 1 && firstMin >= 5) ||
+        (firstDist === 2 && firstMin >= 8);
+      if (!firstOk) continue;
+    }
     if (dist < bestDist) {
       bestDist = dist;
       bestIdxs = new Set([c.idx]);
