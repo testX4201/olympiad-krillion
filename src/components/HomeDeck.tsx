@@ -24,15 +24,15 @@ export default function HomeDeck({ prompts, stats, onPlayDaily, onPlayFeatured, 
 
   return (
     <div className="page-center">
-      <section className="hero hero-dock">
-        <div className="hero-dock-top">
-          <div className="hero-dock-copy">
-            <div className="hero-eyebrow">{COPY.dailyLabel.toUpperCase()} #{diveN} · {dateLabel}</div>
-            <h1>{COPY.homeTitle}</h1>
-          </div>
-          <button className="btn btn-cyan hero-dock-cta" onClick={onPlayDaily}>
+      <section className="hero">
+        <div className="hero-eyebrow">{COPY.dailyLabel.toUpperCase()} #{diveN} · {dateLabel}</div>
+        <h1>{COPY.homeTitle}</h1>
+        <p className="hero-sub">{COPY.homeSubtitle}</p>
+        <div className="hero-cta-row">
+          <button className="btn btn-cyan" onClick={onPlayDaily}>
             {doneToday ? COPY.replayButton : COPY.startButton} <ArrowRight size={16} strokeWidth={1.75} />
           </button>
+          {doneToday && <span className="hero-played">{doneToday.score}/700 · {doneToday.medal}</span>}
         </div>
         <div className="hero-secondary">
           <button className="btn btn-outline btn-sm" onClick={() => onPlayRandom(randomTimed)}>{COPY.randomLabel}</button>
@@ -45,7 +45,6 @@ export default function HomeDeck({ prompts, stats, onPlayDaily, onPlayFeatured, 
           >
             {randomTimed ? <><Timer size={13} strokeWidth={1.75} /> 25s</> : <><InfinityIcon size={13} strokeWidth={1.75} /> Untimed</>}
           </button>
-          {doneToday && <span className="hero-played">{doneToday.score}/700 · {doneToday.medal}</span>}
         </div>
       </section>
     </div>
