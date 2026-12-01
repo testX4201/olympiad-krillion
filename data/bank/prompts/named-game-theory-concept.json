@@ -33,7 +33,8 @@
       "tier": "too_clever",
       "detail": "von Neumann's theorem: zero-sum games have a well-defined value in mixed strategies.",
       "aliases": [
-        "Minimax"
+        "Minimax",
+        "saddle point"
       ]
     },
     {
@@ -98,7 +99,10 @@
     {
       "canonical": "Condorcet Paradox",
       "tier": "rare",
-      "detail": "Collective majority preferences can be cyclic (A > B > C > A) even when individuals are transitive."
+      "detail": "Collective majority preferences can be cyclic (A > B > C > A) even when individuals are transitive.",
+      "aliases": [
+        "voting paradox"
+      ]
     },
     {
       "canonical": "Vickrey Auction",
@@ -196,7 +200,8 @@
       "tier": "too_clever",
       "aliases": [
         "bouton's theorem",
-        "bouton theorem"
+        "bouton theorem",
+        "Nim"
       ],
       "detail": "Charles Bouton (1901): a Nim position is losing iff the bitwise XOR of all heap sizes equals 0!"
     },
@@ -267,6 +272,35 @@
         "travelers dilemma"
       ],
       "detail": "Backward-induction paradox where unique Nash equilibrium is $2 even though cooperation yields $100!"
+    },
+    {
+      "canonical": "Tit for Tat",
+      "tier": "rare",
+      "detail": "Reciprocal strategy in iterated Prisoner's Dilemma, cooperate first then mirror",
+      "aliases": [
+        "TFT"
+      ]
+    },
+    {
+      "canonical": "Dictator Game",
+      "tier": "rare",
+      "detail": "One player divides a sum; receiver has no say, tests fairness"
+    },
+    {
+      "canonical": "Core",
+      "tier": "deep_cut",
+      "detail": "Set of allocations no coalition can improve upon by deviating",
+      "aliases": [
+        "Core of a Game"
+      ]
+    },
+    {
+      "canonical": "Nash Bargaining Problem",
+      "tier": "rare",
+      "detail": "Axiomatic solution to dividing surplus between two bargainers",
+      "aliases": [
+        "Nash Bargaining Solution"
+      ]
     }
   ],
   "stripSuffixes": [

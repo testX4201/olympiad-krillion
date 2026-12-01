@@ -204,7 +204,8 @@
       "tier": "rare",
       "aliases": [
         "complex bash",
-        "unit circle"
+        "unit circle",
+        "Complex numbers"
       ],
       "detail": "Placing a circumcircle on the unit circle to turn geometry into algebra."
     },
@@ -411,6 +412,23 @@
         "schurs inequality"
       ],
       "detail": "a^r(a−b)(a−c) + b^r(b−c)(b−a) + c^r(c−a)(c−b) ≥ 0 — unlocks 3-variable symmetric inequalities!"
+    },
+    {
+      "canonical": "Recurrences",
+      "tier": "schooler",
+      "detail": "Sequences defined by prior terms, solved via characteristic roots or generating functions",
+      "aliases": [
+        "Recurrence Relations",
+        "Linear Recurrences"
+      ]
+    },
+    {
+      "canonical": "Diophantine Equations",
+      "tier": "schooler",
+      "detail": "Integer solutions to polynomial equations, tackled via factoring, moduli, and descent",
+      "aliases": [
+        "Diophantine Equation"
+      ]
     }
   ]
 }

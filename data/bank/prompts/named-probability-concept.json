@@ -101,7 +101,8 @@
       "tier": "schooler",
       "detail": "P(X >= a) <= E[X]/a for nonnegative X.",
       "aliases": [
-        "markov bound"
+        "markov bound",
+        "Markov inequality"
       ]
     },
     {
@@ -382,6 +383,53 @@
         "branching process"
       ],
       "detail": "Stochastic branching process where extinction probability is the smallest fixed point of f(s) = s!"
+    },
+    {
+      "canonical": "Monty Hall Problem",
+      "tier": "schooler",
+      "detail": "Famous puzzle where switching doors doubles the win probability",
+      "aliases": [
+        "Monty Hall Paradox",
+        "Monty Hall"
+      ]
+    },
+    {
+      "canonical": "St. Petersburg Paradox",
+      "tier": "rare",
+      "detail": "Game with infinite expected value yet seemingly low fair price"
+    },
+    {
+      "canonical": "Union Bound",
+      "tier": "schooler",
+      "detail": "Probability of a union is at most the sum of probabilities",
+      "aliases": [
+        "Boole's Inequality"
+      ]
+    },
+    {
+      "canonical": "Jensen's Inequality",
+      "tier": "rare",
+      "detail": "Convex function of expectation is at most expectation of function",
+      "aliases": [
+        "Jensen Inequality"
+      ]
+    },
+    {
+      "canonical": "Simpson's Paradox",
+      "tier": "rare",
+      "detail": "Trend reverses when data is aggregated versus split into groups",
+      "aliases": [
+        "Simpson Paradox",
+        "Yule-Simpson effect"
+      ]
+    },
+    {
+      "canonical": "Brownian Motion",
+      "tier": "rare",
+      "detail": "Continuous-time random process with independent Gaussian increments",
+      "aliases": [
+        "Wiener Process"
+      ]
     }
   ],
   "stripSuffixes": [

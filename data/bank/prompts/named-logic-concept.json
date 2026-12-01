@@ -275,6 +275,50 @@
         "induction"
       ],
       "detail": "Base case P(1) plus inductive step P(k) ⇒ P(k+1) proves P(n) for all n ∈ ℕ!"
+    },
+    {
+      "canonical": "Material Implication",
+      "tier": "schooler",
+      "detail": "Defines P→Q as equivalent to ¬P∨Q in classical logic.",
+      "aliases": [
+        "material conditional",
+        "implication equivalence"
+      ]
+    },
+    {
+      "canonical": "Conjunction Introduction",
+      "tier": "schooler",
+      "detail": "Inference rule deriving P∧Q from premises P and Q separately.",
+      "aliases": [
+        "∧-introduction",
+        "and-introduction"
+      ]
+    },
+    {
+      "canonical": "Soundness",
+      "tier": "schooler",
+      "detail": "Proof system property: every derivable formula is logically valid.",
+      "aliases": [
+        "soundness theorem"
+      ]
+    },
+    {
+      "canonical": "Completeness",
+      "tier": "schooler",
+      "detail": "Proof system property: every valid formula is derivable.",
+      "aliases": [
+        "completeness theorem",
+        "semantic completeness"
+      ]
+    },
+    {
+      "canonical": "Cut Rule",
+      "tier": "rare",
+      "detail": "Sequent calculus rule eliminating intermediate lemmas in derivations.",
+      "aliases": [
+        "cut",
+        "schnitt"
+      ]
     }
   ],
   "stripSuffixes": [

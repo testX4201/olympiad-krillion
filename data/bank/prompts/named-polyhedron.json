@@ -246,6 +246,37 @@
       "tier": "krillion",
       "aliases": [],
       "detail": "60-kite Catalan solid (dual of the rhombicosidodecahedron)!"
+    },
+    {
+      "canonical": "Truncated Cuboctahedron",
+      "tier": "rare",
+      "detail": "Archimedean solid with 8 hexagonal, 12 square, 6 octagonal faces",
+      "aliases": [
+        "Great Rhombicuboctahedron"
+      ]
+    },
+    {
+      "canonical": "Truncated Dodecahedron",
+      "tier": "rare",
+      "detail": "Archimedean solid with 12 decagonal and 20 triangular faces"
+    },
+    {
+      "canonical": "Disdyakis Dodecahedron",
+      "tier": "rare",
+      "detail": "Catalan solid dual to the truncated cuboctahedron, 48 scalene triangle faces",
+      "aliases": [
+        "Hexakis Octahedron"
+      ]
+    },
+    {
+      "canonical": "Triakis Tetrahedron",
+      "tier": "rare",
+      "detail": "Catalan solid dual to truncated tetrahedron, 12 isosceles triangle faces"
+    },
+    {
+      "canonical": "Pentagonal Icositetrahedron",
+      "tier": "rare",
+      "detail": "Catalan solid dual to snub cube, 24 pentagonal faces"
     }
   ]
 }

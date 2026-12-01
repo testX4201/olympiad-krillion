@@ -583,6 +583,41 @@
         "planetmath.org"
       ],
       "detail": "Collaborative free math encyclopedia written in LaTeX by mathematicians!"
+    },
+    {
+      "canonical": "Power Overwhelming (Evan Chen's Blog)",
+      "tier": "rare",
+      "detail": "Evan Chen's widely read personal blog on math olympiads, OTIS, and MOP lore.",
+      "aliases": [
+        "Power Overwhelming",
+        "blog.evanchen.cc"
+      ]
+    },
+    {
+      "canonical": "OTIS-WEB",
+      "tier": "rare",
+      "detail": "Evan Chen's online submission and grading portal for OTIS problem sets.",
+      "aliases": [
+        "OTISWEB"
+      ]
+    },
+    {
+      "canonical": "MOHS Difficulty Chart",
+      "tier": "rare",
+      "detail": "Evan Chen's Math Olympiad Hardness Scale rating IMO/USAMO/TST problems from 0 to 50.",
+      "aliases": [
+        "MOHS",
+        "MOHS chart"
+      ]
+    },
+    {
+      "canonical": "Quid Vidisti Quid Audivisti (nsato)",
+      "tier": "deep_cut",
+      "detail": "Long-running AoPS geometry and puzzle blog by AoPS staffer Naoki Sato (nsato).",
+      "aliases": [
+        "nsato's blog",
+        "nsato"
+      ]
     }
   ]
 }

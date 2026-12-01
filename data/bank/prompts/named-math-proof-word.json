@@ -58,7 +58,8 @@
         "proof by contradiction",
         "reductio ad absurdum",
         "absurd",
-        "suppose not"
+        "suppose not",
+        "by contradiction"
       ],
       "detail": "Deriving a false statement from assuming the negation of the claim."
     },
@@ -133,7 +134,8 @@
       "aliases": [
         "clearly",
         "obviously",
-        "evidently"
+        "evidently",
+        "trivial"
       ],
       "detail": "Classic (often hazardous!) proof word asserting a step needs no explanation."
     },
@@ -298,6 +300,14 @@
         "assume for the sake of contradiction"
       ],
       "detail": "Classic 2-word opening of a proof by contradiction!"
+    },
+    {
+      "canonical": "Ex Hypothesi",
+      "tier": "rare",
+      "detail": "Latin for 'from the hypothesis', meaning by assumption or supposition.",
+      "aliases": [
+        "ex hyp."
+      ]
     }
   ]
 }

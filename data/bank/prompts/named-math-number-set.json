@@ -74,7 +74,8 @@
       "canonical": "Imaginary Numbers",
       "tier": "plankton",
       "aliases": [
-        "purely imaginary numbers"
+        "purely imaginary numbers",
+        "imaginaries"
       ],
       "detail": "Real multiples of i = √(−1)."
     },
@@ -202,7 +203,8 @@
       "tier": "rare",
       "aliases": [
         "nonstandard reals",
-        "*r"
+        "*r",
+        "hyperreals"
       ],
       "detail": "Robinson's extension of R containing rigorous infinitesimals and infinite numbers."
     },

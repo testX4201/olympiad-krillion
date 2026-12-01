@@ -11,7 +11,8 @@
       "tier": "plankton",
       "aliases": [
         "rad",
-        "radians"
+        "radians",
+        "milliradian"
       ],
       "detail": "Natural SI unit of plane angle: full circle = 2π rad."
     },
@@ -383,6 +384,63 @@
         "oersted"
       ],
       "detail": "CGS unit of auxiliary magnetic field H!"
+    },
+    {
+      "canonical": "Ampere",
+      "tier": "schooler",
+      "detail": "SI base unit of electric current, symbol A",
+      "aliases": [
+        "A",
+        "amp"
+      ]
+    },
+    {
+      "canonical": "Mole",
+      "tier": "schooler",
+      "detail": "SI base unit of amount of substance, symbol mol",
+      "aliases": [
+        "mol"
+      ]
+    },
+    {
+      "canonical": "Candela",
+      "tier": "schooler",
+      "detail": "SI base unit of luminous intensity, symbol cd",
+      "aliases": [
+        "cd"
+      ]
+    },
+    {
+      "canonical": "Lumen",
+      "tier": "rare",
+      "detail": "SI derived unit of luminous flux, symbol lm",
+      "aliases": [
+        "lm"
+      ]
+    },
+    {
+      "canonical": "Lux",
+      "tier": "rare",
+      "detail": "SI derived unit of illuminance, symbol lx",
+      "aliases": [
+        "lx"
+      ]
+    },
+    {
+      "canonical": "Becquerel",
+      "tier": "rare",
+      "detail": "SI derived unit of radioactivity, symbol Bq",
+      "aliases": [
+        "Bq"
+      ]
+    },
+    {
+      "canonical": "Gray",
+      "tier": "rare",
+      "detail": "SI derived unit of absorbed radiation dose, symbol Gy",
+      "aliases": [
+        "Gy"
+      ]
     }
   ],
   "matchMode": "text"

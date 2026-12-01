@@ -26,7 +26,10 @@
     {
       "canonical": "Sudoku",
       "tier": "plankton",
-      "detail": "9x9 Latin square with 3x3 box constraints."
+      "detail": "9x9 Latin square with 3x3 box constraints.",
+      "aliases": [
+        "Sudoku grid"
+      ]
     },
     {
       "canonical": "Truth Table",
@@ -153,6 +156,54 @@
         "incidence table"
       ],
       "detail": "Binary grid recording which vertices/points lie on which edges/lines."
+    },
+    {
+      "canonical": "Hasse Diagram",
+      "tier": "rare",
+      "detail": "Diagram showing partial order via covering relations as a graph",
+      "aliases": [
+        "Hasse graph"
+      ]
+    },
+    {
+      "canonical": "Knight's Tour",
+      "tier": "schooler",
+      "detail": "Sequence of knight moves visiting every square exactly once",
+      "aliases": [
+        "knights tour"
+      ]
+    },
+    {
+      "canonical": "Punnett Square",
+      "tier": "schooler",
+      "detail": "Grid diagram predicting genotype combinations in genetic crosses",
+      "aliases": [
+        "Punnett grid"
+      ]
+    },
+    {
+      "canonical": "Dynkin Diagram",
+      "tier": "deep_cut",
+      "detail": "Graph encoding root system structure of semisimple Lie algebras",
+      "aliases": [
+        "Dynkin graph"
+      ]
+    },
+    {
+      "canonical": "Coxeter Diagram",
+      "tier": "deep_cut",
+      "detail": "Graph encoding reflection group generators and their relations",
+      "aliases": [
+        "Coxeter graph"
+      ]
+    },
+    {
+      "canonical": "Petersen Graph",
+      "tier": "rare",
+      "detail": "Well-known 10-vertex cubic graph with girth five",
+      "aliases": [
+        "Petersen"
+      ]
     }
   ],
   "stripSuffixes": [

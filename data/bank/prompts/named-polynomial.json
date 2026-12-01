@@ -189,7 +189,8 @@
       "tier": "schooler",
       "detail": "L_n(x) = x L_{n-1}(x) + L_{n-2}(x).",
       "aliases": [
-        "Lucas"
+        "Lucas",
+        "Lucas poly"
       ]
     },
     {
@@ -205,7 +206,8 @@
       "tier": "rare",
       "detail": "Sum of Narayana numbers N(n,k) x^k.",
       "aliases": [
-        "Narayana"
+        "Narayana",
+        "Narayana poly"
       ]
     },
     {
@@ -315,7 +317,9 @@
       "canonical": "Bernoulli Polynomial",
       "tier": "deep_cut",
       "detail": "B_n(x): generalizes Bernoulli numbers and Faulhaber's sum of powers.",
-      "aliases": []
+      "aliases": [
+        "Bernoulli poly"
+      ]
     },
     {
       "canonical": "Bernstein Polynomial",
@@ -327,19 +331,25 @@
       "canonical": "Jacobi Polynomial",
       "tier": "deep_cut",
       "detail": "P_n^{(a,b)}(x): classical orthogonal polynomials generalizing Legendre & Chebyshev.",
-      "aliases": []
+      "aliases": [
+        "Jacobi poly"
+      ]
     },
     {
       "canonical": "Euler Polynomial",
       "tier": "deep_cut",
       "detail": "E_n(x): Appell sequence generating alternating power sums.",
-      "aliases": []
+      "aliases": [
+        "Euler poly"
+      ]
     },
     {
       "canonical": "Fibonacci Polynomial",
       "tier": "rare",
       "detail": "F_n(x) = x F_{n-1}(x) + F_{n-2}(x), evaluating to Fibonacci numbers at x = 1.",
-      "aliases": []
+      "aliases": [
+        "Fibonacci poly"
+      ]
     },
     {
       "canonical": "Dickson Polynomials",
@@ -366,6 +376,71 @@
         "morgan voyce"
       ],
       "detail": "Fibonacci-linked ladder-network polynomials B_n(x), b_n(x) satisfying B_n(1) = F_{2n+2}!"
+    },
+    {
+      "canonical": "Zernike Polynomials",
+      "tier": "rare",
+      "detail": "Orthogonal polynomials on the unit disk used in optics.",
+      "aliases": [
+        "Zernike polynomial"
+      ]
+    },
+    {
+      "canonical": "Abel Polynomials",
+      "tier": "deep_cut",
+      "detail": "Polynomial sequence defined via Abel's binomial-type identity.",
+      "aliases": [
+        "Abel polynomial"
+      ]
+    },
+    {
+      "canonical": "Appell Polynomials",
+      "tier": "rare",
+      "detail": "Polynomial sequences with a simple generating function derivative relation.",
+      "aliases": [
+        "Appell polynomial",
+        "Appell sequence"
+      ]
+    },
+    {
+      "canonical": "Todd Polynomials",
+      "tier": "deep_cut",
+      "detail": "Polynomials from the Todd genus generating function in topology.",
+      "aliases": [
+        "Todd polynomial"
+      ]
+    },
+    {
+      "canonical": "Stirling Polynomials",
+      "tier": "deep_cut",
+      "detail": "Polynomials whose values give Stirling numbers of the first kind.",
+      "aliases": [
+        "Stirling polynomial"
+      ]
+    },
+    {
+      "canonical": "Meixner Polynomials",
+      "tier": "deep_cut",
+      "detail": "Orthogonal polynomials of hypergeometric type in the Askey scheme.",
+      "aliases": [
+        "Meixner polynomial"
+      ]
+    },
+    {
+      "canonical": "Charlier Polynomials",
+      "tier": "deep_cut",
+      "detail": "Orthogonal polynomials associated with the Poisson distribution.",
+      "aliases": [
+        "Charlier polynomial"
+      ]
+    },
+    {
+      "canonical": "Hahn Polynomials",
+      "tier": "deep_cut",
+      "detail": "Orthogonal polynomials in the Askey scheme with hypergeometric form.",
+      "aliases": [
+        "Hahn polynomial"
+      ]
     }
   ]
 }

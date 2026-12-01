@@ -13,7 +13,9 @@
       "tier": "plankton",
       "detail": "Classic hidden step behind '1 = 2' fake proofs.",
       "aliases": [
-        "Dividing by zero"
+        "Dividing by zero",
+        "1=2",
+        "0/0"
       ]
     },
     {
@@ -40,13 +42,18 @@
       "detail": "Spurious solution introduced by squaring both sides or multiplying by zero.",
       "aliases": [
         "Extraneous solution",
-        "extraneous solutions from squaring both sides"
+        "extraneous solutions from squaring both sides",
+        "squaring both sides"
       ]
     },
     {
       "canonical": "Affirming the Consequent",
       "tier": "too_clever",
-      "detail": "Confusing P => Q with its converse Q => P."
+      "detail": "Confusing P => Q with its converse Q => P.",
+      "aliases": [
+        "affirming consequent",
+        "modus morons"
+      ]
     },
     {
       "canonical": "Survivorship Bias",
@@ -56,7 +63,11 @@
     {
       "canonical": "Missing Base Case",
       "tier": "schooler",
-      "detail": "Induction without a valid base case — or jumping from n=1 to n=2 (all horses are the same color)."
+      "detail": "Induction without a valid base case — or jumping from n=1 to n=2 (all horses are the same color).",
+      "aliases": [
+        "false induction",
+        "base case skip"
+      ]
     },
     {
       "canonical": "All Horses Are the Same Color",
@@ -79,7 +90,10 @@
     {
       "canonical": "Denying the Antecedent",
       "tier": "schooler",
-      "detail": "Inferring (not Q) from (P => Q) and (not P)."
+      "detail": "Inferring (not Q) from (P => Q) and (not P).",
+      "aliases": [
+        "confusion of inverse"
+      ]
     },
     {
       "canonical": "Proof by Example",
@@ -172,7 +186,8 @@
       "aliases": [
         "cum hoc ergo propter hoc",
         "correlation is not causation",
-        "correlation does not imply causation"
+        "correlation does not imply causation",
+        "correlation causation"
       ],
       "detail": "Mistaking statistical association between two variables for a causal link."
     },
@@ -237,6 +252,35 @@
         "all triangles are isosceles"
       ],
       "detail": "W. W. Rouse Ball's classic diagram fallacy where the angle bisector and perpendicular bisector actually meet OUTSIDE the triangle!"
+    },
+    {
+      "canonical": "Monty Hall Problem",
+      "tier": "schooler",
+      "detail": "Switching doors wins two-thirds; intuition often says fifty-fifty.",
+      "aliases": [
+        "Monty Hall paradox"
+      ]
+    },
+    {
+      "canonical": "Birthday Paradox",
+      "tier": "schooler",
+      "detail": "With 23 people, shared birthday probability exceeds one half.",
+      "aliases": [
+        "birthday problem"
+      ]
+    },
+    {
+      "canonical": "Two Envelopes Paradox",
+      "tier": "rare",
+      "detail": "Swapping envelopes seems always favorable, a flawed expectation argument.",
+      "aliases": [
+        "exchange paradox"
+      ]
+    },
+    {
+      "canonical": "St. Petersburg Paradox",
+      "tier": "rare",
+      "detail": "Game with infinite expected value that no one pays much for."
     }
   ],
   "stripSuffixes": [
