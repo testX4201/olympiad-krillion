@@ -890,6 +890,24 @@
         "aliases": [
           "Chicken McNuggets"
         ]
+      },
+      {
+        "canonical": "black triangles",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A recurring MOP/OTIS inside joke referring to the shaded or 'black' triangles that appear in many geometry diagrams and problems."
+      },
+      {
+        "canonical": "no one reads the solutions",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A common Olympiad community quip that contestants and students skip official solutions, often said at MOP/OTIS."
+      },
+      {
+        "canonical": "by symmetry",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A ubiquitous hand-wave phrase in olympiad write-ups used to dismiss cases without justification, often joked about."
       }
     ],
     "camp-games": [
@@ -961,6 +979,18 @@
         "canonical": "Teammate Hunt",
         "tier": "deep_cut",
         "detail": "Online puzzle hunt authored by olympiad alumni and MOPpers."
+      },
+      {
+        "canonical": "Assassin",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A live-action elimination game where players secretly 'assassinate' each other by being alone with their target, popular at math camps."
+      },
+      {
+        "canonical": "Wink Murder",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A party game where a secret murderer eliminates players by winking at them while others try to identify the killer."
       }
     ],
     "australian-uk-commonwealth-olympiad": [
@@ -1003,6 +1033,36 @@
         "canonical": "The Mathematical Olympiad Handbook",
         "tier": "deep_cut",
         "detail": "Tony Gardiner's OUP book covering the first 32 British Mathematical Olympiads."
+      },
+      {
+        "canonical": "British Mathematical Olympiad",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The UK's national olympiad, comprising BMO1 and BMO2 rounds run by UKMT."
+      },
+      {
+        "canonical": "Asia Pacific Mathematical Olympiad",
+        "tier": "schooler",
+        "aliases": [
+          "APMO"
+        ],
+        "detail": "Annual olympiad for students from Asia-Pacific and Pacific Rim nations, including Australia and New Zealand."
+      },
+      {
+        "canonical": "SASMO",
+        "tier": "schooler",
+        "aliases": [
+          "Singapore and Asian Schools Math Olympiad"
+        ],
+        "detail": "Singapore-based international math olympiad for school students across Asia and beyond."
+      },
+      {
+        "canonical": "CEMC",
+        "tier": "schooler",
+        "aliases": [
+          "Centre for Education in Mathematics and Computing"
+        ],
+        "detail": "University of Waterloo centre that runs Canadian contests such as the Euclid and CSMC."
       }
     ],
     "mop-otis-traditions": [
@@ -1018,6 +1078,56 @@
         "canonical": "MOP English Handout",
         "tier": "deep_cut",
         "detail": "Evan Chen's proof-writing style guide originally written for MOP."
+      },
+      {
+        "canonical": "MOP Staff",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The instructors and counselors (often former MOPpers) who teach and supervise students at MOP."
+      },
+      {
+        "canonical": "Team Selection Test",
+        "tier": "schooler",
+        "aliases": [
+          "TST"
+        ],
+        "detail": "The exam series used to select the US IMO team, taken by top MOP students."
+      },
+      {
+        "canonical": "MOP Quiz",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Short daily or periodic quizzes given to MOP students to check understanding of lecture material."
+      },
+      {
+        "canonical": "MOP Exam",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The graded exams administered during MOP that help determine team selection and track placement."
+      },
+      {
+        "canonical": "Evening Problems",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Problem sets assigned to MOP students to work on in the evenings after daytime lectures."
+      },
+      {
+        "canonical": "OTIS Excerpts",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A curated collection of OTIS training problems and handouts compiled into a published excerpt volume."
+      },
+      {
+        "canonical": "Canada MOP",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Canada's national olympiad training camp, modeled on and named after the US MOP."
+      },
+      {
+        "canonical": "MOPping",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Slang for the act of attending or participating in MOP."
       }
     ],
     "math-camp-traditions": [
@@ -1046,7 +1156,50 @@
         "detail": "Mathcamp's signature campus-life philosophy empowering student-run events."
       }
     ],
-    "named-olympiad-handout": [],
+    "named-olympiad-handout": [
+      {
+        "canonical": "Geometric Transformations",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A classic four-volume series by Yaglom and others on geometric transformations used in olympiad geometry."
+      },
+      {
+        "canonical": "MOP notes",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Handouts and notes circulated from the Mathematical Olympiad Program summer camp."
+      },
+      {
+        "canonical": "AoPS Introduction to Algebra",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The Art of Problem Solving's Introduction to Algebra textbook by Rusczyk, widely used by olympiad students."
+      },
+      {
+        "canonical": "Problems from the Book",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Andreescu and Dospinescu's advanced problem collection drawn from olympiad and classical sources."
+      },
+      {
+        "canonical": "Straight from the Book",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Andreescu and Dospinescu's sequel volume of advanced olympiad problems and solutions."
+      },
+      {
+        "canonical": "Mathematical Olympiad Challenges",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Andreescu and Gelca's problem book covering olympiad topics with solutions."
+      },
+      {
+        "canonical": "104 Number Theory Problems",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Andreescu, Andrica, and Feng's collection of number theory problems from olympiad training."
+      }
+    ],
     "geo-config-lemma": [
       {
         "canonical": "Forgotten Coaxiality Lemma",
@@ -1249,6 +1402,20 @@
         "aliases": [
           "Mixtilinear Lemma"
         ]
+      },
+      {
+        "canonical": "Gergonne Point",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The concurrence point of the three cevians from each vertex to the touchpoint of the incircle on the opposite side."
+      },
+      {
+        "canonical": "Chord-Tangent Angle",
+        "tier": "plankton",
+        "aliases": [
+          "tangent-chord angle"
+        ],
+        "detail": "The angle between a chord and the tangent at an endpoint equals the inscribed angle subtending that chord."
       }
     ],
     "olympiad-regional-competitions": [
@@ -1469,6 +1636,12 @@
           "hyperbolic arctan"
         ],
         "detail": "Inverse of tanh(x)."
+      },
+      {
+        "canonical": "Heron's Formula",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Heron's formula gives a triangle's area from its side lengths: A = √(s(s−a)(s−b)(s−c)), often proved via trigonometry."
       }
     ],
     "named-classic-math-ratio-proportion": [
@@ -1590,6 +1763,42 @@
           "busy beaver of 5"
         ],
         "detail": "Uncomputable maximum-steps function BB(n) for n-state Turing machines."
+      },
+      {
+        "canonical": "Conway's Constant",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The unique positive real root of x^71 - x^69 - 2x^68 - ... - x^2 - x - 1 ≈ 1.30357, the limiting ratio of the look-and-say sequence."
+      },
+      {
+        "canonical": "Glaisher-Kinkelin Constant",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "A ≈ 1.2824271 defined as the limit of the hyperfactorial growth, related to the derivative of the Riemann zeta function at -1."
+      },
+      {
+        "canonical": "Somos's Quadratic Recurrence Constant",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The constant σ ≈ 1.6616879 given by the limit of the Somos quadratic recurrence, expressible as an infinite nested product."
+      },
+      {
+        "canonical": "Dottie Number",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The unique real fixed point of cosine, ≈ 0.739085, the value x satisfying cos x = x."
+      },
+      {
+        "canonical": "Cahen's Constant",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The constant ≈ 0.6434105 defined by a Sylvester-like series with alternating signs, whose continued fraction has an explicit pattern."
+      },
+      {
+        "canonical": "Lévy's Constant",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The constant ≈ 3.2758229 (or its reciprocal ≈ 0.3049) giving the limiting growth rate of continued-fraction denominators, equal to e^{π^2/(12 ln 2)}."
       }
     ],
     "math-symbol-notation": [
@@ -1627,6 +1836,18 @@
           "edge contraction"
         ],
         "detail": "Notation G/e for contracting an edge e in graph G."
+      },
+      {
+        "canonical": "Epsilon",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The Greek letter epsilon (ε) is used to denote an arbitrarily small positive quantity in limits and analysis."
+      },
+      {
+        "canonical": "Dot Product",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The dot product is a binary operation on vectors producing a scalar, written with a centered dot (·)."
       }
     ],
     "famous-student-math-contest": [
@@ -1658,6 +1879,45 @@
           "simon fraser math olympiad"
         ],
         "detail": "Student-run / regional olympiad competition (SFMO)."
+      },
+      {
+        "canonical": "AIME",
+        "tier": "schooler",
+        "aliases": [
+          "American Invitational Mathematics Examination"
+        ],
+        "detail": "The American Invitational Mathematics Examination is a 15-question, 3-hour contest run by the MAA that serves as the second stage of the US AMC/AIME/USAMO pathway."
+      },
+      {
+        "canonical": "USAMO",
+        "tier": "schooler",
+        "aliases": [
+          "United States of America Mathematical Olympiad"
+        ],
+        "detail": "The USAMO is a two-day, six-problem proof olympiad administered by the MAA that selects the top US high-school competitors from AIME qualifiers."
+      },
+      {
+        "canonical": "Mandelbrot Competition",
+        "tier": "schooler",
+        "aliases": [
+          "Mandlebrot",
+          "Mandelbrot"
+        ],
+        "detail": "The Mandelbrot Competition was a long-running US high-school math contest (founded 1990) with individual and team rounds, named after Benoit Mandelbrot."
+      },
+      {
+        "canonical": "MATHCOUNTS",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "MATHCOUNTS is a US middle-school math competition with chapter, state, and national rounds sponsored by the MATHCOUNTS Foundation."
+      },
+      {
+        "canonical": "AMC 12",
+        "tier": "plankton",
+        "aliases": [
+          "American Mathematics Competitions 12"
+        ],
+        "detail": "The AMC 12 is a 25-question, 75-minute multiple-choice contest run by the MAA for students in grade 12 and below, the first stage of the US olympiad pathway."
       }
     ],
     "named-classic-infinity-limit-concept": [
@@ -1669,6 +1929,56 @@
           "cantor's intersection theorem"
         ],
         "detail": "Every nested sequence of nonempty closed bounded intervals in R has a nonempty intersection."
+      },
+      {
+        "canonical": "Supremum",
+        "tier": "schooler",
+        "aliases": [
+          "least upper bound"
+        ],
+        "detail": "The least upper bound of a set, a fundamental completeness concept closely tied to limits and infinity."
+      },
+      {
+        "canonical": "Infimum",
+        "tier": "schooler",
+        "aliases": [
+          "greatest lower bound"
+        ],
+        "detail": "The greatest lower bound of a set, the dual of supremum in completeness and limit theory."
+      },
+      {
+        "canonical": "Cardinality",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A measure of the size of a set, used to compare infinite sets via bijections."
+      },
+      {
+        "canonical": "Cantor Set",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A classic uncountable, nowhere-dense fractal set built by iteratively removing middle thirds."
+      },
+      {
+        "canonical": "L'Hôpital's Rule",
+        "tier": "schooler",
+        "aliases": [
+          "L'Hopital's rule"
+        ],
+        "detail": "A standard technique for evaluating limits of indeterminate forms using derivatives."
+      },
+      {
+        "canonical": "Continuum Hypothesis",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Cantor's conjecture that no set's cardinality lies strictly between the integers and the reals, independent of ZFC."
+      },
+      {
+        "canonical": "Zeno's Paradox",
+        "tier": "schooler",
+        "aliases": [
+          "Zeno's paradoxes"
+        ],
+        "detail": "Ancient paradoxes of motion resolved by the convergence of infinite series."
       }
     ],
     "named-classic-olympiad-geo-technique": [
@@ -1680,6 +1990,20 @@
           "projective moving points"
         ],
         "detail": "Show a geometric statement holds for all positions of a moving point by checking finitely many special positions."
+      },
+      {
+        "canonical": "Incenter-Excenter Lemma",
+        "tier": "schooler",
+        "aliases": [
+          "fact 5"
+        ],
+        "detail": "The midpoint of arc BC not containing A is equidistant from B, C, the incenter, and the A-excenter, lying on the circle through those four points."
+      },
+      {
+        "canonical": "Routh's Theorem",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Gives the ratio of areas of the triangle formed by three cevians to the original triangle in terms of the ratios in which they divide the sides."
       }
     ],
     "named-classic-calculus-technique": [
@@ -1701,6 +2025,24 @@
           "reciprocal substitution"
         ],
         "detail": "Symmetrizing substitution t = x + 1/x or t = x - 1/x for reciprocal integrals."
+      },
+      {
+        "canonical": "Rationalizing Substitution",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A substitution that eliminates radicals by rationalizing the integrand, often via x = t^n or a conjugate."
+      },
+      {
+        "canonical": "Difference Quotient",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The limit [f(x+h)-f(x)]/h defining the derivative from first principles."
+      },
+      {
+        "canonical": "Related Rates",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Differentiating a relation between quantities with respect to time to link their rates of change."
       }
     ],
     "named-classic-linear-algebra-space-concept": [
@@ -1711,6 +2053,20 @@
           "isomorphism theorem"
         ],
         "detail": "For any linear map T: V -> W, V / ker(T) ≅ im(T)."
+      },
+      {
+        "canonical": "Gram-Schmidt Process",
+        "tier": "schooler",
+        "aliases": [
+          "Gram-Schmidt"
+        ],
+        "detail": "An algorithm that orthonormalizes a linearly independent set by iteratively subtracting projections onto previously constructed vectors."
+      },
+      {
+        "canonical": "Jordan Canonical Form",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A canonical matrix representation over an algebraically closed field consisting of Jordan blocks determined by eigenvalues and generalized eigenvectors."
       }
     ],
     "named-classic-math-etymology-origin": [
@@ -1785,6 +2141,30 @@
         "tier": "rare",
         "aliases": [],
         "detail": "From Greek apotithenai ('to put aside/lay down')."
+      },
+      {
+        "canonical": "Isosceles",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "From Greek isos (equal) + skelos (leg), literally 'equal-legged'."
+      },
+      {
+        "canonical": "Scalene",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "From Greek skalenos (uneven/limping), literally 'unequal' or 'crooked'."
+      },
+      {
+        "canonical": "Average",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "From Arabic awariya (damaged goods), via maritime 'average' for sharing loss on cargo, giving the sense of a mean share."
+      },
+      {
+        "canonical": "Parallelogram",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "From Greek parallelos (beside one another) + gramme (line), literally 'bounded by parallel lines'."
       }
     ],
     "named-classic-area-volume-formula": [
@@ -1804,6 +2184,70 @@
           "complex area formula"
         ],
         "detail": "Signed area via (i/4) det([z_1, conj(z_1), 1; ...]) in the complex plane."
+      },
+      {
+        "canonical": "Area of a Trapezoid",
+        "tier": "plankton",
+        "aliases": [
+          "area of a trapezoid (a+b)/2 h"
+        ],
+        "detail": "The area of a trapezoid equals half the sum of its parallel sides times the height: A = (a+b)h/2."
+      },
+      {
+        "canonical": "Volume of a Cube",
+        "tier": "plankton",
+        "aliases": [
+          "volume of a cube s³"
+        ],
+        "detail": "The volume of a cube of side s is s³."
+      },
+      {
+        "canonical": "Area of a Parallelogram",
+        "tier": "plankton",
+        "aliases": [
+          "area of a parallelogram bh"
+        ],
+        "detail": "The area of a parallelogram equals base times height: A = bh."
+      },
+      {
+        "canonical": "Triangle Angle Sum",
+        "tier": "plankton",
+        "aliases": [
+          "sum of angles in a triangle 180°"
+        ],
+        "detail": "The interior angles of a Euclidean triangle sum to 180° (π radians)."
+      },
+      {
+        "canonical": "Area of an Equilateral Triangle",
+        "tier": "schooler",
+        "aliases": [
+          "area of an equilateral triangle √3/4 a²"
+        ],
+        "detail": "An equilateral triangle of side a has area (√3/4)a²."
+      },
+      {
+        "canonical": "Surface Area of a Cylinder",
+        "tier": "schooler",
+        "aliases": [
+          "surface area of a cylinder 2πrh+2πr²"
+        ],
+        "detail": "The total surface area of a right circular cylinder is 2πr² + 2πrh."
+      },
+      {
+        "canonical": "Arc Length Formula",
+        "tier": "schooler",
+        "aliases": [
+          "arc length rθ"
+        ],
+        "detail": "The length of a circular arc is s = rθ for central angle θ in radians."
+      },
+      {
+        "canonical": "Area of a Sector",
+        "tier": "schooler",
+        "aliases": [
+          "area of a sector 1/2 r²θ"
+        ],
+        "detail": "The area of a circular sector is ½r²θ for central angle θ in radians."
       }
     ],
     "named-polyhedron": [
@@ -1831,6 +2275,36 @@
           "hexagonal prism"
         ],
         "detail": "Polyhedron with two congruent parallel polygonal bases joined by parallelograms."
+      },
+      {
+        "canonical": "Pentagonal Bipyramid",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A Johnson solid formed by joining two pentagonal pyramids base-to-base, with 10 triangular faces."
+      },
+      {
+        "canonical": "Disphenoid",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A tetrahedron whose four faces are congruent acute triangles, also called an isosceles tetrahedron."
+      },
+      {
+        "canonical": "Tetrahemihexahedron",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A nonconvex uniform polyhedron with 4 triangles and 3 squares passing through its center."
+      },
+      {
+        "canonical": "Gyroelongated Square Bipyramid",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The Johnson solid J17 formed by two square pyramids attached to opposite ends of a square antiprism."
+      },
+      {
+        "canonical": "Triakis Octahedron",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A Catalan solid dual to the truncated cube, with 24 isosceles triangle faces."
       }
     ],
     "named-chessboard-puzzle": [
@@ -1850,6 +2324,12 @@
           "4 knights"
         ],
         "detail": "Swap two white and two black knights on a 3x3 board."
+      },
+      {
+        "canonical": "Langford Pairing",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A Langford pairing arranges pairs of numbers so that the two copies of k are separated by exactly k other entries, a classic combinatorial puzzle related to grid/sequence arrangements."
       }
     ],
     "famous-identity": [
@@ -1868,6 +2348,12 @@
           "quadruple angle"
         ],
         "detail": "Identities expanding sin(4x) and cos(4x)."
+      },
+      {
+        "canonical": "Freshman's Dream",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The false identity (x+y)^n = x^n + y^n, which holds in characteristic p when n is a power of p."
       }
     ],
     "named-logic-concept": [
@@ -1955,6 +2441,66 @@
           "ad curve"
         ],
         "detail": "Total demand for goods and services in an economy (C + I + G + NX)."
+      },
+      {
+        "canonical": "Efficient Market Hypothesis",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Prices fully reflect available information, so abnormal returns are impossible without luck or inside information."
+      },
+      {
+        "canonical": "Markowitz Portfolio Theory",
+        "tier": "schooler",
+        "aliases": [
+          "Mean-Variance Optimization"
+        ],
+        "detail": "Mean-variance optimization shows diversification reduces risk for a given expected return along the efficient frontier."
+      },
+      {
+        "canonical": "Time Value of Money",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A dollar today is worth more than a dollar tomorrow because money can earn interest over time."
+      },
+      {
+        "canonical": "Greeks",
+        "tier": "schooler",
+        "aliases": [
+          "Option Greeks"
+        ],
+        "detail": "Delta, gamma, theta, vega, and rho measure an option price's sensitivity to underlying factors."
+      },
+      {
+        "canonical": "Value at Risk",
+        "tier": "schooler",
+        "aliases": [
+          "VaR"
+        ],
+        "detail": "VaR estimates the maximum loss over a given horizon at a specified confidence level."
+      },
+      {
+        "canonical": "Arbitrage Pricing Theory",
+        "tier": "rare",
+        "aliases": [
+          "APT"
+        ],
+        "detail": "Ross's multifactor model prices assets via exposure to systematic risk factors with no arbitrage."
+      },
+      {
+        "canonical": "Compound Annual Growth Rate",
+        "tier": "plankton",
+        "aliases": [
+          "CAGR"
+        ],
+        "detail": "CAGR is the geometric mean annual growth rate that smooths an investment's return over a period."
+      },
+      {
+        "canonical": "Gaussian Copula",
+        "tier": "deep_cut",
+        "aliases": [
+          "Li's Gaussian Copula Model"
+        ],
+        "detail": "Li's copula model prices correlated default risk in CDOs by linking marginal distributions via a Gaussian copula."
       }
     ],
     "named-classic-optics-wave-geometry": [
@@ -1979,6 +2525,30 @@
           "prism"
         ],
         "detail": "Transparent polyhedron that refracts and disperses light."
+      },
+      {
+        "canonical": "Paraxial Approximation",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The small-angle approximation sin θ ≈ θ used to linearize optical systems, yielding Gaussian optics and the thin-lens/mirror formulas."
+      },
+      {
+        "canonical": "Superposition Principle",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The linearity property that overlapping waves add algebraically, underlying interference and standing-wave formation."
+      },
+      {
+        "canonical": "Eikonal Equation",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The high-frequency limit (∇S)² = n² of the wave equation whose characteristics are light rays, bridging wave and geometric optics."
+      },
+      {
+        "canonical": "Mirror Formula",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The relation 1/f = 1/v + 1/u linking focal length, object distance, and image distance for spherical mirrors."
       }
     ],
     "named-classic-contest-exam-strategy": [
@@ -1990,6 +2560,3774 @@
           "work backwards"
         ],
         "detail": "Tackling the hardest problems first while fresh, or reading backward."
+      },
+      {
+        "canonical": "Do Easy Problems First",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Solve the easiest problems first to bank quick points and build momentum before tackling harder ones."
+      },
+      {
+        "canonical": "Read the Problem Twice",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Re-read each problem statement carefully to catch subtle conditions and avoid misreading."
+      },
+      {
+        "canonical": "Write Down What You Know",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Jot down given data, definitions, and goals to organize thinking and spark a solution path."
+      }
+    ],
+    "named-grid-lattice-config": [
+      {
+        "canonical": "Sierpinski Triangle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A self-similar fractal formed by repeatedly removing the central inverted triangle from an equilateral triangle, equivalently the odd entries of Pascal's triangle."
+      }
+    ],
+    "named-classic-euler-or-gauss-named-thing": [
+      {
+        "canonical": "Gauss's Digamma Theorem",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "Gauss's digamma theorem gives an explicit closed-form evaluation of the digamma function ψ at rational arguments in terms of elementary functions and cotangents."
+      }
+    ],
+    "named-classic-metric-prefix-scale": [
+      {
+        "canonical": "Hecto",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Hecto is the SI metric prefix denoting a factor of 100, as in hectare and hectopascal."
+      },
+      {
+        "canonical": "Deca",
+        "tier": "schooler",
+        "aliases": [
+          "deka"
+        ],
+        "detail": "Deca (deka) is the SI metric prefix denoting a factor of 10, as in decameter and decaliter."
+      }
+    ],
+    "named-angle-concept": [
+      {
+        "canonical": "Co-interior Angles",
+        "tier": "schooler",
+        "aliases": [
+          "cointerior angles"
+        ],
+        "detail": "A pair of angles on the same side of a transversal between two lines, supplementary when the lines are parallel."
+      },
+      {
+        "canonical": "Bearing",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A clockwise angle measured from north, used to specify direction in navigation and surveying."
+      }
+    ],
+    "named-coordinate-system": [
+      {
+        "canonical": "Isogonal Coordinates",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "A triangle coordinate system where points are described by ratios of directed distances to the sides measured along isogonal cevians, generalizing trilinear coordinates."
+      }
+    ],
+    "named-famous-circle-geometry": [
+      {
+        "canonical": "Miquel Circle",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The circle through the three Miquel points of a complete quadrilateral, or the circle associated with Miquel's theorem configurations in triangle geometry."
+      }
+    ],
+    "named-classic-numerical-approximation-method": [
+      {
+        "canonical": "Leapfrog Integration",
+        "tier": "rare",
+        "aliases": [
+          "Leapfrog method"
+        ],
+        "detail": "A symplectic time-stepping scheme that updates positions and velocities on staggered half-steps, widely used for Hamiltonian and wave equations."
+      },
+      {
+        "canonical": "Crank-Nicolson Method",
+        "tier": "rare",
+        "aliases": [
+          "Crank-Nicolson"
+        ],
+        "detail": "An implicit finite-difference scheme averaging forward and backward Euler steps, second-order accurate and unconditionally stable for the heat equation."
+      }
+    ],
+    "diophantine-equation": [
+      {
+        "canonical": "Brahmagupta Equation",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Brahmagupta's equation is the Pell-type equation x^2 - Dy^2 = 1 (or its variants) studied by Brahmagupta, closely tied to Pell's equation but named for his identity and methods."
+      },
+      {
+        "canonical": "Frobenius Coin Problem",
+        "tier": "schooler",
+        "aliases": [
+          "Frobenius coin equation"
+        ],
+        "detail": "The Frobenius coin problem asks for the largest integer not representable as a nonnegative integer combination of given coprime coin values, a classic linear Diophantine question."
+      }
+    ],
+    "named-metric-distance": [
+      {
+        "canonical": "Bregman Divergence",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A divergence defined via a convex function as D_f(x,y)=f(x)-f(y)-⟨∇f(y),x-y⟩, generalizing KL divergence and squared Euclidean distance."
+      },
+      {
+        "canonical": "Supremum Metric",
+        "tier": "schooler",
+        "aliases": [
+          "sup metric",
+          "uniform metric"
+        ],
+        "detail": "The metric d(f,g)=sup_x|f(x)-g(x)| on bounded functions, also called the uniform metric."
+      }
+    ],
+    "named-algebraic-structure": [
+      {
+        "canonical": "Ideal",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A subset of a ring closed under addition and under multiplication by ring elements, fundamental to ring theory and quotient rings."
+      },
+      {
+        "canonical": "Quotient Group",
+        "tier": "schooler",
+        "aliases": [
+          "factor group"
+        ],
+        "detail": "The group formed by the cosets of a normal subgroup, with coset multiplication as the operation."
+      },
+      {
+        "canonical": "Lie Algebra",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A vector space with a bilinear antisymmetric bracket satisfying the Jacobi identity, associated to Lie groups."
+      },
+      {
+        "canonical": "Unique Factorization Domain",
+        "tier": "rare",
+        "aliases": [
+          "UFD"
+        ],
+        "detail": "An integral domain in which every nonzero nonunit factors uniquely into irreducibles up to order and units."
+      }
+    ],
+    "named-algebra-polynomial-term": [
+      {
+        "canonical": "Chebyshev polynomials",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A family of orthogonal polynomials T_n with T_n(cos θ)=cos(nθ), central to olympiad problems on polynomial identities and minimax approximation."
+      },
+      {
+        "canonical": "Coefficient",
+        "tier": "plankton",
+        "aliases": [
+          "Coefficients"
+        ],
+        "detail": "The numerical or symbolic factor multiplying each power of the variable in a polynomial."
+      },
+      {
+        "canonical": "Ruffini's rule",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A shortcut algorithm for dividing a polynomial by a linear factor and evaluating it, equivalent to synthetic division."
+      }
+    ],
+    "named-classic-3d-solid-element": [
+      {
+        "canonical": "Radius",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Distance from the center of a sphere or circle to its boundary, a fundamental measurement of round solids."
+      },
+      {
+        "canonical": "Diameter",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A chord through the center of a sphere or circle, equal to twice the radius."
+      },
+      {
+        "canonical": "Circumradius",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Radius of the circumsphere passing through all vertices of a polyhedron."
+      },
+      {
+        "canonical": "Inradius",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Radius of the insphere tangent to all faces of a polyhedron."
+      }
+    ],
+    "named-classic-math-architectural-structure": [
+      {
+        "canonical": "Lotus Temple (New Delhi)",
+        "tier": "schooler",
+        "aliases": [
+          "Lotus Temple"
+        ],
+        "detail": "Bahá'í House of Worship in Delhi whose 27 marble-clad 'petals' form a striking interlocking surface geometry of intersecting spheres."
+      },
+      {
+        "canonical": "Forth Bridge (Scotland)",
+        "tier": "schooler",
+        "aliases": [
+          "Forth Bridge"
+        ],
+        "detail": "Iconic Scottish cantilever railway bridge whose massive diamond-shaped steel trusses are a classic study in structural triangulation and cantilever mechanics."
+      },
+      {
+        "canonical": "Königsberg Bridges",
+        "tier": "rare",
+        "aliases": [
+          "Bridges of Konigsberg"
+        ],
+        "detail": "The seven bridges of Königsberg inspired Euler's 1736 solution, founding graph theory via the impossibility of an Eulerian path."
+      }
+    ],
+    "named-classic-packing-or-dissection": [
+      {
+        "canonical": "Squaring the Circle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The classical compass-and-straightedge problem of constructing a square with area equal to a given circle, proven impossible in 1882."
+      },
+      {
+        "canonical": "Hadwiger-Nelson Problem",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The problem of finding the minimum number of colors needed to color the plane so no two points at unit distance share a color."
+      },
+      {
+        "canonical": "Cannonball Problem",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The problem of stacking cannonballs into a square pyramid whose total count is also a perfect square, with 4900 the only nontrivial solution."
+      },
+      {
+        "canonical": "Mondrian Art Problem",
+        "tier": "deep_cut",
+        "aliases": [
+          "Mondrian dissection"
+        ],
+        "detail": "The problem of dissecting a square into rectangles minimizing the difference between largest and smallest rectangle areas, named for Piet Mondrian."
+      }
+    ],
+    "named-classic-physics-astronomy-constant": [
+      {
+        "canonical": "Molar Volume",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The volume occupied by one mole of a substance, commonly 22.4 L/mol for an ideal gas at STP."
+      },
+      {
+        "canonical": "Atomic Mass Unit",
+        "tier": "schooler",
+        "aliases": [
+          "dalton"
+        ],
+        "detail": "The unified atomic mass unit (u or Da), defined as 1/12 the mass of a carbon-12 atom, approximately 1.66×10⁻²⁷ kg."
+      },
+      {
+        "canonical": "Solar Constant",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The mean solar irradiance at Earth's distance from the Sun, about 1361 W/m²."
+      }
+    ],
+    "named-math-competition-award-level": [
+      {
+        "canonical": "IMO Participant",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Any student selected to represent their country at the International Mathematical Olympiad, distinct from medal or qualifier status."
+      },
+      {
+        "canonical": "MOP Participant",
+        "tier": "schooler",
+        "aliases": [
+          "camp invitee"
+        ],
+        "detail": "A student invited to attend the Mathematical Olympiad Program summer camp, distinct from the MOP Qualifier cutoff designation."
+      },
+      {
+        "canonical": "Jury Member",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A national delegation member on the IMO Jury who votes on problem selection and approves the exam."
+      },
+      {
+        "canonical": "Problem Coordinator",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "An official at the IMO who coordinates the grading of a specific problem across all countries."
+      }
+    ],
+    "olympiad-inequality-technique": [
+      {
+        "canonical": "Nesbitt's Inequality",
+        "tier": "schooler",
+        "aliases": [
+          "Nesbitt"
+        ],
+        "detail": "Nesbitt's Inequality states that a/(b+c)+b/(c+a)+c/(a+b) ≥ 3/2 for positive a,b,c, a classic named inequality often proved via AM-GM or Cauchy-Schwarz."
+      }
+    ],
+    "named-classic-fraction-decimal-concept": [
+      {
+        "canonical": "Rational Number",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A number expressible as a ratio of two integers p/q with q≠0."
+      },
+      {
+        "canonical": "Cross Multiplication",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A technique for solving proportions or comparing fractions by multiplying numerator of one by denominator of the other."
+      },
+      {
+        "canonical": "Vulgar Fraction",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A fraction written as one integer over another (as opposed to a decimal), i.e. a common fraction."
+      },
+      {
+        "canonical": "Decimal Point",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The dot separating the integer part from the fractional part in decimal notation."
+      },
+      {
+        "canonical": "Ratio",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A comparison of two quantities expressing how many times one contains the other."
+      }
+    ],
+    "named-classic-knot-braid-concept": [
+      {
+        "canonical": "Markov Moves",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Two moves (stabilization and conjugation) on braid words that generate equivalence classes corresponding to knots/links, central to Markov's theorem."
+      },
+      {
+        "canonical": "Arf Invariant",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "A Z/2-valued invariant of knots defined via the Seifert form, distinguishing knots with the same Alexander polynomial."
+      },
+      {
+        "canonical": "Artin Braid Relations",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The relations σ_iσ_j=σ_jσ_i for |i-j|>1 and σ_iσ_{i+1}σ_i=σ_{i+1}σ_iσ_{i+1} presenting the braid group B_n."
+      }
+    ],
+    "named-classic-color-graphics-geometry": [
+      {
+        "canonical": "Gouraud Shading",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A classic per-vertex interpolation shading method that computes lighting at vertices and linearly interpolates colors across the polygon."
+      },
+      {
+        "canonical": "Radiosity",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A global illumination method that solves for diffuse light interreflection between surfaces using form factors and energy balance."
+      }
+    ],
+    "triangle-cubic": [
+      {
+        "canonical": "Isogonal cubic",
+        "tier": "schooler",
+        "aliases": [
+          "pivotal isogonal cubic"
+        ],
+        "detail": "A cubic curve invariant under isogonal conjugation with respect to the reference triangle, a broad family including the Neuberg, Thomson, and Darboux cubics."
+      },
+      {
+        "canonical": "Circumcubic",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A cubic curve passing through all three vertices of the reference triangle, a standard class in triangle cubic theory."
+      },
+      {
+        "canonical": "de Longchamps cubic",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A named triangle cubic associated with the de Longchamps point (the orthocenter of the anticomplementary triangle)."
+      },
+      {
+        "canonical": "Tarry cubic",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A named triangle cubic associated with the Tarry point, the point on the circumcircle diametrically opposite the Steiner point."
+      },
+      {
+        "canonical": "Cevian cubic",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A cubic defined via cevian constructions, such as the locus of points whose cevian traces satisfy a given condition."
+      }
+    ],
+    "named-classic-function-graph-feature": [
+      {
+        "canonical": "Singularity",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A point where a function or its derivative fails to be defined or analytic, such as a pole or essential singularity."
+      },
+      {
+        "canonical": "End Behavior",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The behavior of a function's values as x approaches positive or negative infinity, often described by asymptotes or limits."
+      }
+    ],
+    "named-classic-chem-bio-math-model": [
+      {
+        "canonical": "Monod Equation",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Empirical model of microbial growth rate as a function of limiting substrate concentration, analogous to Michaelis-Menten kinetics."
+      },
+      {
+        "canonical": "Logistic Growth Model",
+        "tier": "schooler",
+        "aliases": [
+          "Logistic growth"
+        ],
+        "detail": "Verhulst's differential equation describing population growth that saturates at a carrying capacity."
+      },
+      {
+        "canonical": "Goldman-Hodgkin-Katz Equation",
+        "tier": "rare",
+        "aliases": [
+          "Goldman-Hodgkin-Katz"
+        ],
+        "detail": "Constant-field equation giving membrane resting potential from multiple ion permeabilities and concentrations."
+      },
+      {
+        "canonical": "van't Hoff Equation",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Relates the temperature dependence of an equilibrium constant to the standard enthalpy of reaction."
+      },
+      {
+        "canonical": "Gompertz Model",
+        "tier": "rare",
+        "aliases": [
+          "Gompertz"
+        ],
+        "detail": "Sigmoidal growth law with exponentially decaying growth rate, widely used for tumor and bacterial growth."
+      },
+      {
+        "canonical": "Eyring Equation",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Transition-state-theory relation expressing reaction rate constant in terms of activation free energy."
+      }
+    ],
+    "named-classic-chaos-dynamical-system": [
+      {
+        "canonical": "Saddle-Node Bifurcation",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A local bifurcation where a stable and unstable fixed point collide and annihilate as a parameter varies, also called a fold or tangent bifurcation."
+      }
+    ],
+    "named-math-competition-format": [
+      {
+        "canonical": "Full Marks",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A scoring style where a problem earns its entire point value only if fully correct, otherwise zero."
+      },
+      {
+        "canonical": "Partial Credit",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A scoring style awarding proportional points for incomplete or partially correct solutions."
+      }
+    ],
+    "named-classic-magic-square-latin-grid": [
+      {
+        "canonical": "Orthogonal Array",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A combinatorial grid design where rows are balanced so that any t columns contain all symbol combinations equally often, generalizing orthogonal Latin squares."
+      },
+      {
+        "canonical": "Frénicle Standard Form",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The canonical normalization of magic squares (smallest element top-left, second-smallest in a specified position) used to count distinct order-4 magic squares (880)."
+      },
+      {
+        "canonical": "Normal Magic Square",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A magic square using the consecutive integers 1 to n² exactly once, as opposed to a general magic square with arbitrary entries."
+      },
+      {
+        "canonical": "Latin Rectangle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "An r×n array filled with n symbols so each symbol appears once per row and at most once per column, a partial Latin square generalizing the Latin square."
+      }
+    ],
+    "named-classic-random-process": [
+      {
+        "canonical": "Birthday Problem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Classic probability experiment asking the chance that two people in a group share a birthday, famous for its counterintuitive 23-person threshold."
+      },
+      {
+        "canonical": "Gaussian Process",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A stochastic process whose finite-dimensional distributions are multivariate Gaussian, widely used as a prior over functions in Bayesian statistics and machine learning."
+      }
+    ],
+    "named-classic-circle-element": [
+      {
+        "canonical": "Circumcircle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The unique circle passing through all three vertices of a triangle."
+      },
+      {
+        "canonical": "Incircle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The circle inscribed inside a triangle tangent to all three sides."
+      },
+      {
+        "canonical": "Perpendicular Bisector",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The line perpendicular to a segment through its midpoint; the locus of points equidistant from the segment's endpoints, whose intersection locates a circle's center."
+      }
+    ],
+    "named-geometry-line-segment-part": [
+      {
+        "canonical": "Centroid",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The intersection of a triangle's three medians, also its center of mass."
+      },
+      {
+        "canonical": "Orthocenter",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The intersection point of a triangle's three altitudes."
+      },
+      {
+        "canonical": "Circumcenter",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The center of a triangle's circumscribed circle, equidistant from all three vertices."
+      },
+      {
+        "canonical": "Incenter",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The center of a triangle's inscribed circle, the intersection of its angle bisectors."
+      },
+      {
+        "canonical": "Side",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A line segment joining two adjacent vertices of a polygon."
+      },
+      {
+        "canonical": "Nine-Point Circle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The circle through the three midpoints of the sides, three feet of altitudes, and three midpoints from vertices to the orthocenter."
+      },
+      {
+        "canonical": "Incircle",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The circle inscribed in a triangle, tangent to all three sides."
+      },
+      {
+        "canonical": "Circumcircle",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The circle passing through all three vertices of a triangle."
+      }
+    ],
+    "named-classic-geometric-locus": [
+      {
+        "canonical": "Circumcircle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The locus of points equidistant from the three vertices of a triangle, i.e. its circumscribed circle."
+      },
+      {
+        "canonical": "Incircle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The circle tangent to all three sides of a triangle, centered at the incenter."
+      },
+      {
+        "canonical": "Nine-Point Circle",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The circle through the three midpoints of a triangle's sides, the feet of its altitudes, and the midpoints of the segments from orthocenter to vertices."
+      },
+      {
+        "canonical": "Orthocentroidal Circle",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The circle with diameter joining a triangle's orthocenter and centroid, on which the de Longchamps point and others lie."
+      }
+    ],
+    "combinatorics-invariant": [
+      {
+        "canonical": "Weighted Sum Invariant",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Assigning weights to positions so that a weighted sum of entries is preserved or monotone under the allowed moves."
+      },
+      {
+        "canonical": "Sum of Coordinates",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The sum of all coordinates of tokens/points, often invariant or monotone under moves on a grid or lattice."
+      },
+      {
+        "canonical": "Grundy Value",
+        "tier": "rare",
+        "aliases": [
+          "nim-value"
+        ],
+        "detail": "The Sprague-Grundy mex value of a game position, an invariant classifying impartial games up to equivalence."
+      },
+      {
+        "canonical": "Angle Sum",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The total of interior or turning angles, invariant under allowed geometric moves such as cutting and rearranging."
+      }
+    ],
+    "geo-circle-configuration": [
+      {
+        "canonical": "Orthic Circle",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The circle through the feet of the altitudes (the orthic triangle's circumcircle), also called the nine-point circle's defining circle."
+      },
+      {
+        "canonical": "Poncelet Porism",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The theorem that if one polygon is inscribed in a conic and circumscribed about another, then infinitely many such polygons exist, a classic tangency configuration."
+      },
+      {
+        "canonical": "Excentral Triangle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The triangle formed by the three excenters, whose circumcircle is the Bevan circle and whose orthocenter is the incenter."
+      },
+      {
+        "canonical": "Tangent Circles",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Two circles meeting at exactly one point, either internally or externally tangent, a fundamental tangency setup."
+      },
+      {
+        "canonical": "Lucas Circles",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The three circles each tangent to two sides of a triangle and to the circumcircle, a classical tangency configuration."
+      }
+    ],
+    "named-classic-math-prize-medal-award": [
+      {
+        "canonical": "Rolf Schock Prize",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Swedish prize awarded in logic and philosophy of mathematics (among other fields) by the Royal Swedish Academy of Sciences."
+      },
+      {
+        "canonical": "Oberwolfach Prize",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "Prize of the Oberwolfach Foundation recognizing outstanding young European mathematicians."
+      },
+      {
+        "canonical": "Kolmogorov Prize",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "Prize of the Russian Academy of Sciences awarded for outstanding work in mathematics."
+      }
+    ],
+    "named-classic-math-educator-author": [
+      {
+        "canonical": "Gilbert Strang",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "MIT professor whose linear algebra lectures and textbooks are among the most widely used math teaching materials."
+      },
+      {
+        "canonical": "Dan Meyer",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Math education popularizer known for his TED talk on teaching and 'Three-Act Math' problem design."
+      },
+      {
+        "canonical": "Eddie Woo",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Australian high school teacher and YouTube math communicator known for his popular WooTube lessons."
+      },
+      {
+        "canonical": "Geoff Smith",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "British mathematician and olympiad coach who led UK IMO teams and authored olympiad problem books."
+      }
+    ],
+    "named-classic-formal-logic-concept": [
+      {
+        "canonical": "Validity",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "An argument is valid when its premises cannot be true while its conclusion is false."
+      },
+      {
+        "canonical": "Inference Rule",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A rule of inference is a schema licensing the derivation of a conclusion from given premises, such as modus ponens."
+      }
+    ],
+    "named-classic-probability-law-rule": [
+      {
+        "canonical": "Kolmogorov Axioms",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The three foundational axioms (non-negativity, normalization, countable additivity) that define a probability measure."
+      }
+    ],
+    "special-triangle": [
+      {
+        "canonical": "Rational Triangle",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A triangle whose three side lengths are all rational numbers (often with rational area, i.e. a Heronian triangle)."
+      }
+    ],
+    "named-classic-astronomy-orbital-math": [
+      {
+        "canonical": "Sphere of Influence",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The region around a celestial body where its gravity dominates the motion of orbiting bodies over that of more distant perturbers, used to patch conic orbits in mission design."
+      },
+      {
+        "canonical": "Keplerian Elements",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The six parameters (a, e, i, Ω, ω, and true anomaly or mean anomaly) that uniquely specify an orbit in the two-body problem."
+      },
+      {
+        "canonical": "Gravitational Parameter",
+        "tier": "schooler",
+        "aliases": [
+          "Standard gravitational parameter",
+          "μ = GM"
+        ],
+        "detail": "The product μ = GM of a body's mass and the gravitational constant, which sets the strength of its gravitational field in orbital equations."
+      }
+    ],
+    "named-optimization-method": [
+      {
+        "canonical": "Dijkstra's Algorithm",
+        "tier": "schooler",
+        "aliases": [
+          "Dijkstra"
+        ],
+        "detail": "A shortest-path algorithm that greedily expands the nearest unvisited node to find minimum-cost paths from a source in a graph with nonnegative edge weights."
+      },
+      {
+        "canonical": "Minimax Theorem",
+        "tier": "rare",
+        "aliases": [
+          "von Neumann minimax theorem"
+        ],
+        "detail": "States that in zero-sum two-player games with mixed strategies, max-min equals min-max, guaranteeing a saddle point in the payoff."
+      },
+      {
+        "canonical": "Dual Simplex",
+        "tier": "rare",
+        "aliases": [
+          "dual simplex method"
+        ],
+        "detail": "A linear programming variant that maintains dual feasibility while pivoting toward primal feasibility, useful for reoptimization after adding constraints."
+      }
+    ],
+    "famous-conjecture": [
+      {
+        "canonical": "Sierpiński's Conjecture",
+        "tier": "rare",
+        "aliases": [
+          "Sierpinski Conjecture"
+        ],
+        "detail": "Sierpiński's conjecture asserts that the sequence n^2+1 contains infinitely many primes, and it remains open."
+      },
+      {
+        "canonical": "Kakeya Conjecture",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The Kakeya conjecture asserts that Kakeya sets in R^n have full Hausdorff and Minkowski dimension n, and it remains open for n≥3."
+      },
+      {
+        "canonical": "Bieberbach Conjecture",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Bieberbach's conjecture, proved by de Branges in 1984, states that |a_n| ≤ n for univalent functions on the unit disk."
+      },
+      {
+        "canonical": "Sato-Tate Conjecture",
+        "tier": "deep_cut",
+        "aliases": [
+          "Sato-Tate"
+        ],
+        "detail": "The Sato-Tate conjecture, proved for elliptic curves over Q without CM, describes the equidistribution of normalized Frobenius traces."
+      },
+      {
+        "canonical": "Euler's Sum of Powers Conjecture",
+        "tier": "schooler",
+        "aliases": [
+          "Euler's conjecture"
+        ],
+        "detail": "Euler conjectured that a sum of k-1 k-th powers cannot equal a k-th power, disproved by counterexamples for k=5 in 1966."
+      },
+      {
+        "canonical": "Continuum Hypothesis",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Cantor's Continuum Hypothesis, that no set has cardinality strictly between the integers and the reals, is independent of ZFC."
+      },
+      {
+        "canonical": "Andrica's Conjecture",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Andrica's conjecture states that the gap between consecutive primes satisfies √p_{n+1} − √p_n < 1 for all n."
+      }
+    ],
+    "named-math-proof-word": [
+      {
+        "canonical": "i.e.",
+        "tier": "plankton",
+        "aliases": [
+          "id est"
+        ],
+        "detail": "Latin id est, meaning 'that is', used to clarify or restate a preceding statement."
+      },
+      {
+        "canonical": "e.g.",
+        "tier": "plankton",
+        "aliases": [
+          "exempli gratia"
+        ],
+        "detail": "Latin exempli gratia, meaning 'for example', used to introduce an illustrative instance."
+      },
+      {
+        "canonical": "Suppose",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Standard proof opener introducing an assumption or hypothesis to be reasoned from."
+      },
+      {
+        "canonical": "Assume",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Standard proof verb introducing a hypothesis taken as given for the argument."
+      },
+      {
+        "canonical": "It follows that",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Standard connective asserting a conclusion logically derived from preceding statements."
+      },
+      {
+        "canonical": "There exists",
+        "tier": "plankton",
+        "aliases": [
+          "exists"
+        ],
+        "detail": "Existential quantifier phrase asserting that at least one object satisfies a property."
+      },
+      {
+        "canonical": "For all",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Universal quantifier phrase asserting that every object satisfies a property."
+      }
+    ],
+    "named-classic-famous-number-curiosity": [
+      {
+        "canonical": "Graham's number",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Graham's number is a famously enormous number that was the largest number ever used in a serious mathematical proof (in Ramsey theory) and is a well-known large-number curiosity."
+      },
+      {
+        "canonical": "googol",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A googol is 10^100, a famous large number named by Milton Sirotta and the origin of the term 'Google'."
+      },
+      {
+        "canonical": "googolplex",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A googolplex is 10^(10^100), a famous large number defined as 10 to the power of a googol."
+      },
+      {
+        "canonical": "Skewes' number",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Skewes' number is a famously huge upper bound in analytic number theory related to the sign of pi(x) - li(x), once among the largest numbers used in a proof."
+      },
+      {
+        "canonical": "TREE(3)",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "TREE(3) is a famously enormous number arising from Kruskal's tree theorem in combinatorics, far exceeding Graham's number."
+      },
+      {
+        "canonical": "Busy Beaver",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The Busy Beaver function grows faster than any computable function, and its values (e.g. BB(5)) are famous uncomputably large numbers."
+      },
+      {
+        "canonical": "496",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "496 is the third perfect number, equal to 1+2+4+8+16+31+62+124+248, and is 2^4(2^5-1)."
+      },
+      {
+        "canonical": "2^31-1 (Mersenne prime)",
+        "tier": "schooler",
+        "aliases": [
+          "Mersenne prime 2^31-1"
+        ],
+        "detail": "2^31-1 = 2147483647 is a Mersenne prime, famous as the maximum value of a 32-bit signed integer."
+      },
+      {
+        "canonical": "Euler's identity",
+        "tier": "schooler",
+        "aliases": [
+          "Euler's identity e^iπ+1=0"
+        ],
+        "detail": "Euler's identity e^(iπ)+1=0 is celebrated as one of the most beautiful equations, linking e, i, π, 1, and 0."
+      },
+      {
+        "canonical": "aleph-null",
+        "tier": "schooler",
+        "aliases": [
+          "infinity aleph-null"
+        ],
+        "detail": "Aleph-null (ℵ₀) is the cardinality of the natural numbers, the smallest infinite cardinal, introduced by Cantor."
+      },
+      {
+        "canonical": "Catalan number",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Catalan numbers (1, 1, 2, 5, 14, 42, ...) count many combinatorial structures such as balanced parentheses and binary trees."
+      },
+      {
+        "canonical": "Erdős–Moser equation",
+        "tier": "deep_cut",
+        "aliases": [
+          "Erdos–Moser"
+        ],
+        "detail": "The Erdős–Moser equation 1^k + 2^k + ... + (m-1)^k = m^k has only the known solution 1+2=3, a famous open Diophantine problem."
+      }
+    ],
+    "named-classic-math-proof-type": [
+      {
+        "canonical": "Proof by Minimal Counterexample",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Assume a smallest counterexample exists and derive a contradiction by constructing an even smaller one, a variant of infinite descent/well-ordering."
+      },
+      {
+        "canonical": "Proof by Diagonalization",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Construct a diagonal object differing from every listed element to show a set is uncountable or a fixed point fails."
+      }
+    ],
+    "named-classic-map-projection-navigation": [
+      {
+        "canonical": "Sinusoidal Projection",
+        "tier": "schooler",
+        "aliases": [
+          "interrupted sinusoidal"
+        ],
+        "detail": "An equal-area pseudocylindrical projection where parallels are straight and meridians are sinusoids, often used in interrupted form for world maps."
+      },
+      {
+        "canonical": "Equirectangular Projection",
+        "tier": "plankton",
+        "aliases": [
+          "plate carrée"
+        ],
+        "detail": "A simple cylindrical projection mapping longitude and latitude linearly to x and y, also called the plate carrée."
+      },
+      {
+        "canonical": "Vincenty's Formulae",
+        "tier": "rare",
+        "aliases": [
+          "Vincenty"
+        ],
+        "detail": "Thaddeus Vincenty's iterative formulas compute geodesic distance and azimuth on an ellipsoid to high accuracy."
+      },
+      {
+        "canonical": "Pole of Inaccessibility",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The point on a landmass or ocean farthest from any coastline, a cartographic concept computed via distance analysis."
+      }
+    ],
+    "named-math-olympiad-acronym": [
+      {
+        "canonical": "UKMT",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "United Kingdom Mathematics Trust, organizer of the UK's national math competitions including the JMC, IMC, SMC, and BMO."
+      },
+      {
+        "canonical": "RMO",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Regional Mathematical Olympiad, the regional qualifying round of India's mathematical olympiad program leading to INMO."
+      },
+      {
+        "canonical": "USAMTS",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "USA Mathematical Talent Search, a proof-based correspondence competition that feeds into AIME/USAMO qualification."
+      }
+    ],
+    "named-math-holiday-or-event": [
+      {
+        "canonical": "MATHCOUNTS",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "MATHCOUNTS is a national middle-school math competition program in the US with annual chapter, state, and national competitions."
+      },
+      {
+        "canonical": "AMC 8",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The AMC 8 is an annual 25-question, 40-minute middle-school mathematics competition administered by the MAA."
+      },
+      {
+        "canonical": "AMC 10/12",
+        "tier": "schooler",
+        "aliases": [
+          "AMC 10",
+          "AMC 12"
+        ],
+        "detail": "The AMC 10 and AMC 12 are annual MAA high-school mathematics competitions that serve as the first stage toward the AIME and USAMO."
+      },
+      {
+        "canonical": "AIME",
+        "tier": "schooler",
+        "aliases": [
+          "American Invitational Mathematics Examination"
+        ],
+        "detail": "The AIME is an annual invitational 15-question integer-answer exam used to qualify students for the USAMO."
+      }
+    ],
+    "famous-ancient-mathematician": [
+      {
+        "canonical": "Zhang Heng",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Han-dynasty Chinese polymath (78–139 CE) who approximated pi as 3.1466 and made foundational contributions to astronomy and mathematics."
+      }
+    ],
+    "named-classic-signal-transform-math": [
+      {
+        "canonical": "Bessel Filter",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A linear filter with maximally flat group delay (linear phase), giving minimal overshoot in its step response."
+      }
+    ],
+    "named-classic-math-toy-or-model": [
+      {
+        "canonical": "Sierpinski Tetrahedron",
+        "tier": "schooler",
+        "aliases": [
+          "Tetrix"
+        ],
+        "detail": "A fractal solid built from four half-size tetrahedra, sold as a physical puzzle/model (Tetrix) and a classic classroom fractal construction."
+      },
+      {
+        "canonical": "Menger Sponge",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A cube-based fractal formed by repeatedly removing central sub-cubes, commonly built as a physical paper or card model."
+      },
+      {
+        "canonical": "Polyominoes",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Flat shapes made by joining unit squares edge-to-edge, the family underlying pentominoes and a standard physical tiling toy."
+      }
+    ],
+    "named-classic-modular-arithmetic-concept": [
+      {
+        "canonical": "Modular Exponentiation",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Computing b^e mod m efficiently via repeated squaring, a standard algorithmic tool in modular arithmetic."
+      },
+      {
+        "canonical": "Least Residue",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The unique residue in {0,1,...,m-1} congruent to a given integer modulo m."
+      }
+    ],
+    "named-classic-probability-problem": [
+      {
+        "canonical": "Galton Board",
+        "tier": "schooler",
+        "aliases": [
+          "bean machine",
+          "quincunx"
+        ],
+        "detail": "A device where balls bouncing off pegs accumulate into a binomial/normal distribution, illustrating the central limit theorem."
+      },
+      {
+        "canonical": "Pigeonhole Principle",
+        "tier": "plankton",
+        "aliases": [
+          "Dirichlet's box principle"
+        ],
+        "detail": "The combinatorial principle that placing more than n items into n boxes forces at least one box to hold two or more items."
+      }
+    ],
+    "named-prime-family": [
+      {
+        "canonical": "Lucky Prime",
+        "tier": "rare",
+        "aliases": [
+          "lucky primes"
+        ],
+        "detail": "Primes that survive the sieve of Josephus (lucky numbers that are also prime), e.g. 3, 7, 13, 31, 43."
+      },
+      {
+        "canonical": "Solinas Prime",
+        "tier": "deep_cut",
+        "aliases": [
+          "Solinas primes"
+        ],
+        "detail": "Primes of the form 2^m − 2^n ± 1 (generalized Mersenne numbers), used in cryptography."
+      },
+      {
+        "canonical": "Repunit Prime",
+        "tier": "schooler",
+        "aliases": [
+          "repunit primes"
+        ],
+        "detail": "Primes that are repunits in base 10, i.e. of the form (10^n − 1)/9."
+      }
+    ],
+    "named-classic-differential-equation-type": [
+      {
+        "canonical": "Euler-Lagrange Equation",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The variational ODE ∂L/∂y − d/dx(∂L/∂y') = 0 whose solutions extremize an action integral."
+      },
+      {
+        "canonical": "Green's Function",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "An integral kernel solving a linear differential operator with a delta-function source, used to build solutions of inhomogeneous ODEs and PDEs."
+      },
+      {
+        "canonical": "Picard Iteration",
+        "tier": "rare",
+        "aliases": [
+          "method of successive approximations"
+        ],
+        "detail": "An iterative fixed-point scheme proving existence and uniqueness for initial value problems via the integral form of the ODE."
+      }
+    ],
+    "graph-theory-olympiad-tool": [
+      {
+        "canonical": "Dijkstra's Algorithm",
+        "tier": "schooler",
+        "aliases": [
+          "Dijkstra"
+        ],
+        "detail": "Greedy algorithm computing shortest paths from a source in a weighted graph with nonnegative edge weights."
+      },
+      {
+        "canonical": "Extremal Graph Theory",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Branch of graph theory studying the maximum number of edges a graph can have while avoiding a given subgraph."
+      },
+      {
+        "canonical": "Adjacency Matrix",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Square matrix whose entry (i,j) records whether (or how many) edges join vertices i and j."
+      },
+      {
+        "canonical": "Kruskal's Algorithm",
+        "tier": "schooler",
+        "aliases": [
+          "Kruskal"
+        ],
+        "detail": "Greedy algorithm that builds a minimum spanning tree by adding edges in increasing weight order while avoiding cycles."
+      },
+      {
+        "canonical": "2-Connected Graph",
+        "tier": "schooler",
+        "aliases": [
+          "2-connected"
+        ],
+        "detail": "A connected graph with at least three vertices that remains connected after removal of any single vertex."
+      }
+    ],
+    "named-classic-graph-property": [
+      {
+        "canonical": "Euler characteristic",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "For a connected planar graph, V - E + F = 2, a classic topological invariant of graphs and surfaces."
+      },
+      {
+        "canonical": "Spanning tree count",
+        "tier": "schooler",
+        "aliases": [
+          "number of spanning trees"
+        ],
+        "detail": "The number of spanning trees of a graph, computable via Kirchhoff's Matrix-Tree Theorem."
+      },
+      {
+        "canonical": "Automorphism group",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The group of vertex permutations preserving adjacency, a fundamental algebraic invariant of a graph."
+      },
+      {
+        "canonical": "Degree sequence",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The multiset of vertex degrees, a basic graph invariant characterized by the Erdős–Gallai and Havel–Hakimi theorems."
+      },
+      {
+        "canonical": "Isoperimetric number",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The minimum edge-boundary-to-smaller-side ratio over vertex subsets, a classic expansion parameter of a graph."
+      }
+    ],
+    "named-counting-principle-model": [
+      {
+        "canonical": "Binomial Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Expands (x+y)^n as a sum of binomial coefficients, a core tool for counting subsets and coefficient extraction."
+      },
+      {
+        "canonical": "Vandermonde's Identity",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "States that the convolution of binomial coefficients equals a single binomial coefficient, proved by double counting."
+      },
+      {
+        "canonical": "Ballot Problem",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Counts sequences where one candidate always leads, solved via the reflection principle and Catalan-type arguments."
+      }
+    ],
+    "named-classic-olympiad-sanity-check": [
+      {
+        "canonical": "Check n = 1",
+        "tier": "plankton",
+        "aliases": [
+          "n=1"
+        ],
+        "detail": "Substituting the smallest index n = 1 to verify an induction or summation formula before generalizing."
+      },
+      {
+        "canonical": "Check Divisibility by Small Primes",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Testing whether a claimed expression is divisible by 2, 3, 5, etc., to falsify or confirm a number-theoretic claim."
+      },
+      {
+        "canonical": "Check Unit Circle / Trig Substitution",
+        "tier": "rare",
+        "aliases": [
+          "unit circle test"
+        ],
+        "detail": "Specializing variables to points on the unit circle (or using trig substitution) to test geometric or algebraic identities."
+      }
+    ],
+    "named-classic-function-or-relation-property": [
+      {
+        "canonical": "Associative",
+        "tier": "plankton",
+        "aliases": [
+          "associativity"
+        ],
+        "detail": "A binary operation is associative if (a*b)*c = a*(b*c) for all elements."
+      },
+      {
+        "canonical": "Commutative",
+        "tier": "plankton",
+        "aliases": [
+          "commutativity"
+        ],
+        "detail": "A binary operation is commutative if a*b = b*a for all elements."
+      }
+    ],
+    "named-classic-elementary-algebra-skill": [
+      {
+        "canonical": "Solving Inequalities",
+        "tier": "schooler",
+        "aliases": [
+          "inequalities"
+        ],
+        "detail": "Solving inequalities, including flipping the sign when multiplying or dividing by a negative."
+      },
+      {
+        "canonical": "Absolute Value Equations",
+        "tier": "schooler",
+        "aliases": [
+          "absolute value"
+        ],
+        "detail": "Solving equations involving absolute value by splitting into cases."
+      }
+    ],
+    "named-classic-paper-pencil-logic-puzzle": [
+      {
+        "canonical": "Crossword",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A classic paper-and-pencil word puzzle filling a grid with intersecting answers from clues."
+      },
+      {
+        "canonical": "Hidato",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A Nikoli-style grid puzzle where consecutive numbers 1 to N are placed in orthogonally adjacent cells."
+      },
+      {
+        "canonical": "Numberlink",
+        "tier": "rare",
+        "aliases": [
+          "Arukone"
+        ],
+        "detail": "A grid puzzle connecting pairs of identical numbers with non-crossing paths filling all cells."
+      },
+      {
+        "canonical": "Battleships",
+        "tier": "schooler",
+        "aliases": [
+          "Solitaire Battleships"
+        ],
+        "detail": "A logic puzzle placing a fleet of ships in a grid using row/column counts and clue fragments."
+      }
+    ],
+    "polynomial-olympiad-tool": [
+      {
+        "canonical": "Completing the Square",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Rewriting a quadratic ax²+bx+c as a(x+b/2a)²+(c−b²/4a) to reveal its vertex, discriminant sign, or a sum-of-squares bound."
+      },
+      {
+        "canonical": "Difference of Squares",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The factorization a²−b²=(a−b)(a+b), a basic identity used to factor and telescope polynomial expressions."
+      },
+      {
+        "canonical": "Sum/Difference of Cubes",
+        "tier": "plankton",
+        "aliases": [
+          "sum of cubes factoring"
+        ],
+        "detail": "The factorizations a³±b³=(a±b)(a²∓ab+b²), standard identities for factoring cubic binomials."
+      }
+    ],
+    "named-classic-card-dice-probability": [
+      {
+        "canonical": "Birthday Paradox",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The surprising result that among just 23 people, the chance two share a birthday exceeds 50%."
+      },
+      {
+        "canonical": "Fisher-Yates Shuffle",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The classic unbiased algorithm for generating a uniformly random permutation of a deck."
+      },
+      {
+        "canonical": "Three Card Monte",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A classic con game where a mark tracks a target card among three shuffled cards, often with sleight-of-hand cheating."
+      }
+    ],
+    "named-classic-math-publication": [
+      {
+        "canonical": "IMO Compendium",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A well-known book compiling all IMO problems and solutions, published by Springer."
+      },
+      {
+        "canonical": "Putnam and Beyond",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A famous Springer problem book by Andreescu and Dospinescu for Putnam and olympiad preparation."
+      },
+      {
+        "canonical": "Mathematical Olympiad Treasures",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A well-known Springer olympiad problem book by Andreescu and Enescu."
+      },
+      {
+        "canonical": "Journal of the AMS",
+        "tier": "schooler",
+        "aliases": [
+          "JAMS"
+        ],
+        "detail": "A top-tier research journal published by the American Mathematical Society."
+      },
+      {
+        "canonical": "Pi Mu Epsilon Journal",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The journal of the Pi Mu Epsilon mathematics honor society, publishing student papers."
+      }
+    ],
+    "named-classic-math-symbol-meaning": [
+      {
+        "canonical": "Less Than (<)",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The inequality symbol < means strictly less than, indicating the left value is smaller than the right."
+      },
+      {
+        "canonical": "Greater Than (>)",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The inequality symbol > means strictly greater than, indicating the left value is larger than the right."
+      },
+      {
+        "canonical": "Iff (⟺ / ↔)",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The biconditional symbol ↔ or ⟺ means 'if and only if', asserting both implications hold between two statements."
+      }
+    ],
+    "geo-transformation": [
+      {
+        "canonical": "Squeeze mapping",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A linear map that scales one coordinate direction while preserving area, used in olympiad problems on area-preserving affine transformations."
+      }
+    ],
+    "fields-medalist": [
+      {
+        "canonical": "Lars Hörmander",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Swedish mathematician who won the Fields Medal in 1962 for his work on partial differential equations."
+      },
+      {
+        "canonical": "Shing-Tung Yau",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Chinese-American mathematician who won the Fields Medal in 1982 for his proof of the Calabi conjecture."
+      },
+      {
+        "canonical": "Andrew Wiles",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "British mathematician who proved Fermat's Last Theorem and received a special Fields Medal in 1998 (age limit waived)."
+      }
+    ],
+    "named-classic-origami-paper-math": [
+      {
+        "canonical": "Box Pleating",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A crease-pattern design technique using grid-aligned pleats to pack flaps, central to complex origami design."
+      },
+      {
+        "canonical": "Self-Folding Polyhedra",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "Polyhedra whose nets fold themselves via creases, studied in programmable matter and computational geometry."
+      },
+      {
+        "canonical": "Circle Packing (Origami Design)",
+        "tier": "schooler",
+        "aliases": [
+          "circle packing"
+        ],
+        "detail": "Representing origami flaps as packed circles whose radii determine flap lengths in tree-based design."
+      },
+      {
+        "canonical": "Vertex Fold",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A crease pattern around a single vertex, analyzed via Kawasaki and Maekawa conditions for flat-foldability."
+      },
+      {
+        "canonical": "Folding a Regular Polygon",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Constructing regular polygons by paper folding, which extends straightedge-compass constructions via Huzita axioms."
+      }
+    ],
+    "us-olympiad-pipeline": [
+      {
+        "canonical": "USA TST",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The USA Team Selection Test is the exam series that selects the US IMO team from top USAMO/MOP performers."
+      }
+    ],
+    "named-classic-geometric-quantity": [
+      {
+        "canonical": "Cross-Ratio",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The cross-ratio is a projective invariant of four collinear points (or four concurrent lines), preserved under projective transformations."
+      },
+      {
+        "canonical": "Aspect Ratio",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The aspect ratio is the ratio of a shape's width to its height, a basic dimensionless descriptor of a rectangle or image."
+      }
+    ],
+    "named-classic-dp-recursion-problem": [
+      {
+        "canonical": "Floyd-Warshall Algorithm",
+        "tier": "schooler",
+        "aliases": [
+          "Floyd-Warshall"
+        ],
+        "detail": "All-pairs shortest paths via the recurrence d[i][j] = min(d[i][j], d[i][k]+d[k][j]) over intermediate vertices."
+      },
+      {
+        "canonical": "Bellman-Ford Algorithm",
+        "tier": "schooler",
+        "aliases": [
+          "Bellman-Ford"
+        ],
+        "detail": "Single-source shortest paths by relaxing all edges V-1 times, a classic DP over path length that also detects negative cycles."
+      },
+      {
+        "canonical": "Dijkstra's Algorithm",
+        "tier": "schooler",
+        "aliases": [
+          "Dijkstra"
+        ],
+        "detail": "Greedy single-source shortest path algorithm, often taught alongside DP shortest-path recurrences."
+      },
+      {
+        "canonical": "N-Queens Problem",
+        "tier": "schooler",
+        "aliases": [
+          "N-Queens"
+        ],
+        "detail": "Classic backtracking/recursion problem of placing N non-attacking queens on an N×N board."
+      }
+    ],
+    "named-classic-real-analysis-concept": [
+      {
+        "canonical": "Triangle Inequality",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "For any metric, d(x,z) ≤ d(x,y) + d(y,z), the defining axiom that makes distances behave like Euclidean geometry."
+      },
+      {
+        "canonical": "Riemann Integral",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The limit of upper and lower Darboux sums (or Riemann sums) over partitions, defining integrability of bounded functions on a closed interval."
+      },
+      {
+        "canonical": "Open Cover",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A collection of open sets whose union contains a given set, central to the definition of compactness via finite subcovers."
+      },
+      {
+        "canonical": "Darboux's Theorem",
+        "tier": "rare",
+        "aliases": [
+          "Darboux"
+        ],
+        "detail": "Derivatives possess the intermediate value property: if f is differentiable on an interval, f' attains every value between any two of its values."
+      }
+    ],
+    "named-classic-matrix-operation-decomposition": [
+      {
+        "canonical": "Column Space",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The column space of a matrix is the span of its column vectors, equal to its range as a linear map."
+      },
+      {
+        "canonical": "Kernel (Null Space)",
+        "tier": "schooler",
+        "aliases": [
+          "kernel"
+        ],
+        "detail": "The kernel (null space) of a matrix is the set of vectors mapped to zero, with dimension equal to the nullity."
+      }
+    ],
+    "named-classic-math-art-music-nature": [
+      {
+        "canonical": "Penrose Tiling",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Aperiodic tiling using two rhombi that tiles the plane only non-periodically, discovered by Roger Penrose and later found in quasicrystals."
+      },
+      {
+        "canonical": "Van Gogh Starry Night Turbulence",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "Analysis showing the swirling sky in Van Gogh's Starry Night statistically matches Kolmogorov turbulence scaling."
+      },
+      {
+        "canonical": "Dürer Melencolia Magic Square",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The 4x4 magic square engraved in Dürer's Melencolia I, whose rows, columns, diagonals and corners all sum to 34."
+      },
+      {
+        "canonical": "Mondrian Grid Geometry",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Piet Mondrian's compositions built from orthogonal black grid lines and rectangles, a hallmark of geometric abstraction."
+      },
+      {
+        "canonical": "Music of the Spheres",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Pythagorean and Keplerian idea that planetary motions follow harmonic ratios producing inaudible cosmic music."
+      }
+    ],
+    "named-classic-olympiad-algebra-concept": [
+      {
+        "canonical": "Bernoulli's Inequality",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "For x ≥ −1 and integer n ≥ 0, (1+x)^n ≥ 1+nx, a standard tool for bounding powers and proving AM-GM-type results."
+      },
+      {
+        "canonical": "Lagrange Multipliers",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A method using gradients and a multiplier to find extrema of a function subject to equality constraints, occasionally used to justify olympiad inequality bounds."
+      }
+    ],
+    "named-graph-algorithm": [
+      {
+        "canonical": "Min-Cost Max-Flow",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A network flow problem and family of algorithms (e.g., successive shortest paths, cycle-canceling) that finds a maximum flow of minimum total cost."
+      }
+    ],
+    "math-paradox": [
+      {
+        "canonical": "Sorites Paradox",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The heap paradox: removing one grain from a heap never seems to make it a non-heap, yet eventually it is not a heap, showing vagueness undermines classical logic."
+      },
+      {
+        "canonical": "Cantor's Diagonal Argument",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A proof that the real numbers are uncountable, showing no list can contain all reals by constructing a diagonal number differing from each listed one."
+      }
+    ],
+    "named-classic-approximation-or-bound": [
+      {
+        "canonical": "Hölder's Inequality",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Generalizes Cauchy-Schwarz: the integral/sum of a product is bounded by the product of L^p and L^q norms with 1/p+1/q=1."
+      },
+      {
+        "canonical": "Law of Large Numbers",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Sample averages converge to the expected value as the number of trials grows, a foundational asymptotic result in probability."
+      },
+      {
+        "canonical": "e^x ≥ 1+x",
+        "tier": "plankton",
+        "aliases": [
+          "exponential inequality"
+        ],
+        "detail": "The tangent-line (convexity) bound for the exponential function, equality only at x=0."
+      }
+    ],
+    "named-classic-real-world-math-application": [
+      {
+        "canonical": "Dijkstra's Shortest-Path Algorithm",
+        "tier": "schooler",
+        "aliases": [
+          "Dijkstra's algorithm"
+        ],
+        "detail": "Dijkstra's algorithm computes shortest paths in weighted graphs and underpins GPS navigation, network routing, and map services."
+      }
+    ],
+    "named-classic-proof-phrase": [
+      {
+        "canonical": "Assume for Contradiction",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A proof opening that supposes the negation of the desired statement in order to derive a contradiction."
+      },
+      {
+        "canonical": "It Follows That",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A connective phrase asserting that the next statement is a logical consequence of what precedes it."
+      },
+      {
+        "canonical": "Without Loss of Generality Assume",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A phrase introducing a simplifying assumption justified because the remaining cases are symmetric or reducible."
+      },
+      {
+        "canonical": "As Required",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A closing phrase (often abbreviated Q.E.D. or ∎) marking the end of a completed proof."
+      },
+      {
+        "canonical": "RTP (Required To Prove)",
+        "tier": "schooler",
+        "aliases": [
+          "RTP"
+        ],
+        "detail": "A shorthand heading stating the proposition that the proof sets out to establish."
+      }
+    ],
+    "named-information-theory-concept": [
+      {
+        "canonical": "Hamming Distance",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The number of positions at which two equal-length strings differ, the fundamental metric for measuring errors in coding theory."
+      },
+      {
+        "canonical": "Fano's Inequality",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A bound relating conditional entropy to the probability of error in estimating a random variable, key in converse proofs of source and channel coding."
+      },
+      {
+        "canonical": "Shannon's Source Coding Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "States that the entropy of a source is the minimum average number of bits per symbol achievable by lossless compression."
+      }
+    ],
+    "named-classic-math-demonstration-model": [
+      {
+        "canonical": "Sierpinski Triangle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A fractal built by repeatedly removing central triangles, often demonstrated physically with paper folding or stacked models."
+      },
+      {
+        "canonical": "Archimedes Screw",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A helical screw inside a cylinder that physically lifts water, an ancient hands-on demonstration of the screw principle."
+      },
+      {
+        "canonical": "Paper-Folding Hyperbola",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Folding a paper circle so its edge touches an interior point traces a hyperbola via the envelope of creases."
+      },
+      {
+        "canonical": "Tupper's Self-Referential Formula",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "A 2D inequality whose plotted bitmap encodes its own formula, a famous self-reference curiosity."
+      },
+      {
+        "canonical": "Hyperboloid of One Sheet (Ruled Surface)",
+        "tier": "rare",
+        "aliases": [
+          "ruled surface hyperboloid"
+        ],
+        "detail": "A doubly ruled surface physically shown with straight strings or sticks forming a curved hyperboloid."
+      },
+      {
+        "canonical": "Harmonograph",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A pendulum-based drawing device producing intricate Lissajous-like curves, a classic physical math demo."
+      },
+      {
+        "canonical": "Lissajous Figures",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Curves traced by combining two perpendicular sinusoidal oscillations, shown with pendulums or oscilloscopes."
+      },
+      {
+        "canonical": "Soma Cube",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A dissection puzzle of seven pieces forming a 3x3x3 cube, a classic hands-on spatial reasoning model."
+      },
+      {
+        "canonical": "Zometool",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A strut-and-node construction kit used to physically build polyhedra and higher-dimensional projections."
+      },
+      {
+        "canonical": "Geoboard",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A board with pegs and rubber bands for hands-on exploration of polygons, area, and geometry."
+      },
+      {
+        "canonical": "Napier's Bones",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A set of numbered rods used as a physical calculating aid for multiplication and division."
+      },
+      {
+        "canonical": "Abacus",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A bead-frame counting and calculating tool, one of the oldest hands-on arithmetic devices."
+      },
+      {
+        "canonical": "Cuisenaire Rods",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Colored rods of proportional lengths used physically to teach fractions, ratios, and number relations."
+      },
+      {
+        "canonical": "Base Ten Blocks",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Place-value manipulatives representing ones, tens, hundreds, and thousands as physical blocks."
+      },
+      {
+        "canonical": "Newton's Cradle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A row of suspended balls demonstrating conservation of momentum and energy through collisions."
+      },
+      {
+        "canonical": "Rubik's Cube",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A twisty puzzle whose physical manipulation illustrates group theory and permutation parity."
+      }
+    ],
+    "named-classic-math-tradition-or-text": [
+      {
+        "canonical": "Method of Fluxions",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Newton's 1671 treatise presenting his calculus of fluxions, published posthumously in 1736."
+      },
+      {
+        "canonical": "Erlangen program",
+        "tier": "rare",
+        "aliases": [
+          "Erlanger Programm"
+        ],
+        "detail": "Klein's 1872 inaugural lecture proposing to classify geometries by their transformation groups."
+      },
+      {
+        "canonical": "Kerala school of mathematics",
+        "tier": "rare",
+        "aliases": [
+          "Madhava school"
+        ],
+        "detail": "South Indian school (c. 14th–16th c.) of Madhava and successors who developed infinite series for pi and trigonometric functions."
+      },
+      {
+        "canonical": "La Géométrie (Descartes)",
+        "tier": "schooler",
+        "aliases": [
+          "Geometry by Descartes",
+          "Descartes' Geometry"
+        ],
+        "detail": "Descartes' 1637 appendix introducing analytic geometry by linking algebra and geometry via coordinates."
+      },
+      {
+        "canonical": "Jixia Academy",
+        "tier": "deep_cut",
+        "aliases": [
+          "Jixia"
+        ],
+        "detail": "Warring States-era Qi academy (c. 4th c. BC) associated with early Chinese mathematical and philosophical scholarship."
+      }
+    ],
+    "named-classic-sports-tournament-math": [
+      {
+        "canonical": "Strength of Schedule (SOS)",
+        "tier": "schooler",
+        "aliases": [
+          "strength of schedule"
+        ],
+        "detail": "A measure of the difficulty of a team's opponents, used to contextualize records and rankings in sports analytics and RPI-style systems."
+      }
+    ],
+    "named-classic-polynomial-concept": [
+      {
+        "canonical": "Fundamental Theorem of Algebra",
+        "tier": "schooler",
+        "aliases": [
+          "FTA"
+        ],
+        "detail": "Every nonconstant complex polynomial has at least one complex root, hence factors completely over the complex numbers."
+      },
+      {
+        "canonical": "Vieta's Formulas",
+        "tier": "schooler",
+        "aliases": [
+          "Vieta's relations"
+        ],
+        "detail": "Relations expressing sums of products of roots of a polynomial in terms of its coefficients."
+      },
+      {
+        "canonical": "Factor Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A polynomial f has factor (x - a) exactly when f(a) = 0."
+      },
+      {
+        "canonical": "Remainder Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The remainder of dividing f(x) by (x - a) equals f(a)."
+      },
+      {
+        "canonical": "Synthetic Division",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A shorthand algorithm for dividing a polynomial by a linear factor (x - a)."
+      },
+      {
+        "canonical": "Rational Root Theorem",
+        "tier": "schooler",
+        "aliases": [
+          "rational zero theorem"
+        ],
+        "detail": "Any rational root p/q of an integer polynomial has p dividing the constant term and q dividing the leading coefficient."
+      },
+      {
+        "canonical": "End Behavior",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The behavior of a polynomial's values as x tends to positive or negative infinity, governed by its leading term."
+      },
+      {
+        "canonical": "Binomial Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Expansion of (x + y)^n as a sum of binomial-coefficient-weighted monomials."
+      },
+      {
+        "canonical": "Galois Group",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The group of field automorphisms of a splitting field fixing the base field, encoding the polynomial's solvability."
+      }
+    ],
+    "named-famous-math-riddle": [
+      {
+        "canonical": "Achilles and the Tortoise",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Zeno's paradox arguing that swift Achilles can never overtake a slow tortoise because each time he reaches the tortoise's prior position, it has moved further."
+      }
+    ],
+    "named-math-instrument-tool": [
+      {
+        "canonical": "Sector",
+        "tier": "rare",
+        "aliases": [
+          "geometric sector"
+        ],
+        "detail": "A hinged two-arm instrument with marked scales used to solve proportions and trigonometric problems in navigation and gunnery."
+      },
+      {
+        "canonical": "Parallel Ruler",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A drafting tool of two linked straightedges that stays parallel, used to draw parallel lines and transfer bearings on charts."
+      }
+    ],
+    "named-classic-boolean-gate-digital-logic": [
+      {
+        "canonical": "Biconditional (XNOR)",
+        "tier": "schooler",
+        "aliases": [
+          "biconditional"
+        ],
+        "detail": "The biconditional p↔q is true exactly when p and q have the same truth value, matching the XNOR gate's truth table."
+      },
+      {
+        "canonical": "Sum of Products / Product of Sums",
+        "tier": "schooler",
+        "aliases": [
+          "SOP/POS"
+        ],
+        "detail": "SOP and POS are the two standard two-level forms for expressing Boolean functions as ORs of ANDs or ANDs of ORs."
+      },
+      {
+        "canonical": "Combinational Logic",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Combinational logic is a circuit whose outputs depend only on the current inputs, with no memory or state."
+      }
+    ],
+    "named-classic-function-family": [
+      {
+        "canonical": "Modulus Function",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The modulus (absolute value) function |x| is a standard named elementary function; however this is a synonym for the existing Absolute Value Function canonical."
+      },
+      {
+        "canonical": "Sinusoidal Function",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A sinusoidal function is any function of the form A·sin(Bx+C)+D, a standard named family describing sine-like waves."
+      }
+    ],
+    "named-classic-math-law-or-rule": [
+      {
+        "canonical": "Fundamental Theorem of Calculus",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Links differentiation and integration as inverse operations, with the definite integral of a derivative given by the function's endpoint values."
+      },
+      {
+        "canonical": "Mean Value Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "States that a differentiable function has a point where its instantaneous rate equals its average rate over an interval."
+      },
+      {
+        "canonical": "Central Limit Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The sum of many independent random variables tends toward a normal distribution regardless of the underlying distribution."
+      },
+      {
+        "canonical": "Binomial Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Gives the expansion of (a+b)^n as a sum of terms with binomial coefficients."
+      },
+      {
+        "canonical": "Triangle Inequality",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "States that any side of a triangle is at most the sum of the other two sides, generalized to metric spaces."
+      },
+      {
+        "canonical": "Extreme Value Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A continuous function on a closed bounded interval attains both a maximum and a minimum value."
+      },
+      {
+        "canonical": "Rolle's Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "If a differentiable function has equal values at two endpoints, its derivative vanishes somewhere between them."
+      },
+      {
+        "canonical": "Completeness Axiom",
+        "tier": "rare",
+        "aliases": [
+          "Least Upper Bound Axiom"
+        ],
+        "detail": "Every nonempty set of reals bounded above has a least upper bound, distinguishing the reals from the rationals."
+      }
+    ],
+    "math-camp-host-campuses": [
+      {
+        "canonical": "St. Mary's College of Maryland",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "St. Mary's College of Maryland has hosted the Ross Mathematics Program since 2016."
+      },
+      {
+        "canonical": "University of Waterloo",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The University of Waterloo hosts the Centre for Education in Mathematics and Computing (CEMC) and has hosted Canada/USA Mathcamp and other math camps."
+      },
+      {
+        "canonical": "Harvey Mudd College",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Harvey Mudd College has hosted the MathPath summer program for mathematically talented middle schoolers."
+      }
+    ],
+    "famous-special-integer": [
+      {
+        "canonical": "7",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "7 is celebrated as the smallest number requiring four squares, a Mersenne prime, and a lucky number with pervasive cultural/mathematical lore."
+      },
+      {
+        "canonical": "13",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "13 is a prime famous for being unlucky and for appearing in many number-theoretic curiosities."
+      },
+      {
+        "canonical": "17",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "17 is the Fermat prime 2^4+1, constructible-polygon number (heptadecagon), and Gauss's celebrated discovery."
+      },
+      {
+        "canonical": "2^64",
+        "tier": "schooler",
+        "aliases": [
+          "18446744073709551616"
+        ],
+        "detail": "2^64 = 18446744073709551616 is the famous overflow boundary of 64-bit unsigned integers."
+      },
+      {
+        "canonical": "sqrt(2)",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "√2 is the iconic first irrational number, proven so by the Pythagoreans."
+      }
+    ],
+    "named-classic-olympiad-shorthand": [
+      {
+        "canonical": "GM",
+        "tier": "schooler",
+        "aliases": [
+          "Geometric Mean"
+        ],
+        "detail": "GM abbreviates geometric mean, the nth root of a product of n numbers, commonly paired with AM in inequalities."
+      },
+      {
+        "canonical": "HM",
+        "tier": "schooler",
+        "aliases": [
+          "Harmonic Mean"
+        ],
+        "detail": "HM abbreviates harmonic mean, the reciprocal of the arithmetic mean of reciprocals, used in AM-GM-HM chains."
+      },
+      {
+        "canonical": "QM",
+        "tier": "schooler",
+        "aliases": [
+          "Quadratic Mean",
+          "RMS"
+        ],
+        "detail": "QM abbreviates quadratic mean (root mean square), the square root of the mean of squares, completing the AM-GM-HM-QM hierarchy."
+      },
+      {
+        "canonical": "LH",
+        "tier": "schooler",
+        "aliases": [
+          "L'Hôpital"
+        ],
+        "detail": "LH is contest shorthand for L'Hôpital's rule, used to evaluate limits of indeterminate forms."
+      }
+    ],
+    "famous-algorithm": [
+      {
+        "canonical": "Dinic's Algorithm",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A strongly polynomial max-flow algorithm that builds level graphs and blocking flows, running in O(V^2 E)."
+      }
+    ],
+    "named-famous-math-equation": [
+      {
+        "canonical": "Boltzmann Equation",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The integro-differential equation governing the time evolution of a gas's phase-space distribution function, fundamental to statistical mechanics."
+      },
+      {
+        "canonical": "Klein-Gordon Equation",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The relativistic wave equation for spin-0 scalar fields, a cornerstone of quantum field theory."
+      }
+    ],
+    "named-classic-math-word-problem": [
+      {
+        "canonical": "Train and Platform",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A train of given length passes a stationary platform or pole; time depends on train length plus platform length over speed."
+      },
+      {
+        "canonical": "Digit Sum Problem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Find a number from clues about the sum of its digits, often with digit-reversal conditions."
+      },
+      {
+        "canonical": "Buying Apples and Oranges",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A classic linear-system archetype: given total items and total cost, find how many of each fruit were bought."
+      }
+    ],
+    "named-classic-voting-fair-division": [
+      {
+        "canonical": "Vickrey Auction",
+        "tier": "schooler",
+        "aliases": [
+          "second-price sealed-bid auction"
+        ],
+        "detail": "A sealed-bid auction where the highest bidder wins and pays the second-highest bid, making truthful bidding a dominant strategy."
+      },
+      {
+        "canonical": "Social Welfare Function",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A rule that aggregates individual preferences or utilities into a collective social ranking or welfare measure, central to Arrow's framework."
+      },
+      {
+        "canonical": "Hare Quota",
+        "tier": "rare",
+        "aliases": [
+          "Droop vs Hare quota"
+        ],
+        "detail": "In STV and largest-remainder apportionment, the Hare quota is total votes divided by total seats, used as the threshold for election."
+      }
+    ],
+    "geo-bash-method": [
+      {
+        "canonical": "Analytic Geometry Bash",
+        "tier": "schooler",
+        "aliases": [
+          "analytic bash"
+        ],
+        "detail": "Setting up the configuration in Cartesian coordinates and grinding through algebraic equations to prove the claim."
+      },
+      {
+        "canonical": "Computational Software Bash",
+        "tier": "rare",
+        "aliases": [
+          "use Python to compute"
+        ],
+        "detail": "Using a computer algebra system or numeric solver (e.g. Python/SymPy, GeoGebra) to verify or discover the result."
+      }
+    ],
+    "named-classic-optimization-problem": [
+      {
+        "canonical": "Least Squares",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Minimizing the sum of squared residuals to fit a model, a foundational optimization problem in statistics and numerical analysis."
+      },
+      {
+        "canonical": "Kepler Conjecture",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The sphere-packing problem asserting that no arrangement of equal spheres fills space more densely than the face-centered cubic packing."
+      },
+      {
+        "canonical": "Sphere Packing Problem",
+        "tier": "schooler",
+        "aliases": [
+          "sphere packing"
+        ],
+        "detail": "The optimization problem of arranging non-overlapping spheres to maximize the fraction of space they occupy."
+      },
+      {
+        "canonical": "Tammes Problem",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "Maximizing the minimum pairwise distance among N points on a sphere, the spherical code / packing problem."
+      },
+      {
+        "canonical": "Apollonius Problem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Constructing a circle tangent to three given circles, a classical geometric problem with optimization variants."
+      }
+    ],
+    "named-olympiad-nt-object": [
+      {
+        "canonical": "p-adic Numbers",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The completion of the rationals under the p-adic absolute value, forming a field Q_p central to modern number theory."
+      },
+      {
+        "canonical": "Fundamental Theorem of Arithmetic",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Every integer greater than 1 factors uniquely into primes up to ordering."
+      },
+      {
+        "canonical": "Mersenne Prime",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A prime of the form 2^p − 1, tied to perfect numbers and Lucas-Lehmer testing."
+      }
+    ],
+    "named-circle-geometry-object": [
+      {
+        "canonical": "Inscribed Angle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "An angle formed by two chords meeting at a point on the circle, equal to half the intercepted arc."
+      },
+      {
+        "canonical": "Central Angle",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "An angle whose vertex is the circle's center, subtending an arc equal in measure to the angle."
+      },
+      {
+        "canonical": "Cyclic Quadrilateral",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A quadrilateral whose four vertices all lie on a single circle, with opposite angles supplementary."
+      },
+      {
+        "canonical": "Point of Tangency",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The single point where a tangent line touches the circle."
+      }
+    ],
+    "named-classic-math-misconception-surprise": [
+      {
+        "canonical": "Sum of Natural Numbers = -1/12",
+        "tier": "rare",
+        "aliases": [
+          "sum of all natural numbers -1/12"
+        ],
+        "detail": "Ramanujan/analytic continuation assigns 1+2+3+... = -1/12, a famous counterintuitive result often misstated as ordinary summation."
+      },
+      {
+        "canonical": "Cantor's Diagonal Argument",
+        "tier": "schooler",
+        "aliases": [
+          "there are more reals than rationals"
+        ],
+        "detail": "Cantor's diagonalization proves the reals are uncountable, so strictly more numerous than the rationals."
+      },
+      {
+        "canonical": "Harmonic Series Diverges",
+        "tier": "schooler",
+        "aliases": [
+          "the sum of 1/n diverges"
+        ],
+        "detail": "The sum 1 + 1/2 + 1/3 + ... diverges despite its terms tending to zero, a classic counterintuitive fact."
+      },
+      {
+        "canonical": "Evens Equinumerous with Naturals",
+        "tier": "schooler",
+        "aliases": [
+          "there are as many even numbers as natural numbers"
+        ],
+        "detail": "The even numbers can be put in bijection with all naturals, so they have the same cardinality."
+      }
+    ],
+    "named-famous-proof": [
+      {
+        "canonical": "Prime Number Theorem Proof",
+        "tier": "rare",
+        "aliases": [
+          "proof of the prime number theorem"
+        ],
+        "detail": "Hadamard and de la Vallée Poussin independently proved in 1896 that π(x) ~ x/ln x using complex analysis and the non-vanishing of ζ(s) on Re(s)=1."
+      },
+      {
+        "canonical": "Cantor-Bernstein-Schröder Theorem Proof",
+        "tier": "schooler",
+        "aliases": [
+          "Cantor-Bernstein-Schroeder theorem proof"
+        ],
+        "detail": "The theorem that injections A→B and B→A yield a bijection A→B, proved independently by Cantor, Bernstein, and Schröder in the late 19th century."
+      },
+      {
+        "canonical": "Riemann's Proof of the Functional Equation",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "Riemann's 1859 memoir derived the functional equation for ζ(s) via the theta-function and Mellin transform, establishing analytic continuation."
+      }
+    ],
+    "named-math-fallacy": [
+      {
+        "canonical": "1=2 Proof",
+        "tier": "schooler",
+        "aliases": [
+          "false proof that 1=0"
+        ],
+        "detail": "A classic invalid algebra proof that concludes 1=2 (or 1=0) by secretly dividing by zero or making an illegal algebraic step."
+      },
+      {
+        "canonical": "Sunk Cost Fallacy",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Continuing an endeavor because of already-invested resources rather than expected future value."
+      },
+      {
+        "canonical": "d'Alembert's Fallacy",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The mistaken belief that after a run of one outcome in fair coin flips the opposite outcome becomes more likely, an early form of the gambler's fallacy."
+      }
+    ],
+    "named-game-theory-concept": [
+      {
+        "canonical": "Brouwer Fixed Point Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Every continuous function from a compact convex set to itself has a fixed point; it underlies the existence proof of Nash equilibria."
+      },
+      {
+        "canonical": "Hex Theorem",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "In the game of Hex on a rhombus board, exactly one player must win, a result equivalent to the Brouwer fixed point theorem and the no-draw property of Hex."
+      }
+    ],
+    "famous-math-institution": [
+      {
+        "canonical": "Institut Henri Poincaré",
+        "tier": "rare",
+        "aliases": [
+          "IHP"
+        ],
+        "detail": "A major Paris research institute for mathematics and theoretical physics, home to the Poincaré seminars and a well-known center for mathematical research."
+      }
+    ],
+    "famous-math-book": [
+      {
+        "canonical": "Calculus Made Easy",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Silvanus P. Thompson's 1910 classic introducing calculus in an intuitive, informal style."
+      },
+      {
+        "canonical": "Algebra (Gelfand)",
+        "tier": "rare",
+        "aliases": [
+          "Algebra by Gelfand"
+        ],
+        "detail": "Israel Gelfand and Alexander Shen's problem-oriented algebra text, prized for olympiad-style insight."
+      },
+      {
+        "canonical": "Zero: The Biography of a Dangerous Idea",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Charles Seife's popular history of the number zero and its conceptual controversies."
+      }
+    ],
+    "famous-math-media": [
+      {
+        "canonical": "Art of Problem Solving",
+        "tier": "schooler",
+        "aliases": [
+          "AoPS"
+        ],
+        "detail": "Art of Problem Solving is a well-known math education company and online community whose forums and resources are central to olympiad training."
+      }
+    ],
+    "combinatorial-object": [
+      {
+        "canonical": "Multiset",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "A multiset is a collection allowing repeated elements, a basic combinatorial object counted by multinomial coefficients."
+      },
+      {
+        "canonical": "Cycle (graph)",
+        "tier": "schooler",
+        "aliases": [
+          "cycle"
+        ],
+        "detail": "A cycle is a closed path graph, a fundamental structure counted in combinatorics (e.g. cyclic permutations, cycle covers)."
+      },
+      {
+        "canonical": "Path (graph)",
+        "tier": "plankton",
+        "aliases": [
+          "path"
+        ],
+        "detail": "A path is a graph whose vertices form a linear sequence of edges, a basic combinatorial structure."
+      }
+    ],
+    "triangle-line-circle": [
+      {
+        "canonical": "Newton Line",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The line through the midpoints of the three diagonals of a complete quadrilateral; in a triangle context it is the Newton line of the complete quadrilateral formed by the sides and a cevian."
+      },
+      {
+        "canonical": "Lucas Circle",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "A named circle associated with a triangle, related to the Lucas cubic and the pedal circles of points on it."
+      },
+      {
+        "canonical": "Oppenheim Line",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "A named line of the triangle studied by A. Oppenheim, associated with perpendicularity conditions among cevians."
+      }
+    ],
+    "math-camp-directors-and-coaches": [
+      {
+        "canonical": "Arthur Engel",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "German olympiad coach and author of 'Problem-Solving Strategies', a canonical olympiad training text."
+      },
+      {
+        "canonical": "Imre Leader",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Cambridge mathematician who has long served as a UK IMO team leader and coach."
+      },
+      {
+        "canonical": "Béla Bollobás",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Hungarian-British combinatorialist who coached and mentored olympiad students, including a young Terence Tao."
+      },
+      {
+        "canonical": "Alexander Soifer",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Founder and director of the University of Colorado at Colorado Springs Mathematical Olympiad program and its annual olympiad."
+      },
+      {
+        "canonical": "Dmitri Fomin",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "Russian olympiad coach and co-author of the classic 'Mathematical Circles (Russian Experience)'."
+      },
+      {
+        "canonical": "Lê Hải Châu",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "Vietnamese olympiad coach and long-time leader/coach of Vietnam's IMO team."
+      }
+    ],
+    "cauchy-fe": [
+      {
+        "canonical": "Nonnegative on an interval",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "If an additive function is nonnegative on some interval, it is bounded below there, forcing linearity."
+      },
+      {
+        "canonical": "Has a point of continuity",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "An additive function continuous at even one point is continuous everywhere, hence linear."
+      }
+    ],
+    "triangle-center": [
+      {
+        "canonical": "Orthocentroidal Circle Center",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The center of the orthocentroidal circle, the circle with diameter joining the orthocenter and centroid, is Kimberling center X(381)."
+      },
+      {
+        "canonical": "Stevanović Point",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The Stevanović point is a named Kimberling triangle center (X(1132)) associated with the first Brocard triangle."
+      }
+    ],
+    "proof-technique": [
+      {
+        "canonical": "Proof by cases",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Splitting the problem into exhaustive cases and proving each separately."
+      },
+      {
+        "canonical": "Symmetry",
+        "tier": "schooler",
+        "aliases": [
+          "Symmetry argument",
+          "Exploiting symmetry"
+        ],
+        "detail": "Using symmetry of the configuration to reduce cases or WLOG-assume orderings."
+      }
+    ],
+    "famous-geometric-construction": [
+      {
+        "canonical": "Morley's Trisector Theorem",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The three points where adjacent angle trisectors of a triangle meet form an equilateral triangle, a classic result tied to trisection."
+      },
+      {
+        "canonical": "Construct sqrt(2)",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The diagonal of a unit square gives a segment of length sqrt(2), a standard straightedge-and-compass construction."
+      },
+      {
+        "canonical": "Gauss-Wantzel Theorem",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A regular n-gon is constructible iff n is a power of 2 times a product of distinct Fermat primes, characterizing constructible polygons."
+      }
+    ],
+    "combinatorics-counting-technique": [
+      {
+        "canonical": "Bertrand's Ballot Theorem",
+        "tier": "rare",
+        "aliases": [
+          "ballot problem"
+        ],
+        "detail": "Counts lattice paths where one candidate stays strictly ahead throughout, via the reflection principle."
+      },
+      {
+        "canonical": "Constructive Counting",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Counting by building each object uniquely through a sequence of choices, multiplying the number of options at each step."
+      }
+    ],
+    "named-classic-math-fallacy-or-trap": [
+      {
+        "canonical": "Proof that 1 = 2",
+        "tier": "schooler",
+        "aliases": [
+          "Proof that 2=1"
+        ],
+        "detail": "The classic fake proof that 1 = 2, usually via a hidden division by zero or an invalid algebraic step."
+      },
+      {
+        "canonical": "Proof that 0 = 1",
+        "tier": "schooler",
+        "aliases": [
+          "Proof 0=1"
+        ],
+        "detail": "A fake proof that 0 = 1, typically relying on a concealed division by zero or an illegal operation."
+      },
+      {
+        "canonical": "1 + 1 = 3",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The deliberately absurd false equation 1 + 1 = 3, a common joke trap rather than a genuine proof."
+      },
+      {
+        "canonical": "Dropped minus sign",
+        "tier": "plankton",
+        "aliases": [
+          "Missing minus sign"
+        ],
+        "detail": "A frequent student error of losing a negative sign during algebraic manipulation, producing a wrong result."
+      },
+      {
+        "canonical": "Infinity minus infinity",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The indeterminate form ∞ − ∞, which is not zero and requires careful limiting analysis."
+      }
+    ],
+    "named-math-textbook-series": [
+      {
+        "canonical": "Euclidean Geometry in Mathematical Olympiads",
+        "tier": "rare",
+        "aliases": [
+          "EGMO book"
+        ],
+        "detail": "Evan Chen's EGMO is a standard MAA problem book on olympiad geometry."
+      },
+      {
+        "canonical": "Engel, Problem-Solving Strategies",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Arthur Engel's Springer book is a classic olympiad problem-solving text."
+      },
+      {
+        "canonical": "Titu Andreescu",
+        "tier": "schooler",
+        "aliases": [
+          "Andreescu"
+        ],
+        "detail": "Prolific olympiad author and founder of XYZ Press."
+      },
+      {
+        "canonical": "Mathematical Circles (Russian Experience)",
+        "tier": "schooler",
+        "aliases": [
+          "Mathematical Circles"
+        ],
+        "detail": "Fomin–Genkin–Itskov's classic AMS book on math circle problem solving."
+      },
+      {
+        "canonical": "Prasolov",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "V. V. Prasolov authored influential olympiad geometry and problems books (MCCME/AMS)."
+      },
+      {
+        "canonical": "104 Number Theory Problems",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Andreescu–Andrica–Feng collection of olympiad number theory problems."
+      },
+      {
+        "canonical": "Putnam and Beyond",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Gelca–Andreescu's Springer problem book for Putnam and olympiad training."
+      },
+      {
+        "canonical": "Problems from the Book",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Andreescu–Dospinescu's XYZ Press collection of hard olympiad problems."
+      },
+      {
+        "canonical": "Vilenkin",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "N. Ya. Vilenkin authored classic combinatorial and popular math texts."
+      },
+      {
+        "canonical": "IMO Compendium",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Djukić–Janković–Matć–Petrović's comprehensive collection of all IMO problems."
+      },
+      {
+        "canonical": "Gelfand",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "I. M. Gelfand authored influential correspondence-school and olympiad math texts."
+      }
+    ],
+    "classic-math-puzzle": [
+      {
+        "canonical": "Einstein's Riddle",
+        "tier": "schooler",
+        "aliases": [
+          "Zebra Puzzle"
+        ],
+        "detail": "A classic logic puzzle in which solvers deduce who owns the fish (or zebra) from a set of positional clues about five houses."
+      },
+      {
+        "canonical": "Two Envelopes Problem",
+        "tier": "rare",
+        "aliases": [
+          "Exchange Paradox"
+        ],
+        "detail": "A probability puzzle where swapping envelopes seems advantageous by symmetry, exposing subtle flaws in expected-value reasoning."
+      },
+      {
+        "canonical": "Sleeping Beauty Problem",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A self-location probability puzzle about a subject awakened once or twice depending on a coin flip, with disputed answers 1/2 and 1/3."
+      }
+    ],
+    "named-classic-cs-discrete-math-concept": [
+      {
+        "canonical": "Boolean Satisfiability (SAT)",
+        "tier": "schooler",
+        "aliases": [
+          "Boolean satisfiability",
+          "SAT"
+        ],
+        "detail": "The problem of deciding whether a Boolean formula has an assignment making it true; the canonical NP-complete problem."
+      },
+      {
+        "canonical": "Traveling Salesman Problem",
+        "tier": "schooler",
+        "aliases": [
+          "traveling salesman"
+        ],
+        "detail": "Find the shortest tour visiting every city once and returning to start; a classic NP-hard optimization problem."
+      },
+      {
+        "canonical": "Hamiltonian Path",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A path in a graph visiting every vertex exactly once; deciding its existence is NP-complete."
+      },
+      {
+        "canonical": "Eulerian Circuit",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A closed walk traversing every edge of a graph exactly once, characterized by all vertices having even degree and connectivity."
+      }
+    ],
+    "named-classic-machine-learning-math": [
+      {
+        "canonical": "Vanishing Gradient Problem",
+        "tier": "schooler",
+        "aliases": [
+          "vanishing gradient"
+        ],
+        "detail": "In deep networks, repeated multiplication of small gradients during backpropagation causes gradients to shrink toward zero, stalling learning in early layers."
+      }
+    ],
+    "named-calculus-theorem": [
+      {
+        "canonical": "Cauchy-Schwarz Inequality",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "States that |⟨u,v⟩| ≤ ‖u‖‖v‖ in any inner product space, a cornerstone inequality used throughout real analysis and calculus."
+      }
+    ],
+    "olympiad-book-author": [
+      {
+        "canonical": "Geoff Smith",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "British olympiad author, co-author of 'Topics in Combinatorics' and a UK IMO team leader/coach."
+      },
+      {
+        "canonical": "UKMT",
+        "tier": "schooler",
+        "aliases": [
+          "United Kingdom Mathematics Trust"
+        ],
+        "detail": "UK body producing olympiad training materials and the BMO/IMO selection papers."
+      },
+      {
+        "canonical": "Kalva",
+        "tier": "deep_cut",
+        "aliases": [
+          "Kalva archive",
+          "John Scholes Kalva"
+        ],
+        "detail": "John Scholes' Kalva archive of olympiad problems, a classic early online problem collection."
+      },
+      {
+        "canonical": "Andreescu & Feng",
+        "tier": "schooler",
+        "aliases": [
+          "Titu Andreescu and Zuming Feng"
+        ],
+        "detail": "Co-authors of 'Mathematical Olympiads' problem collections and 102/103/104 problem books."
+      }
+    ],
+    "named-classic-math-camp-or-program": [
+      {
+        "canonical": "Boston Math Circle",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A long-running math circle program in the Boston area offering enrichment for interested K-12 students."
+      }
+    ],
+    "named-classic-math-law-axiom": [
+      {
+        "canonical": "Order of Operations",
+        "tier": "plankton",
+        "aliases": [
+          "PEMDAS"
+        ],
+        "detail": "A conventional precedence rule (parentheses, exponents, multiplication/division, addition/subtraction) governing evaluation of arithmetic expressions."
+      },
+      {
+        "canonical": "Fundamental Theorem of Algebra",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Every nonconstant polynomial with complex coefficients has at least one complex root, hence factors completely over the complex numbers."
+      }
+    ],
+    "famous-olympiad-problem": [
+      {
+        "canonical": "The Devil's Problem",
+        "tier": "rare",
+        "aliases": [
+          "Devil's Problem"
+        ],
+        "detail": "A nickname for IMO 2007 Problem 6, considered one of the hardest IMO problems ever posed."
+      }
+    ],
+    "named-classic-math-mean-or-ratio": [
+      {
+        "canonical": "Cauchy Mean",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The Cauchy mean of a and b is (a-b)/(ln a - ln b) for positive a≠b, a classic named mean between geometric and arithmetic means."
+      },
+      {
+        "canonical": "Pythagorean Mean",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "One of the three classical means—arithmetic, geometric, and harmonic—traditionally attributed to the Pythagorean school."
+      }
+    ],
+    "named-classic-geometry-criterion": [
+      {
+        "canonical": "CPCTC",
+        "tier": "plankton",
+        "aliases": [
+          "Corresponding Parts of Congruent Triangles are Congruent"
+        ],
+        "detail": "After proving two triangles congruent, their corresponding parts (sides and angles) are congruent."
+      },
+      {
+        "canonical": "SSA is not a congruence criterion",
+        "tier": "plankton",
+        "aliases": [
+          "SSA is not valid",
+          "SSA does not prove congruence"
+        ],
+        "detail": "Two sides and a non-included angle do not generally determine a unique triangle, so SSA fails as a congruence criterion (the ambiguous case)."
+      }
+    ],
+    "named-algebraic-identity": [
+      {
+        "canonical": "Completing the Square",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Rewriting ax²+bx+c as a(x+b/2a)²+(c−b²/4a) to solve quadratics and derive the vertex form."
+      },
+      {
+        "canonical": "Cyclotomic Factorization",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Factoring xⁿ−1 into a product of cyclotomic polynomials Φ_d(x) over the divisors d of n."
+      },
+      {
+        "canonical": "Roots of Unity Factorization",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Factoring xⁿ−1 as ∏(x−ζᵏ) over the n-th roots of unity ζᵏ."
+      }
+    ],
+    "named-classic-number-representation": [
+      {
+        "canonical": "Positional Notation",
+        "tier": "plankton",
+        "aliases": [
+          "place-value notation"
+        ],
+        "detail": "A numeral system in which the value of each digit depends on its position, with each place representing a power of the base."
+      }
+    ],
+    "named-classic-math-instrument": [
+      {
+        "canonical": "Leibniz Wheel",
+        "tier": "rare",
+        "aliases": [
+          "Stepped Reckoner drum",
+          "Leibniz stepped drum"
+        ],
+        "detail": "A stepped drum gear invented by Leibniz enabling multiplication in mechanical calculators like the Stepped Reckoner."
+      }
+    ],
+    "named-conic-section-feature": [
+      {
+        "canonical": "Evolute",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The evolute of a conic is the locus of its centers of curvature, which for an ellipse is a related astroid-like curve."
+      }
+    ],
+    "named-classic-bash-geometry-formula": [
+      {
+        "canonical": "Two-Point Line Equation",
+        "tier": "plankton",
+        "aliases": [
+          "equation of a line two-point form"
+        ],
+        "detail": "The line through (x1,y1) and (x2,y2) satisfies (y−y1)(x2−x1)=(x−x1)(y2−y1)."
+      },
+      {
+        "canonical": "Heron's Formula",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Triangle area equals sqrt(s(s−a)(s−b)(s−c)) with semiperimeter s."
+      },
+      {
+        "canonical": "Menelaus's Theorem",
+        "tier": "schooler",
+        "aliases": [
+          "Menelaus theorem"
+        ],
+        "detail": "Points on the sides (or extensions) of a triangle are collinear iff the product of the directed side ratios equals −1."
+      },
+      {
+        "canonical": "Power of a Point",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "For a point P and circle, the product of directed distances along any secant equals OP²−R²."
+      },
+      {
+        "canonical": "General Conic Equation",
+        "tier": "schooler",
+        "aliases": [
+          "conic general equation"
+        ],
+        "detail": "Every conic has equation Ax²+Bxy+Cy²+Dx+Ey+F=0, classified by the discriminant B²−4AC."
+      }
+    ],
+    "named-graph": [
+      {
+        "canonical": "Paw Graph",
+        "tier": "schooler",
+        "aliases": [
+          "paw"
+        ],
+        "detail": "The paw graph is the four-vertex graph formed by a triangle with a pendant vertex attached to one of its vertices."
+      }
+    ],
+    "named-classic-number-theory-concept": [
+      {
+        "canonical": "Euclid's Lemma",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "If a prime p divides ab, then p divides a or p divides b."
+      },
+      {
+        "canonical": "Infinitude of Primes",
+        "tier": "plankton",
+        "aliases": [
+          "Euclid's theorem"
+        ],
+        "detail": "There are infinitely many primes, proved by Euclid via contradiction."
+      },
+      {
+        "canonical": "Diophantine Equation",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "An equation requiring integer solutions, such as ax+by=c or Pell's equation."
+      },
+      {
+        "canonical": "Bertrand's Postulate",
+        "tier": "rare",
+        "aliases": [
+          "Bertrand-Chebyshev theorem"
+        ],
+        "detail": "For every n>1 there is a prime p with n<p<2n."
+      },
+      {
+        "canonical": "Möbius Function",
+        "tier": "schooler",
+        "aliases": [
+          "Mobius function",
+          "μ(n)"
+        ],
+        "detail": "Multiplicative function μ(n) equal to 0 if n has a squared prime factor, else (-1)^k for k distinct primes."
+      }
+    ],
+    "named-combinatorial-identity": [
+      {
+        "canonical": "Symmetry of Binomial Coefficients",
+        "tier": "plankton",
+        "aliases": [
+          "C(n,k)=C(n,n-k)",
+          "n choose k symmetry"
+        ],
+        "detail": "The binomial coefficient satisfies C(n,k)=C(n,n-k), reflecting that choosing k elements equals choosing which n-k to leave out."
+      },
+      {
+        "canonical": "Vandermonde Convolution",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The identity ∑_k C(m,k)C(n,r-k)=C(m+n,r) counts r-subsets of a union by splitting on how many come from each part."
+      }
+    ],
+    "named-classic-fe-polynomial-technique": [
+      {
+        "canonical": "Jensen's Inequality",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Convexity/concavity inequality relating f of an average to the average of f, often paired with Jensen's functional equation."
+      },
+      {
+        "canonical": "Substitute x = -x (Even/Odd Symmetry)",
+        "tier": "plankton",
+        "aliases": [
+          "setting x to -x",
+          "P(x) = P(-x)"
+        ],
+        "detail": "Plugging in x = -x to exploit even/odd symmetry or relate f(x) and f(-x)."
+      },
+      {
+        "canonical": "Simon's Favorite Factoring Trick",
+        "tier": "schooler",
+        "aliases": [
+          "SFFT"
+        ],
+        "detail": "Rewriting xy + ax + by + c as (x+b)(y+a) - ab + c to factor Diophantine equations."
+      },
+      {
+        "canonical": "Ravi Substitution",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Setting a = y+z, b = z+x, c = x+y for triangle sides to convert geometric inequalities into algebraic ones."
+      }
+    ],
+    "named-graph-property": [
+      {
+        "canonical": "Flow Network",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A directed graph with edge capacities and source/sink nodes used to model and solve maximum-flow problems."
+      },
+      {
+        "canonical": "Degree Sequence",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The non-increasing list of vertex degrees of a graph, central to graphical-sequence characterization (Erdős–Gallai)."
+      }
+    ],
+    "named-classic-olympiad-problem-move": [
+      {
+        "canonical": "WLOG (Without Loss of Generality)",
+        "tier": "plankton",
+        "aliases": [
+          "WLOG"
+        ],
+        "detail": "Assume a symmetry or ordering so that only one representative case needs to be handled."
+      },
+      {
+        "canonical": "Pigeonhole Principle",
+        "tier": "plankton",
+        "aliases": [
+          "pigeonhole"
+        ],
+        "detail": "If more items than boxes are distributed, some box must contain at least two items."
+      },
+      {
+        "canonical": "Casework (Split into Cases)",
+        "tier": "plankton",
+        "aliases": [
+          "casework"
+        ],
+        "detail": "Partition the problem into exhaustive, mutually exclusive cases and handle each separately."
+      },
+      {
+        "canonical": "Homothety (Dilation)",
+        "tier": "schooler",
+        "aliases": [
+          "homothety"
+        ],
+        "detail": "Apply a center-and-ratio scaling map that preserves angles and sends lines to parallel lines."
+      },
+      {
+        "canonical": "Cauchy-Schwarz Inequality",
+        "tier": "schooler",
+        "aliases": [
+          "Cauchy-Schwarz"
+        ],
+        "detail": "Use (sum a_i b_i)^2 <= (sum a_i^2)(sum b_i^2) to bound a sum of products."
+      }
+    ],
+    "named-classic-coordinate-vector-concept": [
+      {
+        "canonical": "Angle Between Two Vectors",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The angle θ between vectors a and b satisfies cos θ = (a·b)/(|a||b|)."
+      },
+      {
+        "canonical": "Centroid Formula",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The centroid of a triangle with vertices (x₁,y₁),(x₂,y₂),(x₃,y₃) is ((x₁+x₂+x₃)/3,(y₁+y₂+y₃)/3)."
+      },
+      {
+        "canonical": "Triangle Area by Determinant",
+        "tier": "schooler",
+        "aliases": [
+          "Area of triangle using determinants"
+        ],
+        "detail": "The area of a triangle with vertices (x₁,y₁),(x₂,y₂),(x₃,y₃) equals ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)|."
+      },
+      {
+        "canonical": "Collinearity Condition",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Three points are collinear iff the determinant of their homogeneous coordinate matrix vanishes (equivalently, the triangle area is zero)."
+      }
+    ],
+    "named-classic-vector-or-3d-geometry-concept": [
+      {
+        "canonical": "Solid of Revolution",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A 3D solid formed by rotating a planar region about an axis, such as a cylinder, cone, or torus."
+      },
+      {
+        "canonical": "Line of Intersection of Two Planes",
+        "tier": "schooler",
+        "aliases": [
+          "Line of intersection"
+        ],
+        "detail": "The unique line shared by two non-parallel planes, whose direction is the cross product of their normals."
+      }
+    ],
+    "named-cryptography-concept": [
+      {
+        "canonical": "Bacon's Cipher",
+        "tier": "rare",
+        "aliases": [
+          "Baconian cipher"
+        ],
+        "detail": "A steganographic substitution cipher by Francis Bacon encoding letters as 5-bit patterns of two typefaces."
+      },
+      {
+        "canonical": "Vernam Cipher",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Gilbert Vernam's additive stream cipher using XOR of plaintext with a key tape, the basis of the one-time pad."
+      }
+    ],
+    "named-complex-concept": [
+      {
+        "canonical": "Morera's Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A continuous function on a domain whose integral over every closed triangle vanishes is holomorphic there."
+      },
+      {
+        "canonical": "Harmonic Function",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A twice-differentiable function with zero Laplacian; real and imaginary parts of holomorphic functions are harmonic."
+      }
+    ],
+    "named-famous-number-in-math-culture": [
+      {
+        "canonical": "9000",
+        "tier": "schooler",
+        "aliases": [
+          "over 9000"
+        ],
+        "detail": "The 'over 9000' meme number from Dragon Ball, widely referenced in math/nerd internet culture as an iconic large-sounding integer."
+      }
+    ],
+    "named-number-class": [
+      {
+        "canonical": "Pseudoprime",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A composite number that passes a primality test it is not actually prime for, such as a Fermat pseudoprime satisfying a^(n-1) ≡ 1 mod n."
+      },
+      {
+        "canonical": "Practical Number",
+        "tier": "rare",
+        "aliases": [
+          "practical"
+        ],
+        "detail": "A positive integer n such that every integer from 1 to n can be expressed as a sum of distinct divisors of n."
+      }
+    ],
+    "named-classic-mental-math-trick-puzzle": [
+      {
+        "canonical": "Finger Multiplication by 9",
+        "tier": "plankton",
+        "aliases": [
+          "Multiplying by 9 with fingers"
+        ],
+        "detail": "A finger-counting method where bending down the nth finger from the left reveals the tens and ones digits of 9×n."
+      },
+      {
+        "canonical": "Divisibility Rule of 13",
+        "tier": "schooler",
+        "aliases": [
+          "Divisibility by 13"
+        ],
+        "detail": "A number is divisible by 13 if repeatedly subtracting 9 times the last digit from the rest yields a multiple of 13."
+      },
+      {
+        "canonical": "Multiply by 5: Halve then Times 10",
+        "tier": "plankton",
+        "aliases": [
+          "Multiplying by 5 halve then times 10"
+        ],
+        "detail": "To multiply n by 5, compute n/2 and append a zero (i.e., 5n = 10·(n/2))."
+      },
+      {
+        "canonical": "Rule of Three",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A proportional-reasoning method for finding the fourth term of a proportion from three known values."
+      },
+      {
+        "canonical": "Doubling and Halving",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A multiplication shortcut that doubles one factor while halving the other to simplify the product."
+      }
+    ],
+    "named-large-number-name": [
+      {
+        "canonical": "Gazillion",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Gazillion is a well-known informal name for an indefinitely large number, though it lacks a precise mathematical definition."
+      },
+      {
+        "canonical": "Ackermann number",
+        "tier": "rare",
+        "aliases": [
+          "Ackermann"
+        ],
+        "detail": "The Ackermann numbers are a sequence defined via the Ackermann function, with the first few being 1, 4, 3↑↑↑3, and so on, producing enormous values."
+      },
+      {
+        "canonical": "10^80",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "10^80 is the estimated number of atoms in the observable universe, a famous named magnitude in physics."
+      }
+    ],
+    "named-famous-specific-graph": [
+      {
+        "canonical": "Rado Graph",
+        "tier": "rare",
+        "aliases": [
+          "Erdős–Rényi graph",
+          "random graph"
+        ],
+        "detail": "The Rado graph (also called the Erdős–Rényi graph) is the unique countably infinite random graph, characterized by the extension property."
+      },
+      {
+        "canonical": "Schläfli Graph",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "The Schläfli graph is the unique strongly regular graph with parameters (27,16,10,8), arising from the 27 lines on a cubic surface."
+      },
+      {
+        "canonical": "Crown Graph",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The crown graph is K_{n,n} minus a perfect matching, a well-known bipartite graph family."
+      },
+      {
+        "canonical": "Grid Graph",
+        "tier": "plankton",
+        "aliases": [
+          "lattice graph"
+        ],
+        "detail": "The grid graph is the Cartesian product of two path graphs, forming a rectangular lattice of vertices."
+      },
+      {
+        "canonical": "Petersen Family",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The Petersen family is the set of seven graphs obtained from the Petersen graph by Y-Δ and Δ-Y transformations, central to graph minor theory."
+      }
+    ],
+    "named-modular-arithmetic-concept": [
+      {
+        "canonical": "Order of an Element Modulo n",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The smallest positive k such that a^k ≡ 1 (mod n), for a coprime to n; it divides φ(n)."
+      },
+      {
+        "canonical": "Least Nonnegative Residue",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The unique integer in {0,1,...,n-1} congruent to a given integer modulo n."
+      }
+    ],
+    "named-famous-math-conjecture-proved": [
+      {
+        "canonical": "Robbins Conjecture",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Every finite Robbins algebra (satisfying commutativity and the Robbins identity) is a Boolean algebra, proved by McCune in 1996 via automated theorem proving."
+      },
+      {
+        "canonical": "Kervaire Invariant Problem",
+        "tier": "deep_cut",
+        "aliases": [
+          "Kervaire invariant one problem"
+        ],
+        "detail": "The Kervaire invariant is nonzero only in dimensions 2, 6, 14, 30, 62, and possibly 126, proved by Hill, Hopkins, and Ravenel in 2009."
+      }
+    ],
+    "named-set-operation-relation": [
+      {
+        "canonical": "Inclusion Relation",
+        "tier": "plankton",
+        "aliases": [
+          "inclusion"
+        ],
+        "detail": "The inclusion relation is the subset relation ⊆ on a collection of sets, a partial order."
+      }
+    ],
+    "named-famous-math-paradox": [
+      {
+        "canonical": "Twin Paradox",
+        "tier": "schooler",
+        "aliases": [
+          "the twin paradox"
+        ],
+        "detail": "In special relativity, a traveling twin returns younger than the stay-at-home twin, an apparent paradox resolved by the traveler's acceleration and change of reference frame."
+      },
+      {
+        "canonical": "Ship of Theseus",
+        "tier": "schooler",
+        "aliases": [
+          "the ship of Theseus"
+        ],
+        "detail": "A thought experiment asking whether an object whose every part has been replaced over time remains the same object."
+      },
+      {
+        "canonical": "Gambler's Fallacy",
+        "tier": "plankton",
+        "aliases": [
+          "the gambler's fallacy"
+        ],
+        "detail": "The mistaken belief that independent random events are self-correcting, so a past streak changes the probability of the next outcome."
+      },
+      {
+        "canonical": "Pascal's Wager",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Pascal's argument that rational self-interest favors believing in God because the expected payoff of belief is infinite while its cost is finite."
+      }
+    ],
+    "named-polynomial": [
+      {
+        "canonical": "Maclaurin Polynomial",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The Taylor polynomial of a function expanded about x=0, i.e. the truncated Maclaurin series."
+      },
+      {
+        "canonical": "Alexander Polynomial",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A knot/link invariant polynomial defined from the Alexander module of the knot complement."
+      }
+    ],
+    "named-matrix": [
+      {
+        "canonical": "Jordan Block",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A square matrix with a single eigenvalue on the diagonal and ones on the superdiagonal, the building block of Jordan normal form."
+      },
+      {
+        "canonical": "Totally Positive Matrix",
+        "tier": "rare",
+        "aliases": [
+          "totally positive"
+        ],
+        "detail": "A matrix all of whose minors are positive, a stronger condition than positive definiteness."
+      },
+      {
+        "canonical": "Elementary Matrix",
+        "tier": "schooler",
+        "aliases": [
+          "elementary"
+        ],
+        "detail": "A matrix obtained from the identity by a single elementary row operation, used to represent Gaussian elimination steps."
+      }
+    ],
+    "named-math-youtuber-or-communicator": [
+      {
+        "canonical": "Art of Problem Solving (AoPS)",
+        "tier": "schooler",
+        "aliases": [
+          "AoPS"
+        ],
+        "detail": "Richard Rusczyk's Art of Problem Solving is a major online math community and curriculum platform with olympiad-focused resources and forums."
+      }
+    ],
+    "named-olympiad-combo-technique": [
+      {
+        "canonical": "Adjacency Matrix",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Representing a graph by a 0-1 matrix whose entries record edges, enabling linear-algebra and eigenvalue techniques in combinatorics."
+      }
+    ],
+    "named-recurrence-sequence-type": [
+      {
+        "canonical": "Bounded Sequence",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A sequence whose terms all lie within some fixed finite interval, i.e. bounded above and below."
+      },
+      {
+        "canonical": "Mandelbrot Sequence",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The orbit sequence z_{n+1}=z_n^2+c used to define the Mandelbrot set, whose boundedness determines membership."
+      }
+    ],
+    "named-statistics-concept": [
+      {
+        "canonical": "Central Limit Theorem",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "States that the sampling distribution of the sample mean approaches normality as sample size grows, regardless of the population distribution."
+      },
+      {
+        "canonical": "Sample Proportion",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "The fraction of successes in a sample, p̂ = x/n, used to estimate the population proportion."
+      }
+    ],
+    "named-sequence": [
+      {
+        "canonical": "Lucky Numbers",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Integers surviving a sieve-like elimination process analogous to the sieve of Eratosthenes, beginning 1, 3, 7, 9, 13, 15, 21, ..."
+      },
+      {
+        "canonical": "Collatz Sequence",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "The orbit of an integer under the map n -> n/2 if even, 3n+1 if odd, conjectured to always reach 1."
+      }
+    ],
+    "named-classic-visual-math-proof": [
+      {
+        "canonical": "Ptolemy's Theorem Visual",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A cyclic quadrilateral diagram showing the product of diagonals equals the sum of products of opposite sides, often via a constructed similar triangle."
+      },
+      {
+        "canonical": "Pappus's Area Theorem",
+        "tier": "deep_cut",
+        "aliases": [
+          "Pappus area proof"
+        ],
+        "detail": "A generalization of the Pythagorean dissection to arbitrary parallelograms on two sides of a triangle, proved by shearing areas."
+      },
+      {
+        "canonical": "Euclid I.47 Windmill",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Euclid's classic figure for the Pythagorean theorem with squares on each side, whose tilted 'windmill' shape is dissected to show the two smaller squares equal the largest."
+      },
+      {
+        "canonical": "Sine Addition Formula Diagram",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A right-triangle construction showing sin(α+β)=sinα cosβ+cosα sinβ by projecting segments onto a rotated hypotenuse."
+      },
+      {
+        "canonical": "Gougu Theorem Diagram",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "The ancient Chinese 'Gougu' (3-4-5) right-triangle dissection, as in the Zhoubi Suanjing, proving the Pythagorean relation by rearranging four triangles."
+      }
+    ],
+    "olympiad-syllabus-topic": [
+      {
+        "canonical": "Sylow Theorems",
+        "tier": "deep_cut",
+        "aliases": [],
+        "detail": "Sylow's theorems on existence and conjugacy of p-subgroups, occasionally used in olympiad group-theory-flavored problems."
+      }
+    ],
+    "named-olympiad-exam-day-habit": [
+      {
+        "canonical": "Sharpener",
+        "tier": "plankton",
+        "aliases": [
+          "pencil sharpener"
+        ],
+        "detail": "A pencil sharpener is a standard exam-day tool for keeping pencils usable during a long contest."
+      },
+      {
+        "canonical": "Deep Breaths",
+        "tier": "plankton",
+        "aliases": [
+          "deep breathing"
+        ],
+        "detail": "Taking deep breaths is a common ritual to calm nerves before or during an olympiad."
+      },
+      {
+        "canonical": "Skip and Return",
+        "tier": "schooler",
+        "aliases": [
+          "skip and come back"
+        ],
+        "detail": "Skipping a stuck problem and returning to it later is a standard contest time-management habit."
+      },
+      {
+        "canonical": "No Phone",
+        "tier": "plankton",
+        "aliases": [
+          "leave phone away"
+        ],
+        "detail": "Keeping phones away or off is a standard exam-day habit to avoid distraction and rule violations."
+      },
+      {
+        "canonical": "Estimate Before Computing",
+        "tier": "rare",
+        "aliases": [
+          "estimate first"
+        ],
+        "detail": "Estimating an answer before computing is a slick habit for catching arithmetic or magnitude errors."
+      }
+    ],
+    "named-probability-concept": [
+      {
+        "canonical": "Ergodic Theorem",
+        "tier": "rare",
+        "aliases": [
+          "Birkhoff Ergodic Theorem"
+        ],
+        "detail": "States that time averages along almost every trajectory of an ergodic system equal the space average, underpinning Markov chain convergence."
+      },
+      {
+        "canonical": "Kolmogorov Axioms",
+        "tier": "schooler",
+        "aliases": [
+          "Probability Axioms"
+        ],
+        "detail": "The three foundational axioms (non-negativity, normalization, countable additivity) defining a probability measure."
+      },
+      {
+        "canonical": "Lindeberg-Feller CLT",
+        "tier": "deep_cut",
+        "aliases": [
+          "Lindeberg-Feller Central Limit Theorem"
+        ],
+        "detail": "A generalization of the central limit theorem giving necessary and sufficient Lindeberg conditions for triangular arrays of independent variables."
+      },
+      {
+        "canonical": "Ballot Problem",
+        "tier": "rare",
+        "aliases": [
+          "Bertrand's Ballot Problem"
+        ],
+        "detail": "Counts sequences where one candidate stays strictly ahead throughout counting, solved via the reflection principle."
+      }
+    ],
+    "olympiad-website": [
+      {
+        "canonical": "EGMO",
+        "tier": "schooler",
+        "aliases": [
+          "European Girls' Mathematical Olympiad"
+        ],
+        "detail": "The European Girls' Mathematical Olympiad, an international olympiad with its own official site and problem archive used by contestants."
+      },
+      {
+        "canonical": "Euclidean Geometry in Mathematical Olympiads",
+        "tier": "rare",
+        "aliases": [
+          "EGMO book",
+          "Evan Chen's EGMO book"
+        ],
+        "detail": "Evan Chen's well-known book on olympiad Euclidean geometry, widely referenced by contestants (distinct from the EGMO competition)."
+      }
+    ],
+    "olympiad-problem-solving-heuristic": [
+      {
+        "canonical": "Constructive vs Existence",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "Distinguishing whether a problem asks you to exhibit an explicit object versus merely prove one exists, which dictates the proof strategy."
+      },
+      {
+        "canonical": "Assume the Answer Exists",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "Proceeding by supposing the sought object or value exists and deriving its necessary properties, often to construct it or reach a contradiction."
+      }
+    ],
+    "named-symmetry-tiling": [
+      {
+        "canonical": "Truncated Square Tiling",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A semiregular Archimedean tiling of the plane by regular octagons and squares, with vertex configuration 4.8.8."
+      },
+      {
+        "canonical": "Kisrhombille Tiling",
+        "tier": "rare",
+        "aliases": [
+          "kisrhombille"
+        ],
+        "detail": "A dual of the trihexagonal tiling formed by dividing each rhombus of the rhombille tiling into two triangles, giving a 3.6.3.6 vertex figure."
+      },
+      {
+        "canonical": "Snub Square Tiling",
+        "tier": "schooler",
+        "aliases": [],
+        "detail": "A semiregular Archimedean tiling of the plane by equilateral triangles and squares with vertex configuration 3.3.4.3.4."
+      },
+      {
+        "canonical": "Floret Pentagonal Tiling",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "A monohedral tiling by congruent pentagons arranged in flower-like clusters of six around each vertex, a known pentagonal tiling type."
       }
     ]
   },
