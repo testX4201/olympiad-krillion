@@ -193,7 +193,7 @@ def step_render(exe):
         return result
     if rc != 0 or not result.get("ok"):
         raise RuntimeError("Blender job failed (rc=%s): %s" % (rc, str(result.get("error", ""))[-1500:]))
-    if not REPORT["steps"]["render"]["gpu_was_used"]:
+    if JOB.get("mode") != "export_blend" and not REPORT["steps"]["render"]["gpu_was_used"]:
         raise RuntimeError("render finished but the GPU was never busy")
     return result
 
