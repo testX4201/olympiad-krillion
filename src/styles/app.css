@@ -572,7 +572,7 @@ a { color: inherit; }
 [data-tier="rare"].ladder-tier { color: var(--tier-rare-fg); border-color: var(--tier-rare-bd); background: var(--tier-rare-bg); }
 [data-tier="deep_cut"].ladder-tier { color: var(--tier-deep_cut-fg); border-color: var(--tier-deep_cut-bd); background: var(--tier-deep_cut-bg); }
 [data-tier="krillion"].ladder-tier { color: var(--tier-krillion-fg); border-color: var(--tier-krillion-bd); background: var(--tier-krillion-bg); }
-.ladder-examples { flex: 1; color: var(--ink-secondary); font-size: 12.5px; line-height: 1.45; min-width: 0; }
+.ladder-examples { flex: 1; color: var(--ink-secondary); font-size: 12.5px; line-height: 1.45; min-width: 0; overflow-wrap: anywhere; }
 .ladder-count { font-family: var(--font-mono); font-size: 11px; color: var(--ink-muted); white-space: nowrap; }
 .your-pick {
   font-family: var(--font-mono); font-size: 9px; font-weight: 700; letter-spacing: 0.1em;

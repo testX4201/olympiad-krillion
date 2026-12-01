@@ -1571,6 +1571,52 @@ for p in PROMPTS:
             if a["tier"] == "too_clever":
                 a["tier"] = "schooler"
 
+# Apply explicit tierOverrides from swarm-additions.json (fixes theorem tier inversions like Poncelet vs Desargues)
+if swarm_path.exists():
+    swarm_ov = json.load(open(swarm_path)).get("tierOverrides", {})
+    pmap_ov = {p["id"]: p for p in PROMPTS}
+    for pid, cmap in swarm_ov.items():
+        p = pmap_ov.get(pid)
+        if not p:
+            continue
+        for a in p["answers"]:
+            if a["canonical"] in cmap:
+                a["tier"] = cmap[a["canonical"]]
+
+# Krillion Tier Pyramid Calibrator: fix inverted curated prompts where Trivial+Standard dominate (>50% of prompt)
+for p in PROMPTS:
+    if p.get("matchMode") in ("number", "person", "imo_code", "imosl_code", "usamo_code") or p.get("rule"):
+        continue
+    ans = p["answers"]
+    n = len(ans)
+    if n < 24:
+        continue
+    by_t = {t: [a for a in ans if a["tier"] == t] for t in ("plankton", "schooler", "rare", "deep_cut", "krillion")}
+    low_n = len(by_t["plankton"]) + len(by_t["schooler"])
+    if len(by_t["plankton"]) <= 8 and low_n <= int(0.50 * n) and len(by_t["rare"]) >= 5 and len(by_t["deep_cut"]) >= 4:
+        continue
+    # Smoothly shift overflow from the tail of plankton -> schooler -> rare -> deep_cut -> krillion
+    max_p = min(8, max(3, round(0.14 * n)))
+    max_s = min(30, max(7, round(0.28 * n)))
+    while len(by_t["plankton"]) > max_p:
+        item = by_t["plankton"].pop()
+        item["tier"] = "schooler"
+        by_t["schooler"].insert(0, item)
+    while len(by_t["schooler"]) > max_s:
+        item = by_t["schooler"].pop()
+        item["tier"] = "rare"
+        by_t["rare"].insert(0, item)
+    target_d = max(4, round(0.22 * n))
+    target_k = max(2, min(12, round(0.08 * n)))
+    while len(by_t["deep_cut"]) < target_d and len(by_t["rare"]) > max(5, round(0.25 * n)):
+        item = by_t["rare"].pop()
+        item["tier"] = "deep_cut"
+        by_t["deep_cut"].insert(0, item)
+    while len(by_t["krillion"]) < target_k and len(by_t["deep_cut"]) > 4:
+        item = by_t["deep_cut"].pop()
+        item["tier"] = "krillion"
+        by_t["krillion"].insert(0, item)
+
 # ---------------------------------------------------------------- assertions
 fails = []
 warns = []

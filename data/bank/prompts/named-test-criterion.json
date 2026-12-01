@@ -243,6 +243,221 @@
         "p-series"
       ],
       "detail": "Σ 1/n^p converges if and only if p > 1!"
+    },
+    {
+      "canonical": "Gauss's Test",
+      "tier": "rare",
+      "detail": "Refines ratio test using a bounded auxiliary sequence for convergence.",
+      "aliases": [
+        "Gauss Test",
+        "Gauss's convergence test"
+      ]
+    },
+    {
+      "canonical": "Bertrand's Test",
+      "tier": "deep_cut",
+      "detail": "Convergence test using logarithmic ratio refinement beyond Raabe.",
+      "aliases": [
+        "Bertrand Test",
+        "de Morgan and Bertrand's test"
+      ]
+    },
+    {
+      "canonical": "Kummer's Test",
+      "tier": "rare",
+      "detail": "General convergence test subsuming ratio and Raabe tests.",
+      "aliases": [
+        "Kummer Test",
+        "Kummer's convergence test"
+      ]
+    },
+    {
+      "canonical": "Ermakoff's Test",
+      "tier": "krillion",
+      "detail": "Convergence test for series with monotone decreasing positive terms.",
+      "aliases": [
+        "Ermakoff Test",
+        "Yermakov test"
+      ]
+    },
+    {
+      "canonical": "Cauchy's Root Test",
+      "tier": "schooler",
+      "detail": "Series converges if nth-root limit is below one.",
+      "aliases": [
+        "radical test"
+      ]
+    },
+    {
+      "canonical": "Schlömilch's Test",
+      "tier": "deep_cut",
+      "detail": "Generalizes Cauchy condensation using arbitrary increasing step function.",
+      "aliases": [
+        "Schlomilch test",
+        "Schlömilch condensation"
+      ]
+    },
+    {
+      "canonical": "Lucas Test",
+      "tier": "deep_cut",
+      "detail": "Primality test verifying factors of n+1 via Lucas sequences.",
+      "aliases": [
+        "Lucas primality test",
+        "Lucas criterion"
+      ]
+    },
+    {
+      "canonical": "Proth's Test",
+      "tier": "rare",
+      "detail": "Primality test for Proth numbers of form k·2^n+1.",
+      "aliases": [
+        "Proth test",
+        "Proth's theorem test"
+      ]
+    },
+    {
+      "canonical": "Lucas-Lehmer-Riesel Test",
+      "tier": "krillion",
+      "detail": "Extends Lucas-Lehmer to numbers of form k·2^n−1.",
+      "aliases": [
+        "LLR test",
+        "Riesel test"
+      ]
+    },
+    {
+      "canonical": "Brillhart-Lehmer-Selfridge Test",
+      "tier": "krillion",
+      "detail": "Primality proof using factorization of n−1 or n+1.",
+      "aliases": [
+        "BLS test",
+        "Brillhart-Lehmer-Selfridge"
+      ]
+    },
+    {
+      "canonical": "Adleman-Pomerance-Rumely Test",
+      "tier": "deep_cut",
+      "detail": "Deterministic primality test preceding AKS, cyclotomic-based.",
+      "aliases": [
+        "APR test",
+        "APRCL test"
+      ]
+    },
+    {
+      "canonical": "Euler-Jacobi Test",
+      "tier": "deep_cut",
+      "detail": "Primality criterion comparing power residue to Jacobi symbol.",
+      "aliases": [
+        "Euler-Jacobi criterion",
+        "Euler test"
+      ]
+    },
+    {
+      "canonical": "Lucas Pseudoprime Test",
+      "tier": "rare",
+      "detail": "Primality screening using Lucas sequences for probable primes.",
+      "aliases": [
+        "Lucas probable prime test",
+        "strong Lucas test"
+      ]
+    },
+    {
+      "canonical": "Frobenius Primality Test",
+      "tier": "deep_cut",
+      "detail": "Primality test using Frobenius endomorphism in polynomial rings.",
+      "aliases": [
+        "Frobenius test",
+        "Frobenius probable prime test"
+      ]
+    },
+    {
+      "canonical": "Elliptic Curve Primality Test",
+      "tier": "deep_cut",
+      "detail": "Proves primality using elliptic curve group orders.",
+      "aliases": [
+        "ECPP",
+        "Atkin-Morain ECPP"
+      ]
+    },
+    {
+      "canonical": "Cantor-Zassenhaus Test",
+      "tier": "deep_cut",
+      "detail": "Randomized algorithm factoring polynomials over finite fields.",
+      "aliases": [
+        "Cantor-Zassenhaus algorithm",
+        "CZ test"
+      ]
+    },
+    {
+      "canonical": "Berlekamp's Algorithm",
+      "tier": "rare",
+      "detail": "Factors polynomials over finite fields via linear algebra.",
+      "aliases": [
+        "Berlekamp algorithm",
+        "Berlekamp factorization"
+      ]
+    },
+    {
+      "canonical": "Rabin's Irreducibility Test",
+      "tier": "deep_cut",
+      "detail": "Tests polynomial irreducibility over finite fields via gcd conditions.",
+      "aliases": [
+        "Rabin irreducibility test",
+        "Rabin test"
+      ]
+    },
+    {
+      "canonical": "Schönemann's Criterion",
+      "tier": "deep_cut",
+      "detail": "Original form of Eisenstein irreducibility criterion by Schönemann.",
+      "aliases": [
+        "Schönemann criterion",
+        "Schoenemann criterion"
+      ]
+    },
+    {
+      "canonical": "Ore's Criterion",
+      "tier": "krillion",
+      "detail": "Irreducibility criterion using Newton polygon over p-adics.",
+      "aliases": [
+        "Ore criterion",
+        "Newton polygon criterion"
+      ]
+    },
+    {
+      "canonical": "Castelnuovo's Criterion",
+      "tier": "deep_cut",
+      "detail": "Rationality criterion for surfaces via vanishing plurigenera.",
+      "aliases": [
+        "Castelnuovo criterion",
+        "rationality criterion"
+      ]
+    },
+    {
+      "canonical": "Euler's Divisibility Criterion",
+      "tier": "deep_cut",
+      "detail": "Divisibility rule derived from modular residue of powers of ten.",
+      "aliases": [
+        "Euler divisibility rule",
+        "Euler criterion for divisibility"
+      ]
+    },
+    {
+      "canonical": "Zsigmondy's Theorem",
+      "tier": "rare",
+      "detail": "Primitive prime divisor existence for a^n−b^n sequences.",
+      "aliases": [
+        "Zsigmondy theorem",
+        "Bang-Zsigmondy theorem"
+      ]
+    },
+    {
+      "canonical": "Sylvester's Criterion",
+      "tier": "rare",
+      "detail": "Positive definiteness test via leading principal minors of matrix.",
+      "aliases": [
+        "Sylvester criterion",
+        "leading minors test"
+      ]
     }
   ]
 }

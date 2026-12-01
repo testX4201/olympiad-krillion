@@ -270,6 +270,184 @@
         "narayana constant"
       ],
       "detail": "Real root ψ ≈ 1.46557 of x³ = x² + 1 (growth rate of Narayana's cows sequence!)."
+    },
+    {
+      "canonical": "Cubic Mean",
+      "tier": "rare",
+      "detail": "Power mean with exponent three; cube root of mean cubes.",
+      "aliases": [
+        "cubic average",
+        "power mean p=3"
+      ]
+    },
+    {
+      "canonical": "Centroidal Mean",
+      "tier": "deep_cut",
+      "detail": "Two-thirds arithmetic plus one-third harmonic; a Pythagorean-style mean.",
+      "aliases": [
+        "centroidal",
+        "centroidal average"
+      ]
+    },
+    {
+      "canonical": "Geometric-Harmonic Mean",
+      "tier": "deep_cut",
+      "detail": "Iterated mean converging to a common limit faster than AGM.",
+      "aliases": [
+        "GHM"
+      ]
+    },
+    {
+      "canonical": "Heinz Mean",
+      "tier": "krillion",
+      "detail": "Parametrized family interpolating arithmetic and geometric means via power sums.",
+      "aliases": [
+        "Heinz means",
+        "Heinz average"
+      ]
+    },
+    {
+      "canonical": "Neuman-Sándor Mean",
+      "tier": "krillion",
+      "detail": "Defined via inverse hyperbolic sine; sits between geometric and arithmetic means.",
+      "aliases": [
+        "Neuman mean"
+      ]
+    },
+    {
+      "canonical": "Seiffert Mean",
+      "tier": "krillion",
+      "detail": "Ratio of difference to arctangent difference; a classical bivariate mean.",
+      "aliases": [
+        "Seiffert",
+        "Seiffert's mean"
+      ]
+    },
+    {
+      "canonical": "Toader Mean",
+      "tier": "krillion",
+      "detail": "Circular mean based on arc length; related to elliptic integrals.",
+      "aliases": [
+        "Toader",
+        "Toader's mean"
+      ]
+    },
+    {
+      "canonical": "Gini Mean",
+      "tier": "deep_cut",
+      "detail": "Parametrized family generalizing arithmetic and geometric means via power sums.",
+      "aliases": [
+        "Gini mean difference",
+        "Gini average"
+      ]
+    },
+    {
+      "canonical": "Muirhead Mean",
+      "tier": "deep_cut",
+      "detail": "Symmetric mean from monomial symmetric polynomials; used in majorization inequalities.",
+      "aliases": [
+        "Muirhead",
+        "symmetric mean"
+      ]
+    },
+    {
+      "canonical": "Maclaurin Mean",
+      "tier": "deep_cut",
+      "detail": "k-th root of elementary symmetric mean; decreasing in k.",
+      "aliases": [
+        "Maclaurin",
+        "Maclaurin's mean"
+      ]
+    },
+    {
+      "canonical": "Geometric Mean of Two Numbers",
+      "tier": "schooler",
+      "detail": "Square root of the product; the mean proportional.",
+      "aliases": [
+        "mean proportional",
+        "geometric average"
+      ]
+    },
+    {
+      "canonical": "Harmonic Mean of Two Numbers",
+      "tier": "schooler",
+      "detail": "Twice product over sum; reciprocal of arithmetic mean of reciprocals.",
+      "aliases": [
+        "harmonic average",
+        "subcontrary mean"
+      ]
+    },
+    {
+      "canonical": "Tribonacci Constant",
+      "tier": "deep_cut",
+      "detail": "Limit ratio of tribonacci numbers; root of x cubed equals x squared plus x plus one.",
+      "aliases": [
+        "tribonacci ratio"
+      ]
+    },
+    {
+      "canonical": "Euler's Number",
+      "tier": "rare",
+      "detail": "Base of natural logarithm; limit of (1+1/n)^n.",
+      "aliases": [
+        "e",
+        "Euler number",
+        "Napier's constant"
+      ]
+    },
+    {
+      "canonical": "Euler-Mascheroni Constant",
+      "tier": "deep_cut",
+      "detail": "Limit of harmonic number minus natural log; about 0.5772.",
+      "aliases": [
+        "gamma",
+        "Euler's constant",
+        "Euler-Mascheroni"
+      ]
+    },
+    {
+      "canonical": "Feigenbaum Constant",
+      "tier": "deep_cut",
+      "detail": "Universal ratio in period-doubling bifurcations; about 4.6692.",
+      "aliases": [
+        "Feigenbaum delta",
+        "Feigenbaum ratio"
+      ]
+    },
+    {
+      "canonical": "Khinchin's Constant",
+      "tier": "krillion",
+      "detail": "Almost-every real number's continued-fraction geometric mean; about 2.685.",
+      "aliases": [
+        "Khinchin constant",
+        "Khinchin"
+      ]
+    },
+    {
+      "canonical": "Lemniscate Constant",
+      "tier": "krillion",
+      "detail": "Ratio related to arc length of lemniscate; about 2.622.",
+      "aliases": [
+        "lemniscate",
+        "Gauss constant"
+      ]
+    },
+    {
+      "canonical": "Conway's Constant",
+      "tier": "krillion",
+      "detail": "Growth rate of look-and-say sequence; root of a degree-71 polynomial.",
+      "aliases": [
+        "Conway constant",
+        "look-and-say constant"
+      ]
+    },
+    {
+      "canonical": "Twin Prime Constant",
+      "tier": "deep_cut",
+      "detail": "Product over twin primes; about 0.66016.",
+      "aliases": [
+        "Brun's twin constant"
+      ]
     }
   ]
 }

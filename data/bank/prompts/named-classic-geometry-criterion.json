@@ -278,6 +278,211 @@
         "9th point criterion"
       ],
       "detail": "Any cubic passing through 8 of the 9 intersection points of two cubics MUST pass through the 9th!"
+    },
+    {
+      "canonical": "LL",
+      "tier": "rare",
+      "detail": "Leg-Leg congruence for right triangles via the included right angle.",
+      "aliases": [
+        "Leg-Leg",
+        "LL congruence",
+        "Leg Leg Theorem"
+      ]
+    },
+    {
+      "canonical": "HA",
+      "tier": "rare",
+      "detail": "Hypotenuse-Angle congruence for right triangles using AAS.",
+      "aliases": [
+        "Hypotenuse-Angle",
+        "HA congruence"
+      ]
+    },
+    {
+      "canonical": "LA",
+      "tier": "rare",
+      "detail": "Leg-Angle congruence for right triangles, an ASA variant.",
+      "aliases": [
+        "Leg-Angle",
+        "LA congruence"
+      ]
+    },
+    {
+      "canonical": "Hypotenuse-Leg Similarity",
+      "tier": "deep_cut",
+      "detail": "Proportional hypotenuse and leg imply right-triangle similarity.",
+      "aliases": [
+        "HL Similarity"
+      ]
+    },
+    {
+      "canonical": "Angle Bisector Theorem",
+      "tier": "rare",
+      "detail": "Bisector divides opposite side in ratio of adjacent sides.",
+      "aliases": [
+        "ABT",
+        "Bisector Ratio Theorem"
+      ]
+    },
+    {
+      "canonical": "Converse Angle Bisector Theorem",
+      "tier": "deep_cut",
+      "detail": "Side ratio equal to adjacent sides implies angle bisector.",
+      "aliases": [
+        "Converse ABT",
+        "Angle Bisector Converse Theorem"
+      ]
+    },
+    {
+      "canonical": "Basic Proportionality Theorem",
+      "tier": "rare",
+      "detail": "Line parallel to a side cuts the other two proportionally.",
+      "aliases": [
+        "BPT",
+        "Thales Theorem",
+        "Intercept Theorem"
+      ]
+    },
+    {
+      "canonical": "Converse BPT",
+      "tier": "deep_cut",
+      "detail": "Proportional division of two sides implies the line is parallel.",
+      "aliases": [
+        "Converse Thales",
+        "Converse Intercept Theorem"
+      ]
+    },
+    {
+      "canonical": "Law of Cosines",
+      "tier": "schooler",
+      "detail": "Relates side lengths to the cosine of the included angle.",
+      "aliases": [
+        "Cosine Rule",
+        "Al-Kashi Theorem"
+      ]
+    },
+    {
+      "canonical": "Law of Sines",
+      "tier": "schooler",
+      "detail": "Side-to-sine ratios equal twice the circumradius.",
+      "aliases": [
+        "Sine Rule",
+        "Sine Law"
+      ]
+    },
+    {
+      "canonical": "Stewart's Theorem",
+      "tier": "deep_cut",
+      "detail": "Relates cevian length to the divided base segments.",
+      "aliases": [
+        "Stewart Theorem",
+        "Cevian Length Formula"
+      ]
+    },
+    {
+      "canonical": "Apollonius's Theorem",
+      "tier": "rare",
+      "detail": "Median length from sides: sum of squares relation.",
+      "aliases": [
+        "Apollonius Theorem",
+        "Median Length Formula"
+      ]
+    },
+    {
+      "canonical": "Butterfly Theorem",
+      "tier": "deep_cut",
+      "detail": "Midpoint of a chord gives equal segments on crossing chords.",
+      "aliases": [
+        "Butterfly Criterion"
+      ]
+    },
+    {
+      "canonical": "Reim's Theorem",
+      "tier": "krillion",
+      "detail": "Parallel chords in two circles give collinear intersection points.",
+      "aliases": [
+        "Reim Theorem",
+        "Reim's Criterion"
+      ]
+    },
+    {
+      "canonical": "Miquel's Theorem",
+      "tier": "deep_cut",
+      "detail": "Four lines form four circles meeting at one Miquel point.",
+      "aliases": [
+        "Miquel Theorem"
+      ]
+    },
+    {
+      "canonical": "Simson Line Criterion",
+      "tier": "deep_cut",
+      "detail": "Point on circumcircle iff pedal feet are collinear.",
+      "aliases": [
+        "Simson Line",
+        "Wallace-Simson Line"
+      ]
+    },
+    {
+      "canonical": "Carnot's Theorem",
+      "tier": "krillion",
+      "detail": "Perpendicularity of three lines iff signed distances sum to zero.",
+      "aliases": [
+        "Carnot Theorem",
+        "Carnot Criterion"
+      ]
+    },
+    {
+      "canonical": "Gergonne's Theorem",
+      "tier": "krillion",
+      "detail": "Concurrency criterion via Ceva in trilinear coordinates.",
+      "aliases": [
+        "Gergonne Point Criterion"
+      ]
+    },
+    {
+      "canonical": "Desargues's Involution Theorem",
+      "tier": "krillion",
+      "detail": "Involution on a conic gives collinear paired intersections.",
+      "aliases": [
+        "Desargues Involution",
+        "Involution Criterion"
+      ]
+    },
+    {
+      "canonical": "Pappus's Hexagon Theorem",
+      "tier": "deep_cut",
+      "detail": "Two triples on lines give three collinear cross-intersections.",
+      "aliases": [
+        "Pappus Theorem",
+        "Pappus Line Criterion"
+      ]
+    },
+    {
+      "canonical": "Brianchon's Theorem",
+      "tier": "deep_cut",
+      "detail": "Main diagonals of a circumscribed hexagon are concurrent.",
+      "aliases": [
+        "Brianchon Theorem",
+        "Brianchon Criterion"
+      ]
+    },
+    {
+      "canonical": "Carnot's Concurrency Theorem",
+      "tier": "deep_cut",
+      "detail": "Product of ratios equals one iff cevians concur.",
+      "aliases": [
+        "Trig Ceva",
+        "Trigonometric Ceva"
+      ]
+    },
+    {
+      "canonical": "Van Aubel's Theorem",
+      "tier": "deep_cut",
+      "detail": "Squares on triangle sides give equal segments through vertex.",
+      "aliases": [
+        "Van Aubel Theorem",
+        "Van Aubel Criterion"
+      ]
     }
   ],
   "stripSuffixes": [

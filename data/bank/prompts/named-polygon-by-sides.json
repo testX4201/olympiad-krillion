@@ -249,6 +249,63 @@
       "aliases": [
         "googol-gon"
       ]
+    },
+    {
+      "canonical": "Enneacontagon",
+      "tier": "deep_cut",
+      "detail": "Polygon with ninety sides; enneaconta is Greek for ninety.",
+      "aliases": [
+        "90-gon",
+        "nonacontagon"
+      ]
+    },
+    {
+      "canonical": "Heptacontagon",
+      "tier": "deep_cut",
+      "detail": "Polygon with seventy sides; heptaconta is Greek for seventy.",
+      "aliases": [
+        "70-gon"
+      ]
+    },
+    {
+      "canonical": "Hexacontagon",
+      "tier": "deep_cut",
+      "detail": "Polygon with sixty sides; hexaconta is Greek for sixty.",
+      "aliases": [
+        "60-gon"
+      ]
+    },
+    {
+      "canonical": "Pentacontagon",
+      "tier": "deep_cut",
+      "detail": "Polygon with fifty sides; pentaconta is Greek for fifty.",
+      "aliases": [
+        "50-gon"
+      ]
+    },
+    {
+      "canonical": "Tetracontagon",
+      "tier": "deep_cut",
+      "detail": "Polygon with forty sides; tetraconta is Greek for forty.",
+      "aliases": [
+        "40-gon"
+      ]
+    },
+    {
+      "canonical": "Icosidigon",
+      "tier": "deep_cut",
+      "detail": "Polygon with twenty-two sides; icosi plus di plus gon.",
+      "aliases": [
+        "22-gon"
+      ]
+    },
+    {
+      "canonical": "Icosihenagon",
+      "tier": "deep_cut",
+      "detail": "Polygon with twenty-one sides; icosi plus hena plus gon.",
+      "aliases": [
+        "21-gon"
+      ]
     }
   ],
   "matchMode": "text"

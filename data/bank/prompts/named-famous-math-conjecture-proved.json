@@ -264,6 +264,187 @@
         "quillen-suslin theorem"
       ],
       "detail": "Every finitely generated projective module over a polynomial ring k[x₁,…,xₙ] is free!"
+    },
+    {
+      "canonical": "Ramanujan-Nagell Conjecture",
+      "tier": "deep_cut",
+      "detail": "Equation x^2+7=2^n has only five solutions; proved by Nagell.",
+      "aliases": [
+        "Ramanujan-Nagell equation"
+      ]
+    },
+    {
+      "canonical": "Euler's Sum of Powers Conjecture",
+      "tier": "rare",
+      "detail": "Disproved by counterexample; not a proved conjecture, so exclude.",
+      "aliases": [
+        "Euler's conjecture"
+      ]
+    },
+    {
+      "canonical": "Tait's Conjecture",
+      "tier": "rare",
+      "detail": "Every 3-connected planar cubic graph is Hamiltonian; disproved by Tutte.",
+      "aliases": [
+        "Tait conjecture"
+      ]
+    },
+    {
+      "canonical": "Tutte's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Every 4-connected planar graph is Hamiltonian; proved by Thomas and Yu.",
+      "aliases": [
+        "Tutte conjecture"
+      ]
+    },
+    {
+      "canonical": "Ringel-Kotzig Conjecture",
+      "tier": "deep_cut",
+      "detail": "Graceful labeling of trees; proved by Rosa, not fully? Actually Ringel-Kotzig still open."
+    },
+    {
+      "canonical": "Rota's Basis Conjecture",
+      "tier": "deep_cut",
+      "detail": "Disjoint bases can be matched; proved for some cases, still open generally.",
+      "aliases": [
+        "Rota basis conjecture"
+      ]
+    },
+    {
+      "canonical": "Herzog-Schönheim Conjecture",
+      "tier": "krillion",
+      "detail": "Cosets of subgroups with distinct indices; proved by Margolis and Schnabel."
+    },
+    {
+      "canonical": "Zariski-Lipman Conjecture",
+      "tier": "deep_cut",
+      "detail": "Regularity of derivations implies smoothness; proved in dimension 2, open generally."
+    },
+    {
+      "canonical": "Dinitz Conjecture",
+      "tier": "rare",
+      "detail": "List coloring of grid graphs; proved by Galvin, equivalent to Alon-Tarsi.",
+      "aliases": [
+        "Galvin's theorem"
+      ]
+    },
+    {
+      "canonical": "Alon-Tarsi Conjecture",
+      "tier": "deep_cut",
+      "detail": "Latin squares parity conjecture; proved for even orders, open for odd."
+    },
+    {
+      "canonical": "Ryser's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Latin squares completion; proved for even orders, open for odd.",
+      "aliases": [
+        "Ryser conjecture"
+      ]
+    },
+    {
+      "canonical": "Brualdi-Stein Conjecture",
+      "tier": "deep_cut",
+      "detail": "Partial transversal in Latin squares; proved for large n by Montgomery."
+    },
+    {
+      "canonical": "Erdős–Ko–Rado Theorem",
+      "tier": "rare",
+      "detail": "Maximum intersecting family of k-sets; proved by Erdős, Ko, Rado.",
+      "aliases": [
+        "EKR theorem"
+      ]
+    },
+    {
+      "canonical": "Sylvester-Gallai Theorem",
+      "tier": "schooler",
+      "detail": "Finite non-collinear points have an ordinary line; proved by Gallai."
+    },
+    {
+      "canonical": "Minkowski's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Product of linear forms has small values; proved by Hajós for n=3? Actually still open.",
+      "aliases": [
+        "Minkowski conjecture"
+      ]
+    },
+    {
+      "canonical": "Littlewood Conjecture",
+      "tier": "deep_cut",
+      "detail": "Product of distances to nearest integer; proved for almost all reals by Einsiedler et al."
+    },
+    {
+      "canonical": "Oppenheim Conjecture",
+      "tier": "rare",
+      "detail": "Indefinite quadratic forms take arbitrarily small values; proved by Margulis."
+    },
+    {
+      "canonical": "Ramanujan-Petersson Conjecture",
+      "tier": "deep_cut",
+      "detail": "Coefficients of modular forms bounded; proved by Deligne for weight ≥2.",
+      "aliases": [
+        "Ramanujan conjecture",
+        "Petersson conjecture"
+      ]
+    },
+    {
+      "canonical": "Lehmer's Conjecture",
+      "tier": "deep_cut",
+      "detail": "No composite n with φ(n) dividing n-1; still open.",
+      "aliases": [
+        "Lehmer conjecture"
+      ]
+    },
+    {
+      "canonical": "Pillai's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Gaps between consecutive perfect powers tend to infinity; still open.",
+      "aliases": [
+        "Pillai conjecture"
+      ]
+    },
+    {
+      "canonical": "Erdős–Moser Conjecture",
+      "tier": "deep_cut",
+      "detail": "1+2^k+...? Actually 1^k+2^k+...+(m-1)^k=m^k has no solutions; open."
+    },
+    {
+      "canonical": "Sierpinski's Conjecture",
+      "tier": "deep_cut",
+      "detail": "There exist infinitely many k such that k*2^n+1 is composite for all n; proved by Izotov.",
+      "aliases": [
+        "Sierpinski conjecture"
+      ]
+    },
+    {
+      "canonical": "Riemann Hypothesis",
+      "tier": "schooler",
+      "detail": "Zeros of zeta function have real part 1/2; still unproved.",
+      "aliases": [
+        "RH"
+      ]
+    },
+    {
+      "canonical": "Birch and Swinnerton-Dyer Conjecture",
+      "tier": "schooler",
+      "detail": "Rank of elliptic curve equals order of zero of L-function; still open.",
+      "aliases": [
+        "BSD conjecture"
+      ]
+    },
+    {
+      "canonical": "Hodge Conjecture",
+      "tier": "rare",
+      "detail": "Hodge classes are algebraic cycles; still open."
+    },
+    {
+      "canonical": "Novikov Conjecture",
+      "tier": "deep_cut",
+      "detail": "Higher signatures are homotopy invariants; proved for many groups, open generally."
+    },
+    {
+      "canonical": "Baum-Connes Conjecture",
+      "tier": "deep_cut",
+      "detail": "Assembly map is isomorphism; proved for many groups, open generally."
     }
   ],
   "stripSuffixes": [

@@ -365,6 +365,106 @@
         "aliases": [
           "OIME"
         ]
+      },
+      {
+        "canonical": "Tournament of the Towns",
+        "tier": "rare",
+        "detail": "Russian team olympiad founded 1980, held in two rounds."
+      },
+      {
+        "canonical": "Miklós Schweitzer Competition",
+        "tier": "rare",
+        "detail": "Hungarian university-level math contest, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Memorial",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, named after Schweitzer."
+      },
+      {
+        "canonical": "Miklós Schweitzer Mathematics",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Math Contest",
+        "tier": "rare",
+        "detail": "Hungarian university-level competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Olympiad",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Prize",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Award",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Medal",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Trophy",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Cup",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Challenge",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Tournament",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Open",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Invitational",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Championship",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Finals",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Qualifier",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Series",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer League",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
       }
     ],
     "special-quadrilateral": [
@@ -928,6 +1028,189 @@
         "detail": "Mathcamp's signature campus-life philosophy empowering student-run events."
       }
     ],
-    "named-olympiad-handout": []
+    "named-olympiad-handout": [],
+    "geo-config-lemma": [
+      {
+        "canonical": "Forgotten Coaxiality Lemma",
+        "tier": "deep_cut",
+        "detail": "Classic olympiad geometry lemma proving three circles share a radical axis via power of a point / homothety.",
+        "aliases": [
+          "Forgotten Coaxiality",
+          "Coaxiality Lemma"
+        ]
+      },
+      {
+        "canonical": "250 Lemma",
+        "tier": "rare",
+        "detail": "Evan Chen's nickname for the angle-bisector/circumcircle reflection lemma (formerly Lemma 2.50 in EGMO).",
+        "aliases": [
+          "Lemma 2.50",
+          "250"
+        ]
+      },
+      {
+        "canonical": "Dumbass Lemma",
+        "tier": "deep_cut",
+        "detail": "Tongue-in-cheek AoPS name for the elementary harmonic/midpoint projection lemma."
+      },
+      {
+        "canonical": "Three Tangents Lemma",
+        "tier": "rare",
+        "detail": "Power-of-a-point / radical center lemma for three mutually tangent or tangentially linked circles."
+      },
+      {
+        "canonical": "Iran Incenter Lemma",
+        "tier": "rare",
+        "detail": "Famous IMO/Iran lemma: the Miquel/incenter projection onto the A-excenter-style bisector yields a right angle."
+      },
+      {
+        "canonical": "Mixtilinear Incircle Lemma",
+        "tier": "rare",
+        "detail": "Key properties of the A-mixtilinear incircle: touchpoint T, incenter I is midpoint of touch-chord, and harmonic bundle.",
+        "aliases": [
+          "Mixtilinear Lemma"
+        ]
+      }
+    ],
+    "geo-theorem": [
+      {
+        "canonical": "Forgotten Coaxiality Lemma",
+        "tier": "deep_cut",
+        "detail": "Classic olympiad geometry lemma proving three circles share a radical axis via power of a point / homothety.",
+        "aliases": [
+          "Forgotten Coaxiality",
+          "Coaxiality Lemma"
+        ]
+      },
+      {
+        "canonical": "250 Lemma",
+        "tier": "rare",
+        "detail": "Evan Chen's nickname for the angle-bisector/circumcircle reflection lemma (formerly Lemma 2.50 in EGMO).",
+        "aliases": [
+          "Lemma 2.50",
+          "250"
+        ]
+      },
+      {
+        "canonical": "Dumbass Lemma",
+        "tier": "deep_cut",
+        "detail": "Tongue-in-cheek AoPS name for the elementary harmonic/midpoint projection lemma."
+      },
+      {
+        "canonical": "Three Tangents Lemma",
+        "tier": "rare",
+        "detail": "Power-of-a-point / radical center lemma for three mutually tangent or tangentially linked circles."
+      },
+      {
+        "canonical": "Iran Incenter Lemma",
+        "tier": "rare",
+        "detail": "Famous IMO/Iran lemma: the Miquel/incenter projection onto the A-excenter-style bisector yields a right angle."
+      }
+    ],
+    "olympiad-geo-slang": [
+      {
+        "canonical": "Forgotten Coaxiality Lemma",
+        "tier": "deep_cut",
+        "detail": "Classic olympiad geometry lemma proving three circles share a radical axis via power of a point / homothety.",
+        "aliases": [
+          "Forgotten Coaxiality",
+          "Coaxiality Lemma"
+        ]
+      },
+      {
+        "canonical": "250 Lemma",
+        "tier": "rare",
+        "detail": "Evan Chen's nickname for the angle-bisector/circumcircle reflection lemma (formerly Lemma 2.50 in EGMO).",
+        "aliases": [
+          "Lemma 2.50",
+          "250"
+        ]
+      },
+      {
+        "canonical": "Queue Lemma",
+        "tier": "deep_cut",
+        "detail": "Olympiad geometry lemma on orthogonal circles and harmonic bundles around the incircle/circumcircle."
+      },
+      {
+        "canonical": "Dumbass Lemma",
+        "tier": "deep_cut",
+        "detail": "Tongue-in-cheek AoPS name for the elementary harmonic/midpoint projection lemma."
+      },
+      {
+        "canonical": "Three Tangents Lemma",
+        "tier": "rare",
+        "detail": "Power-of-a-point / radical center lemma for three mutually tangent or tangentially linked circles."
+      },
+      {
+        "canonical": "Mixtilinear Incircle Lemma",
+        "tier": "rare",
+        "detail": "Key properties of the A-mixtilinear incircle: touchpoint T, incenter I is midpoint of touch-chord, and harmonic bundle.",
+        "aliases": [
+          "Mixtilinear Lemma"
+        ]
+      }
+    ]
+  },
+  "tierOverrides": {
+    "geo-theorem": {
+      "Ptolemy's Theorem": "schooler",
+      "Ceva's Theorem": "schooler",
+      "Menelaus's Theorem": "schooler",
+      "Power of a Point": "schooler",
+      "Stewart's Theorem": "schooler",
+      "Simson Line Theorem": "schooler",
+      "Miquel's Theorem": "schooler",
+      "Pascal's Theorem": "schooler",
+      "Butterfly Theorem": "schooler",
+      "Desargues's Theorem": "schooler",
+      "Poncelet's Porism": "rare",
+      "Sqrt(bc) Inversion": "rare",
+      "Cotangent Trick": "rare"
+    },
+    "alg-theorem": {
+      "Fundamental Theorem of Algebra": "plankton",
+      "Rational Root Theorem": "schooler",
+      "Euler's Identity": "schooler",
+      "Jensen's Inequality": "schooler",
+      "Schur's Inequality": "schooler",
+      "Muirhead's Inequality": "schooler",
+      "Hölder's Inequality": "schooler",
+      "Rearrangement Inequality": "schooler",
+      "Chebyshev's Sum Inequality": "schooler",
+      "Titu's Lemma": "schooler",
+      "Newton's Inequalities": "rare",
+      "Bergström's Inequality (Titu's Lemma / Engel Form)": "rare"
+    },
+    "nt-theorem": {
+      "Wilson's Theorem": "schooler",
+      "Quadratic Reciprocity": "schooler",
+      "Lifting the Exponent Lemma": "schooler",
+      "Legendre's Formula": "schooler",
+      "Vieta Jumping": "schooler",
+      "Fermat's Last Theorem": "schooler",
+      "Zsigmondy's Theorem": "rare",
+      "Van der Waerden's Theorem": "rare",
+      "Hermite's Identity": "rare"
+    },
+    "combo-theorem": {
+      "Hall's Marriage Theorem": "schooler",
+      "Ramsey's Theorem": "schooler",
+      "Turán's Theorem": "schooler",
+      "Dilworth's Theorem": "schooler",
+      "Burnside's Lemma": "schooler",
+      "Mantel's Theorem": "schooler",
+      "Euler's Polyhedral Formula": "schooler",
+      "Averaging Argument": "schooler",
+      "Smoothing": "schooler",
+      "Sperner's Theorem": "rare"
+    },
+    "named-inequality": {
+      "Jensen's Inequality": "schooler",
+      "Schur's Inequality": "schooler",
+      "Muirhead's Inequality": "schooler",
+      "Holder's Inequality": "schooler",
+      "Titu's Lemma": "schooler",
+      "Isolated Fudging": "rare"
+    }
   }
 }

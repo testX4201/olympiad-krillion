@@ -203,6 +203,190 @@
         "existence of odd perfect numbers"
       ],
       "detail": "Oldest unsolved problem in math (2,000+ years): does ANY odd perfect number exist?!"
+    },
+    {
+      "canonical": "Kakeya Conjecture",
+      "tier": "rare",
+      "detail": "Minimal area of sets containing unit line segments in every direction.",
+      "aliases": [
+        "Kakeya set problem",
+        "Kakeya needle problem"
+      ]
+    },
+    {
+      "canonical": "Sierpinski's Conjecture",
+      "tier": "rare",
+      "detail": "There exist infinitely many odd numbers k such that k*2^n+1 is composite.",
+      "aliases": [
+        "Sierpiński conjecture",
+        "Sierpinski number problem"
+      ]
+    },
+    {
+      "canonical": "Erdős–Moser Equation",
+      "tier": "deep_cut",
+      "detail": "Only known solution to 1^k+2^k+...+m^k=(m+1)^k is 1+2=3.",
+      "aliases": [
+        "Erdős-Moser problem"
+      ]
+    },
+    {
+      "canonical": "Pillai's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Gaps between consecutive perfect powers tend to infinity.",
+      "aliases": [
+        "Pillai conjecture",
+        "Pillai's problem"
+      ]
+    },
+    {
+      "canonical": "Cramér's Conjecture",
+      "tier": "rare",
+      "detail": "Prime gaps are O((log p)^2) under random prime model.",
+      "aliases": [
+        "Cramér conjecture"
+      ]
+    },
+    {
+      "canonical": "Oppermann's Conjecture",
+      "tier": "deep_cut",
+      "detail": "There is a prime between n^2 and n(n+1), and n(n+1) and (n+1)^2.",
+      "aliases": [
+        "Oppermann conjecture"
+      ]
+    },
+    {
+      "canonical": "Andrica's Conjecture",
+      "tier": "deep_cut",
+      "detail": "The gap between consecutive primes is less than 2√p_n.",
+      "aliases": [
+        "Andrica conjecture"
+      ]
+    },
+    {
+      "canonical": "Firoozbakht's Conjecture",
+      "tier": "krillion",
+      "detail": "Sequence p_n^(1/n) is strictly decreasing for all n.",
+      "aliases": [
+        "Firoozbakht conjecture"
+      ]
+    },
+    {
+      "canonical": "Grimm's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Each of n consecutive composite numbers has a distinct prime divisor.",
+      "aliases": [
+        "Grimm conjecture"
+      ]
+    },
+    {
+      "canonical": "Agoh–Giuga Conjecture",
+      "tier": "deep_cut",
+      "detail": "n is prime iff sum_{k=1}^{n-1} k^{n-1} ≡ -1 mod n.",
+      "aliases": [
+        "Giuga's conjecture"
+      ]
+    },
+    {
+      "canonical": "New Mersenne Conjecture",
+      "tier": "krillion",
+      "detail": "If p is odd and 2^p-1 is prime, then (2^p+1)/3 is prime or composite?"
+    },
+    {
+      "canonical": "Bateman–Horn Conjecture",
+      "tier": "rare",
+      "detail": "Asymptotic count of primes represented by a system of polynomials."
+    },
+    {
+      "canonical": "Bunyakovsky Conjecture",
+      "tier": "rare",
+      "detail": "Irreducible polynomial with positive leading coefficient and gcd 1 takes infinitely many primes.",
+      "aliases": [
+        "Bouniakowsky conjecture"
+      ]
+    },
+    {
+      "canonical": "Artin's Conjecture on Primitive Roots",
+      "tier": "rare",
+      "detail": "Density of primes for which a given integer is a primitive root.",
+      "aliases": [
+        "Artin's conjecture",
+        "Artin primitive root conjecture"
+      ]
+    },
+    {
+      "canonical": "Elliott–Halberstam Conjecture",
+      "tier": "deep_cut",
+      "detail": "Average distribution of primes in arithmetic progressions beyond GRH."
+    },
+    {
+      "canonical": "Chowla's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Sum of Liouville function over arithmetic progressions is o(x).",
+      "aliases": [
+        "Chowla conjecture"
+      ]
+    },
+    {
+      "canonical": "Sato–Tate Conjecture",
+      "tier": "rare",
+      "detail": "Distribution of traces of Frobenius for elliptic curves without CM."
+    },
+    {
+      "canonical": "Leopoldt's Conjecture",
+      "tier": "krillion",
+      "detail": "Leopoldt's conjecture on p-adic regulators is now a theorem (proved).",
+      "aliases": [
+        "Leopoldt conjecture"
+      ]
+    },
+    {
+      "canonical": "Grothendieck–Katz p-curvature Conjecture",
+      "tier": "krillion",
+      "detail": "p-curvature of an integrable connection vanishes on an open set.",
+      "aliases": [
+        "Grothendieck-Katz conjecture",
+        "p-curvature conjecture"
+      ]
+    },
+    {
+      "canonical": "Zariski–Lipman Conjecture",
+      "tier": "deep_cut",
+      "detail": "A finite purely inseparable extension of a regular local ring is regular."
+    },
+    {
+      "canonical": "Serre's Multiplicity Conjecture",
+      "tier": "deep_cut",
+      "detail": "Multiplicity of a local ring is bounded by a certain length.",
+      "aliases": [
+        "Serre multiplicity conjecture",
+        "Serre's conjecture on multiplicities"
+      ]
+    },
+    {
+      "canonical": "Bass's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Finitely generated modules of finite injective dimension over Noetherian rings are finitely generated?",
+      "aliases": [
+        "Bass conjecture"
+      ]
+    },
+    {
+      "canonical": "Whitehead Asphericity Conjecture",
+      "tier": "deep_cut",
+      "detail": "Every subcomplex of an aspherical 2-complex is aspherical.",
+      "aliases": [
+        "Whitehead conjecture",
+        "asphericity conjecture"
+      ]
+    },
+    {
+      "canonical": "Zeeman's Conjecture",
+      "tier": "krillion",
+      "detail": "Collapsibility of contractible 2-complexes is undecidable?",
+      "aliases": [
+        "Zeeman conjecture"
+      ]
     }
   ],
   "stripSuffixes": [

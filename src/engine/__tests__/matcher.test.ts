@@ -724,4 +724,21 @@ describe('number mode', () => {
     expect(r2.status).toBe('rejected');
     if (r2.status === 'rejected') expect(r2.hint).not.toContain('< 15');
   });
+
+  it('accepts common English first-name nicknames in person and text modes', () => {
+    const people = mkPrompt({
+      matchMode: 'person',
+      answers: [
+        ans('Alexander Gunning', 'rare'),
+        ans('Terence Tao', 'plankton'),
+      ],
+    });
+    const r1 = matchAnswer(people, 'Alex Gunning');
+    expect(r1.status).toBe('accepted');
+    if (r1.status === 'accepted') expect(r1.entry.canonical).toBe('Alexander Gunning');
+
+    const r2 = matchAnswer(people, 'Terry Tao');
+    expect(r2.status).toBe('accepted');
+    if (r2.status === 'accepted') expect(r2.entry.canonical).toBe('Terence Tao');
+  });
 });

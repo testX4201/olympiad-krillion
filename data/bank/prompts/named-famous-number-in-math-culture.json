@@ -1,8 +1,8 @@
 {
   "id": "named-famous-number-in-math-culture",
   "title": "Name a famous integer in math or olympiad lore (by number or nickname)",
-  "scopeNote": "Type the number or its nickname.",
-  "placeholder": "Type a number or nickname…",
+  "scopeNote": "Famous integers, constants, or iconic math & olympiad meme numbers (no trivial single digits).",
+  "placeholder": "Type a famous number, constant, or meme number…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",
@@ -11,361 +11,840 @@
       "canonical": "1729",
       "tier": "plankton",
       "aliases": [
+        "Hardy-Ramanujan number",
         "taxicab number",
-        "hardy-ramanujan number",
-        "1729 taxicab",
-        "1729 taxicab number"
+        "Ta(2)"
       ],
-      "detail": "Smallest positive integer expressible as a sum of two positive cubes in TWO ways: 1³+12³ = 9³+10³!"
+      "detail": "Hardy-Ramanujan taxicab number: smallest sum of two positive cubes in two ways (1^3+12^3 = 9^3+10^3)."
     },
     {
       "canonical": "42",
       "tier": "plankton",
       "aliases": [
-        "imo perfect score",
-        "answer to life the universe and everything",
-        "42 imo perfect score"
+        "answer to life the universe and everything"
       ],
-      "detail": "Perfect score on the IMO (6 × 7 = 42) and Hitchhiker's Guide to the Galaxy!"
+      "detail": "Hitchhiker's Guide answer, 5th Catalan number, and the last number under 100 written as a sum of three cubes."
     },
     {
       "canonical": "6174",
       "tier": "plankton",
       "aliases": [
-        "kaprekar's constant",
-        "kaprekar constant",
-        "6174 kaprekar",
-        "6174 kaprekar constant"
+        "Kaprekar's constant",
+        "Kaprekar constant"
       ],
-      "detail": "Every 4-digit number (not all equal digits) reaches 6174 in at most 7 steps of descending − ascending!"
-    },
-    {
-      "canonical": "57",
-      "tier": "too_clever",
-      "aliases": [
-        "grothendieck prime",
-        "57 grothendieck prime"
-      ],
-      "detail": "Infamous 'prime' Alexander Grothendieck named on the spot during a lecture (actually 3 × 19)!"
+      "detail": "Kaprekar's constant: iterating descending-minus-ascending on any 4-digit number reaches 6174."
     },
     {
       "canonical": "137",
-      "tier": "too_clever",
+      "tier": "plankton",
       "aliases": [
         "fine structure constant",
         "1/137"
       ],
-      "detail": "Inverse fine-structure constant in physics (and 33rd prime!)."
+      "detail": "Approximate inverse fine-structure constant, famously obsessed over by Pauli and Feynman."
+    },
+    {
+      "canonical": "69",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Classic math/internet meme number; only integer whose square and cube together use all ten digits 0-9 once."
+    },
+    {
+      "canonical": "420",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Classic meme number and lcm(1, 2, 3, 4, 5, 6, 7)."
+    },
+    {
+      "canonical": "57",
+      "tier": "schooler",
+      "aliases": [
+        "Grothendieck prime",
+        "Grothendieck's prime"
+      ],
+      "detail": "The 'Grothendieck prime', famously given by Alexander Grothendieck as an example of a prime (57 = 3 * 19)."
+    },
+    {
+      "canonical": "727",
+      "tier": "schooler",
+      "aliases": [
+        "WYSI",
+        "when you see it"
+      ],
+      "detail": "Iconic osu! and olympiad Discord meme number ('WYSI'), also a palindromic prime."
+    },
+    {
+      "canonical": "1337",
+      "tier": "schooler",
+      "aliases": [
+        "leet",
+        "leetspeak"
+      ],
+      "detail": "Classic hacker/AoPS/math-contest meme number ('leet')."
+    },
+    {
+      "canonical": "666",
+      "tier": "schooler",
+      "aliases": [
+        "number of the beast"
+      ],
+      "detail": "Sum of the first 36 positive integers (36th triangular number) and famous cultural number."
     },
     {
       "canonical": "561",
-      "tier": "too_clever",
+      "tier": "schooler",
       "aliases": [
-        "smallest carmichael number",
-        "561 carmichael number",
-        "carmichael number"
+        "smallest Carmichael number"
       ],
-      "detail": "3 × 11 × 17 — smallest composite number fooling Fermat's Little Theorem for every coprime base!"
+      "detail": "Smallest Carmichael number (3 * 11 * 17), fooling Fermat's primality test for every coprime base."
+    },
+    {
+      "canonical": "142857",
+      "tier": "schooler",
+      "aliases": [
+        "cyclic number"
+      ],
+      "detail": "Repeating decimal of 1/7 and the most famous cyclic number in base 10."
     },
     {
       "canonical": "163",
       "tier": "schooler",
       "aliases": [
-        "largest heegner number",
-        "ramanujan constant 163",
-        "163 heegner number",
-        "heegner number"
+        "largest Heegner number"
       ],
-      "detail": "Largest Heegner number — makes e^{π√163} = 262537412640768743.99999999999925… eerily close to an integer!"
-    },
-    {
-      "canonical": "142857",
-      "tier": "too_clever",
-      "aliases": [
-        "cyclic number",
-        "1/7 repeating block",
-        "142857 cyclic number"
-      ],
-      "detail": "Multiply by 2, 3, 4, 5, or 6 and you get the EXACT same 6 digits cyclically permuted (×7 = 999999!)!"
-    },
-    {
-      "canonical": "1089",
-      "tier": "plankton",
-      "aliases": [
-        "1089 trick",
-        "1089 magic number"
-      ],
-      "detail": "Take any 3-digit number (a > c), subtract its reverse, add the result's reverse — ALWAYS 1089!"
-    },
-    {
-      "canonical": "2520",
-      "tier": "plankton",
-      "aliases": [
-        "lcm of 1 to 10"
-      ],
-      "detail": "Smallest positive integer divisible by EVERY integer from 1 through 10!"
-    },
-    {
-      "canonical": "5040",
-      "tier": "too_clever",
-      "aliases": [
-        "7!",
-        "plato's number"
-      ],
-      "detail": "7! = 5040 has 60 divisors — Plato's ideal number of citizens in his Laws!"
+      "detail": "Largest Heegner number; e^(pi*sqrt(163)) is astonishingly close to an integer (Ramanujan's constant)."
     },
     {
       "canonical": "65537",
-      "tier": "too_clever",
+      "tier": "schooler",
       "aliases": [
-        "largest known fermat prime",
-        "f4",
-        "65537 fermat prime"
+        "largest known Fermat prime"
       ],
-      "detail": "2^{16} + 1 — largest known Fermat prime (and 65537-gon is constructible with compass & straightedge!)."
+      "detail": "Largest known Fermat prime (2^16 + 1); the 65537-gon is constructible with compass and straightedge."
     },
     {
-      "canonical": "1001",
-      "tier": "plankton",
+      "canonical": "5040",
+      "tier": "schooler",
       "aliases": [
-        "7 x 11 x 13",
-        "scheherazade number"
+        "7!",
+        "Plato's number"
       ],
-      "detail": "7 × 11 × 13 — why abcabc is always divisible by 7, 11, and 13!"
+      "detail": "7! = 5040, Plato's ideal number of citizens in Magnesia and a superior highly composite number."
+    },
+    {
+      "canonical": "2520",
+      "tier": "schooler",
+      "aliases": [
+        "lcm(1..10)"
+      ],
+      "detail": "Smallest positive integer divisible by every integer from 1 to 10."
     },
     {
       "canonical": "153",
-      "tier": "too_clever",
-      "aliases": [
-        "narcissistic 153",
-        "1^3+5^3+3^3"
-      ],
-      "detail": "1³ + 5³ + 3³ = 153 = 1! + 2! + 3! + 4! + 5! = T_{17}!"
-    },
-    {
-      "canonical": "365",
-      "tier": "plankton",
-      "aliases": [
-        "days in a year",
-        "10^2+11^2+12^2"
-      ],
-      "detail": "10² + 11² + 12² = 13² + 14² = 365!"
-    },
-    {
-      "canonical": "2025",
-      "tier": "plankton",
-      "aliases": [
-        "45 squared"
-      ],
-      "detail": "45² = (1 + 2 + … + 9)² = 1³ + 2³ + … + 9³!"
-    },
-    {
-      "canonical": "6",
-      "tier": "plankton",
-      "aliases": [
-        "smallest perfect number"
-      ],
-      "detail": "1 + 2 + 3 = 1 × 2 × 3 = 6 — smallest perfect number."
-    },
-    {
-      "canonical": "28",
-      "tier": "plankton",
-      "aliases": [
-        "second perfect number"
-      ],
-      "detail": "1 + 2 + 4 + 7 + 14 = 28."
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Smallest nontrivial narcissistic number: 1^3 + 5^3 + 3^3 = 153 = 1! + 2! + 3! + 4! + 5!."
     },
     {
       "canonical": "496",
-      "tier": "too_clever",
-      "aliases": [
-        "third perfect number"
-      ],
-      "detail": "2⁴(2⁵ − 1) = 496."
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Third perfect number (2^4 * (2^5 - 1)) and dimension of E8 x E8 / SO(32) in string theory."
     },
     {
-      "canonical": "120",
-      "tier": "plankton",
-      "aliases": [
-        "putnam perfect score",
-        "5!"
-      ],
-      "detail": "Perfect score on the Putnam Exam (12 problems × 10 points = 120) — median is famously 0, 1, or 2!"
+      "canonical": "8128",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Fourth perfect number (2^6 * (2^7 - 1)), known since antiquity."
     },
     {
-      "canonical": "150",
-      "tier": "plankton",
-      "aliases": [
-        "amc perfect score"
-      ],
-      "detail": "Perfect score on the AMC 10 and AMC 12 (25 × 6 = 150)!"
-    },
-    {
-      "canonical": "15",
-      "tier": "plankton",
-      "aliases": [
-        "aime perfect score"
-      ],
-      "detail": "Perfect score on the AIME (15 problems, answers 000–999)!"
-    },
-    {
-      "canonical": "91",
-      "tier": "too_clever",
-      "aliases": [
-        "fake prime",
-        "7 x 13"
-      ],
-      "detail": "The #1 composite number that tricks olympiad contestants into thinking it's prime (7 × 13)!"
-    },
-    {
-      "canonical": "341",
+      "canonical": "73",
       "tier": "schooler",
       "aliases": [
-        "smallest base-2 pseudoprime"
+        "Sheldon prime",
+        "Sheldon's prime"
       ],
-      "detail": "11 × 31 — smallest composite where 2^{n−1} ≡ 1 (mod n)!"
+      "detail": "21st prime, its mirror 37 is the 12th prime, 7*3=21, and 73 is a palindrome in binary (1001001)."
     },
     {
-      "canonical": "2047",
+      "canonical": "37",
       "tier": "schooler",
       "aliases": [
-        "2^11 - 1"
+        "Veritasium number"
       ],
-      "detail": "23 × 89 — first composite Mersenne number with a prime exponent!"
+      "detail": "Most commonly picked 'random' number from 1 to 100 and mirror of the Sheldon prime 73."
     },
     {
-      "canonical": "4294967297",
+      "canonical": "Googol",
       "tier": "schooler",
       "aliases": [
-        "f5",
-        "641 x 6700417"
+        "10^100"
       ],
-      "detail": "2^{32} + 1 = 641 × 6700417 — Euler's 1732 refutation of Fermat's conjecture that all F_n are prime!"
+      "detail": "10^100, coined by 9-year-old Milton Sirotta for his uncle Edward Kasner."
     },
     {
-      "canonical": "4900",
+      "canonical": "Googolplex",
       "tier": "schooler",
       "aliases": [
-        "cannonball number",
-        "70^2"
+        "10^googol"
       ],
-      "detail": "1² + 2² + … + 24² = 70² = 4900 — ONLY nontrivial square pyramidal square!"
+      "detail": "10^(10^100), far larger than the number of atoms in the observable universe."
+    },
+    {
+      "canonical": "Graham's Number",
+      "tier": "schooler",
+      "aliases": [
+        "g_64",
+        "G64",
+        "Graham number"
+      ],
+      "detail": "Ronald Graham's famous colossal upper bound in Ramsey theory, built with Knuth up-arrows."
+    },
+    {
+      "canonical": "1089",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Classic digit-reversal magic trick number (abc - cba + reverse = 1089) and 33^2."
+    },
+    {
+      "canonical": "2025",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "45^2 = (1 + 2 + ... + 9)^2 = 1^3 + 2^3 + ... + 9^3; celebrated square year."
+    },
+    {
+      "canonical": "TREE(3)",
+      "tier": "rare",
+      "aliases": [
+        "TREE 3"
+      ],
+      "detail": "Harvey Friedman's Kruskal tree theorem number, dwarfing Graham's number."
     },
     {
       "canonical": "196883",
       "tier": "rare",
       "aliases": [
-        "monster group dimension",
-        "196884"
+        "moonshine number"
       ],
-      "detail": "Smallest nontrivial dimension of the Monster group (+1 = 196884, coefficient of the j-invariant — Monstrous Moonshine!)!"
-    },
-    {
-      "canonical": "1728",
-      "tier": "too_clever",
-      "aliases": [
-        "12 cubed",
-        "great gross"
-      ],
-      "detail": "12³ = 1728 (and coefficient of Klein's j-invariant!)."
-    },
-    {
-      "canonical": "5041",
-      "tier": "schooler",
-      "aliases": [
-        "7! + 1",
-        "brocard 5041"
-      ],
-      "detail": "7! + 1 = 71² — largest known solution to Brocard's problem n! + 1 = m²!"
-    },
-    {
-      "canonical": "41",
-      "tier": "too_clever",
-      "aliases": [
-        "euler prime polynomial 41"
-      ],
-      "detail": "n² + n + 41 is PRIME for every n = 0, 1, 2, …, 39!"
-    },
-    {
-      "canonical": "73",
-      "tier": "rare",
-      "aliases": [
-        "sheldon prime"
-      ],
-      "detail": "21st prime, mirror 37 is 12th prime, 7×3 = 21, and 1001001₂ is a binary palindrome!"
+      "detail": "Smallest nontrivial irrep dimension of the Monster group; 196884 = 196883 + 1 sparked Monstrous Moonshine."
     },
     {
       "canonical": "1093",
-      "tier": "deep_cut",
+      "tier": "rare",
       "aliases": [
-        "smallest wieferich prime"
+        "Wieferich prime"
       ],
-      "detail": "Smallest prime with 2^{p−1} ≡ 1 (mod p²)!"
+      "detail": "Smaller of the only two known Wieferich primes (2^(p-1) = 1 mod p^2), alongside 3511."
     },
     {
-      "canonical": "808017424794512875886459904961710757005754368000000000",
-      "tier": "krillion",
-      "aliases": [
-        "order of the monster group",
-        "monster group size"
-      ],
-      "detail": "Exact order (~8 × 10⁵³) of the largest sporadic finite simple group!"
+      "canonical": "3511",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Larger of the only two known Wieferich primes (2^(p-1) = 1 mod p^2)."
     },
     {
-      "canonical": "220",
-      "tier": "too_clever",
+      "canonical": "1988",
+      "tier": "rare",
       "aliases": [
-        "220 amicable number",
-        "smallest amicable number"
+        "Vieta jumping year"
       ],
-      "detail": "Smaller half of the first amicable pair (220, 284): proper divisors of 220 sum to 284!"
+      "detail": "Year of IMO 1988 P6, the legendary Vieta jumping problem."
     },
     {
-      "canonical": "284",
-      "tier": "too_clever",
+      "canonical": "88209",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Iconic olympiad/HMMT guts meme number ('88209 WE ARE SO BACK'), widely cited on AoPS blogs."
+    },
+    {
+      "canonical": "665",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Notorious AIME arithmetic-silly meme number (672 - 1386 + 1386 = 665 on 2021 AIME I P13)."
+    },
+    {
+      "canonical": "1434",
+      "tier": "rare",
       "aliases": [
-        "284 amicable number"
+        "717",
+        "478"
       ],
-      "detail": "Partner of 220 in the first amicable pair discovered by the Pythagoreans!"
+      "detail": "Olympiad Discord degen enumeration for 'I lost the game'."
+    },
+    {
+      "canonical": "4104",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Second smallest sum of two positive cubes in two ways: 2^3 + 16^3 = 9^3 + 15^3."
+    },
+    {
+      "canonical": "13832",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Third smallest sum of two positive cubes in two ways: 2^3 + 24^3 = 18^3 + 20^3."
+    },
+    {
+      "canonical": "3435",
+      "tier": "rare",
+      "aliases": [
+        "Munchhausen number"
+      ],
+      "detail": "Only nontrivial base-10 Munchhausen number: 3^3 + 4^4 + 3^3 + 5^5 = 3435."
+    },
+    {
+      "canonical": "196",
+      "tier": "rare",
+      "aliases": [
+        "Lychrel number"
+      ],
+      "detail": "Smallest candidate Lychrel number in base 10 (never known to reach a palindrome under reverse-and-add)."
+    },
+    {
+      "canonical": "33550336",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Fifth perfect number (2^12 * (2^13 - 1))."
+    },
+    {
+      "canonical": "998244353",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "119 * 2^23 + 1: the most famous NTT-friendly prime modulus in competitive programming and combinatorics."
+    },
+    {
+      "canonical": "1000000007",
+      "tier": "rare",
+      "aliases": [
+        "10^9 + 7",
+        "1e9+7"
+      ],
+      "detail": "Standard prime modulus 10^9 + 7 used across competitive math and programming."
+    },
+    {
+      "canonical": "Rayo's Number",
+      "tier": "rare",
+      "aliases": [
+        "Rayo number"
+      ],
+      "detail": "Smallest number bigger than any finite number definable in first-order set theory with a googol symbols."
+    },
+    {
+      "canonical": "Skewes's Number",
+      "tier": "rare",
+      "aliases": [
+        "Skewes number"
+      ],
+      "detail": "Historically famous astronomical upper bound for where pi(x) first exceeds li(x)."
+    },
+    {
+      "canonical": "Busy Beaver",
+      "tier": "rare",
+      "aliases": [
+        "BB(6)",
+        "BB(5)",
+        "47176870"
+      ],
+      "detail": "Uncomputable Rado Busy Beaver sequence; BB(5) = 47,176,870 was formally verified in Coq in 2024."
+    },
+    {
+      "canonical": "314159",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "First six digits of pi, also a prime number."
+    },
+    {
+      "canonical": "271828",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "First six digits of Euler's number e."
+    },
+    {
+      "canonical": "17",
+      "tier": "rare",
+      "aliases": [
+        "Gauss heptadecagon",
+        "Yellow Pigs number"
+      ],
+      "detail": "Gauss's constructible 17-gon Fermat prime and the sacred number of HCSSiM's Yellow Pigs Day."
+    },
+    {
+      "canonical": "26",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Only integer sandwiched directly between a square (25) and a cube (27), proved by Fermat."
+    },
+    {
+      "canonical": "2592",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Only nontrivial Friedman-style identity 2^5 * 9^2 = 2592."
+    },
+    {
+      "canonical": "24",
+      "tier": "rare",
+      "aliases": [
+        "cannonball number",
+        "Leech lattice dimension"
+      ],
+      "detail": "Only n > 1 where 1^2 + ... + n^2 is a square (70^2), and dimension of the Leech lattice."
     },
     {
       "canonical": "495",
-      "tier": "too_clever",
-      "aliases": [
-        "495 kaprekar constant",
-        "3-digit kaprekar constant"
-      ],
-      "detail": "3-digit Kaprekar constant: every 3-digit number (not all equal digits) reaches 495 under descending − ascending!"
-    },
-    {
-      "canonical": "3435 (Munchausen Number)",
-      "tier": "schooler",
-      "aliases": [
-        "3435",
-        "munchausen number"
-      ],
-      "detail": "The ONLY nontrivial base-10 number equal to the sum of its digits raised to themselves: 3³+4⁴+3³+5⁵ = 3435!"
-    },
-    {
-      "canonical": "Graham's Number",
       "tier": "rare",
-      "detail": "Vast upper bound in Ramsey theory, famous in olympiad lore",
       "aliases": [
-        "Grahams number"
-      ]
+        "3-digit Kaprekar constant"
+      ],
+      "detail": "Three-digit Kaprekar constant reached by iterating descending-minus-ascending."
     },
     {
-      "canonical": "Googol",
-      "tier": "schooler",
-      "detail": "Ten to the hundredth power, 1 followed by 100 zeros",
+      "canonical": "120",
+      "tier": "rare",
       "aliases": [
-        "10^100"
-      ]
+        "5!"
+      ],
+      "detail": "5! = 120, also 15th triangular number and order of A5 x Z2."
     },
     {
-      "canonical": "TREE(3)",
+      "canonical": "70",
+      "tier": "rare",
+      "aliases": [
+        "weird number"
+      ],
+      "detail": "Smallest weird number (abundant yet not semiperfect) and sqrt of the cannonball sum 1^2 + ... + 24^2."
+    },
+    {
+      "canonical": "23",
+      "tier": "rare",
+      "aliases": [
+        "birthday paradox number"
+      ],
+      "detail": "Smallest group size where two people share a birthday with probability > 50%."
+    },
+    {
+      "canonical": "111",
+      "tier": "rare",
+      "aliases": [
+        "Nelson"
+      ],
+      "detail": "3 * 37, cricket's 'Nelson', and magic constant of a 6x6 magic square."
+    },
+    {
+      "canonical": "4294967297",
+      "tier": "rare",
+      "aliases": [
+        "F_5",
+        "fifth Fermat number"
+      ],
+      "detail": "2^32 + 1 = 641 * 6700417, Euler's famous counterexample to Fermat's conjecture that all 2^(2^n)+1 are prime."
+    },
+    {
+      "canonical": "641",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Euler's prime factor of F_5 = 2^32 + 1, refuting Fermat's primality conjecture."
+    },
+    {
+      "canonical": "1728",
+      "tier": "rare",
+      "aliases": [
+        "12^3",
+        "great gross"
+      ],
+      "detail": "12^3 = 1728, the j-invariant normalization constant and one below Ramanujan's 1729."
+    },
+    {
+      "canonical": "256",
+      "tier": "rare",
+      "aliases": [
+        "2^8"
+      ],
+      "detail": "2^8 = 4^4, number of values in a byte."
+    },
+    {
+      "canonical": "1024",
+      "tier": "rare",
+      "aliases": [
+        "2^10"
+      ],
+      "detail": "2^10, classic binary benchmark near 1000."
+    },
+    {
+      "canonical": "Euler-Mascheroni Constant",
+      "tier": "rare",
+      "aliases": [
+        "gamma",
+        "0.57721",
+        "Euler's constant"
+      ],
+      "detail": "lim (H_n - ln n) ≈ 0.5772156649, still not known to be rational or irrational."
+    },
+    {
+      "canonical": "Feigenbaum Constant",
+      "tier": "rare",
+      "aliases": [
+        "4.669",
+        "4.6692"
+      ],
+      "detail": "Universal period-doubling bifurcation ratio δ ≈ 4.6692016 in chaos theory."
+    },
+    {
+      "canonical": "87539319",
       "tier": "deep_cut",
-      "detail": "Enormous finite number from Kruskal tree theorem, beyond Graham's number"
+      "aliases": [
+        "Ta(3)",
+        "Taxicab(3)"
+      ],
+      "detail": "Smallest positive integer expressible as a sum of two positive cubes in THREE ways."
+    },
+    {
+      "canonical": "SSCG(3)",
+      "tier": "deep_cut",
+      "aliases": [
+        "Subcubic Graph Number"
+      ],
+      "detail": "Friedman's simple subcubic graph number, vastly larger even than TREE(3)."
+    },
+    {
+      "canonical": "Moser's Number",
+      "tier": "deep_cut",
+      "aliases": [
+        "Moser number",
+        "2 in a mega-gon"
+      ],
+      "detail": "Steinhaus-Moser polygon notation number: 2 inside a Mega-gon."
+    },
+    {
+      "canonical": "Belphegor's Prime",
+      "tier": "deep_cut",
+      "aliases": [
+        "1000000000000066600000000000001"
+      ],
+      "detail": "Palindromic prime 10^30 + 666*10^14 + 1 (1, thirteen 0s, 666, thirteen 0s, 1)."
+    },
+    {
+      "canonical": "Rubik's Cube Permutations",
+      "tier": "deep_cut",
+      "aliases": [
+        "43252003274489856000",
+        "43 quintillion"
+      ],
+      "detail": "43,252,003,274,489,856,000 reachable states of a standard 3x3x3 Rubik's Cube."
+    },
+    {
+      "canonical": "348",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Olympiad meme number: 'three for eight' shouted at HMMT guts and recorded as answer to problem 8."
+    },
+    {
+      "canonical": "384",
+      "tier": "deep_cut",
+      "aliases": [
+        "385"
+      ],
+      "detail": "Notorious off-by-one AIME meme number from 2024 AIME I P12."
+    },
+    {
+      "canonical": "247",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Celeste/olympiad Discord meme equivalent of 727."
+    },
+    {
+      "canonical": "46",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Classic olympiad Discord meme number from Mathcounts lore."
+    },
+    {
+      "canonical": "187",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Classic AIME silly meme number in olympiad Discord lore."
+    },
+    {
+      "canonical": "21",
+      "tier": "deep_cut",
+      "aliases": [
+        "dos uno"
+      ],
+      "detail": "Classic '9+10=21' meme and 'dos uno' (those who know) in MOP degen lore."
+    },
+    {
+      "canonical": "67",
+      "tier": "deep_cut",
+      "aliases": [
+        "67 offsuit"
+      ],
+      "detail": "Gen-Alpha meme number and all-in 6-7 offsuit poker lore at MOP 2025."
+    },
+    {
+      "canonical": "Apéry's Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "zeta(3)",
+        "1.20205"
+      ],
+      "detail": "ζ(3) ≈ 1.2020569, proved irrational by Roger Apéry in 1978."
+    },
+    {
+      "canonical": "Catalan's Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "0.91596"
+      ],
+      "detail": "G = 1 - 1/3^2 + 1/5^2 - 1/7^2 + ... ≈ 0.915965594, irrationality still open."
+    },
+    {
+      "canonical": "Khinchin's Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "2.68545"
+      ],
+      "detail": "Universal geometric mean K_0 ≈ 2.685452 of continued fraction terms for almost all reals."
+    },
+    {
+      "canonical": "Conway's Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "1.30357",
+        "look-and-say constant"
+      ],
+      "detail": "Growth rate λ ≈ 1.303577 of the look-and-say sequence, root of a degree-71 polynomial."
+    },
+    {
+      "canonical": "Champernowne Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "0.123456789101112"
+      ],
+      "detail": "0.12345678910111213..., constructed by concatenating positive integers; proved normal in base 10."
+    },
+    {
+      "canonical": "Brun's Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "1.90216"
+      ],
+      "detail": "Convergent sum B_2 ≈ 1.90216058 of reciprocals of all twin primes."
+    },
+    {
+      "canonical": "Mills' Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "1.30637"
+      ],
+      "detail": "Constant A ≈ 1.30637788 such that floor(A^(3^n)) is prime for every n (assuming RH)."
+    },
+    {
+      "canonical": "Glaisher-Kinkelin Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "1.28242"
+      ],
+      "detail": "Constant A ≈ 1.282427 appearing in the Barnes G-function and hyperfactorial asymptotics."
+    },
+    {
+      "canonical": "Meissel-Mertens Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "0.26149"
+      ],
+      "detail": "M ≈ 0.26149721, limiting difference between sum(1/p) and ln(ln(n))."
+    },
+    {
+      "canonical": "Ramanujan's Constant",
+      "tier": "deep_cut",
+      "aliases": [
+        "e^(pi sqrt(163))",
+        "262537412640768743"
+      ],
+      "detail": "e^(pi*sqrt(163)) ≈ 262537412640768743.99999999999925, an almost-integer explained by Heegner number 163."
+    },
+    {
+      "canonical": "Plastic Ratio",
+      "tier": "deep_cut",
+      "aliases": [
+        "plastic number",
+        "1.32471"
+      ],
+      "detail": "Unique real root ρ ≈ 1.32471795 of x^3 = x + 1, smallest Pisot-Vijayaraghavan number."
+    },
+    {
+      "canonical": "Silver Ratio",
+      "tier": "deep_cut",
+      "aliases": [
+        "1 + sqrt(2)",
+        "2.41421"
+      ],
+      "detail": "1 + sqrt(2) ≈ 2.41421356, Pell-number limit ratio and octagon proportion."
+    },
+    {
+      "canonical": "105",
+      "tier": "deep_cut",
+      "aliases": [
+        "largest Zeisel/idoneal-style odd",
+        "3*5*7"
+      ],
+      "detail": "Smallest odd abundant-adjacent odd sphenic 3*5*7 and largest known n with n - 2^k prime for all valid k."
+    },
+    {
+      "canonical": "1848",
+      "tier": "deep_cut",
+      "aliases": [
+        "largest known idoneal number"
+      ],
+      "detail": "Largest known Euler idoneal (convenient) number; at most one larger can exist."
+    },
+    {
+      "canonical": "41",
+      "tier": "deep_cut",
+      "aliases": [
+        "Euler prime-generating constant"
+      ],
+      "detail": "Euler's famous polynomial n^2 + n + 41 produces 40 consecutive primes for n = 0..39."
+    },
+    {
+      "canonical": "19",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Waring's problem g(4) = 19: every positive integer is a sum of at most 19 fourth powers."
+    },
+    {
+      "canonical": "17297280",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Highly composite factorial-neighbor benchmark in divisor-function records."
+    },
+    {
+      "canonical": "5041",
+      "tier": "deep_cut",
+      "aliases": [
+        "71^2",
+        "Brocard's problem"
+      ],
+      "detail": "7! + 1 = 5041 = 71^2, the largest known solution to Brocard's problem n! + 1 = m^2."
+    },
+    {
+      "canonical": "3816547290",
+      "tier": "deep_cut",
+      "aliases": [
+        "polydivisible pandigital"
+      ],
+      "detail": "Unique 10-digit pandigital number whose first k digits are divisible by k for every k = 1..10."
+    },
+    {
+      "canonical": "78557",
+      "tier": "deep_cut",
+      "aliases": [
+        "Sierpinski number"
+      ],
+      "detail": "Smallest known Sierpinski number: 78557 * 2^n + 1 is composite for every positive integer n."
+    },
+    {
+      "canonical": "509203",
+      "tier": "deep_cut",
+      "aliases": [
+        "Riesel number"
+      ],
+      "detail": "Smallest known Riesel number: 509203 * 2^n - 1 is composite for every positive integer n."
+    },
+    {
+      "canonical": "276",
+      "tier": "deep_cut",
+      "aliases": [
+        "Lehmer Five"
+      ],
+      "detail": "Smallest integer whose aliquot sequence fate (bounded vs unbounded) is still unsolved."
+    },
+    {
+      "canonical": "Monster Group Order",
+      "tier": "krillion",
+      "aliases": [
+        "order of the monster group",
+        "monster group size",
+        "808017424794512875886459904961710757005754368000000000"
+      ],
+      "detail": "Order of the largest sporadic simple group (~8.08 * 10^53)."
+    },
+    {
+      "canonical": "6963472309248",
+      "tier": "krillion",
+      "aliases": [
+        "Ta(4)",
+        "Taxicab(4)"
+      ],
+      "detail": "Smallest positive integer expressible as a sum of two positive cubes in FOUR ways."
+    },
+    {
+      "canonical": "906150257",
+      "tier": "krillion",
+      "aliases": [
+        "Pólya conjecture counterexample"
+      ],
+      "detail": "Smallest counterexample to Pólya's conjecture (found by Minoru Tanaka in 1980)."
+    },
+    {
+      "canonical": "144",
+      "tier": "krillion",
+      "aliases": [
+        "Euler sum of powers counterexample"
+      ],
+      "detail": "27^5 + 84^5 + 110^5 + 133^5 = 144^5, Lander-Parkin's famous 1966 counterexample to Euler's sum of powers conjecture."
+    },
+    {
+      "canonical": "6180339887",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "First 10 fractional digits of the golden ratio phi."
+    },
+    {
+      "canonical": "33",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Famous 2019 breakthrough by Andrew Booker: written as a sum of three integer cubes using 16-digit numbers."
+    },
+    {
+      "canonical": "114",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Smallest positive integer (not 4 or 5 mod 9) still not known to be a sum of three integer cubes."
+    },
+    {
+      "canonical": "196884",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Linear coefficient of the modular j-invariant: 196884 = 196883 + 1, launching Monstrous Moonshine."
+    },
+    {
+      "canonical": "Eddington Number",
+      "tier": "krillion",
+      "aliases": [
+        "136 * 2^256"
+      ],
+      "detail": "Arthur Eddington's famous exact estimate 136 * 2^256 (~1.57 * 10^79) for the number of protons in the universe."
+    },
+    {
+      "canonical": "73939133",
+      "tier": "krillion",
+      "aliases": [
+        "largest right-truncatable prime"
+      ],
+      "detail": "Largest right-truncatable prime in base 10: every prefix is prime."
+    },
+    {
+      "canonical": "Largest Left-Truncatable Prime",
+      "tier": "krillion",
+      "aliases": [
+        "357686312646216567629137"
+      ],
+      "detail": "Largest left-truncatable prime in base 10 (24 digits): every suffix is prime."
+    },
+    {
+      "canonical": "29341",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "13 * 37 * 61: a classic Carmichael number and centered dodecagonal curiosity."
     }
   ]
 }

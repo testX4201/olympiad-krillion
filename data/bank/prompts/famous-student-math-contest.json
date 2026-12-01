@@ -247,6 +247,31 @@
         "rmt"
       ],
       "detail": "Popular high-school math tournament hosted annually by Rice University!"
+    },
+    {
+      "canonical": "Putnam Competition",
+      "tier": "schooler",
+      "detail": "Premier North American university math contest for undergraduates, run by MAA.",
+      "aliases": [
+        "Putnam",
+        "William Lowell Putnam"
+      ]
+    },
+    {
+      "canonical": "IMO",
+      "tier": "schooler",
+      "detail": "International Mathematical Olympiad, the most prestigious global high-school math competition.",
+      "aliases": [
+        "International Mathematical Olympiad"
+      ]
+    },
+    {
+      "canonical": "Princeton University Math Competition",
+      "tier": "rare",
+      "detail": "High-school tournament organized by Princeton University students.",
+      "aliases": [
+        "Princeton Math Competition"
+      ]
     }
   ]
 }

@@ -270,6 +270,238 @@
         "telescoping sum"
       ],
       "detail": "Pairwise cancellation reducing a sum to its boundary terms."
+    },
+    {
+      "canonical": "Vandermonde Identity",
+      "tier": "rare",
+      "detail": "Convolution identity summing products of binomial coefficients equals a single binomial.",
+      "aliases": [
+        "Vandermonde convolution",
+        "Chu-Vandermonde"
+      ]
+    },
+    {
+      "canonical": "Hockey-Stick Identity",
+      "tier": "rare",
+      "detail": "Sum of binomials along a diagonal collapses to one binomial.",
+      "aliases": [
+        "Hockey stick",
+        "Chu's theorem"
+      ]
+    },
+    {
+      "canonical": "Catalan Number Bijection",
+      "tier": "rare",
+      "detail": "Counting balanced parentheses via lattice paths and Dyck words.",
+      "aliases": [
+        "Dyck path counting",
+        "Catalan bijection"
+      ]
+    },
+    {
+      "canonical": "Prüfer Code",
+      "tier": "deep_cut",
+      "detail": "Bijection between labeled trees and sequences giving Cayley's formula.",
+      "aliases": [
+        "Prufer sequence",
+        "Pruefer code"
+      ]
+    },
+    {
+      "canonical": "Cayley's Formula",
+      "tier": "rare",
+      "detail": "Number of labeled trees on n vertices is n to the n minus two.",
+      "aliases": [
+        "Cayley tree formula",
+        "n^(n-2)"
+      ]
+    },
+    {
+      "canonical": "Dilworth's Theorem",
+      "tier": "deep_cut",
+      "detail": "Minimum chain cover equals maximum antichain size in a poset.",
+      "aliases": [
+        "Dilworth",
+        "chain-antichain duality"
+      ]
+    },
+    {
+      "canonical": "Mirsky's Theorem",
+      "tier": "deep_cut",
+      "detail": "Minimum antichain cover equals longest chain length in a poset.",
+      "aliases": [
+        "Mirsky",
+        "dual Dilworth"
+      ]
+    },
+    {
+      "canonical": "Erdős-Ko-Rado Theorem",
+      "tier": "deep_cut",
+      "detail": "Largest intersecting family of k-subsets is a star.",
+      "aliases": [
+        "EKR",
+        "Erdos-Ko-Rado"
+      ]
+    },
+    {
+      "canonical": "Kneser Graph Argument",
+      "tier": "krillion",
+      "detail": "Uses Kneser graphs and chromatic number to prove EKR-type bounds.",
+      "aliases": [
+        "Kneser graph",
+        "Lovasz Kneser proof"
+      ]
+    },
+    {
+      "canonical": "Lucas' Theorem",
+      "tier": "deep_cut",
+      "detail": "Binomial coefficients mod prime read from base-p digit products.",
+      "aliases": [
+        "Lucas mod p"
+      ]
+    },
+    {
+      "canonical": "Kummer's Theorem",
+      "tier": "krillion",
+      "detail": "p-adic valuation of binomial equals number of carries in base p.",
+      "aliases": [
+        "Kummer",
+        "carry counting theorem"
+      ]
+    },
+    {
+      "canonical": "Chu-Vandermonde Identity",
+      "tier": "deep_cut",
+      "detail": "General hypergeometric form of Vandermonde convolution for falling factorials.",
+      "aliases": [
+        "Vandermonde for q-analog"
+      ]
+    },
+    {
+      "canonical": "Combinatorial Reciprocity",
+      "tier": "krillion",
+      "detail": "Polynomial counting functions evaluated at negative integers count complementary objects.",
+      "aliases": [
+        "Reciprocity theorem",
+        "negative counting"
+      ]
+    },
+    {
+      "canonical": "Order Polynomial Reciprocity",
+      "tier": "krillion",
+      "detail": "Order polynomial of a poset at negative integers counts strict order-preserving maps.",
+      "aliases": [
+        "Ehrhart reciprocity",
+        "order polynomial"
+      ]
+    },
+    {
+      "canonical": "Transfer-Matrix Method",
+      "tier": "deep_cut",
+      "detail": "Counts walks and tilings via powers of an adjacency matrix.",
+      "aliases": [
+        "Transfer matrix",
+        "matrix method"
+      ]
+    },
+    {
+      "canonical": "Snake Oil Method",
+      "tier": "deep_cut",
+      "detail": "Wilf's generating-function trick to evaluate binomial sums.",
+      "aliases": [
+        "Snake oil",
+        "Wilf snake oil"
+      ]
+    },
+    {
+      "canonical": "WZ Method",
+      "tier": "krillion",
+      "detail": "Wilf-Zeilberger algorithm certifies hypergeometric identities via telescoping certificates.",
+      "aliases": [
+        "Wilf-Zeilberger",
+        "WZ proof",
+        "creative telescoping"
+      ]
+    },
+    {
+      "canonical": "Gosper's Algorithm",
+      "tier": "krillion",
+      "detail": "Finds hypergeometric antidifferences to sum terms in closed form.",
+      "aliases": [
+        "Gosper",
+        "hypergeometric summation"
+      ]
+    },
+    {
+      "canonical": "Symmetric Chain Decomposition",
+      "tier": "deep_cut",
+      "detail": "Partitions Boolean lattice into chains symmetric about the middle rank.",
+      "aliases": [
+        "SCD",
+        "de Bruijn-Tengbergen-Kruyswijk"
+      ]
+    },
+    {
+      "canonical": "Sperner's Lemma (Triangulation)",
+      "tier": "deep_cut",
+      "detail": "Labeled triangulation of a simplex contains a rainbow small simplex.",
+      "aliases": [
+        "Sperner lemma",
+        "Sperner labeling"
+      ]
+    },
+    {
+      "canonical": "Brouwer Fixed-Point via Sperner",
+      "tier": "krillion",
+      "detail": "Combinatorial Sperner labeling proves Brouwer fixed-point theorem.",
+      "aliases": [
+        "Sperner Brouwer",
+        "fixed point combinatorial proof"
+      ]
+    },
+    {
+      "canonical": "Tucker's Lemma",
+      "tier": "krillion",
+      "detail": "Combinatorial antipodal labeling lemma underlying Borsuk-Ulam theorem.",
+      "aliases": [
+        "Tucker lemma",
+        "Borsuk-Ulam combinatorial"
+      ]
+    },
+    {
+      "canonical": "Möbius Inversion",
+      "tier": "deep_cut",
+      "detail": "Inverts sums over posets using the Möbius function.",
+      "aliases": [
+        "poset inversion"
+      ]
+    },
+    {
+      "canonical": "Binomial Inversion",
+      "tier": "rare",
+      "detail": "Recovers sequences from binomial transforms via alternating sums.",
+      "aliases": [
+        "binomial transform inversion",
+        "inverse binomial"
+      ]
+    },
+    {
+      "canonical": "Eulerian Numbers Recurrence",
+      "tier": "deep_cut",
+      "detail": "Counts permutations by descents via a Pascal-like recurrence.",
+      "aliases": [
+        "Eulerian recurrence",
+        "descent counting"
+      ]
+    },
+    {
+      "canonical": "Stirling Number Recurrence",
+      "tier": "rare",
+      "detail": "Recurrences for set partitions and permutations by cycle count.",
+      "aliases": [
+        "Stirling recurrence",
+        "Stirling numbers"
+      ]
     }
   ],
   "stripSuffixes": [

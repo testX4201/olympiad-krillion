@@ -251,6 +251,150 @@
         "crossed isosceles trapezoid"
       ],
       "detail": "Self-intersecting linkage with equal opposite sides used in James Watt's steam-engine straight-line mechanism!"
+    },
+    {
+      "canonical": "Equilateral Quadrilateral",
+      "tier": "rare",
+      "detail": "Quadrilateral with all four sides equal; includes rhombi and kites.",
+      "aliases": [
+        "equilateral quadrangle"
+      ]
+    },
+    {
+      "canonical": "Equiangular Quadrilateral",
+      "tier": "rare",
+      "detail": "Quadrilateral with all four angles equal, hence a rectangle.",
+      "aliases": [
+        "equiangular quadrangle"
+      ]
+    },
+    {
+      "canonical": "Cyclic Orthodiagonal Quadrilateral",
+      "tier": "deep_cut",
+      "detail": "Cyclic quadrilateral whose diagonals meet at right angles.",
+      "aliases": [
+        "orthogonal cyclic quadrilateral"
+      ]
+    },
+    {
+      "canonical": "Ptolemaic Quadrilateral",
+      "tier": "deep_cut",
+      "detail": "Cyclic quadrilateral satisfying Ptolemy's equality in its diagonals.",
+      "aliases": [
+        "Ptolemy quadrilateral"
+      ]
+    },
+    {
+      "canonical": "Pitot Quadrilateral",
+      "tier": "deep_cut",
+      "detail": "Tangential quadrilateral whose opposite side sums are equal.",
+      "aliases": [
+        "Pitot type quadrilateral"
+      ]
+    },
+    {
+      "canonical": "Extangential Quadrilateral",
+      "tier": "deep_cut",
+      "detail": "Quadrilateral with an excircle tangent to all four side lines.",
+      "aliases": [
+        "ex-tangential quad"
+      ]
+    },
+    {
+      "canonical": "Trapezoid with Perpendicular Diagonals",
+      "tier": "deep_cut",
+      "detail": "Trapezoid whose diagonals intersect at right angles.",
+      "aliases": [
+        "orthodiagonal trapezoid"
+      ]
+    },
+    {
+      "canonical": "Isosceles Trapezoid with Diagonals",
+      "tier": "rare",
+      "detail": "Isosceles trapezoid whose diagonals are equal in length.",
+      "aliases": [
+        "equidiagonal isosceles trapezoid"
+      ]
+    },
+    {
+      "canonical": "Right Trapezoid with Right Angle",
+      "tier": "rare",
+      "detail": "Trapezoid having two adjacent right angles on one leg.",
+      "aliases": [
+        "rectangular trapezoid"
+      ]
+    },
+    {
+      "canonical": "Parallelogram with Equal Diagonals",
+      "tier": "rare",
+      "detail": "Parallelogram whose diagonals are equal, making it a rectangle.",
+      "aliases": [
+        "equidiagonal parallelogram"
+      ]
+    },
+    {
+      "canonical": "Bicentric Kite",
+      "tier": "krillion",
+      "detail": "Kite that is both cyclic and tangential simultaneously.",
+      "aliases": [
+        "cyclic tangential kite"
+      ]
+    },
+    {
+      "canonical": "Square as Bicentric",
+      "tier": "schooler",
+      "detail": "Square is simultaneously cyclic, tangential, and bicentric quadrilateral.",
+      "aliases": [
+        "bicentric square"
+      ]
+    },
+    {
+      "canonical": "Isosceles Trapezoid Cyclic",
+      "tier": "rare",
+      "detail": "Every isosceles trapezoid is cyclic with equal base angles.",
+      "aliases": [
+        "cyclic isosceles trapezoid"
+      ]
+    },
+    {
+      "canonical": "Tangential Trapezoid",
+      "tier": "deep_cut",
+      "detail": "Trapezoid admitting an incircle tangent to all four sides.",
+      "aliases": [
+        "inscriptible trapezoid"
+      ]
+    },
+    {
+      "canonical": "Right-Angled Kite",
+      "tier": "rare",
+      "detail": "Kite with two opposite right angles, hence cyclic."
+    },
+    {
+      "canonical": "Harmonic Kite",
+      "tier": "krillion",
+      "detail": "Kite whose diagonals and sides satisfy harmonic ratio conditions.",
+      "aliases": [
+        "harmonic quadrilateral kite"
+      ]
+    },
+    {
+      "canonical": "Chevron",
+      "tier": "rare",
+      "detail": "Concave quadrilateral shaped like an arrowhead or dart.",
+      "aliases": [
+        "arrowhead quadrilateral",
+        "dart shape"
+      ]
+    },
+    {
+      "canonical": "Butterfly Quadrilateral",
+      "tier": "krillion",
+      "detail": "Self-intersecting quadrilateral resembling a butterfly with crossed diagonals."
+    },
+    {
+      "canonical": "Orthogonal Tangential Quadrilateral",
+      "tier": "krillion",
+      "detail": "Tangential quadrilateral whose diagonals are perpendicular to each other."
     }
   ]
 }

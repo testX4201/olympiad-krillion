@@ -453,6 +453,174 @@
         "Shoelace Theorem",
         "Surveyor's Formula"
       ]
+    },
+    {
+      "canonical": "Sondat's Theorem",
+      "tier": "deep_cut",
+      "detail": "Orthologic triangles have perspector on line joining two orthology centers.",
+      "aliases": [
+        "Sondat"
+      ]
+    },
+    {
+      "canonical": "Droz-Farny Line Theorem",
+      "tier": "deep_cut",
+      "detail": "Two perpendicular lines through orthocenter yield collinear midpoints.",
+      "aliases": [
+        "Droz-Farny"
+      ]
+    },
+    {
+      "canonical": "Gauss Line",
+      "tier": "rare",
+      "detail": "Midpoints of diagonals of complete quadrilateral are collinear.",
+      "aliases": [
+        "Newton-Gauss line",
+        "Newton line"
+      ]
+    },
+    {
+      "canonical": "Steiner Line",
+      "tier": "rare",
+      "detail": "Reflections of a point on circumcircle over sides are collinear.",
+      "aliases": [
+        "Steiner deltoid",
+        "Steiner line of Simson"
+      ]
+    },
+    {
+      "canonical": "Hagge Circle",
+      "tier": "deep_cut",
+      "detail": "Rectangular hyperbola through orthocenter meets circumcircle in four points."
+    },
+    {
+      "canonical": "Jerabek Hyperbola",
+      "tier": "deep_cut",
+      "detail": "Rectangular hyperbola through vertices, orthocenter, and circumcenter.",
+      "aliases": [
+        "Jerabek"
+      ]
+    },
+    {
+      "canonical": "Kiepert Hyperbola",
+      "tier": "deep_cut",
+      "detail": "Rectangular hyperbola through vertices and orthocenter, center at centroid.",
+      "aliases": [
+        "Kiepert"
+      ]
+    },
+    {
+      "canonical": "Lucas Cubic",
+      "tier": "krillion",
+      "detail": "Cubic through incenter and excenters, pivotal isogonal cubic."
+    },
+    {
+      "canonical": "Thomson Cubic",
+      "tier": "krillion",
+      "detail": "Isogonal cubic through centroid, incenter, and symmedian point."
+    },
+    {
+      "canonical": "Darboux Cubic",
+      "tier": "krillion",
+      "detail": "Isogonal cubic through orthocenter and symmedian point."
+    },
+    {
+      "canonical": "Neuberg Cubic",
+      "tier": "krillion",
+      "detail": "Isogonal cubic through orthocenter and reflections of vertices."
+    },
+    {
+      "canonical": "Brocard Axis",
+      "tier": "rare",
+      "detail": "Line through circumcenter and symmedian point.",
+      "aliases": [
+        "Brocard line"
+      ]
+    },
+    {
+      "canonical": "Lemoine Axis",
+      "tier": "rare",
+      "detail": "Trilinear polar of symmedian point, perpendicular to Brocard axis.",
+      "aliases": [
+        "Lemoine line"
+      ]
+    },
+    {
+      "canonical": "Orthic Axis",
+      "tier": "deep_cut",
+      "detail": "Radical axis of orthic and nine-point circles."
+    },
+    {
+      "canonical": "De Longchamps Point",
+      "tier": "deep_cut",
+      "detail": "Orthocenter of anticomplementary triangle, reflection of O over H.",
+      "aliases": [
+        "Longchamps point"
+      ]
+    },
+    {
+      "canonical": "Parry Circle",
+      "tier": "deep_cut",
+      "detail": "Circle through centroid, symmedian point, and two Fermat points."
+    },
+    {
+      "canonical": "Lester Circle",
+      "tier": "deep_cut",
+      "detail": "Circle through nine-point center, circumcenter, and two Fermat points."
+    },
+    {
+      "canonical": "Droz-Farny Circle",
+      "tier": "krillion",
+      "detail": "Circle with diameter between orthocenter and de Longchamps point."
+    },
+    {
+      "canonical": "Orthocentroidal Circle",
+      "tier": "rare",
+      "detail": "Circle with diameter GH, contains de Longchamps point."
+    },
+    {
+      "canonical": "Fuhrmann Circle",
+      "tier": "deep_cut",
+      "detail": "Circle with diameter between orthocenter and Nagel point."
+    },
+    {
+      "canonical": "Taylor Circle",
+      "tier": "deep_cut",
+      "detail": "Six projections of orthocenter onto sides of orthic triangle are concyclic."
+    },
+    {
+      "canonical": "Tucker Circle",
+      "tier": "deep_cut",
+      "detail": "Family of circles tangent to sidelines, includes Taylor and Lemoine circles.",
+      "aliases": [
+        "Tucker circles"
+      ]
+    },
+    {
+      "canonical": "Lemoine Circle",
+      "tier": "deep_cut",
+      "detail": "Six points where parallels to sides through symmedian point meet sides.",
+      "aliases": [
+        "first Lemoine circle"
+      ]
+    },
+    {
+      "canonical": "Cosine Circle",
+      "tier": "deep_cut",
+      "detail": "Six points where antiparallels to sides through symmedian point meet sides.",
+      "aliases": [
+        "second Lemoine circle"
+      ]
+    },
+    {
+      "canonical": "Brocard Circle",
+      "tier": "deep_cut",
+      "detail": "Circle with diameter OK, passes through Brocard points."
+    },
+    {
+      "canonical": "Seven-Point Circle",
+      "tier": "deep_cut",
+      "detail": "Circle through feet of altitudes and midpoints of sides from orthocenter."
     }
   ]
 }

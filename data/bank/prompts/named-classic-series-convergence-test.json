@@ -249,6 +249,215 @@
         "cauchy convergence criterion"
       ],
       "detail": "Σ a_n converges iff for every ε > 0 there exists N with |Σ_{k=m}^n a_k| < ε for all n ≥ m ≥ N!"
+    },
+    {
+      "canonical": "Cauchy's Root Test (Limit Form)",
+      "tier": "schooler",
+      "detail": "Limit form of root test using limsup of nth root.",
+      "aliases": [
+        "Limit Root Test",
+        "Cauchy root limit form"
+      ]
+    },
+    {
+      "canonical": "Ratio Test (Limit Form)",
+      "tier": "schooler",
+      "detail": "Limit form of ratio test using lim of successive ratios.",
+      "aliases": [
+        "d'Alembert limit form",
+        "Limit Ratio Test"
+      ]
+    },
+    {
+      "canonical": "Harmonic Series Divergence",
+      "tier": "schooler",
+      "detail": "Standard example proving harmonic series diverges despite terms tending to zero.",
+      "aliases": [
+        "Harmonic Test",
+        "Divergence of harmonic series"
+      ]
+    },
+    {
+      "canonical": "De Morgan's Test",
+      "tier": "rare",
+      "detail": "Hierarchy test comparing terms via logarithms and iterated logarithms.",
+      "aliases": [
+        "De Morgan hierarchy test",
+        "Bertrand-De Morgan test"
+      ]
+    },
+    {
+      "canonical": "Cauchy's Logarithmic Test",
+      "tier": "rare",
+      "detail": "Uses logarithms of ratios to decide convergence in borderline cases.",
+      "aliases": [
+        "Logarithmic ratio test",
+        "Cauchy log test"
+      ]
+    },
+    {
+      "canonical": "Jensen's Test",
+      "tier": "deep_cut",
+      "detail": "Refinement of ratio test using liminf and limsup of ratios.",
+      "aliases": [
+        "Jensen ratio refinement"
+      ]
+    },
+    {
+      "canonical": "Dini's Test",
+      "tier": "deep_cut",
+      "detail": "Convergence criterion involving bounded partial sums and decreasing factors.",
+      "aliases": [
+        "Dini criterion",
+        "Dini convergence test"
+      ]
+    },
+    {
+      "canonical": "Du Bois-Reymond Test",
+      "tier": "deep_cut",
+      "detail": "Compares series growth rates via ratio of successive term differences.",
+      "aliases": [
+        "Du Bois-Reymond criterion"
+      ]
+    },
+    {
+      "canonical": "Pringsheim's Test",
+      "tier": "deep_cut",
+      "detail": "Root-test variant using limsup of nth roots for divergence.",
+      "aliases": [
+        "Pringsheim root criterion"
+      ]
+    },
+    {
+      "canonical": "Hadamard's Test",
+      "tier": "rare",
+      "detail": "Radius-of-convergence criterion via limsup of nth root coefficients.",
+      "aliases": [
+        "Hadamard root test",
+        "Cauchy-Hadamard test"
+      ]
+    },
+    {
+      "canonical": "Schlömilch's Series Test",
+      "tier": "deep_cut",
+      "detail": "Generalized condensation comparing series to transformed subsequence sums.",
+      "aliases": [
+        "Schlomilch condensation"
+      ]
+    },
+    {
+      "canonical": "Cauchy's Condensation (General)",
+      "tier": "rare",
+      "detail": "General condensation test for monotone decreasing terms with scaling factor.",
+      "aliases": [
+        "Generalized Cauchy condensation"
+      ]
+    },
+    {
+      "canonical": "Bonnet's Test",
+      "tier": "deep_cut",
+      "detail": "Refinement of Dirichlet test using bounded partial sums of one factor.",
+      "aliases": [
+        "Bonnet criterion",
+        "Bonnet convergence test"
+      ]
+    },
+    {
+      "canonical": "Dedekind's Test",
+      "tier": "deep_cut",
+      "detail": "Convergence test generalizing Dirichlet with bounded variation conditions.",
+      "aliases": [
+        "Dedekind criterion"
+      ]
+    },
+    {
+      "canonical": "Abel-Dirichlet Test",
+      "tier": "rare",
+      "detail": "Combined criterion for products with monotone bounded and summable factors.",
+      "aliases": [
+        "Dirichlet-Abel test"
+      ]
+    },
+    {
+      "canonical": "Leibniz Criterion (Alternating)",
+      "tier": "rare",
+      "detail": "Alternating series converges if terms decrease monotonically to zero.",
+      "aliases": [
+        "Alternating series criterion"
+      ]
+    },
+    {
+      "canonical": "Cauchy's Integral Test (Improper)",
+      "tier": "rare",
+      "detail": "Compares series to improper integral of decreasing positive function.",
+      "aliases": [
+        "Integral criterion"
+      ]
+    },
+    {
+      "canonical": "Maclaurin's Test",
+      "tier": "deep_cut",
+      "detail": "Early integral-comparison criterion for series convergence via integrals.",
+      "aliases": [
+        "Maclaurin integral criterion"
+      ]
+    },
+    {
+      "canonical": "Euler's Test",
+      "tier": "deep_cut",
+      "detail": "Convergence criterion using Euler transformation of alternating series.",
+      "aliases": [
+        "Euler transformation test"
+      ]
+    },
+    {
+      "canonical": "Knopp's Test",
+      "tier": "krillion",
+      "detail": "General convergence criterion involving weighted partial sums and bounded variation.",
+      "aliases": [
+        "Knopp criterion"
+      ]
+    },
+    {
+      "canonical": "Schlömilch Remainder Test",
+      "tier": "krillion",
+      "detail": "Estimates series remainder via Schlömilch transformation of terms.",
+      "aliases": [
+        "Schlomilch remainder estimate"
+      ]
+    },
+    {
+      "canonical": "Cauchy's Limit Superior Test",
+      "tier": "krillion",
+      "detail": "Divergence criterion using limsup of nth roots exceeding one.",
+      "aliases": [
+        "limsup root divergence test"
+      ]
+    },
+    {
+      "canonical": "Pringsheim Ratio Refinement",
+      "tier": "deep_cut",
+      "detail": "Ratio-test refinement using limsup and liminf of successive ratios.",
+      "aliases": [
+        "Pringsheim ratio criterion"
+      ]
+    },
+    {
+      "canonical": "Bertrand's Refined Test",
+      "tier": "rare",
+      "detail": "Second-order refinement beyond Raabe using logarithmic ratio corrections.",
+      "aliases": [
+        "Bertrand refined criterion"
+      ]
+    },
+    {
+      "canonical": "Gauss-Jameson Test",
+      "tier": "deep_cut",
+      "detail": "Gauss test extended with bounded remainder term for convergence decisions.",
+      "aliases": [
+        "Jameson refinement",
+        "Gauss refinement test"
+      ]
     }
   ],
   "stripSuffixes": [

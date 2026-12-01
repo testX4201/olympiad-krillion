@@ -387,6 +387,163 @@
         "IMO 2013 P2",
         "2013 P2"
       ]
+    },
+    {
+      "canonical": "Batman (IMO 2007 P6)",
+      "tier": "krillion",
+      "detail": "Nickname for the geometric inequality problem, IMO 2007 P6.",
+      "aliases": [
+        "Batman Problem"
+      ]
+    },
+    {
+      "canonical": "The Monster (IMO 2007 P6)",
+      "tier": "krillion",
+      "detail": "Lore title for the hardest IMO 2007 geometry inequality.",
+      "aliases": [
+        "Monster Problem"
+      ]
+    },
+    {
+      "canonical": "The Legend of Question Six",
+      "tier": "deep_cut",
+      "detail": "Documentary title about IMO 1988 Problem 6.",
+      "aliases": [
+        "Legend of Question 6"
+      ]
+    },
+    {
+      "canonical": "The Windmill Lemma",
+      "tier": "deep_cut",
+      "detail": "Alternative name for the rotating-line IMO 2011 P2.",
+      "aliases": [
+        "Windmill Lemma"
+      ]
+    },
+    {
+      "canonical": "The Lifting Problem",
+      "tier": "deep_cut",
+      "detail": "Nickname for IMO 1990 P3, the card-lifting game.",
+      "aliases": [
+        "IMO 1990 P3",
+        "Card Lifting"
+      ]
+    },
+    {
+      "canonical": "The Chameleon Problem",
+      "tier": "deep_cut",
+      "detail": "Nickname for IMO 1986 P1, the color-changing chameleons.",
+      "aliases": [
+        "Chameleons",
+        "IMO 1986 P1"
+      ]
+    },
+    {
+      "canonical": "The Frog Problem",
+      "tier": "rare",
+      "detail": "Generic nickname for IMO 2016 P6 jumping frog."
+    },
+    {
+      "canonical": "The Coin Problem",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2010 P5 coin boxes puzzle.",
+      "aliases": [
+        "Coin Problem"
+      ]
+    },
+    {
+      "canonical": "The Windmill (IMO 2011)",
+      "tier": "rare",
+      "detail": "Short name for the rotating-line IMO 2011 P2."
+    },
+    {
+      "canonical": "The Grasshopper Problem",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2009 P6, the jumping grasshopper."
+    },
+    {
+      "canonical": "The Hunter and Rabbit",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2017 P3, the hunter-rabbit game.",
+      "aliases": [
+        "Hunter Rabbit Problem"
+      ]
+    },
+    {
+      "canonical": "The Liar's Guessing Game",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2012 P3, the lying-guessing game.",
+      "aliases": [
+        "Liar Game"
+      ]
+    },
+    {
+      "canonical": "The Anti-Pascal Triangle",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2018 P3, the anti-Pascal triangle."
+    },
+    {
+      "canonical": "The Pentagon Problem",
+      "tier": "rare",
+      "detail": "Nickname for IMO 1986 P3, the pentagon geometry problem.",
+      "aliases": [
+        "Pentagon Problem"
+      ]
+    },
+    {
+      "canonical": "The Bank of Oslo",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2022 P1, the coin-bank problem."
+    },
+    {
+      "canonical": "The Bank of Bath",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2019 P5, the coin-bank problem."
+    },
+    {
+      "canonical": "The Bank of Cape Town",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2014 P5, the coin-bank problem."
+    },
+    {
+      "canonical": "The Peaceful Rooks",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2014 P2, the non-attacking rooks problem."
+    },
+    {
+      "canonical": "The Japanese Triangle",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2023 P5, the triangle problem."
+    },
+    {
+      "canonical": "The Colombian Configuration",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2013 P2, the Colombian geometry problem."
+    },
+    {
+      "canonical": "The Bushy and Jumpy",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2021 P5, the two-squirrel game."
+    },
+    {
+      "canonical": "The Turbo the Snail",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2024 P5, the snail problem."
+    },
+    {
+      "canonical": "The Inekoalaty",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2025 P5, the inequality problem."
+    },
+    {
+      "canonical": "The 4n Pebbles",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2020 P3, the pebble problem."
+    },
+    {
+      "canonical": "The Six Boxes of Coins",
+      "tier": "rare",
+      "detail": "Nickname for IMO 2010 P5, the coin-boxes problem."
     }
   ]
 }

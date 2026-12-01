@@ -231,6 +231,209 @@
         "ϡ"
       ],
       "detail": "Archaic Greek numeral letter for 900."
+    },
+    {
+      "canonical": "Stigma",
+      "tier": "krillion",
+      "detail": "Archaic Greek letter, later ligature, used in Greek numerals."
+    },
+    {
+      "canonical": "Heta",
+      "tier": "krillion",
+      "detail": "Archaic letter ancestral to eta; occasionally cited in epigraphy."
+    },
+    {
+      "canonical": "San",
+      "tier": "krillion",
+      "detail": "Archaic Greek sibilant letter, distinct from sigma."
+    },
+    {
+      "canonical": "Sho",
+      "tier": "deep_cut",
+      "detail": "Rare Greek letter variant of sigma in some dialects."
+    },
+    {
+      "canonical": "Var Theta",
+      "tier": "rare",
+      "detail": "Variant theta symbol used in mathematical typography.",
+      "aliases": [
+        "vartheta",
+        "variant theta"
+      ]
+    },
+    {
+      "canonical": "Var Phi",
+      "tier": "rare",
+      "detail": "Variant phi form common in physics and math notation.",
+      "aliases": [
+        "varphi",
+        "variant phi"
+      ]
+    },
+    {
+      "canonical": "Var Epsilon",
+      "tier": "rare",
+      "detail": "Variant epsilon symbol used to distinguish from standard epsilon.",
+      "aliases": [
+        "varepsilon",
+        "variant epsilon"
+      ]
+    },
+    {
+      "canonical": "Var Pi",
+      "tier": "rare",
+      "detail": "Variant pi symbol used in some mathematical contexts.",
+      "aliases": [
+        "varpi",
+        "variant pi"
+      ]
+    },
+    {
+      "canonical": "Var Rho",
+      "tier": "rare",
+      "detail": "Variant rho symbol appearing in specialized notation.",
+      "aliases": [
+        "varrho",
+        "variant rho"
+      ]
+    },
+    {
+      "canonical": "Var Sigma",
+      "tier": "rare",
+      "detail": "Variant sigma used as a final or alternate form.",
+      "aliases": [
+        "varsigma",
+        "variant sigma"
+      ]
+    },
+    {
+      "canonical": "Var Kappa",
+      "tier": "rare",
+      "detail": "Variant kappa symbol used in some mathematical fonts.",
+      "aliases": [
+        "varkappa",
+        "variant kappa"
+      ]
+    },
+    {
+      "canonical": "Lunate Sigma",
+      "tier": "deep_cut",
+      "detail": "Crescent-shaped sigma form used in ancient inscriptions.",
+      "aliases": [
+        "c-shaped sigma"
+      ]
+    },
+    {
+      "canonical": "Final Sigma",
+      "tier": "deep_cut",
+      "detail": "Word-final sigma form, occasionally referenced in typography.",
+      "aliases": [
+        "sigma final"
+      ]
+    },
+    {
+      "canonical": "Capital Omega",
+      "tier": "schooler",
+      "detail": "Uppercase omega denotes sample space and asymptotic bounds.",
+      "aliases": [
+        "big omega"
+      ]
+    },
+    {
+      "canonical": "Capital Delta",
+      "tier": "schooler",
+      "detail": "Uppercase delta denotes change, discriminant, and Laplacian.",
+      "aliases": [
+        "big delta"
+      ]
+    },
+    {
+      "canonical": "Capital Sigma",
+      "tier": "schooler",
+      "detail": "Uppercase sigma denotes summation and covariance matrices.",
+      "aliases": [
+        "summation sigma"
+      ]
+    },
+    {
+      "canonical": "Capital Gamma",
+      "tier": "rare",
+      "detail": "Uppercase gamma denotes gamma function and Christoffel symbols.",
+      "aliases": [
+        "big gamma"
+      ]
+    },
+    {
+      "canonical": "Capital Lambda",
+      "tier": "rare",
+      "detail": "Uppercase lambda denotes wedge product and cosmological constant.",
+      "aliases": [
+        "big lambda"
+      ]
+    },
+    {
+      "canonical": "Capital Theta",
+      "tier": "rare",
+      "detail": "Uppercase theta denotes parameter space and asymptotic notation.",
+      "aliases": [
+        "big theta"
+      ]
+    },
+    {
+      "canonical": "Capital Pi",
+      "tier": "rare",
+      "detail": "Uppercase pi denotes product operator and projective space.",
+      "aliases": [
+        "big pi"
+      ]
+    },
+    {
+      "canonical": "Capital Phi",
+      "tier": "rare",
+      "detail": "Uppercase phi denotes cumulative distribution and golden ratio.",
+      "aliases": [
+        "big phi"
+      ]
+    },
+    {
+      "canonical": "Capital Psi",
+      "tier": "rare",
+      "detail": "Uppercase psi denotes wave function and polygamma.",
+      "aliases": [
+        "big psi"
+      ]
+    },
+    {
+      "canonical": "Capital Xi",
+      "tier": "deep_cut",
+      "detail": "Uppercase xi denotes a random variable or cascade.",
+      "aliases": [
+        "big xi"
+      ]
+    },
+    {
+      "canonical": "Capital Eta",
+      "tier": "deep_cut",
+      "detail": "Uppercase eta denotes efficiency and viscosity coefficients.",
+      "aliases": [
+        "big eta"
+      ]
+    },
+    {
+      "canonical": "Capital Tau",
+      "tier": "deep_cut",
+      "detail": "Uppercase tau denotes torsion and stopping time.",
+      "aliases": [
+        "big tau"
+      ]
+    },
+    {
+      "canonical": "Capital Mu",
+      "tier": "deep_cut",
+      "detail": "Uppercase mu denotes measure and mutual information.",
+      "aliases": [
+        "big mu"
+      ]
     }
   ],
   "matchMode": "text"

@@ -226,6 +226,216 @@
         "carmichael function"
       ],
       "detail": "Smallest positive m with a^m ≡ 1 (mod n) for all gcd(a, n) = 1!"
+    },
+    {
+      "canonical": "Fermat's Last Theorem",
+      "tier": "schooler",
+      "detail": "No positive integer solutions to a^n+b^n=c^n for n>2."
+    },
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "schooler",
+      "detail": "If n items in m<n boxes, some box holds two items.",
+      "aliases": [
+        "Dirichlet box principle",
+        "PHP"
+      ]
+    },
+    {
+      "canonical": "Euler's Formula a^φ(n)≡1",
+      "tier": "schooler",
+      "detail": "Generalization of Fermat when gcd(a,n)=1 holds.",
+      "aliases": [
+        "Euler's theorem congruence"
+      ]
+    },
+    {
+      "canonical": "Index Calculus",
+      "tier": "rare",
+      "detail": "Subexponential algorithm for discrete logs using smooth numbers.",
+      "aliases": [
+        "index calculus method"
+      ]
+    },
+    {
+      "canonical": "Baby-step Giant-step",
+      "tier": "rare",
+      "detail": "Meet-in-middle O(√n) discrete logarithm algorithm by Shanks.",
+      "aliases": [
+        "BSGS",
+        "Shanks' algorithm"
+      ]
+    },
+    {
+      "canonical": "Pohlig-Hellman Algorithm",
+      "tier": "rare",
+      "detail": "Solves discrete log by reducing to prime-power order subgroups.",
+      "aliases": [
+        "Pohlig-Hellman"
+      ]
+    },
+    {
+      "canonical": "Pollard's Rho Factorization",
+      "tier": "rare",
+      "detail": "Heuristic O(n^{1/4}) factoring using cycle detection mod p.",
+      "aliases": [
+        "Pollard rho",
+        "Pollard's rho"
+      ]
+    },
+    {
+      "canonical": "Pollard's p-1 Algorithm",
+      "tier": "rare",
+      "detail": "Factors n when p-1 is smooth via Fermat congruence.",
+      "aliases": [
+        "Pollard p-1",
+        "p minus one method"
+      ]
+    },
+    {
+      "canonical": "Miller-Rabin Test",
+      "tier": "rare",
+      "detail": "Probabilistic primality test using strong pseudoprime witnesses.",
+      "aliases": [
+        "Miller-Rabin",
+        "strong pseudoprime test"
+      ]
+    },
+    {
+      "canonical": "Fermat Primality Test",
+      "tier": "rare",
+      "detail": "Checks a^{n-1}≡1 mod n for random bases a.",
+      "aliases": [
+        "Fermat test"
+      ]
+    },
+    {
+      "canonical": "Carmichael Number",
+      "tier": "rare",
+      "detail": "Composite n passing Fermat test for all coprime bases.",
+      "aliases": [
+        "absolute pseudoprime",
+        "Fermat pseudoprime"
+      ]
+    },
+    {
+      "canonical": "Sophie Germain Identity",
+      "tier": "rare",
+      "detail": "a^4+4b^4 factors as (a^2+2ab+2b^2)(a^2-2ab+2b^2).",
+      "aliases": [
+        "Sophie Germain factorization"
+      ]
+    },
+    {
+      "canonical": "Aurifeuillean Factorization",
+      "tier": "deep_cut",
+      "detail": "Special factorization of a^n±b^n for certain exponents.",
+      "aliases": [
+        "Aurifeuillean"
+      ]
+    },
+    {
+      "canonical": "Zsigmondy's Theorem",
+      "tier": "deep_cut",
+      "detail": "Primitive prime divisor of a^n-b^n except small cases.",
+      "aliases": [
+        "Zsigmondy theorem",
+        "Bang-Zsigmondy"
+      ]
+    },
+    {
+      "canonical": "Korselt's Criterion",
+      "tier": "deep_cut",
+      "detail": "Characterizes Carmichael numbers: squarefree with p-1|n-1.",
+      "aliases": [
+        "Korselt criterion"
+      ]
+    },
+    {
+      "canonical": "Wolstenholme's Theorem",
+      "tier": "deep_cut",
+      "detail": "Binomial(2p-1,p-1)≡1 mod p^3 for primes p≥5.",
+      "aliases": [
+        "Wolstenholme theorem"
+      ]
+    },
+    {
+      "canonical": "Wieferich Prime",
+      "tier": "deep_cut",
+      "detail": "Prime p with 2^{p-1}≡1 mod p^2; only 1093,3511 known.",
+      "aliases": [
+        "Wieferich primes"
+      ]
+    },
+    {
+      "canonical": "Wilson Quotient",
+      "tier": "deep_cut",
+      "detail": "Half of (p-1)!+1 divided by p; links to Wilson primes."
+    },
+    {
+      "canonical": "Fermat Quotient",
+      "tier": "deep_cut",
+      "detail": "(a^{p-1}-1)/p mod p; detects Wieferich-type primes.",
+      "aliases": [
+        "Fermat quotient q_p(a)"
+      ]
+    },
+    {
+      "canonical": "Gauss's Lemma",
+      "tier": "deep_cut",
+      "detail": "Counts sign changes of residues to compute Legendre symbol.",
+      "aliases": [
+        "Gauss lemma"
+      ]
+    },
+    {
+      "canonical": "Zolotarev's Lemma",
+      "tier": "deep_cut",
+      "detail": "Legendre symbol equals sign of multiplication permutation.",
+      "aliases": [
+        "Zolotarev lemma"
+      ]
+    },
+    {
+      "canonical": "Hasse Principle",
+      "tier": "deep_cut",
+      "detail": "Local solvability mod p^k implies global for quadratics.",
+      "aliases": [
+        "local-global principle"
+      ]
+    },
+    {
+      "canonical": "Chevalley-Warning Theorem",
+      "tier": "krillion",
+      "detail": "Fewer equations than variables over F_p has nontrivial common zero.",
+      "aliases": [
+        "Chevalley-Warning"
+      ]
+    },
+    {
+      "canonical": "Warning's Second Theorem",
+      "tier": "krillion",
+      "detail": "Number of common zeros divisible by p under degree condition.",
+      "aliases": [
+        "Warning second theorem"
+      ]
+    },
+    {
+      "canonical": "Hensel Lifting to Higher Powers",
+      "tier": "krillion",
+      "detail": "Iteratively lifts roots mod p^k to p^{k+1} when derivative nonzero.",
+      "aliases": [
+        "Hensel lifting",
+        "Newton lifting"
+      ]
+    },
+    {
+      "canonical": "Teichmüller Lift",
+      "tier": "krillion",
+      "detail": "Unique (p-1)th root of unity congruent to a mod p in Z_p.",
+      "aliases": [
+        "Teichmüller representative"
+      ]
     }
   ],
   "stripSuffixes": [
