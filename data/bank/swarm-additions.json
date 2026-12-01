@@ -465,6 +465,24 @@
         "canonical": "Miklós Schweitzer League",
         "tier": "rare",
         "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Iran TST",
+        "tier": "rare",
+        "aliases": [
+          "iranian tst",
+          "iran team selection test"
+        ],
+        "detail": "Iran's famously tough IMO Team Selection Test."
+      },
+      {
+        "canonical": "Argentina TST",
+        "tier": "deep_cut",
+        "aliases": [
+          "argentine tst",
+          "argentina team selection test"
+        ],
+        "detail": "Argentina's IMO Team Selection Test."
       }
     ],
     "special-quadrilateral": [
@@ -1143,6 +1161,51 @@
           "zack lemma"
         ],
         "detail": "Well-known olympiad geometry lemma (Zack Chroman) on circumcenters, orthocenters, and concurrency."
+      },
+      {
+        "canonical": "Death Star Lemma",
+        "tier": "deep_cut",
+        "aliases": [
+          "death star",
+          "death star theorem"
+        ],
+        "detail": "Olympiad lemma relating incircle/excircle/mixtilinear tangency points via homothety and radical axes."
+      },
+      {
+        "canonical": "Bézout's Theorem",
+        "tier": "rare",
+        "aliases": [
+          "bezout's theorem",
+          "bezout theorem",
+          "bezout's lemma"
+        ],
+        "detail": "Two plane projective algebraic curves of degrees m and n intersect in mn points counted with multiplicity."
+      },
+      {
+        "canonical": "Blichfeldt's Theorem",
+        "tier": "deep_cut",
+        "aliases": [
+          "blichfeldt theorem"
+        ],
+        "detail": "Geometry of numbers theorem: a region of volume > k contains k+1 points whose pairwise differences lie in Z^n."
+      },
+      {
+        "canonical": "Euler-Poincaré Formula",
+        "tier": "rare",
+        "aliases": [
+          "euler poincare formula",
+          "euler poincare"
+        ],
+        "detail": "Generalization of V - E + F = 2 to higher-dimensional polytopes and CW complexes."
+      },
+      {
+        "canonical": "Hairy Ball Theorem",
+        "tier": "schooler",
+        "aliases": [
+          "hair ball",
+          "hairy ball"
+        ],
+        "detail": "There is no nonvanishing continuous tangent vector field on an even-dimensional sphere."
       }
     ],
     "olympiad-geo-slang": [
@@ -1186,6 +1249,747 @@
         "aliases": [
           "Mixtilinear Lemma"
         ]
+      }
+    ],
+    "olympiad-regional-competitions": [
+      {
+        "canonical": "Iran-India Mathematical Olympiad",
+        "tier": "deep_cut",
+        "aliases": [
+          "india iran",
+          "iran india",
+          "india-iran",
+          "iran-india",
+          "india iran friendly competition",
+          "iran india contest",
+          "india iran olympiad",
+          "iran india olympiad",
+          "indo-iranian math olympiad"
+        ],
+        "detail": "Bilateral math olympiad between Iran and India."
+      }
+    ],
+    "named-elementary-function": [
+      {
+        "canonical": "Arccotangent",
+        "tier": "rare",
+        "aliases": [
+          "arccotan",
+          "arccot",
+          "acot",
+          "cot^-1",
+          "inverse cotangent"
+        ],
+        "detail": "Inverse cotangent function."
+      },
+      {
+        "canonical": "Arcsecant",
+        "tier": "rare",
+        "aliases": [
+          "arcsec",
+          "asec",
+          "sec^-1",
+          "inverse secant"
+        ],
+        "detail": "Inverse secant function."
+      },
+      {
+        "canonical": "Arccosecant",
+        "tier": "rare",
+        "aliases": [
+          "arccsc",
+          "arccosec",
+          "acsc",
+          "csc^-1",
+          "inverse cosecant"
+        ],
+        "detail": "Inverse cosecant function."
+      },
+      {
+        "canonical": "Hyperbolic Cotangent",
+        "tier": "rare",
+        "aliases": [
+          "coth",
+          "hyperbolic cot"
+        ],
+        "detail": "coth(x) = cosh(x)/sinh(x)."
+      },
+      {
+        "canonical": "Hyperbolic Secant",
+        "tier": "rare",
+        "aliases": [
+          "sech"
+        ],
+        "detail": "sech(x) = 1/cosh(x)."
+      },
+      {
+        "canonical": "Hyperbolic Cosecant",
+        "tier": "rare",
+        "aliases": [
+          "csch",
+          "cosech"
+        ],
+        "detail": "csch(x) = 1/sinh(x)."
+      },
+      {
+        "canonical": "Inverse Hyperbolic Tangent",
+        "tier": "deep_cut",
+        "aliases": [
+          "arctanh",
+          "atanh",
+          "hyperbolic arctan"
+        ],
+        "detail": "arctanh(x) = (1/2) ln((1+x)/(1-x))."
+      }
+    ],
+    "named-trig-identity": [
+      {
+        "canonical": "Triangle Tangent Identity",
+        "tier": "rare",
+        "aliases": [
+          "tanA+tanB+tanC=tanAtanBtanC",
+          "tan a + tan b + tan c = tan a tan b tan c",
+          "tan sum = tan product in triangle",
+          "tangent sum product identity"
+        ],
+        "detail": "In any non-right triangle ABC, tan A + tan B + tan C = tan A tan B tan C."
+      },
+      {
+        "canonical": "Chebyshev Polynomials",
+        "tier": "rare",
+        "aliases": [
+          "chebyshev",
+          "chebyshev polynomial",
+          "tchebyshev poly",
+          "cos nx polynomial"
+        ],
+        "detail": "Polynomials T_n(cos x) = cos(nx) and U_n(cos x) = sin((n+1)x)/sin(x)."
+      },
+      {
+        "canonical": "Trigonometric Menelaus",
+        "tier": "rare",
+        "aliases": [
+          "trig menelaus"
+        ],
+        "detail": "Trigonometric form of Menelaus's theorem using sine ratios."
+      },
+      {
+        "canonical": "Quadruple Angle Formula",
+        "tier": "rare",
+        "aliases": [
+          "quadruple angle"
+        ],
+        "detail": "Expressions for sin(4x), cos(4x), tan(4x) in terms of sin x, cos x, tan x."
+      },
+      {
+        "canonical": "Quintuple Angle Formula",
+        "tier": "deep_cut",
+        "aliases": [
+          "quintuple angle"
+        ],
+        "detail": "Expressions for sin(5x), cos(5x) in terms of sin x and cos x."
+      },
+      {
+        "canonical": "Arccotangent",
+        "tier": "rare",
+        "aliases": [
+          "arccotan",
+          "arccot",
+          "acot"
+        ],
+        "detail": "Inverse cotangent function."
+      },
+      {
+        "canonical": "Arcsecant",
+        "tier": "rare",
+        "aliases": [
+          "arcsec",
+          "asec"
+        ],
+        "detail": "Inverse secant function."
+      },
+      {
+        "canonical": "Arccosecant",
+        "tier": "rare",
+        "aliases": [
+          "arccsc",
+          "arccosec",
+          "acsc"
+        ],
+        "detail": "Inverse cosecant function."
+      },
+      {
+        "canonical": "Hyperbolic Sine",
+        "tier": "schooler",
+        "aliases": [
+          "sinh"
+        ],
+        "detail": "Hyperbolic analogue of sine: sinh(x) = (e^x - e^-x)/2."
+      },
+      {
+        "canonical": "Hyperbolic Cosine",
+        "tier": "schooler",
+        "aliases": [
+          "cosh"
+        ],
+        "detail": "Hyperbolic analogue of cosine: cosh(x) = (e^x + e^-x)/2."
+      },
+      {
+        "canonical": "Hyperbolic Tangent",
+        "tier": "schooler",
+        "aliases": [
+          "tanh",
+          "hyperbolic tan"
+        ],
+        "detail": "Hyperbolic analogue of tangent: tanh(x) = sinh(x)/cosh(x)."
+      },
+      {
+        "canonical": "Hyperbolic Cotangent",
+        "tier": "rare",
+        "aliases": [
+          "coth",
+          "hyperbolic cot"
+        ],
+        "detail": "Hyperbolic analogue of cotangent: coth(x) = cosh(x)/sinh(x)."
+      },
+      {
+        "canonical": "Hyperbolic Secant",
+        "tier": "rare",
+        "aliases": [
+          "sech"
+        ],
+        "detail": "Hyperbolic analogue of secant: sech(x) = 1/cosh(x)."
+      },
+      {
+        "canonical": "Inverse Hyperbolic Tangent",
+        "tier": "deep_cut",
+        "aliases": [
+          "arctanh",
+          "atanh",
+          "hyperbolic arctan"
+        ],
+        "detail": "Inverse of tanh(x)."
+      }
+    ],
+    "named-classic-math-ratio-proportion": [
+      {
+        "canonical": "Euler-Mascheroni Constant",
+        "tier": "schooler",
+        "aliases": [
+          "gamma",
+          "euler mascheroni",
+          "euler-mascheroni",
+          "mascheroni constant",
+          "mascheroni",
+          "euler constant",
+          "euler's constant",
+          "euler's mascheroni constant"
+        ],
+        "detail": "Limiting difference between the harmonic series and natural log, γ ≈ 0.57721."
+      },
+      {
+        "canonical": "Apéry's Constant",
+        "tier": "rare",
+        "aliases": [
+          "apery's constant",
+          "aperys constant",
+          "apery constant",
+          "apery",
+          "zeta(3)"
+        ],
+        "detail": "ζ(3) = sum 1/n^3 ≈ 1.20205, proved irrational by Roger Apéry in 1978."
+      },
+      {
+        "canonical": "Khinchin's Constant",
+        "tier": "deep_cut",
+        "aliases": [
+          "khinchins constant",
+          "khinchin constant",
+          "khinchin"
+        ],
+        "detail": "Geometric mean of continued fraction terms for almost all real numbers, K_0 ≈ 2.68545."
+      },
+      {
+        "canonical": "Lemniscate Constant",
+        "tier": "deep_cut",
+        "aliases": [
+          "lemniscate",
+          "gauss's lemniscate constant"
+        ],
+        "detail": "Ratio of the perimeter of Bernoulli's lemniscate to its diameter, ϖ ≈ 2.62205."
+      },
+      {
+        "canonical": "Gauss's Constant",
+        "tier": "deep_cut",
+        "aliases": [
+          "gauss constant",
+          "gausss constant"
+        ],
+        "detail": "Reciprocal of the arithmetic-geometric mean of 1 and sqrt(2), G ≈ 0.83462."
+      },
+      {
+        "canonical": "Legendre's Constant",
+        "tier": "deep_cut",
+        "aliases": [
+          "legendres constant",
+          "legendre constant"
+        ],
+        "detail": "Constant B = 1 in Legendre's prime-counting approximation."
+      },
+      {
+        "canonical": "Natural Logarithm of 2",
+        "tier": "schooler",
+        "aliases": [
+          "ln 2",
+          "ln(2)",
+          "log 2"
+        ],
+        "detail": "Alternating harmonic series sum, ln 2 ≈ 0.693147."
+      },
+      {
+        "canonical": "Basel Constant (pi^2/6)",
+        "tier": "schooler",
+        "aliases": [
+          "pi^2/6",
+          "zeta(2)",
+          "sum of inverse squares"
+        ],
+        "detail": "ζ(2) = sum 1/n^2 = π^2/6 ≈ 1.64493."
+      },
+      {
+        "canonical": "Tribonacci Constant",
+        "tier": "rare",
+        "aliases": [
+          "tribonacci ratio"
+        ],
+        "detail": "Real root of x^3 - x^2 - x - 1 = 0, approximately 1.83929."
+      },
+      {
+        "canonical": "Radian",
+        "tier": "plankton",
+        "aliases": [
+          "rad"
+        ],
+        "detail": "Dimensionless ratio of arc length to radius."
+      },
+      {
+        "canonical": "Steradian",
+        "tier": "rare",
+        "aliases": [
+          "sr"
+        ],
+        "detail": "Dimensionless solid-angle ratio of surface area to r^2."
+      },
+      {
+        "canonical": "Busy Beaver Number",
+        "tier": "too_clever",
+        "aliases": [
+          "bb(6)",
+          "busy beaver",
+          "bb(5)",
+          "busy beaver of 5"
+        ],
+        "detail": "Uncomputable maximum-steps function BB(n) for n-state Turing machines."
+      }
+    ],
+    "math-symbol-notation": [
+      {
+        "canonical": "Strong Product",
+        "tier": "deep_cut",
+        "aliases": [
+          "strong graph product",
+          "boxtimes"
+        ],
+        "detail": "Graph product G ⊠ H combining Cartesian and tensor products."
+      },
+      {
+        "canonical": "Logarithmic Integral",
+        "tier": "rare",
+        "aliases": [
+          "li",
+          "li(x)"
+        ],
+        "detail": "Special function li(x) = ∫ dt / ln(t) approximating the prime-counting function."
+      },
+      {
+        "canonical": "Cartesian Product",
+        "tier": "plankton",
+        "aliases": [
+          "times",
+          "cross product"
+        ],
+        "detail": "Set of all ordered pairs A × B."
+      },
+      {
+        "canonical": "Graph Contraction",
+        "tier": "deep_cut",
+        "aliases": [
+          "edge contraction"
+        ],
+        "detail": "Notation G/e for contracting an edge e in graph G."
+      }
+    ],
+    "famous-student-math-contest": [
+      {
+        "canonical": "Brown University Math Olympiad",
+        "tier": "rare",
+        "aliases": [
+          "brumo",
+          "brown math olympiad"
+        ],
+        "detail": "Annual high school math competition run by Brown University students."
+      },
+      {
+        "canonical": "Caltech Math Meet",
+        "tier": "rare",
+        "aliases": [
+          "cmm",
+          "caltech math competition",
+          "caltech harvey mudd math competition",
+          "chmmc"
+        ],
+        "detail": "Student-run math competition hosted at Caltech."
+      },
+      {
+        "canonical": "SFMO",
+        "tier": "deep_cut",
+        "aliases": [
+          "san francisco math olympiad",
+          "simon fraser math olympiad"
+        ],
+        "detail": "Student-run / regional olympiad competition (SFMO)."
+      }
+    ],
+    "named-classic-infinity-limit-concept": [
+      {
+        "canonical": "Nested Intervals Theorem",
+        "tier": "schooler",
+        "aliases": [
+          "nested interval theorem",
+          "cantor's intersection theorem"
+        ],
+        "detail": "Every nested sequence of nonempty closed bounded intervals in R has a nonempty intersection."
+      }
+    ],
+    "named-classic-olympiad-geo-technique": [
+      {
+        "canonical": "Method of Moving Points",
+        "tier": "rare",
+        "aliases": [
+          "moving points",
+          "projective moving points"
+        ],
+        "detail": "Show a geometric statement holds for all positions of a moving point by checking finitely many special positions."
+      }
+    ],
+    "named-classic-calculus-technique": [
+      {
+        "canonical": "Glasser's Master Theorem",
+        "tier": "deep_cut",
+        "aliases": [
+          "glasser master",
+          "glasser master theorem"
+        ],
+        "detail": "Substitution invariance of ∫_{-∞}^{∞} f(x - sum a_k/(x - b_k)) dx = ∫_{-∞}^{∞} f(x) dx."
+      },
+      {
+        "canonical": "x + 1/x Substitution",
+        "tier": "rare",
+        "aliases": [
+          "x+1/x",
+          "x+1/x sub",
+          "reciprocal substitution"
+        ],
+        "detail": "Symmetrizing substitution t = x + 1/x or t = x - 1/x for reciprocal integrals."
+      }
+    ],
+    "named-classic-linear-algebra-space-concept": [
+      {
+        "canonical": "First Isomorphism Theorem",
+        "tier": "schooler",
+        "aliases": [
+          "isomorphism theorem"
+        ],
+        "detail": "For any linear map T: V -> W, V / ker(T) ≅ im(T)."
+      }
+    ],
+    "named-classic-math-etymology-origin": [
+      {
+        "canonical": "Dessin d'Enfant",
+        "tier": "deep_cut",
+        "aliases": [
+          "dessin d'enfants",
+          "dessin des enfants",
+          "child's drawing"
+        ],
+        "detail": "Grothendieck's term ('child's drawing') for bipartite graphs embedded on Riemann surfaces."
+      },
+      {
+        "canonical": "Happy Ending Problem",
+        "tier": "schooler",
+        "aliases": [
+          "happy ending"
+        ],
+        "detail": "Named by Erdős because Esther Klein and George Szekeres married after working on it."
+      },
+      {
+        "canonical": "Chicken McNugget Theorem",
+        "tier": "schooler",
+        "aliases": [
+          "chicken mcnugget",
+          "mcnugget theorem"
+        ],
+        "detail": "Frobenius coin problem popularized by Henri Picciotto using McDonald's McNugget box sizes."
+      },
+      {
+        "canonical": "Azimuth",
+        "tier": "rare",
+        "aliases": [
+          "azimuthal"
+        ],
+        "detail": "From Arabic as-sumūt ('the directions/ways')."
+      },
+      {
+        "canonical": "Porism",
+        "tier": "deep_cut",
+        "aliases": [
+          "porisma"
+        ],
+        "detail": "From Greek porisma ('corollary/provision'), used for Poncelet's and Steiner's porisms."
+      },
+      {
+        "canonical": "Ping-Pong Lemma",
+        "tier": "deep_cut",
+        "aliases": [
+          "ping pong lemma",
+          "table tennis lemma"
+        ],
+        "detail": "Group theory criterion named for elements bouncing subsets back and forth like ping-pong."
+      },
+      {
+        "canonical": "Stochastic",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "From Greek stokhastikos ('skillful in aiming/guessing')."
+      },
+      {
+        "canonical": "Totient",
+        "tier": "rare",
+        "aliases": [
+          "euler totient"
+        ],
+        "detail": "Coined by J. J. Sylvester in 1879 from Latin tot ('so many')."
+      },
+      {
+        "canonical": "Apothem",
+        "tier": "rare",
+        "aliases": [],
+        "detail": "From Greek apotithenai ('to put aside/lay down')."
+      }
+    ],
+    "named-classic-area-volume-formula": [
+      {
+        "canonical": "Barycentric Area Formula",
+        "tier": "deep_cut",
+        "aliases": [
+          "barycentric shoelace",
+          "bary area formula"
+        ],
+        "detail": "Determinant formula giving the signed area of a triangle in barycentric coordinates."
+      },
+      {
+        "canonical": "Complex Shoelace Formula",
+        "tier": "deep_cut",
+        "aliases": [
+          "complex area formula"
+        ],
+        "detail": "Signed area via (i/4) det([z_1, conj(z_1), 1; ...]) in the complex plane."
+      }
+    ],
+    "named-polyhedron": [
+      {
+        "canonical": "Frustum",
+        "tier": "schooler",
+        "aliases": [
+          "fustrum"
+        ],
+        "detail": "Portion of a pyramid or cone lying between two parallel planes."
+      },
+      {
+        "canonical": "Parallelepiped",
+        "tier": "schooler",
+        "aliases": [
+          "paralleopiped"
+        ],
+        "detail": "Six-faced polyhedron whose faces are all parallelograms."
+      },
+      {
+        "canonical": "Prism",
+        "tier": "plankton",
+        "aliases": [
+          "triangular prism",
+          "hexagonal prism"
+        ],
+        "detail": "Polyhedron with two congruent parallel polygonal bases joined by parallelograms."
+      }
+    ],
+    "named-chessboard-puzzle": [
+      {
+        "canonical": "Eight Rooks Problem",
+        "tier": "schooler",
+        "aliases": [
+          "eight rooks",
+          "8 rooks"
+        ],
+        "detail": "Place 8 non-attacking rooks on an 8x8 chessboard (8! = 40,320 ways)."
+      },
+      {
+        "canonical": "Four Knights Problem",
+        "tier": "rare",
+        "aliases": [
+          "4 knights"
+        ],
+        "detail": "Swap two white and two black knights on a 3x3 board."
+      }
+    ],
+    "famous-identity": [
+      {
+        "canonical": "Triple Angle Formula",
+        "tier": "schooler",
+        "aliases": [
+          "triple angle"
+        ],
+        "detail": "sin(3x) = 3 sin x - 4 sin^3 x, cos(3x) = 4 cos^3 x - 3 cos x."
+      },
+      {
+        "canonical": "Quadruple Angle Formula",
+        "tier": "rare",
+        "aliases": [
+          "quadruple angle"
+        ],
+        "detail": "Identities expanding sin(4x) and cos(4x)."
+      }
+    ],
+    "named-logic-concept": [
+      {
+        "canonical": "Implication",
+        "tier": "plankton",
+        "aliases": [
+          "implies",
+          "material implication"
+        ],
+        "detail": "Logical connective P => Q."
+      },
+      {
+        "canonical": "Negation",
+        "tier": "plankton",
+        "aliases": [
+          "logical negation",
+          "not"
+        ],
+        "detail": "Logical connective ¬P."
+      }
+    ],
+    "named-math-unit-measure": [
+      {
+        "canonical": "Centimeter",
+        "tier": "plankton",
+        "aliases": [
+          "centimetre",
+          "cm"
+        ],
+        "detail": "10^-2 meters."
+      },
+      {
+        "canonical": "Nanometer",
+        "tier": "schooler",
+        "aliases": [
+          "nanometre",
+          "nm"
+        ],
+        "detail": "10^-9 meters."
+      },
+      {
+        "canonical": "Picometer",
+        "tier": "rare",
+        "aliases": [
+          "picometre",
+          "pm"
+        ],
+        "detail": "10^-12 meters."
+      }
+    ],
+    "imo-problem-archetype": [
+      {
+        "canonical": "Grid Combinatorics",
+        "tier": "plankton",
+        "aliases": [
+          "grid",
+          "grid coloring",
+          "chessboard combinatorics"
+        ],
+        "detail": "Classic IMO combinatorics problems set on m x n grids or chessboards."
+      },
+      {
+        "canonical": "Turbo the Snail",
+        "tier": "rare",
+        "aliases": [
+          "turbo"
+        ],
+        "detail": "Iconic IMO 2024 P5 grid-exploration problem featuring Turbo the snail."
+      }
+    ],
+    "named-classic-financial-economic-math": [
+      {
+        "canonical": "Consumer Price Index",
+        "tier": "schooler",
+        "aliases": [
+          "cpi"
+        ],
+        "detail": "Weighted basket index measuring inflation."
+      },
+      {
+        "canonical": "Aggregate Demand",
+        "tier": "schooler",
+        "aliases": [
+          "ad curve"
+        ],
+        "detail": "Total demand for goods and services in an economy (C + I + G + NX)."
+      }
+    ],
+    "named-classic-optics-wave-geometry": [
+      {
+        "canonical": "Refraction",
+        "tier": "plankton",
+        "aliases": [],
+        "detail": "Bending of a light ray at the boundary between two media."
+      },
+      {
+        "canonical": "Refractive Index",
+        "tier": "schooler",
+        "aliases": [
+          "index of refraction"
+        ],
+        "detail": "Dimensionless ratio n = c/v governing Snell's law."
+      },
+      {
+        "canonical": "Optical Prism",
+        "tier": "schooler",
+        "aliases": [
+          "prism"
+        ],
+        "detail": "Transparent polyhedron that refracts and disperses light."
+      }
+    ],
+    "named-classic-contest-exam-strategy": [
+      {
+        "canonical": "Start from the Back",
+        "tier": "rare",
+        "aliases": [
+          "back",
+          "work backwards"
+        ],
+        "detail": "Tackling the hardest problems first while fresh, or reading backward."
       }
     ]
   },
