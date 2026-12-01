@@ -13,10 +13,12 @@ import HomeDeck from './components/HomeDeck';
 import DivePlay, { type RoundResult } from './components/DivePlay';
 import DiveSummary from './components/DiveSummary';
 import PackBrowser from './components/PackBrowser';
+import PartyRoom from './components/PartyRoom';
 
 type View =
   | { kind: 'home' }
   | { kind: 'browse'; pack: string | null }
+  | { kind: 'party'; initialCode?: string | null }
   | { kind: 'play'; sessionId: number; dive: Prompt[]; timed: boolean; daily: boolean; label: string }
   | { kind: 'summary'; rounds: RoundResult[]; score: number; daily: boolean; label: string; depth: number };
 
@@ -49,9 +51,14 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    const u = new URLSearchParams(window.location.search).get('u');
+    const params = new URLSearchParams(window.location.search);
+    const u = params.get('u');
     if (u !== null) {
       setTargetDepth(Math.max(0, Math.min(MAX_UNITS, Number(u) || 0)));
+    }
+    const partyCode = params.get('party');
+    if (partyCode) {
+      setView({ kind: 'party', initialCode: partyCode });
     }
     const bust = `v=${typeof __BUILD_TS__ !== 'undefined' ? __BUILD_TS__ : ''}`;
     Promise.all([
@@ -133,6 +140,18 @@ export default function App() {
         onPlayFeatured={() => startDive(getFeaturedClassicDive(prompts), true, false, COPY.classicLabel)}
         onPlayRandom={(timed) => startDive(getRandomDive(prompts, 7), timed, false, COPY.randomLabel)}
         onBrowsePack={(pack) => setView({ kind: 'browse', pack })}
+        onOpenParty={() => setView({ kind: 'party', initialCode: null })}
+      />
+    );
+  } else if (view.kind === 'party') {
+    content = (
+      <PartyRoom
+        prompts={prompts}
+        lookup={lookup}
+        initialRoomCode={view.initialCode}
+        onExit={goHome}
+        onProgress={handleProgress}
+        onRoundInfo={handleRoundInfo}
       />
     );
   } else if (view.kind === 'browse') {
@@ -178,8 +197,8 @@ export default function App() {
     );
   }
 
-  const playing = view.kind === 'play' ? roundInfo : null;
-  const showDepth = view.kind === 'play' || view.kind === 'summary';
+  const playing = (view.kind === 'play' || view.kind === 'party') ? roundInfo : null;
+  const showDepth = view.kind === 'play' || view.kind === 'summary' || view.kind === 'party';
   return (
     <div className={'app-shell' + (view.kind === 'play' && climbMoving ? ' travelling' : '')}>
       <ClimbScene target={targetDepth} onProgress={setDisplayDepth} plungePulse={plungePulse} plungePoints={plungePoints} celebration={view.kind === 'summary'} onMoving={setClimbMoving} />
@@ -189,6 +208,7 @@ export default function App() {
         muted={muted}
         onToggleMute={toggleMute}
         onHome={goHome}
+        onOpenParty={() => setView({ kind: 'party', initialCode: null })}
         playing={playing}
         showDepth={showDepth}
       />

@@ -1,4 +1,4 @@
-import { Flame, Trophy, Volume2, VolumeX } from 'lucide-react';
+import { Flame, Trophy, Users, Volume2, VolumeX } from 'lucide-react';
 import type { KrillionStats } from '../engine/storage';
 import { COPY, formatUnitsShort } from '../theme/world';
 import OlyMark from './OlyMark';
@@ -9,11 +9,12 @@ interface Props {
   muted: boolean;
   onToggleMute: () => void;
   onHome: () => void;
+  onOpenParty?: () => void;
   playing?: { current: number; total: number } | null;
   showDepth?: boolean;
 }
 
-export default function Navbar({ stats, depth, muted, onToggleMute, onHome, playing, showDepth }: Props) {
+export default function Navbar({ stats, depth, muted, onToggleMute, onHome, onOpenParty, playing, showDepth }: Props) {
   return (
     <nav className="navbar">
       <div className="navbar-inner">
@@ -32,6 +33,11 @@ export default function Navbar({ stats, depth, muted, onToggleMute, onHome, play
           </div>
         )}
         <div className="navbar-right">
+          {!playing && onOpenParty && (
+            <button className="nav-chip nav-party-btn" onClick={onOpenParty} title="Olympiad Party (multiplayer)">
+              <Users size={13} strokeWidth={1.75} /> Party
+            </button>
+          )}
           {!playing && stats.streak > 0 && (
             <span className="nav-chip" title="Day streak"><Flame size={13} strokeWidth={1.75} />{stats.streak}</span>
           )}

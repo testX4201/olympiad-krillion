@@ -214,7 +214,8 @@ function fuzzyText(prompt: Prompt, input: string, cands: Candidate[]): MatchResu
     const ratio = effDist / maxLen;
     const minForDist1 = prompt.stripSuffixes?.length ? 6 : 5;
     const ok = (effDist === 1 && minLen >= minForDist1 && ratio <= 0.22) ||
-               (effDist === 2 && minLen >= 9 && ratio <= 0.22);
+               (effDist === 2 && minLen >= 7 && ratio <= 0.28) ||
+               (effDist === 3 && minLen >= 11 && ratio <= 0.26);
     if (!ok) continue;
     if (!best || effDist < best.dist) {
       best = { dist: effDist, entries: new Set([c.idx]), candLen: effCandLen };
@@ -446,7 +447,8 @@ function matchPerson(prompt: Prompt, rawInput: string): MatchResult {
     const dist = damerauLevenshtein(nIn, c.key);
     const ratio = dist / maxLen;
     const ok = (dist === 1 && minLen >= 6 && ratio <= 0.20) ||
-               (dist === 2 && minLen >= 10 && ratio <= 0.20);
+               (dist === 2 && minLen >= 9 && ratio <= 0.26) ||
+               (dist === 3 && minLen >= 13 && ratio <= 0.25);
     if (!ok) continue;
     if (dist < bestDist) {
       bestDist = dist;

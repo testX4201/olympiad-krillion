@@ -741,4 +741,18 @@ describe('number mode', () => {
     expect(r2.status).toBe('accepted');
     if (r2.status === 'accepted') expect(r2.entry.canonical).toBe('Terence Tao');
   });
+
+  it('is more lenient on longer non-English names while still separating Serre vs Segre', () => {
+    const p = mkPrompt({
+      stripSuffixes: ['theorem', 'curve', 'curves'],
+      answers: [
+        ans('Lissajous Curve', 'rare'),
+        ans("Segre's Theorem", 'deep_cut'),
+        ans('Cayley-Bacharach Theorem', 'rare'),
+      ],
+    });
+    expect(matchAnswer(p, 'lisajou curve').status).toBe('accepted');
+    expect(matchAnswer(p, 'caley bacarach theorem').status).toBe('accepted');
+    expect(matchAnswer(p, "Serre's Theorem").status).not.toBe('accepted');
+  });
 });
