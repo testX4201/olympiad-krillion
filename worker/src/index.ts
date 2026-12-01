@@ -257,17 +257,20 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
   const maxHour = Math.max(1, ...hourly.map(x => x.c));
   const events24 = hourly.reduce((s, x) => s + x.c, 0);
   const sparkBars = hourly.map((x, i) => {
-    const hgt = Math.max(2, Math.round((x.c / maxHour) * 70));
+    const hgt = x.c === 0 ? 2 : Math.max(4, Math.round((x.c / maxHour) * 84));
     const label = new Date(dayAgo + i * 3_600_000).toISOString().slice(11, 16);
-    return `<rect x="${i * 12 + 1}" y="${78 - hgt}" width="9" height="${hgt}" rx="2"><title>${label} UTC — ${x.c} events, ${x.u} users</title></rect>`;
+    const active = x.c > 0 ? ' class="lit"' : '';
+    return `<rect${active} x="${i * 14 + 2}" y="${92 - hgt}" width="9" height="${hgt}" rx="1.5"><title>${label} UTC — ${x.c} events · ${x.u} users</title></rect>`;
   }).join('');
 
-  const barList = (rows: { label: string; c: number }[]) => {
+  const barList = (rows: { label: string; c: number }[], emptyCopy: string) => {
     const mx = Math.max(1, ...rows.map(r => r.c));
-    if (!rows.length) return `<div class="empty">No data yet</div>`;
-    return rows.map(r => `<div class="bar-row"><span class="bar-lbl">${esc(r.label || '—')}</span>
-      <span class="bar-track"><span class="bar-fill" style="width:${Math.round((r.c / mx) * 100)}%"></span></span>
-      <span class="bar-val">${r.c}</span></div>`).join('');
+    if (!rows.length) return `<div class="empty-inline">${emptyCopy}</div>`;
+    return rows.map(r => `<div class="meter-row">
+      <span class="meter-lbl">${esc(r.label || 'Unknown')}</span>
+      <span class="meter-track"><span class="meter-fill" style="width:${Math.round((r.c / mx) * 100)}%"></span></span>
+      <span class="meter-val">${r.c}</span>
+    </div>`).join('');
   };
 
   const fmtTs = (ts: unknown) => {
@@ -281,18 +284,21 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
     const status = String(u.status || 'ok');
     const search = [u.uid, u.last_handle, u.last_ip, u.country, u.asn, u.device_sig, u.flag_reason].join(' ').toLowerCase();
     return `<tr data-status="${esc(status)}" data-search="${esc(search)}">
-      <td><div class="mono strong">${esc(u.uid)}</div><div class="sub">${esc(u.last_handle || 'no handle')}</div></td>
-      <td><div class="mono">${esc(u.last_ip)}</div><div class="sub">${esc(u.country || '??')} · ${esc(u.asn || '—')}</div></td>
-      <td class="mono">${esc(u.device_sig)}</td>
-      <td class="num">${esc(u.sessions)}</td><td class="num">${esc(u.games)}</td><td class="num">${esc(u.events)}</td><td class="num">${esc(u.bugs)}</td>
-      <td>${fmtTs(u.first_seen)}</td><td>${fmtTs(u.last_seen)}</td>
-      <td><span class="tag ${esc(status)}">${esc(status)}</span>${u.flag_reason ? `<div class="sub">${esc(u.flag_reason)}</div>` : ''}</td>
+      <td><div class="mono primary-cell">${esc(u.uid)}</div><div class="sub">${esc(u.last_handle || 'anonymous')}</div></td>
+      <td><div class="mono">${esc(u.last_ip)}</div><div class="sub">${esc(u.country || '—')} · ${esc(u.asn || '—')}</div></td>
+      <td class="mono muted">${esc(u.device_sig)}</td>
+      <td class="num">${esc(u.sessions)}</td>
+      <td class="num">${esc(u.games)}</td>
+      <td class="num">${esc(u.events)}</td>
+      <td class="num">${esc(u.bugs)}</td>
+      <td>${fmtTs(u.last_seen)}</td>
+      <td><span class="pill ${esc(status)}">${esc(status)}</span>${u.flag_reason ? `<div class="sub">${esc(u.flag_reason)}</div>` : ''}</td>
       <td class="actions">
         ${status === 'banned'
-          ? btn('unban', { kind: 'uid', value: u.uid }, 'Unban UID')
+          ? btn('unban', { kind: 'uid', value: u.uid }, 'Unban')
           : btn('ban', { kind: 'uid', value: u.uid }, 'Ban UID', 'danger')}
         ${btn('ban', { kind: 'ip', value: u.last_ip }, 'Ban IP', 'danger')}
-        ${btn('ban', { kind: 'device', value: u.device_sig }, 'Ban Device', 'danger')}
+        ${btn('ban', { kind: 'device', value: u.device_sig }, 'Ban Dev', 'danger')}
       </td></tr>`;
   }).join('');
 
@@ -300,11 +306,11 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
     const status = String(b.status || 'open');
     const search = [b.bug_id, b.uid, b.category, b.prompt_id, b.prompt_title, b.typed_answer, b.message, b.ip, b.country].join(' ').toLowerCase();
     return `<tr data-status="${esc(status)}" data-search="${esc(search)}">
-      <td><div class="mono strong">${esc(b.bug_id)}</div>${fmtTs(b.ts)}</td>
-      <td><span class="cat">${esc(b.category)}</span>${b.prompt_id ? `<div class="mono sub">${esc(b.prompt_id)}</div>` : ''}${b.typed_answer ? `<div class="sub">typed: <code>${esc(b.typed_answer)}</code></div>` : ''}</td>
-      <td class="msg">${esc(b.message)}<div class="sub">${esc(b.mode)} · ${esc(b.viewport)} · build ${esc(b.build_ts)}</div></td>
-      <td><div class="mono">${esc(b.uid)}</div><div class="sub">${esc(b.ip)} · ${esc(b.country)}</div></td>
-      <td><span class="tag ${esc(status)}">${esc(status)}</span></td>
+      <td><div class="mono primary-cell">${esc(b.bug_id)}</div><div class="sub">${fmtTs(b.ts)}</div></td>
+      <td><div class="cat-lbl">${esc(b.category)}</div>${b.prompt_id ? `<div class="mono sub">${esc(b.prompt_id)}</div>` : ''}${b.typed_answer ? `<div class="sub">typed <code>${esc(b.typed_answer)}</code></div>` : ''}</td>
+      <td class="msg">${esc(b.message)}<div class="sub">${esc(b.mode)} · ${esc(b.viewport)}</div></td>
+      <td><div class="mono">${esc(b.uid)}</div><div class="sub">${esc(b.ip)} · ${esc(b.country || '—')}</div></td>
+      <td><span class="pill ${esc(status)}">${esc(status)}</span></td>
       <td class="actions">
         ${btn('bug', { id: b.bug_id, status: 'triaged' }, 'Triage')}
         ${btn('bug', { id: b.bug_id, status: 'resolved' }, 'Resolve', 'ok')}
@@ -314,190 +320,355 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
   }).join('');
 
   const banRows = bansRes.results.map((x: Record<string, unknown>) => `<tr data-search="${esc([x.kind, x.value, x.reason].join(' ').toLowerCase())}">
-      <td><span class="tag banned">${esc(x.kind)}</span></td><td class="mono strong">${esc(x.value)}</td>
-      <td>${esc(x.reason)}</td><td>${fmtTs(x.created_at)}</td>
-      <td class="actions">${btn('unban', { kind: x.kind, value: x.value }, 'Unban')}</td></tr>`).join('');
+      <td><span class="pill banned">${esc(x.kind)}</span></td>
+      <td class="mono primary-cell">${esc(x.value)}</td>
+      <td>${esc(x.reason)}</td>
+      <td>${fmtTs(x.created_at)}</td>
+      <td class="actions">${btn('unban', { kind: x.kind, value: x.value }, 'Revoke')}</td></tr>`).join('');
 
   const eventRows = eventsRes.results.map((e: Record<string, unknown>) => `<tr data-search="${esc([e.uid, e.event, e.country, e.payload].join(' ').toLowerCase())}">
-      <td>${fmtTs(e.ts)}</td><td><span class="cat">${esc(e.event)}</span></td>
-      <td class="mono">${esc(e.uid)}</td><td>${esc(e.country)}</td><td class="mono sub payload">${esc(e.payload)}</td></tr>`).join('');
+      <td>${fmtTs(e.ts)}</td>
+      <td><span class="mono event-name">${esc(e.event)}</span></td>
+      <td class="mono">${esc(e.uid)}</td>
+      <td class="mono muted">${esc(e.country || '—')}</td>
+      <td class="mono muted payload">${esc(e.payload)}</td></tr>`).join('');
 
   const clusterRows = (rows: { v: string; c: number; uids: string }[], kind: string) =>
     rows.length
-      ? rows.map(r => `<tr><td class="mono strong">${esc(r.v)}</td><td class="num">${r.c}</td><td class="mono sub">${esc(r.uids)}</td>
+      ? rows.map(r => `<tr><td class="mono primary-cell">${esc(r.v)}</td><td class="num">${r.c}</td><td class="mono muted">${esc(r.uids)}</td>
           <td class="actions">${btn('ban', { kind, value: r.v }, `Ban ${kind === 'ip' ? 'IP' : 'Device'}`, 'danger')}</td></tr>`).join('')
-      : `<tr><td colspan="4" class="empty">No shared ${kind === 'ip' ? 'IPs' : 'devices'} detected</td></tr>`;
-
-  const kpi = (label: string, val: unknown, hint = '', tone = '') =>
-    `<div class="kpi ${tone}"><div class="kpi-lbl">${label}</div><div class="kpi-val">${val ?? 0}</div>${hint ? `<div class="kpi-hint">${hint}</div>` : ''}</div>`;
+      : `<tr><td colspan="4" class="empty-cell">No shared ${kind === 'ip' ? 'IP addresses' : 'device signatures'} detected across distinct UIDs.</td></tr>`;
 
   const altCount = sharedDevRes.results.length + sharedIpRes.results.length;
+  const recentBugPreview = bugsRes.results.slice(0, 6).map((b: Record<string, unknown>) => {
+    const status = String(b.status || 'open');
+    return `<tr>
+      <td class="mono primary-cell">${esc(b.bug_id)}</td>
+      <td>${esc(b.category)}</td>
+      <td class="msg">${esc(b.message)}</td>
+      <td class="mono muted">${esc(b.uid)}</td>
+      <td><span class="pill ${esc(status)}">${esc(status)}</span></td>
+      <td class="actions">${btn('bug', { id: b.bug_id, status: 'resolved' }, 'Resolve', 'ok')}</td>
+    </tr>`;
+  }).join('');
 
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Krillion Admin</title>
+<title>Olympiad Krillion · Telemetry &amp; Moderation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#070a12; --panel:#0e1422; --panel2:#121a2b; --line:#1e2940; --ink:#e6edf7; --mut:#8b9ab4; --cyan:#38bdf8; --green:#34d399; --amber:#fbbf24; --red:#f87171; --violet:#a78bfa; }
+  :root {
+    --bg: #09090b;
+    --surface: #0f0f12;
+    --surface-hover: #141418;
+    --line: #202026;
+    --line-strong: #2e2e36;
+    --ink: #f4f4f5;
+    --ink-2: #a1a1aa;
+    --ink-3: #71717a;
+    --accent: #10b981;
+    --accent-dim: rgba(16, 185, 129, 0.12);
+    --amber: #d97706;
+    --amber-dim: rgba(217, 119, 6, 0.14);
+    --rose: #e11d48;
+    --rose-dim: rgba(225, 29, 72, 0.14);
+  }
   * { box-sizing: border-box; }
-  body { margin:0; font: 14px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink);
-    background: radial-gradient(1200px 600px at 10% -10%, #13213d 0%, transparent 60%), radial-gradient(900px 500px at 110% 0%, #22183d 0%, transparent 55%), var(--bg); min-height:100vh; }
-  .mono, code, .ts { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
-  header { position: sticky; top:0; z-index:10; backdrop-filter: blur(10px); background: rgba(7,10,18,.78); border-bottom:1px solid var(--line); }
-  .hdr { max-width:1320px; margin:0 auto; padding:14px 22px; display:flex; align-items:center; gap:18px; flex-wrap:wrap; }
-  .brand { display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:-.01em; font-size:16px; }
-  .brand .dot { width:9px; height:9px; border-radius:50%; background:var(--green); box-shadow:0 0 10px var(--green); }
-  .brand small { color:var(--mut); font-weight:500; font-size:12px; }
-  nav.tabs { display:flex; gap:4px; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:3px; }
-  nav.tabs button { background:none; border:0; color:var(--mut); padding:6px 12px; border-radius:7px; font:inherit; font-size:13px; font-weight:600; cursor:pointer; display:flex; gap:6px; align-items:center; }
-  nav.tabs button.on { background:var(--panel2); color:var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
-  .badge { font-size:10.5px; font-weight:800; padding:1px 6px; border-radius:999px; background:#1f2a44; color:var(--mut); }
-  .badge.hot { background:rgba(251,191,36,.18); color:var(--amber); }
-  .hdr-right { margin-left:auto; display:flex; gap:8px; align-items:center; }
-  .upd { color:var(--mut); font-size:12px; }
-  main { max-width:1320px; margin:0 auto; padding:22px; }
-  .tab { display:none; } .tab.on { display:block; }
-  .kpis { display:grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap:12px; margin-bottom:18px; }
-  .kpi { background:linear-gradient(180deg, var(--panel2), var(--panel)); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
-  .kpi-lbl { font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--mut); font-weight:700; }
-  .kpi-val { font-size:30px; font-weight:800; letter-spacing:-.02em; margin-top:4px; color:var(--ink); }
-  .kpi-hint { font-size:12px; color:var(--mut); margin-top:2px; }
-  .kpi.cyan .kpi-val { color:var(--cyan); } .kpi.amber .kpi-val { color:var(--amber); } .kpi.red .kpi-val { color:var(--red); } .kpi.green .kpi-val { color:var(--green); }
-  .grid { display:grid; grid-template-columns: 2fr 1fr 1fr; gap:12px; margin-bottom:18px; }
-  .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; min-width:0; }
-  .card h3 { margin:0 0 12px; font-size:13px; text-transform:uppercase; letter-spacing:.07em; color:var(--mut); display:flex; justify-content:space-between; align-items:center; }
-  .card h3 span { text-transform:none; letter-spacing:0; font-weight:600; color:var(--ink); font-size:12px; }
-  svg.spark { width:100%; height:84px; } svg.spark rect { fill:var(--cyan); opacity:.85; } svg.spark rect:hover { fill:var(--violet); opacity:1; }
-  .spark-axis { display:flex; justify-content:space-between; color:var(--mut); font-size:11px; margin-top:4px; }
-  .bar-row { display:grid; grid-template-columns: 110px 1fr 40px; gap:8px; align-items:center; margin-bottom:7px; font-size:12.5px; }
-  .bar-lbl { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--ink); }
-  .bar-track { height:7px; background:#17213a; border-radius:999px; overflow:hidden; }
-  .bar-fill { display:block; height:100%; background:linear-gradient(90deg, var(--cyan), var(--violet)); border-radius:999px; }
-  .bar-val { text-align:right; font-family:ui-monospace,monospace; font-size:12px; color:var(--mut); }
-  .toolbar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:12px; }
-  .toolbar h2 { margin:0 auto 0 0; font-size:18px; letter-spacing:-.01em; }
-  input.search, select, input.txt { background:var(--panel); border:1px solid var(--line); color:var(--ink); border-radius:9px; padding:8px 11px; font:inherit; font-size:13px; }
-  input.search { width:260px; } input.search:focus, input.txt:focus, select:focus { outline:none; border-color:var(--cyan); }
-  .chips { display:flex; gap:4px; } .chip { background:var(--panel); border:1px solid var(--line); color:var(--mut); border-radius:999px; padding:5px 11px; font-size:12px; font-weight:600; cursor:pointer; }
-  .chip.on { color:var(--cyan); border-color:rgba(56,189,248,.5); background:rgba(56,189,248,.1); }
-  .tbl-wrap { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:auto; max-height:70vh; }
-  table { width:100%; border-collapse:collapse; font-size:13px; }
-  thead th { position:sticky; top:0; background:var(--panel2); text-align:left; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--mut); padding:10px 12px; border-bottom:1px solid var(--line); white-space:nowrap; z-index:1; }
-  tbody td { padding:10px 12px; border-bottom:1px solid #161f33; vertical-align:top; }
-  tbody tr:hover { background:#111a2c; }
-  td.num { text-align:right; font-family:ui-monospace,monospace; font-size:12px; }
-  td.msg { max-width:420px; white-space:pre-wrap; word-break:break-word; }
-  td.payload { max-width:380px; word-break:break-all; }
-  td.actions { white-space:nowrap; text-align:right; }
-  .strong { font-weight:700; color:var(--ink); } .sub { color:var(--mut); font-size:11.5px; margin-top:2px; }
-  .cat { display:inline-block; font-size:11.5px; font-weight:700; padding:2px 8px; border-radius:6px; background:#18233b; color:#c7d2fe; }
-  .tag { display:inline-block; font-size:10.5px; font-weight:800; text-transform:uppercase; letter-spacing:.05em; padding:2px 7px; border-radius:6px; }
-  .tag.ok, .tag.resolved { background:rgba(52,211,153,.14); color:var(--green); }
-  .tag.flagged, .tag.open { background:rgba(251,191,36,.14); color:var(--amber); }
-  .tag.triaged { background:rgba(56,189,248,.14); color:var(--cyan); }
-  .tag.banned, .tag.spam { background:rgba(248,113,113,.15); color:var(--red); }
-  button.act, button.btn { background:#17213a; color:var(--ink); border:1px solid #26334f; border-radius:7px; padding:4px 9px; font:inherit; font-size:11.5px; font-weight:600; cursor:pointer; margin-left:3px; }
-  button.act:hover, button.btn:hover { border-color:var(--cyan); }
-  button.act.danger { color:#fca5a5; border-color:#4a2330; } button.act.danger:hover { background:#3a1620; border-color:var(--red); }
-  button.act.ok { color:#86efac; border-color:#1f4636; }
-  button.btn.primary { background:var(--cyan); color:#05121f; border-color:var(--cyan); padding:8px 14px; font-size:13px; }
-  .empty { color:var(--mut); text-align:center; padding:22px; font-size:13px; }
-  .ban-form { display:flex; gap:8px; flex-wrap:wrap; align-items:center; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:14px; }
-  .ban-form input.txt { flex:1; min-width:200px; }
-  .two { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-  #toast { position:fixed; right:20px; bottom:20px; background:var(--panel2); border:1px solid var(--line); border-left:3px solid var(--green); padding:11px 16px; border-radius:10px; font-size:13px; opacity:0; transform:translateY(10px); transition:all .2s; pointer-events:none; z-index:50; }
-  #toast.show { opacity:1; transform:none; } #toast.err { border-left-color:var(--red); }
-  tr.dim { opacity:.4; }
-  @media (max-width: 960px) { .grid, .two { grid-template-columns:1fr; } input.search { width:100%; } .hdr-right { margin-left:0; } }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font: 13.5px/1.5 'Geist', -apple-system, BlinkMacSystemFont, sans-serif; -webkit-font-smoothing: antialiased; min-height: 100dvh; }
+  .mono, code, .ts, .num, .meter-val, .kpi-val { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, monospace; font-variant-numeric: tabular-nums; }
+  .mono, code, .ts { font-size: 12px; }
+  code { background: #18181b; border: 1px solid var(--line); padding: 1px 5px; border-radius: 4px; color: var(--ink); }
+
+  /* Layout shell: slim left rail + spacious main canvas */
+  .shell { display: grid; grid-template-columns: 224px minmax(0, 1fr); min-height: 100dvh; }
+  aside { border-right: 1px solid var(--line); padding: 24px 16px; display: flex; flex-direction: column; gap: 24px; position: sticky; top: 0; height: 100dvh; background: var(--bg); }
+  .brand { padding: 0 8px; }
+  .brand-title { font-size: 14px; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); display: flex; align-items: center; gap: 8px; }
+  .brand-dot { width: 7px; height: 7px; border-radius: 999px; background: var(--accent); flex-shrink: 0; }
+  .brand-sub { font-size: 11.5px; color: var(--ink-3); margin-top: 3px; }
+
+  nav.rail { display: flex; flex-direction: column; gap: 2px; }
+  nav.rail button { display: flex; align-items: center; justify-content: space-between; width: 100%; text-align: left; background: transparent; border: 1px solid transparent; color: var(--ink-2); padding: 8px 10px; border-radius: 7px; font: inherit; font-size: 13px; font-weight: 500; cursor: pointer; transition: background 0.16s cubic-bezier(0.16,1,0.3,1), color 0.16s; }
+  nav.rail button:hover { background: var(--surface); color: var(--ink); }
+  nav.rail button.on { background: var(--surface); border-color: var(--line); color: var(--ink); }
+  nav.rail button:active { transform: translateY(1px) scale(0.99); }
+  .cnt { font-family: 'Geist Mono', monospace; font-size: 11px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .cnt.hot { color: #fbbf24; }
+
+  .rail-foot { margin-top: auto; padding: 12px 8px 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 8px; }
+  .upd { font-family: 'Geist Mono', monospace; font-size: 11px; color: var(--ink-3); }
+
+  main { max-width: 1240px; width: 100%; padding: 32px 40px 64px; }
+  .tab { display: none; }
+  .tab.on { display: block; animation: fadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1); }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+  /* Page header */
+  .page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--line); margin-bottom: 28px; flex-wrap: wrap; }
+  .page-eyebrow { font-family: 'Geist Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-3); margin-bottom: 4px; }
+  .page-head h1 { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.025em; line-height: 1.2; }
+
+  /* Hairline-divided KPI strip (anti-card overuse) */
+  .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 32px; }
+  .kpi-cell { padding: 18px 20px 18px 0; border-right: 1px solid var(--line); padding-left: 20px; }
+  .kpi-cell:first-child { padding-left: 0; }
+  .kpi-cell:nth-child(4n) { border-right: 0; }
+  .kpi-cell:nth-child(n+5) { border-top: 1px solid var(--line); }
+  .kpi-cell:nth-child(5) { padding-left: 0; }
+  .kpi-lbl { font-size: 11.5px; color: var(--ink-3); font-weight: 500; }
+  .kpi-val { font-size: 28px; font-weight: 600; letter-spacing: -0.03em; color: var(--ink); margin-top: 4px; line-height: 1.1; }
+  .kpi-val.accent { color: var(--accent); }
+  .kpi-val.warn { color: #f59e0b; }
+  .kpi-val.danger { color: #fb7185; }
+  .kpi-sub { font-size: 11.5px; color: var(--ink-3); margin-top: 5px; }
+
+  /* Asymmetric 2fr / 1fr telemetry band */
+  .telemetry-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; padding-bottom: 32px; border-bottom: 1px solid var(--line); margin-bottom: 32px; }
+  .band-title { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 14px; }
+  .band-title h2 { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); }
+  .band-meta { font-family: 'Geist Mono', monospace; font-size: 11.5px; color: var(--ink-3); }
+  .band-link { font-size: 12px; color: var(--ink-2); text-decoration: none; border-bottom: 1px solid var(--line-strong); padding-bottom: 1px; }
+  .band-link:hover { color: var(--ink); border-color: var(--ink-2); }
+
+  svg.spark { width: 100%; height: 96px; display: block; }
+  svg.spark rect { fill: #202026; transition: fill 0.15s; }
+  svg.spark rect.lit { fill: var(--accent); opacity: 0.88; }
+  svg.spark rect:hover { fill: var(--ink); opacity: 1; }
+  .spark-axis { display: flex; justify-content: space-between; font-family: 'Geist Mono', monospace; font-size: 11px; color: var(--ink-3); margin-top: 8px; }
+
+  .side-stack { display: flex; flex-direction: column; gap: 24px; border-left: 1px solid var(--line); padding-left: 28px; }
+  .meter-row { display: grid; grid-template-columns: 108px 1fr 36px; gap: 10px; align-items: center; margin-bottom: 8px; font-size: 12.5px; }
+  .meter-row:last-child { margin-bottom: 0; }
+  .meter-lbl { color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .meter-track { height: 4px; background: #18181c; border-radius: 999px; overflow: hidden; }
+  .meter-fill { display: block; height: 100%; background: var(--ink-2); border-radius: 999px; }
+  .meter-val { text-align: right; font-size: 11.5px; color: var(--ink-3); }
+  .empty-inline { font-size: 12.5px; color: var(--ink-3); padding: 6px 0; }
+
+  /* Controls & inputs */
+  .controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .seg { display: inline-flex; gap: 2px; border: 1px solid var(--line); border-radius: 7px; padding: 2px; background: var(--surface); }
+  .seg button { background: transparent; border: 0; color: var(--ink-3); padding: 5px 11px; border-radius: 5px; font: inherit; font-size: 12px; font-weight: 500; cursor: pointer; transition: color 0.15s, background 0.15s; }
+  .seg button:hover { color: var(--ink); }
+  .seg button.on { background: #202026; color: var(--ink); }
+
+  input.search, input.txt, select { background: var(--surface); border: 1px solid var(--line); color: var(--ink); border-radius: 7px; padding: 7px 11px; font: inherit; font-size: 13px; transition: border-color 0.15s; }
+  input.search { width: 280px; }
+  input.search:focus, input.txt:focus, select:focus { outline: none; border-color: var(--ink-3); }
+  input::placeholder { color: var(--ink-3); }
+
+  /* Hairline data tables */
+  .tbl-wrap { overflow-x: auto; border-top: 1px solid var(--line); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  thead th { text-align: left; font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-3); padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  thead th.num-h { text-align: right; padding-right: 12px; }
+  tbody td { padding: 12px 12px 12px 0; border-bottom: 1px solid #16161b; vertical-align: top; }
+  tbody tr:hover { background: var(--surface); }
+  td.num { text-align: right; color: var(--ink-2); }
+  td.msg { max-width: 400px; white-space: pre-wrap; word-break: break-word; color: var(--ink); }
+  td.payload { max-width: 360px; word-break: break-all; }
+  td.actions { white-space: nowrap; text-align: right; padding-right: 0; }
+  .primary-cell { color: var(--ink); font-weight: 500; }
+  .muted { color: var(--ink-3); }
+  .sub { color: var(--ink-3); font-size: 11.5px; margin-top: 2px; }
+  .cat-lbl { font-weight: 500; color: var(--ink); font-size: 12.5px; }
+  .event-name { color: var(--ink); }
+
+  /* Subtle status pills */
+  .pill { display: inline-flex; align-items: center; font-family: 'Geist Mono', monospace; font-size: 10.5px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 7px; border-radius: 5px; border: 1px solid transparent; }
+  .pill.ok, .pill.resolved { background: var(--accent-dim); color: #34d399; border-color: rgba(16,185,129,0.22); }
+  .pill.flagged, .pill.open { background: var(--amber-dim); color: #fbbf24; border-color: rgba(217,119,6,0.28); }
+  .pill.triaged { background: #18181f; color: var(--ink-2); border-color: var(--line-strong); }
+  .pill.banned, .pill.spam { background: var(--rose-dim); color: #fb7185; border-color: rgba(225,29,72,0.28); }
+
+  /* Tactile buttons */
+  button.act, button.btn { background: transparent; color: var(--ink-2); border: 1px solid var(--line); border-radius: 6px; padding: 4px 9px; font: inherit; font-size: 11.5px; font-weight: 500; cursor: pointer; margin-left: 4px; transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.1s; }
+  button.act:hover, button.btn:hover { background: var(--surface-hover); border-color: var(--line-strong); color: var(--ink); }
+  button.act:active, button.btn:active { transform: translateY(1px) scale(0.98); }
+  button.act.danger { color: #fda4af; border-color: rgba(225,29,72,0.3); }
+  button.act.danger:hover { background: var(--rose-dim); border-color: rgba(225,29,72,0.55); color: #fecdd3; }
+  button.act.ok { color: #6ee7b7; border-color: rgba(16,185,129,0.3); }
+  button.act.ok:hover { background: var(--accent-dim); border-color: rgba(16,185,129,0.55); }
+  button.btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); padding: 7px 14px; font-size: 12.5px; font-weight: 600; margin-left: 0; }
+  button.btn.primary:hover { background: #e4e4e7; border-color: #e4e4e7; color: var(--bg); }
+  button.btn.full { width: 100%; margin-left: 0; padding: 7px 10px; }
+
+  /* Manual ban form */
+  .ban-bar { display: grid; grid-template-columns: 160px 1fr 220px auto; gap: 10px; align-items: end; padding-bottom: 24px; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label { font-size: 11.5px; color: var(--ink-3); font-weight: 500; }
+
+  .cluster-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-bottom: 32px; }
+  .empty-cell { padding: 36px 12px !important; text-align: center; color: var(--ink-3); font-size: 13px; }
+  tr.dim { opacity: 0.35; }
+
+  #toast { position: fixed; right: 24px; bottom: 24px; background: #141418; border: 1px solid var(--line-strong); border-left: 2px solid var(--accent); padding: 10px 14px; border-radius: 7px; font-size: 12.5px; color: var(--ink); opacity: 0; transform: translateY(8px); transition: opacity 0.18s, transform 0.18s; pointer-events: none; z-index: 50; }
+  #toast.show { opacity: 1; transform: none; }
+  #toast.err { border-left-color: var(--rose); }
+
+  @media (max-width: 960px) {
+    .shell { grid-template-columns: 1fr; }
+    aside { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 16px; gap: 14px; }
+    nav.rail { flex-direction: row; flex-wrap: wrap; gap: 4px; }
+    nav.rail button { width: auto; gap: 8px; }
+    .rail-foot { display: none; }
+    main { padding: 20px 16px 48px; }
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .kpi-cell:nth-child(2n) { border-right: 0; }
+    .kpi-cell:nth-child(odd) { padding-left: 0; }
+    .kpi-cell:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .telemetry-grid, .cluster-grid, .ban-bar { grid-template-columns: 1fr; }
+    .side-stack { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 24px; }
+    input.search { width: 100%; }
+  }
 </style></head>
 <body>
-<header><div class="hdr">
-  <div class="brand"><span class="dot"></span>Krillion Admin <small>traffic · bugs · moderation</small></div>
-  <nav class="tabs" id="tabs">
-    <button data-tab="overview" class="on">Overview</button>
-    <button data-tab="users">Users <span class="badge">${usersRes.results.length}</span></button>
-    <button data-tab="bugs">Bugs <span class="badge ${(openBugs?.c ?? 0) > 0 ? 'hot' : ''}">${openBugs?.c ?? 0}</span></button>
-    <button data-tab="abuse">Abuse <span class="badge ${altCount + (flagged?.c ?? 0) > 0 ? 'hot' : ''}">${altCount + (flagged?.c ?? 0)}</span></button>
-    <button data-tab="events">Events</button>
-  </nav>
-  <div class="hdr-right"><span class="upd" id="upd" data-ts="${now}">updated just now</span><button class="btn" id="refresh">Refresh</button></div>
-</div></header>
-
-<main>
-<section class="tab on" id="tab-overview">
-  <div class="kpis">
-    ${kpi('Total users', totals?.c, `+${newUsers?.c ?? 0} new in 24h`, 'cyan')}
-    ${kpi('DAU', dau?.c, 'active last 24h')}
-    ${kpi('WAU', wau?.c, 'active last 7d')}
-    ${kpi('MAU', mau?.c, 'active last 30d')}
-    ${kpi('Games (24h)', games24?.c, `${events24} events total`, 'green')}
-    ${kpi('Open bugs', openBugs?.c, 'awaiting triage', (openBugs?.c ?? 0) > 0 ? 'amber' : '')}
-    ${kpi('Flagged', flagged?.c, `${altCount} shared IP/device clusters`, (flagged?.c ?? 0) > 0 ? 'red' : '')}
-    ${kpi('Active bans', bansRes.results.length, 'IP · UID · device')}
-  </div>
-  <div class="grid">
-    <div class="card"><h3>Traffic — last 24h <span>${events24} events · peak ${maxHour === 1 && events24 === 0 ? 0 : maxHour}/h</span></h3>
-      <svg class="spark" viewBox="0 0 288 80" preserveAspectRatio="none">${sparkBars}</svg>
-      <div class="spark-axis"><span>24h ago</span><span>12h ago</span><span>now</span></div>
+<div class="shell">
+  <aside>
+    <div class="brand">
+      <div class="brand-title"><span class="brand-dot"></span>Olympiad Krillion</div>
+      <div class="brand-sub">Telemetry &amp; Moderation</div>
     </div>
-    <div class="card"><h3>Event mix (24h)</h3>${barList(eventMixRes.results.map(r => ({ label: r.event, c: r.c })))}</div>
-    <div class="card"><h3>Countries (30d)</h3>${barList(countryRes.results.map(r => ({ label: r.country || 'Unknown', c: r.c })))}</div>
-  </div>
-  <div class="card"><h3>Latest bug reports <span><a href="#" data-goto="bugs" style="color:var(--cyan)">view all →</a></span></h3>
-    <div class="tbl-wrap" style="max-height:320px"><table><thead><tr><th>Bug</th><th>Category</th><th>Details</th><th>Reporter</th><th>Status</th><th></th></tr></thead>
-    <tbody>${bugRows.split('</tr>').slice(0, 5).join('</tr>') || `<tr><td colspan="6" class="empty">No bug reports yet</td></tr>`}</tbody></table></div>
-  </div>
-</section>
-
-<section class="tab" id="tab-users">
-  <div class="toolbar"><h2>Users</h2>
-    <div class="chips" data-filter="users">
-      <button class="chip on" data-status="all">All</button><button class="chip" data-status="ok">OK</button>
-      <button class="chip" data-status="flagged">Flagged</button><button class="chip" data-status="banned">Banned</button>
+    <nav class="rail" id="tabs">
+      <button data-tab="overview" class="on"><span>Overview</span></button>
+      <button data-tab="users"><span>Users</span><span class="cnt">${usersRes.results.length}</span></button>
+      <button data-tab="bugs"><span>Bug Reports</span><span class="cnt ${(openBugs?.c ?? 0) > 0 ? 'hot' : ''}">${openBugs?.c ?? 0}</span></button>
+      <button data-tab="abuse"><span>Abuse &amp; Bans</span><span class="cnt ${altCount + (flagged?.c ?? 0) > 0 ? 'hot' : ''}">${bansRes.results.length}</span></button>
+      <button data-tab="events"><span>Live Events</span><span class="cnt">${eventsRes.results.length}</span></button>
+    </nav>
+    <div class="rail-foot">
+      <span class="upd" id="upd" data-ts="${now}">synced just now</span>
+      <button class="btn full" id="refresh">Refresh Data</button>
     </div>
-    <input class="search" data-search="users" placeholder="Search UID, handle, IP, country, device…">
-  </div>
-  <div class="tbl-wrap"><table id="tbl-users"><thead><tr><th>User</th><th>IP / Geo</th><th>Device</th><th>Sess</th><th>Games</th><th>Events</th><th>Bugs</th><th>First seen</th><th>Last seen</th><th>Status</th><th></th></tr></thead>
-  <tbody>${userRows || `<tr><td colspan="11" class="empty">No users yet</td></tr>`}</tbody></table></div>
-</section>
+  </aside>
 
-<section class="tab" id="tab-bugs">
-  <div class="toolbar"><h2>Bug reports</h2>
-    <div class="chips" data-filter="bugs">
-      <button class="chip on" data-status="all">All</button><button class="chip" data-status="open">Open</button>
-      <button class="chip" data-status="triaged">Triaged</button><button class="chip" data-status="resolved">Resolved</button><button class="chip" data-status="spam">Spam</button>
-    </div>
-    <input class="search" data-search="bugs" placeholder="Search bug ID, prompt, message, UID…">
-  </div>
-  <div class="tbl-wrap"><table id="tbl-bugs"><thead><tr><th>Bug</th><th>Category / Prompt</th><th>Details</th><th>Reporter</th><th>Status</th><th></th></tr></thead>
-  <tbody>${bugRows || `<tr><td colspan="6" class="empty">No bug reports yet</td></tr>`}</tbody></table></div>
-</section>
+  <main>
+    <section class="tab on" id="tab-overview">
+      <div class="page-head">
+        <div>
+          <div class="page-eyebrow">Cloudflare D1 · Live</div>
+          <h1>Traffic &amp; Operations</h1>
+        </div>
+      </div>
 
-<section class="tab" id="tab-abuse">
-  <div class="toolbar"><h2>Abuse & moderation</h2></div>
-  <form class="ban-form" id="ban-form">
-    <select name="kind"><option value="ip">IP address</option><option value="uid">User ID (OK-…)</option><option value="device">Device (DEV-…)</option></select>
-    <input class="txt" name="value" placeholder="Value to ban, e.g. 203.0.113.7 or OK-ABCD1234" required>
-    <input class="txt" name="reason" placeholder="Reason (optional)" style="max-width:240px">
-    <button class="btn primary" type="submit">Add ban</button>
-  </form>
-  <div class="two">
-    <div class="card"><h3>Shared devices <span>possible alts</span></h3>
-      <div class="tbl-wrap" style="max-height:300px"><table><thead><tr><th>Device</th><th>Users</th><th>UIDs</th><th></th></tr></thead><tbody>${clusterRows(sharedDevRes.results, 'device')}</tbody></table></div></div>
-    <div class="card"><h3>Shared IPs <span>possible alts / same network</span></h3>
-      <div class="tbl-wrap" style="max-height:300px"><table><thead><tr><th>IP</th><th>Users</th><th>UIDs</th><th></th></tr></thead><tbody>${clusterRows(sharedIpRes.results, 'ip')}</tbody></table></div></div>
-  </div>
-  <div class="card" style="margin-top:12px"><h3>Active bans <span>${bansRes.results.length}</span></h3>
-    <div class="tbl-wrap"><table><thead><tr><th>Kind</th><th>Value</th><th>Reason</th><th>Created</th><th></th></tr></thead>
-    <tbody>${banRows || `<tr><td colspan="5" class="empty">No active bans</td></tr>`}</tbody></table></div></div>
-</section>
+      <div class="kpi-strip">
+        <div class="kpi-cell"><div class="kpi-lbl">Unique Users</div><div class="kpi-val accent">${totals?.c ?? 0}</div><div class="kpi-sub">+${newUsers?.c ?? 0} new in 24h</div></div>
+        <div class="kpi-cell"><div class="kpi-lbl">DAU · 24h</div><div class="kpi-val">${dau?.c ?? 0}</div><div class="kpi-sub">${wau?.c ?? 0} WAU · ${mau?.c ?? 0} MAU</div></div>
+        <div class="kpi-cell"><div class="kpi-lbl">Games Completed</div><div class="kpi-val">${games24?.c ?? 0}</div><div class="kpi-sub">${events24} total events (24h)</div></div>
+        <div class="kpi-cell"><div class="kpi-lbl">Open Bugs</div><div class="kpi-val ${(openBugs?.c ?? 0) > 0 ? 'warn' : ''}">${openBugs?.c ?? 0}</div><div class="kpi-sub">${flagged?.c ?? 0} flagged · ${bansRes.results.length} bans</div></div>
+      </div>
 
-<section class="tab" id="tab-events">
-  <div class="toolbar"><h2>Recent events</h2><input class="search" data-search="events" placeholder="Filter by UID, event, country…"></div>
-  <div class="tbl-wrap"><table id="tbl-events"><thead><tr><th>When</th><th>Event</th><th>UID</th><th>Country</th><th>Payload</th></tr></thead>
-  <tbody>${eventRows || `<tr><td colspan="5" class="empty">No events yet</td></tr>`}</tbody></table></div>
-</section>
-</main>
+      <div class="telemetry-grid">
+        <div>
+          <div class="band-title"><h2>Hourly Activity (24h)</h2><span class="band-meta">${events24} events · peak ${events24 === 0 ? 0 : maxHour}/hr</span></div>
+          <svg class="spark" viewBox="0 0 338 94" preserveAspectRatio="none">${sparkBars}</svg>
+          <div class="spark-axis"><span>24h ago</span><span>12h ago</span><span>now</span></div>
+        </div>
+        <div class="side-stack">
+          <div>
+            <div class="band-title"><h2>Event Mix (24h)</h2></div>
+            ${barList(eventMixRes.results.map(r => ({ label: r.event, c: r.c })), 'No events recorded in the last 24h.')}
+          </div>
+          <div>
+            <div class="band-title"><h2>Regions (30d)</h2></div>
+            ${barList(countryRes.results.map(r => ({ label: r.country || 'Unknown', c: r.c })), 'No geo traffic recorded yet.')}
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="band-title"><h2>Recent Bug Reports</h2><a href="#bugs" data-goto="bugs" class="band-link">Open full inbox</a></div>
+        <div class="tbl-wrap"><table>
+          <thead><tr><th>Bug ID</th><th>Category</th><th>Report</th><th>User ID</th><th>Status</th><th></th></tr></thead>
+          <tbody>${recentBugPreview || `<tr><td colspan="6" class="empty-cell">No bug reports yet. Players can submit stamped BUG- IDs from the navbar icon.</td></tr>`}</tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <section class="tab" id="tab-users">
+      <div class="page-head"><div><div class="page-eyebrow">Directory</div><h1>Users &amp; Traffic</h1></div></div>
+      <div class="controls">
+        <div class="seg" data-filter="users">
+          <button class="on" data-status="all">All</button>
+          <button data-status="ok">OK</button>
+          <button data-status="flagged">Flagged</button>
+          <button data-status="banned">Banned</button>
+        </div>
+        <input class="search" data-search="users" placeholder="Filter UID, handle, IP, country, device…">
+      </div>
+      <div class="tbl-wrap"><table id="tbl-users">
+        <thead><tr><th>User ID</th><th>IP &amp; Network</th><th>Device Sig</th><th class="num-h">Sess</th><th class="num-h">Games</th><th class="num-h">Events</th><th class="num-h">Bugs</th><th>Last Seen</th><th>Status</th><th></th></tr></thead>
+        <tbody>${userRows || `<tr><td colspan="10" class="empty-cell">No users logged yet. Visit the live app to populate telemetry.</td></tr>`}</tbody>
+      </table></div>
+    </section>
+
+    <section class="tab" id="tab-bugs">
+      <div class="page-head"><div><div class="page-eyebrow">Pipeline</div><h1>Bug Reports</h1></div></div>
+      <div class="controls">
+        <div class="seg" data-filter="bugs">
+          <button class="on" data-status="all">All</button>
+          <button data-status="open">Open</button>
+          <button data-status="triaged">Triaged</button>
+          <button data-status="resolved">Resolved</button>
+          <button data-status="spam">Spam</button>
+        </div>
+        <input class="search" data-search="bugs" placeholder="Search BUG- ID, prompt, answer, UID…">
+      </div>
+      <div class="tbl-wrap"><table id="tbl-bugs">
+        <thead><tr><th>Bug ID</th><th>Context</th><th>Description</th><th>Reporter</th><th>Status</th><th></th></tr></thead>
+        <tbody>${bugRows || `<tr><td colspan="6" class="empty-cell">Bug inbox is clear.</td></tr>`}</tbody>
+      </table></div>
+    </section>
+
+    <section class="tab" id="tab-abuse">
+      <div class="page-head"><div><div class="page-eyebrow">Moderation</div><h1>Abuse &amp; Bans</h1></div></div>
+      <form class="ban-bar" id="ban-form">
+        <div class="field"><label>Identifier Type</label>
+          <select name="kind"><option value="ip">IP Address</option><option value="uid">User ID (OK-)</option><option value="device">Device Sig (DEV-)</option></select>
+        </div>
+        <div class="field"><label>Target Value</label>
+          <input class="txt" name="value" placeholder="e.g. 203.0.113.7 or OK-ABCD1234" required>
+        </div>
+        <div class="field"><label>Reason</label>
+          <input class="txt" name="reason" placeholder="spam / abuse">
+        </div>
+        <button class="btn primary" type="submit">Add Ban</button>
+      </form>
+
+      <div class="cluster-grid">
+        <div>
+          <div class="band-title"><h2>Shared Devices</h2><span class="band-meta">multiple UIDs / same browser</span></div>
+          <div class="tbl-wrap"><table><thead><tr><th>Device Sig</th><th class="num-h">UIDs</th><th>Accounts</th><th></th></tr></thead><tbody>${clusterRows(sharedDevRes.results, 'device')}</tbody></table></div>
+        </div>
+        <div>
+          <div class="band-title"><h2>Shared IPs</h2><span class="band-meta">same network / alt devices</span></div>
+          <div class="tbl-wrap"><table><thead><tr><th>IP Address</th><th class="num-h">UIDs</th><th>Accounts</th><th></th></tr></thead><tbody>${clusterRows(sharedIpRes.results, 'ip')}</tbody></table></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="band-title"><h2>Active Bans</h2><span class="band-meta">${bansRes.results.length} rules enforced</span></div>
+        <div class="tbl-wrap"><table><thead><tr><th>Type</th><th>Value</th><th>Reason</th><th>Created</th><th></th></tr></thead>
+        <tbody>${banRows || `<tr><td colspan="5" class="empty-cell">No active bans.</td></tr>`}</tbody></table></div>
+      </div>
+    </section>
+
+    <section class="tab" id="tab-events">
+      <div class="page-head"><div><div class="page-eyebrow">Stream</div><h1>Recent Events</h1></div></div>
+      <div class="controls">
+        <span class="band-meta">Latest 80 telemetry events</span>
+        <input class="search" data-search="events" placeholder="Filter by UID, event, country, payload…">
+      </div>
+      <div class="tbl-wrap"><table id="tbl-events">
+        <thead><tr><th>Time</th><th>Event</th><th>User ID</th><th>Region</th><th>Payload</th></tr></thead>
+        <tbody>${eventRows || `<tr><td colspan="5" class="empty-cell">No events logged yet.</td></tr>`}</tbody>
+      </table></div>
+    </section>
+  </main>
+</div>
 <div id="toast"></div>
 
 <script>
@@ -507,16 +678,16 @@ const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 
 function toast(msg, err) {
   const t = $('#toast'); t.textContent = msg; t.className = 'show' + (err ? ' err' : '');
-  clearTimeout(t._h); t._h = setTimeout(() => (t.className = ''), 2200);
+  clearTimeout(t._h); t._h = setTimeout(() => (t.className = ''), 2400);
 }
 function rel(ts) {
-  const s = Math.round((Date.now() - ts) / 1000);
+  const s = Math.max(0, Math.round((Date.now() - ts) / 1000));
   if (s < 60) return s + 's ago'; const m = Math.round(s / 60); if (m < 60) return m + 'm ago';
   const h = Math.round(m / 60); if (h < 48) return h + 'h ago'; return Math.round(h / 24) + 'd ago';
 }
 function tickTimes() {
   $$('.ts[data-ts]').forEach(el => { el.textContent = rel(Number(el.dataset.ts)); });
-  const u = $('#upd'); u.textContent = 'updated ' + rel(Number(u.dataset.ts));
+  const u = $('#upd'); if (u) u.textContent = 'synced ' + rel(Number(u.dataset.ts));
 }
 tickTimes(); setInterval(tickTimes, 30000);
 
@@ -543,9 +714,9 @@ function applyFilter(name) {
 $$('input.search').forEach(inp => inp.addEventListener('input', () => {
   const n = inp.dataset.search; filters[n] = { ...(filters[n] || { status: 'all' }), q: inp.value.trim().toLowerCase() }; applyFilter(n);
 }));
-$$('.chips').forEach(group => group.addEventListener('click', e => {
-  const c = e.target.closest('.chip'); if (!c) return;
-  $$('.chip', group).forEach(x => x.classList.toggle('on', x === c));
+$$('.seg').forEach(group => group.addEventListener('click', e => {
+  const c = e.target.closest('button'); if (!c) return;
+  $$('button', group).forEach(x => x.classList.toggle('on', x === c));
   const n = group.dataset.filter; filters[n] = { ...(filters[n] || { q: '' }), status: c.dataset.status }; applyFilter(n);
 }));
 
@@ -555,30 +726,30 @@ async function api(path, body) {
   });
   if (!r.ok) throw new Error('HTTP ' + r.status);
 }
-function reloadSoon() { setTimeout(() => location.reload(), 700); }
+function reloadSoon() { setTimeout(() => location.reload(), 650); }
 
 document.addEventListener('click', async e => {
   const b = e.target.closest('button.act'); if (!b) return;
   const d = b.dataset;
   try {
     if (d.action === 'ban') {
-      if (!d.value || d.value === 'unknown') return toast('Nothing to ban', true);
-      const reason = prompt('Ban ' + d.kind + ' ' + d.value + '? Optional reason:', 'manual');
+      if (!d.value || d.value === 'unknown') return toast('No valid value to ban', true);
+      const reason = prompt('Ban ' + d.kind + ' ' + d.value + '? Reason:', 'manual');
       if (reason === null) return;
       await api('/api/admin/ban', { kind: d.kind, value: d.value, reason: reason || 'manual' });
       toast('Banned ' + d.kind + ' ' + d.value);
     } else if (d.action === 'unban') {
       await api('/api/admin/unban', { kind: d.kind, value: d.value });
-      toast('Unbanned ' + d.kind + ' ' + d.value);
+      toast('Revoked ban for ' + d.value);
     } else if (d.action === 'bug') {
       await api('/api/admin/bug-status', { bugId: d.id, status: d.status });
-      const row = b.closest('tr'); const tag = row && $('.tag', row);
-      if (tag) { tag.className = 'tag ' + d.status; tag.textContent = d.status; row.dataset.status = d.status; }
-      toast(d.id + ' → ' + d.status);
+      const row = b.closest('tr'); const pill = row && $('.pill', row);
+      if (pill) { pill.className = 'pill ' + d.status; pill.textContent = d.status; row.dataset.status = d.status; }
+      toast(d.id + ' marked ' + d.status);
       return;
     }
     b.closest('tr')?.classList.add('dim'); reloadSoon();
-  } catch (err) { toast('Action failed: ' + err.message, true); }
+  } catch (err) { toast('Failed: ' + err.message, true); }
 });
 
 $('#ban-form').addEventListener('submit', async e => {
@@ -586,8 +757,8 @@ $('#ban-form').addEventListener('submit', async e => {
   const fd = new FormData(e.target);
   try {
     await api('/api/admin/ban', { kind: fd.get('kind'), value: String(fd.get('value')).trim(), reason: String(fd.get('reason') || 'manual') });
-    toast('Ban added'); reloadSoon();
-  } catch (err) { toast('Ban failed: ' + err.message, true); }
+    toast('Ban rule added'); reloadSoon();
+  } catch (err) { toast('Failed: ' + err.message, true); }
 });
 $('#refresh').addEventListener('click', () => location.reload());
 </script>
