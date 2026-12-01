@@ -279,6 +279,106 @@
         "school 18"
       ],
       "detail": "Andrey Kolmogorov's legendary boarding school at Moscow State University that produced dozens of IMO gold medalists!"
+    },
+    {
+      "canonical": "PROMYS Italia",
+      "tier": "deep_cut",
+      "detail": "Italian partner program in the PROMYS international network."
+    },
+    {
+      "canonical": "PROMYS for Teachers",
+      "tier": "rare",
+      "detail": "Boston University summer immersion program for high school mathematics teachers.",
+      "aliases": [
+        "PfT"
+      ]
+    },
+    {
+      "canonical": "Ross/Asia",
+      "tier": "rare",
+      "detail": "Asian branch of the Ross Mathematics Program."
+    },
+    {
+      "canonical": "Epsilon Camp",
+      "tier": "rare",
+      "detail": "Two-week residential math camp for young mathematically precocious children (ages 7–12).",
+      "aliases": [
+        "Epsilon"
+      ]
+    },
+    {
+      "canonical": "Athemath",
+      "tier": "rare",
+      "detail": "Virtual math community and program for female and nonbinary olympiad students."
+    },
+    {
+      "canonical": "PRIMES STEP",
+      "tier": "deep_cut",
+      "detail": "MIT PRIMES math research program for middle school students in Greater Boston."
+    },
+    {
+      "canonical": "SPUR",
+      "tier": "deep_cut",
+      "detail": "MIT Summer Program in Undergraduate Research in mathematics."
+    },
+    {
+      "canonical": "Duluth REU",
+      "tier": "deep_cut",
+      "detail": "Joe Gallian's legendary combinatorics undergraduate research program at UMN Duluth.",
+      "aliases": [
+        "Gallian REU"
+      ]
+    },
+    {
+      "canonical": "Budapest Semesters in Mathematics",
+      "tier": "rare",
+      "detail": "Famous study-abroad program in Hungary steeped in Hungarian problem-solving tradition.",
+      "aliases": [
+        "BSM"
+      ]
+    },
+    {
+      "canonical": "BEAM",
+      "tier": "rare",
+      "detail": "Bridge to Enter Advanced Mathematics—free summer math camp for underserved students.",
+      "aliases": [
+        "Bridge to Enter Advanced Mathematics"
+      ]
+    },
+    {
+      "canonical": "Girls' Angle",
+      "tier": "rare",
+      "detail": "Boston-area math club and mentoring program for girls founded by Ken Fan."
+    },
+    {
+      "canonical": "CTY",
+      "tier": "schooler",
+      "detail": "Johns Hopkins Center for Talented Youth summer math and science programs.",
+      "aliases": [
+        "Center for Talented Youth"
+      ]
+    },
+    {
+      "canonical": "San Francisco Math Circle",
+      "tier": "deep_cut",
+      "detail": "Long-running Bay Area math circle for middle and high school problem solvers.",
+      "aliases": [
+        "SF Math Circle",
+        "SFMC"
+      ]
+    },
+    {
+      "canonical": "New York Math Circle",
+      "tier": "deep_cut",
+      "detail": "NYC math circle hosted at NYU Courant for middle and high schoolers.",
+      "aliases": [
+        "NYMC"
+      ]
+    },
+    {
+      "canonical": "MathZoom",
+      "tier": "deep_cut",
+      "detail": "Summer math camp and training academy founded by Zuming Feng and collaborators."
     }
   ]
 }
