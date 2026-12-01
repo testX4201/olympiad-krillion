@@ -337,8 +337,7 @@
       "canonical": "GER (Germany)",
       "tier": "plankton",
       "aliases": [
-        "ger",
-        "deu"
+        "ger"
       ],
       "detail": "Germany's official IMO country code — top-10 powerhouse and host of IMO 1989 & 2009!"
     },
@@ -436,7 +435,7 @@
     },
     {
       "canonical": "AFG",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "afghanistan"
       ],
@@ -444,7 +443,7 @@
     },
     {
       "canonical": "AGO",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "angola"
       ],
@@ -452,7 +451,7 @@
     },
     {
       "canonical": "ALB",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "albania"
       ],
@@ -460,7 +459,7 @@
     },
     {
       "canonical": "ALG",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "algeria"
       ],
@@ -468,7 +467,7 @@
     },
     {
       "canonical": "ARG",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "argentina"
       ],
@@ -476,7 +475,7 @@
     },
     {
       "canonical": "ARM",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "armenia"
       ],
@@ -484,7 +483,7 @@
     },
     {
       "canonical": "AUT",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "austria"
       ],
@@ -492,7 +491,7 @@
     },
     {
       "canonical": "AZE",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "azerbaijan"
       ],
@@ -500,7 +499,7 @@
     },
     {
       "canonical": "BAH",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "bahrain"
       ],
@@ -508,7 +507,7 @@
     },
     {
       "canonical": "BEL",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "belgium"
       ],
@@ -516,7 +515,7 @@
     },
     {
       "canonical": "BEN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "benin"
       ],
@@ -524,7 +523,7 @@
     },
     {
       "canonical": "BFA",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "burkina faso"
       ],
@@ -532,23 +531,15 @@
     },
     {
       "canonical": "BGD",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "bangladesh"
       ],
       "detail": "Bangladesh — official IMO team code (BGD)."
     },
     {
-      "canonical": "BIH",
-      "tier": "midnight",
-      "aliases": [
-        "bosnia and herzegovina"
-      ],
-      "detail": "Bosnia and Herzegovina — official IMO team code (BIH)."
-    },
-    {
       "canonical": "BLR",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "belarus"
       ],
@@ -556,7 +547,7 @@
     },
     {
       "canonical": "BMU",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "bermuda"
       ],
@@ -564,7 +555,7 @@
     },
     {
       "canonical": "BOL",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "bolivia"
       ],
@@ -572,7 +563,7 @@
     },
     {
       "canonical": "BRU",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "brunei"
       ],
@@ -580,7 +571,7 @@
     },
     {
       "canonical": "BTN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "bhutan"
       ],
@@ -596,7 +587,7 @@
     },
     {
       "canonical": "CHI",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "chile"
       ],
@@ -612,7 +603,7 @@
     },
     {
       "canonical": "CIV",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "ivory coast"
       ],
@@ -620,7 +611,7 @@
     },
     {
       "canonical": "CMR",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "cameroon"
       ],
@@ -628,7 +619,7 @@
     },
     {
       "canonical": "COL",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "colombia"
       ],
@@ -636,7 +627,7 @@
     },
     {
       "canonical": "CRI",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "costa rica",
         "crc"
@@ -645,7 +636,7 @@
     },
     {
       "canonical": "CUB",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "cuba"
       ],
@@ -653,7 +644,7 @@
     },
     {
       "canonical": "CYP",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "cyprus"
       ],
@@ -669,7 +660,7 @@
     },
     {
       "canonical": "DEN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "denmark"
       ],
@@ -677,7 +668,7 @@
     },
     {
       "canonical": "DOM",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "dominican republic"
       ],
@@ -685,7 +676,7 @@
     },
     {
       "canonical": "ECU",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "ecuador"
       ],
@@ -693,7 +684,7 @@
     },
     {
       "canonical": "EGY",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "egypt"
       ],
@@ -701,7 +692,7 @@
     },
     {
       "canonical": "ESP",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "spain"
       ],
@@ -709,7 +700,7 @@
     },
     {
       "canonical": "EST",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "estonia"
       ],
@@ -717,7 +708,7 @@
     },
     {
       "canonical": "ETH",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "ethiopia"
       ],
@@ -725,7 +716,7 @@
     },
     {
       "canonical": "FIN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "finland"
       ],
@@ -733,17 +724,11 @@
     },
     {
       "canonical": "GEO",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "georgia"
       ],
       "detail": "Georgia — official IMO team code (GEO)."
-    },
-    {
-      "canonical": "GER",
-      "tier": "midnight",
-      "aliases": [],
-      "detail": "Germany — official IMO team code (GER)."
     },
     {
       "canonical": "GHA",
@@ -755,7 +740,7 @@
     },
     {
       "canonical": "GMB",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "gambia"
       ],
@@ -763,7 +748,7 @@
     },
     {
       "canonical": "GTM",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "guatemala"
       ],
@@ -771,7 +756,7 @@
     },
     {
       "canonical": "HEL",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "greece"
       ],
@@ -779,7 +764,7 @@
     },
     {
       "canonical": "HND",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "honduras"
       ],
@@ -787,7 +772,7 @@
     },
     {
       "canonical": "HRV",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "croatia",
         "cro"
@@ -796,7 +781,7 @@
     },
     {
       "canonical": "IDN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "indonesia",
         "ina"
@@ -805,7 +790,7 @@
     },
     {
       "canonical": "IRL",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "ireland"
       ],
@@ -821,7 +806,7 @@
     },
     {
       "canonical": "ISL",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "iceland"
       ],
@@ -829,7 +814,7 @@
     },
     {
       "canonical": "JAM",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "jamaica"
       ],
@@ -837,17 +822,11 @@
     },
     {
       "canonical": "KEN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "kenya"
       ],
       "detail": "Kenya — official IMO team code (KEN)."
-    },
-    {
-      "canonical": "KGZ",
-      "tier": "krillion",
-      "aliases": [],
-      "detail": "Kyrgyzstan — official IMO team code (KGZ)."
     },
     {
       "canonical": "KHM",
@@ -859,7 +838,7 @@
     },
     {
       "canonical": "KSV",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "kosovo"
       ],
@@ -883,7 +862,7 @@
     },
     {
       "canonical": "LBN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "lebanon"
       ],
@@ -891,7 +870,7 @@
     },
     {
       "canonical": "LBY",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "libya"
       ],
@@ -907,13 +886,13 @@
     },
     {
       "canonical": "LKA",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [],
       "detail": "Sri Lanka — official IMO team code (LKA)."
     },
     {
       "canonical": "LTU",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "lithuania"
       ],
@@ -921,7 +900,7 @@
     },
     {
       "canonical": "LUX",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "luxembourg"
       ],
@@ -929,21 +908,15 @@
     },
     {
       "canonical": "LVA",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "latvia"
       ],
       "detail": "Latvia — official IMO team code (LVA)."
     },
     {
-      "canonical": "MAC",
-      "tier": "krillion",
-      "aliases": [],
-      "detail": "Macau — official IMO team code (MAC)."
-    },
-    {
       "canonical": "MAR",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "morocco"
       ],
@@ -951,23 +924,15 @@
     },
     {
       "canonical": "MAS",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "malaysia"
       ],
       "detail": "Malaysia — official IMO team code (MAS)."
     },
     {
-      "canonical": "MDA",
-      "tier": "midnight",
-      "aliases": [
-        "republic of moldova"
-      ],
-      "detail": "Republic of Moldova — official IMO team code (MDA)."
-    },
-    {
       "canonical": "MDG",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "madagascar"
       ],
@@ -975,17 +940,11 @@
     },
     {
       "canonical": "MEX",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "mexico"
       ],
       "detail": "Mexico — official IMO team code (MEX)."
-    },
-    {
-      "canonical": "MKD",
-      "tier": "midnight",
-      "aliases": [],
-      "detail": "North Macedonia — official IMO team code (MKD)."
     },
     {
       "canonical": "MMR",
@@ -996,14 +955,8 @@
       "detail": "Myanmar — official IMO team code (MMR)."
     },
     {
-      "canonical": "MNE",
-      "tier": "midnight",
-      "aliases": [],
-      "detail": "Montenegro — official IMO team code (MNE)."
-    },
-    {
       "canonical": "MOZ",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "mozambique"
       ],
@@ -1011,7 +964,7 @@
     },
     {
       "canonical": "MRT",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "mauritania"
       ],
@@ -1019,7 +972,7 @@
     },
     {
       "canonical": "MUS",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "mauritius"
       ],
@@ -1027,7 +980,7 @@
     },
     {
       "canonical": "NAM",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "namibia"
       ],
@@ -1035,7 +988,7 @@
     },
     {
       "canonical": "NCY",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "turkish republic of northern cyprus"
       ],
@@ -1043,7 +996,7 @@
     },
     {
       "canonical": "NGA",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "nigeria"
       ],
@@ -1051,7 +1004,7 @@
     },
     {
       "canonical": "NIC",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "nicaragua"
       ],
@@ -1059,7 +1012,7 @@
     },
     {
       "canonical": "NPL",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "nepal"
       ],
@@ -1075,7 +1028,7 @@
     },
     {
       "canonical": "PAK",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "pakistan"
       ],
@@ -1083,7 +1036,7 @@
     },
     {
       "canonical": "PAN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "panama"
       ],
@@ -1091,7 +1044,7 @@
     },
     {
       "canonical": "PAR",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "paraguay"
       ],
@@ -1099,7 +1052,7 @@
     },
     {
       "canonical": "PHI",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "philippines"
       ],
@@ -1107,7 +1060,7 @@
     },
     {
       "canonical": "POR",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "portugal"
       ],
@@ -1124,7 +1077,7 @@
     },
     {
       "canonical": "PRK",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "democratic people's republic of korea"
       ],
@@ -1148,7 +1101,7 @@
     },
     {
       "canonical": "RWA",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "rwanda"
       ],
@@ -1156,13 +1109,13 @@
     },
     {
       "canonical": "SAF",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [],
       "detail": "South Africa — official IMO team code (SAF)."
     },
     {
       "canonical": "SAU",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "saudi arabia"
       ],
@@ -1178,7 +1131,7 @@
     },
     {
       "canonical": "SEN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "senegal"
       ],
@@ -1186,7 +1139,7 @@
     },
     {
       "canonical": "SLV",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "el salvador",
         "esa"
@@ -1195,7 +1148,7 @@
     },
     {
       "canonical": "SUI",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "switzerland"
       ],
@@ -1203,7 +1156,7 @@
     },
     {
       "canonical": "SVK",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "slovakia"
       ],
@@ -1211,7 +1164,7 @@
     },
     {
       "canonical": "SVN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "slovenia",
         "slo"
@@ -1220,7 +1173,7 @@
     },
     {
       "canonical": "SWE",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "sweden"
       ],
@@ -1235,20 +1188,8 @@
       "detail": "Syria — official IMO team code (SYR)."
     },
     {
-      "canonical": "TJK",
-      "tier": "krillion",
-      "aliases": [],
-      "detail": "Tajikistan — official IMO team code (TJK)."
-    },
-    {
-      "canonical": "TKM",
-      "tier": "krillion",
-      "aliases": [],
-      "detail": "Turkmenistan — official IMO team code (TKM)."
-    },
-    {
       "canonical": "TTO",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "trinidad and tobago"
       ],
@@ -1256,7 +1197,7 @@
     },
     {
       "canonical": "TUN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "tunisia"
       ],
@@ -1264,7 +1205,7 @@
     },
     {
       "canonical": "TZA",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "tanzania"
       ],
@@ -1272,7 +1213,7 @@
     },
     {
       "canonical": "UAE",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "united arab emirates"
       ],
@@ -1288,13 +1229,13 @@
     },
     {
       "canonical": "UNK",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [],
       "detail": "United Kingdom — official IMO team code (UNK)."
     },
     {
       "canonical": "URY",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "uruguay",
         "uru"
@@ -1302,14 +1243,8 @@
       "detail": "Uruguay — official IMO team code (URY)."
     },
     {
-      "canonical": "UZB",
-      "tier": "midnight",
-      "aliases": [],
-      "detail": "Uzbekistan — official IMO team code (UZB)."
-    },
-    {
       "canonical": "VEN",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "venezuela"
       ],
@@ -1317,7 +1252,7 @@
     },
     {
       "canonical": "YEM",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "yemen"
       ],
@@ -1333,7 +1268,7 @@
     },
     {
       "canonical": "ZWE",
-      "tier": "midnight",
+      "tier": "deep_cut",
       "aliases": [
         "zimbabwe"
       ],
