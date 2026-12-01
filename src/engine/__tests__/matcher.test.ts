@@ -742,6 +742,19 @@ describe('number mode', () => {
     if (r2.status === 'accepted') expect(r2.entry.canonical).toBe('Terence Tao');
   });
 
+  it('does not cross-match different people with the same first name and short surname (Alexander Wang vs Alex Song)', () => {
+    const people = mkPrompt({
+      matchMode: 'person',
+      answers: [
+        ans('Zhuo Qun (Alex) Song', 'too_clever', ['Alex Song', 'Zhuo Qun Song']),
+      ],
+    });
+    expect(matchAnswer(people, 'Alexander Wang').status).toBe('rejected');
+    expect(matchAnswer(people, 'Alex Wang').status).toBe('rejected');
+    expect(matchAnswer(people, 'Alex Song').status).toBe('accepted');
+    expect(matchAnswer(people, 'Alexander Song').status).toBe('accepted');
+  });
+
   it('is more lenient on longer non-English names while still separating Serre vs Segre', () => {
     const p = mkPrompt({
       stripSuffixes: ['theorem', 'curve', 'curves'],

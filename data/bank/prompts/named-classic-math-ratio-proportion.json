@@ -295,6 +295,15 @@
         "e = 2.71828"
       ],
       "detail": "Continuous compounding limit lim (1 + 1/n)^n ≈ 2.71828…!"
+    },
+    {
+      "canonical": "Catalan's Constant",
+      "tier": "rare",
+      "aliases": [
+        "catalan constant",
+        "catalans constant"
+      ],
+      "detail": "Dimensionless constant G = sum (-1)^n / (2n+1)^2 ≈ 0.915965, arising in combinatorics and hyperbolic geometry."
     }
   ],
   "stripSuffixes": [
