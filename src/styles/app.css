@@ -4,18 +4,18 @@
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
 
-  --panel: linear-gradient(150deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.03) 48%, rgba(12, 10, 20, 0.10) 100%);
-  --panel-flat: rgba(255, 255, 255, 0.06);
+  --panel: linear-gradient(155deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.015) 50%, rgba(10, 8, 18, 0.12) 100%);
+  --panel-flat: rgba(255, 255, 255, 0.04);
   --panel-solid: #181520;
   --panel-subtle: rgba(255, 246, 224, 0.05);
-  --border: rgba(255, 255, 255, 0.24);
-  --border-strong: rgba(232, 195, 106, 0.50);
-  --glass-blur: blur(14px) saturate(165%) contrast(1.04) brightness(1.04);
+  --border: rgba(255, 255, 255, 0.30);
+  --border-strong: rgba(232, 195, 106, 0.56);
+  --glass-blur: blur(2.5px) saturate(135%) brightness(1.04);
   --glass-inset:
-    inset 0 1px 0 rgba(255, 255, 255, 0.42),
-    inset 0 -1px 0 rgba(255, 255, 255, 0.10),
-    inset 1px 0 0 rgba(255, 255, 255, 0.18),
-    inset -1px 0 0 rgba(255, 255, 255, 0.08);
+    inset 0 1px 0 rgba(255, 255, 255, 0.52),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.14),
+    inset 1px 0 0 rgba(255, 255, 255, 0.22),
+    inset -1px 0 0 rgba(255, 255, 255, 0.10);
   --ink: #FFFFFF;
   --ink-secondary: rgba(255, 250, 240, 0.90);
   --ink-muted: rgba(255, 246, 232, 0.72);
@@ -210,19 +210,19 @@ a { color: inherit; }
   background: var(--panel); border: 1px solid var(--border); border-radius: 18px;
   box-shadow: var(--shadow);
   -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.48);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.72), 0 0 2px rgba(0, 0, 0, 0.55);
 }
 /* Optical Fresnel rim + specular caustic sheen on glass panels */
 .card::before, .hero::before {
   content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
   background:
-    radial-gradient(420px circle at var(--mx, 28%) var(--my, 12%), rgba(255, 250, 236, 0.22), transparent 62%),
-    linear-gradient(125deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.03) 28%, transparent 48%, rgba(255, 242, 210, 0.06) 82%, rgba(255, 255, 255, 0.14) 100%);
+    radial-gradient(360px circle at var(--mx, 28%) var(--my, 12%), rgba(255, 252, 242, 0.16), transparent 58%),
+    linear-gradient(128deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.02) 26%, transparent 46%, rgba(255, 244, 214, 0.04) 80%, rgba(255, 255, 255, 0.12) 100%);
 }
 .card::after, .hero::after {
   content: ''; position: absolute; inset: 1px; border-radius: 17px; pointer-events: none;
   border: 1px solid transparent;
-  background: linear-gradient(155deg, rgba(255, 255, 255, 0.36), rgba(255, 232, 185, 0.10) 38%, rgba(160, 215, 255, 0.14) 72%, rgba(255, 255, 255, 0.24)) border-box;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.45), rgba(255, 232, 185, 0.12) 38%, rgba(160, 215, 255, 0.16) 72%, rgba(255, 255, 255, 0.28)) border-box;
   -webkit-mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
@@ -245,7 +245,7 @@ a { color: inherit; }
   max-width: 520px; width: 100%;
   box-shadow: var(--shadow);
   text-align: center;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.75), 0 0 2px rgba(0, 0, 0, 0.55);
 }
 .hero-eyebrow {
   font-family: var(--font-mono); font-size: 10px; font-weight: 600;
