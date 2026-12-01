@@ -127,6 +127,8 @@ export function generateBugId(now = new Date()): string {
   return `BUG-${y}${m}${d}-${randChars(4)}`;
 }
 
+const DEFAULT_TELEMETRY_ENDPOINT = 'https://olympiad-krillion-telemetry.testx4201.workers.dev';
+
 export function getTelemetryEndpoint(): string {
   try {
     const override = localStorage.getItem(ENDPOINT_OVERRIDE_KEY);
@@ -134,7 +136,7 @@ export function getTelemetryEndpoint(): string {
   } catch {
     /* ignore */
   }
-  const envUrl = (import.meta as unknown as { env?: Record<string, string> }).env?.VITE_TELEMETRY_ENDPOINT || '';
+  const envUrl = (import.meta as unknown as { env?: Record<string, string> }).env?.VITE_TELEMETRY_ENDPOINT || DEFAULT_TELEMETRY_ENDPOINT;
   return envUrl.replace(/\/+$/, '');
 }
 
