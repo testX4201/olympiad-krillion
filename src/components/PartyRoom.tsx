@@ -69,6 +69,7 @@ export default function PartyRoom({
   const [localLocked, setLocalLocked] = useState(false);
   const [displayMs, setDisplayMs] = useState(0);
   const [copiedCode, setCopiedCode] = useState(false);
+  const [copiedRawCode, setCopiedRawCode] = useState(false);
   const [copiedSummary, setCopiedSummary] = useState(false);
 
   const hostNetRef = useRef<PartyHostNet | null>(null);
@@ -511,6 +512,13 @@ export default function PartyRoom({
     });
   };
 
+  const copyRoomCode = () => {
+    if (!state) return;
+    navigator.clipboard?.writeText(state.roomCode).catch(() => {});
+    setCopiedRawCode(true);
+    window.setTimeout(() => setCopiedRawCode(false), 1800);
+  };
+
   const copyInviteLink = () => {
     if (!state) return;
     const u = new URL(window.location.href);
@@ -540,23 +548,35 @@ export default function PartyRoom({
 
   // ---------------- RENDER: ENTRY (HOST / JOIN) ----------------
   if (role === 'none' || !state) {
+    const previewName = name.trim() || 'Euler';
     return (
       <div className="page party-page">
         <div className="card party-card">
-          <div className="party-header-row">
-            <div>
-              <div className="hero-eyebrow"><Zap size={12} strokeWidth={2} /> REAL-TIME MULTIPLAYER · PUFFER PARTY MODE</div>
-              <h2 className="party-title">Olympiad Party</h2>
-              <p className="party-sub">
-                Race friends live on the same prompts. Duplicate answers <strong>clash</strong>—go for Slick, Shortlist, and Special Prize picks to climb Mount Olympus first.
-              </p>
-            </div>
-            <button className="btn btn-ghost btn-sm" onClick={leaveParty}><LogOut size={14} /> Back</button>
+          <div className="party-header-row party-entry-top">
+            <div className="hero-eyebrow"><Zap size={12} strokeWidth={2} /> REAL-TIME MULTIPLAYER · PUFFER PARTY MODE</div>
+            <button className="btn btn-ghost btn-sm party-back-btn" onClick={leaveParty}><LogOut size={14} /> Back</button>
+          </div>
+          <div className="party-entry-intro">
+            <h2 className="party-title">Olympiad Party</h2>
+            <p className="party-sub">
+              Race friends live on the same prompts. Duplicate answers <strong>clash</strong>—go for Slick, Shortlist, and Special Prize picks to climb Mount Olympus first.
+            </p>
           </div>
 
           <div className="party-profile-box">
-            <label className="party-label">Your Display Name</label>
+            <div className="party-profile-head">
+              <label className="party-label" htmlFor="party-name-input">Your Display Name</label>
+              <div
+                className="party-player-chip party-identity-preview"
+                style={{ borderColor: `${color}66`, boxShadow: `0 0 14px ${color}28` }}
+                aria-label="Live player badge preview"
+              >
+                <span className="party-avatar" style={{ background: color }}>{badge}</span>
+                <span className="party-player-name">{previewName}</span>
+              </div>
+            </div>
             <input
+              id="party-name-input"
               className="answer-input party-name-input"
               value={name}
               onChange={e => setName(e.target.value)}
@@ -564,29 +584,35 @@ export default function PartyRoom({
               maxLength={18}
             />
             <div className="party-custom-row">
-              <div className="party-swatches">
-                {PARTY_COLORS.map(c => (
-                  <button
-                    key={c}
-                    type="button"
-                    className={'party-swatch' + (color === c ? ' active' : '')}
-                    style={{ background: c }}
-                    onClick={() => setColor(c)}
-                    aria-label={`Color ${c}`}
-                  />
-                ))}
+              <div className="party-custom-group">
+                <span className="party-micro-label">Color</span>
+                <div className="party-swatches">
+                  {PARTY_COLORS.map(c => (
+                    <button
+                      key={c}
+                      type="button"
+                      className={'party-swatch' + (color === c ? ' active' : '')}
+                      style={{ background: c }}
+                      onClick={() => setColor(c)}
+                      aria-label={`Color ${c}`}
+                    />
+                  ))}
+                </div>
               </div>
-              <div className="party-badges">
-                {PARTY_BADGES.map(b => (
-                  <button
-                    key={b}
-                    type="button"
-                    className={'party-badge-pick' + (badge === b ? ' active' : '')}
-                    onClick={() => setBadge(b)}
-                  >
-                    {b}
-                  </button>
-                ))}
+              <div className="party-custom-group">
+                <span className="party-micro-label">Badge</span>
+                <div className="party-badges">
+                  {PARTY_BADGES.map(b => (
+                    <button
+                      key={b}
+                      type="button"
+                      className={'party-badge-pick' + (badge === b ? ' active' : '')}
+                      onClick={() => setBadge(b)}
+                    >
+                      {b}
+                    </button>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
@@ -595,14 +621,14 @@ export default function PartyRoom({
           {statusMsg && <div className="party-alert info">{statusMsg}</div>}
 
           <div className="party-entry-grid">
-            <div className="party-entry-pane">
-              <h3><Crown size={15} /> Host a Room</h3>
+            <div className="party-entry-pane host-pane">
+              <h3><Crown size={15} className="party-crown" /> Host a Room</h3>
               <p>Create a live room code &amp; shareable Discord invite link. You can also add bots to test solo.</p>
               <button className="btn btn-cyan" onClick={startHosting} disabled={Boolean(statusMsg)}>
                 Host Party <ArrowRight size={15} />
               </button>
             </div>
-            <div className="party-entry-pane">
+            <div className="party-entry-pane join-pane">
               <h3><Users size={15} /> Join a Room</h3>
               <p>Paste a 4-letter room code from your host to jump right in.</p>
               <div className="party-join-row">
@@ -614,7 +640,11 @@ export default function PartyRoom({
                   placeholder="CODE"
                   maxLength={6}
                 />
-                <button className="btn btn-outline" onClick={startJoining} disabled={Boolean(statusMsg) || joinCode.length < 4}>
+                <button
+                  className={'btn party-join-btn ' + (joinCode.length >= 4 ? 'btn-cyan' : 'btn-outline')}
+                  onClick={startJoining}
+                  disabled={Boolean(statusMsg) || joinCode.length < 4}
+                >
                   Join
                 </button>
               </div>
@@ -627,26 +657,46 @@ export default function PartyRoom({
 
   const currentPrompt: Prompt | undefined = state.promptIds[state.roundIdx] ? promptById.get(state.promptIds[state.roundIdx]) : undefined;
   const me = state.players.find(p => p.id === myId);
+  const playerById = new Map(state.players.map(p => [p.id, p]));
   const rankedPlayers = [...state.players].sort((a, b) => b.score - a.score);
   const maxPossible = Math.max(1, state.totalRounds * 100);
 
   // ---------------- RENDER: LOBBY ----------------
   if (state.phase === 'lobby') {
     const botCount = state.players.filter(p => p.isBot).length;
+    const connectedCount = state.players.filter(p => p.connected).length;
+    const clashHint =
+      state.settings.clashMode === 'half'
+        ? 'Matching answers split points 50%'
+        : state.settings.clashMode === 'zero'
+          ? 'Matching answers score 0 pts'
+          : 'No penalty for matching answers';
+
     return (
       <div className="page party-page">
         <div className="card party-card">
-          <div className="party-header-row">
-            <div>
-              <div className="hero-eyebrow"><span className="party-live-dot" /> LIVE WEBRTC LOBBY</div>
-              <div className="party-code-banner">
-                <span className="party-code-big">{state.roomCode}</span>
-                <button className="btn btn-outline btn-sm" onClick={copyInviteLink}>
-                  {copiedCode ? <><Check size={14} /> Link Copied</> : <><Link2 size={14} /> Copy Invite Link</>}
-                </button>
+          <div className="party-header-row party-lobby-top">
+            <div className="hero-eyebrow"><span className="party-live-dot" /> LIVE WEBRTC LOBBY</div>
+            <button className="btn btn-ghost btn-sm party-back-btn" onClick={leaveParty}><LogOut size={14} /> Leave</button>
+          </div>
+
+          <div className="party-room-hero">
+            <div className="party-room-hero-left">
+              <span className="party-micro-label">Room Code</span>
+              <div className="party-code-tiles" aria-label={`Room code ${state.roomCode}`}>
+                {state.roomCode.split('').map((ch, i) => (
+                  <span key={i} className="party-code-tile">{ch}</span>
+                ))}
               </div>
             </div>
-            <button className="btn btn-ghost btn-sm" onClick={leaveParty}><LogOut size={14} /> Leave</button>
+            <div className="party-room-hero-actions">
+              <button className={'btn btn-ghost btn-sm' + (copiedRawCode ? ' party-copied-btn' : '')} onClick={copyRoomCode}>
+                {copiedRawCode ? <><Check size={14} /> Copied</> : <><Copy size={14} /> Copy Code</>}
+              </button>
+              <button className={'btn btn-outline btn-sm' + (copiedCode ? ' party-copied-btn' : '')} onClick={copyInviteLink}>
+                {copiedCode ? <><Check size={14} /> Link Copied</> : <><Link2 size={14} /> Copy Invite Link</>}
+              </button>
+            </div>
           </div>
 
           {errorMsg && <div className="party-alert error">{errorMsg}</div>}
@@ -654,7 +704,7 @@ export default function PartyRoom({
 
           <div className="party-section">
             <div className="party-section-head">
-              <span><Users size={14} /> Players ({state.players.filter(p => p.connected).length})</span>
+              <span><Users size={14} /> Players ({connectedCount})</span>
               {role === 'host' && (
                 <div className="party-bot-actions">
                   <button className="btn btn-ghost btn-sm" onClick={addBot} disabled={botCount >= BOT_ROSTER.length}>
@@ -666,23 +716,34 @@ export default function PartyRoom({
                 </div>
               )}
             </div>
-            <div className="party-roster">
-              {state.players.map(p => (
-                <div key={p.id} className={'party-player-chip' + (!p.connected ? ' offline' : '')}>
-                  <span className="party-avatar" style={{ background: p.color }}>{p.badge}</span>
-                  <span className="party-player-name">{p.name}</span>
-                  {p.isHost && <Crown size={12} className="party-crown" />}
-                  {p.isBot && <span className="party-tag">BOT</span>}
-                </div>
-              ))}
+            <div className="party-roster-wrap">
+              <div className="party-roster">
+                {state.players.map(p => (
+                  <div
+                    key={p.id}
+                    className={'party-player-chip' + (!p.connected ? ' offline' : '') + (p.isHost ? ' is-host' : '')}
+                    style={{ borderColor: p.isHost ? 'rgba(232, 195, 106, 0.55)' : `${p.color}50` }}
+                  >
+                    <span className="party-avatar" style={{ background: p.color }}>{p.badge}</span>
+                    <span className="party-player-name">{p.name}</span>
+                    {p.id === myId && <span className="party-you-tag">YOU</span>}
+                    {p.isHost && <Crown size={12} className="party-crown" />}
+                    {p.isBot && <span className="party-tag">BOT</span>}
+                  </div>
+                ))}
+              </div>
+              {role === 'host' && state.players.length === 1 && (
+                <div className="party-roster-hint">Share the room code with friends, or click + Add Bot to play solo.</div>
+              )}
             </div>
           </div>
 
           <div className="party-settings-grid">
             <div className="party-setting">
-              <label>Prompt Pack</label>
+              <label htmlFor="party-pack-select">Prompt Pack</label>
               {role === 'host' ? (
                 <select
+                  id="party-pack-select"
                   className="party-select"
                   value={state.settings.pack}
                   onChange={e => updateSettings({ pack: e.target.value })}
@@ -730,13 +791,17 @@ export default function PartyRoom({
               ) : (
                 <div className="party-setting-val">{state.settings.clashMode === 'half' ? 'Half Pts' : state.settings.clashMode === 'zero' ? '0 Pts' : 'Off'}</div>
               )}
+              <div className="party-setting-hint">{clashHint}</div>
             </div>
           </div>
 
           <div className="party-footer">
+            <div className="party-footer-meta">
+              {connectedCount} {connectedCount === 1 ? 'player' : 'players'} ready · {state.settings.rounds} rounds · {state.settings.seconds}s
+            </div>
             {role === 'host' ? (
-              <button className="btn btn-cyan" onClick={hostStartGame}>
-                <Play size={15} /> Start Olympiad Party
+              <button className="btn btn-cyan party-start-btn" onClick={hostStartGame}>
+                <Play size={16} /> Start Olympiad Party
               </button>
             ) : (
               <div className="party-waiting-note">Waiting for host to start the party…</div>
@@ -754,26 +819,32 @@ export default function PartyRoom({
     const secLeft = Math.ceil(displayMs / 1000);
     const urgent = secLeft <= 5;
     const isSpectating = Boolean(me?.joinedMidGame);
+    const activePlayers = state.players.filter(p => p.connected && !p.joinedMidGame);
+    const lockedCount = activePlayers.filter(p => p.locked).length;
+    const remainingPlayers = Math.max(0, activePlayers.length - lockedCount);
 
     return (
       <div className="page party-page">
-        <div className="card prompt-card party-play-card">
+        <div className={'card prompt-card party-play-card' + (urgent ? ' urgent-frame' : '')}>
           <div className="party-play-top">
             <span className="hero-eyebrow">ROUND {state.roundIdx + 1} / {state.totalRounds} · ROOM {state.roomCode}</span>
-            <span className={'party-timer-chip' + (urgent ? ' urgent' : '')}>
-              <Timer size={13} /> {secLeft}s
-            </span>
+            <div className="party-play-badges">
+              <span className="party-locked-count">{lockedCount}/{activePlayers.length} locked</span>
+              <span className={'party-timer-chip' + (urgent ? ' urgent' : '')}>
+                <Timer size={13} /> {secLeft}s
+              </span>
+            </div>
           </div>
           <div className="party-timer-track">
             <div className={'party-timer-fill' + (urgent ? ' urgent' : '')} style={{ width: `${pct}%` }} />
           </div>
 
           <div className="party-lock-strip">
-            {state.players.filter(p => p.connected && !p.joinedMidGame).map(p => (
+            {activePlayers.map(p => (
               <span key={p.id} className={'party-lock-pill' + (p.locked ? ' locked' : '')}>
                 <span className="party-dot" style={{ background: p.color }} />
                 {p.name}
-                {p.locked && <Check size={11} />}
+                {p.locked && <Check size={11} strokeWidth={2.5} />}
               </span>
             ))}
           </div>
@@ -785,8 +856,17 @@ export default function PartyRoom({
             <div className="party-alert info">You joined mid-round — you&apos;ll jump right into Round {state.roundIdx + 2}!</div>
           ) : localLocked ? (
             <div className="party-locked-box">
-              <div className="party-locked-title"><Check size={16} /> Locked in: <strong>{answerInput.trim() || '(pass)'}</strong></div>
-              <div className="party-locked-sub">Waiting for remaining players or timer…</div>
+              <div className="party-locked-title">
+                <span className="party-locked-check"><Check size={14} strokeWidth={2.5} /></span>
+                <span>Locked in</span>
+                <span className="party-locked-ans">{answerInput.trim() || '(pass)'}</span>
+              </div>
+              <div className="party-locked-sub">
+                {remainingPlayers > 0
+                  ? `Waiting on ${remainingPlayers} ${remainingPlayers === 1 ? 'player' : 'players'}…`
+                  : 'All players locked in — revealing…'}
+              </div>
+              <div className="party-micro-label party-react-label">Send a reaction</div>
               <div className="party-react-bar">
                 {PARTY_REACTIONS.map(lbl => (
                   <button key={lbl} className="party-react-btn" onClick={() => sendReaction(lbl)}>{lbl}</button>
@@ -808,17 +888,16 @@ export default function PartyRoom({
               <button type="submit" className="btn btn-cyan submit-btn">Lock In</button>
             </form>
           )}
-
-          {reactions.length > 0 && (
-            <div className="party-floating-reactions">
-              {reactions.map(r => (
-                <span key={r.id} className="party-rx-toast" style={{ borderColor: r.color }}>
-                  <strong style={{ color: r.color }}>{r.playerName}:</strong> {r.label}
-                </span>
-              ))}
-            </div>
-          )}
         </div>
+        {reactions.length > 0 && (
+          <div className="party-floating-reactions" aria-live="polite">
+            {reactions.map(r => (
+              <span key={r.id} className="party-rx-toast" style={{ borderColor: r.color }}>
+                <strong style={{ color: r.color }}>{r.playerName}:</strong> {r.label}
+              </span>
+            ))}
+          </div>
+        )}
       </div>
     );
   }
@@ -826,44 +905,63 @@ export default function PartyRoom({
   // ---------------- RENDER: REVEAL ----------------
   if (state.phase === 'reveal' && state.latestRound) {
     const rec = state.latestRound;
+    const roundPointsByPlayer = new Map(rec.results.map(r => [r.playerId, r.points]));
+    const topRoundPts = Math.max(0, ...rec.results.map(r => r.points));
+    const raceScale = Math.max(100, rankedPlayers[0]?.score ?? 0);
+
     return (
       <div className="page party-page">
         <div className="card reveal-card party-reveal-card">
-          {reactions.length > 0 && (
-            <div className="party-floating-reactions">
-              {reactions.map(r => (
-                <span key={r.id} className="party-rx-toast" style={{ borderColor: r.color }}>
-                  <strong style={{ color: r.color }}>{r.playerName}:</strong> {r.label}
-                </span>
-              ))}
-            </div>
-          )}
-
           <div className="party-play-top">
             <span className="hero-eyebrow">ROUND {rec.roundIdx + 1} / {state.totalRounds} REVEAL</span>
-            <span className="source-label">CLASH: {state.settings.clashMode.toUpperCase()}</span>
+            <span className="party-clash-mode-pill">CLASH: {state.settings.clashMode.toUpperCase()}</span>
           </div>
           <h3 className="party-reveal-prompt"><MathText text={rec.promptTitle} /></h3>
 
           <div className="party-results-list">
-            {rec.results.map(r => {
+            {rec.results.map((r, idx) => {
               const tm = TIER_META[r.tier];
               const isMe = r.playerId === myId;
+              const isTop = topRoundPts > 0 && r.points === topRoundPts;
+              const playerMeta = playerById.get(r.playerId);
+              const hasPenalty = r.clashedWith.length > 0 && r.basePoints > r.points;
               return (
-                <div key={r.playerId} className={'party-result-row' + (isMe ? ' mine' : '') + (r.clashedWith.length ? ' clashed' : '')}>
+                <div
+                  key={r.playerId}
+                  className={
+                    'party-result-row' +
+                    (isMe ? ' mine' : '') +
+                    (r.clashedWith.length ? ' clashed' : '') +
+                    (isTop ? ' round-leader' : '')
+                  }
+                  style={{ animationDelay: `${idx * 60}ms` }}
+                >
                   <div className="party-res-left">
-                    <span className="party-dot" style={{ background: r.playerColor }} />
+                    <span className="party-avatar sm" style={{ background: r.playerColor }}>
+                      {playerMeta?.badge ?? 'PLY'}
+                    </span>
                     <span className="party-res-name">{r.playerName}</span>
+                    {isMe && <span className="party-you-tag">YOU</span>}
+                    {isTop && <Crown size={12} className="party-crown" aria-label="Round leader" />}
                   </div>
                   <div className="party-res-mid">
-                    <span className="party-res-ans">{r.canonical ? <MathText text={r.canonical} /> : (r.rawInput ? `${r.rawInput} (miss)` : 'No answer')}</span>
+                    <span className={'party-res-ans' + (!r.canonical ? ' is-miss' : '')}>
+                      {r.canonical ? <MathText text={r.canonical} /> : (r.rawInput ? `${r.rawInput} (miss)` : 'No answer')}
+                    </span>
                     {r.clashedWith.length > 0 && (
-                      <span className="party-clash-chip">CLASHED ({r.clashedWith.join(', ')})</span>
+                      <span className="party-clash-chip">
+                        <Zap size={10} /> CLASHED · {r.clashedWith.join(', ')}
+                      </span>
                     )}
                   </div>
                   <div className="party-res-right">
                     <span className="ladder-tier" data-tier={r.tier}>{tm.label}</span>
-                    <span className="party-res-pts">+{r.points}</span>
+                    <div className="party-res-pts-wrap">
+                      {hasPenalty && <span className="party-pts-struck">+{r.basePoints}</span>}
+                      <span className={'party-res-pts' + (r.clashedWith.length ? ' clashed' : '') + (r.points > 0 ? ' positive' : '')}>
+                        +{r.points}
+                      </span>
+                    </div>
                   </div>
                 </div>
               );
@@ -872,79 +970,139 @@ export default function PartyRoom({
 
           <div className="party-leaderboard">
             <div className="party-section-head"><span><Trophy size={13} /> Live Standings</span></div>
-            {rankedPlayers.map((p, idx) => (
-              <div key={p.id} className="party-lb-row">
-                <span className="party-lb-rank">#{idx + 1}</span>
-                <span className="party-avatar sm" style={{ background: p.color }}>{p.badge}</span>
-                <span className="party-lb-name">{p.name}</span>
-                <div className="party-lb-bar-wrap">
-                  <div className="party-lb-bar" style={{ width: `${Math.max(4, (p.score / maxPossible) * 100)}%`, background: p.color }} />
+            {rankedPlayers.map((p, idx) => {
+              const delta = roundPointsByPlayer.get(p.id) ?? 0;
+              return (
+                <div key={p.id} className={'party-lb-row' + (p.id === myId ? ' mine' : '')}>
+                  <span className="party-lb-rank">#{idx + 1}</span>
+                  <span className="party-avatar sm" style={{ background: p.color }}>{p.badge}</span>
+                  <span className="party-lb-name">{p.name}</span>
+                  <div className="party-lb-bar-wrap">
+                    <div
+                      className="party-lb-bar"
+                      style={{
+                        width: p.score > 0 ? `${Math.max(6, (p.score / raceScale) * 100)}%` : '0%',
+                        background: p.color,
+                        boxShadow: p.score > 0 ? `0 0 10px ${p.color}66` : 'none',
+                      }}
+                    />
+                  </div>
+                  <span className="party-lb-score-wrap">
+                    {delta > 0 && <span className="party-lb-delta">+{delta}</span>}
+                    <span className="party-lb-score">{p.score}</span>
+                  </span>
                 </div>
-                <span className="party-lb-score">{p.score}</span>
-              </div>
-            ))}
+              );
+            })}
           </div>
 
-          <div className="party-react-bar">
-            {PARTY_REACTIONS.map(lbl => (
-              <button key={lbl} className="party-react-btn" onClick={() => sendReaction(lbl)}>{lbl}</button>
-            ))}
-          </div>
+          <div className="party-reveal-footer">
+            <div className="party-react-bar">
+              {PARTY_REACTIONS.map(lbl => (
+                <button key={lbl} className="party-react-btn" onClick={() => sendReaction(lbl)}>{lbl}</button>
+              ))}
+            </div>
 
-          <div className="next-row">
-            {role === 'host' ? (
-              <button className="btn btn-ink" onClick={hostNextStep}>
-                {state.roundIdx + 1 >= state.totalRounds ? 'Final Podium' : 'Next Round'} <ArrowRight size={15} />
-              </button>
-            ) : (
-              <div className="party-waiting-note">Waiting for host to advance…</div>
-            )}
+            <div className="next-row">
+              {role === 'host' ? (
+                <button className="btn btn-cyan" onClick={hostNextStep}>
+                  {state.roundIdx + 1 >= state.totalRounds ? 'Final Podium' : 'Next Round'} <ArrowRight size={15} />
+                </button>
+              ) : (
+                <div className="party-waiting-note">Waiting for host to advance…</div>
+              )}
+            </div>
           </div>
         </div>
+        {reactions.length > 0 && (
+          <div className="party-floating-reactions" aria-live="polite">
+            {reactions.map(r => (
+              <span key={r.id} className="party-rx-toast" style={{ borderColor: r.color }}>
+                <strong style={{ color: r.color }}>{r.playerName}:</strong> {r.label}
+              </span>
+            ))}
+          </div>
+        )}
       </div>
     );
   }
 
   // ---------------- RENDER: PODIUM ----------------
   const awards = computePartyAwards(state.players, state.history);
+  const topThree = rankedPlayers.slice(0, 3);
+  const restPlayers = rankedPlayers.slice(3);
+  const playerByName = new Map(state.players.map(p => [p.name, p]));
+
   return (
     <div className="page party-page">
       <div className="card scorecard-hero party-podium-card">
         <div className="hero-eyebrow"><Trophy size={12} /> OLYMPUS PARTY COMPLETE · ROOM {state.roomCode}</div>
         <h2 className="party-title">Final Standings</h2>
 
-        <div className="party-podium-list">
-          {rankedPlayers.map((p, idx) => (
-            <div key={p.id} className={'party-podium-row rank-' + (idx + 1)}>
-              <span className="party-podium-medal">{idx === 0 ? 'GOLD' : idx === 1 ? 'SILVER' : idx === 2 ? 'BRONZE' : `#${idx + 1}`}</span>
-              <span className="party-avatar" style={{ background: p.color }}>{p.badge}</span>
-              <span className="party-podium-name">{p.name}</span>
-              <span className="party-podium-score">{p.score} <small>/ {maxPossible}</small></span>
-            </div>
-          ))}
+        <div className="party-podium-stage">
+          {topThree.map((p, idx) => {
+            const rank = idx + 1;
+            const medalLabel = rank === 1 ? 'GOLD' : rank === 2 ? 'SILVER' : 'BRONZE';
+            return (
+              <div key={p.id} className={`party-podium-pedestal podium-place-${rank}`}>
+                {rank === 1 && <Crown size={20} className="party-podium-crown" />}
+                <span className={`party-podium-medal medal-${rank}`}>{medalLabel}</span>
+                <span className="party-avatar" style={{ background: p.color }}>{p.badge}</span>
+                <div className="party-podium-pedestal-name">
+                  <span className="party-podium-name-text">{p.name}</span>
+                  {p.id === myId && <span className="party-you-tag">YOU</span>}
+                </div>
+                <div className="party-podium-score">
+                  {p.score} <small>/ {maxPossible}</small>
+                </div>
+              </div>
+            );
+          })}
         </div>
 
-        {awards.length > 0 && (
-          <div className="party-awards-grid">
-            {awards.map(a => (
-              <div key={a.title} className="party-award-card">
-                <div className="party-award-title"><Sparkles size={12} /> {a.title}</div>
-                <div className="party-award-winner">{a.winner}</div>
-                <div className="party-award-detail">{a.detail}</div>
+        {restPlayers.length > 0 && (
+          <div className="party-podium-rest">
+            {restPlayers.map((p, idx) => (
+              <div key={p.id} className="party-podium-row">
+                <span className="party-podium-rank-num">#{idx + 4}</span>
+                <span className="party-avatar sm" style={{ background: p.color }}>{p.badge}</span>
+                <span className="party-podium-name">
+                  <span className="party-podium-name-text">{p.name}</span>
+                  {p.id === myId && <span className="party-you-tag">YOU</span>}
+                </span>
+                <span className="party-podium-score">{p.score} <small>/ {maxPossible}</small></span>
               </div>
             ))}
           </div>
         )}
 
-        <div className="summary-actions">
-          <button className="btn btn-outline" onClick={copySummary}>
-            {copiedSummary ? <><Check size={14} /> Copied</> : <><Copy size={14} /> Copy Discord Results</>}
-          </button>
+        {awards.length > 0 && (
+          <div className="party-awards-grid">
+            {awards.map(a => {
+              const winnerMeta = playerByName.get(a.winner);
+              return (
+                <div key={a.title} className="party-award-card">
+                  <div className="party-award-title"><Sparkles size={12} /> {a.title}</div>
+                  <div className="party-award-winner">
+                    {winnerMeta && <span className="party-dot" style={{ background: winnerMeta.color }} />}
+                    <span>{a.winner}</span>
+                  </div>
+                  <div className="party-award-detail">{a.detail}</div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+
+        <div className="summary-actions party-podium-actions">
           {role === 'host' && (
             <button className="btn btn-cyan" onClick={hostPlayAgain}>
               <RotateCcw size={14} /> Play Again (Same Room)
             </button>
           )}
+          <button className="btn btn-outline" onClick={copySummary}>
+            {copiedSummary ? <><Check size={14} /> Copied</> : <><Copy size={14} /> Copy Discord Results</>}
+          </button>
           <button className="btn btn-ghost" onClick={leaveParty}><LogOut size={14} /> Leave Room</button>
         </div>
       </div>
