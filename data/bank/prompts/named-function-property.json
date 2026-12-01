@@ -179,7 +179,9 @@
       "canonical": "Hölder Continuous",
       "tier": "krillion",
       "detail": "|f(x) - f(y)| <= C |x - y|^alpha.",
-      "aliases": []
+      "aliases": [
+        "Hölder"
+      ]
     },
     {
       "canonical": "Measurable",
@@ -234,6 +236,49 @@
         "darboux function"
       ],
       "detail": "Every derivative f'(x) satisfies the intermediate value property even when f' is discontinuous!"
+    },
+    {
+      "canonical": "Affine",
+      "tier": "schooler",
+      "detail": "Function of form f(x)=ax+b; preserves lines and midpoints",
+      "aliases": [
+        "affine function",
+        "linear-affine"
+      ]
+    },
+    {
+      "canonical": "Polynomial",
+      "tier": "schooler",
+      "detail": "Function given by finite sum of power terms with coefficients",
+      "aliases": [
+        "polynomial function"
+      ]
+    },
+    {
+      "canonical": "Exponential",
+      "tier": "schooler",
+      "detail": "Function of form a^x; satisfies f(x+y)=f(x)f(y)",
+      "aliases": [
+        "exponential function"
+      ]
+    },
+    {
+      "canonical": "Logarithmic",
+      "tier": "schooler",
+      "detail": "Inverse of exponential; satisfies f(xy)=f(x)+f(y)",
+      "aliases": [
+        "logarithm",
+        "log function"
+      ]
+    },
+    {
+      "canonical": "Integrable",
+      "tier": "schooler",
+      "detail": "Function whose integral exists (Riemann or Lebesgue sense)",
+      "aliases": [
+        "Riemann integrable",
+        "Lebesgue integrable"
+      ]
     }
   ]
 }

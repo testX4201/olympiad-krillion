@@ -11,7 +11,11 @@
       "canonical": "Gold Medal",
       "tier": "plankton",
       "aliases": [
-        "gold"
+        "gold",
+        "BMO gold",
+        "RMM gold",
+        "EGMO gold",
+        "APMO gold"
       ],
       "detail": "Awarded to roughly the top 1/12 of IMO contestants."
     },
@@ -128,7 +132,8 @@
       "tier": "schooler",
       "aliases": [
         "mopper",
-        "mop invite"
+        "mop invite",
+        "MOP"
       ],
       "detail": "Top ~60 USAMO/USAJMO scorers invited to the Mathematical Olympiad Program."
     },
@@ -259,6 +264,19 @@
         "gold certificate"
       ],
       "detail": "Top ~8% award in the UKMT Junior, Intermediate, and Senior Mathematical Challenges!"
+    },
+    {
+      "canonical": "Certificate of Merit",
+      "tier": "rare",
+      "detail": "Recognition awarded at some olympiad competitions for solid performance",
+      "aliases": [
+        "Merit Certificate"
+      ]
+    },
+    {
+      "canonical": "Problem Czar",
+      "tier": "deep_cut",
+      "detail": "Informal role overseeing problem creation and selection at contests"
     }
   ]
 }

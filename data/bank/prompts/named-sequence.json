@@ -389,6 +389,32 @@
         "perfect number"
       ],
       "detail": "Numbers equal to the sum of their proper divisors — even ones are 2^{p-1}(2^p − 1) for Mersenne primes!"
+    },
+    {
+      "canonical": "Euler's Totient Function",
+      "tier": "rare",
+      "detail": "Counts integers up to n coprime to n; values form a classic sequence.",
+      "aliases": [
+        "Totient function",
+        "Phi function",
+        "Euler phi"
+      ]
+    },
+    {
+      "canonical": "Harmonic Numbers",
+      "tier": "rare",
+      "detail": "Partial sums of reciprocals 1, 3/2, 11/6, 25/12, ...; numerators form a sequence.",
+      "aliases": [
+        "Harmonic sequence"
+      ]
+    },
+    {
+      "canonical": "Happy Numbers",
+      "tier": "schooler",
+      "detail": "Numbers reaching 1 under sum-of-squared-digits iteration; 1, 7, 10, 13, ...",
+      "aliases": [
+        "Happy number sequence"
+      ]
     }
   ]
 }

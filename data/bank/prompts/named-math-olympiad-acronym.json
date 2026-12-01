@@ -46,7 +46,8 @@
       "canonical": "USAJMO",
       "tier": "plankton",
       "aliases": [
-        "jmo"
+        "jmo",
+        "USJMO"
       ],
       "detail": "United States of America Junior Mathematical Olympiad."
     },
@@ -161,7 +162,8 @@
       "tier": "rare",
       "aliases": [
         "british mathematical olympiad",
-        "balkan mathematical olympiad"
+        "balkan mathematical olympiad",
+        "Balkan MO"
       ],
       "detail": "British Mathematical Olympiad (or Balkan Mathematical Olympiad)."
     },
@@ -269,6 +271,25 @@
         "jbmo"
       ],
       "detail": "Annual regional olympiad for under-15.5 students across Southeast Europe!"
+    },
+    {
+      "canonical": "Putnam",
+      "tier": "rare",
+      "detail": "Prestigious North American undergraduate mathematics competition held annually since 1938",
+      "aliases": [
+        "William Lowell Putnam",
+        "Putnam Competition"
+      ]
+    },
+    {
+      "canonical": "MATHCOUNTS",
+      "tier": "schooler",
+      "detail": "US middle school math competition with chapter, state, and national rounds"
+    },
+    {
+      "canonical": "CEMC",
+      "tier": "rare",
+      "detail": "Waterloo centre running CEMC contests like Euclid and COMC"
     }
   ]
 }

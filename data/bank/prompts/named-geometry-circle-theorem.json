@@ -27,7 +27,9 @@
       "tier": "plankton",
       "aliases": [
         "inscribed angle",
-        "central angle theorem"
+        "central angle theorem",
+        "Angle in Same Segment",
+        "Angles Subtend Same Arc"
       ],
       "detail": "An inscribed angle is half the central angle subtending the same arc."
     },
@@ -40,7 +42,11 @@
         "pop",
         "intersecting chords theorem",
         "tangent-secant theorem",
-        "power of a point theorem"
+        "power of a point theorem",
+        "Secant-Tangent Theorem",
+        "Chord Chord Theorem",
+        "Secant Secant Theorem",
+        "Tangent Tangent Theorem"
       ],
       "detail": "PA · PB is constant over all lines through P meeting a circle at A and B."
     },
@@ -276,7 +282,9 @@
       "canonical": "Opposite Angles of a Cyclic Quad",
       "tier": "plankton",
       "aliases": [
-        "cyclic quadrilateral theorem"
+        "cyclic quadrilateral theorem",
+        "Cyclic Quad Theorem",
+        "Opposite Angles Sum 180"
       ],
       "detail": "Opposite angles of a cyclic quadrilateral sum to 180°."
     },

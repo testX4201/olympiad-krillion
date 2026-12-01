@@ -31,7 +31,8 @@
       "tier": "plankton",
       "aliases": [
         "dividers",
-        "drawing compass"
+        "drawing compass",
+        "geometer's compass"
       ],
       "detail": "Euclid's circle-drawing and distance-transferring tool!"
     },
@@ -99,7 +100,8 @@
       "tier": "plankton",
       "aliases": [
         "vernier calipers",
-        "vernier scale"
+        "vernier scale",
+        "caliper"
       ],
       "detail": "Precision jaws using Pierre Vernier's secondary scale to read 0.01 mm!"
     },
@@ -375,6 +377,43 @@
         "Geometry Template"
       ],
       "detail": "Geometric drawing template beloved in Australian classrooms — banned at the IMO alongside protractors."
+    },
+    {
+      "canonical": "Planisphere",
+      "tier": "rare",
+      "detail": "Star map device with rotating disc for finding visible constellations by date",
+      "aliases": [
+        "star wheel"
+      ]
+    },
+    {
+      "canonical": "Astronomical Clock",
+      "tier": "rare",
+      "detail": "Clockwork mechanism displaying positions of sun, moon, and planets",
+      "aliases": [
+        "astrarium"
+      ]
+    },
+    {
+      "canonical": "Nocturnal",
+      "tier": "deep_cut",
+      "detail": "Navigational instrument using stars to tell time at night",
+      "aliases": [
+        "star clock"
+      ]
+    },
+    {
+      "canonical": "Equatorium",
+      "tier": "deep_cut",
+      "detail": "Medieval analog device computing planetary positions without calculations"
+    },
+    {
+      "canonical": "Torquetum",
+      "tier": "deep_cut",
+      "detail": "Medieval astronomical instrument measuring equatorial and ecliptic coordinates",
+      "aliases": [
+        "turquet"
+      ]
     }
   ]
 }

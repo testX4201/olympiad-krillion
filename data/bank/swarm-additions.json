@@ -169,6 +169,38 @@
         "canonical": "Bounding / Squeezing",
         "alias": "bound it"
       }
+    ],
+    "geo-config-lemma": [
+      {
+        "canonical": "Barycentric Coordinates",
+        "alias": "Barycentric coords"
+      }
+    ],
+    "special-quadrilateral": [
+      {
+        "canonical": "Rhombus",
+        "alias": "lozenge"
+      },
+      {
+        "canonical": "Crossed Quadrilateral",
+        "alias": "self-crossed quad"
+      },
+      {
+        "canonical": "Crossed rectangle",
+        "alias": "rectangle crossed"
+      }
+    ],
+    "triangle-conic": [
+      {
+        "canonical": "Nine-Point Circle",
+        "alias": "Euler circle"
+      }
+    ],
+    "triangle-line-circle": [
+      {
+        "canonical": "Antiparallel",
+        "alias": "anti-parallel"
+      }
     ]
   },
   "newAnswers": {
@@ -295,6 +327,66 @@
         "detail": "UK Mathematics Trust, organizes British math competitions",
         "aliases": [
           "United Kingdom Mathematics Trust"
+        ]
+      }
+    ],
+    "special-quadrilateral": [
+      {
+        "canonical": "Rhomboid",
+        "tier": "schooler",
+        "detail": "Parallelogram with unequal adjacent sides and no right angles",
+        "aliases": [
+          "rhomboid parallelogram"
+        ]
+      }
+    ],
+    "triangle-conic": [
+      {
+        "canonical": "Droz-Farny Circle",
+        "tier": "rare",
+        "detail": "Circle through six points from perpendicular projections on Droz-Farny lines",
+        "aliases": [
+          "Droz-Farny circles"
+        ]
+      },
+      {
+        "canonical": "Taylor Circle",
+        "tier": "rare",
+        "detail": "Circle through six projections of orthic feet onto adjacent sides",
+        "aliases": [
+          "Taylor circles"
+        ]
+      },
+      {
+        "canonical": "Lucas Circles",
+        "tier": "deep_cut",
+        "detail": "Two circles from projections of orthocenter onto cevian lines",
+        "aliases": [
+          "Lucas circle"
+        ]
+      },
+      {
+        "canonical": "Apollonius Circle",
+        "tier": "rare",
+        "detail": "Circle tangent to three given circles, classic Apollonius problem",
+        "aliases": [
+          "Apollonius circles"
+        ]
+      },
+      {
+        "canonical": "Tucker Circles",
+        "tier": "rare",
+        "detail": "Family of circles with sides antiparallel to triangle sides",
+        "aliases": [
+          "Tucker circle"
+        ]
+      },
+      {
+        "canonical": "Orthocentroidal Circle",
+        "tier": "rare",
+        "detail": "Circle with diameter joining orthocenter and centroid",
+        "aliases": [
+          "orthocentroidal circles"
         ]
       }
     ]

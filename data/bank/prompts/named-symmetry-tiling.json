@@ -21,7 +21,8 @@
       "tier": "plankton",
       "detail": "Honeycomb {6,3} regular tiling of the plane.",
       "aliases": [
-        "Honeycomb tiling"
+        "Honeycomb tiling",
+        "hexagon tiling"
       ]
     },
     {
@@ -69,7 +70,9 @@
       "aliases": [
         "Penrose",
         "kites and darts",
-        "penrose rhombs"
+        "penrose rhombs",
+        "penrose tiles",
+        "kite darts"
       ]
     },
     {
@@ -79,7 +82,8 @@
       "aliases": [
         "Translation",
         "shift symmetry",
-        "periodic tiling"
+        "periodic tiling",
+        "translation symmetry"
       ]
     },
     {
@@ -113,7 +117,8 @@
       "tier": "schooler",
       "detail": "Partition of the plane into regions closest to each seed point.",
       "aliases": [
-        "Voronoi tessellation"
+        "Voronoi tessellation",
+        "Voronoi"
       ]
     },
     {
@@ -131,7 +136,8 @@
       "tier": "rare",
       "detail": "Non-periodic tiling from a tile set that admits no periodic tiling at all.",
       "aliases": [
-        "non-periodic tiling"
+        "non-periodic tiling",
+        "aperiodic"
       ]
     },
     {
@@ -200,7 +206,8 @@
       "tier": "krillion",
       "detail": "Conway & Radin's aperiodic tiling whose tiles appear in infinitely many orientations.",
       "aliases": [
-        "conway-radin pinwheel"
+        "conway-radin pinwheel",
+        "pinwheel"
       ]
     },
     {
@@ -228,7 +235,8 @@
       "detail": "One of the 8 semiregular vertex-transitive tilings by two or more regular polygons.",
       "aliases": [
         "Semiregular tiling",
-        "uniform tiling"
+        "uniform tiling",
+        "truncated square"
       ]
     },
     {
@@ -347,7 +355,8 @@
       "tier": "schooler",
       "aliases": [
         "tumbling blocks tiling",
-        "60-120 rhombus tiling"
+        "60-120 rhombus tiling",
+        "rhombille"
       ],
       "detail": "Classic isometric-cube optical illusion tiling of the plane by 60°–120° rhombi!"
     },
@@ -521,7 +530,8 @@
       "tier": "schooler",
       "aliases": [
         "trihexagonal tiling",
-        "kagome"
+        "kagome",
+        "trihexagonal"
       ],
       "detail": "Uniform Archimedean tiling (3.6.3.6) of alternating equilateral triangles and regular hexagons!"
     },
@@ -538,6 +548,14 @@
       "tier": "rare",
       "aliases": [],
       "detail": "Monohedral tiling whose symmetry group acts transitively on all tiles!"
+    },
+    {
+      "canonical": "Sphinx Tile",
+      "tier": "rare",
+      "detail": "Self-replicating hexiamond rep-tile used in tiling puzzles",
+      "aliases": [
+        "sphinx hexiamond"
+      ]
     }
   ],
   "stripSuffixes": [

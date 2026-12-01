@@ -304,7 +304,8 @@
       "canonical": "Hypercube Graph Q_n",
       "tier": "too_clever",
       "aliases": [
-        "hypercube q_n"
+        "hypercube q_n",
+        "Q3"
       ],
       "detail": "n-regular bipartite graph on 2^n binary strings differing in 1 bit!"
     },
@@ -363,6 +364,11 @@
         "rooks graph"
       ],
       "detail": "Cartesian product of two cliques representing all legal chess rook moves on an m × n board!"
+    },
+    {
+      "canonical": "McGee Graph",
+      "tier": "rare",
+      "detail": "Cubic cage with 24 vertices and girth 7"
     }
   ],
   "stripSuffixes": [

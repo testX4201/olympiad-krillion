@@ -345,6 +345,27 @@
         "munchausen number"
       ],
       "detail": "The ONLY nontrivial base-10 number equal to the sum of its digits raised to themselves: 3³+4⁴+3³+5⁵ = 3435!"
+    },
+    {
+      "canonical": "Graham's Number",
+      "tier": "rare",
+      "detail": "Vast upper bound in Ramsey theory, famous in olympiad lore",
+      "aliases": [
+        "Grahams number"
+      ]
+    },
+    {
+      "canonical": "Googol",
+      "tier": "schooler",
+      "detail": "Ten to the hundredth power, 1 followed by 100 zeros",
+      "aliases": [
+        "10^100"
+      ]
+    },
+    {
+      "canonical": "TREE(3)",
+      "tier": "deep_cut",
+      "detail": "Enormous finite number from Kruskal tree theorem, beyond Graham's number"
     }
   ]
 }

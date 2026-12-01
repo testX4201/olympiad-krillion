@@ -69,7 +69,10 @@
     {
       "canonical": "Ellipse",
       "tier": "schooler",
-      "detail": "Locus of points with constant sum of distances to two foci."
+      "detail": "Locus of points with constant sum of distances to two foci.",
+      "aliases": [
+        "oval"
+      ]
     },
     {
       "canonical": "Annulus",
@@ -216,6 +219,73 @@
       "tier": "schooler",
       "aliases": [],
       "detail": "Quadrilateral whose two diagonals have equal length (its Varignon parallelogram is a rhombus)!"
+    },
+    {
+      "canonical": "Heptagon",
+      "tier": "schooler",
+      "detail": "Seven-sided polygon, a standard named polygon in school geometry",
+      "aliases": [
+        "7-gon",
+        "septagon"
+      ]
+    },
+    {
+      "canonical": "Nonagon",
+      "tier": "schooler",
+      "detail": "Nine-sided polygon, standard named polygon taught in schools",
+      "aliases": [
+        "9-gon",
+        "enneagon"
+      ]
+    },
+    {
+      "canonical": "Decagon",
+      "tier": "schooler",
+      "detail": "Ten-sided polygon, standard named polygon in school geometry",
+      "aliases": [
+        "10-gon"
+      ]
+    },
+    {
+      "canonical": "Isosceles Triangle",
+      "tier": "schooler",
+      "detail": "Triangle with two equal sides and two equal base angles",
+      "aliases": [
+        "isosceles"
+      ]
+    },
+    {
+      "canonical": "Right Triangle",
+      "tier": "schooler",
+      "detail": "Triangle containing one 90-degree angle; satisfies Pythagorean theorem",
+      "aliases": [
+        "right-angled triangle"
+      ]
+    },
+    {
+      "canonical": "Scalene Triangle",
+      "tier": "schooler",
+      "detail": "Triangle with all three sides of different lengths",
+      "aliases": [
+        "scalene"
+      ]
+    },
+    {
+      "canonical": "Regular Polygon",
+      "tier": "schooler",
+      "detail": "Polygon with all sides and all angles equal",
+      "aliases": [
+        "regular n-gon"
+      ]
+    },
+    {
+      "canonical": "Quadrilateral",
+      "tier": "schooler",
+      "detail": "Four-sided polygon, the general class of four-sided figures",
+      "aliases": [
+        "4-gon",
+        "tetragon"
+      ]
     }
   ]
 }

@@ -248,7 +248,9 @@
       "tier": "plankton",
       "aliases": [
         "evan chen handouts",
-        "otis handouts"
+        "otis handouts",
+        "Evan Chen handout",
+        "Chen Geometry"
       ],
       "detail": "Evan Chen's legendary free olympiad handouts (Barycentric, Complex, Lifting the Exponent, EGMO)!"
     },
@@ -263,7 +265,10 @@
     {
       "canonical": "Po-Shen Loh Handouts",
       "tier": "too_clever",
-      "detail": "Former US IMO coach Po-Shen Loh's MOP combinatorics & probabilistic method notes!"
+      "detail": "Former US IMO coach Po-Shen Loh's MOP combinatorics & probabilistic method notes!",
+      "aliases": [
+        "Po-Shen Loh notes"
+      ]
     },
     {
       "canonical": "Darij Grinberg Notes",
@@ -277,7 +282,9 @@
       "canonical": "Kiran Kedlaya Handouts (Geometry Unbound)",
       "tier": "too_clever",
       "aliases": [
-        "kiran kedlaya handouts"
+        "kiran kedlaya handouts",
+        "Kedlaya notes",
+        "Kiran Kedlaya"
       ],
       "detail": "Kiran Kedlaya's classic MOP handouts and Geometry Unbound book!"
     },
@@ -307,6 +314,89 @@
         "justin stevens nt"
       ],
       "detail": "Hugely popular free olympiad number theory text written by a high-schooler on AoPS!"
+    },
+    {
+      "canonical": "Problem-Solving Strategies (Engel)",
+      "tier": "rare",
+      "detail": "Arthur Engel's classic olympiad problem-solving book, widely used reference.",
+      "aliases": [
+        "Engel",
+        "Invitation to Problem Solving"
+      ]
+    },
+    {
+      "canonical": "102 Combinatorial Problems (Andreescu)",
+      "tier": "rare",
+      "detail": "Titu Andreescu and Zuming Feng's well-known combinatorics problem collection.",
+      "aliases": [
+        "102 Combinatorial Problems"
+      ]
+    },
+    {
+      "canonical": "Euclidean Geometry in Mathematical Olympiads",
+      "tier": "rare",
+      "detail": "Evan Chen's standard olympiad geometry textbook, commonly abbreviated EGMO.",
+      "aliases": [
+        "EGMO",
+        "Evan Chen EGMO"
+      ]
+    },
+    {
+      "canonical": "The Art of Problem Solving, Volume 1",
+      "tier": "schooler",
+      "detail": "Rusczyk and Lehoczky's introductory AoPS textbook on basics.",
+      "aliases": [
+        "AoPS Volume 1"
+      ]
+    },
+    {
+      "canonical": "The Art of Problem Solving, Volume 2",
+      "tier": "schooler",
+      "detail": "Rusczyk and Lehoczky's AoPS textbook on advanced topics.",
+      "aliases": [
+        "AoPS Volume 2"
+      ]
+    },
+    {
+      "canonical": "IMO Compendium",
+      "tier": "rare",
+      "detail": "Comprehensive collection of all IMO problems with solutions.",
+      "aliases": [
+        "The IMO Compendium"
+      ]
+    },
+    {
+      "canonical": "Problems in Plane Geometry (Prasolov)",
+      "tier": "rare",
+      "detail": "Prasolov's well-known geometry problem collection for olympiad training.",
+      "aliases": [
+        "Prasolov"
+      ]
+    },
+    {
+      "canonical": "Introduction to Geometry (Rusczyk)",
+      "tier": "rare",
+      "detail": "Richard Rusczyk's AoPS geometry textbook used in olympiad prep.",
+      "aliases": [
+        "Introduction to Geometry"
+      ]
+    },
+    {
+      "canonical": "Putnam and Beyond",
+      "tier": "rare",
+      "detail": "Gelca and Andreescu's problem book bridging olympiad and Putnam.",
+      "aliases": [
+        "Gelca Andreescu"
+      ]
+    },
+    {
+      "canonical": "The Art and Craft of Problem Solving",
+      "tier": "rare",
+      "detail": "Paul Zeitz's widely used problem-solving textbook for olympiad students.",
+      "aliases": [
+        "Zeitz",
+        "Art and Craft of Problem Solving"
+      ]
     }
   ]
 }

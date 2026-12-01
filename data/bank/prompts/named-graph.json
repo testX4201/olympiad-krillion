@@ -18,7 +18,8 @@
       "aliases": [
         "K_n",
         "Clique",
-        "kn"
+        "kn",
+        "K5"
       ]
     },
     {
@@ -348,6 +349,39 @@
       "tier": "deep_cut",
       "aliases": [],
       "detail": "12-vertex 3-regular bipartite graph showing Heawood's bound is tight on the Klein bottle (6 colors)!"
+    },
+    {
+      "canonical": "Bull Graph",
+      "tier": "rare",
+      "detail": "Five-vertex graph shaped like a bull, a classic small named graph",
+      "aliases": [
+        "bull"
+      ]
+    },
+    {
+      "canonical": "Diamond Graph",
+      "tier": "rare",
+      "detail": "Four-vertex graph formed by K4 minus one edge",
+      "aliases": [
+        "diamond",
+        "K4 minus edge"
+      ]
+    },
+    {
+      "canonical": "House Graph",
+      "tier": "rare",
+      "detail": "Five-vertex graph shaped like a house, square with triangular roof",
+      "aliases": [
+        "house"
+      ]
+    },
+    {
+      "canonical": "Rook Graph",
+      "tier": "rare",
+      "detail": "Graph on chessboard squares adjacent when sharing a row or column",
+      "aliases": [
+        "rook's graph"
+      ]
     }
   ]
 }
