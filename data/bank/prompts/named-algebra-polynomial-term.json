@@ -1,8 +1,8 @@
 {
   "id": "named-algebra-polynomial-term",
   "title": "Name a concept, theorem, or term about polynomials",
-  "scopeNote": "Classic high-school & olympiad algebra terms and theorems about polynomials (e.g. Vieta's Formulas, Discriminant, Eisenstein).",
-  "placeholder": "e.g. Discriminant, Vieta's Formulas, Remainder Theorem...",
+  "scopeNote": "Classic high-school and olympiad algebra terms and theorems about polynomials.",
+  "placeholder": "Type a polynomial concept…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

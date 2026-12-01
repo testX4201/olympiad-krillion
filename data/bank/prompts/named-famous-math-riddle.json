@@ -1,8 +1,8 @@
 {
   "id": "named-famous-math-riddle",
   "title": "Name a classic math logic riddle or brainteaser",
-  "scopeNote": "Famous logic, weighing, prisoner, and deduction puzzles (e.g. 100 Prisoners, Blue Eyes, Cheryl's Birthday, Knights and Knaves).",
-  "placeholder": "e.g. 100 Prisoners, Knights and Knaves, Cheryl's Birthday...",
+  "scopeNote": "Famous logic, weighing, prisoner, and deduction puzzles.",
+  "placeholder": "Type a riddle or puzzle name…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",
@@ -22,7 +22,9 @@
       "aliases": [
         "wolf goat and cabbage",
         "fox goose and bag of beans",
-        "missionaries and cannibals"
+        "missionaries and cannibals",
+        "Fox goose beans",
+        "Wolf goat cabbage"
       ],
       "detail": "Classic state-space transport riddle without leaving incompatible passengers alone."
     },
@@ -31,7 +33,10 @@
       "tier": "plankton",
       "aliases": [
         "die hard water jug",
-        "3 and 5 gallon jug"
+        "3 and 5 gallon jug",
+        "Water jug problem",
+        "3 jugs 4 and 5",
+        "get 4 gallons"
       ],
       "detail": "Measure exact volumes using two unmarked jugs (solvable iff gcd(a, b) | target)."
     },
@@ -61,7 +66,8 @@
         "green-eyed dragons",
         "muddy children",
         "blue-eyed islanders",
-        "blue eyes"
+        "blue eyes",
+        "Blue eyes islanders"
       ],
       "detail": "Common-knowledge induction classic popularized by Terence Tao & xkcd."
     },
@@ -80,7 +86,10 @@
         "counterfeit coin",
         "twelve coins",
         "balance scale puzzle",
-        "12 coins"
+        "12 coins",
+        "Weighing 12 coins",
+        "12 balls one fake",
+        "Heavier or lighter coin"
       ],
       "detail": "Find the one heavier or lighter counterfeit coin among 12 in just 3 weighings (3^3 = 27 states)."
     },
@@ -98,7 +107,8 @@
       "tier": "schooler",
       "aliases": [
         "two eggs 100 floors",
-        "egg drop"
+        "egg drop",
+        "100 floors 2 eggs"
       ],
       "detail": "With 2 eggs and 100 floors, triangular numbers give the optimal worst case of 14 drops."
     },
@@ -125,7 +135,9 @@
       "tier": "schooler",
       "aliases": [
         "45 minute rope",
-        "two ropes puzzle"
+        "two ropes puzzle",
+        "Burning rope 45 minutes",
+        "Two ropes 45 min"
       ],
       "detail": "Light one 60-min uneven rope at both ends and the second at one end to measure 45 minutes."
     },
@@ -195,7 +207,8 @@
       "tier": "rare",
       "aliases": [
         "100 prisoners and a lightbulb",
-        "counter prisoner"
+        "counter prisoner",
+        "100 prisoners and a light bulb"
       ],
       "detail": "Designate one counter who turns the bulb off; every other prisoner turns it on once."
     },
@@ -321,6 +334,38 @@
         "12 balls"
       ],
       "detail": "Using ternary information theory (3³ = 27 outcomes), 3 balance weighings identify the odd coin and whether it's heavy or light!"
+    },
+    {
+      "canonical": "Josephus Problem",
+      "tier": "rare",
+      "detail": "Circle elimination puzzle with historical origins.",
+      "aliases": [
+        "Josephus permutation"
+      ]
+    },
+    {
+      "canonical": "Jealous Husbands Problem",
+      "tier": "rare",
+      "detail": "River crossing variant with three couples and constraints.",
+      "aliases": [
+        "Jealous husbands puzzle"
+      ]
+    },
+    {
+      "canonical": "Tower of Hanoi",
+      "tier": "schooler",
+      "detail": "Classic recursive disk-moving puzzle.",
+      "aliases": [
+        "Towers of Hanoi"
+      ]
+    },
+    {
+      "canonical": "Lion and Unicorn Puzzle",
+      "tier": "rare",
+      "detail": "Logic puzzle with characters making statements on different days.",
+      "aliases": [
+        "Lion and unicorn"
+      ]
     }
   ],
   "stripSuffixes": [

@@ -3,8 +3,8 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a named family or type of prime number",
-  "scopeNote": "Named classes of primes (twin primes, Mersenne primes, Fermat primes, Sophie Germain, Gaussian primes, etc.).",
-  "placeholder": "e.g. Mersenne prime or Twin prime",
+  "scopeNote": "Named classes and families of prime numbers.",
+  "placeholder": "Type a prime family…",
   "matchMode": "text",
   "stripSuffixes": [
     "primes",

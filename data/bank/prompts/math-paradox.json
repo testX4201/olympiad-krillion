@@ -3,8 +3,8 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a famous mathematical paradox or counterintuitive result",
-  "scopeNote": "Classic paradoxes in logic, probability, set theory, geometry, and game theory.",
-  "placeholder": "e.g. Monty Hall problem",
+  "scopeNote": "Classic paradoxes and counterintuitive results across logic, probability, set theory, geometry, and game theory.",
+  "placeholder": "Type a paradox…",
   "matchMode": "text",
   "stripSuffixes": [
     "paradox",

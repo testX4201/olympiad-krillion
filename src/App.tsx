@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+declare const __BUILD_TS__: string | undefined;
 import type { Meta, ProblemLookup, Prompt } from './engine/types';
 import { diveNumber, getDailyDive, getFeaturedClassicDive, getPackDive, getRandomDive, localToday } from './engine/daily';
 import { loadStats, recordDailyCompletion, recordDivePlayed, type KrillionStats } from './engine/storage';
@@ -39,14 +40,24 @@ export default function App() {
   const [roundInfo, setRoundInfo] = useState<{ current: number; total: number } | null>(null);
 
   useEffect(() => {
+    const onMove = (e: PointerEvent) => {
+      document.documentElement.style.setProperty('--mx', `${(e.clientX / window.innerWidth) * 100}%`);
+      document.documentElement.style.setProperty('--my', `${(e.clientY / window.innerHeight) * 100}%`);
+    };
+    window.addEventListener('pointermove', onMove, { passive: true });
+    return () => window.removeEventListener('pointermove', onMove);
+  }, []);
+
+  useEffect(() => {
     const u = new URLSearchParams(window.location.search).get('u');
     if (u !== null) {
       setTargetDepth(Math.max(0, Math.min(MAX_UNITS, Number(u) || 0)));
     }
+    const bust = `v=${typeof __BUILD_TS__ !== 'undefined' ? __BUILD_TS__ : ''}`;
     Promise.all([
-      fetch('data/prompts.json').then(r => r.json()),
-      fetch('data/problem_lookup.json').then(r => r.json()),
-      fetch('data/meta.json').then(r => r.json()),
+      fetch(`data/prompts.json?${bust}`, { cache: 'no-cache' }).then(r => r.json()),
+      fetch(`data/problem_lookup.json?${bust}`, { cache: 'no-cache' }).then(r => r.json()),
+      fetch(`data/meta.json?${bust}`, { cache: 'no-cache' }).then(r => r.json()),
     ]).then(([p, l, m]) => {
       setPrompts(p);
       setLookup(l);
@@ -168,6 +179,7 @@ export default function App() {
   }
 
   const playing = view.kind === 'play' ? roundInfo : null;
+  const showDepth = view.kind === 'play' || view.kind === 'summary';
   return (
     <div className={'app-shell' + (view.kind === 'play' && climbMoving ? ' travelling' : '')}>
       <ClimbScene target={targetDepth} onProgress={setDisplayDepth} plungePulse={plungePulse} plungePoints={plungePoints} celebration={view.kind === 'summary'} onMoving={setClimbMoving} />
@@ -178,8 +190,9 @@ export default function App() {
         onToggleMute={toggleMute}
         onHome={goHome}
         playing={playing}
+        showDepth={showDepth}
       />
-      <DepthRuler depth={displayDepth} />
+      {view.kind === 'play' && <DepthRuler depth={displayDepth} />}
       {content}
     </div>
   );

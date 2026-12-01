@@ -1,8 +1,8 @@
 {
   "id": "num-zuckerman",
   "title": "Write down a positive integer divisible by the product of its digits (Zuckerman number)",
-  "scopeNote": "No zero digits, and the product of its base-10 digits divides n (1..9, 11, 12, 15, 24, 36, 111, 112, 128, 132, 135, 144, …).",
-  "placeholder": "e.g. 12, 15, 24, 36, 128, 144...",
+  "scopeNote": "A positive integer with no zero digits such that the product of its base-10 digits divides the number.",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

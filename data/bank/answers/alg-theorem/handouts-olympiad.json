@@ -1,0 +1,265 @@
+[
+ {
+  "canonical": "Vornicu-Schur Inequality",
+  "tier": "deep_cut",
+  "detail": "Generalizes Schur via monotone linear forms; powerful for symmetric cyclic inequalities.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Vornicu-Schur",
+   "Schur-Vornicu"
+  ]
+ },
+ {
+  "canonical": "Carleman's Inequality",
+  "tier": "deep_cut",
+  "detail": "Geometric mean of partial sums bounded by e times sum.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Carleman Inequality"
+  ]
+ },
+ {
+  "canonical": "Schönemann's Criterion",
+  "tier": "deep_cut",
+  "detail": "Eisenstein after translating variable; irreducibility via shifted polynomial.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Schonemann criterion",
+   "Schönemann irreducibility criterion"
+  ]
+ },
+ {
+  "canonical": "Finite Differences Theorem",
+  "tier": "rare",
+  "detail": "nth differences annihilate degree-n polynomials; interpolation via differences.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "calculus of finite differences",
+   "finite difference theorem"
+  ]
+ },
+ {
+  "canonical": "Cauchy Functional Equation",
+  "tier": "schooler",
+  "detail": "Additive functions over reals are linear under regularity.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Cauchy equation",
+   "additive functional equation"
+  ]
+ },
+ {
+  "canonical": "Jensen's Functional Equation",
+  "tier": "schooler",
+  "detail": "Midpoint convex equality characterizes affine functions under regularity.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Jensen equation",
+   "Jensen functional equation"
+  ]
+ },
+ {
+  "canonical": "Pexider's Equation",
+  "tier": "rare",
+  "detail": "Generalized Cauchy equation with different functions on each side.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Pexider equation",
+   "Pexider functional equation"
+  ]
+ },
+ {
+  "canonical": "d'Alembert's Functional Equation",
+  "tier": "rare",
+  "detail": "Cosine-like equation solved by exponential or cosine functions.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "d'Alembert equation",
+   "cosine functional equation"
+  ]
+ },
+ {
+  "canonical": "Aczél's Functional Equation",
+  "tier": "deep_cut",
+  "detail": "Functional equation for symmetric operations; regularity yields associativity forms.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Aczel equation",
+   "Aczél functional equation"
+  ]
+ },
+ {
+  "canonical": "Roots of Unity Filter",
+  "tier": "rare",
+  "detail": "Averages roots-of-unity powers to extract coefficient residues.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "multisection"
+  ]
+ },
+ {
+  "canonical": "Fundamental Theorem of Symmetric Polynomials",
+  "tier": "schooler",
+  "detail": "Every symmetric polynomial is polynomial in elementary symmetric functions.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "symmetric polynomial theorem",
+   "FTSymmetric"
+  ]
+ },
+ {
+  "canonical": "Bézout's Theorem for Polynomials",
+  "tier": "plankton",
+  "detail": "Common root iff polynomials share nonconstant gcd.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Bezout theorem polynomials",
+   "Bézout polynomial theorem"
+  ]
+ },
+ {
+  "canonical": "Finite Calculus",
+  "tier": "rare",
+  "detail": "Discrete analog of derivative and integral for sums.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "discrete calculus",
+   "summation calculus"
+  ]
+ },
+ {
+  "canonical": "Generating Functions",
+  "tier": "schooler",
+  "detail": "Encode sequences as coefficients of formal power series.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "generating function",
+   "GF"
+  ]
+ },
+ {
+  "canonical": "Lagrange Multipliers",
+  "tier": "rare",
+  "detail": "Optimize under constraints using gradient multipliers.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Lagrange multiplier"
+  ]
+ },
+ {
+  "canonical": "Reverse Rearrangement",
+  "tier": "rare",
+  "detail": "Oppositely sorted pairings minimize or maximize sums.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "opposite rearrangement"
+  ]
+ },
+ {
+  "canonical": "SOS Algorithm",
+  "tier": "rare",
+  "detail": "Express inequality as sum of squares.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "SOS method",
+   "sum of squares"
+  ]
+ },
+ {
+  "canonical": "Mixing Variables",
+  "tier": "deep_cut",
+  "detail": "Reduce inequality variables by merging or smoothing.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "mixing variables method",
+   "MV"
+  ]
+ },
+ {
+  "canonical": "Ptolemy's Inequality",
+  "tier": "rare",
+  "detail": "Quadrilateral side/diagonal inequality.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Ptolemy"
+  ]
+ },
+ {
+  "canonical": "Binomial Theorem",
+  "tier": "plankton",
+  "detail": "Expand powers of binomials using binomial coefficients.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "binomial expansion"
+  ]
+ },
+ {
+  "canonical": "Mathematical Induction",
+  "tier": "plankton",
+  "detail": "Prove statements for all naturals via base and step.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "induction"
+  ]
+ },
+ {
+  "canonical": "Completeness of Reals",
+  "tier": "rare",
+  "detail": "Every nonempty bounded set has a supremum.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "supremum property",
+   "least upper bound"
+  ]
+ },
+ {
+  "canonical": "Estimating Sums",
+  "tier": "schooler",
+  "detail": "Bound sums by integral or term comparisons.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "sum estimation",
+   "bounding sums"
+  ]
+ },
+ {
+  "canonical": "Chebyshev Polynomials",
+  "tier": "rare",
+  "detail": "Extremal polynomials with cosine recurrence.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Chebyshev",
+   "T_n"
+  ]
+ },
+ {
+  "canonical": "Maclaurin's Inequalities",
+  "aliases": [
+   "Maclaurin's Inequality",
+   "Maclaurin Inequality"
+  ],
+  "tier": "schooler",
+  "detail": "Normalized elementary symmetric means decrease monotonically: S_1 >= S_2^(1/2) >= ... >= S_n^(1/n).",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Sophie Germain's Identity",
+  "aliases": [
+   "Sophie Germain Identity",
+   "Sophie Germain Factorization"
+  ],
+  "tier": "plankton",
+  "detail": "a^4 + 4b^4 = (a^2 + 2ab + 2b^2)(a^2 - 2ab + 2b^2).",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Vandermonde's Identity",
+  "aliases": [
+   "Vandermonde Identity",
+   "Vandermonde Convolution"
+  ],
+  "tier": "schooler",
+  "detail": "Sum of C(m, k)C(n, r-k) equals C(m+n, r).",
+  "source": "handout:olympiad-archive"
+ }
+]

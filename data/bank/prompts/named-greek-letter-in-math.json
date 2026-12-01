@@ -1,8 +1,8 @@
 {
   "id": "named-greek-letter-in-math",
   "title": "Name a Greek letter used in mathematics",
-  "scopeNote": "Any of the 24 standard Greek letters (or archaic Greek letters like Digamma/Koppa) used as math symbols.",
-  "placeholder": "e.g. Pi, Theta, Sigma, Lambda...",
+  "scopeNote": "Any standard or archaic Greek letter used as a math symbol.",
+  "placeholder": "Type a Greek letter…",
   "pack": "culture",
   "dailySlot": "culture",
   "answers": [

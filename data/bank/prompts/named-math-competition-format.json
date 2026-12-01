@@ -1,8 +1,8 @@
 {
   "id": "named-math-competition-format",
   "title": "Name a math competition round, format, or scoring style",
-  "scopeNote": "Classic contest formats & rounds from IMO, AMC/AIME, MATHCOUNTS, ARML, HMMT, and Tournament of Towns.",
-  "placeholder": "e.g. Guts Round, Countdown Round, Power Round, Relay...",
+  "scopeNote": "Classic contest rounds, formats, and scoring styles from major international and national math competitions.",
+  "placeholder": "Type a competition round or format…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

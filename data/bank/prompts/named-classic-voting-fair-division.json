@@ -1,9 +1,9 @@
 {
   "id": "named-classic-voting-fair-division",
   "title": "Name a classic voting theory, fair division, or social choice concept",
-  "scopeNote": "Voting systems, paradoxes, impossibility theorems, apportionment methods, or cake-cutting / fair division protocols.",
+  "scopeNote": "Voting systems, paradoxes, impossibility theorems, apportionment methods, or cake-cutting and fair division protocols.",
   "sourceLabel": "Curated social choice & fair division bank",
-  "placeholder": "e.g. Arrow's Impossibility Theorem",
+  "placeholder": "Type a voting or fair division concept…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

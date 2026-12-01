@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a famous unsolved problem in mathematics",
-  "scopeNote": "Open problems in math (Riemann Hypothesis, Goldbach, Twin Primes, Collatz, P vs NP, Moving Sofa, Odd Perfect Numbers, etc.).",
-  "placeholder": "e.g. Goldbach Conjecture or Collatz",
+  "scopeNote": "Well-known open problems in mathematics that remain unresolved.",
+  "placeholder": "Type an open problem…",
   "matchMode": "text",
   "sourceLabel": "Open Problems in Mathematics",
   "answers": [

@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Write down a number that is a sum of two positive squares in two ways",
   "scopeNote": "An integer n = a^2 + b^2 = c^2 + d^2 in at least two distinct unordered ways (positive squares, up to 10^12).",
-  "placeholder": "e.g. 50 or 65",
+  "placeholder": "Type a number…",
   "matchMode": "number",
   "rule": "two_squares_twice",
   "sourceLabel": "Computed two-squares decomposition",

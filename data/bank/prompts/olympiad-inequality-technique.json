@@ -1,8 +1,8 @@
 {
   "id": "olympiad-inequality-technique",
   "title": "Name a classic technique or substitution for olympiad inequalities",
-  "scopeNote": "From AM-GM, Cauchy-Schwarz, and Ravi Substitution to Homogenization, Smoothing, Tangent Line, SOS, u-v-w, and Buffalo Way.",
-  "placeholder": "e.g. AM-GM, Cauchy-Schwarz, Ravi Substitution, Homogenization...",
+  "scopeNote": "A classic technique or substitution used to solve olympiad inequalities.",
+  "placeholder": "Type a technique…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",
@@ -30,7 +30,8 @@
       "tier": "too_clever",
       "aliases": [
         "engel form",
-        "cauchy engel form"
+        "cauchy engel form",
+        "Cauchy Engel"
       ],
       "detail": "∑ a_i²/b_i ≥ (∑ a_i)² / (∑ b_i)."
     },
@@ -81,7 +82,8 @@
       "canonical": "Chebyshev's Inequality",
       "tier": "schooler",
       "aliases": [
-        "chebyshev's sum inequality"
+        "chebyshev's sum inequality",
+        "Chebyshev"
       ],
       "detail": "Same-sorted arrays satisfy n ∑ a_i b_i ≥ (∑ a_i)(∑ b_i)."
     },
@@ -90,7 +92,8 @@
       "tier": "too_clever",
       "aliases": [
         "qm-am-gm-hm",
-        "power mean"
+        "power mean",
+        "QM-AM"
       ],
       "detail": "M_p(x) ≥ M_q(x) whenever p ≥ q."
     },
@@ -117,7 +120,8 @@
       "tier": "schooler",
       "aliases": [
         "ravi sub",
-        "a = y + z"
+        "a = y + z",
+        "triangle sub"
       ],
       "detail": "Substitute a = y + z, b = z + x, c = x + y to remove the triangle inequality constraint!"
     },
@@ -134,7 +138,9 @@
       "canonical": "Tangent Line Method",
       "tier": "schooler",
       "aliases": [
-        "tangent line trick"
+        "tangent line trick",
+        "tangent line",
+        "TL"
       ],
       "detail": "Prove f(x) ≥ mx + b tangent at the equality point, then sum over all variables!"
     },
@@ -206,7 +212,9 @@
       "tier": "too_clever",
       "aliases": [
         "a = x/y",
-        "x/y y/z z/x"
+        "x/y y/z z/x",
+        "substitution a=x/y",
+        "x=a/(a+b)"
       ],
       "detail": "When abc = 1, substitute a = x/y, b = y/z, c = z/x to eliminate the constraint!"
     },
@@ -214,7 +222,8 @@
       "canonical": "pqr Method",
       "tier": "rare",
       "aliases": [
-        "pqr"
+        "pqr",
+        "p-q-r"
       ],
       "detail": "Express symmetric 3-variable inequalities in p = a+b+c, q = ab+bc+ca, r = abc + Schur!"
     },
@@ -276,7 +285,8 @@
       "aliases": [
         "n-1 equal variables principle",
         "ev theorem",
-        "n-1 ev"
+        "n-1 ev",
+        "n-1 trick"
       ],
       "detail": "Vasile Cirtoaje's theorem: symmetric extrema under fixed sum & sum of squares occur with n − 1 variables equal!"
     },

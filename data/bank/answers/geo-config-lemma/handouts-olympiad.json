@@ -1,0 +1,375 @@
+[
+ {
+  "canonical": "Dual of Desargues Involution Theorem",
+  "tier": "deep_cut",
+  "detail": "Projective dual of DIT; lines from a point to a quadrilateral and conic form an involution.",
+  "source": "handout:Desargues Involution Theorem v2 by MarkBcc168",
+  "aliases": [
+   "DDIT",
+   "Dual Desargues Involution Theorem",
+   "Dual of DIT",
+   "Dual DIT"
+  ]
+ },
+ {
+  "canonical": "Brokard's Theorem",
+  "tier": "rare",
+  "detail": "A triangle and its orthic axis produce a conic with notable pole-polar relations.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Brocard theorem",
+   "Brokard theorem"
+  ]
+ },
+ {
+  "canonical": "Harmonic Bundle Lemma",
+  "tier": "rare",
+  "detail": "A harmonic quadruple of lines cuts every transversal in a harmonic quadruple.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "harmonic pencil lemma"
+  ]
+ },
+ {
+  "canonical": "Harmonic Quadrilateral Lemma",
+  "tier": "rare",
+  "detail": "A complete quadrilateral yields harmonic cross-ratios on diagonal lines.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "harmonic quadrilateral"
+  ]
+ },
+ {
+  "canonical": "Cross-Ratio Invariance",
+  "tier": "schooler",
+  "detail": "Projective transformations preserve cross-ratio of four collinear or concurrent objects.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "projective invariance of cross-ratio"
+  ]
+ },
+ {
+  "canonical": "Pappus's Hexagon Theorem",
+  "tier": "schooler",
+  "detail": "Two triples on two lines yield three collinear intersection points.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Pappus theorem",
+   "Pappus hexagon"
+  ]
+ },
+ {
+  "canonical": "Complete Quadrilateral Miquel Point",
+  "tier": "rare",
+  "detail": "Four triangles from a complete quadrilateral share a common Miquel point.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Miquel point of complete quadrilateral"
+  ]
+ },
+ {
+  "canonical": "Aubert Line",
+  "tier": "deep_cut",
+  "detail": "Orthocenters of four triangles in a complete quadrilateral are collinear.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Aubert line theorem"
+  ]
+ },
+ {
+  "canonical": "Linearity of Cross-Ratio",
+  "tier": "deep_cut",
+  "detail": "Cross-ratio varies linearly when one point moves along a projective line.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "moving points cross-ratio"
+  ]
+ },
+ {
+  "canonical": "Projective Duality",
+  "tier": "schooler",
+  "detail": "Points and lines interchange in projective plane statements.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "duality principle"
+  ]
+ },
+ {
+  "canonical": "Degenerate Conic / Pascal on 5 Points",
+  "tier": "deep_cut",
+  "detail": "Pascal applied to a degenerate conic gives a five-point collinearity criterion.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Pascal five-point degenerate conic"
+  ]
+ },
+ {
+  "canonical": "Sawayama-Thébault Theorem",
+  "tier": "deep_cut",
+  "detail": "Cevian point yields tangent circles with collinear centers.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Sawayama-Thebault",
+   "Sawayama Thébault",
+   "Sawayama-Thebault Theorem"
+  ]
+ },
+ {
+  "canonical": "Thébault's Theorem",
+  "tier": "rare",
+  "detail": "Three circles and cevian tangency imply collinearity of centers.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Thebault Theorem",
+   "Thébault Theorem",
+   "Thebault"
+  ]
+ },
+ {
+  "canonical": "Haruki's Lemma",
+  "tier": "rare",
+  "detail": "Chord intersection ratios in two circles with common chord.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Haruki Lemma",
+   "Haruki"
+  ]
+ },
+ {
+  "canonical": "Archimedes' Lemma",
+  "tier": "schooler",
+  "detail": "Arbelos twin circles; tangent lengths and radii relations.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Archimedes Twin",
+   "Archimedes"
+  ]
+ },
+ {
+  "canonical": "Anchor Point Lemma",
+  "tier": "deep_cut",
+  "detail": "Fixed point under spiral similarities in cyclic quadrilateral configuration.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Anchor Point",
+   "Anchor Lemma",
+   "Anchor"
+  ]
+ },
+ {
+  "canonical": "Gliding Principle",
+  "tier": "rare",
+  "detail": "Move a point along a line preserving cyclic or angle conditions.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Gliding",
+   "Gliding Lemma",
+   "Gliding Principle Lemma"
+  ]
+ },
+ {
+  "canonical": "Carnot's Theorem",
+  "tier": "rare",
+  "detail": "Perpendiculars from point to triangle sides; signed sum relation.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Carnot theorem",
+   "Carnot"
+  ]
+ },
+ {
+  "canonical": "Morley's Trisector Theorem",
+  "tier": "rare",
+  "detail": "Adjacent angle trisectors meet forming equilateral triangle.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Morley theorem",
+   "Morley's theorem",
+   "Morley trisector"
+  ]
+ },
+ {
+  "canonical": "Vecten Point",
+  "tier": "deep_cut",
+  "detail": "Common point for squares erected on triangle sides.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Vecten"
+  ]
+ },
+ {
+  "canonical": "Viviani's Theorem",
+  "tier": "schooler",
+  "detail": "Point inside equilateral: perpendicular distances sum to altitude.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Viviani theorem",
+   "Viviani"
+  ]
+ },
+ {
+  "canonical": "Steiner-Lehmus Theorem",
+  "tier": "schooler",
+  "detail": "Two equal angle bisectors imply isosceles triangle.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Steiner-Lehmus"
+  ]
+ },
+ {
+  "canonical": "Euler-Poncelet Theorem",
+  "tier": "deep_cut",
+  "detail": "Triangle identity relating circumradius, side lengths, and orthocenter distance.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Euler-Poncelet"
+  ]
+ },
+ {
+  "canonical": "Anti-Steiner Point",
+  "tier": "deep_cut",
+  "detail": "Reflection of point over sides lies on circumcircle; concurrence point.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Anti-Steiner"
+  ]
+ },
+ {
+  "canonical": "Neuberg-Mineur Circle",
+  "tier": "krillion",
+  "detail": "Circle through projections associated with a point and its isogonal conjugate.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Neuberg-Mineur"
+  ]
+ },
+ {
+  "canonical": "Sharygin Triangle",
+  "tier": "deep_cut",
+  "detail": "Cevian triangle variant associated with Sharygin's geometry lemma.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Sharygin"
+  ]
+ },
+ {
+  "canonical": "Protasov's Lemma",
+  "tier": "krillion",
+  "detail": "Lemma on perpendiculars and cyclic quadrilaterals in triangle configuration.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Protasov lemma",
+   "Protasov"
+  ]
+ },
+ {
+  "canonical": "Emelyanov's Theorem",
+  "tier": "krillion",
+  "detail": "Triangle circle theorem involving isogonal lines and circumcircle.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Emelyanov theorem",
+   "Emelyanov"
+  ]
+ },
+ {
+  "canonical": "Monge-D'Alembert Theorem",
+  "tier": "rare",
+  "detail": "Three external/internal homothety centers of circles are collinear.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Monge d'Alembert"
+  ]
+ },
+ {
+  "canonical": "Homothety of Circles",
+  "tier": "schooler",
+  "detail": "Two nonconcentric circles have two homothety centers.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Circle homothety",
+   "Homothety centers circles"
+  ]
+ },
+ {
+  "canonical": "Cotangent Trick",
+  "tier": "too_clever",
+  "detail": "Use cotangent identities to transform angle relations.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "cot trick"
+  ]
+ },
+ {
+  "canonical": "Apollonian Circles",
+  "tier": "rare",
+  "detail": "Coaxal circle family defined by distance ratios to two fixed points.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Apollonius circles"
+  ]
+ },
+ {
+  "canonical": "Desargues' Theorem",
+  "tier": "schooler",
+  "detail": "Perspective triangles have collinear intersections of corresponding sides.",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Lemoine Point",
+  "tier": "rare",
+  "detail": "Intersection of symmedians; isogonal conjugate of centroid.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Symmedian point"
+  ]
+ },
+ {
+  "canonical": "Napoleon Point",
+  "tier": "rare",
+  "detail": "Perspector of equilateral triangles erected on triangle sides.",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Circular Inversion",
+  "aliases": [
+   "Inversion",
+   "Circle Inversion",
+   "Inversion in a Circle"
+  ],
+  "tier": "plankton",
+  "detail": "Reflection through a circle mapping P to P' with OP * OP' = R^2.",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Homothety",
+  "aliases": [
+   "Homothety and center of homothety",
+   "Dilation",
+   "Central Similarity"
+  ],
+  "tier": "plankton",
+  "detail": "Scaling transformation from a center preserving parallelism and ratios.",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Carnot's Theorem on Perpendiculars",
+  "aliases": [
+   "Carnot's Theorem for Triangles",
+   "Carnot's Criterion"
+  ],
+  "tier": "rare",
+  "detail": "Perpendiculars from points on sides of a triangle concur iff alternating squared segments sum equally.",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Erdős-Mordell Inequality",
+  "aliases": [
+   "Erdos-Mordell Inequality",
+   "Erdős–Mordell inequality"
+  ],
+  "tier": "rare",
+  "detail": "For any interior point P of a triangle, PA + PB + PC >= 2(d_a + d_b + d_c).",
+  "source": "handout:olympiad-archive"
+ }
+]

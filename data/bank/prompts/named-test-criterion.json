@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named mathematical test or criterion",
-  "scopeNote": "Convergence tests, primality tests, irreducibility criteria, and divisibility/number-theory criteria.",
-  "placeholder": "e.g. Eisenstein's criterion or Ratio test",
+  "scopeNote": "Convergence tests, primality tests, irreducibility criteria, and divisibility criteria.",
+  "placeholder": "Type a test or criterion…",
   "matchMode": "text",
   "stripSuffixes": [
     "test",

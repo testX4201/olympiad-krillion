@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Write down a squarefree number",
   "scopeNote": "A positive integer not divisible by the square of any prime (up to 10^12). More distinct prime factors score higher.",
-  "placeholder": "e.g. 30 or 210",
+  "placeholder": "Type a number…",
   "matchMode": "number",
   "rule": "squarefree",
   "sourceLabel": "Computed factorization",

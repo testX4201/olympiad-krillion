@@ -3,8 +3,8 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a major mathematics prize or award",
-  "scopeNote": "International and major national prizes in mathematics (Fields, Abel, Wolf, Clay, Breakthrough, etc.).",
-  "placeholder": "e.g. Fields Medal or Abel Prize",
+  "scopeNote": "International and major national prizes in mathematics.",
+  "placeholder": "Type a prize name…",
   "matchMode": "text",
   "stripSuffixes": [
     "prize",

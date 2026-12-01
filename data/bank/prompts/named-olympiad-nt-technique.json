@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name an olympiad number theory technique or tool",
-  "scopeNote": "Go-to olympiad NT tools (modular arithmetic, FLT, CRT, LTE, Vieta jumping, infinite descent, order mod n, quadratic reciprocity, Zsigmondy, p-adic valuation, etc.).",
-  "placeholder": "e.g. Lifting the exponent or Infinite descent",
+  "scopeNote": "Go-to olympiad number theory techniques and tools.",
+  "placeholder": "Type a number theory technique…",
   "matchMode": "text",
   "sourceLabel": "Olympiad Number Theory",
   "answers": [
@@ -14,7 +14,8 @@
       "detail": "Working with remainders modulo m (especially mod 2, 3, 4, 8, 9).",
       "aliases": [
         "Mods",
-        "Congruences"
+        "Congruences",
+        "mod n"
       ]
     },
     {
@@ -55,7 +56,9 @@
       "canonical": "Infinite Descent",
       "tier": "too_clever",
       "detail": "Fermat's minimal-solution contradiction method.",
-      "aliases": []
+      "aliases": [
+        "descent"
+      ]
     },
     {
       "canonical": "Bounding",
@@ -105,14 +108,17 @@
       "detail": "Tracking v_p(n), the highest power of prime p dividing n.",
       "aliases": [
         "Valuation",
-        "v_p"
+        "v_p",
+        "vp(n)"
       ]
     },
     {
       "canonical": "Bézout's Identity",
       "tier": "schooler",
       "detail": "ax + by = gcd(a, b) has integer solutions.",
-      "aliases": []
+      "aliases": [
+        "Bézout"
+      ]
     },
     {
       "canonical": "Legendre's Formula",
@@ -184,19 +190,25 @@
       "canonical": "Kummer's Theorem",
       "tier": "krillion",
       "detail": "v_p(C(m+n, m)) equals the number of carries adding m and n in base p.",
-      "aliases": []
+      "aliases": [
+        "Kummer"
+      ]
     },
     {
       "canonical": "Dirichlet's Theorem on Primes",
       "tier": "krillion",
       "detail": "Infinitely many primes in any coprime arithmetic progression a + kd.",
-      "aliases": []
+      "aliases": [
+        "Dirichlet"
+      ]
     },
     {
       "canonical": "Chebotarev Density Theorem",
       "tier": "krillion",
       "detail": "Analytic generalization of Frobenius / primes splitting in polynomial extensions.",
-      "aliases": []
+      "aliases": [
+        "Chebotarev"
+      ]
     },
     {
       "canonical": "Divisibility",
@@ -289,7 +301,8 @@
       "canonical": "Quadratic Residues",
       "tier": "too_clever",
       "aliases": [
-        "legendre symbol"
+        "legendre symbol",
+        "QRs mod p"
       ],
       "detail": "Prove a prime p | x² + d must satisfy (−d / p) = +1!"
     },
@@ -412,7 +425,8 @@
       "canonical": "Wolstenholme's Theorem",
       "tier": "krillion",
       "aliases": [
-        "c(2p-1, p-1) = 1 mod p^3"
+        "c(2p-1, p-1) = 1 mod p^3",
+        "Wolstenholme"
       ],
       "detail": "For every prime p ≥ 5, the numerator of H_{p−1} = 1 + 1/2 + … + 1/(p−1) is divisible by p²!"
     },
@@ -461,6 +475,38 @@
         "primitive roots"
       ],
       "detail": "Generator g of (ℤ/pℤ)* turning multiplicative congruences into additive exponent congruences!"
+    },
+    {
+      "canonical": "Gauss's Lemma",
+      "tier": "rare",
+      "detail": "Relates Legendre symbol to count of residues in half-range",
+      "aliases": [
+        "Gauss's lemma on quadratic residues"
+      ]
+    },
+    {
+      "canonical": "Continued Fractions",
+      "tier": "rare",
+      "detail": "Best rational approximations; solves Pell and Diophantine problems",
+      "aliases": [
+        "CF"
+      ]
+    },
+    {
+      "canonical": "Well-Ordering Principle",
+      "tier": "schooler",
+      "detail": "Every nonempty set of positive integers has a least element",
+      "aliases": [
+        "well-ordering"
+      ]
+    },
+    {
+      "canonical": "Extreme Principle",
+      "tier": "rare",
+      "detail": "Choose extremal object to derive contradiction or structure",
+      "aliases": [
+        "extremal principle"
+      ]
     }
   ],
   "stripSuffixes": [

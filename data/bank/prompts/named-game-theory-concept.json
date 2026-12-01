@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a game theory concept, paradox, or theorem",
-  "scopeNote": "Economic and combinatorial game theory (Nash equilibrium, Prisoner's Dilemma, zero-sum game, minimax, strategy stealing, Sprague-Grundy, Arrow's theorem, etc.).",
-  "placeholder": "e.g. Nash equilibrium or Prisoner's dilemma",
+  "scopeNote": "Concepts, paradoxes, and theorems from economic and combinatorial game theory.",
+  "placeholder": "Type a game theory concept…",
   "matchMode": "text",
   "sourceLabel": "Game Theory",
   "answers": [

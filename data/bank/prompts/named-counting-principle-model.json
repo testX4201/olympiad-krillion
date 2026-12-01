@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a counting principle, combinatorial model, or enumeration method",
-  "scopeNote": "Core counting tools in combinatorics (pigeonhole, inclusion-exclusion, stars and bars, bijection, double counting, Burnside's lemma, derangements, etc.).",
-  "placeholder": "e.g. Stars and bars or Double counting",
+  "scopeNote": "Core counting tools and enumeration methods in combinatorics.",
+  "placeholder": "Type a counting principle…",
   "matchMode": "text",
   "sourceLabel": "Enumerative Combinatorics",
   "answers": [

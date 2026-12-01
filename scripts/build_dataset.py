@@ -437,6 +437,7 @@ LEGENDS = {  # canonical DB name -> tier, aliases
     "Allen Liu": "too_clever", "Tiankai Liu": "too_clever", "Vladimir Barzov": "too_clever",
     "Oleg Gol'berg": "too_clever", "Noam Elkies": "too_clever", "Kiran Kedlaya": "too_clever",
     "Ravi Vakil": "too_clever",
+    "Kevin Mark Buzzard": "too_clever", "L\u00e1szl\u00f3 Babai": "too_clever", "Yufei Zhao": "too_clever",
 }
 EXTRA_ALIASES = {
     "Grigorij Perelman": ["Grigori Perelman", "Perelman", "Grisha Perelman"],
@@ -446,6 +447,8 @@ EXTRA_ALIASES = {
     "Vincent Lafforgue": ["V. Lafforgue", "Lafforgue"],
     "Artur \u00c1vila Cordeiro de Melo": ["Artur Avila", "Avila", "Artur \u00c1vila"],
     "Zhuo Qun (Alex) Song": ["Alex Song", "Zhuo Qun Song"],
+    "Kevin Mark Buzzard": ["Kevin Buzzard", "Buzzard"],
+    "L\u00e1szl\u00f3 Babai": ["Laszlo Babai", "Babai"],
 }
 LEGEND_NOTES = {
     "Terence Tao": "Youngest-ever IMO gold medalist (age 12); Fields Medal 2006",
@@ -464,6 +467,9 @@ LEGEND_NOTES = {
     "Lisa Sauermann": "Perfect 42/42 in 2008",
     "Ciprian Manolescu": "Perfect 42/42 in all three of his IMOs \u2014 the only three-time perfect scorer",
     "Christian Reiher": "Solved the legendary IMO 1988 P6 as a contestant",
+    "Kevin Mark Buzzard": "Imperial College professor & Lean Xena Project leader",
+    "L\u00e1szl\u00f3 Babai": "G\u00f6del Prize laureate; quasipolynomial graph isomorphism algorithm",
+    "Yufei Zhao": "MIT professor, US IMO coach & Graph Theory and Additive Combinatorics author",
 }
 golds = {pid: p for pid, p in people.items() if p["g"] >= 1}
 print(f"Unique gold medalists: {len(golds)}")
@@ -1058,10 +1064,10 @@ def imosl_hunter(pid, title, scope, placeholder, subj_prefix, pattern, highlight
     print(f"{pid}: {len(hits)} matches, tiers {sorted({a['tier'] for a in hits})}")
     add_prompt(dict(
         id=pid, pack="problem_hunter",
-        dailySlot="imosl_hunter" if "geo" in pid or pid == "imosl-geo-orthocenter" else "problem_hunter_2",
+        dailySlot="problem_hunter_2",
         title=title, scopeNote=scope, placeholder=placeholder,
         matchMode="imosl_code", highlightTerm=highlight,
-        featuredClassic=(pid == "imosl-geo-orthocenter"),
+        featuredClassic=False,
         sourceLabel="IMO Shortlist (2006\u20132023)", answers=hits))
 
 imosl_hunter("imosl-geo-orthocenter",
@@ -1383,6 +1389,72 @@ for p in PROMPTS:
     if p["matchMode"] in ("imosl_code", "usamo_code", "imo_code"):
         ensure_coverage(p)
 
+# ---------------------------------------------------------------- IMO statement word frequency prompt
+def build_imo_statement_word_prompt():
+    from collections import defaultdict
+    COMMON_2 = {
+        "in", "on", "of", "to", "is", "be", "at", "by", "or", "an", "as",
+        "if", "we", "no", "so", "up", "do", "go", "it", "he", "us", "me",
+        "my", "ok", "pi", "am",
+    }
+    word_probs = defaultdict(list)
+    for (y, num), r in sorted(imo_rows.items()):
+        text = r.get("problem", "")
+        if not text:
+            continue
+        no_math = re.sub(r"\$\$.*?\$\$", " ", text, flags=re.S)
+        no_math = re.sub(r"\\\[.*?\\\]", " ", no_math, flags=re.S)
+        no_math = re.sub(r"\$.*?\$", " ", no_math, flags=re.S)
+        no_math = re.sub(r"\\[a-zA-Z]+", " ", no_math)
+        seen_here = set()
+        for w in re.findall(r"[A-Za-z]+", no_math):
+            wl = w.lower()
+            if len(wl) == 1:
+                continue
+            if len(wl) == 2 and wl not in COMMON_2:
+                continue
+            if w.isupper() and len(w) <= 6 and wl not in {"imo", "gcd", "lcm"}:
+                continue
+            if wl not in seen_here:
+                seen_here.add(wl)
+                word_probs[wl].append((y, num))
+    ans_list = []
+    for wl, probs in sorted(word_probs.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        cnt = len(probs)
+        if cnt >= 40:
+            tier = "plankton"
+        elif cnt >= 12:
+            tier = "schooler"
+        elif cnt >= 4:
+            tier = "rare"
+        elif cnt >= 2:
+            tier = "deep_cut"
+        else:
+            tier = "krillion"
+        if cnt == 1:
+            y, num = probs[0]
+            detail = f"Appears in 1 IMO problem (IMO {y} P{num})"
+        elif cnt <= 3:
+            sample = ", ".join(f"IMO {y} P{num}" for y, num in probs[:3])
+            detail = f"Appears in {cnt} IMO problems ({sample})"
+        else:
+            detail = f"Appears in {cnt} IMO problem statements"
+        ans_list.append(dict(canonical=wl, tier=tier, detail=detail))
+    return dict(
+        id="imo-statement-word",
+        pack="imo_lore",
+        dailySlot="imo_history",
+        title="Name a word that appears in an IMO problem statement",
+        scopeNote="Any English word from official IMO statements (1959–2025). Scored by rarity across problems.",
+        placeholder="Your guess…",
+        matchMode="text",
+        featuredClassic=False,
+        sourceLabel="Official IMO problem statements (1959–2025)",
+        answers=ans_list,
+    )
+
+add_prompt(build_imo_statement_word_prompt())
+
 # ---------------------------------------------------------------- auto short aliases for text prompts
 def auto_aliases(prompt):
     suffixes = [s.lower() for s in prompt.get("stripSuffixes", [])]
@@ -1432,16 +1504,84 @@ if overlay_path.exists():
     except Exception as ex:
         print(f"WARN: discord_custom.json failed to merge: {ex}")
 
+# ---------------------------------------------------------------- DeepSeek swarm verified additions
+swarm_path = ROOT / "data" / "bank" / "swarm-additions.json"
+if swarm_path.exists():
+    swarm_data = json.load(open(swarm_path))
+    pmap_tmp = {p["id"]: p for p in PROMPTS}
+    for pid, al_list in swarm_data.get("aliases", {}).items():
+        p = pmap_tmp.get(pid)
+        if not p:
+            continue
+        used = {norm(a["canonical"]) for a in p["answers"]}
+        for a in p["answers"]:
+            used.update(norm(x) for x in a.get("aliases", []))
+        by_canon = {a["canonical"]: a for a in p["answers"]}
+        for item in al_list:
+            c, al = item["canonical"], item["alias"]
+            nal = norm(al)
+            if c in by_canon and nal and nal not in used:
+                by_canon[c].setdefault("aliases", []).append(al)
+                used.add(nal)
+    for pid, nw_list in swarm_data.get("newAnswers", {}).items():
+        p = pmap_tmp.get(pid)
+        if not p:
+            continue
+        used = {norm(a["canonical"]) for a in p["answers"]}
+        for a in p["answers"]:
+            used.update(norm(x) for x in a.get("aliases", []))
+        for idx_s, item in enumerate(nw_list):
+            nc = norm(item["canonical"])
+            if not nc or nc in used:
+                continue
+            clean_al = []
+            for x in item.get("aliases", []):
+                nx = norm(x)
+                if nx and nx != nc and nx not in used:
+                    clean_al.append(x)
+                    used.add(nx)
+            ans_obj = dict(id=f"swarm-{pid}-{idx_s}", canonical=item["canonical"], tier=item["tier"])
+            if item.get("detail"):
+                ans_obj["detail"] = item["detail"]
+            if clean_al:
+                ans_obj["aliases"] = clean_al
+            p["answers"].append(ans_obj)
+            used.add(nc)
+
+# Rebalance daily slots: broad theorem/inequality prompts fill `broad_theorem` instead of a second problem-hunter slot
+for p in PROMPTS:
+    if p.get("pack") == "theorems" and p.get("dailySlot") == "theory":
+        p["dailySlot"] = "broad_theorem"
+    elif p.get("dailySlot") == "imosl_hunter":
+        p["dailySlot"] = "problem_hunter_2"
+
+# Reduce `too_clever` frequency so it behaves like a rare "smartass trap" rather than a common penalty tier
+KEEP_TOO_CLEVER = {
+    "geo-theorem", "alg-theorem", "combo-theorem", "nt-theorem",
+    "cauchy-fe", "named-inequality", "oly-slang-degen",
+    "imo-gold-medalist", "imo-perfect-scorer", "imo-multi-gold",
+    "famous-geometric-construction", "famous-olympiad-problem",
+    "imo-problem-characters", "famous-special-integer",
+}
+for p in PROMPTS:
+    if p.get("matchMode") == "number":
+        continue
+    if p["id"] not in KEEP_TOO_CLEVER:
+        for a in p["answers"]:
+            if a["tier"] == "too_clever":
+                a["tier"] = "schooler"
+
 # ---------------------------------------------------------------- assertions
 fails = []
 warns = []
 feat = [p["id"] for p in PROMPTS if p.get("featuredClassic")]
 if len(feat) != 7:
     fails.append(f"featuredClassic count is {len(feat)} ({feat}), expected 7")
-expect_feat = {"geo-theorem","cauchy-fe","imo-host-year","imo-gold-medalist","imosl-geo-orthocenter","imo-hard-problems","oly-slang-degen"}
+expect_feat = {"geo-theorem","named-inequality","cauchy-fe","imo-host-year","imo-gold-medalist","imo-hard-problems","oly-slang-degen"}
 if set(feat) != expect_feat:
     fails.append(f"featuredClassic set mismatch: {sorted(set(feat) ^ expect_feat)}")
 
+CORE_TIERS = ["plankton", "schooler", "rare", "deep_cut", "krillion"]
 for p in PROMPTS:
     n = len(p["answers"])
     if n < 10:
@@ -1449,7 +1589,7 @@ for p in PROMPTS:
     tiers = {a["tier"] for a in p["answers"]}
     if "krillion" not in tiers:
         fails.append(f"{p['id']}: no krillion answer")
-    missing = [t for t in TIERS if t not in tiers]
+    missing = [t for t in CORE_TIERS if t not in tiers]
     if missing:
         if p["id"] in ("imo-team-first", "imo-special-prize", "imo-perfect-scorer"):
             warns.append(f"{p['id']}: small factual set missing tiers {missing}")
@@ -1540,6 +1680,16 @@ meta = {
         "Curated Olympiad Bank \u2014 hand-written theorems, theory & culture prompts",
     ],
 }
+_overrides_path = bank.BANK / "prompt_text_overrides.json"
+if _overrides_path.exists():
+    _text_overrides = json.loads(_overrides_path.read_text())
+    for _p in PROMPTS:
+        _ov = _text_overrides.get(_p["id"])
+        if _ov:
+            for _k in ("title", "scopeNote", "placeholder"):
+                if _k in _ov and isinstance(_ov[_k], str):
+                    _p[_k] = _ov[_k]
+
 with open(OUT / "prompts.json", "w") as f:
     json.dump(PROMPTS, f, ensure_ascii=False, separators=(",", ":"))
 with open(OUT / "problem_lookup.json", "w") as f:

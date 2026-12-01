@@ -1,8 +1,8 @@
 {
   "id": "named-classic-olympiad-shorthand",
   "title": "Name a classic math or olympiad shorthand, abbreviation, or proof acronym",
-  "scopeNote": "Everyday proof & contest acronyms (e.g. WLOG, QED, IFF, LHS, RHS, WTS, BWOC, PHP, PIE, FLT, CRT, LTE, PoP, FE, TFAE, CPCTC).",
-  "placeholder": "e.g. WLOG, QED, IFF, LHS, RHS, PHP, PIE, FLT, CRT, LTE, PoP...",
+  "scopeNote": "Common abbreviations and acronyms used in math proofs and contests.",
+  "placeholder": "Type an abbreviation or acronym…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

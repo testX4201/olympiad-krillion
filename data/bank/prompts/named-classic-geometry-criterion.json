@@ -1,8 +1,8 @@
 {
   "id": "named-classic-geometry-criterion",
   "title": "Name a classic triangle congruence, similarity, or geometric criterion",
-  "scopeNote": "Core proof criteria in geometry (e.g. SSS, SAS, ASA, AAS, HL/RHS, AA Similarity, Cyclic Quad Criterion, Ceva's Converse, Menelaus's Converse).",
-  "placeholder": "e.g. SSS, SAS, ASA, AAS, HL, AA Similarity, Ceva's Converse...",
+  "scopeNote": "Core proof criteria in geometry.",
+  "placeholder": "Type a geometry criterion…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

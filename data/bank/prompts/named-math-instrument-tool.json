@@ -3,15 +3,18 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a physical mathematical instrument, drawing tool, or device",
-  "scopeNote": "Classic physical math/geometry tools and calculating devices (compass, straightedge, abacus, slide rule, protractor, Hagoromo chalk, Galton board, etc.).",
-  "placeholder": "e.g. Compass or Slide rule",
+  "scopeNote": "Classic physical math and geometry tools and calculating devices.",
+  "placeholder": "Type a mathematical instrument or tool…",
   "matchMode": "text",
   "sourceLabel": "Mathematical Instruments",
   "answers": [
     {
       "canonical": "Compass",
       "tier": "plankton",
-      "detail": "Euclidean circle-drawing instrument."
+      "detail": "Euclidean circle-drawing instrument.",
+      "aliases": [
+        "drafting compass"
+      ]
     },
     {
       "canonical": "Ruler",
@@ -31,7 +34,11 @@
     {
       "canonical": "Calculator",
       "tier": "plankton",
-      "detail": "Electronic or mechanical arithmetic device."
+      "detail": "Electronic or mechanical arithmetic device.",
+      "aliases": [
+        "graphing calculator",
+        "scientific calculator"
+      ]
     },
     {
       "canonical": "Straightedge",
@@ -176,6 +183,82 @@
         "soroban"
       ],
       "detail": "Japanese base-10 1:4 bead abacus famed for blazing-fast mental-arithmetic (anzan) training!"
+    },
+    {
+      "canonical": "Marked Ruler (Neusis)",
+      "tier": "deep_cut",
+      "aliases": [
+        "Neusis",
+        "Neusis Ruler",
+        "Neusis Construction",
+        "Marked Straightedge",
+        "Marked Ruler"
+      ],
+      "detail": "Graduated/marked straightedge for sliding (neusis) constructions — strictly stronger than compass & straightedge (can trisect angles and double the cube)."
+    },
+    {
+      "canonical": "Mathomat",
+      "tier": "rare",
+      "aliases": [
+        "Mathomat Template",
+        "Geometry Template"
+      ],
+      "detail": "Geometric drawing template beloved in Australian classrooms — banned at the IMO alongside protractors."
+    },
+    {
+      "canonical": "Caliper",
+      "tier": "schooler",
+      "detail": "Measuring instrument with adjustable jaws for internal and external distances",
+      "aliases": [
+        "Vernier Caliper",
+        "Slide Caliper"
+      ]
+    },
+    {
+      "canonical": "Micrometer",
+      "tier": "rare",
+      "detail": "Precision screw-gauge measuring instrument for small lengths and thicknesses",
+      "aliases": [
+        "Micrometer Screw Gauge"
+      ]
+    },
+    {
+      "canonical": "Measuring Tape",
+      "tier": "schooler",
+      "detail": "Flexible marked strip used to measure length and distance",
+      "aliases": [
+        "Tape Measure"
+      ]
+    },
+    {
+      "canonical": "Plumb Line",
+      "tier": "schooler",
+      "detail": "Weighted cord giving a vertical reference line",
+      "aliases": [
+        "Plumb Bob"
+      ]
+    },
+    {
+      "canonical": "Spirit Level",
+      "tier": "schooler",
+      "detail": "Bubble-containing device for checking horizontal or vertical alignment",
+      "aliases": [
+        "Bubble Level"
+      ]
+    },
+    {
+      "canonical": "Quadrant",
+      "tier": "rare",
+      "detail": "Quarter-circle instrument for measuring angles and altitudes"
+    },
+    {
+      "canonical": "Graph Paper",
+      "tier": "schooler",
+      "detail": "Grid-lined paper used for plotting graphs and geometric drawing",
+      "aliases": [
+        "Grid Paper",
+        "Squared Paper"
+      ]
     }
   ]
 }

@@ -3,8 +3,8 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a famous specific integer known for a mathematical property",
-  "scopeNote": "Iconic integers with math lore (0, 1, 2, 6, 28, 42, 137, 163, 561, 1729, 6174, 65537, 142857, 10^9+7, etc.).",
-  "placeholder": "e.g. 1729 or 6174",
+  "scopeNote": "Iconic integers celebrated for a notable mathematical property or piece of lore.",
+  "placeholder": "Type a number…",
   "matchMode": "text",
   "sourceLabel": "Number Lore",
   "answers": [
@@ -51,20 +51,26 @@
       "tier": "too_clever",
       "detail": "Hardy-Ramanujan taxicab number: smallest sum of two positive cubes in two ways (1^3+12^3 = 9^3+10^3).",
       "aliases": [
-        "Taxicab number"
+        "Taxicab number",
+        "Ramanujan number",
+        "taxicab"
       ]
     },
     {
       "canonical": "28",
       "tier": "too_clever",
       "detail": "Second perfect number (1 + 2 + 4 + 7 + 14).",
-      "aliases": []
+      "aliases": [
+        "perfect number 28"
+      ]
     },
     {
       "canonical": "6174",
       "tier": "too_clever",
       "detail": "Kaprekar's constant for 4-digit numbers.",
-      "aliases": []
+      "aliases": [
+        "Kaprekar 6174"
+      ]
     },
     {
       "canonical": "561",
@@ -231,6 +237,49 @@
         "284"
       ],
       "detail": "Proper divisors of 284 sum to 220, and proper divisors of 220 sum to 284!"
+    },
+    {
+      "canonical": "2147483647",
+      "tier": "rare",
+      "detail": "Mersenne prime 2^31-1, max 32-bit signed integer",
+      "aliases": [
+        "2^31-1",
+        "Mersenne prime 2^31-1"
+      ]
+    },
+    {
+      "canonical": "Googol",
+      "tier": "schooler",
+      "detail": "10^100, famous large number named by Milton Sirotta",
+      "aliases": [
+        "10^100"
+      ]
+    },
+    {
+      "canonical": "Googolplex",
+      "tier": "schooler",
+      "detail": "10^(10^100), famous large number",
+      "aliases": [
+        "10^googol"
+      ]
+    },
+    {
+      "canonical": "Graham's Number",
+      "tier": "rare",
+      "detail": "Enormous number from Ramsey theory, once in Guinness",
+      "aliases": [
+        "Graham number"
+      ]
+    },
+    {
+      "canonical": "TREE(3)",
+      "tier": "deep_cut",
+      "detail": "Enormous number from Kruskal's tree theorem"
+    },
+    {
+      "canonical": "Skewes' Number",
+      "tier": "rare",
+      "detail": "Upper bound for first sign change of pi(x)-li(x)"
     }
   ]
 }

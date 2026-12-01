@@ -1,8 +1,8 @@
 {
   "id": "named-classic-modular-arithmetic-concept",
   "title": "Name a classic concept or theorem in modular arithmetic",
-  "scopeNote": "Core olympiad mod-n tools (e.g. Congruence, Chinese Remainder Theorem, Fermat's Little Theorem, Euler's Totient, Wilson's Theorem, Primitive Root, Quadratic Reciprocity).",
-  "placeholder": "e.g. Chinese Remainder Theorem, Fermat's Little Theorem, Primitive Root, Quadratic Residue...",
+  "scopeNote": "Core concepts and theorems in modular arithmetic.",
+  "placeholder": "Type a modular arithmetic concept…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

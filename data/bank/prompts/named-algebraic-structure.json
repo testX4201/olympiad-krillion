@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named algebraic structure or group",
-  "scopeNote": "Groups, rings, fields, vector spaces, and specific named groups (symmetric group, dihedral group, finite field, etc.).",
-  "placeholder": "e.g. Abelian group or Finite field",
+  "scopeNote": "Groups, rings, fields, vector spaces, and specific named algebraic structures.",
+  "placeholder": "Type an algebraic structure…",
   "matchMode": "text",
   "sourceLabel": "Abstract Algebra",
   "answers": [

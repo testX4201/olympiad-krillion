@@ -3,8 +3,8 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a classic mathematical or combinatorial game",
-  "scopeNote": "Games studied in combinatorial game theory or classic math puzzles/board games (Nim, Hex, Chomp, Sprouts, Go, Chess, etc.).",
-  "placeholder": "e.g. Nim or Hex",
+  "scopeNote": "Games studied in combinatorial game theory or classic mathematical puzzles and board games.",
+  "placeholder": "Type a mathematical or combinatorial game…",
   "matchMode": "text",
   "sourceLabel": "Combinatorial Game Theory",
   "answers": [
@@ -593,6 +593,65 @@
         "grundys game"
       ],
       "detail": "Split any heap into two UNEQUAL heaps — famous unsolved question whether its Nim-values are eventually periodic!"
+    },
+    {
+      "canonical": "Subtract-a-Square",
+      "tier": "rare",
+      "detail": "Subtraction game where players subtract a square number from a heap."
+    },
+    {
+      "canonical": "Cram",
+      "tier": "rare",
+      "detail": "Domino placement game on a grid; last player to move wins."
+    },
+    {
+      "canonical": "Treblecross",
+      "tier": "rare",
+      "detail": "One-dimensional tic-tac-toe variant where three X's in a row wins."
+    },
+    {
+      "canonical": "Fox and Geese",
+      "tier": "schooler",
+      "detail": "Classic asymmetric hunt game with one fox and many geese."
+    },
+    {
+      "canonical": "Konane",
+      "tier": "rare",
+      "detail": "Hawaiian checkers-like game of jumping and capturing.",
+      "aliases": [
+        "Hawaiian Checkers"
+      ]
+    },
+    {
+      "canonical": "Tower of Hanoi",
+      "tier": "schooler",
+      "detail": "Classic puzzle of moving disks between pegs without larger on smaller.",
+      "aliases": [
+        "Hanoi Tower"
+      ]
+    },
+    {
+      "canonical": "15-Puzzle",
+      "tier": "schooler",
+      "detail": "Sliding puzzle with 15 numbered tiles in a 4x4 grid.",
+      "aliases": [
+        "Fifteen Puzzle"
+      ]
+    },
+    {
+      "canonical": "Rubik's Cube",
+      "tier": "schooler",
+      "detail": "3D combination puzzle with rotating faces and colored stickers."
+    },
+    {
+      "canonical": "Col",
+      "tier": "rare",
+      "detail": "Combinatorial game where players color vertices of a graph."
+    },
+    {
+      "canonical": "Snort",
+      "tier": "rare",
+      "detail": "Partizan coloring game where adjacent vertices must have different colors."
     }
   ],
   "stripSuffixes": [

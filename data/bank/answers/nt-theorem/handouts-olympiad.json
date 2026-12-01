@@ -1,0 +1,137 @@
+[
+ {
+  "canonical": "Babbage's Theorem",
+  "tier": "deep_cut",
+  "detail": "For prime p≥3, binomial 2p-1 choose p-1 ≡1 mod p^2.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Babbage Theorem"
+  ]
+ },
+ {
+  "canonical": "Morley's Congruence",
+  "tier": "deep_cut",
+  "detail": "A p^3 congruence for central binomial coefficients and powers of four.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Morley Congruence"
+  ]
+ },
+ {
+  "canonical": "Lagrange's Four-Squares Theorem",
+  "tier": "schooler",
+  "detail": "Every nonnegative integer is a sum of four squares.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Lagrange four squares theorem"
+  ]
+ },
+ {
+  "canonical": "Legendre's Three-Squares Theorem",
+  "tier": "rare",
+  "detail": "Characterizes integers as sums of three squares, excluding 4^a(8b+7).",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Legendre three squares theorem"
+  ]
+ },
+ {
+  "canonical": "Pell's Equation",
+  "tier": "schooler",
+  "detail": "Solve x^2 - d y^2 = 1 via continued fractions and units.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Pell equation",
+   "x^2 - d y^2 = 1"
+  ]
+ },
+ {
+  "canonical": "Dirichlet's Theorem on Primes in Arithmetic Progressions",
+  "tier": "krillion",
+  "detail": "Each coprime arithmetic progression contains infinitely many primes.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Dirichlet AP theorem",
+   "Dirichlet prime AP theorem"
+  ]
+ },
+ {
+  "canonical": "Aurifeuillean Factorization",
+  "tier": "deep_cut",
+  "detail": "Special factorization of x^n ± y^n for certain n via Lucas sequences.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Aurifeuillian factorization"
+  ]
+ },
+ {
+  "canonical": "Hermite's Identity",
+  "tier": "too_clever",
+  "detail": "Sum of floor(x+k/n) from k=0 to n-1 equals floor(nx).",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Hermite Identity"
+  ]
+ },
+ {
+  "canonical": "Roth's Theorem (Diophantine Approximation)",
+  "tier": "deep_cut",
+  "detail": "Algebraic irrationals have finitely many approximations beating exponent two.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Roth Approximation Theorem"
+  ]
+ },
+ {
+  "canonical": "Sylvester's Theorem (Consecutive Integers)",
+  "tier": "rare",
+  "detail": "Product of k consecutive integers greater than k has prime divisor exceeding k.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Sylvester Theorem",
+   "Product of Consecutive Integers"
+  ]
+ },
+ {
+  "canonical": "Legendre's Formula",
+  "aliases": [
+   "Legendre's Formula for v_p(n!)",
+   "de Polignac's Formula",
+   "v_p(n!) Formula"
+  ],
+  "tier": "plankton",
+  "detail": "Exponent of prime p in n! equals sum of floor(n / p^k).",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Kummer's Theorem on Binomial Coefficients",
+  "aliases": [
+   "Kummer's Theorem on binomial coefficients",
+   "Kummer's Carry Theorem"
+  ],
+  "tier": "schooler",
+  "detail": "p-adic valuation of C(n+m, n) equals the number of base-p carries in n + m.",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Gauss's Lemma on Quadratic Residues",
+  "aliases": [
+   "Gauss's Lemma on quadratic residues",
+   "Gauss's Quadratic Residue Lemma"
+  ],
+  "tier": "schooler",
+  "detail": "Legendre symbol (a/p) equals (-1)^u where u counts residues of ka > p/2.",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Pell's Equation Solvability Theorem",
+  "aliases": [
+   "Pell's Equation solvability theorem",
+   "Pell's Equation Theorem",
+   "Pell Equation"
+  ],
+  "tier": "schooler",
+  "detail": "x^2 - Dy^2 = 1 has infinitely many integer solutions for any nonsquare D > 0.",
+  "source": "handout:olympiad-archive"
+ }
+]

@@ -1,8 +1,8 @@
 {
   "id": "named-classic-bash-geometry-formula",
   "title": "Name a classic coordinate, barycentric, or complex-bash geometry formula",
-  "scopeNote": "Computational geometry workhorses (e.g. Distance Formula, Shoelace Formula, Centroid (A+B+C)/3, Orthocenter a+b+c, Barycentric Coordinates, Conway Notation).",
-  "placeholder": "e.g. Distance Formula, Shoelace Formula, Barycentric Coordinates, Orthocenter a+b+c...",
+  "scopeNote": "Computational geometry workhorses.",
+  "placeholder": "Type a coordinate geometry formula…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

@@ -1,8 +1,8 @@
 {
   "id": "named-classic-3d-solid-element",
   "title": "Name a classic part, element, or measurement of a 3D solid (polyhedron, cone, or sphere)",
-  "scopeNote": "3D geometry anatomy (e.g. Face, Edge, Vertex, Apex, Slant Height, Cross-Section, Net, Space Diagonal, Dihedral Angle, Great Circle, Frustum, Circumsphere, Insphere, Dual Polyhedron).",
-  "placeholder": "e.g. Face, Edge, Vertex, Slant Height, Cross-Section, Net, Space Diagonal, Dihedral Angle, Frustum...",
+  "scopeNote": "3D geometry anatomy.",
+  "placeholder": "Type a 3D solid element…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

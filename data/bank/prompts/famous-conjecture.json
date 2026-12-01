@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Name a famous mathematical conjecture or open problem",
   "scopeNote": "Open problems and famous conjectures (including recently solved ones still known as conjectures).",
-  "placeholder": "e.g. Goldbach's Conjecture",
+  "placeholder": "Type a conjecture name…",
   "matchMode": "text",
   "stripSuffixes": [
     "conjecture",

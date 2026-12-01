@@ -1,8 +1,8 @@
 {
   "id": "named-classic-geometry-part-or-angle",
   "title": "Name a classic angle type, line relation, or circle part in geometry",
-  "scopeNote": "Everyday school & olympiad geometry vocabulary (e.g. Acute Angle, Vertical Angles, Inscribed Angle, Chord, Tangent, Perpendicular Bisector).",
-  "placeholder": "e.g. Acute Angle, Inscribed Angle, Chord, Tangent, Median...",
+  "scopeNote": "Everyday school & olympiad geometry vocabulary.",
+  "placeholder": "Type a geometry term…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

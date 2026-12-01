@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Name a named polynomial or polynomial family",
   "scopeNote": "Named polynomials from olympiad algebra, combinatorics, and classical mathematics.",
-  "placeholder": "e.g. Chebyshev polynomials",
+  "placeholder": "Type a polynomial name…",
   "matchMode": "text",
   "stripSuffixes": [
     "polynomials",

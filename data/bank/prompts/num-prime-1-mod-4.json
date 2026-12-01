@@ -1,8 +1,8 @@
 {
   "id": "num-prime-1-mod-4",
   "title": "Write down a prime congruent to 1 (mod 4)",
-  "scopeNote": "By Fermat's Two-Square Theorem, these are exactly the odd primes expressible as a² + b² (5, 13, 17, 29, 37, …).",
-  "placeholder": "e.g. 5, 13, 17, 29, 97, 137...",
+  "scopeNote": "By Fermat's Two-Square Theorem, these are exactly the odd primes expressible as a sum of two squares.",
+  "placeholder": "Type a prime number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

@@ -1,8 +1,8 @@
 {
   "id": "named-math-textbook-series",
   "title": "Name a famous math book series or publisher",
-  "scopeNote": "Iconic problem-solving & math textbook series/publishers known to olympiad students (e.g. AoPS, Springer, XYZ Press, Mir).",
-  "placeholder": "e.g. AoPS, XYZ Press, Mir Publishers, Dover...",
+  "scopeNote": "Iconic problem-solving and math textbook series and publishers known to olympiad students.",
+  "placeholder": "Type a math book series or publisher…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

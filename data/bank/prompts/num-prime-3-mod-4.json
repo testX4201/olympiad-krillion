@@ -1,8 +1,8 @@
 {
   "id": "num-prime-3-mod-4",
   "title": "Write down a prime congruent to 3 (mod 4)",
-  "scopeNote": "Primes of the form 4k + 3 (3, 7, 11, 19, 23, 31, …) — where −1 is a quadratic non-residue and p stays prime in Z[i]!",
-  "placeholder": "e.g. 3, 7, 11, 19, 31, 127...",
+  "scopeNote": "Primes of the form 4k + 3 — where −1 is a quadratic non-residue and p stays prime in the Gaussian integers.",
+  "placeholder": "Type a prime number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

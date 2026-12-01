@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a famous mathematical constant",
-  "scopeNote": "Named real or complex constants (pi, e, golden ratio, Euler-Mascheroni, Catalan's constant, etc.).",
-  "placeholder": "e.g. Euler-Mascheroni constant",
+  "scopeNote": "Named real or complex mathematical constants.",
+  "placeholder": "Type a mathematical constant…",
   "matchMode": "text",
   "stripSuffixes": [
     "constant",

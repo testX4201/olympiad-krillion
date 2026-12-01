@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Name a named type of matrix",
   "scopeNote": "Named matrix classes from linear algebra, combinatorics, and olympiad math.",
-  "placeholder": "e.g. Vandermonde matrix",
+  "placeholder": "Type a named type of matrix…",
   "matchMode": "text",
   "stripSuffixes": [
     "matrix",

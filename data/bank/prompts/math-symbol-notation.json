@@ -3,8 +3,8 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a mathematical symbol, operator, or notation",
-  "scopeNote": "Named math symbols and notations (sigma, factorial, integral, nabla, aleph, Kronecker delta, QED, etc.).",
-  "placeholder": "e.g. Kronecker delta",
+  "scopeNote": "Named mathematical symbols, operators, and notations.",
+  "placeholder": "Type a symbol or notation…",
   "matchMode": "text",
   "stripSuffixes": [
     "symbol",

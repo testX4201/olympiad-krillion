@@ -1,8 +1,8 @@
 {
   "id": "named-classic-olympiad-algebra-concept",
   "title": "Name a classic concept, tool, or theorem in olympiad algebra",
-  "scopeNote": "Core AMC/AIME/USAMO/IMO algebra tools from AM-GM and Vieta to Homogenization, Smoothing, and Schur's Inequality.",
-  "placeholder": "e.g. AM-GM Inequality, Cauchy-Schwarz, Vieta's Formulas...",
+  "scopeNote": "Core concepts, tools, and theorems in olympiad algebra.",
+  "placeholder": "Type an olympiad algebra tool…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

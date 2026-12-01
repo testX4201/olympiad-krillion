@@ -1,0 +1,81 @@
+{
+  "id": "num-perfect-number",
+  "title": "Write down a perfect number",
+  "scopeNote": "Any positive integer equal to the sum of its proper divisors; expressions like 2^(p−1)*(2^p − 1) are accepted.",
+  "placeholder": "Type a perfect number…",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "perfect_number",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "p ≤ 3 (first two perfect numbers)",
+    "too_clever": "p = 5 or 7",
+    "schooler": "p = 13",
+    "rare": "p = 17 or 19",
+    "deep_cut": "p = 31",
+    "krillion": "p ≥ 61"
+  },
+  "answers": [
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2^1(2^2 − 1) = 1 + 2 + 3."
+    },
+    {
+      "canonical": "28",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2^2(2^3 − 1) = 1 + 2 + 4 + 7 + 14."
+    },
+    {
+      "canonical": "496",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2^4(2^5 − 1) — third perfect number."
+    },
+    {
+      "canonical": "8128",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2^6(2^7 − 1) — fourth perfect number (known to Nicomachus)."
+    },
+    {
+      "canonical": "33550336",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2^12(2^13 − 1) — fifth perfect number."
+    },
+    {
+      "canonical": "8589869056",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2^16(2^17 − 1) — sixth perfect number (Cataldi, 1588)."
+    },
+    {
+      "canonical": "137438691328",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2^18(2^19 − 1) — seventh perfect number (Cataldi, 1588)."
+    },
+    {
+      "canonical": "2305843008139952128",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2^30(2^31 − 1) — eighth perfect number (Euler, 1772)."
+    },
+    {
+      "canonical": "2658455991569831744654692615953842176",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "2^60(2^61 − 1) — ninth perfect number (Pervushin, 1883)."
+    },
+    {
+      "canonical": "191561942608236107294793378084303638130997321548169216",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "2^88(2^89 − 1) — tenth perfect number (Powers, 1911)."
+    }
+  ]
+}

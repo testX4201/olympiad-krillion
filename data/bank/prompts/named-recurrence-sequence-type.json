@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a type of sequence, series, or recurrence concept",
-  "scopeNote": "Sequence and series types & tools (arithmetic progression, geometric progression, harmonic series, Cauchy sequence, linear recurrence, generating function, etc.).",
-  "placeholder": "e.g. Arithmetic progression or Generating function",
+  "scopeNote": "Sequence and series types and related tools.",
+  "placeholder": "Type a sequence or series type…",
   "matchMode": "text",
   "sourceLabel": "Sequences & Series",
   "answers": [

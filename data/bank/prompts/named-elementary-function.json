@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name an elementary or standard mathematical function",
-  "scopeNote": "Standard functions from school math through calculus (polynomial, exponential, logarithm, sine, cosine, tangent, absolute value, floor, ceiling, sinh, gamma, etc.).",
-  "placeholder": "e.g. Sine, Logarithm, or Floor function",
+  "scopeNote": "Standard functions from school math through calculus.",
+  "placeholder": "Type a function name…",
   "matchMode": "text",
   "stripSuffixes": [
     "function"

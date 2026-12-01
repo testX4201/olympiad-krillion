@@ -3,8 +3,8 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a famous mathematics university, institute, or research center",
-  "scopeNote": "Iconic universities and dedicated math research institutes known across olympiad and research math (MIT, Princeton, IAS, Cambridge, ETH Zurich, etc.).",
-  "placeholder": "e.g. MIT or IAS Princeton",
+  "scopeNote": "Iconic universities and dedicated math research institutes known across olympiad and research math.",
+  "placeholder": "Type an institution name…",
   "matchMode": "text",
   "sourceLabel": "Mathematical Institutions",
   "answers": [

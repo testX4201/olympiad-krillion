@@ -1,8 +1,8 @@
 {
   "id": "named-classic-area-volume-formula",
   "title": "Name a classic area, volume, or geometric measurement formula",
-  "scopeNote": "Well-known formulas for area, volume, length, or angle in Euclidean & spherical geometry (e.g. Heron's Formula, Shoelace, Pick's Theorem).",
-  "placeholder": "e.g. Heron's Formula, Shoelace Formula, Pick's Theorem...",
+  "scopeNote": "Well-known formulas for area, volume, length, or angle in Euclidean & spherical geometry.",
+  "placeholder": "Type a geometry formula…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

@@ -1,8 +1,8 @@
 {
   "id": "named-classic-olympiad-problem-move",
   "title": "Name a classic algebraic, geo, or combo 'move' students reach for in an olympiad problem",
-  "scopeNote": "Go-to tactical moves (e.g. Factor It, Complete the Square, Substitute, Homogenize, Normalize, Telescope, Take Mod p, Color the Board, Chase Angles, Drop an Altitude, Invert).",
-  "placeholder": "e.g. Factor It, Complete the Square, Homogenize, Telescope, Color the Board, Chase Angles...",
+  "scopeNote": "Common tactical moves used across olympiad problem-solving.",
+  "placeholder": "Type a problem-solving move…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

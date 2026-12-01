@@ -1,8 +1,8 @@
 {
   "id": "named-classic-numerical-approximation-method",
   "title": "Name a classic numerical method, estimation technique, or approximation formula",
-  "scopeNote": "Core numerical & asymptotic tools (e.g. Linear Approximation, Taylor Polynomial, Small-Angle Approximation, Newton's Method, Bisection Method, Euler's Method, Simpson's Rule, Stirling's Approximation).",
-  "placeholder": "e.g. Linear Approximation, Newton's Method, Bisection Method, Euler's Method, Stirling's Approximation...",
+  "scopeNote": "Core numerical methods, estimation techniques, and approximation formulas.",
+  "placeholder": "Type a numerical method…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

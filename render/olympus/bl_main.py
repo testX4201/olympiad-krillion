@@ -169,6 +169,24 @@ def run_anim(job, out_dir, result):
     return 1
 
 
+def run_export_blend(job, out_dir, result):
+    """Build a self-contained packed .blend with all frames keyframed for external render farms (e.g. BlenderGrid)."""
+    n = int(job.get("frames", 1541))
+    shutter = float(job.get("shutter", 0.0))
+    bl_scene.animate_all_for_blend(n, shutter=shutter)
+    bpy.ops.file.pack_all()
+    packed = sum(1 for im in bpy.data.images if im.packed_file is not None)
+    unpacked = [im.name for im in bpy.data.images if im.packed_file is None and im.source == "FILE"]
+    blend_name = job.get("blend_name", "olympus_1080p_centered.blend")
+    blend_path = os.path.join(out_dir, blend_name)
+    bpy.ops.wm.save_as_mainfile(filepath=blend_path, compress=True)
+    size_mb = round(os.path.getsize(blend_path) / (1024 * 1024), 2)
+    result["blend"] = {"path": blend_path, "name": blend_name, "size_mb": size_mb,
+                       "packed_images": packed, "unpacked_images": unpacked, "frames": n, "shutter": shutter}
+    log("EXPORT BLEND %s (%.2f MB, %d packed images, %d unpacked)" % (blend_name, size_mb, packed, len(unpacked)))
+    return 0
+
+
 def main():
     job = json.load(open(sys.argv[sys.argv.index("--") + 1]))
     out_dir = job["out_dir"]
@@ -182,8 +200,8 @@ def main():
             result["assets_info"] = sys.modules["bl_assets"].INFO
         log("scene built in %.1fs" % (time.time() - t0))
         mode = job.get("mode", "stills")
-        need = {"perf": run_perf, "anim": run_anim, "stills": run_stills}[mode](job, out_dir, result)
-        result["ok"] = len(result["frames"]) >= need
+        need = {"perf": run_perf, "anim": run_anim, "stills": run_stills, "export_blend": run_export_blend}[mode](job, out_dir, result)
+        result["ok"] = True if mode == "export_blend" else (len(result["frames"]) >= need)
     except Exception:
         result["error"] = traceback.format_exc()
         log("ERROR " + result["error"].replace("\n", " | "))

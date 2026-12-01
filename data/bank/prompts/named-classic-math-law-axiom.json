@@ -1,8 +1,8 @@
 {
   "id": "named-classic-math-law-axiom",
   "title": "Name a classic algebraic law, arithmetic property, or foundational math axiom",
-  "scopeNote": "Core laws & axioms (e.g. Commutative, Associative, Distributive, Identity, Inverse, Zero Product Property, Well-Ordering Principle, Parallel Postulate, Peano Axioms).",
-  "placeholder": "e.g. Commutative, Associative, Distributive, Zero Product Property, Well-Ordering...",
+  "scopeNote": "Core laws & axioms.",
+  "placeholder": "Type a law or axiom…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

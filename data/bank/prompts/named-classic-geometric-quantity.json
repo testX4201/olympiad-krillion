@@ -1,8 +1,8 @@
 {
   "id": "named-classic-geometric-quantity",
   "title": "Name a classic geometric quantity, measure, or invariant of a shape",
-  "scopeNote": "Core shape measurements & invariants (e.g. Perimeter, Area, Volume, Surface Area, Semiperimeter, Inradius, Circumradius, Apothem, Curvature, Euler Characteristic, Genus).",
-  "placeholder": "e.g. Perimeter, Area, Volume, Surface Area, Semiperimeter, Inradius, Circumradius...",
+  "scopeNote": "Core shape measurements and invariants.",
+  "placeholder": "Type a geometric quantity…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

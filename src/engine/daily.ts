@@ -26,7 +26,7 @@ export function pickSeeded<T>(arr: T[], rand: () => number): T {
 }
 
 const SUBJECT_ROTATION = ['geo-theorem', 'alg-theorem', 'combo-theorem', 'nt-theorem'];
-const THEORY_PACK_ROTATION = ['theory', 'theorems', 'numbers'] as const;
+const THEORY_PACK_ROTATION = ['theory', 'numbers'] as const;
 
 function dayIndex(dateStr: string): number {
   // days since epoch from YYYY-MM-DD in local terms
@@ -35,7 +35,7 @@ function dayIndex(dateStr: string): number {
 }
 
 export const DAILY_SLOT_ORDER = [
-  'subject_theorem', 'theory', 'imo_history', 'imo_people', 'imosl_hunter', 'problem_hunter_2', 'culture',
+  'subject_theorem', 'broad_theorem', 'theory', 'imo_history', 'imo_people', 'problem_hunter_2', 'culture',
 ] as const;
 
 /**
@@ -63,6 +63,11 @@ export function getDailyDive(prompts: Prompt[], dateStr?: string): Prompt[] {
       const byPack = pool.filter(p => p.pack === wantPack);
       if (byPack.length > 0) pool = byPack;
     }
+    if (slot === 'problem_hunter_2') {
+      // Prefer iconic IMO/USAMO problem prompts in Daily Ascent over niche IMOSL keyword hunts
+      const nonImosl = pool.filter(p => p.matchMode !== 'imosl_code');
+      if (nonImosl.length > 0) pool = nonImosl;
+    }
     if (pool.length === 0) continue;
     out.push(pickSeeded(pool, rand));
   }
@@ -82,8 +87,8 @@ export function diveNumber(dateStr: string): number {
 }
 
 const FEATURED_ORDER = [
-  'geo-theorem', 'cauchy-fe', 'imo-host-year', 'imo-gold-medalist',
-  'imosl-geo-orthocenter', 'imo-hard-problems', 'oly-slang-degen',
+  'geo-theorem', 'named-inequality', 'cauchy-fe', 'imo-host-year',
+  'imo-gold-medalist', 'imo-hard-problems', 'oly-slang-degen',
 ];
 
 export function getFeaturedClassicDive(prompts: Prompt[]): Prompt[] {
@@ -107,7 +112,9 @@ export function getPackDive(prompts: Prompt[], packId: string): Prompt[] {
 }
 
 export function getRandomDive(prompts: Prompt[], count = 7): Prompt[] {
-  const shuffled = [...prompts];
+  // Exclude niche IMOSL keyword-hunt prompts from Random Ascent (still playable in Problem Hunter pack)
+  const eligible = prompts.filter(p => p.matchMode !== 'imosl_code');
+  const shuffled = [...(eligible.length >= count ? eligible : prompts)];
   for (let i = shuffled.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];

@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named 2D plane figure or polygon",
-  "scopeNote": "Named polygons, circles, and classical 2D regions (rhombus, trapezoid, kite, annulus, Reuleaux triangle, arbelos, etc.).",
-  "placeholder": "e.g. Trapezoid or Reuleaux triangle",
+  "scopeNote": "Named polygons, circles, and classical 2D regions.",
+  "placeholder": "Type a 2D figure…",
   "matchMode": "text",
   "sourceLabel": "Plane Geometry",
   "answers": [

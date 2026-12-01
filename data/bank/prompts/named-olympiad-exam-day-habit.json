@@ -1,8 +1,8 @@
 {
   "id": "named-olympiad-exam-day-habit",
   "title": "Name a classic math olympiad exam-day tool, habit, or ritual",
-  "scopeNote": "Everyday contest-day essentials & habits (e.g. Compass, Straightedge, Scratch Paper, Small Cases First, Big Clean Diagram, Snacks, Partial Credit).",
-  "placeholder": "e.g. Compass, Straightedge, Small Cases First, Big Clean Diagram, Snacks...",
+  "scopeNote": "Everyday contest-day essentials & habits.",
+  "placeholder": "Type an exam-day tool or habit…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",
@@ -346,6 +346,27 @@
         "lucky pencil"
       ],
       "detail": "Every veteran olympiad student has a trusted writing instrument they never leave home without!"
+    },
+    {
+      "canonical": "Marked Ruler (Neusis)",
+      "tier": "deep_cut",
+      "aliases": [
+        "Neusis",
+        "Neusis Ruler",
+        "Neusis Construction",
+        "Marked Straightedge",
+        "Marked Ruler"
+      ],
+      "detail": "Graduated/marked straightedge for sliding (neusis) constructions — strictly stronger than compass & straightedge (can trisect angles and double the cube)."
+    },
+    {
+      "canonical": "Mathomat",
+      "tier": "rare",
+      "aliases": [
+        "Mathomat Template",
+        "Geometry Template"
+      ],
+      "detail": "Geometric drawing template beloved in Australian classrooms — banned at the IMO alongside protractors."
     }
   ]
 }

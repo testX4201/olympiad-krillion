@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a concept, rule, or axiom in mathematical logic",
-  "scopeNote": "Logical connectives, inference rules, proof principles, and foundational axioms (contrapositive, modus ponens, De Morgan's laws, Axiom of Choice, etc.).",
-  "placeholder": "e.g. Contrapositive or Modus ponens",
+  "scopeNote": "Logical connectives, inference rules, proof principles, and foundational axioms used in mathematical logic.",
+  "placeholder": "Type a logic concept, rule, or axiom…",
   "matchMode": "text",
   "sourceLabel": "Mathematical Logic & Foundations",
   "answers": [

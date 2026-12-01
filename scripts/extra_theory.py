@@ -230,7 +230,7 @@ ent("Tripolar Coordinates", K, "Distances to the three vertices.", ["Tripolars"]
 ]
 
 THEORY_PROMPTS = [
-dict(id="named-inequality", pack="theory", dailySlot="theory", title="Name a named inequality",
+dict(id="named-inequality", pack="theory", dailySlot="broad_theorem", featuredClassic=True, title="Name a named inequality",
      scopeNote="Inequalities with a name, from the ones in every handout to triangle-geometry curiosities.",
      placeholder="e.g. Schur", matchMode="text", stripSuffixes=STRIP + ["inequalities"], sourceLabel="Curated Olympiad Bank", answers=INEQ),
 dict(id="triangle-line-circle", pack="theory", dailySlot="theory", title="Name a named line or circle of a triangle",

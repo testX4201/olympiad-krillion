@@ -1,8 +1,8 @@
 {
   "id": "named-classic-vector-or-3d-geometry-concept",
   "title": "Name a classic 3D geometry or vector concept",
-  "scopeNote": "Core 3D & vector math (e.g. Dot Product, Cross Product, Skew Lines, Dihedral Angle, Cavalieri's Principle, Tetrahedron, Right-Hand Rule).",
-  "placeholder": "e.g. Dot Product, Cross Product, Dihedral Angle, Tetrahedron...",
+  "scopeNote": "Core concepts in 3D geometry and vector mathematics.",
+  "placeholder": "Type a 3D or vector concept…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

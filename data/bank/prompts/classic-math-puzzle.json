@@ -3,8 +3,8 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a classic mathematical puzzle or recreational math problem",
-  "scopeNote": "Iconic puzzles and recreational math classics (Tower of Hanoi, Seven Bridges, Eight Queens, Nim, etc.).",
-  "placeholder": "e.g. Tower of Hanoi",
+  "scopeNote": "Iconic puzzles and recreational math classics studied for their elegant solutions.",
+  "placeholder": "Type a classic puzzle name…",
   "matchMode": "text",
   "stripSuffixes": [
     "puzzle",

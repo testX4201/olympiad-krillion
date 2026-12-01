@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Name a famous mathematical or graph algorithm",
   "scopeNote": "Classic algorithms in number theory, linear algebra, graph theory, and optimization.",
-  "placeholder": "e.g. Euclidean algorithm",
+  "placeholder": "Type an algorithm name…",
   "matchMode": "text",
   "stripSuffixes": [
     "algorithm",

@@ -1,8 +1,8 @@
 {
   "id": "named-classic-function-or-relation-property",
   "title": "Name a classic property of a mathematical function or relation",
-  "scopeNote": "Core properties used in FEs, algebra, and discrete math (e.g. Injective, Surjective, Bijective, Continuous, Monotonic, Convex, Symmetric, Transitive, Periodic).",
-  "placeholder": "e.g. Injective, Surjective, Bijective, Continuous, Monotonic, Convex...",
+  "scopeNote": "Core properties used in functional equations, algebra, and discrete math.",
+  "placeholder": "Type a function property…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

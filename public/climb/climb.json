@@ -1,16 +1,16 @@
 {
  "frames": 1541,
  "fps": 30,
- "width": 1280,
- "height": 720,
+ "width": 1920,
+ "height": 1080,
  "sources": [
   {
-   "src": "climb/climb-av1.mp4",
-   "type": "video/mp4; codecs=\"av01.0.05M.08\""
+   "src": "climb/climb-h264.mp4",
+   "type": "video/mp4; codecs=\"avc1.640029\""
   },
   {
-   "src": "climb/climb-h264.mp4",
-   "type": "video/mp4; codecs=\"avc1.640020\""
+   "src": "climb/climb-av1.mp4",
+   "type": "video/mp4; codecs=\"av01.0.08M.08\""
   }
  ],
  "stills": [

@@ -1,8 +1,8 @@
 {
   "id": "num-factorial",
   "title": "Write down a factorial (n!)",
-  "scopeNote": "Any exact factorial value n! (1, 2, 6, 24, 120, 720, 5040, …). Larger factorials score higher.",
-  "placeholder": "e.g. 120, 720, 5040, 3628800...",
+  "scopeNote": "Any exact factorial value n!; larger factorials score higher.",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

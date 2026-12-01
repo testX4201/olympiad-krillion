@@ -1,8 +1,8 @@
 {
   "id": "named-famous-specific-graph",
   "title": "Name a famous named graph in graph theory",
-  "scopeNote": "Iconic graphs and graph families from combinatorics (e.g. Petersen Graph, Complete Graph K_n, Utility Graph K_{3,3}, Hypercube Q_n).",
-  "placeholder": "e.g. Petersen Graph, Complete Graph, Hypercube Graph...",
+  "scopeNote": "Iconic graphs and graph families from combinatorics.",
+  "placeholder": "Type a graph name…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

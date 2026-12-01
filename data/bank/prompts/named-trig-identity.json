@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a classic trigonometric function, law, identity, or concept",
-  "scopeNote": "Classic trig laws & identities (Pythagorean identity, Law of Sines, Law of Cosines, double angle, De Moivre's formula, etc.).",
-  "placeholder": "e.g. Law of Sines or Double angle formula",
+  "scopeNote": "Classic trigonometric laws, identities, functions, or concepts.",
+  "placeholder": "Type a trig identity or law…",
   "matchMode": "text",
   "stripSuffixes": [
     "identity",

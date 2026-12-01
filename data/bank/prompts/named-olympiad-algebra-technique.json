@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name an olympiad algebra or inequality technique",
-  "scopeNote": "Go-to olympiad algebra methods (completing the square, homogenization, Ravi substitution, Vieta jumping, SOS, smoothing, UVW, tangent line method, etc.).",
-  "placeholder": "e.g. Homogenization or Vieta jumping",
+  "scopeNote": "Go-to olympiad algebra and inequality methods.",
+  "placeholder": "Type an olympiad algebra technique…",
   "matchMode": "text",
   "sourceLabel": "Olympiad Algebra",
   "answers": [
@@ -53,7 +53,10 @@
     {
       "canonical": "Ravi Substitution",
       "tier": "too_clever",
-      "detail": "Setting a = y + z, b = z + x, c = x + y to eliminate triangle inequality constraints."
+      "detail": "Setting a = y + z, b = z + x, c = x + y to eliminate triangle inequality constraints.",
+      "aliases": [
+        "substitution x=a/b"
+      ]
     },
     {
       "canonical": "Trigonometric Substitution",
@@ -93,7 +96,10 @@
     {
       "canonical": "Normalization",
       "tier": "schooler",
-      "detail": "Scaling variables using homogeneity (e.g. assume a + b + c = 1 or abc = 1)."
+      "detail": "Scaling variables using homogeneity (e.g. assume a + b + c = 1 or abc = 1).",
+      "aliases": [
+        "WLOG scaling"
+      ]
     },
     {
       "canonical": "Polynomial Interpolation",
@@ -129,7 +135,8 @@
       "tier": "rare",
       "detail": "Parametrizing 3-variable symmetric inequalities via p = a+b+c, q = ab+bc+ca, r = abc.",
       "aliases": [
-        "pqr"
+        "pqr",
+        "p q r method"
       ]
     },
     {
@@ -178,7 +185,8 @@
       "tier": "plankton",
       "detail": "Arithmetic Mean >= Geometric Mean inequality.",
       "aliases": [
-        "AM-GM inequality"
+        "AM-GM inequality",
+        "weighted AM-GM"
       ]
     },
     {
@@ -186,7 +194,8 @@
       "tier": "plankton",
       "detail": "(sum a_i^2)(sum b_i^2) >= (sum a_i b_i)^2.",
       "aliases": [
-        "Cauchy-Schwarz inequality"
+        "Cauchy-Schwarz inequality",
+        "CS"
       ]
     },
     {
@@ -326,7 +335,8 @@
       "tier": "krillion",
       "aliases": [
         "ev theorem",
-        "cirtoaje ev"
+        "cirtoaje ev",
+        "n-1 trick"
       ],
       "detail": "Vasile Cîrtoaje's theorem pinning down when extrema of symmetric inequalities occur with n − 1 equal variables!"
     },
@@ -431,6 +441,14 @@
         "vasc's lcf theorem"
       ],
       "detail": "Deep symmetric polynomial inequality tools from Vasile Cirtoaje's Algebraic Inequalities!"
+    },
+    {
+      "canonical": "Simon's Favorite Factoring Trick",
+      "tier": "rare",
+      "detail": "Factoring trick adding a constant to factor xy+x+y form",
+      "aliases": [
+        "SFFT"
+      ]
     }
   ],
   "stripSuffixes": [

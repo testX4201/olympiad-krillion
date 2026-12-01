@@ -1,8 +1,8 @@
 {
   "id": "named-famous-math-equation",
   "title": "Name a famous named equation in mathematics",
-  "scopeNote": "Iconic named equations from number theory, algebra, analysis, and mathematical physics (e.g. Euler's Identity, Pell's Equation, Cauchy's FE).",
-  "placeholder": "e.g. Euler's Identity, Pell's Equation, Cauchy's Functional Equation...",
+  "scopeNote": "Iconic named equations from number theory, algebra, analysis, and mathematical physics.",
+  "placeholder": "Type an equation name…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

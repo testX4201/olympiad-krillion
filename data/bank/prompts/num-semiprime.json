@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Write down a semiprime",
   "scopeNote": "A positive integer that is the product of two primes (not necessarily distinct), up to 10^12. Larger semiprimes score higher.",
-  "placeholder": "e.g. 91 or 143",
+  "placeholder": "Type a number…",
   "matchMode": "number",
   "rule": "semiprime",
   "sourceLabel": "Computed factorization",

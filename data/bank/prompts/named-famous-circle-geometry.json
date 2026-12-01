@@ -1,8 +1,8 @@
 {
   "id": "named-famous-circle-geometry",
   "title": "Name a famous named circle in triangle or Euclidean geometry",
-  "scopeNote": "From Unit Circle, Incircle, and Nine-Point Circle to Apollonius, Mixtilinear, Ford, and Conway Circles.",
-  "placeholder": "e.g. Unit Circle, Incircle, Nine-Point Circle, Apollonius Circle...",
+  "scopeNote": "Named circles in triangle and Euclidean geometry.",
+  "placeholder": "Type a named circle…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

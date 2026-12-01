@@ -1,8 +1,8 @@
 {
   "id": "named-classic-calculus-technique",
   "title": "Name a classic differentiation, integration, or limit technique in calculus",
-  "scopeNote": "Core calculus & Integration Bee tools (e.g. Chain Rule, Product Rule, U-Substitution, Integration by Parts, Partial Fractions, L'Hôpital's Rule, Feynman's Trick, King's Property).",
-  "placeholder": "e.g. Chain Rule, Product Rule, U-Substitution, Integration by Parts, L'Hôpital's Rule...",
+  "scopeNote": "Core calculus & Integration Bee tools.",
+  "placeholder": "Type a calculus technique…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

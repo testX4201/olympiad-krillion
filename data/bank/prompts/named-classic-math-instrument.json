@@ -1,8 +1,8 @@
 {
   "id": "named-classic-math-instrument",
   "title": "Name a classic mathematical, geometric, or calculating instrument",
-  "scopeNote": "Physical math tools & historic calculators (e.g. Abacus, Slide Rule, Compass, Protractor, Astrolabe, Galton Board, Planimeter, Pantograph).",
-  "placeholder": "e.g. Abacus, Slide Rule, Compass, Astrolabe, Galton Board...",
+  "scopeNote": "Physical math tools & historic calculators.",
+  "placeholder": "Type an instrument name…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",
@@ -340,6 +340,27 @@
         "curvimeter"
       ],
       "detail": "Rolling-wheel mechanical dial measuring curved path lengths directly off maps!"
+    },
+    {
+      "canonical": "Marked Ruler (Neusis)",
+      "tier": "deep_cut",
+      "aliases": [
+        "Neusis",
+        "Neusis Ruler",
+        "Neusis Construction",
+        "Marked Straightedge",
+        "Marked Ruler"
+      ],
+      "detail": "Graduated/marked straightedge for sliding (neusis) constructions — strictly stronger than compass & straightedge (can trisect angles and double the cube)."
+    },
+    {
+      "canonical": "Mathomat",
+      "tier": "rare",
+      "aliases": [
+        "Mathomat Template",
+        "Geometry Template"
+      ],
+      "detail": "Geometric drawing template beloved in Australian classrooms — banned at the IMO alongside protractors."
     }
   ]
 }

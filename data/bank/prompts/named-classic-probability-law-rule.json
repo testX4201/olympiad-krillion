@@ -1,8 +1,8 @@
 {
   "id": "named-classic-probability-law-rule",
   "title": "Name a classic rule, identity, or fundamental law of probability",
-  "scopeNote": "Core probability laws (e.g. Addition Rule, Complement Rule, Bayes' Theorem, Law of Total Probability, Linearity of Expectation, Law of Large Numbers, Central Limit Theorem).",
-  "placeholder": "e.g. Addition Rule, Complement Rule, Bayes' Theorem, Linearity of Expectation, CLT...",
+  "scopeNote": "Fundamental rules, identities, and laws of probability.",
+  "placeholder": "Type a probability rule…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

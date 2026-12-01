@@ -1,8 +1,8 @@
 {
   "id": "named-classic-algebraic-property",
   "title": "Name a classic algebraic, function, or relational property",
-  "scopeNote": "Core properties from school & olympiad algebra (e.g. Commutative, Associative, Transitive, Injective, Symmetric, Convex).",
-  "placeholder": "e.g. Commutative, Associative, Transitive, Injective...",
+  "scopeNote": "Core properties from school & olympiad algebra.",
+  "placeholder": "Type an algebraic property…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

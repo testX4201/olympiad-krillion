@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named 3D solid or mathematical surface",
-  "scopeNote": "Classic 3D shapes, quadric surfaces, and topological surfaces (sphere, torus, cone, Möbius strip, Klein bottle, hyperboloid, etc.).",
-  "placeholder": "e.g. Torus or Möbius strip",
+  "scopeNote": "Classic 3D shapes, quadric surfaces, and topological surfaces.",
+  "placeholder": "Type a solid or surface…",
   "matchMode": "text",
   "sourceLabel": "3D Geometry & Topology",
   "answers": [

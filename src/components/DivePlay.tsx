@@ -34,6 +34,7 @@ interface Props {
 }
 
 const ROUND_SECONDS = 25;
+const MAX_MISSES = 3;
 
 function tierSamples(prompt: Prompt): { tier: Tier; samples: string[]; count: number }[] {
   return TIER_ORDER.map(tier => {
@@ -48,6 +49,7 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
   const [phase, setPhase] = useState<'guessing' | 'ascending' | 'reveal'>('guessing');
   const [input, setInput] = useState('');
   const [hint, setHint] = useState<{ text: string; close: boolean } | null>(null);
+  const [misses, setMisses] = useState(0);
   const [shaking, setShaking] = useState(false);
   const [timeLeft, setTimeLeft] = useState(ROUND_SECONDS);
   const [rounds, setRounds] = useState<RoundResult[]>([]);
@@ -85,6 +87,7 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
       setPhase('guessing');
       setInput('');
       setHint(null);
+      setMisses(0);
       setCurrent(null);
       setSandbox('');
       setSandboxResult(null);
@@ -146,6 +149,18 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
     const res: MatchResult = matchAnswer(prompt, input, lookup ?? undefined);
     if (res.status === 'accepted') {
       finishRound({ prompt, tier: res.entry.tier, answer: res.entry.canonical, detail: res.entry.detail, matchKind: res.matchKind });
+    } else if (res.status === 'rejected' && res.miss) {
+      const nextMisses = misses + 1;
+      if (nextMisses >= MAX_MISSES) {
+        finishRound({ prompt, tier: 'no_echo' });
+      } else {
+        setMisses(nextMisses);
+        const left = MAX_MISSES - nextMisses;
+        setHint({ text: `${res.hint} (${left} ${left === 1 ? 'try' : 'tries'} left)`, close: false });
+        playReject();
+        setShaking(true);
+        setTimeout(() => setShaking(false), 450);
+      }
     } else {
       setHint({ text: res.hint, close: res.status === 'close' });
       if (res.status === 'rejected') playReject();

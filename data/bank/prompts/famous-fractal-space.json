@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a famous fractal, set, or topological surface",
-  "scopeNote": "Iconic fractals, geometric sets, and topological surfaces (Mandelbrot, Cantor set, Möbius strip, Klein bottle, etc.).",
-  "placeholder": "e.g. Möbius strip or Cantor set",
+  "scopeNote": "Iconic fractals, geometric sets, and topological surfaces.",
+  "placeholder": "Type a fractal, set, or surface…",
   "matchMode": "text",
   "sourceLabel": "Geometry & Topology",
   "answers": [

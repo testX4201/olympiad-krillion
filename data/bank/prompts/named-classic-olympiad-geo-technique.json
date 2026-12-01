@@ -1,8 +1,8 @@
 {
   "id": "named-classic-olympiad-geo-technique",
   "title": "Name a classic olympiad geometry technique or problem-solving weapon",
-  "scopeNote": "Go-to geo weapons (e.g. Angle Chasing, Power of a Point, Similar Triangles, Spiral Similarity, Homothety, Inversion, Radical Axis, Phantom Point, Complex Bash, Bary Bash, Mass Points).",
-  "placeholder": "e.g. Angle Chasing, Power of a Point, Spiral Similarity, Homothety, Inversion, Complex Bash...",
+  "scopeNote": "Standard techniques used to solve olympiad geometry problems.",
+  "placeholder": "Type a geometry technique…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named angle type, angle pair, or angular measure",
-  "scopeNote": "Angles and angle relationships in geometry (acute, obtuse, complementary, vertical, inscribed, central, directed angle, dihedral, radian, etc.).",
-  "placeholder": "e.g. Inscribed angle or Directed angle",
+  "scopeNote": "Angles and angle relationships studied in geometry.",
+  "placeholder": "Type an angle concept…",
   "matchMode": "text",
   "stripSuffixes": [
     "angle",

@@ -1,8 +1,8 @@
 {
   "id": "named-classic-quadrilateral-type",
   "title": "Name a classic type of quadrilateral in geometry",
-  "scopeNote": "From Square, Rectangle, Rhombus, Kite, and Trapezoid to Cyclic, Tangential, Bicentric, Harmonic, and Complete Quadrilateral.",
-  "placeholder": "e.g. Square, Rectangle, Rhombus, Kite, Cyclic Quadrilateral, Harmonic Quadrilateral...",
+  "scopeNote": "Types of quadrilaterals studied in geometry.",
+  "placeholder": "Type a quadrilateral type…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

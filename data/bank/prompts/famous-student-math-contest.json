@@ -1,8 +1,8 @@
 {
   "id": "famous-student-math-contest",
   "title": "Name a famous university-run, student-run, or online math competition",
-  "scopeNote": "High-school or open math tournaments run by universities, student orgs, or online communities (e.g. HMMT, PUMaC, OMO).",
-  "placeholder": "e.g. HMMT, PUMaC, BMT, USEMO, OMO...",
+  "scopeNote": "High-school or open math tournaments run by universities, student orgs, or online communities.",
+  "placeholder": "Type a competition name…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

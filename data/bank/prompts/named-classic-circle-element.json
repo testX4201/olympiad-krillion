@@ -1,8 +1,8 @@
 {
   "id": "named-classic-circle-element",
   "title": "Name a classic part, region, or line associated with a circle",
-  "scopeNote": "Core circle vocabulary (e.g. Radius, Diameter, Chord, Arc, Tangent, Secant, Sector, Segment, Annulus, Semicircle, Common Tangent, Radical Axis, Lune).",
-  "placeholder": "e.g. Radius, Diameter, Chord, Arc, Tangent, Secant, Sector, Annulus...",
+  "scopeNote": "Core circle vocabulary.",
+  "placeholder": "Type a circle part or line…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

@@ -1,8 +1,8 @@
 {
   "id": "named-classic-fe-polynomial-technique",
   "title": "Name a classic olympiad functional equation or polynomial technique",
-  "scopeNote": "Go-to FE & polynomial weapons (e.g. Plug In 0 and 1, Injectivity, Surjectivity, Cauchy's FE, Swap x and y, Induction on Q, Factor Theorem, Vieta's Formulas, Lagrange Interpolation, Finite Differences).",
-  "placeholder": "e.g. Plug In 0 and 1, Injectivity, Surjectivity, Cauchy's FE, Vieta's Formulas, Finite Differences...",
+  "scopeNote": "Go-to functional equation and polynomial techniques.",
+  "placeholder": "Type a technique…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

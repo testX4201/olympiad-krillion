@@ -15,7 +15,7 @@ export const TIER_META: Record<OutcomeTier, TierMeta> = {
   too_clever: { label: 'Too Clever', points: 15, color: '#f59e0b', emoji: '🟨', tagline: 'The "obscure" flex everyone reaches for.' },
   schooler: { label: 'Standard', points: 30, color: '#2dd4bf', emoji: '🟩', tagline: 'Solid pull. Right out of the handout.' },
   rare: { label: 'Slick', points: 60, color: '#818cf8', emoji: '🟪', tagline: 'Genuinely uncommon. Clean insight.' },
-  deep_cut: { label: 'Shortlist #8', points: 85, color: '#e879f9', emoji: '🔮', tagline: 'Buried at the bottom of the Shortlist.' },
+  deep_cut: { label: 'Shortlist', points: 85, color: '#e879f9', emoji: '🔮', tagline: 'Buried at the bottom of the Shortlist.' },
   krillion: { label: 'Special Prize', points: 100, color: '#fbbf24', emoji: '🏆', tagline: 'Peak olympiad rarity. One in a Krillion.' },
 };
 
@@ -54,7 +54,7 @@ export interface AnswerEntry {
 
 export type MatchMode = 'text' | 'person' | 'host_year' | 'imosl_code' | 'imo_code' | 'usamo_code' | 'number';
 export type Pack = 'theorems' | 'theory' | 'imo_lore' | 'problem_hunter' | 'culture' | 'numbers';
-export type DailySlot = 'subject_theorem' | 'theory' | 'imo_history' | 'imo_people' | 'imosl_hunter' | 'problem_hunter_2' | 'culture';
+export type DailySlot = 'subject_theorem' | 'broad_theorem' | 'theory' | 'imo_history' | 'imo_people' | 'problem_hunter_2' | 'culture';
 
 export interface Prompt {
   id: string;

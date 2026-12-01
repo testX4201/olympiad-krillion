@@ -1,0 +1,302 @@
+{
+  "aliases": {
+    "alg-theorem": [
+      {
+        "canonical": "AM-GM Inequality",
+        "alias": "AMGM"
+      },
+      {
+        "canonical": "Cauchy-Schwarz Inequality",
+        "alias": "CS"
+      },
+      {
+        "canonical": "Vieta's Formulas",
+        "alias": "Vieta"
+      }
+    ],
+    "cauchy-fe": [
+      {
+        "canonical": "Monotonic",
+        "alias": "monotonic increasing"
+      },
+      {
+        "canonical": "Positive on positive reals",
+        "alias": "nonnegative on positives"
+      },
+      {
+        "canonical": "Lebesgue measurable",
+        "alias": "f measurable and additive"
+      },
+      {
+        "canonical": "Convex",
+        "alias": "f is convex"
+      },
+      {
+        "canonical": "Limit exists at one point",
+        "alias": "f has a limit at a point"
+      }
+    ],
+    "combo-theorem": [
+      {
+        "canonical": "Erdős-Ko-Rado Theorem",
+        "alias": "EKRC"
+      },
+      {
+        "canonical": "Kruskal-Katona Theorem",
+        "alias": "KK theorem"
+      },
+      {
+        "canonical": "Brooks's Theorem",
+        "alias": "Brook's theorem"
+      },
+      {
+        "canonical": "Cayley's Formula",
+        "alias": "Cayley tree formula"
+      },
+      {
+        "canonical": "Sauer-Shelah Lemma",
+        "alias": "VC Sauer lemma"
+      },
+      {
+        "canonical": "Kleitman's Theorem",
+        "alias": "Kleitman"
+      }
+    ],
+    "geo-theorem": [
+      {
+        "canonical": "Simson Line Theorem",
+        "alias": "Wallace-Simson"
+      },
+      {
+        "canonical": "Dandelin Spheres Theorem",
+        "alias": "Dandelin"
+      },
+      {
+        "canonical": "Clifford's Circle Theorems",
+        "alias": "Clifford"
+      },
+      {
+        "canonical": "Van Aubel's Theorem",
+        "alias": "Aubel"
+      },
+      {
+        "canonical": "Van Aubel's Theorem",
+        "alias": "Aubel's theorem"
+      }
+    ],
+    "nt-theorem": [
+      {
+        "canonical": "Vinogradov's Three-Primes Theorem",
+        "alias": "Vinogradov's theorem"
+      },
+      {
+        "canonical": "Fermat's Last Theorem",
+        "alias": "FLT (the big one)"
+      },
+      {
+        "canonical": "Minkowski's Convex Body Theorem",
+        "alias": "Minkowski's theorem"
+      },
+      {
+        "canonical": "Minkowski's Convex Body Theorem",
+        "alias": "Minkowski convex body"
+      }
+    ],
+    "oly-slang-degen": [
+      {
+        "canonical": "degen",
+        "alias": "degenning"
+      }
+    ],
+    "olympiad-book-author": [
+      {
+        "canonical": "Putnam and Beyond authors Gelca",
+        "alias": "Andreescu & Gelca"
+      }
+    ],
+    "olympiad-contest": [
+      {
+        "canonical": "IMO Shortlist",
+        "alias": "ISL"
+      },
+      {
+        "canonical": "TST",
+        "alias": "USA TST"
+      },
+      {
+        "canonical": "CMO Canadian",
+        "alias": "Canada MO"
+      }
+    ],
+    "proof-technique": [
+      {
+        "canonical": "Casework",
+        "alias": "cases"
+      },
+      {
+        "canonical": "Generating Functions",
+        "alias": "GFs"
+      },
+      {
+        "canonical": "Congruence classes",
+        "alias": "modulo"
+      },
+      {
+        "canonical": "Homogenization",
+        "alias": "homogenize"
+      },
+      {
+        "canonical": "Contradiction",
+        "alias": "assume for contradiction"
+      },
+      {
+        "canonical": "Induction",
+        "alias": "induct on n"
+      },
+      {
+        "canonical": "Extremal Principle",
+        "alias": "take the largest"
+      },
+      {
+        "canonical": "Parity argument",
+        "alias": "look at parity"
+      },
+      {
+        "canonical": "Parity argument",
+        "alias": "consider mod 2"
+      },
+      {
+        "canonical": "Bounding / Squeezing",
+        "alias": "bound it"
+      }
+    ]
+  },
+  "newAnswers": {
+    "alg-theorem": [
+      {
+        "canonical": "UVW Method",
+        "tier": "rare",
+        "detail": "Method for symmetric inequalities using uvw variables"
+      },
+      {
+        "canonical": "Tangent Line Trick",
+        "tier": "rare",
+        "detail": "Technique using tangent lines to prove inequalities"
+      },
+      {
+        "canonical": "Smoothing",
+        "tier": "rare",
+        "detail": "Technique of reducing inequality to smoother variables"
+      },
+      {
+        "canonical": "Isolated Fudging",
+        "tier": "rare",
+        "detail": "Method of isolating terms to prove inequalities"
+      },
+      {
+        "canonical": "p,q,r Method",
+        "tier": "rare",
+        "detail": "Method for symmetric inequalities using elementary symmetric sums",
+        "aliases": [
+          "pqr method"
+        ]
+      }
+    ],
+    "combo-theorem": [
+      {
+        "canonical": "Birkhoff-von Neumann Theorem",
+        "tier": "rare",
+        "detail": "Doubly stochastic matrices are convex combinations of permutation matrices",
+        "aliases": [
+          "Birkhoff's Theorem"
+        ]
+      },
+      {
+        "canonical": "Sylvester-Gallai Theorem",
+        "tier": "rare",
+        "detail": "Finite non-collinear point set has an ordinary line"
+      },
+      {
+        "canonical": "Roth's Theorem",
+        "tier": "deep_cut",
+        "detail": "Dense subsets of integers contain 3-term arithmetic progressions",
+        "aliases": [
+          "Roth's Theorem on Arithmetic Progressions"
+        ]
+      },
+      {
+        "canonical": "Green-Tao Theorem",
+        "tier": "deep_cut",
+        "detail": "Primes contain arbitrarily long arithmetic progressions"
+      },
+      {
+        "canonical": "Hilton-Milner Theorem",
+        "tier": "rare",
+        "detail": "Bound on intersecting families with empty total intersection"
+      },
+      {
+        "canonical": "Aharoni-Haxell Theorem",
+        "tier": "deep_cut",
+        "detail": "Generalization of Hall's theorem to hypergraph matchings"
+      }
+    ],
+    "nt-theorem": [
+      {
+        "canonical": "Ruzsa Triangle Inequality",
+        "tier": "rare",
+        "detail": "Additive combinatorics inequality bounding sumset sizes via differences.",
+        "aliases": [
+          "Ruzsa's triangle inequality"
+        ]
+      },
+      {
+        "canonical": "Plünnecke's Inequality",
+        "tier": "rare",
+        "detail": "Additive combinatorics inequality relating sumsets and ratios of set sizes.",
+        "aliases": [
+          "Plünnecke-Ruzsa inequality"
+        ]
+      },
+      {
+        "canonical": "Vosper's Theorem",
+        "tier": "rare",
+        "detail": "Characterizes when sumset size is small in prime cyclic groups."
+      },
+      {
+        "canonical": "Faltings' Theorem",
+        "tier": "deep_cut",
+        "detail": "Finiteness of rational points on curves of genus >1.",
+        "aliases": [
+          "Mordell conjecture"
+        ]
+      }
+    ],
+    "olympiad-contest": [
+      {
+        "canonical": "China TST",
+        "tier": "rare",
+        "detail": "Chinese national team selection test for IMO",
+        "aliases": [
+          "China Team Selection Test",
+          "CTST"
+        ]
+      },
+      {
+        "canonical": "Canadian Intermediate Mathematics Contest",
+        "tier": "rare",
+        "detail": "Canadian math contest for grade 9-10 students",
+        "aliases": [
+          "CIMC"
+        ]
+      },
+      {
+        "canonical": "UKMT",
+        "tier": "schooler",
+        "detail": "UK Mathematics Trust, organizes British math competitions",
+        "aliases": [
+          "United Kingdom Mathematics Trust"
+        ]
+      }
+    ]
+  }
+}

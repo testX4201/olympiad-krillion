@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a famous calculus or real analysis theorem or rule",
-  "scopeNote": "Core calculus & analysis rules/theorems (Chain rule, Mean Value Theorem, L'Hôpital's rule, Fundamental Theorem of Calculus, Squeeze Theorem, etc.).",
-  "placeholder": "e.g. Mean Value Theorem or L'Hopital's rule",
+  "scopeNote": "Core calculus and real analysis rules and theorems.",
+  "placeholder": "Type a calculus theorem or rule…",
   "matchMode": "text",
   "stripSuffixes": [
     "theorem",

@@ -1,8 +1,8 @@
 {
   "id": "named-classic-proof-phrase",
   "title": "Name a classic phrase, abbreviation, or shorthand written in math proofs",
-  "scopeNote": "Everyday proof-writing staples (e.g. Q.E.D., WLOG, Iff, Contradiction, Base Case, Claim, Lemma, Halmos Box, WTS, By Symmetry).",
-  "placeholder": "e.g. Q.E.D., WLOG, Iff, Base Case, Claim, By Symmetry...",
+  "scopeNote": "Common phrases, abbreviations, and shorthand used in mathematical proofs.",
+  "placeholder": "Type a proof phrase or abbreviation…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

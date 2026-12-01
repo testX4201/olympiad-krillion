@@ -60,6 +60,16 @@ describe('text mode', () => {
   it('rejections for unrelated input', () => {
     expect(matchAnswer(prompt, 'zqxwv').status).toBe('rejected');
   });
+  it('does not autocorrect short surname theorems across different mathematicians (Serre vs Segre)', () => {
+    const p = mkPrompt({
+      stripSuffixes: ['theorem', 'lemma', 'inequality', "'s"],
+      answers: [ans("Segre's Theorem", 'deep_cut', ['segre theorem'])],
+    });
+    expect(matchAnswer(p, "Serre's theorem").status).not.toBe('accepted');
+    expect(matchAnswer(p, 'Serre theorem').status).not.toBe('accepted');
+    expect(matchAnswer(p, 'Serre').status).not.toBe('accepted');
+    expect(matchAnswer(p, "Segre's theorem").status).toBe('accepted');
+  });
 });
 
 describe('text mode anti-exploit guardrail', () => {

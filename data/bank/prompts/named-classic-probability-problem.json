@@ -1,8 +1,8 @@
 {
   "id": "named-classic-probability-problem",
   "title": "Name a classic probability or combinatorics problem",
-  "scopeNote": "Famous named probability, counting, or discrete-math problems (e.g. Monty Hall, Birthday Paradox, Coupon Collector).",
-  "placeholder": "e.g. Monty Hall Problem, Birthday Paradox, Gambler's Ruin...",
+  "scopeNote": "Famous named problems in probability and combinatorics.",
+  "placeholder": "Type a probability problem…",
   "pack": "theorems",
   "dailySlot": "theory",
   "answers": [

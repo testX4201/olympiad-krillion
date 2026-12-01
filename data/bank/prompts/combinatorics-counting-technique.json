@@ -1,8 +1,8 @@
 {
   "id": "combinatorics-counting-technique",
   "title": "Name a classic counting or combinatorial proof technique",
-  "scopeNote": "Core combinatorics proof methods (e.g. Double Counting, Bijection, Pigeonhole Principle, Stars and Bars, Inclusion-Exclusion, Probabilistic Method).",
-  "placeholder": "e.g. Double Counting, Bijection, Pigeonhole Principle, Induction...",
+  "scopeNote": "Core combinatorics proof methods.",
+  "placeholder": "Type a counting technique…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

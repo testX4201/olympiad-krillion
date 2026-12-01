@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named mathematical law or principle in physics",
-  "scopeNote": "Classic mathematical laws from physics and applied math (Newton's laws, Kepler's laws, Snell's law, Hooke's law, Noether's theorem, etc.).",
-  "placeholder": "e.g. Snell's law or Noether's theorem",
+  "scopeNote": "Classic mathematical laws and principles from physics and applied math.",
+  "placeholder": "Type a physics law or principle…",
   "matchMode": "text",
   "stripSuffixes": [
     "law",

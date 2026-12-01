@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Write down a palindromic prime",
   "scopeNote": "A prime number that reads the same forwards and backwards in base 10. Longer palindromes score higher.",
-  "placeholder": "e.g. 131",
+  "placeholder": "Type a number…",
   "matchMode": "number",
   "rule": "palindromic_prime",
   "sourceLabel": "Computed primality",

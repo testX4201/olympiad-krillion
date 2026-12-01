@@ -1,8 +1,8 @@
 {
   "id": "named-classic-calculus-computed-quantity",
   "title": "Name a classic physical or geometric quantity computed by derivatives or integrals",
-  "scopeNote": "Calculus quantities (e.g. Velocity, Acceleration, Jerk, Displacement, Area Under a Curve, Volume of Revolution, Arc Length, Center of Mass, Work, Flux, Gradient, Divergence, Curl, Curvature).",
-  "placeholder": "e.g. Velocity, Acceleration, Displacement, Area Under a Curve, Volume of Revolution, Arc Length, Work...",
+  "scopeNote": "Calculus quantities.",
+  "placeholder": "Type a calculus quantity…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

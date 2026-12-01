@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a Platonic, Archimedean, or named 3D polyhedron",
-  "scopeNote": "Named 3D polyhedra (Platonic solids, Archimedean solids, Catalan solids, Kepler-Poinsot, etc.).",
-  "placeholder": "e.g. Dodecahedron",
+  "scopeNote": "Named 3D polyhedra, including Platonic, Archimedean, and Catalan solids.",
+  "placeholder": "Type a polyhedron name…",
   "matchMode": "text",
   "stripSuffixes": [
     "polyhedron"

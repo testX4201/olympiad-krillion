@@ -1,8 +1,19 @@
 {
  "geo-theorem": {
-  "added": 350,
-  "duplicates": [],
-  "aliases_absorbed": 0,
+  "added": 408,
+  "duplicates": [
+   [
+    "handouts-olympiad.json",
+    "Euler's Triangle Formula",
+    "Euler's Theorem in Geometry"
+   ],
+   [
+    "theorems-wikipedia.json",
+    "Incenter-Excenter Lemma",
+    "Incenter-Excenter Lemma (Fact 5)"
+   ]
+  ],
+  "aliases_absorbed": 3,
   "aliases_dropped": [
    [
     "theorems-wikipedia.json",
@@ -13,6 +24,16 @@
   ],
   "invalid": [],
   "warnings": [
+   [
+    "handouts-olympiad.json",
+    "Complete Quadrilateral Miquel Point",
+    "no form of at most 32 characters"
+   ],
+   [
+    "handouts-olympiad.json",
+    "Degenerate Conic / Pascal on 5 Points",
+    "no form of at most 32 characters"
+   ],
    [
     "theorems-mathworld.json",
     "Bernstein Minimal Surface Theorem",
@@ -110,13 +131,17 @@
    ]
   ],
   "files": {
+   "handouts-olympiad.json": {
+    "entries": 60,
+    "added": 59
+   },
    "theorems-mathworld.json": {
     "entries": 129,
     "added": 129
    },
    "theorems-wikipedia.json": {
     "entries": 221,
-    "added": 221
+    "added": 220
    }
   },
   "tiers_changed": 0,
@@ -124,7 +149,7 @@
   "tiers_bad": []
  },
  "alg-theorem": {
-  "added": 660,
+  "added": 687,
   "duplicates": [
    [
     "playtest-aliases.json",
@@ -150,6 +175,18 @@
     "Bergström's Inequality (Titu's Lemma / Engel Form)",
     "engel form",
     "Titu's Lemma"
+   ],
+   [
+    "handouts-olympiad.json",
+    "Maclaurin's Inequalities",
+    "Maclaurin's Inequality",
+    "Maclaurin's Inequality"
+   ],
+   [
+    "handouts-olympiad.json",
+    "Maclaurin's Inequalities",
+    "Maclaurin Inequality",
+    "Maclaurin's Inequality"
    ],
    [
     "theorems-wikipedia.json",
@@ -406,6 +443,10 @@
     "entries": 2,
     "added": 2
    },
+   "handouts-olympiad.json": {
+    "entries": 27,
+    "added": 27
+   },
    "playtest-aliases.json": {
     "entries": 2,
     "added": 1
@@ -424,9 +465,15 @@
   "tiers_bad": []
  },
  "combo-theorem": {
-  "added": 234,
-  "duplicates": [],
-  "aliases_absorbed": 0,
+  "added": 248,
+  "duplicates": [
+   [
+    "handouts-olympiad.json",
+    "Erdős-Ko-Rado",
+    "Erdős-Ko-Rado Theorem"
+   ]
+  ],
+  "aliases_absorbed": 2,
   "aliases_dropped": [],
   "invalid": [],
   "warnings": [
@@ -512,6 +559,10 @@
    ]
   ],
   "files": {
+   "handouts-olympiad.json": {
+    "entries": 15,
+    "added": 14
+   },
    "theorems-mathworld.json": {
     "entries": 65,
     "added": 65
@@ -526,16 +577,27 @@
   "tiers_bad": []
  },
  "nt-theorem": {
-  "added": 284,
+  "added": 297,
   "duplicates": [
+   [
+    "handouts-olympiad.json",
+    "Legendre's Formula",
+    "Legendre's Formula"
+   ],
    [
     "playtest-aliases.json",
     "Legendre's Three-Square Theorem",
     "Legendre's Three-Square Theorem"
    ]
   ],
-  "aliases_absorbed": 1,
+  "aliases_absorbed": 3,
   "aliases_dropped": [
+   [
+    "handouts-olympiad.json",
+    "Pell's Equation Solvability Theorem",
+    "Pell Equation",
+    "Pell's Equation"
+   ],
    [
     "theorems-wikipedia.json",
     "Gelfond-Schneider Theorem",
@@ -690,6 +752,10 @@
    "deepseek-sweep.json": {
     "entries": 2,
     "added": 2
+   },
+   "handouts-olympiad.json": {
+    "entries": 14,
+    "added": 13
    },
    "playtest-aliases.json": {
     "entries": 1,
@@ -1131,7 +1197,7 @@
   "tiers_bad": []
  },
  "geo-config-lemma": {
-  "added": 195,
+  "added": 232,
   "duplicates": [
    [
     "aops-geoslang.json",
@@ -1162,9 +1228,19 @@
     "culture-configurations.json",
     "Isoptic cubic",
     "Isoptic Cubic Method"
+   ],
+   [
+    "handouts-olympiad.json",
+    "Desargues' Theorem",
+    "Desargues's Theorem"
+   ],
+   [
+    "handouts-olympiad.json",
+    "Homothety",
+    "Homothety"
    ]
   ],
-  "aliases_absorbed": 6,
+  "aliases_absorbed": 8,
   "aliases_dropped": [
    [
     "aops-geoslang.json",
@@ -1183,6 +1259,18 @@
     "Pole and Polar (La Hire's Theorem)",
     "la hire",
     "La Hire's theorem"
+   ],
+   [
+    "handouts-olympiad.json",
+    "Circular Inversion",
+    "Inversion",
+    "Inversion"
+   ],
+   [
+    "handouts-olympiad.json",
+    "Circular Inversion",
+    "Circle Inversion",
+    "Inversion"
    ]
   ],
   "invalid": [],
@@ -1221,6 +1309,16 @@
     "deepseek-sweep.json",
     "Pole and Polar (La Hire's Theorem)",
     "no source"
+   ],
+   [
+    "handouts-olympiad.json",
+    "Complete Quadrilateral Miquel Point",
+    "no form of at most 32 characters"
+   ],
+   [
+    "handouts-olympiad.json",
+    "Degenerate Conic / Pascal on 5 Points",
+    "no form of at most 32 characters"
    ]
   ],
   "files": {
@@ -1239,6 +1337,10 @@
    "deepseek-sweep.json": {
     "entries": 1,
     "added": 1
+   },
+   "handouts-olympiad.json": {
+    "entries": 39,
+    "added": 37
    }
   },
   "tiers_changed": 6,
@@ -1592,15 +1694,25 @@
   "tiers_bad": []
  },
  "named-inequality": {
-  "added": 190,
+  "added": 224,
   "duplicates": [
+   [
+    "handouts-olympiad.json",
+    "Aczél's Inequality",
+    "Aczel's Inequality"
+   ],
+   [
+    "handouts-olympiad.json",
+    "Euler's Triangle Inequality",
+    "Euler's Inequality"
+   ],
    [
     "playtest-aliases.json",
     "Pedoe's Inequality",
     "Pedoe's Inequality"
    ]
   ],
-  "aliases_absorbed": 2,
+  "aliases_absorbed": 3,
   "aliases_dropped": [],
   "invalid": [],
   "warnings": [
@@ -1686,6 +1798,10 @@
    ]
   ],
   "files": {
+   "handouts-olympiad.json": {
+    "entries": 36,
+    "added": 34
+   },
    "playtest-aliases.json": {
     "entries": 1,
     "added": 0

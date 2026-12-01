@@ -1,8 +1,8 @@
 {
   "id": "named-classic-series-convergence-test",
   "title": "Name a classic infinite series convergence test in calculus and analysis",
-  "scopeNote": "Tests for ∑ a_n (e.g. Nth-Term Test, Ratio Test, Root Test, Integral Test, Comparison Test, Limit Comparison Test, Alternating Series Test, Cauchy Condensation Test).",
-  "placeholder": "e.g. Ratio Test, Root Test, Integral Test, Comparison Test, Alternating Series Test...",
+  "scopeNote": "Tests for convergence of infinite series in calculus and analysis.",
+  "placeholder": "Type a convergence test…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

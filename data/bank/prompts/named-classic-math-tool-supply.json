@@ -1,8 +1,8 @@
 {
   "id": "named-classic-math-tool-supply",
   "title": "Name a classic math tool, instrument, or exam-room supply",
-  "scopeNote": "Physical & digital tools used by students and mathematicians (e.g. Compass, Straightedge, Protractor, Graph Paper, Hagoromo Chalk, Slide Rule, Abacus, TI-84, GeoGebra, Desmos).",
-  "placeholder": "e.g. Compass, Straightedge, Protractor, Graph Paper, Abacus, Slide Rule, Desmos...",
+  "scopeNote": "Physical and digital tools used by students and mathematicians.",
+  "placeholder": "Type a math tool…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",
@@ -12,7 +12,11 @@
       "tier": "plankton",
       "aliases": [
         "dividers",
-        "geometry compass"
+        "geometry compass",
+        "compass set",
+        "drafting compass",
+        "bow compass",
+        "beam compass"
       ],
       "detail": "Half of Euclid's immortal compass-and-straightedge toolkit — essential in every IMO geometry exam!"
     },
@@ -28,7 +32,8 @@
       "canonical": "Protractor",
       "tier": "plankton",
       "aliases": [
-        "angle measurer"
+        "angle measurer",
+        "protractor set"
       ],
       "detail": "Semicircular tool for measuring angles (explicitly BANNED at the IMO — compass & straightedge only!)."
     },
@@ -47,7 +52,9 @@
       "aliases": [
         "grid paper",
         "quad paper",
-        "coordinate paper"
+        "coordinate paper",
+        "graphing notebook",
+        "quad ruled notebook"
       ],
       "detail": "Squared paper for neat diagrams, grids, and combinatorics experiments."
     },
@@ -99,7 +106,9 @@
       "tier": "plankton",
       "aliases": [
         "soroban",
-        "suanpan"
+        "suanpan",
+        "counting beads",
+        "counting frame"
       ],
       "detail": "Ancient bead-frame calculator still outrunning electronic calculators in flash-anzan speed contests!"
     },
@@ -111,7 +120,8 @@
         "2b pencil",
         "pen",
         "eraser",
-        "scratch paper"
+        "scratch paper",
+        "mech pencil"
       ],
       "detail": "Standard AMC/AIME/IMO exam weapon (plus a mountain of scratch paper!)."
     },
@@ -153,7 +163,8 @@
       "tier": "plankton",
       "aliases": [
         "mathematica",
-        "wolfram"
+        "wolfram",
+        "Wolfram Alpha"
       ],
       "detail": "Instant symbolic integrator, OEIS companion, and sanity-checker for ugly algebra!"
     },
@@ -180,7 +191,8 @@
       "canonical": "Origami Paper",
       "tier": "plankton",
       "aliases": [
-        "origami"
+        "origami",
+        "folding paper"
       ],
       "detail": "Paper-folding (Huzita-Hatori axioms) is STRICTLY more powerful than compass-and-straightedge — it can trisect angles and double the cube!"
     },
@@ -306,7 +318,8 @@
       "tier": "too_clever",
       "aliases": [
         "log table",
-        "log tables"
+        "log tables",
+        "trig table"
       ],
       "detail": "Napier/Briggs printed tables that turned multiplication into addition for 350 years!"
     },
@@ -315,9 +328,49 @@
       "tier": "deep_cut",
       "aliases": [
         "nomogram",
-        "nomograph"
+        "nomograph",
+        "slide chart"
       ],
       "detail": "2D graphical calculator where laying a straightedge across two scales reads a third function value!"
+    },
+    {
+      "canonical": "Marked Ruler (Neusis)",
+      "tier": "deep_cut",
+      "aliases": [
+        "Neusis",
+        "Neusis Ruler",
+        "Neusis Construction",
+        "Marked Straightedge",
+        "Marked Ruler"
+      ],
+      "detail": "Graduated/marked straightedge for sliding (neusis) constructions — strictly stronger than compass & straightedge (can trisect angles and double the cube)."
+    },
+    {
+      "canonical": "Mathomat",
+      "tier": "rare",
+      "aliases": [
+        "Mathomat Template",
+        "Geometry Template"
+      ],
+      "detail": "Geometric drawing template beloved in Australian classrooms — banned at the IMO alongside protractors."
+    },
+    {
+      "canonical": "Geoboard",
+      "tier": "schooler",
+      "detail": "Pegboard with rubber bands for exploring geometry concepts",
+      "aliases": [
+        "pegboard"
+      ]
+    },
+    {
+      "canonical": "Tangram",
+      "tier": "schooler",
+      "detail": "Seven-piece dissection puzzle forming shapes from a square"
+    },
+    {
+      "canonical": "Divider (Compass)",
+      "tier": "rare",
+      "detail": "Compass-like tool with two points for measuring distances"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "id": "num-power-of-two",
   "title": "Write down a power of 2 (2^k)",
-  "scopeNote": "Any power of two 2^k (k ≥ 0). Higher memorized powers score higher — 2^37+ hits Krillion!",
-  "placeholder": "e.g. 64, 1024, 65536, 1048576...",
+  "scopeNote": "Any integer of the form 2^k with k ≥ 0. Higher memorized powers score higher — very large powers hit Krillion!",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

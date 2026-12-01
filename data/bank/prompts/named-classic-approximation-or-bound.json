@@ -1,8 +1,8 @@
 {
   "id": "named-classic-approximation-or-bound",
   "title": "Name a classic mathematical approximation, bound, or asymptotic",
-  "scopeNote": "Famous approximations and bounds (e.g. Stirling's Approximation, Prime Number Theorem, Small-Angle Approximation, 22/7, Union Bound, Newton's Method).",
-  "placeholder": "e.g. Stirling's Approximation, Prime Number Theorem, 22/7, Small-Angle...",
+  "scopeNote": "Famous approximations and bounds.",
+  "placeholder": "Type an approximation or bound…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

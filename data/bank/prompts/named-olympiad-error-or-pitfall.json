@@ -1,8 +1,8 @@
 {
   "id": "named-olympiad-error-or-pitfall",
   "title": "Name a classic math olympiad mistake or proof pitfall",
-  "scopeNote": "Common proof bugs, contest blunders, and logical traps every olympiad student knows (e.g. Fake Solve, Dividing by Zero, Configuration Issue).",
-  "placeholder": "e.g. Fake Solve, Dividing by Zero, Silly Mistake...",
+  "scopeNote": "Common proof bugs, contest blunders, and logical traps every olympiad student knows.",
+  "placeholder": "Type a common mistake or pitfall…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

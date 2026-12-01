@@ -3,8 +3,8 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a named class of integers",
-  "scopeNote": "Named types of integers (prime, perfect, triangular, Carmichael, Harshad, happy, etc.).",
-  "placeholder": "e.g. Carmichael number",
+  "scopeNote": "Named types of integers from number theory and recreational mathematics.",
+  "placeholder": "Type a named class of integers…",
   "matchMode": "text",
   "stripSuffixes": [
     "numbers",

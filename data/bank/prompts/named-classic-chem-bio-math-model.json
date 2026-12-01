@@ -1,8 +1,8 @@
 {
   "id": "named-classic-chem-bio-math-model",
   "title": "Name a classic mathematical formula, model, or law in chemistry and biology",
-  "scopeNote": "Math in bio & chem (e.g. Half-Life, Hardy-Weinberg Equilibrium, Punnett Square, SIR Epidemic Model, R_0, Turing Patterns, Square-Cube Law, Arrhenius Equation, Michaelis-Menten, Gibbs Free Energy, Beer-Lambert Law).",
-  "placeholder": "e.g. Half-Life, Hardy-Weinberg Equilibrium, Punnett Square, SIR Epidemic Model, Square-Cube Law, Arrhenius Equation...",
+  "scopeNote": "Math in bio & chem.",
+  "placeholder": "Type a bio or chem math model…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

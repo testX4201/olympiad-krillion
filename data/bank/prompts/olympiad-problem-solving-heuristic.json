@@ -1,8 +1,8 @@
 {
   "id": "olympiad-problem-solving-heuristic",
   "title": "Name a classic problem-solving heuristic or first-step strategy",
-  "scopeNote": "Pólya-style and olympiad problem-solving instincts (e.g. Try Small Cases, Work Backwards, Draw a Diagram, Wishful Thinking, Plug in 0 and 1).",
-  "placeholder": "e.g. Try Small Cases, Work Backwards, Draw a Diagram, Wishful Thinking...",
+  "scopeNote": "Pólya-style and olympiad problem-solving instincts.",
+  "placeholder": "Type a heuristic…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

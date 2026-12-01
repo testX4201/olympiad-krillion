@@ -1,8 +1,8 @@
 {
   "id": "named-classic-olympiad-combinatorics-concept",
   "title": "Name a classic concept or tool in olympiad combinatorics",
-  "scopeNote": "Core combinatorics proof tools and structures (e.g. Pigeonhole Principle, Double Counting, Invariant, Generating Function, Hall's Marriage Theorem).",
-  "placeholder": "e.g. Pigeonhole Principle, Double Counting, Invariant, Hall's Marriage Theorem...",
+  "scopeNote": "Core concepts and proof tools in olympiad combinatorics.",
+  "placeholder": "Type a combinatorics tool…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

@@ -13,6 +13,7 @@ const prompts: Prompt[] = JSON.parse(readFileSync(join(root, 'public/data/prompt
 const lookup: ProblemLookup = JSON.parse(readFileSync(join(root, 'public/data/problem_lookup.json'), 'utf-8'));
 
 const TIERS: Tier[] = ['plankton', 'too_clever', 'schooler', 'rare', 'deep_cut', 'krillion'];
+const CORE_TIERS: Tier[] = ['plankton', 'schooler', 'rare', 'deep_cut', 'krillion'];
 const VALID_SLOTS = new Set<string>(DAILY_SLOT_ORDER);
 
 describe('dataset integrity', () => {
@@ -28,7 +29,7 @@ describe('dataset integrity', () => {
       expect(VALID_SLOTS.has(p.dailySlot), `${p.id} has invalid dailySlot ${p.dailySlot}`).toBe(true);
       expect(p.answers.length).toBeGreaterThanOrEqual(10);
       const tiers = new Set(p.answers.map(a => a.tier));
-      for (const t of TIERS) expect(tiers, `${p.id} missing tier ${t}`).toContain(t);
+      for (const t of CORE_TIERS) expect(tiers, `${p.id} missing tier ${t}`).toContain(t);
       for (const a of p.answers) {
         expect(a.canonical).toBeTruthy();
         expect(TIERS).toContain(a.tier);

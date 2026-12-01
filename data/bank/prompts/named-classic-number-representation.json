@@ -1,8 +1,8 @@
 {
   "id": "named-classic-number-representation",
   "title": "Name a classic number base, numeral system, or way of representing numbers",
-  "scopeNote": "From Binary, Decimal, Hexadecimal, and Roman Numerals to Continued Fractions, Balanced Ternary, Zeckendorf Representation, Factoradic, and p-adic Expansion.",
-  "placeholder": "e.g. Binary, Decimal, Hexadecimal, Roman Numerals, Continued Fraction, Zeckendorf...",
+  "scopeNote": "Number bases, numeral systems, and ways of representing numbers.",
+  "placeholder": "Type a number system…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

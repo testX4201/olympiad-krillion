@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a concept or code in information theory & coding",
-  "scopeNote": "Entropy, compression, and error-correcting codes (bit, Shannon entropy, Huffman coding, Hamming code, Reed-Solomon, Kraft's inequality, etc.).",
-  "placeholder": "e.g. Shannon entropy or Huffman coding",
+  "scopeNote": "Concepts in entropy, compression, and error-correcting codes.",
+  "placeholder": "Type an information theory concept…",
   "matchMode": "text",
   "sourceLabel": "Information & Coding Theory",
   "answers": [

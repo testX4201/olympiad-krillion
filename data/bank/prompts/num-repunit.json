@@ -1,8 +1,8 @@
 {
   "id": "num-repunit",
   "title": "Write down a base-10 repunit (1, 11, 111, 1111, …)",
-  "scopeNote": "All-ones integers R_k = (10^k − 1)/9 — classic olympiad number theory family (R_2 = 11, R_19, and R_23 are repunit primes!).",
-  "placeholder": "e.g. 1, 11, 111, 1111, 11111...",
+  "scopeNote": "An all-ones integer of the form R_k = (10^k − 1)/9 — a classic olympiad number theory family.",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

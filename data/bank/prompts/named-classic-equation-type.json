@@ -1,8 +1,8 @@
 {
   "id": "named-classic-equation-type",
   "title": "Name a classic type of mathematical equation",
-  "scopeNote": "From Linear, Quadratic, Cubic, and Diophantine Equations to Functional Equations, Pell's Equation, Recurrence Relations, and PDEs.",
-  "placeholder": "e.g. Linear Equation, Quadratic Equation, Diophantine Equation, Functional Equation...",
+  "scopeNote": "Classic types of mathematical equations.",
+  "placeholder": "Type an equation type…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",
