@@ -12,7 +12,9 @@
       "tier": "plankton",
       "aliases": [
         "left as an exercise to the reader",
-        "exercise for the reader"
+        "exercise for the reader",
+        "Left as exercise",
+        "The proof is left"
       ],
       "detail": "The most feared phrase in any math textbook — translation: 'I didn't want to type the 3-page proof.'"
     },
@@ -93,7 +95,8 @@
       "aliases": [
         "suppose for the sake of contradiction",
         "reductio ad absurdum",
-        "assume the contrary"
+        "assume the contrary",
+        "By contradiction"
       ],
       "detail": "Assume the opposite and watch the universe explode."
     },
@@ -313,7 +316,8 @@
       "tier": "plankton",
       "aliases": [
         "god made the integers",
-        "kronecker integers quote"
+        "kronecker integers quote",
+        "God made integers"
       ],
       "detail": "Leopold Kronecker's famous finitist declaration!"
     },
@@ -322,9 +326,27 @@
       "tier": "plankton",
       "aliases": [
         "margin is too narrow",
-        "fermat margin quote"
+        "fermat margin quote",
+        "I have discovered"
       ],
       "detail": "Pierre de Fermat's legendary 1637 margin note that launched 358 years of number theory!"
+    },
+    {
+      "canonical": "Proof by Exhaustion",
+      "tier": "schooler",
+      "detail": "Valid proof technique checking all finite cases",
+      "aliases": [
+        "proof by cases",
+        "brute force proof"
+      ]
+    },
+    {
+      "canonical": "Behold!",
+      "tier": "rare",
+      "detail": "Classic wordless proof exclamation, as in Bhaskara's proof",
+      "aliases": [
+        "QED by picture"
+      ]
     }
   ]
 }

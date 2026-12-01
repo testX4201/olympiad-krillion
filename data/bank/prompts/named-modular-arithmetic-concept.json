@@ -37,7 +37,8 @@
       "tier": "plankton",
       "detail": "Integer x with ax = 1 (mod m), existing iff gcd(a, m) = 1.",
       "aliases": [
-        "Multiplicative inverse"
+        "Multiplicative inverse",
+        "mod inverse"
       ]
     },
     {
@@ -49,7 +50,8 @@
         "Totient function",
         "Phi function",
         "euler phi",
-        "euler's phi"
+        "euler's phi",
+        "Euler totient"
       ]
     },
     {
@@ -62,7 +64,8 @@
       "tier": "too_clever",
       "detail": "Integer congruent to a perfect square modulo m.",
       "aliases": [
-        "QR"
+        "QR",
+        "quadratic residues"
       ]
     },
     {
@@ -78,7 +81,8 @@
         "Multiplicative order",
         "Order",
         "order of an element",
-        "order mod n"
+        "order mod n",
+        "order mod p"
       ]
     },
     {
@@ -121,7 +125,8 @@
       "tier": "rare",
       "detail": "Set of phi(m) integers representing every residue coprime to m.",
       "aliases": [
-        "RRS"
+        "RRS",
+        "reduced residues"
       ]
     },
     {
@@ -174,7 +179,8 @@
       "tier": "plankton",
       "detail": "a^{p-1} = 1 (mod p) for prime p not dividing a.",
       "aliases": [
-        "FLT"
+        "FLT",
+        "Fermat"
       ]
     },
     {
@@ -182,7 +188,8 @@
       "tier": "plankton",
       "detail": "Simultaneous congruences mod pairwise coprime moduli have a unique solution mod their product.",
       "aliases": [
-        "CRT"
+        "CRT",
+        "CRT construction"
       ]
     },
     {

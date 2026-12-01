@@ -253,6 +253,47 @@
         "paul yiu forum geometricorum"
       ],
       "detail": "Paul Yiu's legendary open-access journal dedicated purely to classical Euclidean & triangle geometry!"
+    },
+    {
+      "canonical": "Mathematical Mayhem",
+      "tier": "rare",
+      "detail": "High-school and undergraduate problem journal merged into Crux Mathematicorum."
+    },
+    {
+      "canonical": "Olympiad Corner",
+      "tier": "rare",
+      "detail": "Famous olympiad problem column inside Crux Mathematicorum."
+    },
+    {
+      "canonical": "Elemente der Mathematik",
+      "tier": "deep_cut",
+      "detail": "Swiss journal famous for its olympiad-style problem section."
+    },
+    {
+      "canonical": "Mathematical Spectrum",
+      "tier": "deep_cut",
+      "detail": "UK magazine for high school and undergraduate math students (University of Sheffield)."
+    },
+    {
+      "canonical": "Function",
+      "tier": "deep_cut",
+      "detail": "Classic Australian school mathematics magazine published by Monash University.",
+      "aliases": [
+        "Function Monash"
+      ]
+    },
+    {
+      "canonical": "Kvantik",
+      "tier": "deep_cut",
+      "detail": "Russian math and science magazine for younger students, sister to Kvant."
+    },
+    {
+      "canonical": "The Mathematical Intelligencer",
+      "tier": "rare",
+      "detail": "Springer quarterly featuring essays, puzzles, and mathematical culture.",
+      "aliases": [
+        "Mathematical Intelligencer"
+      ]
     }
   ]
 }

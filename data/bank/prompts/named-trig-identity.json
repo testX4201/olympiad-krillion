@@ -119,7 +119,8 @@
       "tier": "rare",
       "detail": "Tangent half-angle substitution t = tan(x/2) rationalizing trig functions.",
       "aliases": [
-        "Tangent half-angle substitution"
+        "Tangent half-angle substitution",
+        "Tangent half-angle"
       ]
     },
     {
@@ -413,6 +414,20 @@
         "machin formula"
       ],
       "detail": "John Machin's 1706 arctangent identity used to compute π to 100 digits by hand!"
+    },
+    {
+      "canonical": "SOH CAH TOA",
+      "tier": "schooler",
+      "detail": "Mnemonic for sine, cosine, tangent ratios in right triangles"
+    },
+    {
+      "canonical": "Periodicity",
+      "tier": "schooler",
+      "detail": "Trig functions repeat values at fixed period intervals",
+      "aliases": [
+        "Periodic Identities",
+        "Period of Trigonometric Functions"
+      ]
     }
   ]
 }

@@ -51,7 +51,8 @@
       "tier": "too_clever",
       "detail": "A \\ B: elements in A that are not in B.",
       "aliases": [
-        "Relative complement"
+        "Relative complement",
+        "difference"
       ]
     },
     {
@@ -521,6 +522,66 @@
       "tier": "rare",
       "aliases": [],
       "detail": "Relation with no infinite descending chains — enables Noetherian / structural induction!"
+    },
+    {
+      "canonical": "Injection",
+      "tier": "schooler",
+      "detail": "Function mapping distinct inputs to distinct outputs; also called one-to-one",
+      "aliases": [
+        "Injective Function",
+        "One-to-One"
+      ]
+    },
+    {
+      "canonical": "Surjection",
+      "tier": "schooler",
+      "detail": "Function whose image equals its codomain; also called onto",
+      "aliases": [
+        "Surjective Function",
+        "Onto"
+      ]
+    },
+    {
+      "canonical": "Inverse Relation",
+      "tier": "rare",
+      "detail": "Relation formed by reversing all ordered pairs of a given relation",
+      "aliases": [
+        "Converse Relation"
+      ]
+    },
+    {
+      "canonical": "Composition of Relations",
+      "tier": "rare",
+      "detail": "Combining two relations by chaining pairs through a shared middle element",
+      "aliases": [
+        "Relation Composition",
+        "Composition"
+      ]
+    },
+    {
+      "canonical": "Domain",
+      "tier": "schooler",
+      "detail": "Set of all first coordinates of ordered pairs in a relation",
+      "aliases": [
+        "Domain of a Relation"
+      ]
+    },
+    {
+      "canonical": "Codomain",
+      "tier": "schooler",
+      "detail": "Target set into which a function's outputs are mapped",
+      "aliases": [
+        "Codomain of a Function"
+      ]
+    },
+    {
+      "canonical": "Identity Relation",
+      "tier": "rare",
+      "detail": "Relation pairing each element only with itself; diagonal relation",
+      "aliases": [
+        "Diagonal Relation",
+        "Identity"
+      ]
     }
   ]
 }

@@ -1,0 +1,329 @@
+{
+  "id": "olympiad-regional-competitions",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a regional or international math olympiad (other than IMO)",
+  "scopeNote": "Multi-country olympiads and international proof contests (not single-country national exams like USAMO).",
+  "placeholder": "Your guess…",
+  "matchMode": "text",
+  "featuredClassic": false,
+  "sourceLabel": "Official international & regional olympiad archives",
+  "answers": [
+    {
+      "canonical": "EGMO",
+      "tier": "plankton",
+      "detail": "European Girls' Mathematical Olympiad, launched in Cambridge in 2012.",
+      "aliases": [
+        "European Girls Mathematical Olympiad",
+        "European Girls' Mathematical Olympiad"
+      ]
+    },
+    {
+      "canonical": "RMM",
+      "tier": "plankton",
+      "detail": "Romanian Master of Mathematics, elite annual invitational in Bucharest.",
+      "aliases": [
+        "Romanian Master of Mathematics",
+        "Romanian Masters"
+      ]
+    },
+    {
+      "canonical": "APMO",
+      "tier": "plankton",
+      "detail": "Asian Pacific Mathematics Olympiad, held annually since 1989.",
+      "aliases": [
+        "Asian Pacific Mathematics Olympiad"
+      ]
+    },
+    {
+      "canonical": "Putnam",
+      "tier": "plankton",
+      "detail": "William Lowell Putnam Mathematical Competition for US and Canadian undergraduates.",
+      "aliases": [
+        "Putnam Competition",
+        "William Lowell Putnam"
+      ]
+    },
+    {
+      "canonical": "Tournament of the Towns",
+      "tier": "plankton",
+      "detail": "International city-based proof olympiad founded in Russia in 1980.",
+      "aliases": [
+        "Tournament of Towns",
+        "ToT"
+      ]
+    },
+    {
+      "canonical": "Balkan Mathematical Olympiad",
+      "tier": "schooler",
+      "detail": "Annual regional olympiad for Southeastern European countries since 1984.",
+      "aliases": [
+        "Balkan MO",
+        "BMO",
+        "Balkan"
+      ]
+    },
+    {
+      "canonical": "Junior Balkan Mathematical Olympiad",
+      "tier": "schooler",
+      "detail": "Annual regional olympiad for under-15.5 students from Balkan countries.",
+      "aliases": [
+        "JBMO",
+        "Junior Balkan MO",
+        "Junior Balkan"
+      ]
+    },
+    {
+      "canonical": "MEMO",
+      "tier": "schooler",
+      "detail": "Middle European Mathematical Olympiad featuring both individual and team papers.",
+      "aliases": [
+        "Middle European Mathematical Olympiad",
+        "Middle European"
+      ]
+    },
+    {
+      "canonical": "Baltic Way",
+      "tier": "schooler",
+      "detail": "Famous 20-problem, 4.5-hour team olympiad for Baltic Sea countries.",
+      "aliases": [
+        "Baltic Way Mathematical Team Contest"
+      ]
+    },
+    {
+      "canonical": "Iranian Geometry Olympiad",
+      "tier": "schooler",
+      "detail": "Popular international geometry olympiad run from Iran across 60+ countries.",
+      "aliases": [
+        "IGO"
+      ]
+    },
+    {
+      "canonical": "Iranian Combinatorics Olympiad",
+      "tier": "schooler",
+      "detail": "International combinatorics olympiad launched by the Iranian olympiad community.",
+      "aliases": [
+        "ICO"
+      ]
+    },
+    {
+      "canonical": "Sharygin Geometry Olympiad",
+      "tier": "schooler",
+      "detail": "Prestigious international Euclidean geometry olympiad named after Igor Sharygin.",
+      "aliases": [
+        "Sharygin"
+      ]
+    },
+    {
+      "canonical": "Iberoamerican Mathematical Olympiad",
+      "tier": "schooler",
+      "detail": "Annual olympiad for Latin American, Spanish, and Portuguese students since 1985.",
+      "aliases": [
+        "Iberoamerican MO",
+        "OIM",
+        "Iberoamerican"
+      ]
+    },
+    {
+      "canonical": "IMC",
+      "tier": "schooler",
+      "detail": "International Mathematics Competition for University Students, hosted in Bulgaria.",
+      "aliases": [
+        "International Mathematics Competition"
+      ]
+    },
+    {
+      "canonical": "Nordic Mathematical Contest",
+      "tier": "rare",
+      "detail": "Annual 4-problem olympiad for Denmark, Finland, Iceland, Norway, and Sweden.",
+      "aliases": [
+        "NMC",
+        "Nordic MO",
+        "Nordic MC"
+      ]
+    },
+    {
+      "canonical": "Benelux Mathematical Olympiad",
+      "tier": "rare",
+      "detail": "Annual olympiad for Belgium, the Netherlands, and Luxembourg.",
+      "aliases": [
+        "BxMO",
+        "Benelux MO"
+      ]
+    },
+    {
+      "canonical": "Pan-African Mathematics Olympiad",
+      "tier": "rare",
+      "detail": "Continental mathematical olympiad organized by the African Mathematical Union.",
+      "aliases": [
+        "PAMO",
+        "Pan-African MO",
+        "Pan-African"
+      ]
+    },
+    {
+      "canonical": "Tuymaada",
+      "tier": "rare",
+      "detail": "International Olympiad Tuymaada hosted annually in Yakutia, Russia.",
+      "aliases": [
+        "Tuymaada Olympiad"
+      ]
+    },
+    {
+      "canonical": "Zhautykov Olympiad",
+      "tier": "rare",
+      "detail": "International Zhautykov Olympiad (IZhO) in Almaty, Kazakhstan for math, physics, and CS.",
+      "aliases": [
+        "IZhO",
+        "International Zhautykov Olympiad"
+      ]
+    },
+    {
+      "canonical": "Silk Road Mathematical Competition",
+      "tier": "rare",
+      "detail": "International competition for countries along the historic Silk Road.",
+      "aliases": [
+        "SRMC",
+        "Silk Road MO"
+      ]
+    },
+    {
+      "canonical": "Caucasus Mathematical Olympiad",
+      "tier": "rare",
+      "detail": "International olympiad hosted in Maykop, Adygea for Caucasus and guest countries.",
+      "aliases": [
+        "CMO Caucasus",
+        "Caucasus MO"
+      ]
+    },
+    {
+      "canonical": "Austrian-Polish Mathematical Competition",
+      "tier": "rare",
+      "detail": "Historic bilateral olympiad between Austria and Poland (1978–2006), predecessor of MEMO.",
+      "aliases": [
+        "APMC",
+        "Austrian-Polish MO"
+      ]
+    },
+    {
+      "canonical": "Czech-Polish-Slovak Mathematical Competition",
+      "tier": "rare",
+      "detail": "Annual tri-national proof olympiad rotating between Czechia, Poland, and Slovakia.",
+      "aliases": [
+        "CPSMC",
+        "Czech-Polish-Slovak"
+      ]
+    },
+    {
+      "canonical": "Cyberspace Mathematical Competition",
+      "tier": "rare",
+      "detail": "Online international olympiad run by AoPS and MAA in summer 2020 during COVID-19.",
+      "aliases": [
+        "CMC 2020"
+      ]
+    },
+    {
+      "canonical": "Miklós Schweitzer Competition",
+      "tier": "deep_cut",
+      "detail": "Legendary 10-day open-book research-level Hungarian competition open internationally.",
+      "aliases": [
+        "Miklos Schweitzer",
+        "Schweitzer"
+      ]
+    },
+    {
+      "canonical": "PAGMO",
+      "tier": "deep_cut",
+      "detail": "Pan-American Girls' Mathematical Olympiad, launched in 2021.",
+      "aliases": [
+        "Pan-American Girls Mathematical Olympiad"
+      ]
+    },
+    {
+      "canonical": "Mediterranean Mathematics Competition",
+      "tier": "deep_cut",
+      "detail": "Regional competition for Mediterranean Basin countries.",
+      "aliases": [
+        "MMC Mediterranean"
+      ]
+    },
+    {
+      "canonical": "Kürschák Competition",
+      "tier": "deep_cut",
+      "detail": "World's oldest high school math olympiad (Hungary, since 1894).",
+      "aliases": [
+        "Kurschak",
+        "Eötvös Competition",
+        "Eotvos"
+      ]
+    },
+    {
+      "canonical": "Central American and Caribbean MO",
+      "tier": "deep_cut",
+      "detail": "Annual junior regional olympiad (OMCC) for Central America and the Caribbean.",
+      "aliases": [
+        "OMCC"
+      ]
+    },
+    {
+      "canonical": "Cono Sur Mathematical Olympiad",
+      "tier": "deep_cut",
+      "detail": "Southern Cone Olympiad for Argentina, Bolivia, Brazil, Chile, Ecuador, Paraguay, Peru, Uruguay.",
+      "aliases": [
+        "Cono Sur",
+        "Olimpiada del Cono Sur"
+      ]
+    },
+    {
+      "canonical": "SEAMO",
+      "tier": "deep_cut",
+      "detail": "Southeast Asian Mathematical Olympiad.",
+      "aliases": [
+        "Southeast Asian Mathematical Olympiad"
+      ]
+    },
+    {
+      "canonical": "Vojtěch Jarník Competition",
+      "tier": "krillion",
+      "detail": "International university math competition held annually in Ostrava, Czech Republic.",
+      "aliases": [
+        "Vojtech Jarnik",
+        "VJIMC"
+      ]
+    },
+    {
+      "canonical": "Simon Marais Mathematics Competition",
+      "tier": "krillion",
+      "detail": "Asia-Pacific undergraduate proof competition modeled on the Putnam.",
+      "aliases": [
+        "Simon Marais",
+        "SMMC"
+      ]
+    },
+    {
+      "canonical": "Naboj",
+      "tier": "krillion",
+      "detail": "Fast-paced 2-hour European team math competition (Náboj) held across 12+ countries.",
+      "aliases": [
+        "Náboj"
+      ]
+    },
+    {
+      "canonical": "Kangaroo Math",
+      "tier": "schooler",
+      "detail": "World's largest international school math contest with 6+ million participants annually.",
+      "aliases": [
+        "Math Kangaroo",
+        "Kangourou"
+      ]
+    },
+    {
+      "canonical": "European Mathematical Cup",
+      "tier": "rare",
+      "detail": "Annual European olympiad for high school students since 2012",
+      "aliases": [
+        "European Math Cup"
+      ]
+    }
+  ]
+}

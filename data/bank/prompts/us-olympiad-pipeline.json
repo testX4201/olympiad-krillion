@@ -72,7 +72,8 @@
       "canonical": "MATHCOUNTS",
       "tier": "plankton",
       "aliases": [
-        "math counts"
+        "math counts",
+        "MATHCOUNTS Nationals"
       ],
       "detail": "Iconic US middle-school competition featuring Sprint, Target, Team, and Countdown rounds."
     },
@@ -306,6 +307,24 @@
         "mathily"
       ],
       "detail": "Intensive 5-week summer residential math program for high-schoolers!"
+    },
+    {
+      "canonical": "PUMaC",
+      "tier": "rare",
+      "detail": "Princeton University Math Competition, popular high school team contest"
+    },
+    {
+      "canonical": "Purple Comet Math Meet",
+      "tier": "rare",
+      "detail": "International online team math contest for middle and high schoolers"
+    },
+    {
+      "canonical": "Mandelbrot Competition",
+      "tier": "deep_cut",
+      "detail": "Former US high school math contest, now discontinued, named after Mandelbrot",
+      "aliases": [
+        "Mandelbrot"
+      ]
     }
   ]
 }

@@ -21,7 +21,8 @@
       "aliases": [
         "silly",
         "stupid mistake",
-        "careless error"
+        "careless error",
+        "copied wrong"
       ],
       "detail": "Dropping a minus sign or adding 2 + 3 = 6 after solving the hard part."
     },
@@ -46,7 +47,8 @@
       "tier": "plankton",
       "aliases": [
         "computation error",
-        "calculation mistake"
+        "calculation mistake",
+        "arithmetic slip"
       ],
       "detail": "Flawless setup ruined by 17 × 6 = 92 on AIME."
     },
@@ -86,7 +88,8 @@
       "tier": "too_clever",
       "aliases": [
         "fencepost error",
-        "oboe"
+        "oboe",
+        "off by one"
       ],
       "detail": "Counting n − 1 or n + 1 instead of n (classic combinatorics trap!)."
     },
@@ -98,7 +101,9 @@
         "bad induction",
         "faulty induction",
         "missing base case in induction",
-        "no base case"
+        "no base case",
+        "forgot the case n=1",
+        "base case missing"
       ],
       "detail": "Induction step works, except the base case fails (like proving all horses are the same color!)."
     },
@@ -107,7 +112,8 @@
       "tier": "too_clever",
       "aliases": [
         "proof by handwaving",
-        "by symmetry handwave"
+        "by symmetry handwave",
+        "handwave"
       ],
       "detail": "Writing 'clearly' or 'similarly' to skip the hardest case in a proof."
     },
@@ -146,7 +152,8 @@
       "aliases": [
         "extraneous solution",
         "squaring both sides",
-        "squaring gives extraneous roots"
+        "squaring gives extraneous roots",
+        "extraneous roots"
       ],
       "detail": "Forgetting to plug solutions back in after squaring both sides of an equation."
     },
@@ -195,7 +202,8 @@
       "canonical": "Assuming Distinctness",
       "tier": "rare",
       "aliases": [
-        "non-distinct variables"
+        "non-distinct variables",
+        "assuming distinct"
       ],
       "detail": "Treating variables a, b, c as distinct when the problem allows a = b."
     },
@@ -304,7 +312,8 @@
       "canonical": "Forgetting the Equality Condition",
       "tier": "plankton",
       "aliases": [
-        "equality condition"
+        "equality condition",
+        "not checking equality"
       ],
       "detail": "Proving f(x) ≥ k without exhibiting an actual x that achieves equality!"
     },
@@ -349,7 +358,8 @@
       "canonical": "Squaring Both Sides Without Checking Extraneous Roots",
       "tier": "plankton",
       "aliases": [
-        "extraneous roots from squaring"
+        "extraneous roots from squaring",
+        "squared both sides"
       ],
       "detail": "Squaring A = B creates phantom solutions where A = −B!"
     },
@@ -387,6 +397,58 @@
         "converse error"
       ],
       "detail": "Proving only one direction of an 'if and only if' or failing to verify your candidate solutions actually work!"
+    },
+    {
+      "canonical": "Proof by Example",
+      "tier": "schooler",
+      "detail": "Proving a general claim from one or few examples is invalid.",
+      "aliases": [
+        "example is not proof"
+      ]
+    },
+    {
+      "canonical": "Assuming Existence",
+      "tier": "rare",
+      "detail": "Assuming the object or solution exists before proving it does.",
+      "aliases": [
+        "existence assumed"
+      ]
+    },
+    {
+      "canonical": "Configuration Issues",
+      "tier": "rare",
+      "detail": "Geometry proof only valid for acute triangles or one point order, broken in other cases.",
+      "aliases": [
+        "config issues",
+        "configuration bug"
+      ]
+    },
+    {
+      "canonical": "Bluffing a Step",
+      "tier": "schooler",
+      "detail": "Writing 'it is easy to see' over an unproven claim, costing major points.",
+      "aliases": [
+        "bluffing",
+        "proof by clearly"
+      ]
+    },
+    {
+      "canonical": "Misreading the Question",
+      "tier": "schooler",
+      "detail": "Solving a slightly different problem than what was actually asked on the exam.",
+      "aliases": [
+        "misread problem",
+        "misreading"
+      ]
+    },
+    {
+      "canonical": "Incomplete Proof",
+      "tier": "schooler",
+      "detail": "Leaving an unproved gap in the main argument—the #1 cause of unexpected 1s and 2s.",
+      "aliases": [
+        "gap in proof",
+        "incomplete solution"
+      ]
     }
   ]
 }

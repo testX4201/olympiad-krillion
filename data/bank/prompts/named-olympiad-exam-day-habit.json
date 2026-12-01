@@ -100,7 +100,8 @@
       "canonical": "Read All Problems First",
       "tier": "plankton",
       "aliases": [
-        "read all three problems"
+        "read all three problems",
+        "read all problems"
       ],
       "detail": "Read P1, P2, P3 in the first 10 minutes so your subconscious chews on P2/P3 while you solve P1!"
     },
@@ -120,7 +121,8 @@
       "aliases": [
         "check for silly mistakes",
         "silly check",
-        "check work"
+        "check work",
+        "check answers"
       ],
       "detail": "Plug simple numbers into your final formula to catch sign or factor-of-2 errors!"
     },
@@ -147,7 +149,8 @@
       "tier": "too_clever",
       "aliases": [
         "take a walk",
-        "mental reset"
+        "mental reset",
+        "bathroom break"
       ],
       "detail": "Standing up and walking down the hall breaks tunnel vision better than staring at paper!"
     },
@@ -256,7 +259,8 @@
       "tier": "rare",
       "aliases": [
         "team plushie",
-        "lucky charm"
+        "lucky charm",
+        "lucky shirt"
       ],
       "detail": "Many IMO teams bring a tiny plushie mascot to sit on their desk for good luck!"
     },
@@ -318,7 +322,8 @@
       "tier": "plankton",
       "aliases": [
         "two-pass strategy",
-        "two pass strategy"
+        "two pass strategy",
+        "skip hard ones"
       ],
       "detail": "Sweep all quick solves on Pass 1, then invest deep focus on hard problems on Pass 2!"
     },
@@ -367,6 +372,39 @@
         "Geometry Template"
       ],
       "detail": "Geometric drawing template beloved in Australian classrooms — banned at the IMO alongside protractors."
+    },
+    {
+      "canonical": "Five-Minute Problem Triage",
+      "tier": "rare",
+      "detail": "Quickly scanning all problems early to decide which to attack first.",
+      "aliases": [
+        "problem triage",
+        "triage"
+      ]
+    },
+    {
+      "canonical": "Reverse Order Strategy",
+      "tier": "rare",
+      "detail": "Trying problems in reverse order (P3/P6 first) for 20 minutes each before committing.",
+      "aliases": [
+        "reverse order"
+      ]
+    },
+    {
+      "canonical": "One Problem Per Page",
+      "tier": "schooler",
+      "detail": "Starting each solution on a fresh numbered sheet so graders never miss work.",
+      "aliases": [
+        "fresh page per problem"
+      ]
+    },
+    {
+      "canonical": "Strike Out Mistakes",
+      "tier": "schooler",
+      "detail": "Drawing a clean single line through crossed-out work instead of scribbling.",
+      "aliases": [
+        "clean strikeout"
+      ]
     }
   ]
 }
