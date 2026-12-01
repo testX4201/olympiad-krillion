@@ -1,0 +1,583 @@
+{
+ "frames": 1541,
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "sources": [
+  {
+   "src": "climb/climb-h264.mp4",
+   "type": "video/mp4; codecs=\"avc1.640029\""
+  },
+  {
+   "src": "climb/climb-av1.mp4",
+   "type": "video/mp4; codecs=\"av01.0.08M.08\""
+  }
+ ],
+ "stills": [
+  {
+   "units": 0,
+   "src": "climb/stills/u0000.jpg"
+  },
+  {
+   "units": 50,
+   "src": "climb/stills/u0050.jpg"
+  },
+  {
+   "units": 100,
+   "src": "climb/stills/u0100.jpg"
+  },
+  {
+   "units": 150,
+   "src": "climb/stills/u0150.jpg"
+  },
+  {
+   "units": 200,
+   "src": "climb/stills/u0200.jpg"
+  },
+  {
+   "units": 250,
+   "src": "climb/stills/u0250.jpg"
+  },
+  {
+   "units": 300,
+   "src": "climb/stills/u0300.jpg"
+  },
+  {
+   "units": 350,
+   "src": "climb/stills/u0350.jpg"
+  },
+  {
+   "units": 400,
+   "src": "climb/stills/u0400.jpg"
+  },
+  {
+   "units": 450,
+   "src": "climb/stills/u0450.jpg"
+  },
+  {
+   "units": 500,
+   "src": "climb/stills/u0500.jpg"
+  },
+  {
+   "units": 550,
+   "src": "climb/stills/u0550.jpg"
+  },
+  {
+   "units": 600,
+   "src": "climb/stills/u0600.jpg"
+  },
+  {
+   "units": 650,
+   "src": "climb/stills/u0650.jpg"
+  },
+  {
+   "units": 700,
+   "src": "climb/stills/u0700.jpg"
+  },
+  {
+   "units": 750,
+   "src": "climb/stills/u0750.jpg"
+  },
+  {
+   "units": 800,
+   "src": "climb/stills/u0800.jpg"
+  },
+  {
+   "units": 850,
+   "src": "climb/stills/u0850.jpg"
+  },
+  {
+   "units": 900,
+   "src": "climb/stills/u0900.jpg"
+  },
+  {
+   "units": 950,
+   "src": "climb/stills/u0950.jpg"
+  },
+  {
+   "units": 1000,
+   "src": "climb/stills/u1000.jpg"
+  },
+  {
+   "units": 1050,
+   "src": "climb/stills/u1050.jpg"
+  },
+  {
+   "units": 1100,
+   "src": "climb/stills/u1100.jpg"
+  },
+  {
+   "units": 1150,
+   "src": "climb/stills/u1150.jpg"
+  },
+  {
+   "units": 1200,
+   "src": "climb/stills/u1200.jpg"
+  },
+  {
+   "units": 1250,
+   "src": "climb/stills/u1250.jpg"
+  },
+  {
+   "units": 1300,
+   "src": "climb/stills/u1300.jpg"
+  },
+  {
+   "units": 1350,
+   "src": "climb/stills/u1350.jpg"
+  },
+  {
+   "units": 1400,
+   "src": "climb/stills/u1400.jpg"
+  },
+  {
+   "units": 1450,
+   "src": "climb/stills/u1450.jpg"
+  },
+  {
+   "units": 1500,
+   "src": "climb/stills/u1500.jpg"
+  },
+  {
+   "units": 1550,
+   "src": "climb/stills/u1550.jpg"
+  },
+  {
+   "units": 1600,
+   "src": "climb/stills/u1600.jpg"
+  },
+  {
+   "units": 1650,
+   "src": "climb/stills/u1650.jpg"
+  },
+  {
+   "units": 1700,
+   "src": "climb/stills/u1700.jpg"
+  },
+  {
+   "units": 1750,
+   "src": "climb/stills/u1750.jpg"
+  },
+  {
+   "units": 1800,
+   "src": "climb/stills/u1800.jpg"
+  },
+  {
+   "units": 1850,
+   "src": "climb/stills/u1850.jpg"
+  },
+  {
+   "units": 1900,
+   "src": "climb/stills/u1900.jpg"
+  },
+  {
+   "units": 1950,
+   "src": "climb/stills/u1950.jpg"
+  },
+  {
+   "units": 2000,
+   "src": "climb/stills/u2000.jpg"
+  },
+  {
+   "units": 2050,
+   "src": "climb/stills/u2050.jpg"
+  },
+  {
+   "units": 2100,
+   "src": "climb/stills/u2100.jpg"
+  },
+  {
+   "units": 2150,
+   "src": "climb/stills/u2150.jpg"
+  },
+  {
+   "units": 2200,
+   "src": "climb/stills/u2200.jpg"
+  },
+  {
+   "units": 2250,
+   "src": "climb/stills/u2250.jpg"
+  },
+  {
+   "units": 2300,
+   "src": "climb/stills/u2300.jpg"
+  },
+  {
+   "units": 2350,
+   "src": "climb/stills/u2350.jpg"
+  },
+  {
+   "units": 2400,
+   "src": "climb/stills/u2400.jpg"
+  },
+  {
+   "units": 2450,
+   "src": "climb/stills/u2450.jpg"
+  },
+  {
+   "units": 2500,
+   "src": "climb/stills/u2500.jpg"
+  },
+  {
+   "units": 2550,
+   "src": "climb/stills/u2550.jpg"
+  },
+  {
+   "units": 2600,
+   "src": "climb/stills/u2600.jpg"
+  },
+  {
+   "units": 2650,
+   "src": "climb/stills/u2650.jpg"
+  },
+  {
+   "units": 2700,
+   "src": "climb/stills/u2700.jpg"
+  },
+  {
+   "units": 2750,
+   "src": "climb/stills/u2750.jpg"
+  },
+  {
+   "units": 2800,
+   "src": "climb/stills/u2800.jpg"
+  },
+  {
+   "units": 2850,
+   "src": "climb/stills/u2850.jpg"
+  },
+  {
+   "units": 2900,
+   "src": "climb/stills/u2900.jpg"
+  },
+  {
+   "units": 2950,
+   "src": "climb/stills/u2950.jpg"
+  },
+  {
+   "units": 3000,
+   "src": "climb/stills/u3000.jpg"
+  },
+  {
+   "units": 3050,
+   "src": "climb/stills/u3050.jpg"
+  },
+  {
+   "units": 3100,
+   "src": "climb/stills/u3100.jpg"
+  },
+  {
+   "units": 3150,
+   "src": "climb/stills/u3150.jpg"
+  },
+  {
+   "units": 3200,
+   "src": "climb/stills/u3200.jpg"
+  },
+  {
+   "units": 3250,
+   "src": "climb/stills/u3250.jpg"
+  },
+  {
+   "units": 3300,
+   "src": "climb/stills/u3300.jpg"
+  },
+  {
+   "units": 3350,
+   "src": "climb/stills/u3350.jpg"
+  },
+  {
+   "units": 3400,
+   "src": "climb/stills/u3400.jpg"
+  },
+  {
+   "units": 3450,
+   "src": "climb/stills/u3450.jpg"
+  },
+  {
+   "units": 3500,
+   "src": "climb/stills/u3500.jpg"
+  },
+  {
+   "units": 3550,
+   "src": "climb/stills/u3550.jpg"
+  },
+  {
+   "units": 3600,
+   "src": "climb/stills/u3600.jpg"
+  },
+  {
+   "units": 3650,
+   "src": "climb/stills/u3650.jpg"
+  },
+  {
+   "units": 3700,
+   "src": "climb/stills/u3700.jpg"
+  },
+  {
+   "units": 3750,
+   "src": "climb/stills/u3750.jpg"
+  },
+  {
+   "units": 3800,
+   "src": "climb/stills/u3800.jpg"
+  },
+  {
+   "units": 3850,
+   "src": "climb/stills/u3850.jpg"
+  },
+  {
+   "units": 3900,
+   "src": "climb/stills/u3900.jpg"
+  },
+  {
+   "units": 3950,
+   "src": "climb/stills/u3950.jpg"
+  },
+  {
+   "units": 4000,
+   "src": "climb/stills/u4000.jpg"
+  },
+  {
+   "units": 4050,
+   "src": "climb/stills/u4050.jpg"
+  },
+  {
+   "units": 4100,
+   "src": "climb/stills/u4100.jpg"
+  },
+  {
+   "units": 4150,
+   "src": "climb/stills/u4150.jpg"
+  },
+  {
+   "units": 4200,
+   "src": "climb/stills/u4200.jpg"
+  },
+  {
+   "units": 4250,
+   "src": "climb/stills/u4250.jpg"
+  },
+  {
+   "units": 4300,
+   "src": "climb/stills/u4300.jpg"
+  },
+  {
+   "units": 4350,
+   "src": "climb/stills/u4350.jpg"
+  },
+  {
+   "units": 4400,
+   "src": "climb/stills/u4400.jpg"
+  },
+  {
+   "units": 4450,
+   "src": "climb/stills/u4450.jpg"
+  },
+  {
+   "units": 4500,
+   "src": "climb/stills/u4500.jpg"
+  },
+  {
+   "units": 4550,
+   "src": "climb/stills/u4550.jpg"
+  },
+  {
+   "units": 4600,
+   "src": "climb/stills/u4600.jpg"
+  },
+  {
+   "units": 4650,
+   "src": "climb/stills/u4650.jpg"
+  },
+  {
+   "units": 4700,
+   "src": "climb/stills/u4700.jpg"
+  },
+  {
+   "units": 4750,
+   "src": "climb/stills/u4750.jpg"
+  },
+  {
+   "units": 4800,
+   "src": "climb/stills/u4800.jpg"
+  },
+  {
+   "units": 4850,
+   "src": "climb/stills/u4850.jpg"
+  },
+  {
+   "units": 4900,
+   "src": "climb/stills/u4900.jpg"
+  },
+  {
+   "units": 4950,
+   "src": "climb/stills/u4950.jpg"
+  },
+  {
+   "units": 5000,
+   "src": "climb/stills/u5000.jpg"
+  },
+  {
+   "units": 5050,
+   "src": "climb/stills/u5050.jpg"
+  },
+  {
+   "units": 5100,
+   "src": "climb/stills/u5100.jpg"
+  },
+  {
+   "units": 5150,
+   "src": "climb/stills/u5150.jpg"
+  },
+  {
+   "units": 5200,
+   "src": "climb/stills/u5200.jpg"
+  },
+  {
+   "units": 5250,
+   "src": "climb/stills/u5250.jpg"
+  },
+  {
+   "units": 5300,
+   "src": "climb/stills/u5300.jpg"
+  },
+  {
+   "units": 5350,
+   "src": "climb/stills/u5350.jpg"
+  },
+  {
+   "units": 5400,
+   "src": "climb/stills/u5400.jpg"
+  },
+  {
+   "units": 5450,
+   "src": "climb/stills/u5450.jpg"
+  },
+  {
+   "units": 5500,
+   "src": "climb/stills/u5500.jpg"
+  },
+  {
+   "units": 5550,
+   "src": "climb/stills/u5550.jpg"
+  },
+  {
+   "units": 5600,
+   "src": "climb/stills/u5600.jpg"
+  },
+  {
+   "units": 5650,
+   "src": "climb/stills/u5650.jpg"
+  },
+  {
+   "units": 5700,
+   "src": "climb/stills/u5700.jpg"
+  },
+  {
+   "units": 5750,
+   "src": "climb/stills/u5750.jpg"
+  },
+  {
+   "units": 5800,
+   "src": "climb/stills/u5800.jpg"
+  },
+  {
+   "units": 5850,
+   "src": "climb/stills/u5850.jpg"
+  },
+  {
+   "units": 5900,
+   "src": "climb/stills/u5900.jpg"
+  },
+  {
+   "units": 5950,
+   "src": "climb/stills/u5950.jpg"
+  },
+  {
+   "units": 6000,
+   "src": "climb/stills/u6000.jpg"
+  },
+  {
+   "units": 6050,
+   "src": "climb/stills/u6050.jpg"
+  },
+  {
+   "units": 6100,
+   "src": "climb/stills/u6100.jpg"
+  },
+  {
+   "units": 6150,
+   "src": "climb/stills/u6150.jpg"
+  },
+  {
+   "units": 6200,
+   "src": "climb/stills/u6200.jpg"
+  },
+  {
+   "units": 6250,
+   "src": "climb/stills/u6250.jpg"
+  },
+  {
+   "units": 6300,
+   "src": "climb/stills/u6300.jpg"
+  },
+  {
+   "units": 6350,
+   "src": "climb/stills/u6350.jpg"
+  },
+  {
+   "units": 6400,
+   "src": "climb/stills/u6400.jpg"
+  },
+  {
+   "units": 6450,
+   "src": "climb/stills/u6450.jpg"
+  },
+  {
+   "units": 6500,
+   "src": "climb/stills/u6500.jpg"
+  },
+  {
+   "units": 6550,
+   "src": "climb/stills/u6550.jpg"
+  },
+  {
+   "units": 6600,
+   "src": "climb/stills/u6600.jpg"
+  },
+  {
+   "units": 6650,
+   "src": "climb/stills/u6650.jpg"
+  },
+  {
+   "units": 6700,
+   "src": "climb/stills/u6700.jpg"
+  },
+  {
+   "units": 6750,
+   "src": "climb/stills/u6750.jpg"
+  },
+  {
+   "units": 6800,
+   "src": "climb/stills/u6800.jpg"
+  },
+  {
+   "units": 6850,
+   "src": "climb/stills/u6850.jpg"
+  },
+  {
+   "units": 6900,
+   "src": "climb/stills/u6900.jpg"
+  },
+  {
+   "units": 6950,
+   "src": "climb/stills/u6950.jpg"
+  },
+  {
+   "units": 7000,
+   "src": "climb/stills/u7000.jpg"
+  }
+ ],
+ "grid": 50
+}
