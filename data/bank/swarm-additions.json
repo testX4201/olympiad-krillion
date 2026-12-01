@@ -517,6 +517,105 @@
         "aliases": [
           "pattern spam"
         ]
+      },
+      {
+        "canonical": "sweeping",
+        "tier": "schooler",
+        "detail": "Solving every problem on an olympiad day; getting swept means solving none.",
+        "aliases": [
+          "getting swept"
+        ]
+      },
+      {
+        "canonical": "rooi",
+        "tier": "deep_cut",
+        "detail": "Degen slang referring to Royce Yao; also used as a verb ('rooied') for fakesolving.",
+        "aliases": [
+          "rooied"
+        ]
+      },
+      {
+        "canonical": "crush graph",
+        "tier": "rare",
+        "detail": "Directed graph of crushes in MOP/Discord degen lore, with edges called arrows.",
+        "aliases": [
+          "arrows"
+        ]
+      },
+      {
+        "canonical": "admits arrow",
+        "tier": "rare",
+        "detail": "Sending 'admits' followed by an arrow in degen Discord (never point it at yourself)."
+      },
+      {
+        "canonical": "kik",
+        "tier": "rare",
+        "detail": "Degen spelling of 'kick' ('let's kick') used to call something bad.",
+        "aliases": [
+          "let's kick",
+          "kick/ban"
+        ]
+      },
+      {
+        "canonical": "orangutan emoji",
+        "tier": "rare",
+        "detail": "Discord reaction used in degen servers for messages trying too hard to be funny.",
+        "aliases": [
+          "orangutan"
+        ]
+      },
+      {
+        "canonical": "xxooihnk rrbbfwxo",
+        "tier": "krillion",
+        "detail": "Legendary Luke Robitaille degen phrase representing a whole branch of degen."
+      },
+      {
+        "canonical": "you skissy",
+        "tier": "deep_cut",
+        "detail": "Classic 'YOU [word]' degen construction meaning you're a skissy.",
+        "aliases": [
+          "you ski",
+          "you monk"
+        ]
+      },
+      {
+        "canonical": "megaovermitting",
+        "tier": "deep_cut",
+        "detail": "Example of stacked degen prefixes (MEGA-, OVER-, UNDER-, UN-, RE-).",
+        "aliases": [
+          "overspamming"
+        ]
+      },
+      {
+        "canonical": "driving the bus",
+        "tier": "deep_cut",
+        "detail": "Cryptic MOP 2025 degen catchphrase coined by Channing."
+      },
+      {
+        "canonical": "combi piz",
+        "tier": "rare",
+        "detail": "Short for 'Combination Pizza Hut and Taco Bell', popularized at MOP 2025.",
+        "aliases": [
+          "combination pizza hut and taco bell"
+        ]
+      },
+      {
+        "canonical": "meowing",
+        "tier": "deep_cut",
+        "detail": "Degen Discord slang repeated rapidly to mean 'blah blah blah'."
+      },
+      {
+        "canonical": "mmp complex",
+        "tier": "deep_cut",
+        "detail": "Olympiad geometry complex-bashing technique debated in degen lore."
+      },
+      {
+        "canonical": "1434",
+        "tier": "rare",
+        "detail": "Degen enumeration standing for 'I lost the game' (1-4-3-4 letter counts).",
+        "aliases": [
+          "iltg"
+        ]
       }
     ],
     "oly-memes-lore": [
@@ -590,6 +689,34 @@
         "aliases": [
           "Evan Chen subject ranking"
         ]
+      },
+      {
+        "canonical": "384 / 385",
+        "tier": "deep_cut",
+        "detail": "Notorious off-by-one AIME meme from 2024 AIME I P12."
+      },
+      {
+        "canonical": "187",
+        "tier": "deep_cut",
+        "detail": "Classic old AIME silly meme number in olympiad Discord lore."
+      },
+      {
+        "canonical": "21 (dos uno)",
+        "tier": "deep_cut",
+        "detail": "Homophone of 'those who know' and Oron's USAMO 2025 score in MOP degen lore."
+      },
+      {
+        "canonical": "67 (MOP 2025)",
+        "tier": "deep_cut",
+        "detail": "All-in 6-7 offsuit poker meme at MOP 2025.",
+        "aliases": [
+          "67 offsuit"
+        ]
+      },
+      {
+        "canonical": "xxooihnk rrbbfwxo",
+        "tier": "krillion",
+        "detail": "Luke Robitaille's legendary degen phrase from the MOP Discord ecosystem."
       }
     ],
     "camp-games": [
