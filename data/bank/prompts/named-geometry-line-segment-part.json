@@ -2,7 +2,7 @@
   "id": "named-geometry-line-segment-part",
   "title": "Name a part, segment, line, or radius of a triangle or polygon",
   "scopeNote": "Standard Euclidean geometry parts of triangles, circles, and polygons.",
-  "placeholder": "e.g. Altitude, Median, Angle Bisector, Symmedian...",
+  "placeholder": "Type a geometric part name…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

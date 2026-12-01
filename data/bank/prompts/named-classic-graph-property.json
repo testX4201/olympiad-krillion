@@ -2,7 +2,7 @@
   "id": "named-classic-graph-property",
   "title": "Name a classic property, invariant, or parameter of a graph",
   "scopeNote": "Graph theory vocabulary.",
-  "placeholder": "e.g. Degree, Connected, Bipartite, Planar, Eulerian, Hamiltonian, Chromatic Number...",
+  "placeholder": "Type a graph property…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

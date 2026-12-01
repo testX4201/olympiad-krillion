@@ -3,8 +3,8 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a famous mathematics book (classic, textbook, or popular)",
-  "scopeNote": "Iconic math books across history, education, and popular math (Euclid's Elements, Proofs from THE BOOK, Flatland, etc.).",
-  "placeholder": "e.g. Euclid's Elements",
+  "scopeNote": "Iconic math books across history, education, and popular math.",
+  "placeholder": "Type a book title…",
   "matchMode": "text",
   "sourceLabel": "Mathematical Literature",
   "answers": [

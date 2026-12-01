@@ -1,8 +1,8 @@
 {
   "id": "fe-common-solution",
   "title": "Name a classic solution family to an olympiad functional equation",
-  "scopeNote": "Functions that show up as solutions to olympiad FEs.",
-  "placeholder": "e.g. Linear, Constant, Identity, Zero Function, Exponential...",
+  "scopeNote": "Function types that commonly arise as solutions to olympiad functional equations.",
+  "placeholder": "Type a function family…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

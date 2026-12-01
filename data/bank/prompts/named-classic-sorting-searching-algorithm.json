@@ -1,8 +1,8 @@
 {
   "id": "named-classic-sorting-searching-algorithm",
   "title": "Name a classic sorting or searching algorithm",
-  "scopeNote": "Core algorithms from discrete math & CS.",
-  "placeholder": "e.g. Binary Search, Merge Sort, Quicksort, Bubble Sort, Insertion Sort...",
+  "scopeNote": "Core sorting and searching algorithms from discrete math and computer science.",
+  "placeholder": "Type an algorithm name…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named graph algorithm",
-  "scopeNote": "Classic graph traversal, shortest path, spanning tree, flow, and matching algorithms (BFS, DFS, Dijkstra, Kruskal, Prim, Bellman-Ford, Floyd-Warshall, Dinic, etc.).",
-  "placeholder": "e.g. Dijkstra's algorithm or Kruskal's algorithm",
+  "scopeNote": "Classic graph traversal, shortest path, spanning tree, flow, and matching algorithms.",
+  "placeholder": "Type a graph algorithm name…",
   "matchMode": "text",
   "stripSuffixes": [
     "algorithm"

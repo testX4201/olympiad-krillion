@@ -1,8 +1,8 @@
 {
   "id": "special-triangle",
   "title": "Name a special type of triangle in geometry",
-  "scopeNote": "From Equilateral, Right, and 30-60-90 to Orthic, Medial, Intouch, Golden, Heronian, and Morley triangles.",
-  "placeholder": "e.g. Equilateral Triangle, Right Triangle, Orthic Triangle, Medial Triangle...",
+  "scopeNote": "Any named special type of triangle in geometry.",
+  "placeholder": "Type a triangle type…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

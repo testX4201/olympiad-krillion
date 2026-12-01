@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Write down a Harshad (Niven) number",
   "scopeNote": "A positive integer divisible by the sum of its base-10 digits.",
-  "placeholder": "e.g. 18 or 1729",
+  "placeholder": "Type a number…",
   "matchMode": "number",
   "rule": "harshad",
   "sourceLabel": "Computed digit-sum check",

@@ -1,8 +1,8 @@
 {
   "id": "named-math-holiday-or-event",
   "title": "Name a math holiday, annual math event, or celebration",
-  "scopeNote": "Fun math calendar days and recurring global math gatherings/events.",
-  "placeholder": "e.g. Pi Day, Tau Day, Fibonacci Day, ICM...",
+  "scopeNote": "Fun math calendar days and recurring global math gatherings and events.",
+  "placeholder": "Type a math holiday or event…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

@@ -1,8 +1,8 @@
 {
   "id": "named-classic-number-theory-concept",
   "title": "Name a classic concept or theorem in elementary number theory",
-  "scopeNote": "Core AMC/AIME/USAMO/IMO number theory concepts and theorems.",
-  "placeholder": "e.g. Modular Arithmetic, Fermat's Little Theorem, Primitive Root...",
+  "scopeNote": "Core concepts and theorems in elementary number theory.",
+  "placeholder": "Type a number theory concept…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

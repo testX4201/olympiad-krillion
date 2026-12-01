@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name an olympiad combinatorics technique or strategy",
-  "scopeNote": "Core olympiad combo proof techniques (invariant, monovariant, coloring, extremal principle, induction, double counting, probabilistic method, Hall's theorem, etc.).",
-  "placeholder": "e.g. Invariant or Extremal principle",
+  "scopeNote": "Core olympiad combinatorics proof techniques and strategies.",
+  "placeholder": "Type a combinatorics technique…",
   "matchMode": "text",
   "sourceLabel": "Olympiad Combinatorics",
   "answers": [

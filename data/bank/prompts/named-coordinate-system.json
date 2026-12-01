@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a coordinate system used in mathematics",
-  "scopeNote": "Plane, 3D, triangle, or projective coordinate systems (Cartesian, polar, barycentric, trilinear, etc.).",
-  "placeholder": "e.g. Barycentric coordinates",
+  "scopeNote": "Plane, 3D, triangle, or projective coordinate systems.",
+  "placeholder": "Type a coordinate system…",
   "matchMode": "text",
   "stripSuffixes": [
     "coordinates",

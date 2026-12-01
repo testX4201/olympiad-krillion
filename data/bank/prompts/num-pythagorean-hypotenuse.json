@@ -1,8 +1,8 @@
 {
   "id": "num-pythagorean-hypotenuse",
   "title": "Write down the hypotenuse of a Pythagorean triple",
-  "scopeNote": "Any positive integer c with a² + b² = c² (a, b > 0) — equivalently, any integer with a prime factor p ≡ 1 (mod 4)!",
-  "placeholder": "e.g. 5, 13, 17, 25, 65...",
+  "scopeNote": "Any positive integer c that is the hypotenuse of a right triangle with integer legs — equivalently, any integer with a prime factor congruent to 1 (mod 4).",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

@@ -1,8 +1,8 @@
 {
   "id": "named-classic-statistics-chart-plot",
   "title": "Name a classic chart, diagram, or plot used to visualize data in math and statistics",
-  "scopeNote": "Data & math visualizations.",
-  "placeholder": "e.g. Bar Chart, Histogram, Line Graph, Scatter Plot, Pie Chart, Box Plot, Venn Diagram, Heatmap...",
+  "scopeNote": "Charts, diagrams, and plots used to visualize data in math and statistics.",
+  "placeholder": "Type a chart or plot type…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

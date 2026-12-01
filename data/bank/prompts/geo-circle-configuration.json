@@ -1,8 +1,8 @@
 {
   "id": "geo-circle-configuration",
   "title": "Name a classic circle or tangency configuration in olympiad geometry",
-  "scopeNote": "Named circles and tangency setups from Incircle, Circumcircle, and Nine-Point Circle to Mixtilinear Incircle, Apollonius Circle, and Steiner Chain.",
-  "placeholder": "e.g. Incircle, Circumcircle, Nine-Point Circle, Mixtilinear Incircle...",
+  "scopeNote": "Named circles and tangency setups that appear frequently in olympiad geometry.",
+  "placeholder": "Type a circle configuration…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

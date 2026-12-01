@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Name a probability distribution",
   "scopeNote": "Discrete or continuous probability distributions from probability and statistics.",
-  "placeholder": "e.g. Poisson distribution",
+  "placeholder": "Type a distribution name…",
   "matchMode": "text",
   "stripSuffixes": [
     "distribution"

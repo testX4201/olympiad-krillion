@@ -1,8 +1,8 @@
 {
   "id": "olympiad-inequality-technique",
   "title": "Name a classic technique or substitution for olympiad inequalities",
-  "scopeNote": "From AM-GM, Cauchy-Schwarz, and Ravi Substitution to Homogenization, Smoothing, Tangent Line, SOS, u-v-w, and Buffalo Way.",
-  "placeholder": "e.g. AM-GM, Cauchy-Schwarz, Ravi Substitution, Homogenization...",
+  "scopeNote": "A classic technique or substitution used to solve olympiad inequalities.",
+  "placeholder": "Type a technique…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

@@ -1,8 +1,8 @@
 {
   "id": "named-classic-math-publication",
   "title": "Name a famous math magazine, journal, problem column, or olympiad publication",
-  "scopeNote": "Beloved math & olympiad periodicals and sites.",
-  "placeholder": "e.g. Crux Mathematicorum, KöMaL, Kvant, Quanta Magazine, AoPS Wiki, OEIS...",
+  "scopeNote": "Famous math magazines, journals, problem columns, and olympiad publications.",
+  "placeholder": "Type a math publication…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

@@ -3,8 +3,8 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a classic mathematical or combinatorial game",
-  "scopeNote": "Games studied in combinatorial game theory or classic math puzzles/board games (Nim, Hex, Chomp, Sprouts, Go, Chess, etc.).",
-  "placeholder": "e.g. Nim or Hex",
+  "scopeNote": "Games studied in combinatorial game theory or classic mathematical puzzles and board games.",
+  "placeholder": "Type a mathematical or combinatorial game…",
   "matchMode": "text",
   "sourceLabel": "Combinatorial Game Theory",
   "answers": [

@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a classic combinatorial object or structure",
-  "scopeNote": "Structures counted or studied in combinatorics (permutations, Dyck paths, Latin squares, Young tableaux, etc.).",
-  "placeholder": "e.g. Latin square",
+  "scopeNote": "Structures counted or studied in combinatorics.",
+  "placeholder": "Type a combinatorial object…",
   "matchMode": "text",
   "stripSuffixes": [
     "structure"

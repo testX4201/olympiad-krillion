@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named plane curve or conic",
-  "scopeNote": "Classic 2D curves (conics, roulettes, spirals, algebraic curves).",
-  "placeholder": "e.g. Cardioid or Cycloid",
+  "scopeNote": "Classic 2D curves, including conics, roulettes, spirals, and algebraic curves.",
+  "placeholder": "Type a curve name…",
   "matchMode": "text",
   "stripSuffixes": [
     "curve"

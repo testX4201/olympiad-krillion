@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a concept or tool in modular arithmetic & elementary NT",
-  "scopeNote": "Olympiad number theory tools (congruence, totient, primitive root, quadratic residue, Legendre symbol, Lifting the Exponent, etc.).",
-  "placeholder": "e.g. Primitive root or Quadratic residue",
+  "scopeNote": "Olympiad number theory tools involving congruences and elementary modular arithmetic.",
+  "placeholder": "Type a modular arithmetic concept…",
   "matchMode": "text",
   "sourceLabel": "Olympiad Number Theory",
   "answers": [

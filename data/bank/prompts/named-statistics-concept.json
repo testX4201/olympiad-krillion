@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a classic concept, summary statistic, test, or estimator in statistics",
-  "scopeNote": "Core statistics terms, hypothesis tests, and metrics (mean, median, p-value, t-test, chi-squared test, linear regression, confidence interval, etc.).",
-  "placeholder": "e.g. p-value or Chi-squared test",
+  "scopeNote": "Core statistics terms, hypothesis tests, and metrics.",
+  "placeholder": "Type a statistics concept…",
   "matchMode": "text",
   "sourceLabel": "Statistics",
   "answers": [

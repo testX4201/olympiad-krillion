@@ -1,8 +1,8 @@
 {
   "id": "imo-contest-structure-or-lore",
   "title": "Name a real IMO tradition, role, rule, or award",
-  "scopeNote": "How the International Mathematical Olympiad actually runs.",
-  "placeholder": "e.g. Gold Medal, Honourable Mention, Shortlist, Coordination, 42/42...",
+  "scopeNote": "Traditions, roles, rules, and awards that define how the International Mathematical Olympiad runs.",
+  "placeholder": "Type an IMO tradition or award…",
   "pack": "imo_lore",
   "dailySlot": "imo_history",
   "matchMode": "text",

@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named distance, metric, or divergence in math/CS",
-  "scopeNote": "Distance functions and metrics (Euclidean, Manhattan, Chebyshev, Hamming, Levenshtein, Hausdorff, Wasserstein, p-adic, etc.).",
-  "placeholder": "e.g. Manhattan distance or Hamming distance",
+  "scopeNote": "Distance functions, metrics, and divergences used in mathematics and computer science.",
+  "placeholder": "Type a named distance or metric…",
   "matchMode": "text",
   "stripSuffixes": [
     "distance",

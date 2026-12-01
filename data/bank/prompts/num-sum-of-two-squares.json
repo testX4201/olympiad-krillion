@@ -2,7 +2,7 @@
   "id": "num-sum-of-two-squares",
   "title": "Write down a sum of two positive squares (a² + b²)",
   "scopeNote": "Any integer expressible as a² + b² with positive integers a, b. Multi-way sums (3+ ways) hit Krillion!",
-  "placeholder": "e.g. 5, 13, 25, 65, 1105...",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

@@ -1,8 +1,8 @@
 {
   "id": "num-perfect-square",
   "title": "Write down a perfect square (n²)",
-  "scopeNote": "Any positive square n² (1, 4, 9, 16, 25, …). Bigger memorized squares score higher — >1000² hits Krillion!",
-  "placeholder": "e.g. 144, 625, 1024, 9801...",
+  "scopeNote": "Any positive integer of the form n². Bigger memorized squares score higher — very large squares hit Krillion!",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

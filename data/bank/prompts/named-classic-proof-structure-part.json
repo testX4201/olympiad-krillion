@@ -1,8 +1,8 @@
 {
   "id": "named-classic-proof-structure-part",
   "title": "Name a classic component or statement type inside a mathematical paper or proof",
-  "scopeNote": "Building blocks of math writing.",
-  "placeholder": "e.g. Definition, Axiom, Lemma, Theorem, Proposition, Corollary, Conjecture, Claim...",
+  "scopeNote": "Standard components and statement types found in mathematical writing.",
+  "placeholder": "Type a proof component…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

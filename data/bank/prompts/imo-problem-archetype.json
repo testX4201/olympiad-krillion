@@ -1,8 +1,8 @@
 {
   "id": "imo-problem-archetype",
   "title": "Name a classic IMO / USAMO problem category or recurring theme",
-  "scopeNote": "Common olympiad problem genres.",
-  "placeholder": "e.g. Functional Equation, Synthetic Geometry, Inequality, Combinatorial Game...",
+  "scopeNote": "Common recurring genres and themes of olympiad problems.",
+  "placeholder": "Type a problem category…",
   "pack": "imo_lore",
   "dailySlot": "imo_history",
   "matchMode": "text",

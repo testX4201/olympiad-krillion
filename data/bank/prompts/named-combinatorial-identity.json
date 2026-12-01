@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a famous combinatorial identity or counting formula",
-  "scopeNote": "Binomial, counting, and summation identities (Pascal's identity, Hockey-stick, Vandermonde's identity, Stars and Bars, Inclusion-Exclusion, etc.).",
-  "placeholder": "e.g. Hockey-stick identity or Vandermonde",
+  "scopeNote": "Binomial, counting, and summation identities.",
+  "placeholder": "Type a combinatorial identity…",
   "matchMode": "text",
   "stripSuffixes": [
     "identity",

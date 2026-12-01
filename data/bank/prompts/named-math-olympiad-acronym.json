@@ -1,8 +1,8 @@
 {
   "id": "named-math-olympiad-acronym",
   "title": "Name a famous Math Olympiad or math competition acronym",
-  "scopeNote": "Standard abbreviations used across international, national, and AoPS math competitions.",
-  "placeholder": "e.g. IMO, USAMO, AIME, MOP, RMM, EGMO...",
+  "scopeNote": "Standard abbreviations used across international, national, and online math competitions.",
+  "placeholder": "Type a competition acronym…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named property or class of functions",
-  "scopeNote": "Function properties used in olympiad algebra, functional equations, and analysis (injective, surjective, continuous, monotone, convex, periodic, etc.).",
-  "placeholder": "e.g. Injective or Convex",
+  "scopeNote": "Named properties and classes of functions used in algebra, functional equations, and analysis.",
+  "placeholder": "Type a function property…",
   "matchMode": "text",
   "stripSuffixes": [
     "function",

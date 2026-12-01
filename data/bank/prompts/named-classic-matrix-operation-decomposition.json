@@ -1,8 +1,8 @@
 {
   "id": "named-classic-matrix-operation-decomposition",
   "title": "Name a classic matrix operation, invariant, or decomposition in linear algebra",
-  "scopeNote": "Core linear algebra tools.",
-  "placeholder": "e.g. Determinant, Trace, Rank, Inverse, Transpose, Eigenvalue, SVD...",
+  "scopeNote": "Core matrix operations, invariants, and decompositions in linear algebra.",
+  "placeholder": "Type a matrix operation…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

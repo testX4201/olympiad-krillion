@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Name a famous mathematical function",
   "scopeNote": "Named functions from elementary math, number theory, analysis, and combinatorics.",
-  "placeholder": "e.g. Euler's totient function",
+  "placeholder": "Type a function name…",
   "matchMode": "text",
   "stripSuffixes": [
     "function"

@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Name a famous mathematical identity or formula",
   "scopeNote": "Classic algebraic, trigonometric, geometric, or combinatorial identities.",
-  "placeholder": "e.g. Euler's identity",
+  "placeholder": "Type an identity or formula…",
   "matchMode": "text",
   "stripSuffixes": [
     "identity",

@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a famous Diophantine equation",
-  "scopeNote": "Named integer equations from number theory and olympiads (Pell, Pythagorean, Mordell, Markov, etc.).",
-  "placeholder": "e.g. Pell's equation",
+  "scopeNote": "Named integer equations from number theory and olympiads.",
+  "placeholder": "Type a Diophantine equation name…",
   "matchMode": "text",
   "stripSuffixes": [
     "equation",

@@ -1,8 +1,8 @@
 {
   "id": "named-math-number-set",
   "title": "Name a classic set or system of numbers in mathematics",
-  "scopeNote": "Number systems from Naturals and Integers up to Complex, Quaternions, p-adics, and Surreals.",
-  "placeholder": "e.g. Natural Numbers, Integers, Rational Numbers, Complex Numbers...",
+  "scopeNote": "Number systems ranging from the naturals and integers up to complex numbers, quaternions, p-adics, and surreals.",
+  "placeholder": "Type a number system…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

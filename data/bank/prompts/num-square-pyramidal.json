@@ -1,8 +1,8 @@
 {
   "id": "num-square-pyramidal",
   "title": "Write down a square pyramidal number (1² + 2² + … + k²)",
-  "scopeNote": "Sum of the first k squares: k(k+1)(2k+1)/6 (1, 5, 14, 30, 55, 91, 140, …). 4900 = 70² is the legendary Cannonball Krillion!",
-  "placeholder": "e.g. 5, 14, 30, 55, 91, 4900...",
+  "scopeNote": "A number that is the sum of the first k squares for some positive integer k.",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

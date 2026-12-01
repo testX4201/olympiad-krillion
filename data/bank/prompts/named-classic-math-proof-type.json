@@ -1,8 +1,8 @@
 {
   "id": "named-classic-math-proof-type",
   "title": "Name a classic type or style of mathematical proof",
-  "scopeNote": "Proof methods and paradigms from Direct Proof and Contradiction to Bijective Proof, Proof Without Words, and Formalized Proof.",
-  "placeholder": "e.g. Direct Proof, Proof by Contradiction, Proof by Induction...",
+  "scopeNote": "Classic methods and styles of mathematical proof.",
+  "placeholder": "Type a proof method…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

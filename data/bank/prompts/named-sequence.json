@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Name a famous integer sequence",
   "scopeNote": "Named integer sequences from combinatorics, number theory, and OEIS.",
-  "placeholder": "e.g. Catalan numbers",
+  "placeholder": "Type an integer sequence name…",
   "matchMode": "text",
   "stripSuffixes": [
     "numbers",

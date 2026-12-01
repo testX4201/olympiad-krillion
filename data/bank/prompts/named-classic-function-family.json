@@ -1,8 +1,8 @@
 {
   "id": "named-classic-function-family",
   "title": "Name a classic type or family of mathematical functions",
-  "scopeNote": "Named function families from Linear, Quadratic, and Exponential to Floor, Gaussian, Gamma, Riemann Zeta, and Weierstrass.",
-  "placeholder": "e.g. Linear Function, Quadratic, Exponential, Logarithm, Gamma Function...",
+  "scopeNote": "Named function families.",
+  "placeholder": "Type a function family…",
   "pack": "theorems",
   "dailySlot": "theory",
   "matchMode": "text",

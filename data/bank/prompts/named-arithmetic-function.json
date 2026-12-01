@@ -3,8 +3,8 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name an arithmetic or number-theoretic function",
-  "scopeNote": "Functions on positive integers studied in number theory (Euler's totient, divisor count, sum of divisors, Möbius function, prime counting, partition function, etc.).",
-  "placeholder": "e.g. Euler's totient or Mobius function",
+  "scopeNote": "Functions on positive integers studied in number theory.",
+  "placeholder": "Type an arithmetic function…",
   "matchMode": "text",
   "stripSuffixes": [
     "function"

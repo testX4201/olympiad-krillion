@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a concept or theorem about complex numbers / complex analysis",
-  "scopeNote": "Complex numbers in olympiads and analysis (complex conjugate, modulus, roots of unity, Euler's formula, Residue theorem, Cauchy-Riemann, etc.).",
-  "placeholder": "e.g. Roots of unity or Residue theorem",
+  "scopeNote": "Concepts and theorems about complex numbers and complex analysis.",
+  "placeholder": "Type a complex analysis concept…",
   "matchMode": "text",
   "sourceLabel": "Complex Numbers & Analysis",
   "answers": [

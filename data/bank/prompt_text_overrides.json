@@ -1,0 +1,287 @@
+{
+  "geo-theorem": {
+    "placeholder": "Type a geometry theorem…"
+  },
+  "alg-theorem": {
+    "placeholder": "Type an algebra theorem or inequality…"
+  },
+  "combo-theorem": {
+    "placeholder": "Type a combinatorics theorem…"
+  },
+  "nt-theorem": {
+    "placeholder": "Type a number theory theorem…"
+  },
+  "cauchy-fe": {
+    "placeholder": "Type a condition…"
+  },
+  "triangle-center": {
+    "placeholder": "Type a triangle center…"
+  },
+  "geo-config-lemma": {
+    "placeholder": "Type a configuration, lemma, or tool…"
+  },
+  "proof-technique": {
+    "placeholder": "Type a proof technique…"
+  },
+  "olympiad-contest": {
+    "placeholder": "Type a competition name…"
+  },
+  "olympiad-book-author": {
+    "placeholder": "Type a book, handout, or author…"
+  },
+  "oly-slang-degen": {
+    "placeholder": "Type a slang term…"
+  },
+  "oly-memes-lore": {
+    "placeholder": "Type a number or phrase…"
+  },
+  "camp-games": {
+    "placeholder": "Type a game name…"
+  },
+  "named-inequality": {
+    "placeholder": "Type an inequality name…"
+  },
+  "triangle-line-circle": {
+    "placeholder": "Type a line or circle name…"
+  },
+  "triangle-cubic": {
+    "placeholder": "Type a cubic name or catalogue number…",
+    "scopeNote": "Cubic curves of triangle geometry. Names or catalogue numbers accepted."
+  },
+  "triangle-conic": {
+    "placeholder": "Type a conic name…"
+  },
+  "geo-transformation": {
+    "placeholder": "Type a transformation…"
+  },
+  "special-quadrilateral": {
+    "placeholder": "Type a quadrilateral type…"
+  },
+  "geo-bash-method": {
+    "placeholder": "Type a computational method…"
+  },
+  "imo-host-year": {
+    "scopeNote": "Completed IMOs (1959–2025). Format: 'Country YYYY'.",
+    "placeholder": "Country YYYY"
+  },
+  "imo-gold-medalist": {
+    "scopeNote": "Any of the 1,512 unique IMO gold medalists, 1959–2025.",
+    "placeholder": "Type a mathematician's name…"
+  },
+  "imo-perfect-scorer": {
+    "scopeNote": "Contestants who scored a perfect 42/42 at the IMO (1981–2025 scoring era).",
+    "placeholder": "Type a contestant's name…"
+  },
+  "imo-multi-gold": {
+    "scopeNote": "Contestants with at least two IMO gold medals.",
+    "placeholder": "Type a contestant's name…"
+  },
+  "imo-special-prize": {
+    "scopeNote": "Winners of the IMO special prize for particularly elegant solutions.",
+    "placeholder": "Type a contestant's name…"
+  },
+  "imo-gold-country": {
+    "scopeNote": "Countries with at least one IMO gold medal, 1959–2025. Country names or 3-letter codes.",
+    "placeholder": "Type a country name or code…"
+  },
+  "imo-host-city": {
+    "scopeNote": "Host cities of completed IMOs, 1959–2025.",
+    "placeholder": "Type a city name…"
+  },
+  "imo-team-first": {
+    "scopeNote": "Countries that have topped the unofficial IMO team ranking, 1959–2025.",
+    "placeholder": "Type a country name…"
+  },
+  "imo-host-country": {
+    "scopeNote": "Countries that have hosted a completed IMO, 1959–2025.",
+    "placeholder": "Type a country name…"
+  },
+  "imo-team-top3": {
+    "scopeNote": "Countries with at least one top-3 unofficial team ranking at the IMO, 1959–2025.",
+    "placeholder": "Type a country name…"
+  },
+  "imo-triple-gold": {
+    "scopeNote": "Contestants with at least three IMO gold medals (1959–2025).",
+    "placeholder": "Type a contestant's name…"
+  },
+  "imo-four-medals": {
+    "scopeNote": "Contestants with at least four IMO medals (Gold, Silver, or Bronze), 1959–2025.",
+    "placeholder": "Type a contestant's name…"
+  },
+  "imo-recent-gold": {
+    "scopeNote": "Contestants who won an IMO Gold Medal and competed in 2020–2025.",
+    "placeholder": "Type a contestant's name…"
+  },
+  "imo-multi-host": {
+    "scopeNote": "Repeat IMO host countries (1959–2025).",
+    "placeholder": "Type a country name…"
+  },
+  "imo-team-top5": {
+    "scopeNote": "Countries with at least one top-5 unofficial team ranking at the IMO (1959–2025).",
+    "placeholder": "Type a country name…"
+  },
+  "imo-team-top10": {
+    "scopeNote": "Countries with at least one top-10 unofficial team ranking at the IMO (1959–2025).",
+    "placeholder": "Type a country name…"
+  },
+  "imosl-geo-orthocenter": {
+    "scopeNote": "IMO Shortlist 2006–2023 Geometry problems whose statement mentions the orthocenter. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-geo-incenter": {
+    "scopeNote": "IMO Shortlist 2006–2023 Geometry problems whose statement mentions the incenter. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-geo-tangent": {
+    "scopeNote": "IMO Shortlist 2006–2023 Geometry problems whose statement mentions tangents. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-alg-fe": {
+    "scopeNote": "IMO Shortlist 2006–2023 Algebra problems asking to find or determine functions. Format: YYYY A#.",
+    "placeholder": "YYYY A#"
+  },
+  "imosl-nt-prime": {
+    "scopeNote": "IMO Shortlist 2006–2023 Number Theory problems mentioning primes. Format: YYYY N#.",
+    "placeholder": "YYYY N#"
+  },
+  "imosl-combo-grid": {
+    "scopeNote": "IMO Shortlist 2006–2023 Combinatorics problems about grids, boards, tables or chessboards. Format: YYYY C#.",
+    "placeholder": "YYYY C#"
+  },
+  "imosl-geo-circumcircle": {
+    "scopeNote": "IMO Shortlist 2006–2023 Geometry problems mentioning a circumcircle. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-geo-circumcenter": {
+    "scopeNote": "IMO Shortlist 2006–2023 Geometry problems mentioning a circumcenter. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-geo-cyclic": {
+    "scopeNote": "IMO Shortlist 2006–2023 Geometry problems mentioning cyclic points or quadrilaterals. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-geo-bisector": {
+    "scopeNote": "IMO Shortlist 2006–2023 Geometry problems mentioning angle or perpendicular bisectors. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-alg-polynomial": {
+    "scopeNote": "IMO Shortlist 2006–2023 Algebra problems mentioning polynomials. Format: YYYY A#.",
+    "placeholder": "YYYY A#"
+  },
+  "imosl-alg-sequence": {
+    "scopeNote": "IMO Shortlist 2006–2023 Algebra problems mentioning sequences. Format: YYYY A#.",
+    "placeholder": "YYYY A#"
+  },
+  "imosl-nt-divisor": {
+    "scopeNote": "IMO Shortlist 2006–2023 Number Theory problems mentioning divisors. Format: YYYY N#.",
+    "placeholder": "YYYY N#"
+  },
+  "imosl-nt-polynomial": {
+    "scopeNote": "IMO Shortlist 2006–2023 Number Theory problems mentioning polynomials. Format: YYYY N#.",
+    "placeholder": "YYYY N#"
+  },
+  "imosl-combo-game": {
+    "scopeNote": "IMO Shortlist 2006–2023 Combinatorics game problems involving players, turns, moves, or winning. Format: YYYY C#.",
+    "placeholder": "YYYY C#"
+  },
+  "imosl-combo-coloring": {
+    "scopeNote": "IMO Shortlist 2006–2023 Combinatorics problems mentioning colors or coloring. Format: YYYY C#.",
+    "placeholder": "YYYY C#"
+  },
+  "imo-hard-problems": {
+    "scopeNote": "IMO problems (1981–2025) where very few contestants achieved a perfect score. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "usamo-prime": {
+    "scopeNote": "USAMO problems (1972–2025) whose statement mentions primes. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "usamo-polynomial": {
+    "scopeNote": "USAMO problems (1972–2025) mentioning polynomials. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "usamo-triangle": {
+    "scopeNote": "USAMO problems (1972–2025) mentioning triangles. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "usamo-circle": {
+    "scopeNote": "USAMO problems (1972–2025) mentioning circles. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "usamo-grid": {
+    "scopeNote": "USAMO problems (1972–2025) about grids, boards, tables, or chessboards. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "imo-triangle": {
+    "scopeNote": "IMO problems (1959–2025) whose statements mention triangles. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "imo-prime": {
+    "scopeNote": "IMO problems (1959–2025) whose statements mention primes. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "imo-function": {
+    "scopeNote": "IMO problems (1959–2025) asking to find or determine all functions. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "imo-circle": {
+    "scopeNote": "IMO problems (1959–2025) whose statements mention circles. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "imo-sequence": {
+    "scopeNote": "IMO problems (1959–2025) whose statements mention sequences. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "imo-real": {
+    "scopeNote": "IMO problems (1959–2025) whose statements mention real numbers. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "imo-integer": {
+    "scopeNote": "IMO problems (1959–2025) whose statements mention positive integers. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "usamo-integer": {
+    "scopeNote": "USAMO problems whose statements mention positive integers. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "usamo-function": {
+    "scopeNote": "USAMO problems whose statements mention functions. Format: YYYY P#.",
+    "placeholder": "YYYY P#"
+  },
+  "imosl-geo-midpoint": {
+    "scopeNote": "IMOSL 2006–2023 Geometry problems whose statements mention midpoints. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-geo-perpendicular": {
+    "scopeNote": "IMOSL 2006–2023 Geometry problems whose statements mention perpendicularity. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-alg-positive-reals": {
+    "scopeNote": "IMOSL 2006–2023 Algebra problems over positive real numbers. Format: YYYY A#.",
+    "placeholder": "YYYY A#"
+  },
+  "imosl-combo-graph": {
+    "scopeNote": "IMOSL 2006–2023 Combinatorics problems whose statements mention graphs, vertices, or edges. Format: YYYY C#.",
+    "placeholder": "YYYY C#"
+  },
+  "imosl-geo-altitude": {
+    "scopeNote": "IMOSL 2006–2023 Geometry problems whose statements mention altitudes. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-geo-incircle": {
+    "scopeNote": "IMOSL 2006–2023 Geometry problems whose statements mention an incircle. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-geo-parallel": {
+    "scopeNote": "IMOSL 2006–2023 Geometry problems whose statements mention parallel lines. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-geo-collinear": {
+    "scopeNote": "IMOSL 2006–2023 Geometry problems whose statements mention collinear points. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  },
+  "imosl-geo-concurrent": {
+    "scopeNote": "IMOSL 2006–2023 Geometry problems whose statements mention concurrent lines. Format: YYYY G#.",
+    "placeholder": "YYYY G#"
+  }
+}

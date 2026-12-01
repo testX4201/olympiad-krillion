@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named theorem or concept in probability",
-  "scopeNote": "Core probability theorems, paradoxes, and tools (Bayes' theorem, Central Limit Theorem, Linearity of Expectation, Markov chain, Martingale, etc.).",
-  "placeholder": "e.g. Bayes' theorem or Linearity of expectation",
+  "scopeNote": "Core probability theorems, paradoxes, and tools.",
+  "placeholder": "Type a probability theorem or concept…",
   "matchMode": "text",
   "sourceLabel": "Probability & Stochastic Processes",
   "answers": [

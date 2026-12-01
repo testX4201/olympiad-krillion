@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a famous mathematical table, grid, diagram, or configuration",
-  "scopeNote": "Combinatorial tables, grids, and incidence configurations (Pascal's triangle, magic square, Latin square, Venn diagram, Young tableau, Fano plane, etc.).",
-  "placeholder": "e.g. Pascal's triangle or Latin square",
+  "scopeNote": "Combinatorial tables, grids, and incidence configurations.",
+  "placeholder": "Type a table, grid, or configuration name…",
   "matchMode": "text",
   "sourceLabel": "Combinatorics & Incidence Geometry",
   "answers": [

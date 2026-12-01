@@ -1,8 +1,8 @@
 {
   "id": "num-mersenne",
   "title": "Write down a Mersenne number (2^k − 1)",
-  "scopeNote": "Any positive integer of the form 2^k − 1. Larger powers and Mersenne primes score higher.",
-  "placeholder": "e.g. 7, 31, 127, 8191...",
+  "scopeNote": "Any positive integer of the form 2^k − 1; larger powers and Mersenne primes score higher.",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

@@ -1,8 +1,8 @@
 {
   "id": "named-classic-polynomial-concept",
   "title": "Name a classic concept, type, or property of polynomials",
-  "scopeNote": "Core polynomial vocabulary from Algebra 1 to IMO.",
-  "placeholder": "e.g. Degree, Root, Monic, Irreducible, Discriminant, Symmetric, Cyclotomic...",
+  "scopeNote": "Core concepts, types, and properties of polynomials.",
+  "placeholder": "Type a polynomial concept…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

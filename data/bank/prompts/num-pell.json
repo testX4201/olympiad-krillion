@@ -1,8 +1,8 @@
 {
   "id": "num-pell",
   "title": "Write down a Pell number (P_n = 2P_{n−1} + P_{n−2})",
-  "scopeNote": "Sequence 1, 2, 5, 12, 29, 70, 169, … arising from √2 convergents and Pell's equation x² − 2y² = ±1.",
-  "placeholder": "e.g. 5, 12, 29, 70, 169...",
+  "scopeNote": "A term of the sequence defined by P_n = 2P_{n−1} + P_{n−2}, arising from convergents to √2 and solutions of Pell's equation x² − 2y² = ±1.",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

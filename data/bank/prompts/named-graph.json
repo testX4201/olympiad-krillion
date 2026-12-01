@@ -4,7 +4,7 @@
   "dailySlot": "theory",
   "title": "Name a named graph or graph family",
   "scopeNote": "Classic graphs and families in graph theory.",
-  "placeholder": "e.g. Petersen graph",
+  "placeholder": "Type a graph name…",
   "matchMode": "text",
   "stripSuffixes": [
     "graph"

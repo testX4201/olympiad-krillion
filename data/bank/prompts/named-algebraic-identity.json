@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a classic algebraic identity or factorization formula",
-  "scopeNote": "Core polynomial identities, sum formulas, and classic olympiad factorizations (difference of squares, sum of cubes, Sophie Germain, Vieta's formulas, etc.).",
-  "placeholder": "e.g. Difference of squares or Sophie Germain identity",
+  "scopeNote": "Core polynomial identities, sum formulas, and classic olympiad factorizations.",
+  "placeholder": "Type an algebraic identity…",
   "matchMode": "text",
   "stripSuffixes": [
     "identity",

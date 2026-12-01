@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name an olympiad number theory technique or tool",
-  "scopeNote": "Go-to olympiad NT tools (modular arithmetic, FLT, CRT, LTE, Vieta jumping, infinite descent, order mod n, quadratic reciprocity, Zsigmondy, p-adic valuation, etc.).",
-  "placeholder": "e.g. Lifting the exponent or Infinite descent",
+  "scopeNote": "Go-to olympiad number theory techniques and tools.",
+  "placeholder": "Type a number theory technique…",
   "matchMode": "text",
   "sourceLabel": "Olympiad Number Theory",
   "answers": [

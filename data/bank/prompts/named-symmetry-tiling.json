@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a tiling, tessellation, or symmetry concept",
-  "scopeNote": "Plane tilings, symmetry groups, and geometric decomposition patterns (square tiling, Penrose tiling, wallpaper group, Voronoi diagram, etc.).",
-  "placeholder": "e.g. Penrose tiling or Wallpaper group",
+  "scopeNote": "Plane tilings, symmetry groups, and geometric decomposition patterns.",
+  "placeholder": "Type a tiling or symmetry concept…",
   "matchMode": "text",
   "sourceLabel": "Discrete Geometry & Symmetry",
   "answers": [

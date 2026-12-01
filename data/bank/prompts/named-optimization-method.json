@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name an optimization method, algorithm, or theorem",
-  "scopeNote": "Continuous and discrete optimization tools (Lagrange multipliers, gradient descent, Newton's method, simplex method, dynamic programming, etc.).",
-  "placeholder": "e.g. Lagrange multipliers or Gradient descent",
+  "scopeNote": "Continuous and discrete optimization methods, algorithms, and theorems.",
+  "placeholder": "Type an optimization method…",
   "matchMode": "text",
   "sourceLabel": "Optimization",
   "answers": [

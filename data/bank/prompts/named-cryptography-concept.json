@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named cipher, cryptographic algorithm, or concept",
-  "scopeNote": "Classical ciphers and modern mathematical cryptography (Caesar cipher, RSA, Diffie-Hellman, AES, zero-knowledge proof, Shamir secret sharing, etc.).",
-  "placeholder": "e.g. RSA or Caesar cipher",
+  "scopeNote": "Classical ciphers and modern mathematical cryptography.",
+  "placeholder": "Type a cipher or cryptography concept…",
   "matchMode": "text",
   "sourceLabel": "Cryptography",
   "answers": [

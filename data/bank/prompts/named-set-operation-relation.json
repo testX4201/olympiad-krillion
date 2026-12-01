@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a set theory operation or type of binary relation",
-  "scopeNote": "Set operations and relation properties (union, intersection, power set, Cartesian product, equivalence relation, partial order, etc.).",
-  "placeholder": "e.g. Power set or Equivalence relation",
+  "scopeNote": "Set operations and properties of binary relations.",
+  "placeholder": "Type a set operation or relation type…",
   "matchMode": "text",
   "sourceLabel": "Set Theory & Discrete Math",
   "answers": [

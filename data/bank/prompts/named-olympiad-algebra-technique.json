@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name an olympiad algebra or inequality technique",
-  "scopeNote": "Go-to olympiad algebra methods (completing the square, homogenization, Ravi substitution, Vieta jumping, SOS, smoothing, UVW, tangent line method, etc.).",
-  "placeholder": "e.g. Homogenization or Vieta jumping",
+  "scopeNote": "Go-to olympiad algebra and inequality methods.",
+  "placeholder": "Type an olympiad algebra technique…",
   "matchMode": "text",
   "sourceLabel": "Olympiad Algebra",
   "answers": [

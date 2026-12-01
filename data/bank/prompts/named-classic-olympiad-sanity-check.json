@@ -1,8 +1,8 @@
 {
   "id": "named-classic-olympiad-sanity-check",
   "title": "Name a classic sanity check or edge-case test used during a math olympiad",
-  "scopeNote": "Contest self-debugging habits.",
-  "placeholder": "e.g. Test Small Cases, Check Equality Case, Check Constant Functions, Check p = 2...",
+  "scopeNote": "Edge-case tests and sanity checks used during contests.",
+  "placeholder": "Type a sanity check…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

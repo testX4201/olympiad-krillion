@@ -1,8 +1,8 @@
 {
   "id": "num-deficient",
   "title": "Write down a deficient number (σ(n) < 2n)",
-  "scopeNote": "Any positive integer whose proper divisors sum to less than n (includes all primes and prime powers).",
-  "placeholder": "e.g. 8, 15, 21, 97...",
+  "scopeNote": "Any positive integer whose proper divisors sum to less than the number itself.",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

@@ -1,8 +1,8 @@
 {
   "id": "polynomial-olympiad-tool",
   "title": "Name a classic tool, theorem, or trick for olympiad polynomials",
-  "scopeNote": "Core polynomial weapons from Factor Theorem, Vieta, and a − b | P(a) − P(b) to Lagrange Interpolation, Eisenstein, and Roots of Unity Filter.",
-  "placeholder": "e.g. Vieta's Formulas, Factor Theorem, Lagrange Interpolation, Eisenstein...",
+  "scopeNote": "A classic tool, theorem, or trick used in olympiad polynomial problems.",
+  "placeholder": "Type a tool or theorem…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

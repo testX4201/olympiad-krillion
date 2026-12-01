@@ -1,8 +1,8 @@
 {
   "id": "num-binary-palindrome",
   "title": "Write down a number that is a palindrome in binary (base 2)",
-  "scopeNote": "Any positive integer whose base-2 representation reads the same forwards and backwards (1, 3, 5, 7, 9, 15, …). Dual base-10 & base-2 palindromes ≥ 500 hit Krillion!",
-  "placeholder": "e.g. 5, 9, 15, 21, 585...",
+  "scopeNote": "Any positive integer whose base-2 representation reads the same forwards and backwards.",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

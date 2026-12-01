@@ -1540,6 +1540,16 @@ meta = {
         "Curated Olympiad Bank \u2014 hand-written theorems, theory & culture prompts",
     ],
 }
+_overrides_path = bank.BANK / "prompt_text_overrides.json"
+if _overrides_path.exists():
+    _text_overrides = json.loads(_overrides_path.read_text())
+    for _p in PROMPTS:
+        _ov = _text_overrides.get(_p["id"])
+        if _ov:
+            for _k in ("title", "scopeNote", "placeholder"):
+                if _k in _ov and isinstance(_ov[_k], str):
+                    _p[_k] = _ov[_k]
+
 with open(OUT / "prompts.json", "w") as f:
     json.dump(PROMPTS, f, ensure_ascii=False, separators=(",", ":"))
 with open(OUT / "problem_lookup.json", "w") as f:

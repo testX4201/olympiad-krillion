@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a circle part, line, or circle-geometry configuration",
-  "scopeNote": "Parts of a circle and named circle configurations (radius, diameter, chord, tangent, secant, arc, sector, annulus, radical axis, Apollonius circle, etc.).",
-  "placeholder": "e.g. Chord, Tangent, or Radical axis",
+  "scopeNote": "Parts of a circle and named circle-geometry configurations.",
+  "placeholder": "Type a circle part or configuration…",
   "matchMode": "text",
   "sourceLabel": "Circle Geometry",
   "answers": [

@@ -3,8 +3,8 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a classic mathematical fallacy, proof bug, or statistical bias",
-  "scopeNote": "Classic mistakes in proofs, algebra, logic, or probability (division by zero, circular reasoning, gambler's fallacy, Simpson's paradox, etc.).",
-  "placeholder": "e.g. Division by zero or Gambler's fallacy",
+  "scopeNote": "Classic mistakes in proofs, algebra, logic, or probability.",
+  "placeholder": "Type a mathematical fallacy or bias…",
   "matchMode": "text",
   "sourceLabel": "Proof Pitfalls & Logic",
   "answers": [

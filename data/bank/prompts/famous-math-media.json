@@ -3,8 +3,8 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a famous math movie, YouTube channel, or publication",
-  "scopeNote": "Well-known math films, documentaries, YouTube channels, and math media (Good Will Hunting, 3Blue1Brown, Numberphile, Quanta Magazine, etc.).",
-  "placeholder": "e.g. 3Blue1Brown or Good Will Hunting",
+  "scopeNote": "Well-known math films, documentaries, YouTube channels, and math media.",
+  "placeholder": "Type a movie, channel, or publication…",
   "matchMode": "text",
   "sourceLabel": "Math Culture & Media",
   "answers": [

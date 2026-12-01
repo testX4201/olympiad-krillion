@@ -3,8 +3,8 @@
   "pack": "culture",
   "dailySlot": "culture",
   "title": "Name a famous specific proof in the history of mathematics",
-  "scopeNote": "Iconic named proofs (Euclid's proof of infinite primes, Cantor's diagonal argument, Wiles's proof of FLT, Furstenberg's topological proof, etc.).",
-  "placeholder": "e.g. Cantor's diagonal argument or Euclid's proof",
+  "scopeNote": "Iconic named proofs from the history of mathematics.",
+  "placeholder": "Type a proof name…",
   "matchMode": "text",
   "sourceLabel": "Proofs from THE BOOK",
   "answers": [

@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named graph type or graph theory concept",
-  "scopeNote": "Types of graphs and standard graph theory concepts (tree, bipartite graph, planar graph, spanning tree, Eulerian path, clique, matching, etc.).",
-  "placeholder": "e.g. Bipartite graph or Spanning tree",
+  "scopeNote": "Types of graphs and standard graph theory concepts.",
+  "placeholder": "Type a graph type or concept…",
   "matchMode": "text",
   "sourceLabel": "Graph Theory",
   "answers": [

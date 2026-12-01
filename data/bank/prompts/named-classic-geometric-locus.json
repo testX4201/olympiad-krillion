@@ -1,8 +1,8 @@
 {
   "id": "named-classic-geometric-locus",
   "title": "Name a classic geometric locus (set of points satisfying a condition)",
-  "scopeNote": "Named loci from Circle, Perpendicular Bisector, and Angle Bisector to Ellipse, Parabola, Circle of Apollonius, Radical Axis, and Cycloid.",
-  "placeholder": "e.g. Circle, Perpendicular Bisector, Angle Bisector, Parabola, Circle of Apollonius...",
+  "scopeNote": "Named geometric loci.",
+  "placeholder": "Type a geometric locus…",
   "pack": "theory",
   "dailySlot": "theory",
   "matchMode": "text",

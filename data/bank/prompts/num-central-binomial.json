@@ -1,8 +1,8 @@
 {
   "id": "num-central-binomial",
   "title": "Write down a central binomial coefficient C(2k, k)",
-  "scopeNote": "Middle entry of even rows of Pascal's triangle: 1, 2, 6, 20, 70, 252, 924, 3432, 12870, ….",
-  "placeholder": "e.g. 2, 6, 20, 70, 252, 924...",
+  "scopeNote": "The middle entry of an even row of Pascal's triangle.",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

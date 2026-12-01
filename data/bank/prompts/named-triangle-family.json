@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named triangle type or associated triangle",
-  "scopeNote": "Types of triangles (equilateral, right,...) or derived triangles of ABC (medial, orthic, pedal, excentral,...).",
-  "placeholder": "e.g. Orthic triangle",
+  "scopeNote": "Types of triangles or derived triangles associated with a given triangle.",
+  "placeholder": "Type a triangle type…",
   "matchMode": "text",
   "stripSuffixes": [
     "triangle"

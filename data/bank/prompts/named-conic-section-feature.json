@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a conic section or a named feature of a conic",
-  "scopeNote": "Conics and their geometric parts/properties (ellipse, parabola, hyperbola, focus, directrix, eccentricity, asymptote, latus rectum, Dandelin spheres, etc.).",
-  "placeholder": "e.g. Eccentricity or Latus rectum",
+  "scopeNote": "Conic sections and their geometric parts and properties.",
+  "placeholder": "Type a conic or conic feature…",
   "matchMode": "text",
   "sourceLabel": "Conic Sections",
   "answers": [

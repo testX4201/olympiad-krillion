@@ -3,8 +3,8 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a classic data structure in computer science / IOI",
-  "scopeNote": "Standard & competitive-programming data structures (array, stack, queue, heap, hash table, segment tree, Fenwick tree, DSU, etc.).",
-  "placeholder": "e.g. Segment tree or Hash table",
+  "scopeNote": "Standard and competitive-programming data structures.",
+  "placeholder": "Type a data structure…",
   "matchMode": "text",
   "sourceLabel": "Algorithms & Data Structures",
   "answers": [

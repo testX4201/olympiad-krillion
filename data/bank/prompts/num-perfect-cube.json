@@ -1,8 +1,8 @@
 {
   "id": "num-perfect-cube",
   "title": "Write down a perfect cube (n³)",
-  "scopeNote": "Any positive cube n³ (1, 8, 27, 64, 125, …). Larger cubes earn higher tiers.",
-  "placeholder": "e.g. 27, 125, 729, 1728...",
+  "scopeNote": "Any positive integer of the form n³. Larger cubes earn higher tiers.",
+  "placeholder": "Type a number…",
   "pack": "numbers",
   "dailySlot": "theory",
   "matchMode": "number",

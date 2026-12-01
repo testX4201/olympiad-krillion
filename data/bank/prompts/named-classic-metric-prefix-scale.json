@@ -1,8 +1,8 @@
 {
   "id": "named-classic-metric-prefix-scale",
   "title": "Name a classic SI metric prefix, huge named number, or logarithmic scale in math & science",
-  "scopeNote": "Powers of 10 & scales.",
-  "placeholder": "e.g. Kilo, Mega, Giga, Tera, Milli, Micro, Nano, Googol, Googolplex, Decibel Scale, Richter Scale...",
+  "scopeNote": "Metric prefixes, huge named numbers, and logarithmic scales in math and science.",
+  "placeholder": "Type a prefix, number, or scale…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",

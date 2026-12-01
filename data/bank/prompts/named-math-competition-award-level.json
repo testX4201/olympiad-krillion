@@ -1,8 +1,8 @@
 {
   "id": "named-math-competition-award-level",
   "title": "Name a math competition medal, honor, or official role",
-  "scopeNote": "Awards, honors, cutoffs, and roles from IMO, AMC/AIME/USAMO, Putnam, AMT, and UKMT.",
-  "placeholder": "e.g. Gold Medal, Honorable Mention, Distinguished Honor Roll...",
+  "scopeNote": "Awards, honors, cutoffs, and official roles from major international and national math competitions.",
+  "placeholder": "Type a competition medal, honor, or role…",
   "pack": "culture",
   "dailySlot": "culture",
   "matchMode": "text",
