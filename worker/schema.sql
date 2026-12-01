@@ -6,6 +6,8 @@ CREATE TABLE IF NOT EXISTS users (
   last_seen INTEGER NOT NULL,
   last_ip TEXT NOT NULL DEFAULT '',
   country TEXT NOT NULL DEFAULT '',
+  region TEXT NOT NULL DEFAULT '',
+  city TEXT NOT NULL DEFAULT '',
   asn TEXT NOT NULL DEFAULT '',
   device_sig TEXT NOT NULL DEFAULT '',
   last_handle TEXT NOT NULL DEFAULT '',
@@ -30,6 +32,8 @@ CREATE TABLE IF NOT EXISTS events (
   payload TEXT NOT NULL DEFAULT '{}',
   ip TEXT NOT NULL DEFAULT '',
   country TEXT NOT NULL DEFAULT '',
+  region TEXT NOT NULL DEFAULT '',
+  city TEXT NOT NULL DEFAULT '',
   device_sig TEXT NOT NULL DEFAULT '',
   ua TEXT NOT NULL DEFAULT ''
 );
