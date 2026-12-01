@@ -27,7 +27,6 @@ export default function HomeDeck({ prompts, stats, onPlayDaily, onPlayFeatured, 
       <section className="hero">
         <div className="hero-eyebrow">{COPY.dailyLabel.toUpperCase()} #{diveN} · {dateLabel}</div>
         <h1>{COPY.homeTitle}</h1>
-        <p className="hero-sub">{COPY.homeSubtitle}</p>
         <div className="hero-cta-row">
           <button className="btn btn-cyan" onClick={onPlayDaily}>
             {doneToday ? COPY.replayButton : COPY.startButton} <ArrowRight size={16} strokeWidth={1.75} />
