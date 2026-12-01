@@ -354,6 +354,27 @@
       "tier": "rare",
       "aliases": [],
       "detail": "Rotating sighting rule on a plane table or astrolabe for angular measurement!"
+    },
+    {
+      "canonical": "Marked Ruler (Neusis)",
+      "tier": "deep_cut",
+      "aliases": [
+        "Neusis",
+        "Neusis Ruler",
+        "Neusis Construction",
+        "Marked Straightedge",
+        "Marked Ruler"
+      ],
+      "detail": "Graduated/marked straightedge for sliding (neusis) constructions — strictly stronger than compass & straightedge (can trisect angles and double the cube)."
+    },
+    {
+      "canonical": "Mathomat",
+      "tier": "rare",
+      "aliases": [
+        "Mathomat Template",
+        "Geometry Template"
+      ],
+      "detail": "Geometric drawing template beloved in Australian classrooms — banned at the IMO alongside protractors."
     }
   ]
 }

@@ -57,7 +57,8 @@
         "Hunter and Rabbit",
         "Rabbit",
         "IMO 2017 P3",
-        "2017 P3"
+        "2017 P3",
+        "Invisible Rabbit"
       ]
     },
     {
@@ -230,12 +231,19 @@
     },
     {
       "canonical": "Liar's Guessing Game (IMO 2012 P3)",
-      "tier": "rare",
+      "tier": "plankton",
       "aliases": [
-        "liars guessing game",
-        "liar's game",
+        "2012 P3",
+        "2012 p3",
+        "IMO 2012 P3",
+        "Liars",
+        "Liars Game",
+        "Liars Guessing Game",
+        "Liar’s Game",
+        "Liar’s Guessing Game",
         "imo 2012 p3",
-        "2012 p3"
+        "liar's game",
+        "liars guessing game"
       ],
       "detail": "Infamous Argentina IMO P3 where B may lie at most k times in a row."
     },
@@ -294,6 +302,83 @@
         "2020 p3"
       ],
       "detail": "4n pebbles of weights 1..4n colored in n colors (4 of each): split into two equal-weight piles."
+    },
+    {
+      "canonical": "Inekoalaty (IMO 2025 P5)",
+      "tier": "schooler",
+      "detail": "Alice and Bazza playing the inekoalaty game in Sunshine Coast, Australia.",
+      "aliases": [
+        "Inekoalaty",
+        "Inekoalaty Game",
+        "Alice and Bazza",
+        "IMO 2025 P5",
+        "2025 P5"
+      ]
+    },
+    {
+      "canonical": "Bushy and Jumpy (IMO 2021 P5)",
+      "tier": "schooler",
+      "detail": "Two squirrels hiding 2021 walnuts for the winter.",
+      "aliases": [
+        "Bushy and Jumpy",
+        "Two Squirrels",
+        "Walnuts",
+        "IMO 2021 P5",
+        "2021 P5"
+      ]
+    },
+    {
+      "canonical": "Japanese Triangle (IMO 2023 P5)",
+      "tier": "schooler",
+      "detail": "Triangular grid of circles traversed by a ninja path.",
+      "aliases": [
+        "Japanese Triangle",
+        "Ninja Path",
+        "IMO 2023 P5",
+        "2023 P5"
+      ]
+    },
+    {
+      "canonical": "Bank of Cape Town (IMO 2014 P5)",
+      "tier": "rare",
+      "detail": "Coins of denomination 1/n split into boxes of value at most 1.",
+      "aliases": [
+        "Bank of Cape Town",
+        "IMO 2014 P5",
+        "2014 P5"
+      ]
+    },
+    {
+      "canonical": "Six Boxes of Coins (IMO 2010 P5)",
+      "tier": "rare",
+      "detail": "Turning 6 coins in 6 boxes into 2010^(2010^2010) coins.",
+      "aliases": [
+        "Six Boxes",
+        "Six Boxes of Coins",
+        "IMO 2010 P5",
+        "2010 P5"
+      ]
+    },
+    {
+      "canonical": "Jeff the Frog (IMO 2016 P6)",
+      "tier": "rare",
+      "detail": "Frogs jumping along line segments without ever colliding at an intersection.",
+      "aliases": [
+        "Jeff the Frog",
+        "Frogs",
+        "IMO 2016 P6",
+        "2016 P6"
+      ]
+    },
+    {
+      "canonical": "Colombian Configuration (IMO 2013 P2)",
+      "tier": "rare",
+      "detail": "Separating red and blue points in the plane with lines.",
+      "aliases": [
+        "Colombian Configuration",
+        "IMO 2013 P2",
+        "2013 P2"
+      ]
     }
   ]
 }

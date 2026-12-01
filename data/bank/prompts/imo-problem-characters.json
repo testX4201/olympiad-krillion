@@ -1,0 +1,162 @@
+{
+  "id": "imo-problem-characters",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a famous character, creature, or named motif from an IMO problem",
+  "scopeNote": "Memorable characters, animals, banks, or named objects from IMO problem statements.",
+  "placeholder": "Type an IMO character or motif…",
+  "matchMode": "text",
+  "sourceLabel": "IMO Official Problems",
+  "answers": [
+    {
+      "canonical": "Turbo the Snail",
+      "tier": "plankton",
+      "aliases": ["Turbo", "Snail", "IMO 2024 P5"],
+      "detail": "IMO 2024 P5 — Turbo the snail navigating a grid with hidden monsters!"
+    },
+    {
+      "canonical": "Hunter and the Invisible Rabbit",
+      "tier": "plankton",
+      "aliases": ["Invisible Rabbit", "Rabbit", "Hunter and Rabbit", "Hunter", "IMO 2017 P3"],
+      "detail": "IMO 2017 P3 — the notorious tracking-device game in the plane (only 2 perfect solves!)."
+    },
+    {
+      "canonical": "Windmill",
+      "tier": "plankton",
+      "aliases": ["The Windmill", "Windmill Process", "IMO 2011 P2"],
+      "detail": "IMO 2011 P2 — a rotating line pivoting through a set of points in the plane (3Blue1Brown classic)."
+    },
+    {
+      "canonical": "Grasshopper",
+      "tier": "schooler",
+      "aliases": ["The Grasshopper", "Jumping Grasshopper", "IMO 2009 P6"],
+      "detail": "IMO 2009 P6 — a grasshopper jumping along the real line while avoiding mined points."
+    },
+    {
+      "canonical": "Alice and Bazza",
+      "tier": "schooler",
+      "aliases": ["Inekoalaty Game", "Alice and Bazza (Inekoalaty)", "IMO 2025 P5"],
+      "detail": "IMO 2025 P5 — Alice and Bazza playing the inekoalaty game in Sunshine Coast, Australia!"
+    },
+    {
+      "canonical": "Bushy and Jumpy",
+      "tier": "schooler",
+      "aliases": ["Two Squirrels", "Squirrels", "Bushy", "Jumpy", "IMO 2021 P5"],
+      "detail": "IMO 2021 P5 — two squirrels, Bushy and Jumpy, hiding 2021 walnuts for the winter."
+    },
+    {
+      "canonical": "Bank of Oslo",
+      "tier": "schooler",
+      "aliases": ["Oslo Coins", "IMO 2022 P1"],
+      "detail": "IMO 2022 P1 — Marianne arranging aluminum and bronze coins issued by the Bank of Oslo."
+    },
+    {
+      "canonical": "Nordic Square",
+      "tier": "schooler",
+      "aliases": ["Uphill Paths", "IMO 2022 P6"],
+      "detail": "IMO 2022 P6 — an n×n grid with valleys and uphill paths."
+    },
+    {
+      "canonical": "Japanese Triangle",
+      "tier": "schooler",
+      "aliases": ["Ninja Path", "IMO 2023 P5"],
+      "detail": "IMO 2023 P5 — a triangular array of circles traversed by a ninja path."
+    },
+    {
+      "canonical": "Harry's Coins",
+      "tier": "rare",
+      "aliases": ["Harry", "Bank of Bath", "Coins on Harry's Desk", "IMO 2019 P5"],
+      "detail": "IMO 2019 P5 — Harry flipping coins lined up on his desk in Bath, UK."
+    },
+    {
+      "canonical": "Bank of Cape Town",
+      "tier": "rare",
+      "aliases": ["Cape Town Coins", "IMO 2014 P5"],
+      "detail": "IMO 2014 P5 — coins of denomination 1/n issued by the Bank of Cape Town."
+    },
+    {
+      "canonical": "Frogs (Jeff the Frog)",
+      "tier": "rare",
+      "aliases": ["Jeff", "Jeff the Frog", "Frogs", "IMO 2016 P6"],
+      "detail": "IMO 2016 P6 — frogs jumping along line segments without ever meeting at an intersection."
+    },
+    {
+      "canonical": "Colombian Configuration",
+      "tier": "rare",
+      "aliases": ["Colombian Points", "IMO 2013 P2"],
+      "detail": "IMO 2013 P2 — red and blue points in the plane separated by lines."
+    },
+    {
+      "canonical": "Anti-Pascal Triangle",
+      "tier": "rare",
+      "aliases": ["Anti-Pascal", "IMO 2018 P3"],
+      "detail": "IMO 2018 P3 — a triangular array where every number is the absolute difference of the two below it."
+    },
+    {
+      "canonical": "Cable Cars",
+      "tier": "rare",
+      "aliases": ["Mountain Cable Cars", "IMO 2020 P4"],
+      "detail": "IMO 2020 P4 — two companies operating cable cars between n² stations on a mountain slope."
+    },
+    {
+      "canonical": "Social Network",
+      "tier": "schooler",
+      "aliases": ["2019 Users", "Friendship Graph", "IMO 2019 P3"],
+      "detail": "IMO 2019 P3 — a social network of 2019 users switching friendships in triangles."
+    },
+    {
+      "canonical": "Monsters",
+      "tier": "too_clever",
+      "aliases": ["Hidden Monsters", "2024 P5 Monsters"],
+      "detail": "The hidden monsters lurking in Turbo the snail's grid (IMO 2024 P5)."
+    },
+    {
+      "canonical": "Liar's Guessing Game",
+      "tier": "schooler",
+      "aliases": ["Liars", "The Liar", "Liar", "IMO 2012 P3"],
+      "detail": "IMO 2012 P3 — two players where one can lie in at most k consecutive answers."
+    },
+    {
+      "canonical": "Peaceful Rooks",
+      "tier": "rare",
+      "aliases": ["Rooks", "Peaceful Configuration", "IMO 2014 P2"],
+      "detail": "IMO 2014 P2 — finding the largest empty k×k subgrid in a peaceful rook configuration."
+    },
+    {
+      "canonical": "Six Boxes of Coins",
+      "tier": "deep_cut",
+      "aliases": ["Boxes of Coins", "IMO 2010 P5"],
+      "detail": "IMO 2010 P5 — turning 6 coins in 6 boxes into 2010^(2010^2010) coins."
+    },
+    {
+      "canonical": "Circular Lamps",
+      "tier": "deep_cut",
+      "aliases": ["Lamps", "IMO 1993 P6", "IMO 2008 P5"],
+      "detail": "Classic IMO switching-lamps motif (IMO 1993 P6 and IMO 2008 P5)."
+    },
+    {
+      "canonical": "Amy and Ben",
+      "tier": "deep_cut",
+      "aliases": ["Amy and Ben (Card Game)", "IMO 2018 P4"],
+      "detail": "IMO 2018 P4 — Amy and Ben placing stones on a 20×20 grid at distance √5."
+    },
+    {
+      "canonical": "Gnomes",
+      "tier": "deep_cut",
+      "aliases": ["Garden Gnomes", "IMO 2015 P5"],
+      "detail": "Classic olympiad fable character motif in IMO / Shortlist combinatorics."
+    },
+    {
+      "canonical": "Bazza",
+      "tier": "krillion",
+      "aliases": ["Bazza (IMO 2025 P5)"],
+      "detail": "Australian nickname for Barry — Alice's opponent in the IMO 2025 P5 inekoalaty game!"
+    },
+    {
+      "canonical": "Marianne",
+      "tier": "krillion",
+      "aliases": ["Marianne (Bank of Oslo)"],
+      "detail": "The coin collector in IMO 2022 P1 (Bank of Oslo)."
+    }
+  ]
+}

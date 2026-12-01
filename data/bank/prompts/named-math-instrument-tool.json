@@ -176,6 +176,27 @@
         "soroban"
       ],
       "detail": "Japanese base-10 1:4 bead abacus famed for blazing-fast mental-arithmetic (anzan) training!"
+    },
+    {
+      "canonical": "Marked Ruler (Neusis)",
+      "tier": "deep_cut",
+      "aliases": [
+        "Neusis",
+        "Neusis Ruler",
+        "Neusis Construction",
+        "Marked Straightedge",
+        "Marked Ruler"
+      ],
+      "detail": "Graduated/marked straightedge for sliding (neusis) constructions — strictly stronger than compass & straightedge (can trisect angles and double the cube)."
+    },
+    {
+      "canonical": "Mathomat",
+      "tier": "rare",
+      "aliases": [
+        "Mathomat Template",
+        "Geometry Template"
+      ],
+      "detail": "Geometric drawing template beloved in Australian classrooms — banned at the IMO alongside protractors."
     }
   ]
 }

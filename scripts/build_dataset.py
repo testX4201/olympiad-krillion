@@ -437,6 +437,7 @@ LEGENDS = {  # canonical DB name -> tier, aliases
     "Allen Liu": "too_clever", "Tiankai Liu": "too_clever", "Vladimir Barzov": "too_clever",
     "Oleg Gol'berg": "too_clever", "Noam Elkies": "too_clever", "Kiran Kedlaya": "too_clever",
     "Ravi Vakil": "too_clever",
+    "Kevin Mark Buzzard": "too_clever", "L\u00e1szl\u00f3 Babai": "too_clever", "Yufei Zhao": "too_clever",
 }
 EXTRA_ALIASES = {
     "Grigorij Perelman": ["Grigori Perelman", "Perelman", "Grisha Perelman"],
@@ -446,6 +447,8 @@ EXTRA_ALIASES = {
     "Vincent Lafforgue": ["V. Lafforgue", "Lafforgue"],
     "Artur \u00c1vila Cordeiro de Melo": ["Artur Avila", "Avila", "Artur \u00c1vila"],
     "Zhuo Qun (Alex) Song": ["Alex Song", "Zhuo Qun Song"],
+    "Kevin Mark Buzzard": ["Kevin Buzzard", "Buzzard"],
+    "L\u00e1szl\u00f3 Babai": ["Laszlo Babai", "Babai"],
 }
 LEGEND_NOTES = {
     "Terence Tao": "Youngest-ever IMO gold medalist (age 12); Fields Medal 2006",
@@ -464,6 +467,9 @@ LEGEND_NOTES = {
     "Lisa Sauermann": "Perfect 42/42 in 2008",
     "Ciprian Manolescu": "Perfect 42/42 in all three of his IMOs \u2014 the only three-time perfect scorer",
     "Christian Reiher": "Solved the legendary IMO 1988 P6 as a contestant",
+    "Kevin Mark Buzzard": "Imperial College professor & Lean Xena Project leader",
+    "L\u00e1szl\u00f3 Babai": "G\u00f6del Prize laureate; quasipolynomial graph isomorphism algorithm",
+    "Yufei Zhao": "MIT professor, US IMO coach & Graph Theory and Additive Combinatorics author",
 }
 golds = {pid: p for pid, p in people.items() if p["g"] >= 1}
 print(f"Unique gold medalists: {len(golds)}")
@@ -1058,10 +1064,10 @@ def imosl_hunter(pid, title, scope, placeholder, subj_prefix, pattern, highlight
     print(f"{pid}: {len(hits)} matches, tiers {sorted({a['tier'] for a in hits})}")
     add_prompt(dict(
         id=pid, pack="problem_hunter",
-        dailySlot="imosl_hunter" if "geo" in pid or pid == "imosl-geo-orthocenter" else "problem_hunter_2",
+        dailySlot="problem_hunter_2",
         title=title, scopeNote=scope, placeholder=placeholder,
         matchMode="imosl_code", highlightTerm=highlight,
-        featuredClassic=(pid == "imosl-geo-orthocenter"),
+        featuredClassic=False,
         sourceLabel="IMO Shortlist (2006\u20132023)", answers=hits))
 
 imosl_hunter("imosl-geo-orthocenter",
@@ -1432,16 +1438,40 @@ if overlay_path.exists():
     except Exception as ex:
         print(f"WARN: discord_custom.json failed to merge: {ex}")
 
+# Rebalance daily slots: broad theorem/inequality prompts fill `broad_theorem` instead of a second problem-hunter slot
+for p in PROMPTS:
+    if p.get("pack") == "theorems" and p.get("dailySlot") == "theory":
+        p["dailySlot"] = "broad_theorem"
+    elif p.get("dailySlot") == "imosl_hunter":
+        p["dailySlot"] = "problem_hunter_2"
+
+# Reduce `too_clever` frequency so it behaves like a rare "smartass trap" rather than a common penalty tier
+KEEP_TOO_CLEVER = {
+    "geo-theorem", "alg-theorem", "combo-theorem", "nt-theorem",
+    "cauchy-fe", "named-inequality", "oly-slang-degen",
+    "imo-gold-medalist", "imo-perfect-scorer", "imo-multi-gold",
+    "famous-geometric-construction", "famous-olympiad-problem",
+    "imo-problem-characters", "famous-special-integer",
+}
+for p in PROMPTS:
+    if p.get("matchMode") == "number":
+        continue
+    if p["id"] not in KEEP_TOO_CLEVER:
+        for a in p["answers"]:
+            if a["tier"] == "too_clever":
+                a["tier"] = "schooler"
+
 # ---------------------------------------------------------------- assertions
 fails = []
 warns = []
 feat = [p["id"] for p in PROMPTS if p.get("featuredClassic")]
 if len(feat) != 7:
     fails.append(f"featuredClassic count is {len(feat)} ({feat}), expected 7")
-expect_feat = {"geo-theorem","cauchy-fe","imo-host-year","imo-gold-medalist","imosl-geo-orthocenter","imo-hard-problems","oly-slang-degen"}
+expect_feat = {"geo-theorem","named-inequality","cauchy-fe","imo-host-year","imo-gold-medalist","imo-hard-problems","oly-slang-degen"}
 if set(feat) != expect_feat:
     fails.append(f"featuredClassic set mismatch: {sorted(set(feat) ^ expect_feat)}")
 
+CORE_TIERS = ["plankton", "schooler", "rare", "deep_cut", "krillion"]
 for p in PROMPTS:
     n = len(p["answers"])
     if n < 10:
@@ -1449,7 +1479,7 @@ for p in PROMPTS:
     tiers = {a["tier"] for a in p["answers"]}
     if "krillion" not in tiers:
         fails.append(f"{p['id']}: no krillion answer")
-    missing = [t for t in TIERS if t not in tiers]
+    missing = [t for t in CORE_TIERS if t not in tiers]
     if missing:
         if p["id"] in ("imo-team-first", "imo-special-prize", "imo-perfect-scorer"):
             warns.append(f"{p['id']}: small factual set missing tiers {missing}")

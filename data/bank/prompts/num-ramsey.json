@@ -1,0 +1,81 @@
+{
+  "id": "num-ramsey",
+  "title": "Write down a known nontrivial Ramsey number",
+  "scopeNote": "Exact known nontrivial classical Ramsey numbers R(s, t) with s, t ≥ 3 (or 3-color R(3, 3, k)).",
+  "placeholder": "Type a Ramsey number…",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "ramsey_number",
+  "expressions": false,
+  "tierNotes": {
+    "plankton": "R(3, 3), R(3, 4)",
+    "too_clever": "R(3, 5), R(4, 4)",
+    "schooler": "R(3, 3, 3), R(3, 7)",
+    "rare": "R(4, 5), R(3, 8)",
+    "deep_cut": "R(3, 3, 4)",
+    "krillion": "R(3, 9)"
+  },
+  "answers": [
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "R(3, 3) = 6 (the party problem)."
+    },
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "R(3, 4) = 9."
+    },
+    {
+      "canonical": "14",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "R(3, 5) = 14."
+    },
+    {
+      "canonical": "18",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "R(4, 4) = R(3, 6) = 18."
+    },
+    {
+      "canonical": "17",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "R(3, 3, 3) = 17 (IMO 1964 P4!)."
+    },
+    {
+      "canonical": "23",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "R(3, 7) = 23."
+    },
+    {
+      "canonical": "25",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "R(4, 5) = 25 (McKay & Radziszowski, 1995)."
+    },
+    {
+      "canonical": "28",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "R(3, 8) = 28."
+    },
+    {
+      "canonical": "30",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "R(3, 3, 4) = 30 (Piwakowski & Radziszowski, 1998)."
+    },
+    {
+      "canonical": "36",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "R(3, 9) = 36 (Grinstead & Roberts, 1982)."
+    }
+  ]
+}

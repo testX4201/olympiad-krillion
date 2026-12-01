@@ -54,7 +54,7 @@ export interface AnswerEntry {
 
 export type MatchMode = 'text' | 'person' | 'host_year' | 'imosl_code' | 'imo_code' | 'usamo_code' | 'number';
 export type Pack = 'theorems' | 'theory' | 'imo_lore' | 'problem_hunter' | 'culture' | 'numbers';
-export type DailySlot = 'subject_theorem' | 'theory' | 'imo_history' | 'imo_people' | 'imosl_hunter' | 'problem_hunter_2' | 'culture';
+export type DailySlot = 'subject_theorem' | 'broad_theorem' | 'theory' | 'imo_history' | 'imo_people' | 'problem_hunter_2' | 'culture';
 
 export interface Prompt {
   id: string;

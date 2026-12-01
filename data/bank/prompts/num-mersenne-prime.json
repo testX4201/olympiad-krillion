@@ -1,0 +1,93 @@
+{
+  "id": "num-mersenne-prime",
+  "title": "Write down a Mersenne prime (2^p − 1)",
+  "scopeNote": "Any prime of the form 2^p − 1; expressions like 2^p − 1 are accepted.",
+  "placeholder": "Type a Mersenne prime…",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "mersenne_prime",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "p ≤ 3",
+    "too_clever": "p = 5 or 7",
+    "schooler": "p = 13 or 17",
+    "rare": "p = 19 or 31",
+    "deep_cut": "p = 61 or 89",
+    "krillion": "p ≥ 107"
+  },
+  "answers": [
+    {
+      "canonical": "3",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2^2 − 1 — smallest Mersenne prime."
+    },
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2^3 − 1."
+    },
+    {
+      "canonical": "31",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2^5 − 1."
+    },
+    {
+      "canonical": "127",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2^7 − 1 — double Mersenne prime."
+    },
+    {
+      "canonical": "8191",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2^13 − 1."
+    },
+    {
+      "canonical": "131071",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2^17 − 1 (Cataldi, 1588)."
+    },
+    {
+      "canonical": "524287",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2^19 − 1 (Cataldi, 1588)."
+    },
+    {
+      "canonical": "2147483647",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2^31 − 1 (Euler, 1772 — max 32-bit signed int)."
+    },
+    {
+      "canonical": "2305843009213693951",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2^61 − 1 (Pervushin, 1883)."
+    },
+    {
+      "canonical": "618970019642690137449562111",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2^89 − 1 (Powers, 1911)."
+    },
+    {
+      "canonical": "162259276829213363391578010288127",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "2^107 − 1 (Powers, 1914)."
+    },
+    {
+      "canonical": "170141183460469231731687303715884105727",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "2^127 − 1 (Lucas, 1876 — largest prime proved by hand!)."
+    }
+  ]
+}

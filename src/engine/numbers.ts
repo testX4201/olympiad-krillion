@@ -3012,4 +3012,55 @@ export const NUMBER_RULES: Record<string, NumberRule> = {
       return yes(tier, `${n} = 7^${k} − 1.`);
     },
   },
+
+  perfect_number: {
+    arity: 1, max: 10n ** 60n,
+    judge: ([n]) => {
+      const MERSENNE_P = [2, 3, 5, 7, 13, 17, 19, 31, 61, 89];
+      for (const p of MERSENNE_P) {
+        const val = (1n << BigInt(p - 1)) * ((1n << BigInt(p)) - 1n);
+        if (n === val) {
+          const tier: Tier = p <= 3 ? 'plankton' : p <= 7 ? 'too_clever' : p <= 13 ? 'schooler' : p <= 19 ? 'rare' : p <= 31 ? 'deep_cut' : 'krillion';
+          return yes(tier, `2^${p - 1}(2^${p} − 1) — even perfect number from Mersenne prime M_${p}.`);
+        }
+      }
+      return no(`${n} is not a known perfect number (2^(p−1)(2^p − 1) for Mersenne prime 2^p − 1).`);
+    },
+  },
+
+  mersenne_prime: {
+    arity: 1, max: 10n ** 60n,
+    judge: ([n]) => {
+      const MERSENNE_P = [2, 3, 5, 7, 13, 17, 19, 31, 61, 89, 107, 127];
+      for (const p of MERSENNE_P) {
+        const val = (1n << BigInt(p)) - 1n;
+        if (n === val) {
+          const tier: Tier = p <= 3 ? 'plankton' : p <= 7 ? 'too_clever' : p <= 17 ? 'schooler' : p <= 31 ? 'rare' : p <= 89 ? 'deep_cut' : 'krillion';
+          return yes(tier, `2^${p} − 1 — Mersenne prime M_${p}.`);
+        }
+      }
+      return no(`${n} is not a Mersenne prime (2^p − 1 that is prime).`);
+    },
+  },
+
+  ramsey_number: {
+    arity: 1, max: 1000n,
+    judge: ([n]) => {
+      const KNOWN: Record<string, [Tier, string]> = {
+        '6': ['plankton', 'R(3, 3) = 6 (party problem).'],
+        '9': ['plankton', 'R(3, 4) = 9.'],
+        '14': ['too_clever', 'R(3, 5) = 14.'],
+        '17': ['schooler', 'R(3, 3, 3) = 17 (classic 3-color IMO 1964 P4!).'],
+        '18': ['too_clever', 'R(4, 4) = R(3, 6) = 18.'],
+        '23': ['schooler', 'R(3, 7) = 23.'],
+        '25': ['rare', 'R(4, 5) = 25 (McKay & Radziszowski, 1995).'],
+        '28': ['rare', 'R(3, 8) = 28.'],
+        '30': ['deep_cut', 'R(3, 3, 4) = 30 (Piwakowski & Radziszowski, 1998).'],
+        '36': ['krillion', 'R(3, 9) = 36 (Grinstead & Roberts, 1982).'],
+      };
+      const hit = KNOWN[n.toString()];
+      if (hit) return yes(hit[0], hit[1]);
+      return no(`${n} is not one of the known exact nontrivial Ramsey numbers R(s, t) (s, t ≥ 3) or R(3, 3, k).`);
+    },
+  },
 };

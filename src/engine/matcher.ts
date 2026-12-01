@@ -114,24 +114,46 @@ function buildCandidates(prompt: Prompt): Candidate[] {
   return out;
 }
 
+function stripKeySuffix(s: string, suffixes?: string[]): string {
+  if (!suffixes?.length) return s;
+  let out = s;
+  for (const suf of suffixes) {
+    const normSuf = normalizeText(suf);
+    if (!normSuf) continue;
+    const esc = normSuf.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    out = out.replace(new RegExp(`(?:\\s+${esc})+$`, 'i'), '').trim();
+  }
+  return out || s;
+}
+
 function fuzzyText(prompt: Prompt, input: string, cands: Candidate[]): MatchResult {
   const inLen = input.length;
   if (inLen < 4) return { status: 'rejected', hint: 'Not quite — check the scope and try again!' };
+  const inStem = stripKeySuffix(input, prompt.stripSuffixes);
   let best: { dist: number; entries: Set<number>; candLen: number } | null = null;
   for (const c of cands) {
     const candLen = c.key.length;
     if (candLen < 4) continue;
     if (Math.abs(candLen - inLen) > 3) continue;
     const dist = damerauLevenshtein(input, c.key);
-    const minLen = Math.min(inLen, candLen);
-    const maxLen = Math.max(inLen, candLen);
-    const ratio = dist / maxLen;
-    const ok = (dist === 1 && minLen >= 5 && ratio <= 0.22) ||
-               (dist === 2 && minLen >= 9 && ratio <= 0.22);
+    const candStem = stripKeySuffix(c.key, prompt.stripSuffixes);
+    // When both sides carry a generic suffix like "theorem"/"lemma", judge edit tolerance
+    // on the distinctive stem so a 1-letter surname difference ("Serre" vs "Segre") cannot
+    // hide behind the suffix length and auto-accept the wrong theorem.
+    const useStem = Boolean(prompt.stripSuffixes?.length) && inStem !== input && candStem !== c.key && inStem.length >= 3 && candStem.length >= 3;
+    const effDist = useStem ? damerauLevenshtein(inStem, candStem) : dist;
+    const minLen = useStem ? Math.min(inStem.length, candStem.length) : Math.min(inLen, candLen);
+    const maxLen = useStem ? Math.max(inStem.length, candStem.length) : Math.max(inLen, candLen);
+    const effCandLen = useStem ? candStem.length : candLen;
+    if (effDist === 0) continue;
+    const ratio = effDist / maxLen;
+    const minForDist1 = prompt.stripSuffixes?.length ? 6 : 5;
+    const ok = (effDist === 1 && minLen >= minForDist1 && ratio <= 0.22) ||
+               (effDist === 2 && minLen >= 9 && ratio <= 0.22);
     if (!ok) continue;
-    if (!best || dist < best.dist) {
-      best = { dist, entries: new Set([c.idx]), candLen };
-    } else if (dist === best.dist) {
+    if (!best || effDist < best.dist) {
+      best = { dist: effDist, entries: new Set([c.idx]), candLen: effCandLen };
+    } else if (effDist === best.dist) {
       best.entries.add(c.idx);
     }
   }
@@ -479,7 +501,7 @@ function matchImoslCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup
     if (wantSubject && le.subject !== wantSubject) {
       return { status: 'rejected', hint: `${canonical} is ${le.subject} — this prompt asks for ${wantSubject}.` };
     }
-    return { status: 'rejected', hint: `${canonical} doesn't match this prompt's criteria — try another!` };
+    return { status: 'rejected', hint: `${canonical} doesn't match this prompt's criteria — try another!`, miss: true };
   }
   return { status: 'rejected', hint: `${canonical} isn't in the 2006–2023 Shortlist bank.` };
 }
@@ -520,12 +542,12 @@ function matchImoCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup):
   const le = lookup?.imo?.[canonical];
   if (le) {
     if (le.perfectSolves != null && (prompt.id === 'test' || prompt.id.includes('hard') || prompt.title.includes('15') || prompt.scopeNote.includes('15'))) {
-      return { status: 'rejected', hint: `IMO ${canonical} had ${le.perfectSolves} perfect scores (need < 15).` };
+      return { status: 'rejected', hint: `IMO ${canonical} had ${le.perfectSolves} perfect scores (need < 15).`, miss: true };
     }
-    return { status: 'rejected', hint: `IMO ${canonical} doesn't match this prompt's criteria.` };
+    return { status: 'rejected', hint: `IMO ${canonical} doesn't match this prompt's criteria.`, miss: true };
   }
   if (parsed.year >= 1959 && parsed.year <= 2025) {
-    return { status: 'rejected', hint: `IMO ${canonical} doesn't match this prompt's criteria.` };
+    return { status: 'rejected', hint: `IMO ${canonical} doesn't match this prompt's criteria.`, miss: true };
   }
   return { status: 'rejected', hint: 'IMO years run 1959–2025.' };
 }
@@ -542,9 +564,9 @@ function matchUsamoCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup
   const le = lookup?.usamo?.[canonical];
   if (le) {
     if (prompt.id === 'test' || prompt.id.includes('prime') || prompt.title.toLowerCase().includes('prime')) {
-      return { status: 'rejected', hint: `USAMO ${canonical} doesn't contain 'prime' in its statement — try another!` };
+      return { status: 'rejected', hint: `USAMO ${canonical} doesn't contain 'prime' in its statement — try another!`, miss: true };
     }
-    return { status: 'rejected', hint: `USAMO ${canonical} doesn't match this prompt's criteria — try another!` };
+    return { status: 'rejected', hint: `USAMO ${canonical} doesn't match this prompt's criteria — try another!`, miss: true };
   }
   return { status: 'rejected', hint: `${canonical} isn't in the USAMO bank (1972–2025).` };
 }
