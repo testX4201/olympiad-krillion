@@ -1,0 +1,587 @@
+[
+ {
+  "canonical": "Dual of Desargues Involution Theorem",
+  "tier": "deep_cut",
+  "detail": "Lines from a point to opposite vertices of a quadrilateral and a conic form an involution.",
+  "source": "handout:Desargues Involution Theorem v2 by MarkBcc168",
+  "aliases": [
+   "DDIT",
+   "Dual Desargues Involution Theorem",
+   "Dual of DIT",
+   "Dual DIT",
+   "Dual Desargues's Involution Theorem",
+   "Dual of Desargues's Involution Theorem"
+  ]
+ },
+ {
+  "canonical": "Desargues Involution Theorem",
+  "tier": "deep_cut",
+  "detail": "A line intersects a pencil of conics (or a complete quadrangle's opposite sides) in pairs of an involution.",
+  "source": "handout:Desargues Involution Theorem v2 by MarkBcc168",
+  "aliases": [
+   "DIT",
+   "Desargues's Involution Theorem",
+   "Desargues Involution"
+  ]
+ },
+ {
+  "canonical": "Pole-Polar Theorem",
+  "tier": "schooler",
+  "detail": "Poles and polars give a projective polarity with respect to a conic.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "pole-polar",
+   "polar reciprocity"
+  ]
+ },
+ {
+  "canonical": "Harmonic Bundle Lemma",
+  "tier": "rare",
+  "detail": "A harmonic quadruple of lines cuts every transversal in a harmonic quadruple.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "harmonic pencil lemma"
+  ]
+ },
+ {
+  "canonical": "Harmonic Quadrilateral Lemma",
+  "tier": "rare",
+  "detail": "A complete quadrilateral yields harmonic cross-ratios on diagonal lines.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "harmonic quadrilateral"
+  ]
+ },
+ {
+  "canonical": "Cross-Ratio Invariance",
+  "tier": "schooler",
+  "detail": "Projective transformations preserve cross-ratio of four collinear or concurrent objects.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "projective invariance of cross-ratio"
+  ]
+ },
+ {
+  "canonical": "Complete Quadrilateral Miquel Point",
+  "tier": "rare",
+  "detail": "Four triangles from a complete quadrilateral share a common Miquel point.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Miquel point of complete quadrilateral"
+  ]
+ },
+ {
+  "canonical": "Gauss-Newton Line",
+  "tier": "rare",
+  "detail": "Midpoints of three diagonals of a complete quadrilateral are collinear.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Gauss line",
+   "Newton line"
+  ]
+ },
+ {
+  "canonical": "Aubert Line",
+  "tier": "deep_cut",
+  "detail": "Orthocenters of four triangles in a complete quadrilateral are collinear.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Aubert line theorem"
+  ]
+ },
+ {
+  "canonical": "Steiner Line",
+  "tier": "rare",
+  "detail": "Reflections of a point over triangle sides lie on a line through orthocenter.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Steiner line theorem"
+  ]
+ },
+ {
+  "canonical": "Linearity of Cross-Ratio",
+  "tier": "deep_cut",
+  "detail": "Cross-ratio varies linearly when one point moves along a projective line.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "moving points cross-ratio"
+  ]
+ },
+ {
+  "canonical": "Degenerate Conic / Pascal on 5 Points",
+  "tier": "deep_cut",
+  "detail": "Pascal applied to a degenerate conic gives a five-point collinearity criterion.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Pascal five-point degenerate conic"
+  ]
+ },
+ {
+  "canonical": "Apollonian Circle / Isodynamic Points",
+  "tier": "deep_cut",
+  "detail": "Isodynamic points are common Apollonius-circle centers for a triangle.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Apollonius circle",
+   "isodynamic points"
+  ]
+ },
+ {
+  "canonical": "Iran Lemma",
+  "tier": "rare",
+  "detail": "Cyclic quadrilateral angle chase with circumcenter and perpendiculars.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Iranian Lemma",
+   "Iran Geometry Lemma",
+   "Iran"
+  ]
+ },
+ {
+  "canonical": "Sharkydevil Point",
+  "tier": "deep_cut",
+  "detail": "Spiral-similarity point in complete quadrilateral with cyclic conditions.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Sharky Devil",
+   "Sharkydevil",
+   "Sharky Point"
+  ]
+ },
+ {
+  "canonical": "Humpty Point",
+  "tier": "rare",
+  "detail": "Miquel point of cyclic quadrilateral with perpendicular projections.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Humpty",
+   "Humpty Lemma",
+   "Humpty Point Lemma"
+  ]
+ },
+ {
+  "canonical": "Dumpty Point",
+  "tier": "rare",
+  "detail": "Dumpty is Miquel point paired with Humpty in cyclic configuration.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Dumpty",
+   "Dumpty Lemma",
+   "Dumpty Point Lemma"
+  ]
+ },
+ {
+  "canonical": "Queue Point",
+  "tier": "deep_cut",
+  "detail": "Spiral center in nested similar triangles; queue configuration.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Queue",
+   "Queue Lemma",
+   "Queue Point Lemma"
+  ]
+ },
+ {
+  "canonical": "Shooting Lemma",
+  "tier": "rare",
+  "detail": "Tangent-chord shooting gives equal angles and ratios.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Shooting"
+  ]
+ },
+ {
+  "canonical": "Mixtilinear Incircle Lemma",
+  "tier": "rare",
+  "detail": "Incircle tangent to two sides and circumcircle; arc midpoint relations.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Mixtilinear Lemma",
+   "Mixtilinear Incircle",
+   "Mixtilinear"
+  ]
+ },
+ {
+  "canonical": "Curvilinear Incircle Lemma",
+  "tier": "deep_cut",
+  "detail": "Circle tangent to two sides and internally to circumcircle; homothety.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Curvilinear Incircle",
+   "Curvilinear Lemma",
+   "Curvilinear"
+  ]
+ },
+ {
+  "canonical": "Thébault's Theorem",
+  "tier": "rare",
+  "detail": "Three circles and cevian tangency imply collinearity of centers.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Thebault Theorem",
+   "Thébault Theorem",
+   "Thebault"
+  ]
+ },
+ {
+  "canonical": "Archimedes' Lemma",
+  "tier": "schooler",
+  "detail": "Arbelos twin circles; tangent lengths and radii relations.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Archimedes Twin",
+   "Archimedes"
+  ]
+ },
+ {
+  "canonical": "Spiral Similarity Lemma",
+  "tier": "schooler",
+  "detail": "Two segments have unique direct spiral similarity center.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Spiral Similarity",
+   "Spiral Center Lemma",
+   "Spiral Similarity Theorem"
+  ]
+ },
+ {
+  "canonical": "Anchor Point Lemma",
+  "tier": "deep_cut",
+  "detail": "Fixed point under spiral similarities in cyclic quadrilateral configuration.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Anchor Point",
+   "Anchor Lemma",
+   "Anchor"
+  ]
+ },
+ {
+  "canonical": "Gliding Principle",
+  "tier": "rare",
+  "detail": "Move a point along a line preserving cyclic or angle conditions.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Gliding",
+   "Gliding Lemma",
+   "Gliding Principle Lemma"
+  ]
+ },
+ {
+  "canonical": "Phantom Point Method",
+  "tier": "rare",
+  "detail": "Construct desired point; prove it equals given point by uniqueness.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Phantom Point",
+   "Phantom Method",
+   "Phantom"
+  ]
+ },
+ {
+  "canonical": "Symmedian Lemma",
+  "tier": "schooler",
+  "detail": "Symmedian reflects median across angle bisector; tangent chord ratios.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Symmedian",
+   "Symmedian Theorem"
+  ]
+ },
+ {
+  "canonical": "Vecten Point",
+  "tier": "deep_cut",
+  "detail": "Common point for squares erected on triangle sides.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Vecten"
+  ]
+ },
+ {
+  "canonical": "Euler-Poncelet Theorem",
+  "tier": "deep_cut",
+  "detail": "Triangle identity relating circumradius, side lengths, and orthocenter distance.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Euler-Poncelet"
+  ]
+ },
+ {
+  "canonical": "Anti-Steiner Point",
+  "tier": "deep_cut",
+  "detail": "Reflection of point over sides lies on circumcircle; concurrence point.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Anti-Steiner"
+  ]
+ },
+ {
+  "canonical": "Orthopole Theorem",
+  "tier": "deep_cut",
+  "detail": "Projections and perpendiculars from line to triangle sides concur.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Orthopole"
+  ]
+ },
+ {
+  "canonical": "Neuberg-Mineur Circle",
+  "tier": "krillion",
+  "detail": "Circle through projections associated with a point and its isogonal conjugate.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Neuberg-Mineur"
+  ]
+ },
+ {
+  "canonical": "Sharygin Triangle",
+  "tier": "deep_cut",
+  "detail": "Cevian triangle variant associated with Sharygin's geometry lemma.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Sharygin"
+  ]
+ },
+ {
+  "canonical": "Protasov's Lemma",
+  "tier": "krillion",
+  "detail": "Lemma on perpendiculars and cyclic quadrilaterals in triangle configuration.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Protasov lemma",
+   "Protasov"
+  ]
+ },
+ {
+  "canonical": "Emelyanov's Theorem",
+  "tier": "krillion",
+  "detail": "Triangle circle theorem involving isogonal lines and circumcircle.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Emelyanov theorem",
+   "Emelyanov"
+  ]
+ },
+ {
+  "canonical": "Monge-D'Alembert Theorem",
+  "tier": "rare",
+  "detail": "Three external/internal homothety centers of circles are collinear.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Monge d'Alembert"
+  ]
+ },
+ {
+  "canonical": "Homothety of Circles",
+  "tier": "schooler",
+  "detail": "Two nonconcentric circles have two homothety centers.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Circle homothety",
+   "Homothety centers circles"
+  ]
+ },
+ {
+  "canonical": "Sqrt(bc) Inversion",
+  "tier": "too_clever",
+  "detail": "Inversion radius square root of product adjacent lengths.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "square root bc inversion"
+  ]
+ },
+ {
+  "canonical": "Ratio Lemma",
+  "tier": "schooler",
+  "detail": "Cevian ratios via sines of angles in triangle.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "ratio formula"
+  ]
+ },
+ {
+  "canonical": "Cotangent Trick",
+  "tier": "too_clever",
+  "detail": "Use cotangent identities to transform angle relations.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "cot trick"
+  ]
+ },
+ {
+  "canonical": "Brocard's Theorem",
+  "tier": "rare",
+  "detail": "Triangle and circle theorem relating symmedian point and pedal orthocenter.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Brocard theorem",
+   "Brocard"
+  ]
+ },
+ {
+  "canonical": "Lemoine Circle",
+  "tier": "rare",
+  "detail": "Circle through six projections from symmedian point to sides.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "first Lemoine circle",
+   "Lemoine's circle"
+  ]
+ },
+ {
+  "canonical": "Tucker Circle",
+  "tier": "deep_cut",
+  "detail": "Triangle circle family through six points on sides.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Tucker circles",
+   "Tucker circle family"
+  ]
+ },
+ {
+  "canonical": "Finsler-Hadwiger Inequality",
+  "tier": "deep_cut",
+  "detail": "Refines Weitzenböck with side-difference term; equality only equilateral.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Finsler Hadwiger"
+  ]
+ },
+ {
+  "canonical": "Borsuk-Ulam Theorem",
+  "tier": "krillion",
+  "detail": "Continuous map from sphere to R^n identifies antipodal points with same value.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Borsuk Ulam"
+  ]
+ },
+ {
+  "canonical": "Ham Sandwich Theorem",
+  "tier": "deep_cut",
+  "detail": "One hyperplane simultaneously bisects two bounded measurable sets in R^d.",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Banach-Tarski Paradox",
+  "tier": "krillion",
+  "detail": "Unit ball splits into finitely many pieces reassembled into two unit balls.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Banach Tarski"
+  ]
+ },
+ {
+  "canonical": "Isogonal Conjugation",
+  "tier": "schooler",
+  "detail": "Reflection of cevians across angle bisectors; maps points to conjugates.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Isogonal conjugate",
+   "isogonal conjugacy"
+  ]
+ },
+ {
+  "canonical": "Apollonian Circles",
+  "tier": "rare",
+  "detail": "Coaxal circle family defined by distance ratios to two fixed points.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Apollonius circles"
+  ]
+ },
+ {
+  "canonical": "Nine-Point Circle",
+  "tier": "schooler",
+  "detail": "Circle through side midpoints, altitude feet, and orthocentric midpoints.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Feuerbach circle",
+   "Euler circle"
+  ]
+ },
+ {
+  "canonical": "Lemoine Point",
+  "tier": "rare",
+  "detail": "Intersection of symmedians; isogonal conjugate of centroid.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Symmedian point"
+  ]
+ },
+ {
+  "canonical": "Brocard Points",
+  "tier": "rare",
+  "detail": "Two points with equal spiral angle to triangle sides.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Brocard point",
+   "first/second Brocard point"
+  ]
+ },
+ {
+  "canonical": "Brocard Circle",
+  "tier": "deep_cut",
+  "detail": "Circle with diameter between circumcenter and symmedian point.",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Fermat Point",
+  "tier": "schooler",
+  "detail": "Point minimizing sum of distances to triangle vertices.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Torricelli point",
+   "Fermat-Torricelli point"
+  ]
+ },
+ {
+  "canonical": "Napoleon Point",
+  "tier": "rare",
+  "detail": "Perspector of equilateral triangles erected on triangle sides.",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Incenter-Excenter Lemma (Fact 5)",
+  "aliases": [
+   "Fact 5",
+   "Incenter-Excenter Lemma",
+   "Trillium Theorem",
+   "Chicken Feet Theorem",
+   "Mansion Theorem"
+  ],
+  "tier": "schooler",
+  "detail": "Midpoint M of arc BC is equidistant from B, C, incenter I, and A-excenter I_A.",
+  "source": "handout:EGMO / Evan Chen GeoSlang"
+ },
+ {
+  "canonical": "Euler's Triangle Formula",
+  "aliases": [
+   "Euler's formula OI^2 = R^2 - 2Rr",
+   "OI^2 = R^2 - 2Rr",
+   "Euler's Formula for OI"
+  ],
+  "tier": "schooler",
+  "detail": "Distance between circumcenter O and incenter I satisfies OI^2 = R(R - 2r).",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Carnot's Theorem for Triangles",
+  "aliases": [
+   "Carnot's Theorem on Perpendiculars",
+   "Carnot's Theorem on Circumcenter Distances"
+  ],
+  "tier": "rare",
+  "detail": "Sum of signed distances from circumcenter to triangle sides equals R + r.",
+  "source": "handout:olympiad-archive"
+ },
+ {
+  "canonical": "Inversion Preserves Angles",
+  "aliases": [
+   "Inversion in a circle preserves angles",
+   "Conformality of Inversion"
+  ],
+  "tier": "schooler",
+  "detail": "Circle inversion is conformal and maps circles/lines to circles/lines.",
+  "source": "handout:olympiad-archive"
+ }
+]

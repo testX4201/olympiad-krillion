@@ -1,0 +1,152 @@
+[
+ {
+  "canonical": "Möbius Inversion",
+  "tier": "rare",
+  "detail": "Inverts sums over divisibility or poset by Möbius function.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Möbius inversion formula",
+   "Mobius inversion"
+  ]
+ },
+ {
+  "canonical": "Reflection Principle",
+  "tier": "schooler",
+  "detail": "Reflect bad paths to count constrained lattice paths.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Reflection method",
+   "André reflection principle"
+  ]
+ },
+ {
+  "canonical": "Bouton's Theorem",
+  "tier": "rare",
+  "detail": "First player wins Nim iff xor of heap sizes nonzero.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Bouton theorem",
+   "Bouton's nim theorem"
+  ]
+ },
+ {
+  "canonical": "Erdős-Selfridge Theorem",
+  "tier": "deep_cut",
+  "detail": "Breaks maker-breaker games; criterion using total branch weights.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Erdos-Selfridge"
+  ]
+ },
+ {
+  "canonical": "Complementary Counting",
+  "tier": "plankton",
+  "detail": "Count the opposite event, then subtract from the total.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Count the Complement",
+   "Indirect Counting"
+  ]
+ },
+ {
+  "canonical": "Greedy Algorithm",
+  "tier": "plankton",
+  "detail": "Take locally best choice; bound the loss at each step.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Greedy",
+   "Greedy Bound"
+  ]
+ },
+ {
+  "canonical": "Averaging Argument",
+  "tier": "too_clever",
+  "detail": "Some object beats the average, so an extremal example exists.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Average Argument",
+   "Mean Argument"
+  ]
+ },
+ {
+  "canonical": "Smoothing",
+  "tier": "too_clever",
+  "detail": "Perturb variables toward balance to prove extremal bounds.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Optimization",
+   "Equalization",
+   "Perturbation"
+  ]
+ },
+ {
+  "canonical": "Infinite Descent",
+  "tier": "schooler",
+  "detail": "Minimal counterexample yields a smaller one, giving contradiction.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Descent",
+   "Minimal Counterexample"
+  ]
+ },
+ {
+  "canonical": "Eulerian Circuit Criterion",
+  "tier": "schooler",
+  "detail": "Closed trail uses every edge iff all degrees are even.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Eulerian Trail",
+   "Euler Tour Condition"
+  ]
+ },
+ {
+  "canonical": "Prüfer Code",
+  "tier": "deep_cut",
+  "detail": "Bijection between labelled trees and sequences, proving Cayley's count.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Prüfer Sequence",
+   "Pruefer Code"
+  ]
+ },
+ {
+  "canonical": "LYM Inequality",
+  "tier": "krillion",
+  "detail": "Antichain ranks sum to at most one in Boolean lattice.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Lubell-Yamamoto-Meshalkin",
+   "LYM"
+  ]
+ },
+ {
+  "canonical": "Erdős-Ko-Rado",
+  "tier": "krillion",
+  "detail": "Largest uniform intersecting family is a star for n at least 2k.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "EKR",
+   "Intersecting Family Bound"
+  ]
+ },
+ {
+  "canonical": "Roots of Unity Filter",
+  "tier": "krillion",
+  "detail": "Averaging powers of roots selects coefficients by residue class.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Root of Unity Filter",
+   "Fourier Counting"
+  ]
+ },
+ {
+  "canonical": "Bollobás Set-Pairs Inequality",
+  "aliases": [
+   "Bollobas Set-Pairs Inequality",
+   "Bollobás's Set-Pairs Inequality"
+  ],
+  "tier": "deep_cut",
+  "detail": "Sum of 1/C(|A_i|+|B_i|, |A_i|) <= 1 for cross-intersecting disjoint set pairs.",
+  "source": "handout:olympiad-archive"
+ }
+]

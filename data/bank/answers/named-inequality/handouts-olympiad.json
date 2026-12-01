@@ -1,0 +1,343 @@
+[
+ {
+  "canonical": "Vornicu-Schur Inequality",
+  "tier": "deep_cut",
+  "detail": "Generalizes Schur via monotone linear forms; powerful for symmetric cyclic inequalities.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Vornicu-Schur",
+   "Schur-Vornicu"
+  ]
+ },
+ {
+  "canonical": "Aczél's Inequality",
+  "tier": "deep_cut",
+  "detail": "Norm inequality for inner products; analogue of Cauchy in difference form.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Aczel Inequality",
+   "Aczél Inequality"
+  ]
+ },
+ {
+  "canonical": "Grüss's Inequality",
+  "tier": "deep_cut",
+  "detail": "Bounds difference between integral product and product of integrals.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Gruss Inequality",
+   "Grüss Inequality"
+  ]
+ },
+ {
+  "canonical": "Gerretsen's Inequality",
+  "tier": "deep_cut",
+  "detail": "Inequalities linking R, r, and semiperimeter s.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Gerretsen inequality"
+  ]
+ },
+ {
+  "canonical": "Wolstenholme's Triangle Inequality",
+  "tier": "deep_cut",
+  "detail": "Triangle inequality involving R, r, and s squared.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Wolstenholme inequality"
+  ]
+ },
+ {
+  "canonical": "Klamkin's Inequality",
+  "tier": "deep_cut",
+  "detail": "General triangle inequality with positive weights and angles.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Klamkin inequality"
+  ]
+ },
+ {
+  "canonical": "SOS (Sum of Squares)",
+  "tier": "schooler",
+  "detail": "Express inequality as sum of nonnegative squares.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "SOS method",
+   "sum of squares"
+  ]
+ },
+ {
+  "canonical": "UVW Method",
+  "tier": "rare",
+  "detail": "Reduce symmetric inequalities to u,v,w variables.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "u v w method"
+  ]
+ },
+ {
+  "canonical": "pqr Method",
+  "tier": "rare",
+  "detail": "Use elementary symmetric sums p,q,r for symmetric inequalities.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "p q r method"
+  ]
+ },
+ {
+  "canonical": "Smoothing Method",
+  "tier": "deep_cut",
+  "detail": "Replace variables by averages to reduce to equality cases.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "smoothing"
+  ]
+ },
+ {
+  "canonical": "Tangent Line Method",
+  "tier": "rare",
+  "detail": "Use tangent-line bounds for convex functions at equality.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "tangent line trick"
+  ]
+ },
+ {
+  "canonical": "n-1 Equal Variables (EV Theorem)",
+  "tier": "deep_cut",
+  "detail": "At extremum, all but one variable can be equal.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "EV Theorem",
+   "n-1 EV"
+  ]
+ },
+ {
+  "canonical": "Mixing Variables (MV Method)",
+  "tier": "deep_cut",
+  "detail": "Adjust two variables while preserving constraints to simplify.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "MV method",
+   "mixing variables"
+  ]
+ },
+ {
+  "canonical": "Isolated Fudging",
+  "tier": "too_clever",
+  "detail": "Bound terms separately by tangent or power estimates.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "isolated fudging technique"
+  ]
+ },
+ {
+  "canonical": "Ravi Substitution",
+  "tier": "schooler",
+  "detail": "Set sides as x+y, y+z, z+x for triangle constraints.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "x+y, y+z, z+x"
+  ]
+ },
+ {
+  "canonical": "Homogenization",
+  "tier": "schooler",
+  "detail": "Make inequality homogeneous by adding suitable powers.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "homogenization method"
+  ]
+ },
+ {
+  "canonical": "Normalization",
+  "tier": "plankton",
+  "detail": "Fix scale or sum to simplify homogeneous inequalities.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "normalisation"
+  ]
+ },
+ {
+  "canonical": "Abel's Summation (Partial Summation)",
+  "tier": "rare",
+  "detail": "Transform sums using differences and partial sums.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Abel summation",
+   "partial summation"
+  ]
+ },
+ {
+  "canonical": "Majorization",
+  "tier": "deep_cut",
+  "detail": "Compare sorted vectors to apply convex order inequalities.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "majorization method"
+  ]
+ },
+ {
+  "canonical": "Schur's Degree-4 Inequality",
+  "tier": "rare",
+  "detail": "Quartic symmetric inequality with equality at equal variables.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Schur degree 4",
+   "quartic Schur"
+  ]
+ },
+ {
+  "canonical": "Cauchy Functional Equation",
+  "tier": "schooler",
+  "detail": "Solve f(x+y)=f(x)+f(y) with regularity assumptions.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Cauchy FE",
+   "Cauchy equation"
+  ]
+ },
+ {
+  "canonical": "Descartes' Rule of Signs",
+  "tier": "schooler",
+  "detail": "Bounds number of positive/negative real polynomial roots.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Descartes rule"
+  ]
+ },
+ {
+  "canonical": "Finite Calculus",
+  "tier": "rare",
+  "detail": "Discrete analog of derivative and integral for sums.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "discrete calculus",
+   "summation calculus"
+  ]
+ },
+ {
+  "canonical": "Generating Functions",
+  "tier": "schooler",
+  "detail": "Encode sequences as coefficients of formal power series.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "generating function",
+   "GF"
+  ]
+ },
+ {
+  "canonical": "Lagrange Multipliers",
+  "tier": "rare",
+  "detail": "Optimize under constraints using gradient multipliers.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Lagrange multiplier"
+  ]
+ },
+ {
+  "canonical": "Reverse Rearrangement",
+  "tier": "rare",
+  "detail": "Oppositely sorted pairings minimize or maximize sums.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "opposite rearrangement"
+  ]
+ },
+ {
+  "canonical": "Binomial Theorem",
+  "tier": "plankton",
+  "detail": "Expand powers of binomials using binomial coefficients.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "binomial expansion"
+  ]
+ },
+ {
+  "canonical": "Mathematical Induction",
+  "tier": "plankton",
+  "detail": "Prove statements for all naturals via base and step.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "induction"
+  ]
+ },
+ {
+  "canonical": "Completeness of Reals",
+  "tier": "rare",
+  "detail": "Every nonempty bounded set has a supremum.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "supremum property",
+   "least upper bound"
+  ]
+ },
+ {
+  "canonical": "Irreducibility in Z[x]",
+  "tier": "schooler",
+  "detail": "Tests for polynomial factoring over integers.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "irreducibility criteria",
+   "Eisenstein criterion"
+  ]
+ },
+ {
+  "canonical": "Estimating Sums",
+  "tier": "schooler",
+  "detail": "Bound sums by integral or term comparisons.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "sum estimation",
+   "bounding sums"
+  ]
+ },
+ {
+  "canonical": "Lagrange Interpolation",
+  "tier": "schooler",
+  "detail": "Polynomial through prescribed points via Lagrange basis.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "interpolation polynomial"
+  ]
+ },
+ {
+  "canonical": "Vieta's Formulas",
+  "tier": "schooler",
+  "detail": "Relate polynomial coefficients to root sums/products.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "Vieta",
+   "root-coefficient relations"
+  ]
+ },
+ {
+  "canonical": "Fundamental Theorem of Algebra",
+  "tier": "schooler",
+  "detail": "Complex polynomial factors into linear roots.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "FTA"
+  ]
+ },
+ {
+  "canonical": "Rational Root Theorem",
+  "tier": "plankton",
+  "detail": "Possible rational roots divide leading and constant terms.",
+  "source": "handout:olympiad-archive",
+  "aliases": [
+   "rational root test"
+  ]
+ },
+ {
+  "canonical": "Euler's Triangle Inequality",
+  "aliases": [
+   "Euler's inequality R >= 2r",
+   "Euler's inequality R ≥ 2r",
+   "R >= 2r"
+  ],
+  "tier": "plankton",
+  "detail": "In any triangle, circumradius R is at least twice the inradius r.",
+  "source": "handout:olympiad-archive"
+ }
+]
