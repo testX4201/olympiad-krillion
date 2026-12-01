@@ -123,7 +123,10 @@
     {
       "canonical": "Symmedial Triangle",
       "tier": "deep_cut",
-      "detail": "Cevian triangle of the symmedian point K."
+      "detail": "Cevian triangle of the symmedian point K.",
+      "aliases": [
+        "symmedian"
+      ]
     },
     {
       "canonical": "Fuhrmann Triangle",

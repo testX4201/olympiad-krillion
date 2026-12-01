@@ -125,7 +125,8 @@
       "tier": "rare",
       "detail": "Level-graph blocking-flow max-flow algorithm in O(V^2 E).",
       "aliases": [
-        "Dinitz"
+        "Dinitz",
+        "Dinic"
       ]
     },
     {
@@ -155,7 +156,10 @@
     {
       "canonical": "Johnson's Algorithm",
       "tier": "rare",
-      "detail": "Reweighting sparse graphs with Bellman-Ford + Dijkstra for all-pairs shortest paths."
+      "detail": "Reweighting sparse graphs with Bellman-Ford + Dijkstra for all-pairs shortest paths.",
+      "aliases": [
+        "Johnson"
+      ]
     },
     {
       "canonical": "Borůvka's Algorithm",

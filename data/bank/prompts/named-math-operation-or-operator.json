@@ -350,6 +350,57 @@
         "directional derivative"
       ],
       "detail": "Instantaneous rate of change of a multivariable function along unit vector u!"
+    },
+    {
+      "canonical": "Limit",
+      "tier": "schooler",
+      "detail": "Value a function or sequence approaches as input tends to a point",
+      "aliases": [
+        "limits"
+      ]
+    },
+    {
+      "canonical": "Complement",
+      "tier": "schooler",
+      "detail": "Set of elements not in a given set, relative to a universe",
+      "aliases": [
+        "set complement"
+      ]
+    },
+    {
+      "canonical": "Logical AND",
+      "tier": "schooler",
+      "detail": "Binary logical connective true only when both operands are true",
+      "aliases": [
+        "conjunction",
+        "logical conjunction"
+      ]
+    },
+    {
+      "canonical": "Logical OR",
+      "tier": "schooler",
+      "detail": "Binary logical connective true when at least one operand is true",
+      "aliases": [
+        "disjunction",
+        "logical disjunction"
+      ]
+    },
+    {
+      "canonical": "Logical NOT",
+      "tier": "schooler",
+      "detail": "Unary logical connective that negates the truth value of its operand",
+      "aliases": [
+        "negation",
+        "logical negation"
+      ]
+    },
+    {
+      "canonical": "Matrix Inverse",
+      "tier": "schooler",
+      "detail": "Matrix that multiplied by the original yields the identity matrix",
+      "aliases": [
+        "inverse matrix"
+      ]
     }
   ]
 }

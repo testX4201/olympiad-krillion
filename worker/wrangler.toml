@@ -1,0 +1,12 @@
+name = "olympiad-krillion-telemetry"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://testx4201.github.io"
+
+# After running `wrangler d1 create olympiad-krillion-db`, paste the database_id below:
+[[d1_databases]]
+binding = "DB"
+database_name = "olympiad-krillion-db"
+database_id = "76059bbb-6888-484c-94b3-9dd53b8e0bc6"

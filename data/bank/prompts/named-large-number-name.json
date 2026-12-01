@@ -26,7 +26,11 @@
     {
       "canonical": "Googol",
       "tier": "plankton",
-      "detail": "10^{100}, named by 9-year-old Milton Sirotta (1920)."
+      "detail": "10^{100}, named by 9-year-old Milton Sirotta (1920).",
+      "aliases": [
+        "10^100",
+        "1e100"
+      ]
     },
     {
       "canonical": "Googolplex",
@@ -46,7 +50,10 @@
     {
       "canonical": "Graham's Number",
       "tier": "too_clever",
-      "detail": "Ronald Graham's legendary Ramsey-theory upper bound g_64 via Knuth up-arrows."
+      "detail": "Ronald Graham's legendary Ramsey-theory upper bound g_64 via Knuth up-arrows.",
+      "aliases": [
+        "Graham"
+      ]
     },
     {
       "canonical": "Avogadro's Number",
@@ -81,7 +88,11 @@
     {
       "canonical": "Skewes's Number",
       "tier": "rare",
-      "detail": "First Skewes's number e^{e^{e^{79}}} ≈ 10^{10^{10^{34}}} for pi(x) > li(x)."
+      "detail": "First Skewes's number e^{e^{e^{79}}} ≈ 10^{10^{10^{34}}} for pi(x) > li(x).",
+      "aliases": [
+        "Skewes' number",
+        "Skewes"
+      ]
     },
     {
       "canonical": "Shannon Number",
@@ -438,6 +449,14 @@
         "scg(n)"
       ],
       "detail": "Harvey Friedman's Subcubic Graph number — dwarfs TREE(3)!"
+    },
+    {
+      "canonical": "Sasquatch",
+      "tier": "deep_cut",
+      "detail": "Large googological number defined by Chris Bird using nested arrays",
+      "aliases": [
+        "Sasquatch number"
+      ]
     }
   ],
   "stripSuffixes": [

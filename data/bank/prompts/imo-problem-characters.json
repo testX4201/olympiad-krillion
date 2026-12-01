@@ -259,6 +259,187 @@
         "Marianne (Bank of Oslo)"
       ],
       "detail": "The coin collector in IMO 2022 P1 (Bank of Oslo)."
+    },
+    {
+      "canonical": "Chameleons",
+      "tier": "rare",
+      "detail": "IMO 2017 chameleons changing colors on a graph meeting condition.",
+      "aliases": [
+        "color-changing chameleons"
+      ]
+    },
+    {
+      "canonical": "Pigeons and Holes",
+      "tier": "schooler",
+      "detail": "Pigeonhole principle motif appearing across many IMO problems.",
+      "aliases": [
+        "pigeonhole"
+      ]
+    },
+    {
+      "canonical": "Nim",
+      "tier": "rare",
+      "detail": "Impartial game motif used in combinatorial game IMO problems.",
+      "aliases": [
+        "Nim game"
+      ]
+    },
+    {
+      "canonical": "The Coin Problem",
+      "tier": "rare",
+      "detail": "Frobenius coin motif asking largest unmakeable amount.",
+      "aliases": [
+        "Frobenius coin"
+      ]
+    },
+    {
+      "canonical": "The Bus",
+      "tier": "rare",
+      "detail": "IMO 2013 bus with passengers and stops combinatorial problem.",
+      "aliases": [
+        "bus problem"
+      ]
+    },
+    {
+      "canonical": "The Locker Problem",
+      "tier": "rare",
+      "detail": "Lockers toggled by divisors motif, classic olympiad staple.",
+      "aliases": [
+        "lockers"
+      ]
+    },
+    {
+      "canonical": "The Chessboard",
+      "tier": "schooler",
+      "detail": "Tiling and coloring chessboard motif across many IMO problems.",
+      "aliases": [
+        "chess board"
+      ]
+    },
+    {
+      "canonical": "The Tournament",
+      "tier": "rare",
+      "detail": "Round-robin tournament directed graph motif in IMO combinatorics.",
+      "aliases": [
+        "round-robin"
+      ]
+    },
+    {
+      "canonical": "The Island of Knights and Knaves",
+      "tier": "rare",
+      "detail": "Truth-teller and liar island motif in logic IMO problems.",
+      "aliases": [
+        "knights and knaves"
+      ]
+    },
+    {
+      "canonical": "The Hotel",
+      "tier": "rare",
+      "detail": "Hilbert hotel infinite rooms motif in IMO infinity problems.",
+      "aliases": [
+        "Hilbert hotel"
+      ]
+    },
+    {
+      "canonical": "The Ant",
+      "tier": "rare",
+      "detail": "Ant walking on cube or polygon motif in IMO geometry.",
+      "aliases": [
+        "ant on cube"
+      ]
+    },
+    {
+      "canonical": "The Spider and Fly",
+      "tier": "deep_cut",
+      "detail": "Spider and fly on room walls shortest path motif.",
+      "aliases": [
+        "spider and fly"
+      ]
+    },
+    {
+      "canonical": "The Lighthouses",
+      "tier": "deep_cut",
+      "detail": "IMO 2015 lighthouses and ships geometry problem motif.",
+      "aliases": [
+        "lighthouse problem"
+      ]
+    },
+    {
+      "canonical": "The Bank of Bath",
+      "tier": "deep_cut",
+      "detail": "IMO 2019 Bank of Bath coin exchange problem."
+    },
+    {
+      "canonical": "The Pirate Game",
+      "tier": "rare",
+      "detail": "Pirates dividing gold with voting motif in olympiad logic.",
+      "aliases": [
+        "pirates"
+      ]
+    },
+    {
+      "canonical": "The Prisoners and Hats",
+      "tier": "rare",
+      "detail": "Prisoners guessing hat colors motif in IMO logic problems.",
+      "aliases": [
+        "hats problem"
+      ]
+    },
+    {
+      "canonical": "The Monks",
+      "tier": "deep_cut",
+      "detail": "Monks with marks on forehead common-knowledge induction motif.",
+      "aliases": [
+        "muddy children"
+      ]
+    },
+    {
+      "canonical": "The Dragon",
+      "tier": "deep_cut",
+      "detail": "Dragon with heads motif in induction olympiad problems.",
+      "aliases": [
+        "hydra"
+      ]
+    },
+    {
+      "canonical": "The Camel",
+      "tier": "deep_cut",
+      "detail": "Camel and bananas transport motif in olympiad optimization.",
+      "aliases": [
+        "camel and bananas"
+      ]
+    },
+    {
+      "canonical": "The Wolf and Sheep",
+      "tier": "deep_cut",
+      "detail": "Wolf and sheep pursuit motif in olympiad geometry problems.",
+      "aliases": [
+        "wolf and sheep"
+      ]
+    },
+    {
+      "canonical": "The Ant on a Rubber Rope",
+      "tier": "krillion",
+      "detail": "Ant crawling on stretching rope harmonic series motif.",
+      "aliases": [
+        "rubber rope ant"
+      ]
+    },
+    {
+      "canonical": "The Infinite Chessboard",
+      "tier": "krillion",
+      "detail": "Infinite chessboard coloring and tiling motif in IMO combinatorics.",
+      "aliases": [
+        "infinite board"
+      ]
+    },
+    {
+      "canonical": "The Two Envelopes",
+      "tier": "krillion",
+      "detail": "Two envelopes paradox motif in olympiad probability problems.",
+      "aliases": [
+        "envelope paradox"
+      ]
     }
   ]
 }

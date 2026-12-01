@@ -74,7 +74,8 @@
       "canonical": "Imaginary Numbers",
       "tier": "plankton",
       "aliases": [
-        "purely imaginary numbers"
+        "purely imaginary numbers",
+        "imaginaries"
       ],
       "detail": "Real multiples of i = √(−1)."
     },
@@ -202,7 +203,8 @@
       "tier": "rare",
       "aliases": [
         "nonstandard reals",
-        "*r"
+        "*r",
+        "hyperreals"
       ],
       "detail": "Robinson's extension of R containing rigorous infinitesimals and infinite numbers."
     },
@@ -271,6 +273,228 @@
         "nim-field"
       ],
       "detail": "Ordinals with XOR addition and nim-multiplication — form an algebraically closed field of characteristic 2!"
+    },
+    {
+      "canonical": "Composite Numbers",
+      "tier": "schooler",
+      "detail": "Positive integers with more than two positive divisors.",
+      "aliases": [
+        "composites"
+      ]
+    },
+    {
+      "canonical": "Even Numbers",
+      "tier": "schooler",
+      "detail": "Integers divisible by two with no remainder.",
+      "aliases": [
+        "evens"
+      ]
+    },
+    {
+      "canonical": "Odd Numbers",
+      "tier": "schooler",
+      "detail": "Integers not divisible by two; leave remainder one.",
+      "aliases": [
+        "odds"
+      ]
+    },
+    {
+      "canonical": "Negative Numbers",
+      "tier": "schooler",
+      "detail": "Real numbers strictly less than zero on the line.",
+      "aliases": [
+        "negatives"
+      ]
+    },
+    {
+      "canonical": "Hexadecimal Numbers",
+      "tier": "rare",
+      "detail": "Base-16 positional system using digits zero through F.",
+      "aliases": [
+        "hex",
+        "base 16",
+        "base-16"
+      ]
+    },
+    {
+      "canonical": "Binary Numbers",
+      "tier": "rare",
+      "detail": "Base-2 positional system using only digits zero and one.",
+      "aliases": [
+        "base 2",
+        "base-2"
+      ]
+    },
+    {
+      "canonical": "Sexagesimal Numbers",
+      "tier": "rare",
+      "detail": "Base-60 system inherited from ancient Babylonian mathematics.",
+      "aliases": [
+        "base 60",
+        "base-60"
+      ]
+    },
+    {
+      "canonical": "Fermat Numbers",
+      "tier": "rare",
+      "detail": "Numbers of form 2^(2^n)+1, conjectured prime by Fermat.",
+      "aliases": [
+        "Fermat number"
+      ]
+    },
+    {
+      "canonical": "Mersenne Numbers",
+      "tier": "rare",
+      "detail": "Numbers of form 2^n minus one, tied to Mersenne primes.",
+      "aliases": [
+        "Mersenne number"
+      ]
+    },
+    {
+      "canonical": "Perfect Numbers",
+      "tier": "rare",
+      "detail": "Positive integers equal to the sum of their proper divisors.",
+      "aliases": [
+        "perfect number"
+      ]
+    },
+    {
+      "canonical": "Triangular Numbers",
+      "tier": "rare",
+      "detail": "Figurate numbers summing the first n positive integers.",
+      "aliases": [
+        "triangular number"
+      ]
+    },
+    {
+      "canonical": "Fibonacci Numbers",
+      "tier": "rare",
+      "detail": "Sequence where each term sums the two preceding terms.",
+      "aliases": [
+        "Fibonacci sequence",
+        "Fibonaccis"
+      ]
+    },
+    {
+      "canonical": "Lucas Numbers",
+      "tier": "rare",
+      "detail": "Fibonacci-like sequence starting 2, 1, 3, 4, 7.",
+      "aliases": [
+        "Lucas sequence"
+      ]
+    },
+    {
+      "canonical": "Catalan Numbers",
+      "tier": "rare",
+      "detail": "Counting sequence for binary trees and Dyck paths.",
+      "aliases": [
+        "Catalan sequence"
+      ]
+    },
+    {
+      "canonical": "Bernoulli Numbers",
+      "tier": "rare",
+      "detail": "Rational sequence appearing in power sums and Taylor series.",
+      "aliases": [
+        "Bernoulli sequence"
+      ]
+    },
+    {
+      "canonical": "Euler Numbers",
+      "tier": "rare",
+      "detail": "Sequence from secant and tangent series expansions.",
+      "aliases": [
+        "Euler sequence",
+        "secant numbers"
+      ]
+    },
+    {
+      "canonical": "Lipschitz Quaternions",
+      "tier": "deep_cut",
+      "detail": "Quaternions with all four integer coordinates; noncommutative ring.",
+      "aliases": [
+        "Lipschitz quaternion ring",
+        "integral quaternions"
+      ]
+    },
+    {
+      "canonical": "Hurwitz Quaternions",
+      "tier": "deep_cut",
+      "detail": "Quaternions with integer or half-integer coordinates; Euclidean domain.",
+      "aliases": [
+        "Hurwitz quaternion ring",
+        "Hurwitz order"
+      ]
+    },
+    {
+      "canonical": "Split-Octonions",
+      "tier": "deep_cut",
+      "detail": "Octonion-like algebra with split signature; has zero divisors.",
+      "aliases": [
+        "split octonion algebra"
+      ]
+    },
+    {
+      "canonical": "Bicomplex Numbers",
+      "tier": "deep_cut",
+      "detail": "Commutative algebra of pairs of complex numbers; tessarines.",
+      "aliases": [
+        "tessarines",
+        "bicomplex algebra"
+      ]
+    },
+    {
+      "canonical": "Split-Quaternions",
+      "tier": "deep_cut",
+      "detail": "Quaternion-like algebra with mixed signature; coquaternions.",
+      "aliases": [
+        "coquaternions",
+        "split quaternion algebra"
+      ]
+    },
+    {
+      "canonical": "Supernatural Numbers",
+      "tier": "deep_cut",
+      "detail": "Formal products over primes; profinite completion of integers.",
+      "aliases": [
+        "supernatural number",
+        "Steinitz numbers"
+      ]
+    },
+    {
+      "canonical": "Conway's Chained Arrows",
+      "tier": "krillion",
+      "detail": "Extreme integer notation via chained arrow recursion.",
+      "aliases": [
+        "chained arrow notation",
+        "Conway chained arrows"
+      ]
+    },
+    {
+      "canonical": "Knuth Up-Arrow Numbers",
+      "tier": "krillion",
+      "detail": "Hyperoperation notation generating enormous integers via arrow recursion.",
+      "aliases": [
+        "up-arrow notation",
+        "Knuth arrows"
+      ]
+    },
+    {
+      "canonical": "Graham's Number",
+      "tier": "krillion",
+      "detail": "Vast integer from Ramsey theory using up-arrow recursion.",
+      "aliases": [
+        "Graham number",
+        "Grahams number"
+      ]
+    },
+    {
+      "canonical": "TREE(3)",
+      "tier": "krillion",
+      "detail": "Enormous integer from Kruskal tree theorem; exceeds Graham's number.",
+      "aliases": [
+        "tree three"
+      ]
     }
   ],
   "stripSuffixes": [

@@ -265,6 +265,249 @@
         "hi-q"
       ],
       "detail": "33-hole cross board jump-capture puzzle analyzed via Conway's pagoda-function invariant!"
+    },
+    {
+      "canonical": "N-Queens Completion Problem",
+      "tier": "deep_cut",
+      "detail": "Asks whether partial queen placements extend to full solutions; NP-complete.",
+      "aliases": [
+        "Queens Completion",
+        "Partial Queens Problem"
+      ]
+    },
+    {
+      "canonical": "Queens Domination Problem",
+      "tier": "rare",
+      "detail": "Minimum queens needed to attack or occupy every square of board.",
+      "aliases": [
+        "Domination by Queens",
+        "Queen Domination Number"
+      ]
+    },
+    {
+      "canonical": "Knight's Domination Problem",
+      "tier": "rare",
+      "detail": "Fewest knights that attack or occupy every square of the board.",
+      "aliases": [
+        "Knight Domination",
+        "Domination by Knights"
+      ]
+    },
+    {
+      "canonical": "Rooks Problem",
+      "tier": "schooler",
+      "detail": "Place n non-attacking rooks on n×n board; counted by n factorial.",
+      "aliases": [
+        "Non-attacking Rooks",
+        "Rook Placement Problem"
+      ]
+    },
+    {
+      "canonical": "Bishops Problem",
+      "tier": "rare",
+      "detail": "Maximum non-attacking bishops on n×n board equals 2n−2.",
+      "aliases": [
+        "Non-attacking Bishops",
+        "Bishops on a Chessboard"
+      ]
+    },
+    {
+      "canonical": "Kings Problem",
+      "tier": "rare",
+      "detail": "Maximum non-attacking kings on n×n board is ceil(n/2) squared.",
+      "aliases": [
+        "Non-attacking Kings",
+        "Kings on a Chessboard"
+      ]
+    },
+    {
+      "canonical": "Queens Graph",
+      "tier": "deep_cut",
+      "detail": "Graph whose vertices are squares, edges join queen-attacking squares.",
+      "aliases": [
+        "Queen's Graph",
+        "Chessboard Queens Graph"
+      ]
+    },
+    {
+      "canonical": "Knight's Graph",
+      "tier": "deep_cut",
+      "detail": "Graph on squares with edges for legal knight moves; Hamiltonian cycles.",
+      "aliases": [
+        "Knight Graph",
+        "Knight Move Graph"
+      ]
+    },
+    {
+      "canonical": "Rook's Graph",
+      "tier": "deep_cut",
+      "detail": "Cartesian product of complete graphs; squares adjacent if same row or column.",
+      "aliases": [
+        "Rook Graph",
+        "Line Graph of K_{n,n}"
+      ]
+    },
+    {
+      "canonical": "Bishop's Graph",
+      "tier": "deep_cut",
+      "detail": "Squares adjacent when on a common diagonal; splits into two components.",
+      "aliases": [
+        "Bishop Graph",
+        "Diagonal Graph"
+      ]
+    },
+    {
+      "canonical": "King's Graph",
+      "tier": "deep_cut",
+      "detail": "Strong grid graph; squares adjacent if kings can move between them.",
+      "aliases": [
+        "King Graph",
+        "Strong Product Grid"
+      ]
+    },
+    {
+      "canonical": "Longest Knight Path Problem",
+      "tier": "rare",
+      "detail": "Find longest non-repeating knight path on m×n board; open tour variant.",
+      "aliases": [
+        "Longest Knight's Path",
+        "Maximum Knight Path"
+      ]
+    },
+    {
+      "canonical": "Closed Knight's Tour",
+      "tier": "rare",
+      "detail": "Knight tour returning to start; exists on most large boards.",
+      "aliases": [
+        "Re-entrant Knight's Tour",
+        "Cyclic Knight's Tour"
+      ]
+    },
+    {
+      "canonical": "Warnsdorff's Rule",
+      "tier": "rare",
+      "detail": "Heuristic choosing square with fewest onward moves; solves knight tours.",
+      "aliases": [
+        "Warnsdorff Heuristic",
+        "Warnsdorff's Rule for Knights"
+      ]
+    },
+    {
+      "canonical": "Schwenk's Theorem",
+      "tier": "krillion",
+      "detail": "Characterizes boards admitting closed knight tours; excludes small cases.",
+      "aliases": [
+        "Schwenk Knight Tour Theorem",
+        "Closed Tour Existence Theorem"
+      ]
+    },
+    {
+      "canonical": "Semi-Magic Square",
+      "tier": "rare",
+      "detail": "Square with equal row and column sums but diagonals need not match.",
+      "aliases": [
+        "Semimagic Square"
+      ]
+    },
+    {
+      "canonical": "Pandiagonal Magic Square",
+      "tier": "deep_cut",
+      "detail": "Magic square whose broken diagonals also sum to the magic constant.",
+      "aliases": [
+        "Panmagic Square",
+        "Diabolic Square",
+        "Nasik Square"
+      ]
+    },
+    {
+      "canonical": "Most-Perfect Magic Square",
+      "tier": "krillion",
+      "detail": "Pandiagonal square where every 2×2 block sums to twice constant.",
+      "aliases": [
+        "Most Perfect Square",
+        "Most-Perfect Pandiagonal Square"
+      ]
+    },
+    {
+      "canonical": "Franklin Magic Square",
+      "tier": "deep_cut",
+      "detail": "Benjamin Franklin's bent-diagonal magic squares with special sum properties.",
+      "aliases": [
+        "Franklin Square",
+        "Franklin's Magic Square"
+      ]
+    },
+    {
+      "canonical": "Bimagic Square",
+      "tier": "krillion",
+      "detail": "Magic square that stays magic when every entry is squared.",
+      "aliases": [
+        "Bimagic",
+        "Double Magic Square"
+      ]
+    },
+    {
+      "canonical": "Normal Magic Square",
+      "tier": "schooler",
+      "detail": "Magic square using integers 1 through n squared exactly once.",
+      "aliases": [
+        "Standard Magic Square",
+        "Classic Magic Square"
+      ]
+    },
+    {
+      "canonical": "Siamese Method",
+      "tier": "rare",
+      "detail": "De la Loubère construction for odd-order magic squares by diagonal placement.",
+      "aliases": [
+        "De la Loubère Method",
+        "Siamese Construction"
+      ]
+    },
+    {
+      "canonical": "Loyd's 14-15 Puzzle",
+      "tier": "rare",
+      "detail": "Unsolvable swap of tiles 14 and 15; parity invariant demonstration.",
+      "aliases": [
+        "14-15 Puzzle",
+        "Sam Loyd's 15 Puzzle"
+      ]
+    },
+    {
+      "canonical": "Sliding Puzzle Parity",
+      "tier": "deep_cut",
+      "detail": "Permutation parity plus blank-row parity determines solvability.",
+      "aliases": [
+        "15-Puzzle Parity",
+        "Sliding Puzzle Solvability"
+      ]
+    },
+    {
+      "canonical": "Tatami Tiling",
+      "tier": "deep_cut",
+      "detail": "Rectangle tiling by dominoes with no four meeting at a point.",
+      "aliases": [
+        "Tatami Domino Tiling",
+        "Tatami Covering"
+      ]
+    },
+    {
+      "canonical": "Squaring the Square",
+      "tier": "rare",
+      "detail": "Tiling a square by smaller distinct integer-sided squares.",
+      "aliases": [
+        "Perfect Squared Square",
+        "Mrs Perkins's Quilt"
+      ]
+    },
+    {
+      "canonical": "Rep-Tile",
+      "tier": "deep_cut",
+      "detail": "Shape tiled by smaller congruent copies of itself; rep-4, rep-5.",
+      "aliases": [
+        "Reptile",
+        "Rep-tiling Shape"
+      ]
     }
   ],
   "matchMode": "text",

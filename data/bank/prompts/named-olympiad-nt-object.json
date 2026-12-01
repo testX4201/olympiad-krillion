@@ -18,7 +18,8 @@
       "tier": "plankton",
       "aliases": [
         "gcd",
-        "hcf"
+        "hcf",
+        "coprime"
       ],
       "detail": "Largest positive integer dividing both a and b."
     },
@@ -46,7 +47,8 @@
       "aliases": [
         "tau(n)",
         "d(n)",
-        "number of divisors"
+        "number of divisors",
+        "tau"
       ],
       "detail": "d(n) = τ(n) counts the positive divisors of n."
     },
@@ -55,7 +57,8 @@
       "tier": "plankton",
       "aliases": [
         "sigma(n)",
-        "divisor sum"
+        "divisor sum",
+        "sigma"
       ],
       "detail": "σ(n) sums all positive divisors of n."
     },
@@ -100,7 +103,8 @@
       "aliases": [
         "v_p(n)",
         "padic valuation",
-        "exponent of p"
+        "exponent of p",
+        "valuation"
       ],
       "detail": "Highest power of prime p dividing n."
     },
@@ -152,7 +156,8 @@
       "canonical": "Prime-Counting Function",
       "tier": "schooler",
       "aliases": [
-        "pi(x)"
+        "pi(x)",
+        "pi function"
       ],
       "detail": "π(x) counts primes ≤ x; asymptotically x / ln x."
     },
@@ -262,7 +267,8 @@
       "tier": "plankton",
       "aliases": [
         "primes",
-        "prime factorization"
+        "prime factorization",
+        "prime"
       ],
       "detail": "Building block of the integers via the Fundamental Theorem of Arithmetic."
     },
@@ -297,7 +303,8 @@
       "tier": "too_clever",
       "aliases": [
         "flt",
-        "fermat little"
+        "fermat little",
+        "Fermat's little"
       ],
       "detail": "a^{p-1} ≡ 1 (mod p) for prime p not dividing a."
     },
@@ -333,6 +340,39 @@
         "dirichlet characters"
       ],
       "detail": "Completely multiplicative periodic arithmetic function χ(n) proving primes in APs!"
+    },
+    {
+      "canonical": "Radical of an Integer",
+      "tier": "rare",
+      "detail": "Product of distinct prime factors of n, written rad(n)",
+      "aliases": [
+        "rad",
+        "squarefree kernel"
+      ]
+    },
+    {
+      "canonical": "Factorial",
+      "tier": "schooler",
+      "detail": "Product of all positive integers up to n, written n!",
+      "aliases": [
+        "n!"
+      ]
+    },
+    {
+      "canonical": "Binomial Coefficient",
+      "tier": "schooler",
+      "detail": "Number of ways to choose k items from n, written C(n,k)",
+      "aliases": [
+        "choose"
+      ]
+    },
+    {
+      "canonical": "Euclid's Lemma",
+      "tier": "schooler",
+      "detail": "If a prime divides a product, it divides a factor",
+      "aliases": [
+        "Euclid lemma"
+      ]
     }
   ]
 }

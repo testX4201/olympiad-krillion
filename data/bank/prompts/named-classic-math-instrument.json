@@ -361,6 +361,44 @@
         "Geometry Template"
       ],
       "detail": "Geometric drawing template beloved in Australian classrooms — banned at the IMO alongside protractors."
+    },
+    {
+      "canonical": "Quipu",
+      "tier": "rare",
+      "detail": "Incan knotted-cord device used for recording numbers and accounts",
+      "aliases": [
+        "khipu"
+      ]
+    },
+    {
+      "canonical": "Adding Machine",
+      "tier": "schooler",
+      "detail": "Mechanical device for performing basic arithmetic addition and subtraction",
+      "aliases": [
+        "mechanical adder"
+      ]
+    },
+    {
+      "canonical": "French Curve",
+      "tier": "schooler",
+      "detail": "Templated curve tool for drawing smooth irregular curves by hand",
+      "aliases": [
+        "flat spline"
+      ]
+    },
+    {
+      "canonical": "Counting Rods",
+      "tier": "rare",
+      "detail": "Ancient Chinese bamboo rods used for positional decimal calculation",
+      "aliases": [
+        "rod numerals",
+        "suanchou"
+      ]
+    },
+    {
+      "canonical": "Armillary Sphere",
+      "tier": "rare",
+      "detail": "Model of celestial rings used to demonstrate astronomical positions"
     }
   ]
 }

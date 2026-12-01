@@ -275,6 +275,188 @@
         "well-known"
       ],
       "detail": "Result widely known and passed down orally among mathematicians whose original author is lost to history!"
+    },
+    {
+      "canonical": "QED",
+      "tier": "schooler",
+      "detail": "Latin quod erat demonstrandum marks the end of a completed proof.",
+      "aliases": [
+        "quod erat demonstrandum",
+        "end of proof",
+        "tombstone",
+        "halmos"
+      ]
+    },
+    {
+      "canonical": "WLOG",
+      "tier": "schooler",
+      "detail": "Without loss of generality justifies assuming a symmetric special case.",
+      "aliases": [
+        "without loss of generality",
+        "w.l.o.g."
+      ]
+    },
+    {
+      "canonical": "Contradiction",
+      "tier": "schooler",
+      "detail": "Proof method assuming the negation to derive an impossibility.",
+      "aliases": [
+        "proof by contradiction",
+        "reductio ad absurdum",
+        "indirect proof"
+      ]
+    },
+    {
+      "canonical": "Contrapositive",
+      "tier": "rare",
+      "detail": "Proving the logically equivalent reversed-negated implication instead of the original.",
+      "aliases": [
+        "proof by contrapositive",
+        "contraposition"
+      ]
+    },
+    {
+      "canonical": "Sufficiency",
+      "tier": "rare",
+      "detail": "The direction showing a condition guarantees the conclusion.",
+      "aliases": [
+        "sufficient direction"
+      ]
+    },
+    {
+      "canonical": "Necessity",
+      "tier": "rare",
+      "detail": "The direction showing the conclusion requires the condition.",
+      "aliases": [
+        "necessary direction"
+      ]
+    },
+    {
+      "canonical": "Converse",
+      "tier": "rare",
+      "detail": "Statement formed by swapping hypothesis and conclusion of an implication.",
+      "aliases": [
+        "converse statement"
+      ]
+    },
+    {
+      "canonical": "Contrapositive Statement",
+      "tier": "rare",
+      "detail": "Reversed and negated form logically equivalent to the original implication.",
+      "aliases": [
+        "contrapositive form"
+      ]
+    },
+    {
+      "canonical": "Exhaustion",
+      "tier": "rare",
+      "detail": "Proof checking every possible case systematically to establish the result.",
+      "aliases": [
+        "proof by exhaustion",
+        "proof by cases"
+      ]
+    },
+    {
+      "canonical": "Strong Induction",
+      "tier": "rare",
+      "detail": "Induction assuming all smaller cases rather than just the predecessor.",
+      "aliases": [
+        "complete induction",
+        "course-of-values induction"
+      ]
+    },
+    {
+      "canonical": "Well-Ordering",
+      "tier": "rare",
+      "detail": "Principle that every nonempty set of naturals has a least element.",
+      "aliases": [
+        "well-ordering principle",
+        "least element principle"
+      ]
+    },
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "rare",
+      "detail": "Counting argument forcing two items into one container.",
+      "aliases": [
+        "Dirichlet principle",
+        "pigeonhole"
+      ]
+    },
+    {
+      "canonical": "Diagonalization",
+      "tier": "rare",
+      "detail": "Cantor-style construction producing an object outside any enumeration.",
+      "aliases": [
+        "Cantor diagonal argument",
+        "diagonal argument"
+      ]
+    },
+    {
+      "canonical": "Ansatz",
+      "tier": "deep_cut",
+      "detail": "An assumed form of solution substituted to be determined.",
+      "aliases": [
+        "trial solution",
+        "assumed form"
+      ]
+    },
+    {
+      "canonical": "Reduction",
+      "tier": "deep_cut",
+      "detail": "Transforming a problem into a simpler equivalent one.",
+      "aliases": [
+        "reduction argument",
+        "reducing"
+      ]
+    },
+    {
+      "canonical": "Discussion",
+      "tier": "rare",
+      "detail": "Section interpreting results and their significance after the main theorems.",
+      "aliases": [
+        "discussion section"
+      ]
+    },
+    {
+      "canonical": "Acknowledgments",
+      "tier": "rare",
+      "detail": "Closing note thanking funders, colleagues, and referees.",
+      "aliases": [
+        "acknowledgements",
+        "acknowledgment"
+      ]
+    },
+    {
+      "canonical": "Appendix",
+      "tier": "rare",
+      "detail": "Supplementary section holding lengthy technical details or tables.",
+      "aliases": [
+        "appendices",
+        "supplementary material"
+      ]
+    },
+    {
+      "canonical": "Caveat",
+      "tier": "deep_cut",
+      "detail": "Warning about a limitation or condition on a result.",
+      "aliases": [
+        "caveat statement"
+      ]
+    },
+    {
+      "canonical": "Handwaving",
+      "tier": "krillion",
+      "detail": "Informal gap in rigor where details are glossed over.",
+      "aliases": [
+        "hand-waving",
+        "handwave"
+      ]
+    },
+    {
+      "canonical": "Folk Theorem",
+      "tier": "krillion",
+      "detail": "Widely known result attributed to no single source."
     }
   ]
 }

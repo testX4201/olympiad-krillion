@@ -13,10 +13,14 @@ import HomeDeck from './components/HomeDeck';
 import DivePlay, { type RoundResult } from './components/DivePlay';
 import DiveSummary from './components/DiveSummary';
 import PackBrowser from './components/PackBrowser';
+import PartyRoom from './components/PartyRoom';
+import BugReportModal from './components/BugReportModal';
+import { trackEvent, type TelemetryContext } from './engine/telemetry';
 
 type View =
   | { kind: 'home' }
   | { kind: 'browse'; pack: string | null }
+  | { kind: 'party'; initialCode?: string | null }
   | { kind: 'play'; sessionId: number; dive: Prompt[]; timed: boolean; daily: boolean; label: string }
   | { kind: 'summary'; rounds: RoundResult[]; score: number; daily: boolean; label: string; depth: number };
 
@@ -29,6 +33,7 @@ export default function App() {
   const [randomTimed, setRandomTimed] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [muted, setMutedState] = useState(isMuted());
+  const [bugOpen, setBugOpen] = useState(false);
   const sessionCounter = useRef(0);
 
   // progress plumbing: where the climb should be, and where the backdrop reports it actually is
@@ -49,10 +54,16 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    const u = new URLSearchParams(window.location.search).get('u');
+    const params = new URLSearchParams(window.location.search);
+    const u = params.get('u');
     if (u !== null) {
       setTargetDepth(Math.max(0, Math.min(MAX_UNITS, Number(u) || 0)));
     }
+    const partyCode = params.get('party');
+    if (partyCode) {
+      setView({ kind: 'party', initialCode: partyCode });
+    }
+    trackEvent('session_start', { hasPartyParam: Boolean(partyCode) });
     const bust = `v=${typeof __BUILD_TS__ !== 'undefined' ? __BUILD_TS__ : ''}`;
     Promise.all([
       fetch(`data/prompts.json?${bust}`, { cache: 'no-cache' }).then(r => r.json()),
@@ -71,6 +82,7 @@ export default function App() {
     if (dive.length === 0) return;
     sessionCounter.current += 1;
     setTargetDepth(0);
+    trackEvent('game_start', { label, daily, timed, rounds: dive.length, prompts: dive.map(p => p.id) });
     setView({ kind: 'play', sessionId: sessionCounter.current, dive, timed, daily, label });
   };
 
@@ -87,6 +99,14 @@ export default function App() {
       recordDivePlayed(score, maxScore);
     }
     refreshStats();
+    trackEvent('game_complete', {
+      label,
+      daily,
+      score,
+      maxScore,
+      rounds: rounds.length,
+      results: rounds.map(r => ({ id: r.prompt.id, ans: r.answer || '', tier: r.tier })),
+    });
     const finalDepth = Math.round((score / Math.max(1, maxScore)) * MAX_UNITS);
     setTargetDepth(finalDepth);
     setView({ kind: 'summary', rounds, score, daily, label, depth: finalDepth });
@@ -133,6 +153,18 @@ export default function App() {
         onPlayFeatured={() => startDive(getFeaturedClassicDive(prompts), true, false, COPY.classicLabel)}
         onPlayRandom={(timed) => startDive(getRandomDive(prompts, 7), timed, false, COPY.randomLabel)}
         onBrowsePack={(pack) => setView({ kind: 'browse', pack })}
+        onOpenParty={() => setView({ kind: 'party', initialCode: null })}
+      />
+    );
+  } else if (view.kind === 'party') {
+    content = (
+      <PartyRoom
+        prompts={prompts}
+        lookup={lookup}
+        initialRoomCode={view.initialCode}
+        onExit={goHome}
+        onProgress={handleProgress}
+        onRoundInfo={handleRoundInfo}
       />
     );
   } else if (view.kind === 'browse') {
@@ -178,8 +210,15 @@ export default function App() {
     );
   }
 
-  const playing = view.kind === 'play' ? roundInfo : null;
-  const showDepth = view.kind === 'play' || view.kind === 'summary';
+  const playing = (view.kind === 'play' || view.kind === 'party') ? roundInfo : null;
+  const showDepth = view.kind === 'play' || view.kind === 'summary' || view.kind === 'party';
+  const activePrompt = view.kind === 'play' && roundInfo ? view.dive[roundInfo.current] : undefined;
+  const bugContext: TelemetryContext = {
+    view: view.kind,
+    mode: view.kind === 'play' ? view.label : view.kind,
+    promptId: activePrompt?.id,
+    promptTitle: activePrompt?.title,
+  };
   return (
     <div className={'app-shell' + (view.kind === 'play' && climbMoving ? ' travelling' : '')}>
       <ClimbScene target={targetDepth} onProgress={setDisplayDepth} plungePulse={plungePulse} plungePoints={plungePoints} celebration={view.kind === 'summary'} onMoving={setClimbMoving} />
@@ -189,11 +228,14 @@ export default function App() {
         muted={muted}
         onToggleMute={toggleMute}
         onHome={goHome}
+        onOpenParty={() => setView({ kind: 'party', initialCode: null })}
+        onReportBug={() => setBugOpen(true)}
         playing={playing}
         showDepth={showDepth}
       />
       {view.kind === 'play' && <DepthRuler depth={displayDepth} />}
       {content}
+      {bugOpen && <BugReportModal context={bugContext} onClose={() => setBugOpen(false)} />}
     </div>
   );
 }

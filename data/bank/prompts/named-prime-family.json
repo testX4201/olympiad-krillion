@@ -227,7 +227,8 @@
       "canonical": "Circular Prime",
       "tier": "too_clever",
       "aliases": [
-        "circular primes"
+        "circular primes",
+        "permutable primes"
       ],
       "detail": "Prime that stays prime under every cyclic rotation of its digits (e.g. 197, 719, 971)!"
     },
@@ -256,6 +257,42 @@
         "brazilian prime"
       ],
       "detail": "Prime that is a repunit 11…1 (≥ 3 digits) in some base b ≥ 2 (starts 7, 13, 31, 43, 73, …)!"
+    },
+    {
+      "canonical": "Cuban Prime",
+      "tier": "rare",
+      "detail": "Primes that are differences of consecutive cubes, of two forms"
+    },
+    {
+      "canonical": "Prime Triplet",
+      "tier": "schooler",
+      "detail": "Three primes in a tight pattern like (p, p+2, p+6)",
+      "aliases": [
+        "prime triples"
+      ]
+    },
+    {
+      "canonical": "Prime Quadruplet",
+      "tier": "schooler",
+      "detail": "Four primes of form (p, p+2, p+6, p+8)",
+      "aliases": [
+        "prime quadruples"
+      ]
+    },
+    {
+      "canonical": "Pillai Prime",
+      "tier": "deep_cut",
+      "detail": "Primes p where p divides n! but not n!+1 for some n"
+    },
+    {
+      "canonical": "Lucas Prime",
+      "tier": "rare",
+      "detail": "Primes appearing among the Lucas numbers sequence"
+    },
+    {
+      "canonical": "Pell Prime",
+      "tier": "rare",
+      "detail": "Primes appearing among the Pell numbers sequence"
     }
   ]
 }

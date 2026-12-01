@@ -249,6 +249,237 @@
         "lagrange trigonometric identity"
       ],
       "detail": "Σ_{k=1}^n cos(kθ) = −1/2 + sin((n + 1/2)θ) / (2 sin(θ/2)) — closed form of Dirichlet's kernel!"
+    },
+    {
+      "canonical": "Half-Angle Formula",
+      "tier": "schooler",
+      "detail": "Expresses sin and cos of half-angle via the full angle.",
+      "aliases": [
+        "half angle identities",
+        "sin(x/2) formula"
+      ]
+    },
+    {
+      "canonical": "Sum-to-Product Formulas",
+      "tier": "schooler",
+      "detail": "Converts sums of sines or cosines into products.",
+      "aliases": [
+        "prosthaphaeresis formulas",
+        "sum to product"
+      ]
+    },
+    {
+      "canonical": "Fibonacci Identity",
+      "tier": "rare",
+      "detail": "F(n-1)F(n+1) minus F(n)^2 equals (-1)^n.",
+      "aliases": [
+        "d'Ocagne identity",
+        "Catalan's identity"
+      ]
+    },
+    {
+      "canonical": "Euler's Continued Fraction",
+      "tier": "rare",
+      "detail": "Continued fraction expansion of e equals [2;1,2,1,1,4,1,...].",
+      "aliases": [
+        "continued fraction for e"
+      ]
+    },
+    {
+      "canonical": "Wallis Product",
+      "tier": "rare",
+      "detail": "Infinite product for pi/2 from ratios of even and odd integers.",
+      "aliases": [
+        "Wallis formula",
+        "Wallis identity"
+      ]
+    },
+    {
+      "canonical": "Leibniz Formula for Pi",
+      "tier": "rare",
+      "detail": "Alternating series pi/4 = 1 - 1/3 + 1/5 - ...",
+      "aliases": [
+        "Gregory-Leibniz series",
+        "Madhava-Leibniz series"
+      ]
+    },
+    {
+      "canonical": "Machin's Formula",
+      "tier": "rare",
+      "detail": "pi/4 equals 4 arctan(1/5) minus arctan(1/239).",
+      "aliases": [
+        "Machin formula",
+        "Machin-like formula"
+      ]
+    },
+    {
+      "canonical": "Euler's Product Formula",
+      "tier": "rare",
+      "detail": "Riemann zeta equals product over primes of (1-p^-s)^-1.",
+      "aliases": [
+        "Euler product",
+        "Euler product formula"
+      ]
+    },
+    {
+      "canonical": "Basel Problem Identity",
+      "tier": "rare",
+      "detail": "Sum of reciprocal squares equals pi squared over six.",
+      "aliases": [
+        "Basel identity",
+        "sum 1/n^2 = pi^2/6"
+      ]
+    },
+    {
+      "canonical": "Euler-Maclaurin Formula",
+      "tier": "rare",
+      "detail": "Relates sums to integrals via Bernoulli numbers and derivatives.",
+      "aliases": [
+        "Euler-Maclaurin summation",
+        "Euler summation formula"
+      ]
+    },
+    {
+      "canonical": "Cauchy-Schwarz Inequality",
+      "tier": "rare",
+      "detail": "Inner product squared bounded by product of squared norms.",
+      "aliases": [
+        "Cauchy-Schwarz",
+        "Cauchy Bunyakovsky Schwarz"
+      ]
+    },
+    {
+      "canonical": "AM-GM Inequality",
+      "tier": "rare",
+      "detail": "Arithmetic mean at least geometric mean for nonnegative reals.",
+      "aliases": [
+        "AM-GM",
+        "arithmetic-geometric mean inequality"
+      ]
+    },
+    {
+      "canonical": "Jensen's Inequality",
+      "tier": "rare",
+      "detail": "Convex function of average bounded by average of function.",
+      "aliases": [
+        "Jensen inequality"
+      ]
+    },
+    {
+      "canonical": "Chebyshev's Sum Inequality",
+      "tier": "rare",
+      "detail": "Similarly sorted sequences give sum-product at least product of sums.",
+      "aliases": [
+        "Chebyshev sum inequality",
+        "rearrangement inequality"
+      ]
+    },
+    {
+      "canonical": "Ptolemy's Theorem",
+      "tier": "rare",
+      "detail": "Cyclic quadrilateral diagonals product equals sum of opposite sides products.",
+      "aliases": [
+        "Ptolemy theorem",
+        "Ptolemy inequality"
+      ]
+    },
+    {
+      "canonical": "Euler's Polyhedron Formula",
+      "tier": "rare",
+      "detail": "Vertices minus edges plus faces equals two for convex polyhedra.",
+      "aliases": [
+        "Euler characteristic",
+        "V - E + F = 2"
+      ]
+    },
+    {
+      "canonical": "Pick's Theorem",
+      "tier": "rare",
+      "detail": "Lattice polygon area from interior and boundary lattice points.",
+      "aliases": [
+        "Pick theorem"
+      ]
+    },
+    {
+      "canonical": "Euler's Reflection Formula",
+      "tier": "deep_cut",
+      "detail": "Gamma(z)Gamma(1-z) equals pi over sin(pi z).",
+      "aliases": [
+        "reflection formula",
+        "Euler reflection"
+      ]
+    },
+    {
+      "canonical": "Legendre Duplication Formula",
+      "tier": "deep_cut",
+      "detail": "Gamma(z)Gamma(z+1/2) relates to Gamma(2z) and powers of two.",
+      "aliases": [
+        "duplication formula",
+        "Legendre duplication"
+      ]
+    },
+    {
+      "canonical": "Gauss Multiplication Formula",
+      "tier": "deep_cut",
+      "detail": "Generalizes duplication to product of n gamma shifts.",
+      "aliases": [
+        "Gauss multiplication theorem",
+        "Gauss formula"
+      ]
+    },
+    {
+      "canonical": "Euler's Addition Theorem",
+      "tier": "deep_cut",
+      "detail": "Elliptic integral addition formula generalizing arctangent addition.",
+      "aliases": [
+        "Euler addition theorem",
+        "elliptic addition"
+      ]
+    },
+    {
+      "canonical": "Jacobi's Imaginary Transformation",
+      "tier": "deep_cut",
+      "detail": "Theta function modular transformation under z to -1/z.",
+      "aliases": [
+        "Jacobi imaginary transformation",
+        "theta inversion"
+      ]
+    },
+    {
+      "canonical": "Euler's Partition Identity",
+      "tier": "deep_cut",
+      "detail": "Distinct-part partitions equal odd-part partitions.",
+      "aliases": [
+        "Euler partition theorem",
+        "distinct vs odd partitions"
+      ]
+    },
+    {
+      "canonical": "Gauss's Eureka Theorem",
+      "tier": "krillion",
+      "detail": "Every integer is sum of three triangular numbers.",
+      "aliases": [
+        "Eureka theorem",
+        "Gauss triangular number theorem"
+      ]
+    },
+    {
+      "canonical": "Jacobi's Four-Square Theorem",
+      "tier": "krillion",
+      "detail": "Counts representations as four squares via divisor sum formula.",
+      "aliases": [
+        "Jacobi four square",
+        "r4(n) formula"
+      ]
+    },
+    {
+      "canonical": "Ramanujan's Master Theorem",
+      "tier": "krillion",
+      "detail": "Mellin transform of analytic function via its Taylor coefficients.",
+      "aliases": [
+        "Ramanujan master theorem",
+        "Ramanujan's theorem"
+      ]
     }
   ]
 }

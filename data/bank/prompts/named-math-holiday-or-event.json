@@ -13,7 +13,8 @@
       "aliases": [
         "march 14",
         "3/14",
-        "international day of mathematics"
+        "international day of mathematics",
+        "Pi Day 3/14"
       ],
       "detail": "March 14 (3.14) — Einstein's birthday and UNESCO's International Day of Mathematics!"
     },
@@ -100,7 +101,8 @@
       "canonical": "Putnam Day",
       "tier": "schooler",
       "aliases": [
-        "putnam saturday"
+        "putnam saturday",
+        "Putnam"
       ],
       "detail": "First Saturday of December — 6 hours of North America's hardest undergrad math exam."
     },
@@ -109,7 +111,8 @@
       "tier": "schooler",
       "aliases": [
         "ramanujan day",
-        "december 22"
+        "december 22",
+        "National Math Day"
       ],
       "detail": "Celebrated across India on December 22, Srinivasa Ramanujan's birthday."
     },
@@ -117,7 +120,8 @@
       "canonical": "Pythagorean Theorem Day",
       "tier": "schooler",
       "aliases": [
-        "pythagoras day"
+        "pythagoras day",
+        "Pythagorean Day"
       ],
       "detail": "Dates where month² + day² = year² (like 8/15/17 or 7/24/25!)."
     },
@@ -293,6 +297,14 @@
         "global math week"
       ],
       "detail": "Worldwide October celebration reaching millions of students across 170+ countries!"
+    },
+    {
+      "canonical": "Golden Ratio Day",
+      "tier": "rare",
+      "detail": "Celebrated on July 1 (1.618) honoring the golden ratio phi.",
+      "aliases": [
+        "Phi Day"
+      ]
     }
   ]
 }

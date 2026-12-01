@@ -80,7 +80,9 @@
       "tier": "plankton",
       "aliases": [
         "solve a simpler version",
-        "specialize"
+        "specialize",
+        "Decompose",
+        "Simplify"
       ],
       "detail": "Solve the 1D, 2-variable, or prime-number version first to see the mechanism."
     },
@@ -140,7 +142,8 @@
       "tier": "plankton",
       "aliases": [
         "casework",
-        "divide and conquer"
+        "divide and conquer",
+        "Consider cases"
       ],
       "detail": "Break a messy condition into clean exhaustive subcases."
     },
@@ -167,7 +170,8 @@
       "tier": "plankton",
       "aliases": [
         "try to break it",
-        "disprove"
+        "disprove",
+        "Construct a counterexample"
       ],
       "detail": "Try to break your own conjecture early — counterexamples teach you the true condition!"
     },
@@ -202,7 +206,8 @@
       "tier": "plankton",
       "aliases": [
         "bounding",
-        "order of magnitude"
+        "order of magnitude",
+        "Bound it"
       ],
       "detail": "Compare growth rates (exponential vs polynomial) to see why large solutions can't exist."
     },
@@ -298,7 +303,8 @@
       "tier": "plankton",
       "aliases": [
         "assume the contrary",
-        "reductio ad absurdum"
+        "reductio ad absurdum",
+        "Contradiction"
       ],
       "detail": "Assume the claim fails and derive an impossibility — often reveals what's actually blocking a counterexample!"
     },
@@ -334,7 +340,8 @@
       "tier": "plankton",
       "aliases": [
         "use pigeonhole",
-        "apply pigeonhole"
+        "apply pigeonhole",
+        "Pigeonhole"
       ],
       "detail": "Partition objects into fewer boxes than items to force a collision!"
     },
@@ -394,6 +401,59 @@
         "wlog"
       ],
       "detail": "Exploit symmetry to assume a ≤ b ≤ c or fix one coordinate without losing generality!"
+    },
+    {
+      "canonical": "Introduce Notation",
+      "tier": "schooler",
+      "detail": "Assign symbols to quantities to clarify and manipulate relationships.",
+      "aliases": [
+        "Define notation",
+        "Name the variables"
+      ]
+    },
+    {
+      "canonical": "Mathematical Induction",
+      "tier": "schooler",
+      "detail": "Prove base case then step from n to n+1 to establish all cases.",
+      "aliases": [
+        "Induction",
+        "Proof by induction"
+      ]
+    },
+    {
+      "canonical": "Factor the Expression",
+      "tier": "schooler",
+      "detail": "Rewrite an expression as a product to reveal structure or roots.",
+      "aliases": [
+        "Factorization",
+        "Factor"
+      ]
+    },
+    {
+      "canonical": "Substitute Variables",
+      "tier": "schooler",
+      "detail": "Replace expressions with new variables to simplify the problem.",
+      "aliases": [
+        "Change of variables",
+        "Substitution"
+      ]
+    },
+    {
+      "canonical": "Parity Argument",
+      "tier": "schooler",
+      "detail": "Use even/odd properties to rule out or force configurations.",
+      "aliases": [
+        "Parity"
+      ]
+    },
+    {
+      "canonical": "Work Modulo m",
+      "tier": "schooler",
+      "detail": "Reduce the problem modulo an integer to expose structure.",
+      "aliases": [
+        "Modular arithmetic",
+        "Modulo argument"
+      ]
     }
   ],
   "stripSuffixes": [

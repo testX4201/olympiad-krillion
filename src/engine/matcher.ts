@@ -55,6 +55,61 @@ interface Candidate {
 /** What players type for an entry spelled "... MO". */
 const LONG_MO = ['Mathematical Olympiad', 'Math Olympiad', 'Mathematics Olympiad', 'Olympiad'];
 
+/** Common English first-name nickname equivalences (bidirectional) for people prompts. */
+const NICKNAME_GROUPS: string[][] = [
+  ['alex', 'alexander', 'alexandra', 'alexis'],
+  ['andy', 'andrew'],
+  ['ben', 'benjamin'],
+  ['bill', 'billy', 'will', 'william'],
+  ['bob', 'bobby', 'rob', 'robert'],
+  ['charlie', 'charles'],
+  ['chris', 'christopher'],
+  ['dan', 'danny', 'daniel'],
+  ['dave', 'david'],
+  ['ed', 'eddie', 'edward'],
+  ['gabe', 'gabriel'],
+  ['greg', 'gregory'],
+  ['harry', 'henry'],
+  ['jack', 'john'],
+  ['jake', 'jacob'],
+  ['jeff', 'jeffrey'],
+  ['jim', 'jimmy', 'james'],
+  ['joe', 'joey', 'joseph'],
+  ['jon', 'jonathan'],
+  ['josh', 'joshua'],
+  ['kate', 'katie', 'katherine', 'catherine'],
+  ['ken', 'kenneth'],
+  ['larry', 'lawrence'],
+  ['leo', 'leonard', 'leonhard'],
+  ['liz', 'beth', 'elizabeth'],
+  ['luke', 'lucas'],
+  ['matt', 'matthew'],
+  ['max', 'maxwell', 'maximilian'],
+  ['mike', 'mikey', 'michael'],
+  ['nate', 'nathan', 'nathaniel'],
+  ['nick', 'nicholas'],
+  ['pat', 'patrick'],
+  ['pete', 'peter'],
+  ['phil', 'philip', 'phillip'],
+  ['rick', 'rich', 'richard'],
+  ['sam', 'samuel', 'samantha'],
+  ['seb', 'sebastian'],
+  ['steve', 'stephen', 'steven'],
+  ['terry', 'terence'],
+  ['tim', 'timmy', 'timothy'],
+  ['toby', 'tobias'],
+  ['tom', 'tommy', 'thomas'],
+  ['tony', 'anthony'],
+  ['zach', 'zack', 'zachary'],
+];
+
+const FIRST_NAME_ALTS = new Map<string, string[]>();
+for (const group of NICKNAME_GROUPS) {
+  for (const name of group) {
+    FIRST_NAME_ALTS.set(name, group.filter(x => x !== name));
+  }
+}
+
 const candidateCache = new WeakMap<Prompt, Candidate[]>();
 
 function buildCandidates(prompt: Prompt): Candidate[] {
@@ -100,6 +155,16 @@ function buildCandidates(prompt: Prompt): Candidate[] {
       for (const v of [...variants]) {
         const m = v.match(/^(.*\S)\s+MO$/);
         if (m) for (const long of LONG_MO) variants.add(m[1] + ' ' + long);
+      }
+      // First-name nickname variants for two+ word names (e.g. Alexander Gunning <-> Alex Gunning)
+      for (const v of [...variants]) {
+        const nm = v.match(/^([A-Za-z]+)(\s+\S.*)$/);
+        if (nm) {
+          const alts = FIRST_NAME_ALTS.get(nm[1].toLowerCase());
+          if (alts) {
+            for (const alt of alts) variants.add(alt + nm[2]);
+          }
+        }
       }
       for (const v of variants) {
         const key = normalizeText(v);
@@ -149,7 +214,8 @@ function fuzzyText(prompt: Prompt, input: string, cands: Candidate[]): MatchResu
     const ratio = effDist / maxLen;
     const minForDist1 = prompt.stripSuffixes?.length ? 6 : 5;
     const ok = (effDist === 1 && minLen >= minForDist1 && ratio <= 0.22) ||
-               (effDist === 2 && minLen >= 9 && ratio <= 0.22);
+               (effDist === 2 && minLen >= 7 && ratio <= 0.28) ||
+               (effDist === 3 && minLen >= 11 && ratio <= 0.26);
     if (!ok) continue;
     if (!best || effDist < best.dist) {
       best = { dist: effDist, entries: new Set([c.idx]), candLen: effCandLen };
@@ -340,6 +406,16 @@ function personKeys(prompt: Prompt): Candidate[] {
       }
     }
     for (const a of entry.aliases ?? []) forms.add(a);
+    // First-name nickname variants (e.g. Alexander Gunning <-> Alex Gunning, Terence Tao <-> Terry Tao)
+    for (const f of [...forms]) {
+      const nm = f.match(/^([A-Za-z]+)(\s+\S.*)$/);
+      if (nm) {
+        const alts = FIRST_NAME_ALTS.get(nm[1].toLowerCase());
+        if (alts) {
+          for (const alt of alts) forms.add(alt + nm[2]);
+        }
+      }
+    }
     for (const f of forms) {
       if (!f) continue;
       out.push({ key: normalizeText(f), raw: rawLower(f), entry, idx });
@@ -371,7 +447,8 @@ function matchPerson(prompt: Prompt, rawInput: string): MatchResult {
     const dist = damerauLevenshtein(nIn, c.key);
     const ratio = dist / maxLen;
     const ok = (dist === 1 && minLen >= 6 && ratio <= 0.20) ||
-               (dist === 2 && minLen >= 10 && ratio <= 0.20);
+               (dist === 2 && minLen >= 9 && ratio <= 0.26) ||
+               (dist === 3 && minLen >= 13 && ratio <= 0.25);
     if (!ok) continue;
     if (dist < bestDist) {
       bestDist = dist;

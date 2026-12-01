@@ -12,7 +12,8 @@
       "tier": "plankton",
       "aliases": [
         "equilateral",
-        "regular triangle"
+        "regular triangle",
+        "equiangular"
       ],
       "detail": "All three sides equal and all angles 60°."
     },
@@ -69,7 +70,8 @@
       "canonical": "45-45-90 Triangle",
       "tier": "plankton",
       "aliases": [
-        "isosceles right triangle"
+        "isosceles right triangle",
+        "right isosceles"
       ],
       "detail": "Sides in ratio 1 : 1 : √2."
     },

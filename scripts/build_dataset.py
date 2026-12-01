@@ -1571,6 +1571,52 @@ for p in PROMPTS:
             if a["tier"] == "too_clever":
                 a["tier"] = "schooler"
 
+# Apply explicit tierOverrides from swarm-additions.json (fixes theorem tier inversions like Poncelet vs Desargues)
+if swarm_path.exists():
+    swarm_ov = json.load(open(swarm_path)).get("tierOverrides", {})
+    pmap_ov = {p["id"]: p for p in PROMPTS}
+    for pid, cmap in swarm_ov.items():
+        p = pmap_ov.get(pid)
+        if not p:
+            continue
+        for a in p["answers"]:
+            if a["canonical"] in cmap:
+                a["tier"] = cmap[a["canonical"]]
+
+# Krillion Tier Pyramid Calibrator: fix inverted curated prompts where Trivial+Standard dominate (>50% of prompt)
+for p in PROMPTS:
+    if p.get("matchMode") in ("number", "person", "imo_code", "imosl_code", "usamo_code") or p.get("rule"):
+        continue
+    ans = p["answers"]
+    n = len(ans)
+    if n < 24:
+        continue
+    by_t = {t: [a for a in ans if a["tier"] == t] for t in ("plankton", "schooler", "rare", "deep_cut", "krillion")}
+    low_n = len(by_t["plankton"]) + len(by_t["schooler"])
+    if len(by_t["plankton"]) <= 8 and low_n <= int(0.50 * n) and len(by_t["rare"]) >= 5 and len(by_t["deep_cut"]) >= 4:
+        continue
+    # Smoothly shift overflow from the tail of plankton -> schooler -> rare -> deep_cut -> krillion
+    max_p = min(8, max(3, round(0.14 * n)))
+    max_s = min(30, max(7, round(0.28 * n)))
+    while len(by_t["plankton"]) > max_p:
+        item = by_t["plankton"].pop()
+        item["tier"] = "schooler"
+        by_t["schooler"].insert(0, item)
+    while len(by_t["schooler"]) > max_s:
+        item = by_t["schooler"].pop()
+        item["tier"] = "rare"
+        by_t["rare"].insert(0, item)
+    target_d = max(4, round(0.22 * n))
+    target_k = max(2, min(12, round(0.08 * n)))
+    while len(by_t["deep_cut"]) < target_d and len(by_t["rare"]) > max(5, round(0.25 * n)):
+        item = by_t["rare"].pop()
+        item["tier"] = "deep_cut"
+        by_t["deep_cut"].insert(0, item)
+    while len(by_t["krillion"]) < target_k and len(by_t["deep_cut"]) > 4:
+        item = by_t["deep_cut"].pop()
+        item["tier"] = "krillion"
+        by_t["krillion"].insert(0, item)
+
 # ---------------------------------------------------------------- assertions
 fails = []
 warns = []
@@ -1689,6 +1735,55 @@ if _overrides_path.exists():
             for _k in ("title", "scopeNote", "placeholder"):
                 if _k in _ov and isinstance(_ov[_k], str):
                     _p[_k] = _ov[_k]
+
+# Add 1 Trivial-tier (plankton) clarifying example to vague / format-sensitive prompts
+_VAGUE_PATTERNS = (
+    "slang", "meme", "lore", "tradition", "archetype", "character", "technique",
+    "strategy", "condition", "tool", "code", "abbreviation", "puzzle", "structure",
+    "statement", "feature", "bash", "invariant", "monovariant", "config", "handout",
+    "family", "way to", "culture", "trick", "fallacy", "paradox", "notation",
+    "symbol", "word", "term", "nickname", "format", "ritual", "event", "game",
+    "joke", "phrase", "quote", "mistake", "blunder", "rule", "law", "principle",
+    "object", "property", "representation", "transform", "construction", "proof",
+    "method", "approach", "heuristic", "concept", "idea", "phenomenon", "effect",
+    "camp", "journal", "publication", "media", "website", "forum", "community",
+)
+_CLEAR_PREFIXES = (
+    "name a country", "name an imo host", "name a city", "name a fields medalist",
+    "name an abel", "name a mathematician", "name a woman mathematician",
+    "name an ancient", "name a prime", "name a polygon", "name a polyhedron",
+    "name a geometric shape", "name a special kind of", "name a geometry theorem",
+    "name an algebra theorem", "name a combinatorics theorem", "name a number theory theorem",
+    "name a named inequality", "name a triangle center", "name an imo gold",
+)
+_eg_added = 0
+for _p in PROMPTS:
+    _sn = (_p.get("scopeNote") or "").strip()
+    _ph = (_p.get("placeholder") or "").strip()
+    if "e.g." in _sn.lower() or "e.g." in _ph.lower():
+        continue
+    if _p.get("answerKind") == "problem":
+        continue
+    _title_l = (_p.get("title") or "").lower()
+    if any(_title_l.startswith(pref) for pref in _CLEAR_PREFIXES):
+        continue
+    _blob = f"{_p['id']} {_title_l}".lower()
+    if not any(tok in _blob for tok in _VAGUE_PATTERNS):
+        continue
+    _plankton = [
+        a["canonical"] for a in _p.get("answers", [])
+        if a.get("tier") == "plankton"
+        and isinstance(a.get("canonical"), str)
+        and 2 <= len(a["canonical"]) <= 28
+        and "(" not in a["canonical"]
+    ]
+    if not _plankton:
+        continue
+    _ex = _plankton[0]
+    _base = _sn.rstrip(".")
+    _p["scopeNote"] = f"{_base} (e.g. {_ex})." if _base else f"e.g. {_ex}."
+    _eg_added += 1
+print(f"Added 1 Trivial clarifying example to {_eg_added} vague/format-sensitive prompts")
 
 with open(OUT / "prompts.json", "w") as f:
     json.dump(PROMPTS, f, ensure_ascii=False, separators=(",", ":"))

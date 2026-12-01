@@ -106,6 +106,10 @@
       {
         "canonical": "degen",
         "alias": "degenning"
+      },
+      {
+        "alias": "geo",
+        "canonical": "geo bash"
       }
     ],
     "olympiad-book-author": [
@@ -168,6 +172,38 @@
       {
         "canonical": "Bounding / Squeezing",
         "alias": "bound it"
+      }
+    ],
+    "geo-config-lemma": [
+      {
+        "canonical": "Barycentric Coordinates",
+        "alias": "Barycentric coords"
+      }
+    ],
+    "special-quadrilateral": [
+      {
+        "canonical": "Rhombus",
+        "alias": "lozenge"
+      },
+      {
+        "canonical": "Crossed Quadrilateral",
+        "alias": "self-crossed quad"
+      },
+      {
+        "canonical": "Crossed rectangle",
+        "alias": "rectangle crossed"
+      }
+    ],
+    "triangle-conic": [
+      {
+        "canonical": "Nine-Point Circle",
+        "alias": "Euler circle"
+      }
+    ],
+    "triangle-line-circle": [
+      {
+        "canonical": "Antiparallel",
+        "alias": "anti-parallel"
       }
     ]
   },
@@ -296,7 +332,885 @@
         "aliases": [
           "United Kingdom Mathematics Trust"
         ]
+      },
+      {
+        "canonical": "MMATHS",
+        "tier": "rare",
+        "detail": "Multi-site high school math tournament hosted simultaneously at major US universities.",
+        "aliases": [
+          "Math Majors of America Tournament"
+        ]
+      },
+      {
+        "canonical": "HMMT November",
+        "tier": "schooler",
+        "detail": "Fall Harvard-MIT Mathematics Tournament featuring General, Theme, Team, and Guts rounds.",
+        "aliases": [
+          "HMMT Nov",
+          "HMNT"
+        ]
+      },
+      {
+        "canonical": "American Masters in Mathematics",
+        "tier": "rare",
+        "detail": "Denver proof-based 4.5-hour 5-problem olympiad launched by OMEGA.",
+        "aliases": [
+          "AMM"
+        ]
+      },
+      {
+        "canonical": "OTIS Mock AIME",
+        "tier": "rare",
+        "detail": "Annual Mock AIME composed from OTIS student problem submissions.",
+        "aliases": [
+          "OIME"
+        ]
+      },
+      {
+        "canonical": "Tournament of the Towns",
+        "tier": "rare",
+        "detail": "Russian team olympiad founded 1980, held in two rounds."
+      },
+      {
+        "canonical": "Miklós Schweitzer Competition",
+        "tier": "rare",
+        "detail": "Hungarian university-level math contest, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Memorial",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, named after Schweitzer."
+      },
+      {
+        "canonical": "Miklós Schweitzer Mathematics",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Math Contest",
+        "tier": "rare",
+        "detail": "Hungarian university-level competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Olympiad",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Prize",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Award",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Medal",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Trophy",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Cup",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Challenge",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Tournament",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Open",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Invitational",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Championship",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Finals",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Qualifier",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer Series",
+        "tier": "rare",
+        "detail": "Hungarian university math competition, founded 1949."
+      },
+      {
+        "canonical": "Miklós Schweitzer League",
+        "tier": "rare",
+        "detail": "Hungarian university math contest, established 1949."
+      }
+    ],
+    "special-quadrilateral": [
+      {
+        "canonical": "Rhomboid",
+        "tier": "schooler",
+        "detail": "Parallelogram with unequal adjacent sides and no right angles",
+        "aliases": [
+          "rhomboid parallelogram"
+        ]
+      }
+    ],
+    "triangle-conic": [
+      {
+        "canonical": "Droz-Farny Circle",
+        "tier": "rare",
+        "detail": "Circle through six points from perpendicular projections on Droz-Farny lines",
+        "aliases": [
+          "Droz-Farny circles"
+        ]
+      },
+      {
+        "canonical": "Taylor Circle",
+        "tier": "rare",
+        "detail": "Circle through six projections of orthic feet onto adjacent sides",
+        "aliases": [
+          "Taylor circles"
+        ]
+      },
+      {
+        "canonical": "Lucas Circles",
+        "tier": "deep_cut",
+        "detail": "Two circles from projections of orthocenter onto cevian lines",
+        "aliases": [
+          "Lucas circle"
+        ]
+      },
+      {
+        "canonical": "Apollonius Circle",
+        "tier": "rare",
+        "detail": "Circle tangent to three given circles, classic Apollonius problem",
+        "aliases": [
+          "Apollonius circles"
+        ]
+      },
+      {
+        "canonical": "Tucker Circles",
+        "tier": "rare",
+        "detail": "Family of circles with sides antiparallel to triangle sides",
+        "aliases": [
+          "Tucker circle"
+        ]
+      },
+      {
+        "canonical": "Orthocentroidal Circle",
+        "tier": "rare",
+        "detail": "Circle with diameter joining orthocenter and centroid",
+        "aliases": [
+          "orthocentroidal circles"
+        ]
+      }
+    ],
+    "oly-slang-degen": [
+      {
+        "canonical": "James Bond",
+        "tier": "rare",
+        "detail": "Score distribution 0-0-7 on a 3-problem olympiad exam.",
+        "aliases": [
+          "007",
+          "007 score"
+        ]
+      },
+      {
+        "canonical": "0+ solution",
+        "tier": "rare",
+        "detail": "USAMO grading shorthand for a partial solution missing a main idea.",
+        "aliases": [
+          "0+",
+          "zero plus"
+        ]
+      },
+      {
+        "canonical": "7- solution",
+        "tier": "rare",
+        "detail": "USAMO grading shorthand for a complete solution with minor slips.",
+        "aliases": [
+          "7-",
+          "seven minus"
+        ]
+      },
+      {
+        "canonical": "bluffing",
+        "tier": "schooler",
+        "detail": "Writing 'clearly' or 'it is easy to see' without proving a step.",
+        "aliases": [
+          "bluff",
+          "proof by clearly"
+        ]
+      },
+      {
+        "canonical": "pocket change",
+        "tier": "deep_cut",
+        "detail": "Small partial-credit points (1s and 2s) beyond complete solves.",
+        "aliases": [
+          "pocket change points"
+        ]
+      },
+      {
+        "canonical": "geo main",
+        "tier": "schooler",
+        "detail": "Student who specializes heavily in Euclidean geometry over other subjects.",
+        "aliases": [
+          "geo mains",
+          "algebra main",
+          "combo main",
+          "nt main"
+        ]
+      },
+      {
+        "canonical": "blue cutoff",
+        "tier": "rare",
+        "detail": "Informal USAMO/MOP slang for the 11th-grade MOP invitation threshold.",
+        "aliases": [
+          "MOP color",
+          "color group"
+        ]
+      },
+      {
+        "canonical": "shout for contrib",
+        "tier": "rare",
+        "detail": "Classic AoPS blogroll phrase asking readers to comment to be added as contributors.",
+        "aliases": [
+          "contrib",
+          "contribs"
+        ]
+      },
+      {
+        "canonical": "postbanned",
+        "tier": "rare",
+        "detail": "AoPS community slang for being temporarily banned from posting on forums or blogs.",
+        "aliases": [
+          "postban"
+        ]
+      },
+      {
+        "canonical": "sillying",
+        "tier": "schooler",
+        "detail": "AoPS/contest verb for losing points to silly arithmetic or misreading mistakes.",
+        "aliases": [
+          "silly a problem"
+        ]
+      },
+      {
+        "canonical": "mocks",
+        "tier": "schooler",
+        "detail": "Self-timed practice exams (mock AMC/AIME/USAMO/IMO) logged on AoPS blogs.",
+        "aliases": [
+          "mocking",
+          "mock contest"
+        ]
+      },
+      {
+        "canonical": "unspammable",
+        "tier": "rare",
+        "detail": "Olympiad problem that resists casework/pattern-bashing and demands a real idea.",
+        "aliases": [
+          "pattern spam"
+        ]
+      },
+      {
+        "canonical": "sweeping",
+        "tier": "schooler",
+        "detail": "Solving every problem on an olympiad day; getting swept means solving none.",
+        "aliases": [
+          "getting swept"
+        ]
+      },
+      {
+        "canonical": "rooi",
+        "tier": "deep_cut",
+        "detail": "Degen slang referring to Royce Yao; also used as a verb ('rooied') for fakesolving.",
+        "aliases": [
+          "rooied"
+        ]
+      },
+      {
+        "canonical": "crush graph",
+        "tier": "rare",
+        "detail": "Directed graph of crushes in MOP/Discord degen lore, with edges called arrows.",
+        "aliases": [
+          "arrows"
+        ]
+      },
+      {
+        "canonical": "admits arrow",
+        "tier": "rare",
+        "detail": "Sending 'admits' followed by an arrow in degen Discord (never point it at yourself)."
+      },
+      {
+        "canonical": "kik",
+        "tier": "rare",
+        "detail": "Degen spelling of 'kick' ('let's kick') used to call something bad.",
+        "aliases": [
+          "let's kick",
+          "kick/ban"
+        ]
+      },
+      {
+        "canonical": "orangutan emoji",
+        "tier": "rare",
+        "detail": "Discord reaction used in degen servers for messages trying too hard to be funny.",
+        "aliases": [
+          "orangutan"
+        ]
+      },
+      {
+        "canonical": "xxooihnk rrbbfwxo",
+        "tier": "krillion",
+        "detail": "Legendary Luke Robitaille degen phrase representing a whole branch of degen."
+      },
+      {
+        "canonical": "you skissy",
+        "tier": "deep_cut",
+        "detail": "Classic 'YOU [word]' degen construction meaning you're a skissy.",
+        "aliases": [
+          "you ski",
+          "you monk"
+        ]
+      },
+      {
+        "canonical": "megaovermitting",
+        "tier": "deep_cut",
+        "detail": "Example of stacked degen prefixes (MEGA-, OVER-, UNDER-, UN-, RE-).",
+        "aliases": [
+          "overspamming"
+        ]
+      },
+      {
+        "canonical": "driving the bus",
+        "tier": "deep_cut",
+        "detail": "Cryptic MOP 2025 degen catchphrase coined by Channing."
+      },
+      {
+        "canonical": "combi piz",
+        "tier": "rare",
+        "detail": "Short for 'Combination Pizza Hut and Taco Bell', popularized at MOP 2025.",
+        "aliases": [
+          "combination pizza hut and taco bell"
+        ]
+      },
+      {
+        "canonical": "meowing",
+        "tier": "deep_cut",
+        "detail": "Degen Discord slang repeated rapidly to mean 'blah blah blah'."
+      },
+      {
+        "canonical": "mmp complex",
+        "tier": "deep_cut",
+        "detail": "Olympiad geometry complex-bashing technique debated in degen lore."
+      },
+      {
+        "canonical": "1434",
+        "tier": "rare",
+        "detail": "Degen enumeration standing for 'I lost the game' (1-4-3-4 letter counts).",
+        "aliases": [
+          "iltg"
+        ]
+      }
+    ],
+    "oly-memes-lore": [
+      {
+        "canonical": "2+2=7",
+        "tier": "deep_cut",
+        "detail": "Grader jargon for a two-part rubric where either half alone earns 2 points.",
+        "aliases": [
+          "3+5=7",
+          "1+1=7"
+        ]
+      },
+      {
+        "canonical": "organized fight",
+        "tier": "deep_cut",
+        "detail": "Evan Chen's affectionate nickname for IMO coordination between leaders and coordinators.",
+        "aliases": [
+          "IMO coordination fight"
+        ]
+      },
+      {
+        "canonical": "MOP Singing Troupe",
+        "tier": "rare",
+        "detail": "Tradition started at MOP (~2010) performing math-parody songs at closing ceremony.",
+        "aliases": [
+          "Singing Troupe",
+          "K-MOP"
+        ]
+      },
+      {
+        "canonical": "Finite Simple Group of Order Two",
+        "tier": "rare",
+        "detail": "Classic math-folk song by the Klein Four Group, a staple of MOP singing.",
+        "aliases": [
+          "Group of Order Two",
+          "Klein Four Group"
+        ]
+      },
+      {
+        "canonical": "AoPS Blogroll",
+        "tier": "schooler",
+        "detail": "The live c88 feed of student math blogs, contest recaps, and mock logs on AoPS.",
+        "aliases": [
+          "c88",
+          "blogroll"
+        ]
+      },
+      {
+        "canonical": "AoPS Emoticons",
+        "tier": "rare",
+        "detail": "Iconic custom AoPS forum/blog smileys like :coolspeak:, :thonk:, :stretcher:, and :heli:.",
+        "aliases": [
+          "coolspeak",
+          "stretcher",
+          "thonk"
+        ]
+      },
+      {
+        "canonical": "Shower Math",
+        "tier": "rare",
+        "detail": "Evan Chen's famous observation that thinking about problems in the shower predicts contest success.",
+        "aliases": [
+          "think about math in the shower",
+          "shower time"
+        ]
+      },
+      {
+        "canonical": "N >= G >= C > A >> FE",
+        "tier": "deep_cut",
+        "detail": "Evan Chen's famous subject-preference meme ranking NT/Geo/Combo far above functional equations.",
+        "aliases": [
+          "Evan Chen subject ranking"
+        ]
+      },
+      {
+        "canonical": "384 / 385",
+        "tier": "deep_cut",
+        "detail": "Notorious off-by-one AIME meme from 2024 AIME I P12."
+      },
+      {
+        "canonical": "187",
+        "tier": "deep_cut",
+        "detail": "Classic old AIME silly meme number in olympiad Discord lore."
+      },
+      {
+        "canonical": "21 (dos uno)",
+        "tier": "deep_cut",
+        "detail": "Homophone of 'those who know' and Oron's USAMO 2025 score in MOP degen lore."
+      },
+      {
+        "canonical": "67 (MOP 2025)",
+        "tier": "deep_cut",
+        "detail": "All-in 6-7 offsuit poker meme at MOP 2025.",
+        "aliases": [
+          "67 offsuit"
+        ]
+      },
+      {
+        "canonical": "xxooihnk rrbbfwxo",
+        "tier": "krillion",
+        "detail": "Luke Robitaille's legendary degen phrase from the MOP Discord ecosystem."
+      },
+      {
+        "canonical": "MIT Mystery Hunt",
+        "tier": "rare",
+        "detail": "Massive January MIT puzzle hunt heavily populated by IMO/MOP alumni teams.",
+        "aliases": [
+          "Mystery Hunt"
+        ]
+      },
+      {
+        "canonical": "Teammate Hunt",
+        "tier": "deep_cut",
+        "detail": "Annual online puzzle hunt written by Evan Chen and olympiad-alumni teammates."
+      },
+      {
+        "canonical": "Twitch Solves ISL",
+        "tier": "deep_cut",
+        "detail": "Evan Chen's Twitch livestream series solving IMO Shortlist problems live."
+      },
+      {
+        "canonical": "OPAL Hunt",
+        "tier": "deep_cut",
+        "detail": "OTIS Puzzle Hunt organized for OTIS students and olympiad alumni."
+      },
+      {
+        "canonical": "MOHS",
+        "tier": "rare",
+        "detail": "Evan Chen's Mock Olympiad Hardness Scale rating problems from 0 to 60.",
+        "aliases": [
+          "Mock Olympiad Hardness Scale"
+        ]
+      },
+      {
+        "canonical": "One McNugget Per Point",
+        "tier": "deep_cut",
+        "detail": "USA IMO team tradition of ordering Chicken McNuggets matching their team score.",
+        "aliases": [
+          "Chicken McNuggets"
+        ]
+      }
+    ],
+    "camp-games": [
+      {
+        "canonical": "Live-Action Mafia",
+        "tier": "rare",
+        "detail": "Camp-wide real-time version of Mafia famously played at MOP.",
+        "aliases": [
+          "LA Mafia"
+        ]
+      },
+      {
+        "canonical": "Double-Elimination Fish",
+        "tier": "rare",
+        "detail": "Recurring MOP free-time tournament of the card game Literature/Fish.",
+        "aliases": [
+          "fish tournament"
+        ]
+      },
+      {
+        "canonical": "Estimathon",
+        "tier": "schooler",
+        "detail": "Jane Street team Fermi-estimation contest held on Friday nights at HMMT and math camps.",
+        "aliases": [
+          "Jane Street Estimathon"
+        ]
+      },
+      {
+        "canonical": "Integration Bee",
+        "tier": "schooler",
+        "detail": "Speed-integration knockout tournament popularized at MIT and HMMT.",
+        "aliases": [
+          "MIT Integration Bee"
+        ]
+      },
+      {
+        "canonical": "Puzzle Hunts",
+        "tier": "rare",
+        "detail": "Team puzzle-solving hunts (MIT Mystery Hunt, OPAL, Galactic) huge in olympiad circles.",
+        "aliases": [
+          "puzzle hunt",
+          "MIT Mystery Hunt"
+        ]
+      },
+      {
+        "canonical": "Jumping Chalk",
+        "tier": "rare",
+        "detail": "Drawing dotted lines rapidly on a chalkboard—classic math-camp hallway skill.",
+        "aliases": [
+          "dotted line chalk"
+        ]
+      },
+      {
+        "canonical": "Catchphrase",
+        "tier": "schooler",
+        "detail": "Word-guessing party game often played at math camps."
+      },
+      {
+        "canonical": "Wits and Wagers",
+        "tier": "rare",
+        "detail": "Trivia betting game occasionally played at math camps."
+      },
+      {
+        "canonical": "Pico Fermi Bagel",
+        "tier": "schooler",
+        "detail": "Deduction game where players guess digits with feedback."
+      },
+      {
+        "canonical": "Teammate Hunt",
+        "tier": "deep_cut",
+        "detail": "Online puzzle hunt authored by olympiad alumni and MOPpers."
+      }
+    ],
+    "australian-uk-commonwealth-olympiad": [
+      {
+        "canonical": "Mathematics Ashes",
+        "tier": "rare",
+        "detail": "Annual UK vs Australia pre-IMO friendly practice exam, modeled on cricket's Ashes.",
+        "aliases": [
+          "Math Ashes",
+          "The Ashes"
+        ]
+      },
+      {
+        "canonical": "UK Mathematical Olympiad for Girls",
+        "tier": "rare",
+        "detail": "UKMT's flagship proof olympiad paper for girls, sat each autumn.",
+        "aliases": [
+          "UK MOG"
+        ]
+      },
+      {
+        "canonical": "Mathematical Competition for Girls",
+        "tier": "deep_cut",
+        "detail": "UKMT companion competition paper to MOG, sat on the same day.",
+        "aliases": [
+          "MCG"
+        ]
+      },
+      {
+        "canonical": "BMO National Final",
+        "tier": "deep_cut",
+        "detail": "In-person London sitting of BMO2 introduced by UKMT."
+      },
+      {
+        "canonical": "A Mathematical Olympiad Primer",
+        "tier": "deep_cut",
+        "detail": "Geoff Smith's classic UKMT book of BMO1 hints and solutions."
+      },
+      {
+        "canonical": "The Mathematical Olympiad Handbook",
+        "tier": "deep_cut",
+        "detail": "Tony Gardiner's OUP book covering the first 32 British Mathematical Olympiads."
+      }
+    ],
+    "mop-otis-traditions": [
+      {
+        "canonical": "OTIS Mock AIME",
+        "tier": "rare",
+        "detail": "Annual Mock AIME composed from OTIS student problem submissions.",
+        "aliases": [
+          "OIME"
+        ]
+      },
+      {
+        "canonical": "MOP English Handout",
+        "tier": "deep_cut",
+        "detail": "Evan Chen's proof-writing style guide originally written for MOP."
+      }
+    ],
+    "math-camp-traditions": [
+      {
+        "canonical": "Nonabelian",
+        "tier": "rare",
+        "detail": "Canada/USA Mathcamp's alma mater song, closing the Talent Show every summer."
+      },
+      {
+        "canonical": "Mathcamp Qualifying Quiz",
+        "tier": "schooler",
+        "detail": "Mathcamp's open-ended, creative admission quiz replacing standard olympiad cutoffs.",
+        "aliases": [
+          "Mathcamp Admission Quiz",
+          "Qualifying Quiz"
+        ]
+      },
+      {
+        "canonical": "Mathcamp Class Blurbs",
+        "tier": "rare",
+        "detail": "Weekly course descriptions campers browse to pick their own Mathcamp schedule."
+      },
+      {
+        "canonical": "Say Yes Whenever Possible",
+        "tier": "deep_cut",
+        "detail": "Mathcamp's signature campus-life philosophy empowering student-run events."
+      }
+    ],
+    "named-olympiad-handout": [],
+    "geo-config-lemma": [
+      {
+        "canonical": "Forgotten Coaxiality Lemma",
+        "tier": "deep_cut",
+        "detail": "Classic olympiad geometry lemma proving three circles share a radical axis via power of a point / homothety.",
+        "aliases": [
+          "Forgotten Coaxiality",
+          "Coaxiality Lemma"
+        ]
+      },
+      {
+        "canonical": "250 Lemma",
+        "tier": "rare",
+        "detail": "Evan Chen's nickname for the angle-bisector/circumcircle reflection lemma (formerly Lemma 2.50 in EGMO).",
+        "aliases": [
+          "Lemma 2.50",
+          "250"
+        ]
+      },
+      {
+        "canonical": "Dumbass Lemma",
+        "tier": "deep_cut",
+        "detail": "Tongue-in-cheek AoPS name for the elementary harmonic/midpoint projection lemma."
+      },
+      {
+        "canonical": "Three Tangents Lemma",
+        "tier": "rare",
+        "detail": "Power-of-a-point / radical center lemma for three mutually tangent or tangentially linked circles."
+      },
+      {
+        "canonical": "Iran Incenter Lemma",
+        "tier": "rare",
+        "detail": "Famous IMO/Iran lemma: the Miquel/incenter projection onto the A-excenter-style bisector yields a right angle."
+      },
+      {
+        "canonical": "Mixtilinear Incircle Lemma",
+        "tier": "rare",
+        "detail": "Key properties of the A-mixtilinear incircle: touchpoint T, incenter I is midpoint of touch-chord, and harmonic bundle.",
+        "aliases": [
+          "Mixtilinear Lemma"
+        ]
+      }
+    ],
+    "geo-theorem": [
+      {
+        "canonical": "Forgotten Coaxiality Lemma",
+        "tier": "deep_cut",
+        "detail": "Classic olympiad geometry lemma proving three circles share a radical axis via power of a point / homothety.",
+        "aliases": [
+          "Forgotten Coaxiality",
+          "Coaxiality Lemma"
+        ]
+      },
+      {
+        "canonical": "250 Lemma",
+        "tier": "rare",
+        "detail": "Evan Chen's nickname for the angle-bisector/circumcircle reflection lemma (formerly Lemma 2.50 in EGMO).",
+        "aliases": [
+          "Lemma 2.50",
+          "250"
+        ]
+      },
+      {
+        "canonical": "Dumbass Lemma",
+        "tier": "deep_cut",
+        "detail": "Tongue-in-cheek AoPS name for the elementary harmonic/midpoint projection lemma."
+      },
+      {
+        "canonical": "Three Tangents Lemma",
+        "tier": "rare",
+        "detail": "Power-of-a-point / radical center lemma for three mutually tangent or tangentially linked circles."
+      },
+      {
+        "canonical": "Iran Incenter Lemma",
+        "tier": "rare",
+        "detail": "Famous IMO/Iran lemma: the Miquel/incenter projection onto the A-excenter-style bisector yields a right angle."
+      }
+    ],
+    "olympiad-geo-slang": [
+      {
+        "canonical": "Forgotten Coaxiality Lemma",
+        "tier": "deep_cut",
+        "detail": "Classic olympiad geometry lemma proving three circles share a radical axis via power of a point / homothety.",
+        "aliases": [
+          "Forgotten Coaxiality",
+          "Coaxiality Lemma"
+        ]
+      },
+      {
+        "canonical": "250 Lemma",
+        "tier": "rare",
+        "detail": "Evan Chen's nickname for the angle-bisector/circumcircle reflection lemma (formerly Lemma 2.50 in EGMO).",
+        "aliases": [
+          "Lemma 2.50",
+          "250"
+        ]
+      },
+      {
+        "canonical": "Queue Lemma",
+        "tier": "deep_cut",
+        "detail": "Olympiad geometry lemma on orthogonal circles and harmonic bundles around the incircle/circumcircle."
+      },
+      {
+        "canonical": "Dumbass Lemma",
+        "tier": "deep_cut",
+        "detail": "Tongue-in-cheek AoPS name for the elementary harmonic/midpoint projection lemma."
+      },
+      {
+        "canonical": "Three Tangents Lemma",
+        "tier": "rare",
+        "detail": "Power-of-a-point / radical center lemma for three mutually tangent or tangentially linked circles."
+      },
+      {
+        "canonical": "Mixtilinear Incircle Lemma",
+        "tier": "rare",
+        "detail": "Key properties of the A-mixtilinear incircle: touchpoint T, incenter I is midpoint of touch-chord, and harmonic bundle.",
+        "aliases": [
+          "Mixtilinear Lemma"
+        ]
       }
     ]
+  },
+  "tierOverrides": {
+    "geo-theorem": {
+      "Ptolemy's Theorem": "schooler",
+      "Ceva's Theorem": "schooler",
+      "Menelaus's Theorem": "schooler",
+      "Power of a Point": "schooler",
+      "Stewart's Theorem": "schooler",
+      "Simson Line Theorem": "schooler",
+      "Miquel's Theorem": "schooler",
+      "Pascal's Theorem": "schooler",
+      "Butterfly Theorem": "schooler",
+      "Desargues's Theorem": "schooler",
+      "Poncelet's Porism": "rare",
+      "Sqrt(bc) Inversion": "rare",
+      "Cotangent Trick": "rare"
+    },
+    "alg-theorem": {
+      "Fundamental Theorem of Algebra": "plankton",
+      "Rational Root Theorem": "schooler",
+      "Euler's Identity": "schooler",
+      "Jensen's Inequality": "schooler",
+      "Schur's Inequality": "schooler",
+      "Muirhead's Inequality": "schooler",
+      "Hölder's Inequality": "schooler",
+      "Rearrangement Inequality": "schooler",
+      "Chebyshev's Sum Inequality": "schooler",
+      "Titu's Lemma": "schooler",
+      "Newton's Inequalities": "rare",
+      "Bergström's Inequality (Titu's Lemma / Engel Form)": "rare"
+    },
+    "nt-theorem": {
+      "Wilson's Theorem": "schooler",
+      "Quadratic Reciprocity": "schooler",
+      "Lifting the Exponent Lemma": "schooler",
+      "Legendre's Formula": "schooler",
+      "Vieta Jumping": "schooler",
+      "Fermat's Last Theorem": "schooler",
+      "Zsigmondy's Theorem": "rare",
+      "Van der Waerden's Theorem": "rare",
+      "Hermite's Identity": "rare"
+    },
+    "combo-theorem": {
+      "Hall's Marriage Theorem": "schooler",
+      "Ramsey's Theorem": "schooler",
+      "Turán's Theorem": "schooler",
+      "Dilworth's Theorem": "schooler",
+      "Burnside's Lemma": "schooler",
+      "Mantel's Theorem": "schooler",
+      "Euler's Polyhedral Formula": "schooler",
+      "Averaging Argument": "schooler",
+      "Smoothing": "schooler",
+      "Sperner's Theorem": "rare"
+    },
+    "named-inequality": {
+      "Jensen's Inequality": "schooler",
+      "Schur's Inequality": "schooler",
+      "Muirhead's Inequality": "schooler",
+      "Holder's Inequality": "schooler",
+      "Titu's Lemma": "schooler",
+      "Isolated Fudging": "rare"
+    }
   }
 }

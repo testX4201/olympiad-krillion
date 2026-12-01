@@ -3,7 +3,7 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a famous unsolved problem in mathematics",
-  "scopeNote": "Well-known open problems in mathematics that remain unresolved.",
+  "scopeNote": "Genuine unsolved/open problems in mathematics (strictly still open as of 2026).",
   "placeholder": "Type an open problem…",
   "matchMode": "text",
   "sourceLabel": "Open Problems in Mathematics",
@@ -11,198 +11,458 @@
     {
       "canonical": "Riemann Hypothesis",
       "tier": "plankton",
-      "detail": "All nontrivial zeros of zeta(s) lie on Re(s) = 1/2 (Millennium Prize)."
+      "aliases": [
+        "RH"
+      ],
+      "detail": "All nontrivial zeros of zeta(s) lie on Re(s) = 1/2 (Millennium Prize problem)."
     },
     {
       "canonical": "Goldbach's Conjecture",
       "tier": "plankton",
-      "detail": "Every even integer > 2 is the sum of two primes.",
       "aliases": [
-        "Goldbach"
-      ]
+        "Goldbach",
+        "Strong Goldbach Conjecture"
+      ],
+      "detail": "Every even integer > 2 is the sum of two primes."
     },
     {
       "canonical": "Twin Prime Conjecture",
       "tier": "plankton",
-      "detail": "There are infinitely many primes p such that p + 2 is prime.",
       "aliases": [
-        "Twin primes"
-      ]
+        "Twin Primes"
+      ],
+      "detail": "There are infinitely many primes p such that p + 2 is also prime."
     },
     {
       "canonical": "Collatz Conjecture",
       "tier": "plankton",
-      "detail": "3n + 1 / n/2 always reaches 1.",
       "aliases": [
         "3n+1",
-        "Collatz"
-      ]
+        "3n+1 problem",
+        "Ulam conjecture",
+        "Kakutani's problem"
+      ],
+      "detail": "Iterating n -> n/2 (even) or 3n+1 (odd) always reaches 1."
     },
     {
       "canonical": "P vs NP",
       "tier": "plankton",
-      "detail": "Does every problem verifiable in polynomial time also have a poly-time solver?",
       "aliases": [
-        "P = NP"
-      ]
-    },
-    {
-      "canonical": "Navier-Stokes Existence and Smoothness",
-      "tier": "too_clever",
-      "detail": "Millennium Prize problem on smooth global solutions of 3D fluid equations.",
-      "aliases": [
-        "Navier-Stokes"
-      ]
-    },
-    {
-      "canonical": "Birch and Swinnerton-Dyer Conjecture",
-      "tier": "too_clever",
-      "detail": "Rank of an elliptic curve equals order of vanishing of its L-function at s = 1.",
-      "aliases": [
-        "BSD",
-        "BSD conjecture",
-        "birch and swinnerton dyer"
-      ]
-    },
-    {
-      "canonical": "Hodge Conjecture",
-      "tier": "too_clever",
-      "detail": "Millennium Prize problem linking Hodge classes and algebraic cycles."
-    },
-    {
-      "canonical": "Yang-Mills Existence and Mass Gap",
-      "tier": "too_clever",
-      "detail": "Millennium Prize problem in mathematical quantum field theory.",
-      "aliases": [
-        "Yang-Mills",
-        "yang-mills mass gap",
-        "yang mills mass gap"
-      ]
+        "P = NP",
+        "P versus NP"
+      ],
+      "detail": "Millennium Prize problem: does every problem verifiable in polynomial time have a poly-time solver?"
     },
     {
       "canonical": "Odd Perfect Numbers",
-      "tier": "schooler",
-      "detail": "Does any odd perfect number exist?",
+      "tier": "plankton",
       "aliases": [
-        "Odd perfect number",
-        "odd perfect number conjecture"
-      ]
+        "Odd Perfect Number Problem",
+        "Odd Perfect Number Conjecture"
+      ],
+      "detail": "Oldest open problem in mathematics (2,000+ years): does any odd perfect number exist?"
+    },
+    {
+      "canonical": "Navier-Stokes Existence and Smoothness",
+      "tier": "schooler",
+      "aliases": [
+        "Navier-Stokes",
+        "Navier-Stokes equations"
+      ],
+      "detail": "Millennium Prize problem on global smooth solutions of the 3D incompressible Navier-Stokes equations."
+    },
+    {
+      "canonical": "Birch and Swinnerton-Dyer Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "BSD",
+        "BSD conjecture"
+      ],
+      "detail": "Millennium Prize problem equating an elliptic curve's rank to its L-function's vanishing order at s=1."
+    },
+    {
+      "canonical": "Hodge Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "Hodge"
+      ],
+      "detail": "Millennium Prize problem linking Hodge classes and algebraic cycles on projective varieties."
+    },
+    {
+      "canonical": "Yang-Mills Existence and Mass Gap",
+      "tier": "schooler",
+      "aliases": [
+        "Yang-Mills",
+        "Mass Gap"
+      ],
+      "detail": "Millennium Prize problem on mathematically rigorous 4D quantum Yang-Mills theory with positive mass gap."
     },
     {
       "canonical": "Legendre's Conjecture",
       "tier": "schooler",
-      "detail": "Is there always a prime between n^2 and (n+1)^2?"
+      "aliases": [
+        "Legendre conjecture"
+      ],
+      "detail": "There is always at least one prime between n^2 and (n+1)^2 for every positive integer n."
     },
     {
       "canonical": "Inscribed Square Problem",
       "tier": "schooler",
-      "detail": "Toeplitz's conjecture: does every Jordan curve contain the four vertices of a square?",
       "aliases": [
-        "Toeplitz conjecture"
-      ]
+        "Toeplitz's Conjecture",
+        "Square Peg Problem"
+      ],
+      "detail": "Does every simple closed plane curve contain all four vertices of some square?"
     },
     {
       "canonical": "Hadwiger-Nelson Problem",
       "tier": "schooler",
-      "detail": "Chromatic number of the unit-distance graph of R^2 (currently 5, 6, or 7)."
+      "aliases": [
+        "Chromatic Number of the Plane"
+      ],
+      "detail": "Exact chromatic number of the unit-distance graph of R^2 (currently known to be 5, 6, or 7)."
     },
     {
       "canonical": "Landau's Problems",
       "tier": "schooler",
-      "detail": "Four 1912 prime problems (Goldbach, Twin Primes, Legendre, n^2 + 1 primes).",
       "aliases": [
-        "n^2 + 1 primes"
-      ]
+        "Landau problems"
+      ],
+      "detail": "Four famous 1912 prime problems (Goldbach, Twin Primes, Legendre, primes of the form n^2 + 1), all still open."
+    },
+    {
+      "canonical": "abc Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "Oesterlé-Masser conjecture"
+      ],
+      "detail": "Bounds c in terms of rad(abc) for coprime a + b = c; remains widely regarded as open in the math community."
+    },
+    {
+      "canonical": "Smooth 4D Poincaré Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "Exotic 4-sphere",
+        "4D Smooth Poincaré"
+      ],
+      "detail": "Does the 4-sphere S^4 admit an exotic smooth structure? Last unresolved dimension of the smooth Poincaré conjecture."
+    },
+    {
+      "canonical": "Inverse Galois Problem",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Does every finite group appear as the Galois group of some Galois extension of Q?"
+    },
+    {
+      "canonical": "Unique Games Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "UGC"
+      ],
+      "detail": "Subhash Khot's central open conjecture in hardness of approximation and theoretical computer science."
+    },
+    {
+      "canonical": "Kissing Number Problem",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Maximum number of non-overlapping unit spheres touching a central unit sphere in dimension d (open for d >= 5 except 8, 24)."
     },
     {
       "canonical": "Lonely Runner Conjecture",
       "tier": "rare",
-      "detail": "k runners at distinct speeds on a unit circle: each gets distance >= 1/k from all others."
+      "aliases": [
+        "Lonely Runner"
+      ],
+      "detail": "k runners at distinct speeds on a unit circle: each gets distance >= 1/k from all others (open for k >= 8)."
     },
     {
       "canonical": "Erdős-Straus Conjecture",
       "tier": "rare",
-      "detail": "4/n = 1/x + 1/y + 1/z in positive integers for all n >= 2.",
       "aliases": [
         "Erdos-Straus"
-      ]
+      ],
+      "detail": "4/n = 1/x + 1/y + 1/z has positive integer solutions for every integer n >= 2."
     },
     {
       "canonical": "Brocard's Problem",
       "tier": "rare",
-      "detail": "Are (4,5), (5,11), (7,71) the only integer solutions to n! + 1 = m^2?"
+      "aliases": [
+        "Brocard problem"
+      ],
+      "detail": "Are (4,5), (5,11), and (7,71) the only positive integer solutions to n! + 1 = m^2?"
     },
     {
       "canonical": "Singmaster's Conjecture",
       "tier": "rare",
-      "detail": "Is there a finite upper bound on how many times an integer > 1 appears in Pascal's triangle?"
+      "aliases": [
+        "Singmaster conjecture"
+      ],
+      "detail": "Is there a finite upper bound on how many times any integer > 1 appears in Pascal's triangle?"
+    },
+    {
+      "canonical": "Hadwiger's Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Hadwiger conjecture"
+      ],
+      "detail": "Every k-chromatic graph contains K_k as a graph minor (open for k >= 7)."
+    },
+    {
+      "canonical": "Beal's Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Beal conjecture"
+      ],
+      "detail": "If A^x + B^y = C^z with x,y,z > 2, must A, B, C share a common prime factor?"
+    },
+    {
+      "canonical": "Union-Closed Sets Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Frankl's Conjecture"
+      ],
+      "detail": "In any finite union-closed family of sets, some element lies in at least 50% of the sets (proved for 38% in 2022)."
+    },
+    {
+      "canonical": "Kakeya Conjecture (d >= 4)",
+      "tier": "rare",
+      "aliases": [
+        "Kakeya Conjecture",
+        "Higher-Dimensional Kakeya"
+      ],
+      "detail": "Every Besicovitch set in R^d has Hausdorff dimension d (proved in 3D by Wang-Zahl in 2025; open for d >= 4)."
+    },
+    {
+      "canonical": "Polignac's Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Polignac conjecture"
+      ],
+      "detail": "Every positive even integer 2k is the difference of two consecutive primes infinitely often."
+    },
+    {
+      "canonical": "Bunyakovsky Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Bunyakovsky"
+      ],
+      "detail": "Irreducible polynomials with positive leading coeff and no fixed divisor take infinitely many prime values."
+    },
+    {
+      "canonical": "Bateman-Horn Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Bateman-Horn"
+      ],
+      "detail": "Quantitative asymptotic density for simultaneous prime values of irreducible integer polynomials."
+    },
+    {
+      "canonical": "Cramér's Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Cramer's conjecture"
+      ],
+      "detail": "Consecutive prime gaps satisfy p_{n+1} - p_n = O((log p_n)^2)."
+    },
+    {
+      "canonical": "Artin's Conjecture on Primitive Roots",
+      "tier": "rare",
+      "aliases": [
+        "Artin's conjecture"
+      ],
+      "detail": "Every non-square integer a != -1 is a primitive root modulo infinitely many primes (proved under GRH)."
+    },
+    {
+      "canonical": "Jacobian Conjecture",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Every polynomial map C^n -> C^n with nonzero constant Jacobian determinant has a polynomial inverse."
+    },
+    {
+      "canonical": "Graceful Tree Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Ringel-Kotzig Conjecture"
+      ],
+      "detail": "Every finite tree admits a graceful vertex labeling."
+    },
+    {
+      "canonical": "Rota's Basis Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Rota basis conjecture"
+      ],
+      "detail": "Given n bases of a rank-n matroid, they can be rearranged into n disjoint transversal bases."
+    },
+    {
+      "canonical": "Littlewood Conjecture",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "For all reals alpha, beta, lim inf n * ||n*alpha|| * ||n*beta|| = 0."
+    },
+    {
+      "canonical": "Erdős-Hajnal Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Erdos-Hajnal"
+      ],
+      "detail": "Graphs omitting a fixed induced subgraph H have a clique or independent set of polynomial size n^c."
     },
     {
       "canonical": "Schanuel's Conjecture",
       "tier": "deep_cut",
-      "detail": "Deep transcendence conjecture implying algebraic independence of e and pi."
+      "aliases": [
+        "Schanuel conjecture"
+      ],
+      "detail": "Transcendence degree of z_1..z_n and e^{z_1}..e^{z_n} is >= n for Q-linearly independent complex z_i."
     },
     {
       "canonical": "Lehmer's Totient Problem",
       "tier": "deep_cut",
-      "detail": "Is there a composite n such that phi(n) divides n - 1?"
-    },
-    {
-      "canonical": "Chromatic Number of the Plane",
-      "tier": "deep_cut",
-      "detail": "Same open question as Hadwiger-Nelson; or Hadwiger's conjecture on K_t minors."
-    },
-    {
-      "canonical": "Hadwiger's Conjecture",
-      "tier": "deep_cut",
-      "detail": "Every k-chromatic graph contains K_k as a minor."
-    },
-    {
-      "canonical": "Beal's Conjecture",
-      "tier": "deep_cut",
-      "detail": "If A^x + B^y = C^z with x,y,z > 2, must A, B, C share a prime factor?"
-    },
-    {
-      "canonical": "Union-Closed Sets Conjecture",
-      "tier": "krillion",
-      "detail": "Frankl's conjecture: in a finite union-closed family, some element lies in >= half the sets.",
       "aliases": [
-        "Frankl's conjecture"
-      ]
+        "Lehmer totient"
+      ],
+      "detail": "Is there any composite integer n such that phi(n) divides n - 1?"
+    },
+    {
+      "canonical": "Lehmer's Mahler Measure Problem",
+      "tier": "deep_cut",
+      "aliases": [
+        "Lehmer's conjecture"
+      ],
+      "detail": "Is there a constant c > 1 below which no non-cyclotomic integer polynomial has Mahler measure?"
+    },
+    {
+      "canonical": "Erdős-Moser Equation",
+      "tier": "deep_cut",
+      "aliases": [
+        "Erdos-Moser conjecture"
+      ],
+      "detail": "Is 1^1 + 2^1 = 3^1 the only positive integer solution to 1^k + 2^k + ... + (m-1)^k = m^k?"
+    },
+    {
+      "canonical": "Pillai's Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "Pillai conjecture"
+      ],
+      "detail": "For every k >= 1, the equation a^x - b^y = k has only finitely many solutions in perfect powers."
+    },
+    {
+      "canonical": "Oppermann's Conjecture",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "There is always a prime between n^2 and n(n+1), and between n(n+1) and (n+1)^2."
+    },
+    {
+      "canonical": "Andrica's Conjecture",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "sqrt(p_{n+1}) - sqrt(p_n) < 1 for all consecutive primes."
+    },
+    {
+      "canonical": "Grimm's Conjecture",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Each of n consecutive composite integers can be assigned a distinct prime divisor."
+    },
+    {
+      "canonical": "Agoh-Giuga Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "Giuga's Conjecture"
+      ],
+      "detail": "n is prime iff sum_{k=1}^{n-1} k^{n-1} = -1 mod n."
+    },
+    {
+      "canonical": "Elliott-Halberstam Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "Elliott-Halberstam"
+      ],
+      "detail": "Strengthening of Bombieri-Vinogradov on primes in arithmetic progressions up to level of distribution 1."
+    },
+    {
+      "canonical": "Chowla's Conjecture",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Correlations of the Liouville function lambda(n+h_1)...lambda(n+h_k) average to 0."
+    },
+    {
+      "canonical": "Sierpiński Problem",
+      "tier": "deep_cut",
+      "aliases": [
+        "Smallest Sierpinski number"
+      ],
+      "detail": "Is 78,557 the smallest odd k such that k*2^n + 1 is composite for all n >= 1? (5 candidates remain)."
+    },
+    {
+      "canonical": "Novikov Conjecture",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Higher signatures of closed manifolds are homotopy invariants (open for general discrete groups)."
+    },
+    {
+      "canonical": "Baum-Connes Conjecture",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "The assembly map from equivariant K-homology to the K-theory of the reduced group C*-algebra is an isomorphism."
     },
     {
       "canonical": "Invariant Subspace Problem",
       "tier": "krillion",
-      "detail": "Does every bounded linear operator on a separable Hilbert space have a nontrivial closed invariant subspace?"
+      "aliases": [],
+      "detail": "Does every bounded linear operator on a separable complex Hilbert space have a nontrivial closed invariant subspace?"
     },
     {
       "canonical": "Gilbreath's Conjecture",
       "tier": "krillion",
+      "aliases": [],
       "detail": "Iterated absolute differences of the prime sequence always start with 1."
     },
     {
-      "canonical": "Moving Sofa Problem",
-      "tier": "schooler",
-      "detail": "Maximum area of a 2D rigid shape that can turn a unit-width L-shaped corner (Baek 2024 preprint claims Gerver's sofa).",
+      "canonical": "Sendov's Conjecture",
+      "tier": "krillion",
       "aliases": [
-        "Sofa problem"
-      ]
-    },
-    {
-      "canonical": "abc Conjecture",
-      "tier": "rare",
-      "detail": "Deep Diophantine conjecture relating a + b = c to rad(abc).",
-      "aliases": [
-        "Oesterle-Masser conjecture"
-      ]
-    },
-    {
-      "canonical": "Odd Perfect Number Problem",
-      "tier": "plankton",
-      "aliases": [
-        "existence of odd perfect numbers"
+        "Iliev-Sendov conjecture"
       ],
-      "detail": "Oldest unsolved problem in math (2,000+ years): does ANY odd perfect number exist?!"
+      "detail": "If all roots of polynomial P lie in the closed unit disk, P' has a root within distance 1 of each root of P."
+    },
+    {
+      "canonical": "Firoozbakht's Conjecture",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "The sequence p_n^(1/n) is strictly decreasing for all n >= 1."
+    },
+    {
+      "canonical": "New Mersenne Conjecture",
+      "tier": "krillion",
+      "aliases": [
+        "Bateman-Selfridge-Wagstaff"
+      ],
+      "detail": "For odd p, if any two of (p = 2^k +- 1 or 4^k +- 3), (2^p - 1 prime), ((2^p+1)/3 prime) hold, does the third?"
+    },
+    {
+      "canonical": "Leopoldt's Conjecture",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "The p-adic regulator of a number field is nonzero (proved for abelian extensions by Brumer, open in general)."
+    },
+    {
+      "canonical": "Grothendieck-Katz p-Curvature Conjecture",
+      "tier": "krillion",
+      "aliases": [
+        "p-curvature conjecture"
+      ],
+      "detail": "An algebraic ODE has a full set of algebraic solutions iff its p-curvature vanishes for almost all primes p."
+    },
+    {
+      "canonical": "Whitehead Asphericity Conjecture",
+      "tier": "krillion",
+      "aliases": [
+        "Whitehead conjecture"
+      ],
+      "detail": "Every subcomplex of an aspherical 2-dimensional CW complex is itself aspherical."
     }
   ],
   "stripSuffixes": [

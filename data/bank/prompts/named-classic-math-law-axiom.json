@@ -272,6 +272,213 @@
         "induction"
       ],
       "detail": "Peano's fifth axiom: P(0) and (P(n) ⇒ P(n+1)) implies ∀n P(n)!"
+    },
+    {
+      "canonical": "Additive Inverse Property",
+      "tier": "rare",
+      "detail": "Every number has an additive inverse summing to zero.",
+      "aliases": [
+        "Opposite Property",
+        "Negation Property"
+      ]
+    },
+    {
+      "canonical": "Multiplicative Inverse Property",
+      "tier": "rare",
+      "detail": "Every nonzero number has a reciprocal multiplying to one.",
+      "aliases": [
+        "Reciprocal Property",
+        "Inverse of Multiplication"
+      ]
+    },
+    {
+      "canonical": "Density of Rationals",
+      "tier": "rare",
+      "detail": "Between any two real numbers lies a rational number.",
+      "aliases": [
+        "Rational Density",
+        "Dense Rationals"
+      ]
+    },
+    {
+      "canonical": "Density of Reals",
+      "tier": "rare",
+      "detail": "Between any two distinct reals lies another real number.",
+      "aliases": [
+        "Real Density",
+        "Dense Real Line"
+      ]
+    },
+    {
+      "canonical": "Law of Excluded Middle",
+      "tier": "rare",
+      "detail": "Every proposition is either true or false, with no third option.",
+      "aliases": [
+        "Tertium Non Datur",
+        "Excluded Middle"
+      ]
+    },
+    {
+      "canonical": "Law of Noncontradiction",
+      "tier": "rare",
+      "detail": "No proposition can be both true and false simultaneously.",
+      "aliases": [
+        "Principle of Noncontradiction",
+        "Noncontradiction Law"
+      ]
+    },
+    {
+      "canonical": "Law of Identity",
+      "tier": "rare",
+      "detail": "Every proposition implies itself; everything is identical to itself.",
+      "aliases": [
+        "Identity Law",
+        "Principle of Identity"
+      ]
+    },
+    {
+      "canonical": "Modus Ponens",
+      "tier": "rare",
+      "detail": "From P and P implies Q, infer Q.",
+      "aliases": [
+        "Affirming the Antecedent",
+        "Law of Detachment"
+      ]
+    },
+    {
+      "canonical": "Modus Tollens",
+      "tier": "rare",
+      "detail": "From not-Q and P implies Q, infer not-P.",
+      "aliases": [
+        "Denying the Consequent",
+        "Tollens"
+      ]
+    },
+    {
+      "canonical": "Contrapositive Law",
+      "tier": "rare",
+      "detail": "A conditional is logically equivalent to its contrapositive.",
+      "aliases": [
+        "Law of Contraposition",
+        "Contraposition"
+      ]
+    },
+    {
+      "canonical": "Syllogism Law",
+      "tier": "rare",
+      "detail": "From P implies Q and Q implies R, infer P implies R.",
+      "aliases": [
+        "Hypothetical Syllogism",
+        "Chain Argument"
+      ]
+    },
+    {
+      "canonical": "Disjunctive Syllogism",
+      "tier": "rare",
+      "detail": "From P or Q and not-P, infer Q.",
+      "aliases": [
+        "Modus Tollendo Ponens",
+        "Elimination Law"
+      ]
+    },
+    {
+      "canonical": "Conjunction Introduction",
+      "tier": "deep_cut",
+      "detail": "From P and Q separately, infer P and Q together.",
+      "aliases": [
+        "Adjunction",
+        "And-Introduction"
+      ]
+    },
+    {
+      "canonical": "Conjunction Elimination",
+      "tier": "deep_cut",
+      "detail": "From P and Q together, infer P alone or Q alone.",
+      "aliases": [
+        "Simplification",
+        "And-Elimination"
+      ]
+    },
+    {
+      "canonical": "Disjunction Introduction",
+      "tier": "deep_cut",
+      "detail": "From P alone, infer P or Q for any Q.",
+      "aliases": [
+        "Addition",
+        "Or-Introduction"
+      ]
+    },
+    {
+      "canonical": "Biconditional Introduction",
+      "tier": "deep_cut",
+      "detail": "From P implies Q and Q implies P, infer P iff Q.",
+      "aliases": [
+        "Iff-Introduction",
+        "Equivalence Introduction"
+      ]
+    },
+    {
+      "canonical": "Biconditional Elimination",
+      "tier": "deep_cut",
+      "detail": "From P iff Q, infer P implies Q or Q implies P.",
+      "aliases": [
+        "Iff-Elimination",
+        "Equivalence Elimination"
+      ]
+    },
+    {
+      "canonical": "Reductio ad Absurdum",
+      "tier": "deep_cut",
+      "detail": "Prove a statement by deriving a contradiction from its negation.",
+      "aliases": [
+        "Proof by Contradiction",
+        "Indirect Proof"
+      ]
+    },
+    {
+      "canonical": "Consequentia Mirabilis",
+      "tier": "krillion",
+      "detail": "From not-P implies P, infer P; a classical tautology.",
+      "aliases": [
+        "Clavius's Law",
+        "Law of Clavius"
+      ]
+    },
+    {
+      "canonical": "Peirce's Law",
+      "tier": "krillion",
+      "detail": "The formula ((P implies Q) implies P) implies P is classically valid.",
+      "aliases": [
+        "Peirce Law",
+        "Law of Peirce"
+      ]
+    },
+    {
+      "canonical": "Duns Scotus Law",
+      "tier": "krillion",
+      "detail": "From a contradiction, any proposition follows; principle of explosion.",
+      "aliases": [
+        "Principle of Explosion",
+        "Ex Falso Quodlibet"
+      ]
+    },
+    {
+      "canonical": "Law of Importation",
+      "tier": "deep_cut",
+      "detail": "P implies (Q implies R) is equivalent to (P and Q) implies R.",
+      "aliases": [
+        "Importation",
+        "Exportation-Importation Law"
+      ]
+    },
+    {
+      "canonical": "Law of Exportation",
+      "tier": "deep_cut",
+      "detail": "(P and Q) implies R is equivalent to P implies (Q implies R).",
+      "aliases": [
+        "Exportation",
+        "Currying Law"
+      ]
     }
   ],
   "stripSuffixes": [

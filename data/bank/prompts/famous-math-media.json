@@ -210,6 +210,194 @@
         "flatland a romance of many dimensions"
       ],
       "detail": "Edwin Abbott's 1884 satirical novella about A. Square discovering the 3rd dimension!"
+    },
+    {
+      "canonical": "The Simpsons",
+      "tier": "schooler",
+      "detail": "Animated sitcom frequently featuring genuine mathematical jokes and theorems.",
+      "aliases": [
+        "Simpsons"
+      ]
+    },
+    {
+      "canonical": "Fermat's Room",
+      "tier": "rare",
+      "detail": "Spanish thriller where mathematicians solve puzzles to escape a shrinking room.",
+      "aliases": [
+        "La habitación de Fermat"
+      ]
+    },
+    {
+      "canonical": "The Theory of Everything",
+      "tier": "rare",
+      "detail": "Biopic of physicist Stephen Hawking, blending cosmology and personal struggle.",
+      "aliases": [
+        "Theory of Everything"
+      ]
+    },
+    {
+      "canonical": "Infinity",
+      "tier": "rare",
+      "detail": "1996 film about physicist Richard Feynman's life and romances.",
+      "aliases": [
+        "Infinity (1996 film)"
+      ]
+    },
+    {
+      "canonical": "The Calculus of Love",
+      "tier": "deep_cut",
+      "detail": "Short indie film dramatizing a mathematician's romantic and intellectual life."
+    },
+    {
+      "canonical": "Cube",
+      "tier": "rare",
+      "detail": "Sci-fi horror film where captives navigate a deadly mathematical maze.",
+      "aliases": [
+        "Cube (1997 film)"
+      ]
+    },
+    {
+      "canonical": "Travelling Salesman",
+      "tier": "deep_cut",
+      "detail": "Drama about mathematicians grappling with the ethical weight of P vs NP.",
+      "aliases": [
+        "Traveling Salesman"
+      ]
+    },
+    {
+      "canonical": "The Oxford Murders",
+      "tier": "rare",
+      "detail": "Murder mystery film centered on mathematical symbols and logic.",
+      "aliases": [
+        "Oxford Murders"
+      ]
+    },
+    {
+      "canonical": "Enigma",
+      "tier": "rare",
+      "detail": "Film about Bletchley Park codebreakers cracking German wartime ciphers."
+    },
+    {
+      "canonical": "PBS Infinite Series",
+      "tier": "rare",
+      "detail": "PBS Digital Studios series exploring advanced mathematical topics visually.",
+      "aliases": [
+        "Infinite Series"
+      ]
+    },
+    {
+      "canonical": "Numberphile2",
+      "tier": "deep_cut",
+      "detail": "Secondary Numberphile channel with extra footage and interviews.",
+      "aliases": [
+        "Numberphile 2"
+      ]
+    },
+    {
+      "canonical": "Tibees",
+      "tier": "rare",
+      "detail": "YouTube channel on math, physics, and exam culture by Toby Hendy.",
+      "aliases": [
+        "Toby Hendy"
+      ]
+    },
+    {
+      "canonical": "Flammable Maths",
+      "tier": "rare",
+      "detail": "YouTube channel blending rigorous calculus with comedic delivery.",
+      "aliases": [
+        "FlammableMaths"
+      ]
+    },
+    {
+      "canonical": "Papa Flammy",
+      "tier": "deep_cut",
+      "detail": "Persona behind Flammable Maths, known for meme-heavy calculus videos.",
+      "aliases": [
+        "Flammy"
+      ]
+    },
+    {
+      "canonical": "Dr. Peyam",
+      "tier": "rare",
+      "detail": "YouTube mathematician covering analysis, calculus, and contest problems.",
+      "aliases": [
+        "Peyam"
+      ]
+    },
+    {
+      "canonical": "Welch Labs",
+      "tier": "rare",
+      "detail": "Channel explaining machine learning and math through visual storytelling."
+    },
+    {
+      "canonical": "Looking Glass Universe",
+      "tier": "deep_cut",
+      "detail": "Channel on physics and math by quantum researcher Mithuna Yoganathan.",
+      "aliases": [
+        "Looking Glass"
+      ]
+    },
+    {
+      "canonical": "Up and Atom",
+      "tier": "rare",
+      "detail": "Jade Tan-Holmes explains math and physics with clarity and humor."
+    },
+    {
+      "canonical": "Notices of the AMS",
+      "tier": "rare",
+      "detail": "American Mathematical Society's widely read expository magazine.",
+      "aliases": [
+        "Notices AMS"
+      ]
+    },
+    {
+      "canonical": "Mathematics Magazine",
+      "tier": "rare",
+      "detail": "MAA journal of expository articles accessible to undergraduates.",
+      "aliases": [
+        "Math Magazine"
+      ]
+    },
+    {
+      "canonical": "Journal of the AMS",
+      "tier": "rare",
+      "detail": "American Mathematical Society's flagship research journal.",
+      "aliases": [
+        "JAMS"
+      ]
+    },
+    {
+      "canonical": "Inventiones Mathematicae",
+      "tier": "deep_cut",
+      "detail": "Prestigious research journal publishing major advances in pure mathematics.",
+      "aliases": [
+        "Inventiones"
+      ]
+    },
+    {
+      "canonical": "The Mathematical Gazette",
+      "tier": "deep_cut",
+      "detail": "Mathematical Association journal for teachers and students since 1894.",
+      "aliases": [
+        "Math Gazette"
+      ]
+    },
+    {
+      "canonical": "Plus Magazine",
+      "tier": "rare",
+      "detail": "Online magazine making mathematics accessible to general audiences.",
+      "aliases": [
+        "Plus"
+      ]
+    },
+    {
+      "canonical": "The Number Devil",
+      "tier": "deep_cut",
+      "detail": "Illustrated book introducing number theory through dream adventures.",
+      "aliases": [
+        "Number Devil"
+      ]
     }
   ]
 }

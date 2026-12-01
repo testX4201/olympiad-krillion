@@ -1,7 +1,7 @@
 {
   "id": "named-famous-math-conjecture-proved",
   "title": "Name a famous math conjecture that was eventually PROVED",
-  "scopeNote": "Historic conjectures that became theorems.",
+  "scopeNote": "Famous conjectures that were eventually PROVED (not disproved, not still open).",
   "placeholder": "Type a conjecture name…",
   "pack": "theorems",
   "dailySlot": "theory",
@@ -11,25 +11,25 @@
       "canonical": "Fermat's Last Theorem",
       "tier": "plankton",
       "aliases": [
-        "flt",
-        "fermat's conjecture"
+        "FLT",
+        "Fermat's conjecture"
       ],
-      "detail": "Proved by Andrew Wiles (with Richard Taylor) in 1994 after 358 years!"
+      "detail": "Proved by Andrew Wiles (with Richard Taylor) in 1994 after 358 years."
     },
     {
       "canonical": "Poincaré Conjecture",
       "tier": "plankton",
       "aliases": [
-        "poincare conjecture"
+        "Poincare Conjecture"
       ],
-      "detail": "Only Millennium Prize Problem solved so far — proved by Grigori Perelman (2002–2003)."
+      "detail": "Only solved Millennium Prize Problem — proved by Grigori Perelman (2003)."
     },
     {
       "canonical": "Four Color Theorem",
       "tier": "plankton",
       "aliases": [
-        "four color conjecture",
-        "4 color theorem"
+        "Four Color Conjecture",
+        "4 Color Theorem"
       ],
       "detail": "Every planar map is 4-colorable — proved by Appel & Haken in 1976."
     },
@@ -37,48 +37,46 @@
       "canonical": "Prime Number Theorem",
       "tier": "plankton",
       "aliases": [
-        "pnt"
+        "PNT"
       ],
-      "detail": "π(x) ~ x / ln x — conjectured by Gauss & Legendre, proved independently by Hadamard and de la Vallée Poussin (1896)."
+      "detail": "pi(x) ~ x / ln x — conjectured by Gauss & Legendre, proved by Hadamard & de la Vallée Poussin (1896)."
     },
     {
       "canonical": "Kepler Conjecture",
-      "tier": "too_clever",
-      "aliases": [
-        "sphere packing 3d"
-      ],
-      "detail": "Cannonball packing has max density π/(3√2) ≈ 74.05% — proved by Thomas Hales (1998, formally verified 2014)."
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Densest 3D sphere packing has density pi/(3*sqrt(2)) — proved by Thomas Hales (1998, formally verified 2014)."
     },
     {
       "canonical": "Bertrand's Postulate",
-      "tier": "too_clever",
+      "tier": "schooler",
       "aliases": [
-        "bertrand-chebyshev theorem"
+        "Bertrand-Chebyshev Theorem"
       ],
-      "detail": "Always a prime between n and 2n — proved by Chebyshev (1850) and famously in 1 page by Erdős at age 19!"
+      "detail": "Always a prime between n and 2n — proved by Chebyshev (1850) and famously by Erdős (1932)."
     },
     {
       "canonical": "Catalan's Conjecture",
-      "tier": "too_clever",
+      "tier": "schooler",
       "aliases": [
-        "mihailescu's theorem"
+        "Mihailescu's Theorem"
       ],
-      "detail": "8 and 9 are the only consecutive perfect powers — proved by Preda Mihăilescu in 2002!"
+      "detail": "8 and 9 are the only consecutive perfect powers — proved by Preda Mihăilescu (2002)."
     },
     {
       "canonical": "Weak Goldbach Conjecture",
-      "tier": "too_clever",
+      "tier": "schooler",
       "aliases": [
-        "ternary goldbach conjecture",
-        "odd goldbach"
+        "Ternary Goldbach Conjecture",
+        "Odd Goldbach Conjecture"
       ],
       "detail": "Every odd integer > 5 is a sum of 3 primes — proved by Harald Helfgott in 2013."
     },
     {
       "canonical": "Green-Tao Theorem",
-      "tier": "too_clever",
+      "tier": "schooler",
       "aliases": [
-        "primes in arithmetic progression"
+        "Erdos-Turan for primes"
       ],
       "detail": "The primes contain arbitrarily long arithmetic progressions (Ben Green & Terence Tao, 2004)."
     },
@@ -86,8 +84,7 @@
       "canonical": "Szemerédi's Theorem",
       "tier": "schooler",
       "aliases": [
-        "erdos-turan density conjecture",
-        "szemeredi's theorem"
+        "Erdos-Turan conjecture on APs"
       ],
       "detail": "Any subset of N with positive upper density contains arbitrarily long arithmetic progressions (1975)."
     },
@@ -95,175 +92,327 @@
       "canonical": "Taniyama-Shimura Conjecture",
       "tier": "schooler",
       "aliases": [
-        "modularity theorem",
-        "shimura-taniyama"
+        "Modularity Theorem"
       ],
-      "detail": "Every rational elliptic curve is modular — Wiles's proof of the semistable case implied FLT!"
+      "detail": "Every rational elliptic curve is modular — proved by Wiles (semistable) and Breuil-Conrad-Diamond-Taylor (2001)."
     },
     {
       "canonical": "Mordell Conjecture",
       "tier": "schooler",
       "aliases": [
-        "faltings's theorem"
+        "Faltings's Theorem"
       ],
-      "detail": "Curves of genus ≥ 2 over Q have only finitely many rational points (Gerd Faltings, 1983)."
+      "detail": "Curves of genus >= 2 over Q have only finitely many rational points — proved by Gerd Faltings (1983)."
     },
     {
       "canonical": "Sensitivity Conjecture",
       "tier": "schooler",
-      "aliases": [
-        "hao huang's theorem"
-      ],
-      "detail": "Open for 30 years in CS/combinatorics — proved in 2 pages by Hao Huang in 2019 using a signed hypercube matrix!"
+      "aliases": [],
+      "detail": "Open for 30 years in CS/combinatorics — proved in 2 pages by Hao Huang (2019) via hypercube eigenvalues."
     },
     {
       "canonical": "Erdős Discrepancy Problem",
       "tier": "schooler",
       "aliases": [
-        "erdos discrepancy"
+        "Erdos Discrepancy"
       ],
-      "detail": "Every ±1 sequence has unbounded homogeneous AP sums — proved by Terence Tao in 2015!"
+      "detail": "Every +-1 sequence has unbounded homogeneous AP sums — proved by Terence Tao (2015)."
     },
     {
       "canonical": "Bounded Gaps Between Primes",
       "tier": "schooler",
       "aliases": [
-        "yitang zhang's theorem",
-        "maynard-tao"
+        "Zhang's Theorem",
+        "Maynard-Tao Theorem"
       ],
-      "detail": "Infinitely many prime pairs differ by ≤ 246 (Yitang Zhang 2013, Maynard-Tao/Polymath8 2014)."
+      "detail": "Infinitely many prime pairs differ by <= 246 (Yitang Zhang 2013, Maynard-Tao 2014)."
+    },
+    {
+      "canonical": "Moving Sofa Problem",
+      "tier": "schooler",
+      "aliases": [
+        "Gerver's Sofa Conjecture"
+      ],
+      "detail": "Proved by Jineon Baek in December 2024: Gerver's 18-piece sofa (~2.2195) is the unique maximum area."
+    },
+    {
+      "canonical": "3D Kakeya Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "Kakeya Conjecture in 3D"
+      ],
+      "detail": "Every Besicovitch set in R^3 has Minkowski and Hausdorff dimension 3 — proved by Hong Wang & Joshua Zahl (2025)."
+    },
+    {
+      "canonical": "Sylvester-Gallai Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "Sylvester's problem"
+      ],
+      "detail": "Any finite non-collinear set of points in the plane has a line through exactly two of them — proved by Gallai."
     },
     {
       "canonical": "Cap Set Conjecture",
       "tier": "rare",
       "aliases": [
-        "ellenberg-gijswijt theorem"
+        "Cap Set Problem"
       ],
-      "detail": "Subsets of F_3^n with no 3-term AP have size O(2.756^n) — proved via polynomial method in 2016!"
+      "detail": "Subsets of F_3^n with no 3-term AP have size O(2.756^n) — proved by Croot-Lev-Pach & Ellenberg-Gijswijt (2016)."
     },
     {
       "canonical": "Sphere Packing in 8 and 24 Dimensions",
       "tier": "rare",
       "aliases": [
-        "viazovska's theorem",
-        "e8 packing",
-        "leech lattice packing"
+        "E8 and Leech Lattice Packing"
       ],
-      "detail": "E_8 and Leech lattices are optimal packings in 8D and 24D (Maryna Viazovska et al., 2016 — Fields Medal 2022!)."
+      "detail": "E_8 and Leech lattices are optimal sphere packings in 8D and 24D — proved by Maryna Viazovska et al. (2016)."
+    },
+    {
+      "canonical": "Polynomial Freiman-Ruzsa Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "PFR",
+        "Marton's Conjecture"
+      ],
+      "detail": "Sets with small doubling in F_2^n are covered by polynomially many cosets — proved by Gowers-Green-Manners-Tao (2023)."
     },
     {
       "canonical": "Weil Conjectures",
       "tier": "rare",
-      "aliases": [
-        "riemann hypothesis over finite fields"
-      ],
-      "detail": "Analogues of the Riemann Hypothesis for varieties over finite fields — completed by Deligne in 1974."
+      "aliases": [],
+      "detail": "Analogues of the Riemann Hypothesis for varieties over finite fields — completed by Pierre Deligne (1974)."
     },
     {
       "canonical": "Bieberbach Conjecture",
       "tier": "rare",
       "aliases": [
-        "de branges's theorem"
+        "de Branges's Theorem"
       ],
-      "detail": "|a_n| ≤ n for univalent functions on the unit disk — proved by Louis de Branges in 1984."
+      "detail": "|a_n| <= n for univalent functions on the unit disk — proved by Louis de Branges (1985)."
     },
     {
       "canonical": "Strong Perfect Graph Conjecture",
       "tier": "rare",
       "aliases": [
-        "strong perfect graph theorem"
+        "Berge's Conjecture"
       ],
-      "detail": "Berge's conjecture proved by Chudnovsky, Robertson, Seymour, and Thomas (2002)."
+      "detail": "Proved by Chudnovsky, Robertson, Seymour, and Thomas (2002)."
     },
     {
       "canonical": "Kneser's Conjecture",
       "tier": "rare",
       "aliases": [
-        "lovasz-kneser theorem"
+        "Lovasz-Kneser Theorem"
       ],
-      "detail": "Chromatic number of KG(n, k) is n − 2k + 2 — proved by Lovász (1978) using Borsuk-Ulam!"
+      "detail": "Chromatic number of Kneser graph KG(n, k) is n - 2k + 2 — proved by Lovász (1978) via Borsuk-Ulam."
     },
     {
       "canonical": "Heawood Conjecture",
       "tier": "rare",
       "aliases": [
-        "ringel-youngs theorem"
+        "Ringel-Youngs Theorem"
       ],
-      "detail": "Exact chromatic number formula for surfaces of positive genus (1968)."
+      "detail": "Exact chromatic number formula for surfaces of positive genus — proved by Ringel & Youngs (1968)."
+    },
+    {
+      "canonical": "Dinitz Conjecture",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "List chromatic index of K_{n,n} is n — proved in one page by Fred Galvin (1995) via stable matchings."
+    },
+    {
+      "canonical": "Sato-Tate Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Sato-Tate Theorem"
+      ],
+      "detail": "Distribution of Frobenius traces for non-CM elliptic curves over totally real fields — proved by Taylor et al. (2008/2011)."
+    },
+    {
+      "canonical": "Geometrization Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Thurston's Geometrization Conjecture"
+      ],
+      "detail": "Every closed 3-manifold decomposes into 8 geometric pieces — proved by Grigori Perelman (2003)."
+    },
+    {
+      "canonical": "Monstrous Moonshine Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Conway-Norton Conjecture"
+      ],
+      "detail": "Links the Monster group to the modular j-function — proved by Richard Borcherds (1992, Fields Medal)."
+    },
+    {
+      "canonical": "Calabi Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "Yau's Theorem"
+      ],
+      "detail": "Existence of Ricci-flat Kähler metrics on Calabi-Yau manifolds — proved by Shing-Tung Yau (1978)."
+    },
+    {
+      "canonical": "Serre's Conjecture (Quillen-Suslin Theorem)",
+      "tier": "rare",
+      "aliases": [
+        "Quillen-Suslin Theorem"
+      ],
+      "detail": "Every finitely generated projective module over a polynomial ring k[x_1,...,x_n] is free (1976)."
+    },
+    {
+      "canonical": "Oppenheim Conjecture",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Non-degenerate indefinite irrational quadratic forms in >= 3 variables take arbitrarily small values — proved by Margulis (1987)."
+    },
+    {
+      "canonical": "Waring's Problem",
+      "tier": "rare",
+      "aliases": [
+        "Hilbert-Waring Theorem"
+      ],
+      "detail": "Every positive integer is a sum of at most g(k) k-th powers — proved by David Hilbert (1909)."
+    },
+    {
+      "canonical": "Feit-Thompson Odd Order Theorem",
+      "tier": "rare",
+      "aliases": [
+        "Burnside's Odd Order Conjecture"
+      ],
+      "detail": "Every finite group of odd order is solvable — proved by Walter Feit & John Thompson (1963)."
     },
     {
       "canonical": "Van der Waerden's Conjecture",
       "tier": "deep_cut",
-      "aliases": [
-        "permanent of doubly stochastic matrix"
-      ],
-      "detail": "Minimum permanent of an n×n doubly stochastic matrix is n!/n^n (Egorychev & Falikman, 1980)."
+      "aliases": [],
+      "detail": "Minimum permanent of an n x n doubly stochastic matrix is n!/n^n — proved by Egorychev & Falikman (1980)."
     },
     {
       "canonical": "Kadison-Singer Problem",
       "tier": "deep_cut",
-      "aliases": [
-        "marcus-spielman-srivastava",
-        "kadison-singer conjecture"
-      ],
-      "detail": "54-year-old problem solved via interlacing polynomials in 2013."
+      "aliases": [],
+      "detail": "54-year-old C*-algebra problem proved via interlacing polynomials by Marcus, Spielman & Srivastava (2013)."
     },
     {
       "canonical": "Duffin-Schaeffer Conjecture",
       "tier": "deep_cut",
-      "aliases": [
-        "koukoulopoulos-maynard"
-      ],
-      "detail": "1941 metric Diophantine approximation conjecture proved in 2019 (contributed to Maynard's 2022 Fields Medal!)."
+      "aliases": [],
+      "detail": "1941 metric Diophantine approximation conjecture proved by Dimitris Koukoulopoulos & James Maynard (2019)."
     },
     {
       "canonical": "Kahn-Kalai Conjecture",
       "tier": "deep_cut",
       "aliases": [
-        "park-pham theorem"
+        "Park-Pham Theorem"
       ],
-      "detail": "Expectation-threshold conjecture in random graphs — proved in 6 pages by Jinyoung Park & Huy Tuan Pham (2022)!"
+      "detail": "Expectation-threshold conjecture in random graphs — proved in 6 pages by Jinyoung Park & Huy Tuan Pham (2022)."
     },
     {
-      "canonical": "Keller's Conjecture",
-      "tier": "krillion",
-      "aliases": [
-        "keller tiling"
-      ],
-      "detail": "Face-sharing hypercube tiling holds up to 7D and fails in ≥ 8D — final 7D case resolved via SAT in 2020!"
+      "canonical": "Milnor Conjecture",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Conjecture in algebraic K-theory proved by Vladimir Voevodsky (1996, Fields Medal)."
     },
     {
-      "canonical": "Gaussian Correlation Inequality",
-      "tier": "krillion",
+      "canonical": "Ramanujan-Nagell Conjecture",
+      "tier": "deep_cut",
       "aliases": [
-        "royen's theorem"
+        "Ramanujan-Nagell Theorem"
       ],
-      "detail": "1950s probability conjecture proved by retired statistician Thomas Royen in 2014!"
+      "detail": "x^2 + 7 = 2^n has only five positive integer solutions — proved by Trygve Nagell (1948)."
+    },
+    {
+      "canonical": "Ramanujan-Petersson Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "Ramanujan Conjecture"
+      ],
+      "detail": "|tau(p)| <= 2 p^{11/2} for the Ramanujan tau function — proved by Pierre Deligne (1974)."
+    },
+    {
+      "canonical": "Vinogradov's Mean Value Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "Main Conjecture of Vinogradov"
+      ],
+      "detail": "Sharp decoupling bound on exponential sums — proved by Bourgain, Demeter & Guth (2015) and Wooley."
+    },
+    {
+      "canonical": "André-Oort Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "Andre-Oort Conjecture"
+      ],
+      "detail": "Subvarieties of Shimura varieties with Zariski-dense special points are special — proved in full in 2021."
+    },
+    {
+      "canonical": "Virtual Haken Conjecture",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Every closed hyperbolic 3-manifold has a finite cover that is Haken — proved by Ian Agol (2012)."
+    },
+    {
+      "canonical": "Bloch-Kato Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "Norm Residue Isomorphism Theorem"
+      ],
+      "detail": "Generalized Milnor conjecture in motivic cohomology — proved by Voevodsky & Rost (2009)."
+    },
+    {
+      "canonical": "Manin-Mumford Conjecture",
+      "tier": "deep_cut",
+      "aliases": [
+        "Raynaud's Theorem"
+      ],
+      "detail": "Curve of genus >= 2 in its Jacobian contains only finitely many torsion points — proved by Michel Raynaud (1983)."
     },
     {
       "canonical": "Geometric Langlands Conjecture",
       "tier": "krillion",
       "aliases": [
-        "gaitsgory geometric langlands"
+        "Geometric Langlands"
       ],
-      "detail": "Categorical geometric Langlands proved by Dennis Gaitsgory, Sam Raskin, and collaborators in 2024!"
+      "detail": "Categorical geometric Langlands proved by Dennis Gaitsgory, Sam Raskin, and collaborators in 2024."
     },
     {
-      "canonical": "Milnor Conjecture",
-      "tier": "deep_cut",
+      "canonical": "Gaussian Correlation Inequality",
+      "tier": "krillion",
       "aliases": [
-        "voevodsky's theorem"
+        "GCI"
       ],
-      "detail": "Conjecture in algebraic K-theory proved by Vladimir Voevodsky (1996 — Fields Medal 2002!)."
+      "detail": "1950s probability conjecture proved by retired statistician Thomas Royen in 2014."
     },
     {
-      "canonical": "Serre's Conjecture (Quillen-Suslin Theorem)",
-      "tier": "schooler",
+      "canonical": "Keller's Conjecture",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Face-sharing hypercube tiling holds up to 7D and fails in >= 8D — final 7D case proved via SAT solver (2020)."
+    },
+    {
+      "canonical": "Marden's Tameness Conjecture",
+      "tier": "krillion",
       "aliases": [
-        "serre's conjecture",
-        "quillen-suslin theorem"
+        "Tameness Theorem"
       ],
-      "detail": "Every finitely generated projective module over a polynomial ring k[x₁,…,xₙ] is free!"
+      "detail": "Every hyperbolic 3-manifold with finitely generated fundamental group is topologically tame — proved in 2004."
+    },
+    {
+      "canonical": "Ringel's Conjecture",
+      "tier": "krillion",
+      "aliases": [
+        "Ringel's Tree Packing Conjecture"
+      ],
+      "detail": "Every tree with n edges decomposes K_{2n+1} — proved for large n by Montgomery, Pokrovskiy & Sudakov (2020)."
+    },
+    {
+      "canonical": "Erdős-Faber-Lovász Conjecture",
+      "tier": "krillion",
+      "aliases": [
+        "EFL Conjecture"
+      ],
+      "detail": "Linear hypergraph coloring conjecture — proved for all sufficiently large n by Kang, Kelly, Kühn, Methuku & Osthus (2021)."
     }
   ],
   "stripSuffixes": [

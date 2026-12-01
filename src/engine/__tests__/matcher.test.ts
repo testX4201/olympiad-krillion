@@ -724,4 +724,35 @@ describe('number mode', () => {
     expect(r2.status).toBe('rejected');
     if (r2.status === 'rejected') expect(r2.hint).not.toContain('< 15');
   });
+
+  it('accepts common English first-name nicknames in person and text modes', () => {
+    const people = mkPrompt({
+      matchMode: 'person',
+      answers: [
+        ans('Alexander Gunning', 'rare'),
+        ans('Terence Tao', 'plankton'),
+      ],
+    });
+    const r1 = matchAnswer(people, 'Alex Gunning');
+    expect(r1.status).toBe('accepted');
+    if (r1.status === 'accepted') expect(r1.entry.canonical).toBe('Alexander Gunning');
+
+    const r2 = matchAnswer(people, 'Terry Tao');
+    expect(r2.status).toBe('accepted');
+    if (r2.status === 'accepted') expect(r2.entry.canonical).toBe('Terence Tao');
+  });
+
+  it('is more lenient on longer non-English names while still separating Serre vs Segre', () => {
+    const p = mkPrompt({
+      stripSuffixes: ['theorem', 'curve', 'curves'],
+      answers: [
+        ans('Lissajous Curve', 'rare'),
+        ans("Segre's Theorem", 'deep_cut'),
+        ans('Cayley-Bacharach Theorem', 'rare'),
+      ],
+    });
+    expect(matchAnswer(p, 'lisajou curve').status).toBe('accepted');
+    expect(matchAnswer(p, 'caley bacarach theorem').status).toBe('accepted');
+    expect(matchAnswer(p, "Serre's Theorem").status).not.toBe('accepted');
+  });
 });

@@ -28,7 +28,9 @@
       "tier": "plankton",
       "aliases": [
         "vieta",
-        "vietas"
+        "vietas",
+        "Sum of roots",
+        "Product of roots"
       ],
       "detail": "Relates elementary symmetric sums of roots to polynomial coefficients."
     },
@@ -79,7 +81,8 @@
       "tier": "plankton",
       "aliases": [
         "comparing degrees",
-        "leading coefficient"
+        "leading coefficient",
+        "Coefficient comparison"
       ],
       "detail": "Matching degrees and leading terms on both sides of a polynomial equation."
     },
@@ -122,7 +125,8 @@
       "tier": "schooler",
       "aliases": [
         "phi_n(x)",
-        "roots of unity polynomial"
+        "roots of unity polynomial",
+        "Cyclotomic polynomials"
       ],
       "detail": "Irreducible minimal polynomial of primitive n-th roots of unity: x^n − 1 = ∏_{d|n} Φ_d(x)."
     },
@@ -131,7 +135,8 @@
       "tier": "schooler",
       "aliases": [
         "t_n(x)",
-        "cos(n theta)"
+        "cos(n theta)",
+        "Chebyshev polynomials"
       ],
       "detail": "T_n(cos θ) = cos(nθ) — minimizes max |P(x)| on [−1, 1]!"
     },
@@ -183,7 +188,8 @@
       "canonical": "Reciprocal Polynomial",
       "tier": "schooler",
       "aliases": [
-        "palindromic polynomial"
+        "palindromic polynomial",
+        "Substitution x -> 1/x"
       ],
       "detail": "Coefficients read the same forwards and backwards — divide by x^{n/2} and substitute t = x + 1/x!"
     },
@@ -192,7 +198,8 @@
       "tier": "plankton",
       "aliases": [
         "euclidean division of polynomials",
-        "synthetic division"
+        "synthetic division",
+        "Ruffini's rule"
       ],
       "detail": "P(x) = Q(x) D(x) + R(x) with deg R < deg D."
     },
@@ -209,7 +216,8 @@
       "tier": "plankton",
       "aliases": [
         "complex conjugate roots",
-        "complex conjugate root theorem"
+        "complex conjugate root theorem",
+        "Conjugate roots"
       ],
       "detail": "Non-real roots of real polynomials always come in conjugate pairs a ± bi."
     },
@@ -267,7 +275,8 @@
       "canonical": "Reduction Modulo p Irreducibility Test",
       "tier": "schooler",
       "aliases": [
-        "reduction mod p"
+        "reduction mod p",
+        "Modulo p"
       ],
       "detail": "If P(x) mod p is irreducible in 𝔽_p[x] (with p ∤ leading coeff), then P(x) is irreducible over ℚ!"
     },

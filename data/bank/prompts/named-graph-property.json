@@ -50,7 +50,8 @@
       "detail": "Trail visiting every edge exactly once (Königsberg bridges).",
       "aliases": [
         "Eulerian circuit",
-        "Eulerian cycle"
+        "Eulerian cycle",
+        "Eulerian"
       ]
     },
     {
@@ -58,7 +59,8 @@
       "tier": "too_clever",
       "detail": "Cycle visiting every vertex exactly once.",
       "aliases": [
-        "Hamiltonian path"
+        "Hamiltonian path",
+        "Hamiltonian"
       ]
     },
     {
@@ -82,7 +84,10 @@
     {
       "canonical": "Chromatic Number",
       "tier": "schooler",
-      "detail": "Minimum number of colors needed for a proper vertex coloring."
+      "detail": "Minimum number of colors needed for a proper vertex coloring.",
+      "aliases": [
+        "Coloring"
+      ]
     },
     {
       "canonical": "Directed Acyclic Graph",
@@ -262,6 +267,73 @@
         "block graph"
       ],
       "detail": "Graph in which every biconnected component (block) is a complete clique!"
+    },
+    {
+      "canonical": "Star Graph",
+      "tier": "schooler",
+      "detail": "Tree with one central vertex adjacent to all others",
+      "aliases": [
+        "Star",
+        "K_{1,n}"
+      ]
+    },
+    {
+      "canonical": "Wheel Graph",
+      "tier": "schooler",
+      "detail": "Cycle plus a hub vertex joined to every cycle vertex",
+      "aliases": [
+        "Wheel",
+        "W_n"
+      ]
+    },
+    {
+      "canonical": "Petersen Graph",
+      "tier": "schooler",
+      "detail": "Classic 10-vertex 3-regular graph, nonplanar and hypohamiltonian",
+      "aliases": [
+        "Petersen"
+      ]
+    },
+    {
+      "canonical": "Hypercube Graph",
+      "tier": "schooler",
+      "detail": "Graph whose vertices are binary strings with Hamming-distance edges",
+      "aliases": [
+        "Hypercube",
+        "Q_n",
+        "n-cube"
+      ]
+    },
+    {
+      "canonical": "Adjacency Matrix",
+      "tier": "schooler",
+      "detail": "Square matrix recording which vertex pairs are adjacent"
+    },
+    {
+      "canonical": "Degree",
+      "tier": "schooler",
+      "detail": "Number of edges incident to a given vertex",
+      "aliases": [
+        "Vertex degree"
+      ]
+    },
+    {
+      "canonical": "Graph Isomorphism",
+      "tier": "schooler",
+      "detail": "Bijection between vertex sets preserving adjacency structure",
+      "aliases": [
+        "Isomorphism",
+        "Isomorphic graphs"
+      ]
+    },
+    {
+      "canonical": "Dual Graph",
+      "tier": "rare",
+      "detail": "Graph with a vertex per face of a plane graph",
+      "aliases": [
+        "Dual",
+        "Planar dual"
+      ]
     }
   ],
   "stripSuffixes": [

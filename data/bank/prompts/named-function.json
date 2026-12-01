@@ -82,7 +82,8 @@
       "detail": "Extends factorial: Gamma(n) = (n-1)!.",
       "aliases": [
         "Gamma",
-        "euler gamma function"
+        "euler gamma function",
+        "Gamma func"
       ]
     },
     {
@@ -98,7 +99,8 @@
       "tier": "schooler",
       "detail": "Least integer >= x.",
       "aliases": [
-        "Ceiling"
+        "Ceiling",
+        "ceil"
       ]
     },
     {
@@ -500,6 +502,33 @@
         "partition function"
       ],
       "detail": "Counts ways to write n as an unordered sum of positive integers — governed by Euler's pentagonal number theorem!"
+    },
+    {
+      "canonical": "Tangent Function",
+      "tier": "schooler",
+      "detail": "Basic trigonometric ratio sin/cos, fundamental in elementary trigonometry",
+      "aliases": [
+        "tan",
+        "tan x"
+      ]
+    },
+    {
+      "canonical": "Factorial Function",
+      "tier": "schooler",
+      "detail": "Product of integers up to n, central in combinatorics",
+      "aliases": [
+        "n!",
+        "factorial n"
+      ]
+    },
+    {
+      "canonical": "Fibonacci Function",
+      "tier": "schooler",
+      "detail": "Sequence defined by F(n)=F(n-1)+F(n-2), classic recurrence",
+      "aliases": [
+        "Fibonacci numbers",
+        "Fibonacci sequence"
+      ]
     }
   ]
 }

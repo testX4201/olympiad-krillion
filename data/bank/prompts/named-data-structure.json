@@ -224,6 +224,209 @@
         "veb tree"
       ],
       "detail": "O(log log U) predecessor/successor queries on integer universes {0, …, U−1}!"
+    },
+    {
+      "canonical": "Set",
+      "tier": "schooler",
+      "detail": "Abstract data type storing unique elements with membership queries.",
+      "aliases": [
+        "Ordered Set",
+        "Set ADT"
+      ]
+    },
+    {
+      "canonical": "Map",
+      "tier": "schooler",
+      "detail": "Abstract data type associating keys with values for lookup.",
+      "aliases": [
+        "Associative Array",
+        "Map ADT"
+      ]
+    },
+    {
+      "canonical": "Cartesian Tree",
+      "tier": "rare",
+      "detail": "Binary tree obeying heap property on values and inorder sequence on indices.",
+      "aliases": [
+        "Treap without priorities",
+        "CT"
+      ]
+    },
+    {
+      "canonical": "Interval Tree",
+      "tier": "rare",
+      "detail": "Tree structure for efficiently finding intervals overlapping a query interval.",
+      "aliases": [
+        "IT"
+      ]
+    },
+    {
+      "canonical": "Range Tree",
+      "tier": "rare",
+      "detail": "Multilevel tree for orthogonal range searching in d dimensions.",
+      "aliases": [
+        "RT"
+      ]
+    },
+    {
+      "canonical": "Finger Tree",
+      "tier": "deep_cut",
+      "detail": "Persistent sequence data structure with amortized constant-time access at ends.",
+      "aliases": [
+        "FT"
+      ]
+    },
+    {
+      "canonical": "Rope",
+      "tier": "deep_cut",
+      "detail": "Balanced tree for efficient string concatenation and substring operations.",
+      "aliases": [
+        "Cord"
+      ]
+    },
+    {
+      "canonical": "Leftist Heap",
+      "tier": "deep_cut",
+      "detail": "Mergeable heap maintaining leftist property for efficient meld operations.",
+      "aliases": [
+        "LH"
+      ]
+    },
+    {
+      "canonical": "Skew Heap",
+      "tier": "deep_cut",
+      "detail": "Self-adjusting mergeable heap with amortized logarithmic meld time.",
+      "aliases": [
+        "SH"
+      ]
+    },
+    {
+      "canonical": "Pairing Heap",
+      "tier": "deep_cut",
+      "detail": "Mergeable heap with simple structure and good amortized performance.",
+      "aliases": [
+        "PH"
+      ]
+    },
+    {
+      "canonical": "Binomial Heap",
+      "tier": "rare",
+      "detail": "Mergeable heap composed of binomial trees with logarithmic meld.",
+      "aliases": [
+        "BH"
+      ]
+    },
+    {
+      "canonical": "Suffix Automaton",
+      "tier": "rare",
+      "detail": "Minimal DFA recognizing all substrings of a given string.",
+      "aliases": [
+        "SAM"
+      ]
+    },
+    {
+      "canonical": "Aho-Corasick Automaton",
+      "tier": "rare",
+      "detail": "Trie with failure links for multi-pattern string matching.",
+      "aliases": [
+        "AC Automaton",
+        "Aho-Corasick"
+      ]
+    },
+    {
+      "canonical": "Palindromic Tree",
+      "tier": "deep_cut",
+      "detail": "Tree of palindromic substrings with suffix links for efficient queries.",
+      "aliases": [
+        "Eertree"
+      ]
+    },
+    {
+      "canonical": "Heavy-Light Decomposition",
+      "tier": "rare",
+      "detail": "Tree path decomposition enabling logarithmic path queries.",
+      "aliases": [
+        "HLD"
+      ]
+    },
+    {
+      "canonical": "Centroid Decomposition",
+      "tier": "rare",
+      "detail": "Recursive tree decomposition by centroids for path queries.",
+      "aliases": [
+        "CD"
+      ]
+    },
+    {
+      "canonical": "Euler Tour Tree",
+      "tier": "deep_cut",
+      "detail": "Dynamic tree structure using Euler tour sequences for subtree updates.",
+      "aliases": [
+        "ETT"
+      ]
+    },
+    {
+      "canonical": "Top Tree",
+      "tier": "krillion",
+      "detail": "Hierarchical tree decomposition supporting dynamic path and subtree operations.",
+      "aliases": [
+        "TT"
+      ]
+    },
+    {
+      "canonical": "Dancing Links",
+      "tier": "deep_cut",
+      "detail": "Doubly linked list technique for efficient exact cover solving.",
+      "aliases": [
+        "DLX"
+      ]
+    },
+    {
+      "canonical": "Li Chao Tree",
+      "tier": "rare",
+      "detail": "Segment tree for dynamic line insertion and point maximum queries.",
+      "aliases": [
+        "LCT"
+      ]
+    },
+    {
+      "canonical": "Merge Sort Tree",
+      "tier": "rare",
+      "detail": "Segment tree storing sorted lists for range counting queries.",
+      "aliases": [
+        "MST"
+      ]
+    },
+    {
+      "canonical": "Sqrt Decomposition",
+      "tier": "rare",
+      "detail": "Block-based array decomposition for efficient range queries and updates.",
+      "aliases": [
+        "Sqrt Decomp",
+        "Square Root Decomposition"
+      ]
+    },
+    {
+      "canonical": "Mo's Algorithm",
+      "tier": "rare",
+      "detail": "Offline query ordering technique for efficient range queries.",
+      "aliases": [
+        "Mo's",
+        "Mo Algorithm"
+      ]
+    },
+    {
+      "canonical": "Min-Max Heap",
+      "tier": "deep_cut",
+      "detail": "Double-ended priority queue supporting both min and max extraction.",
+      "aliases": [
+        "MMH"
+      ]
+    },
+    {
+      "canonical": "Soft Heap",
+      "tier": "krillion",
+      "detail": "Approximate heap with constant-time meld and delete-min operations."
     }
   ]
 }

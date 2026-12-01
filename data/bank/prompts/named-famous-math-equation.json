@@ -89,7 +89,8 @@
       "tier": "schooler",
       "aliases": [
         "harmonic equation",
-        "poisson's equation"
+        "poisson's equation",
+        "Laplace equation"
       ],
       "detail": "∇²u = 0 — defines harmonic functions."
     },
@@ -305,6 +306,48 @@
         "hamilton-jacobi"
       ],
       "detail": "First-order nonlinear PDE linking classical mechanics directly to optics and quantum wavefunctions!"
+    },
+    {
+      "canonical": "Legendre's Equation",
+      "tier": "rare",
+      "detail": "Second-order ODE arising in spherical coordinate separation",
+      "aliases": [
+        "Legendre equation",
+        "Legendre differential equation"
+      ]
+    },
+    {
+      "canonical": "Bessel's Equation",
+      "tier": "rare",
+      "detail": "Second-order ODE whose solutions are Bessel functions",
+      "aliases": [
+        "Bessel equation",
+        "Bessel differential equation"
+      ]
+    },
+    {
+      "canonical": "Chebyshev's Equation",
+      "tier": "deep_cut",
+      "detail": "Second-order ODE satisfied by Chebyshev polynomials",
+      "aliases": [
+        "Chebyshev equation"
+      ]
+    },
+    {
+      "canonical": "Hermite's Equation",
+      "tier": "deep_cut",
+      "detail": "Second-order ODE whose polynomial solutions are Hermite polynomials",
+      "aliases": [
+        "Hermite equation"
+      ]
+    },
+    {
+      "canonical": "Laguerre's Equation",
+      "tier": "deep_cut",
+      "detail": "Second-order ODE solved by Laguerre polynomials",
+      "aliases": [
+        "Laguerre equation"
+      ]
     }
   ],
   "stripSuffixes": [
