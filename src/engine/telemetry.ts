@@ -159,16 +159,12 @@ export function trackEvent(event: string, payload: Record<string, unknown> = {})
     ts: Date.now(),
   });
   try {
-    if (typeof navigator !== 'undefined' && navigator.sendBeacon) {
-      const blob = new Blob([body], { type: 'application/json' });
-      navigator.sendBeacon(`${endpoint}/api/event`, blob);
-      return;
-    }
     void fetch(`${endpoint}/api/event`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
       body,
       keepalive: true,
+      mode: 'cors',
     }).catch(() => {});
   } catch {
     /* ignore */
@@ -205,8 +201,9 @@ export async function submitBugReport(input: {
   try {
     const resp = await fetch(`${endpoint}/api/bug`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
       body: JSON.stringify(payload),
+      mode: 'cors',
     });
     if (resp.status === 403) {
       return { bugId, savedRemotely: false, blocked: true, error: 'Submissions are disabled for this account/IP.' };

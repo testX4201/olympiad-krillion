@@ -78,7 +78,7 @@ function esc(s: unknown): string {
 async function handleEvent(req: Request, env: Env, cors: Record<string, string>): Promise<Response> {
   let body: Record<string, unknown>;
   try {
-    body = (await req.json()) as Record<string, unknown>;
+    body = JSON.parse(await req.text()) as Record<string, unknown>;
   } catch {
     return jsonResp({ error: 'invalid json' }, 400, cors);
   }
@@ -144,7 +144,7 @@ async function handleEvent(req: Request, env: Env, cors: Record<string, string>)
 async function handleBug(req: Request, env: Env, cors: Record<string, string>): Promise<Response> {
   let body: Record<string, unknown>;
   try {
-    body = (await req.json()) as Record<string, unknown>;
+    body = JSON.parse(await req.text()) as Record<string, unknown>;
   } catch {
     return jsonResp({ error: 'invalid json' }, 400, cors);
   }
