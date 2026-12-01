@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+declare const __BUILD_TS__: string | undefined;
 import type { Meta, ProblemLookup, Prompt } from './engine/types';
 import { diveNumber, getDailyDive, getFeaturedClassicDive, getPackDive, getRandomDive, localToday } from './engine/daily';
 import { loadStats, recordDailyCompletion, recordDivePlayed, type KrillionStats } from './engine/storage';
@@ -52,10 +53,11 @@ export default function App() {
     if (u !== null) {
       setTargetDepth(Math.max(0, Math.min(MAX_UNITS, Number(u) || 0)));
     }
+    const bust = `v=${typeof __BUILD_TS__ !== 'undefined' ? __BUILD_TS__ : ''}`;
     Promise.all([
-      fetch('data/prompts.json').then(r => r.json()),
-      fetch('data/problem_lookup.json').then(r => r.json()),
-      fetch('data/meta.json').then(r => r.json()),
+      fetch(`data/prompts.json?${bust}`, { cache: 'no-cache' }).then(r => r.json()),
+      fetch(`data/problem_lookup.json?${bust}`, { cache: 'no-cache' }).then(r => r.json()),
+      fetch(`data/meta.json?${bust}`, { cache: 'no-cache' }).then(r => r.json()),
     ]).then(([p, l, m]) => {
       setPrompts(p);
       setLookup(l);
