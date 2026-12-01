@@ -349,6 +349,22 @@
           "HMMT Nov",
           "HMNT"
         ]
+      },
+      {
+        "canonical": "American Masters in Mathematics",
+        "tier": "rare",
+        "detail": "Denver proof-based 4.5-hour 5-problem olympiad launched by OMEGA.",
+        "aliases": [
+          "AMM"
+        ]
+      },
+      {
+        "canonical": "OTIS Mock AIME",
+        "tier": "rare",
+        "detail": "Annual Mock AIME composed from OTIS student problem submissions.",
+        "aliases": [
+          "OIME"
+        ]
       }
     ],
     "special-quadrilateral": [
@@ -717,6 +733,45 @@
         "canonical": "xxooihnk rrbbfwxo",
         "tier": "krillion",
         "detail": "Luke Robitaille's legendary degen phrase from the MOP Discord ecosystem."
+      },
+      {
+        "canonical": "MIT Mystery Hunt",
+        "tier": "rare",
+        "detail": "Massive January MIT puzzle hunt heavily populated by IMO/MOP alumni teams.",
+        "aliases": [
+          "Mystery Hunt"
+        ]
+      },
+      {
+        "canonical": "Teammate Hunt",
+        "tier": "deep_cut",
+        "detail": "Annual online puzzle hunt written by Evan Chen and olympiad-alumni teammates."
+      },
+      {
+        "canonical": "Twitch Solves ISL",
+        "tier": "deep_cut",
+        "detail": "Evan Chen's Twitch livestream series solving IMO Shortlist problems live."
+      },
+      {
+        "canonical": "OPAL Hunt",
+        "tier": "deep_cut",
+        "detail": "OTIS Puzzle Hunt organized for OTIS students and olympiad alumni."
+      },
+      {
+        "canonical": "MOHS",
+        "tier": "rare",
+        "detail": "Evan Chen's Mock Olympiad Hardness Scale rating problems from 0 to 60.",
+        "aliases": [
+          "Mock Olympiad Hardness Scale"
+        ]
+      },
+      {
+        "canonical": "One McNugget Per Point",
+        "tier": "deep_cut",
+        "detail": "USA IMO team tradition of ordering Chicken McNuggets matching their team score.",
+        "aliases": [
+          "Chicken McNuggets"
+        ]
       }
     ],
     "camp-games": [
@@ -783,7 +838,96 @@
         "canonical": "Pico Fermi Bagel",
         "tier": "schooler",
         "detail": "Deduction game where players guess digits with feedback."
+      },
+      {
+        "canonical": "Teammate Hunt",
+        "tier": "deep_cut",
+        "detail": "Online puzzle hunt authored by olympiad alumni and MOPpers."
       }
-    ]
+    ],
+    "australian-uk-commonwealth-olympiad": [
+      {
+        "canonical": "Mathematics Ashes",
+        "tier": "rare",
+        "detail": "Annual UK vs Australia pre-IMO friendly practice exam, modeled on cricket's Ashes.",
+        "aliases": [
+          "Math Ashes",
+          "The Ashes"
+        ]
+      },
+      {
+        "canonical": "UK Mathematical Olympiad for Girls",
+        "tier": "rare",
+        "detail": "UKMT's flagship proof olympiad paper for girls, sat each autumn.",
+        "aliases": [
+          "UK MOG"
+        ]
+      },
+      {
+        "canonical": "Mathematical Competition for Girls",
+        "tier": "deep_cut",
+        "detail": "UKMT companion competition paper to MOG, sat on the same day.",
+        "aliases": [
+          "MCG"
+        ]
+      },
+      {
+        "canonical": "BMO National Final",
+        "tier": "deep_cut",
+        "detail": "In-person London sitting of BMO2 introduced by UKMT."
+      },
+      {
+        "canonical": "A Mathematical Olympiad Primer",
+        "tier": "deep_cut",
+        "detail": "Geoff Smith's classic UKMT book of BMO1 hints and solutions."
+      },
+      {
+        "canonical": "The Mathematical Olympiad Handbook",
+        "tier": "deep_cut",
+        "detail": "Tony Gardiner's OUP book covering the first 32 British Mathematical Olympiads."
+      }
+    ],
+    "mop-otis-traditions": [
+      {
+        "canonical": "OTIS Mock AIME",
+        "tier": "rare",
+        "detail": "Annual Mock AIME composed from OTIS student problem submissions.",
+        "aliases": [
+          "OIME"
+        ]
+      },
+      {
+        "canonical": "MOP English Handout",
+        "tier": "deep_cut",
+        "detail": "Evan Chen's proof-writing style guide originally written for MOP."
+      }
+    ],
+    "math-camp-traditions": [
+      {
+        "canonical": "Nonabelian",
+        "tier": "rare",
+        "detail": "Canada/USA Mathcamp's alma mater song, closing the Talent Show every summer."
+      },
+      {
+        "canonical": "Mathcamp Qualifying Quiz",
+        "tier": "schooler",
+        "detail": "Mathcamp's open-ended, creative admission quiz replacing standard olympiad cutoffs.",
+        "aliases": [
+          "Mathcamp Admission Quiz",
+          "Qualifying Quiz"
+        ]
+      },
+      {
+        "canonical": "Mathcamp Class Blurbs",
+        "tier": "rare",
+        "detail": "Weekly course descriptions campers browse to pick their own Mathcamp schedule."
+      },
+      {
+        "canonical": "Say Yes Whenever Possible",
+        "tier": "deep_cut",
+        "detail": "Mathcamp's signature campus-life philosophy empowering student-run events."
+      }
+    ],
+    "named-olympiad-handout": []
   }
 }
