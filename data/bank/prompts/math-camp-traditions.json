@@ -1,0 +1,397 @@
+{
+  "id": "math-camp-traditions",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a math camp tradition, ritual, or inside culture",
+  "scopeNote": "Traditions, mottos, events, or iconic camp activities from MOP, Mathcamp, PROMYS, Ross, HCSSiM, SUMaC, SPARC, RSI, and similar math camps.",
+  "placeholder": "Your guess…",
+  "matchMode": "text",
+  "featuredClassic": false,
+  "sourceLabel": "Math camp alumni blogs & official camp histories",
+  "answers": [
+    {
+      "canonical": "Yellow Pigs Day",
+      "tier": "plankton",
+      "detail": "HCSSiM's iconic July 17 holiday celebrating the number 17 and yellow pigs.",
+      "aliases": [
+        "Yellow Pigs",
+        "17",
+        "July 17",
+        "Yellow Pig"
+      ]
+    },
+    {
+      "canonical": "MOP Color Groups",
+      "tier": "plankton",
+      "detail": "Black, Blue, Green, and Red training groups at MOP based on USAMO/USAJMO score and grade.",
+      "aliases": [
+        "Color Groups",
+        "Black Blue Green Red",
+        "MOP Colors"
+      ]
+    },
+    {
+      "canonical": "MOP T-Shirt",
+      "tier": "plankton",
+      "detail": "Iconic grey-and-black MOP shirt signed on the back by every camper and staffer.",
+      "aliases": [
+        "MOP Shirt",
+        "T-Shirt Signing"
+      ]
+    },
+    {
+      "canonical": "ELMO",
+      "tier": "plankton",
+      "detail": "MOP's student-run mock olympiad with a new humorous backronym every summer.",
+      "aliases": [
+        "ELMO Shortlist"
+      ]
+    },
+    {
+      "canonical": "TSTST",
+      "tier": "plankton",
+      "detail": "Team Selection Test Selection Test—three 3-problem days held at the end of MOP.",
+      "aliases": [
+        "Team Selection Test Selection Test"
+      ]
+    },
+    {
+      "canonical": "Daily Problem Sets",
+      "tier": "plankton",
+      "detail": "The core daily number theory problem sets handed out every morning at Ross and PROMYS.",
+      "aliases": [
+        "Problem Sets",
+        "Psets",
+        "Ross Sets",
+        "PROMYS Sets"
+      ]
+    },
+    {
+      "canonical": "Puzzle Hunt",
+      "tier": "plankton",
+      "detail": "All-camp team puzzle hunt tradition at MOP, Mathcamp, and OTIS.",
+      "aliases": [
+        "MOP Puzzle Hunt",
+        "Mathcamp Puzzle Hunt",
+        "OPAL Hunt"
+      ]
+    },
+    {
+      "canonical": "Think Deeply of Simple Things",
+      "tier": "schooler",
+      "detail": "Arnold Ross's famous motto for the Ross Mathematics Program and PROMYS.",
+      "aliases": [
+        "Ross Motto",
+        "Think Deeply"
+      ]
+    },
+    {
+      "canonical": "MOP Singing Troupe",
+      "tier": "schooler",
+      "detail": "MOP tradition started ~2010 performing math-parody songs at the closing ceremony.",
+      "aliases": [
+        "Singing Troupe",
+        "K-MOP"
+      ]
+    },
+    {
+      "canonical": "Mock IMO",
+      "tier": "schooler",
+      "detail": "Full two-day 6-problem practice IMO held at national training camps worldwide.",
+      "aliases": [
+        "Practice IMO"
+      ]
+    },
+    {
+      "canonical": "Relays",
+      "tier": "schooler",
+      "detail": "Classic team math relay competition held at Canada/USA Mathcamp and ARML.",
+      "aliases": [
+        "Mathcamp Relays",
+        "Math Relays"
+      ]
+    },
+    {
+      "canonical": "TAU (Time of Awesome Unwinding)",
+      "tier": "schooler",
+      "detail": "Canada/USA Mathcamp's daily afternoon free-time block for games, sports, and hanging out.",
+      "aliases": [
+        "TAU",
+        "Time of Awesome Unwinding"
+      ]
+    },
+    {
+      "canonical": "Weekly Class Blurbs",
+      "tier": "schooler",
+      "detail": "Mathcamp's printed weekly booklet describing every camper-selectable course.",
+      "aliases": [
+        "Class Blurbs",
+        "Blurbs"
+      ]
+    },
+    {
+      "canonical": "Exploration Labs",
+      "tier": "schooler",
+      "detail": "Faculty-guided open-ended research labs at PROMYS.",
+      "aliases": [
+        "PROMYS Exploration Labs",
+        "Research Labs"
+      ]
+    },
+    {
+      "canonical": "Rickoids",
+      "tier": "schooler",
+      "detail": "Nickname for Research Science Institute (RSI) participants, named after Admiral Rickover.",
+      "aliases": [
+        "Rickoid"
+      ]
+    },
+    {
+      "canonical": "Live-Action Mafia",
+      "tier": "schooler",
+      "detail": "Camp-wide real-time version of Mafia famously played across campus at MOP.",
+      "aliases": [
+        "LA Mafia",
+        "Mafia"
+      ]
+    },
+    {
+      "canonical": "Assassin",
+      "tier": "schooler",
+      "detail": "Week-long campus tag/elimination game played at MOP and math camps.",
+      "aliases": [
+        "Spoons Assassin",
+        "MOP Assassin"
+      ]
+    },
+    {
+      "canonical": "Estimathon",
+      "tier": "schooler",
+      "detail": "Jane Street team Fermi-estimation contest played at math camps and HMMT.",
+      "aliases": [
+        "Jane Street Estimathon"
+      ]
+    },
+    {
+      "canonical": "Integration Bee",
+      "tier": "schooler",
+      "detail": "Knockout speed-integration tournament held at camps and MIT/HMMT.",
+      "aliases": [
+        "Camp Integration Bee"
+      ]
+    },
+    {
+      "canonical": "Camp Show",
+      "tier": "schooler",
+      "detail": "End-of-summer talent and skit show at Mathcamp, PROMYS, and HCSSiM.",
+      "aliases": [
+        "Talent Show",
+        "Mathcamp Show"
+      ]
+    },
+    {
+      "canonical": "Colloquia",
+      "tier": "schooler",
+      "detail": "Daily guest lectures by visiting mathematicians at Canada/USA Mathcamp.",
+      "aliases": [
+        "Mathcamp Colloquia",
+        "Guest Lectures"
+      ]
+    },
+    {
+      "canonical": "Double-Elimination Fish",
+      "tier": "rare",
+      "detail": "Recurring MOP free-time tournament of the card game Literature/Fish.",
+      "aliases": [
+        "Fish Tournament",
+        "Literature Tournament"
+      ]
+    },
+    {
+      "canonical": "Week 5 Camper-Voted Classes",
+      "tier": "rare",
+      "detail": "Mathcamp tradition where campers vote on which classes run during the final week.",
+      "aliases": [
+        "Week 5 Classes",
+        "Camper-Voted Classes"
+      ]
+    },
+    {
+      "canonical": "Square Dancing",
+      "tier": "rare",
+      "detail": "Long-standing social dance tradition at Canada/USA Mathcamp and HCSSiM.",
+      "aliases": [
+        "Contra Dancing",
+        "Mathcamp Square Dance"
+      ]
+    },
+    {
+      "canonical": "Fermat T-Shirts",
+      "tier": "rare",
+      "detail": "Classic PROMYS camp T-shirt tradition featuring Fermat and number theory themes.",
+      "aliases": [
+        "PROMYS T-Shirt",
+        "PROMYS T-Shirts"
+      ]
+    },
+    {
+      "canonical": "Counselor Minicourses",
+      "tier": "rare",
+      "detail": "Short elective courses taught by returning counselors at PROMYS and Ross.",
+      "aliases": [
+        "Minicourses",
+        "Counselor Talks"
+      ]
+    },
+    {
+      "canonical": "Weekly Quizzes",
+      "tier": "rare",
+      "detail": "Optional wacky trivia-and-math quizzes run at Canada/USA Mathcamp.",
+      "aliases": [
+        "Mathcamp Quizzes",
+        "Quiz"
+      ]
+    },
+    {
+      "canonical": "SUMaC Final Research Projects",
+      "tier": "rare",
+      "detail": "End-of-camp mathematical research papers and presentations at SUMaC.",
+      "aliases": [
+        "SUMaC Research Project",
+        "Final Research Projects"
+      ]
+    },
+    {
+      "canonical": "RSI Symposium",
+      "tier": "rare",
+      "detail": "Final week at RSI where Rickoids present their summer research papers and talks.",
+      "aliases": [
+        "RSI Presentations",
+        "RSI Final Paper"
+      ]
+    },
+    {
+      "canonical": "SPARC Lightning Talks",
+      "tier": "rare",
+      "detail": "Short 5-minute student and staff talks on quirky topics at SPARC.",
+      "aliases": [
+        "Lightning Talks"
+      ]
+    },
+    {
+      "canonical": "OTIS Diamonds",
+      "tier": "rare",
+      "detail": "Hidden Easter eggs scattered across Evan Chen's OTIS web platform and handouts.",
+      "aliases": [
+        "Diamonds",
+        "OTIS Easter Eggs"
+      ]
+    },
+    {
+      "canonical": "Otter",
+      "tier": "rare",
+      "detail": "Official nickname for OTIS students (preferred over 'OTIS-er' in the OTIS syllabus).",
+      "aliases": [
+        "Otters",
+        "OTIS Otter"
+      ]
+    },
+    {
+      "canonical": "Jumping Chalk",
+      "tier": "rare",
+      "detail": "Rapid dotted-line chalkboard technique practiced by math campers everywhere.",
+      "aliases": [
+        "Dotted Line Chalk"
+      ]
+    },
+    {
+      "canonical": "Root and Branch Classes",
+      "tier": "deep_cut",
+      "detail": "MathILy's two-phase curriculum: foundational Root classes followed by specialized Branch classes.",
+      "aliases": [
+        "Root Class",
+        "Branch Class",
+        "Daily Gather"
+      ]
+    },
+    {
+      "canonical": "MathPath Breakout",
+      "tier": "deep_cut",
+      "detail": "Small-group elective sessions and evening math activities at MathPath.",
+      "aliases": [
+        "Breakout Sessions"
+      ]
+    },
+    {
+      "canonical": "McDonald's Victory Trip",
+      "tier": "deep_cut",
+      "detail": "US team tradition of celebrating an international olympiad win with a McDonald's run.",
+      "aliases": [
+        "McDonald's Trip"
+      ]
+    },
+    {
+      "canonical": "Noon Embargo",
+      "tier": "deep_cut",
+      "detail": "Rule banning public discussion of TSTST problems until noon Eastern on Monday.",
+      "aliases": [
+        "TSTST Embargo"
+      ]
+    },
+    {
+      "canonical": "Buffet Unlock System",
+      "tier": "deep_cut",
+      "detail": "OTIS system where new problem-set PDFs unlock progressively as you finish current units.",
+      "aliases": [
+        "OTIS Unlock",
+        "OTIS Level System"
+      ]
+    },
+    {
+      "canonical": "SPARC Self-Reflection",
+      "tier": "deep_cut",
+      "detail": "Structured quiet reflection and calibration periods built into the SPARC schedule.",
+      "aliases": [
+        "Self-Reflection Periods",
+        "Calibration Games"
+      ]
+    },
+    {
+      "canonical": "Mathcamp Bus",
+      "tier": "deep_cut",
+      "detail": "Iconic group bus rides to weekend field trips and hikes at Canada/USA Mathcamp.",
+      "aliases": [
+        "Field Trip Bus"
+      ]
+    },
+    {
+      "canonical": "17-Minute Breaks",
+      "tier": "krillion",
+      "detail": "HCSSiM's running joke of scheduling events, breaks, and counts in multiples of 17.",
+      "aliases": [
+        "Multiples of 17",
+        "Seventeen"
+      ]
+    },
+    {
+      "canonical": "Canmoo",
+      "tier": "krillion",
+      "detail": "Obscure US olympiad camp inside tradition cited alongside the McDonald's victory trip.",
+      "aliases": []
+    },
+    {
+      "canonical": "Reading Comprehension Gate",
+      "tier": "krillion",
+      "detail": "Evan Chen's notorious OTIS application check requiring nonnegative integers summing to 6.",
+      "aliases": [
+        "OTIS Reading Comprehension"
+      ]
+    },
+    {
+      "canonical": "Year of the Pig",
+      "tier": "krillion",
+      "detail": "HCSSiM blog tradition celebrating pig-themed years and 17-divisible milestones.",
+      "aliases": []
+    }
+  ]
+}

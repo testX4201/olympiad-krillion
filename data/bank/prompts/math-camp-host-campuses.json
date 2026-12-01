@@ -1,0 +1,358 @@
+{
+  "id": "math-camp-host-campuses",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a university or college that has hosted a famous math camp",
+  "scopeNote": "Past or current host campuses of MOP, Canada/USA Mathcamp, PROMYS, Ross, HCSSiM, SUMaC, RSI, AwesomeMath, MathILy, MathPath, SPARC, UKMT, or AMOC.",
+  "placeholder": "Your guess…",
+  "matchMode": "text",
+  "featuredClassic": false,
+  "sourceLabel": "Official camp archives & Wikipedia camp histories",
+  "answers": [
+    {
+      "canonical": "Carnegie Mellon University",
+      "tier": "plankton",
+      "detail": "Host campus of US MOP since 2014 in Pittsburgh, Pennsylvania.",
+      "aliases": [
+        "CMU",
+        "Carnegie Mellon"
+      ]
+    },
+    {
+      "canonical": "MIT",
+      "tier": "plankton",
+      "detail": "Host of RSI, MIT PRIMES, SPUR, and HMMT February in Cambridge, Massachusetts.",
+      "aliases": [
+        "Massachusetts Institute of Technology"
+      ]
+    },
+    {
+      "canonical": "Stanford University",
+      "tier": "plankton",
+      "detail": "Host campus of SUMaC (Stanford University Mathematics Camp) since 1995.",
+      "aliases": [
+        "Stanford"
+      ]
+    },
+    {
+      "canonical": "Boston University",
+      "tier": "plankton",
+      "detail": "Long-time host campus of PROMYS since its founding in 1989.",
+      "aliases": [
+        "BU"
+      ]
+    },
+    {
+      "canonical": "Ohio State University",
+      "tier": "plankton",
+      "detail": "Historic host campus of the Ross Mathematics Program from 1964 to 2021.",
+      "aliases": [
+        "OSU",
+        "Ohio State"
+      ]
+    },
+    {
+      "canonical": "University of Nebraska-Lincoln",
+      "tier": "schooler",
+      "detail": "Hosted MOP for over a decade (2002–2013) in Lincoln, Nebraska.",
+      "aliases": [
+        "UNL",
+        "Nebraska",
+        "University of Nebraska"
+      ]
+    },
+    {
+      "canonical": "Hampshire College",
+      "tier": "schooler",
+      "detail": "Home of HCSSiM (Hampshire College Summer Studies in Mathematics) since 1971.",
+      "aliases": [
+        "Hampshire"
+      ]
+    },
+    {
+      "canonical": "Georgetown University",
+      "tier": "schooler",
+      "detail": "Hosted US MOP in Washington, D.C. in the late 1990s and early 2000s.",
+      "aliases": [
+        "Georgetown"
+      ]
+    },
+    {
+      "canonical": "University of Oxford",
+      "tier": "schooler",
+      "detail": "Host of PROMYS Europe (Wadham College) and UKMT summer schools.",
+      "aliases": [
+        "Oxford",
+        "Oxford University",
+        "Wadham College"
+      ]
+    },
+    {
+      "canonical": "University of Cambridge",
+      "tier": "schooler",
+      "detail": "Trinity College, Cambridge hosts the UK IMO Training Camp.",
+      "aliases": [
+        "Cambridge",
+        "Trinity College Cambridge",
+        "Trinity College"
+      ]
+    },
+    {
+      "canonical": "UC Berkeley",
+      "tier": "schooler",
+      "detail": "Host of Berkeley Math Circle and past SPARC / math camp sessions.",
+      "aliases": [
+        "Berkeley",
+        "University of California Berkeley"
+      ]
+    },
+    {
+      "canonical": "Cornell University",
+      "tier": "schooler",
+      "detail": "Long-time host campus for AwesomeMath Summer Program.",
+      "aliases": [
+        "Cornell"
+      ]
+    },
+    {
+      "canonical": "University of Toronto",
+      "tier": "schooler",
+      "detail": "Past Canadian host campus of Canada/USA Mathcamp and CMO training.",
+      "aliases": [
+        "UofT",
+        "U of T"
+      ]
+    },
+    {
+      "canonical": "University of Washington",
+      "tier": "schooler",
+      "detail": "Past host campus of Canada/USA Mathcamp in Seattle.",
+      "aliases": [
+        "UW",
+        "UWash"
+      ]
+    },
+    {
+      "canonical": "University of Melbourne",
+      "tier": "schooler",
+      "detail": "Host of AMOC School of Excellence and Australian IMO training camps.",
+      "aliases": [
+        "UniMelb",
+        "Melbourne"
+      ]
+    },
+    {
+      "canonical": "Australian National University",
+      "tier": "schooler",
+      "detail": "Host of the National Mathematics Summer School (NMSS) in Canberra since 1969.",
+      "aliases": [
+        "ANU"
+      ]
+    },
+    {
+      "canonical": "United States Naval Academy",
+      "tier": "rare",
+      "detail": "Hosted US MOP in Annapolis, Maryland during the 1980s and 1990s.",
+      "aliases": [
+        "Naval Academy",
+        "USNA",
+        "Annapolis"
+      ]
+    },
+    {
+      "canonical": "United States Military Academy",
+      "tier": "rare",
+      "detail": "Hosted US MOP at West Point, New York in the late 1970s and early 1980s.",
+      "aliases": [
+        "West Point",
+        "USMA"
+      ]
+    },
+    {
+      "canonical": "Rutgers University",
+      "tier": "rare",
+      "detail": "Hosted the very first US MOP in 1974–1975 in New Brunswick, New Jersey.",
+      "aliases": [
+        "Rutgers"
+      ]
+    },
+    {
+      "canonical": "IMSA",
+      "tier": "rare",
+      "detail": "Illinois Mathematics and Science Academy hosted MOP in 1995 under Titu Andreescu.",
+      "aliases": [
+        "Illinois Mathematics and Science Academy"
+      ]
+    },
+    {
+      "canonical": "Otterbein University",
+      "tier": "rare",
+      "detail": "Current Ohio host campus of the Ross Mathematics Program (Columbus area).",
+      "aliases": [
+        "Otterbein"
+      ]
+    },
+    {
+      "canonical": "Rose-Hulman Institute of Technology",
+      "tier": "rare",
+      "detail": "Indiana host campus of the Ross Mathematics Program in Terre Haute.",
+      "aliases": [
+        "Rose-Hulman"
+      ]
+    },
+    {
+      "canonical": "University of Notre Dame",
+      "tier": "rare",
+      "detail": "Where Arnold Ross founded the precursor to the Ross Program in 1947–1963.",
+      "aliases": [
+        "Notre Dame"
+      ]
+    },
+    {
+      "canonical": "Texas State University",
+      "tier": "rare",
+      "detail": "Host campus of Mathworks Honors Summer Math Camp (HSMC) in San Marcos.",
+      "aliases": [
+        "Texas State"
+      ]
+    },
+    {
+      "canonical": "University of Texas at Dallas",
+      "tier": "rare",
+      "detail": "Long-time host campus of the AwesomeMath Summer Program.",
+      "aliases": [
+        "UT Dallas",
+        "UTD"
+      ]
+    },
+    {
+      "canonical": "Bryn Mawr College",
+      "tier": "rare",
+      "detail": "Host campus of MathILy near Philadelphia, Pennsylvania.",
+      "aliases": [
+        "Bryn Mawr"
+      ]
+    },
+    {
+      "canonical": "Mount Holyoke College",
+      "tier": "rare",
+      "detail": "Frequent host campus for Canada/USA Mathcamp and MathPath in Massachusetts.",
+      "aliases": [
+        "Mount Holyoke"
+      ]
+    },
+    {
+      "canonical": "Colby College",
+      "tier": "rare",
+      "detail": "Past host campus of Canada/USA Mathcamp in Waterville, Maine.",
+      "aliases": [
+        "Colby"
+      ]
+    },
+    {
+      "canonical": "Reed College",
+      "tier": "rare",
+      "detail": "Past host campus of Canada/USA Mathcamp in Portland, Oregon.",
+      "aliases": [
+        "Reed"
+      ]
+    },
+    {
+      "canonical": "University of Puget Sound",
+      "tier": "rare",
+      "detail": "Past host campus of Canada/USA Mathcamp in Tacoma, Washington.",
+      "aliases": [
+        "Puget Sound",
+        "UPS"
+      ]
+    },
+    {
+      "canonical": "University of British Columbia",
+      "tier": "rare",
+      "detail": "Past Canadian host campus of Canada/USA Mathcamp in Vancouver.",
+      "aliases": [
+        "UBC"
+      ]
+    },
+    {
+      "canonical": "Champlain College",
+      "tier": "deep_cut",
+      "detail": "Recent host campus of Canada/USA Mathcamp in Burlington, Vermont (2024–2026).",
+      "aliases": [
+        "Champlain"
+      ]
+    },
+    {
+      "canonical": "Lewis & Clark College",
+      "tier": "deep_cut",
+      "detail": "Past host campus of Canada/USA Mathcamp in Portland, Oregon.",
+      "aliases": [
+        "Lewis and Clark"
+      ]
+    },
+    {
+      "canonical": "Colorado College",
+      "tier": "deep_cut",
+      "detail": "Past host campus of Canada/USA Mathcamp in Colorado Springs.",
+      "aliases": []
+    },
+    {
+      "canonical": "Colorado School of Mines",
+      "tier": "deep_cut",
+      "detail": "Past host campus of Canada/USA Mathcamp in Golden, Colorado.",
+      "aliases": [
+        "Mines"
+      ]
+    },
+    {
+      "canonical": "Cal State East Bay",
+      "tier": "deep_cut",
+      "detail": "Host campus for SPARC in Hayward, California.",
+      "aliases": [
+        "CSUEB",
+        "California State University East Bay"
+      ]
+    },
+    {
+      "canonical": "UC Santa Cruz",
+      "tier": "deep_cut",
+      "detail": "Past host campus of MathPath in Santa Cruz, California.",
+      "aliases": [
+        "UCSC"
+      ]
+    },
+    {
+      "canonical": "Indian Institute of Science",
+      "tier": "deep_cut",
+      "detail": "Host campus of PROMYS India in Bengaluru.",
+      "aliases": [
+        "IISc",
+        "IISc Bangalore"
+      ]
+    },
+    {
+      "canonical": "Roger Williams University",
+      "tier": "krillion",
+      "detail": "Hosted MathPath 2004 in Bristol, Rhode Island.",
+      "aliases": [
+        "Roger Williams"
+      ]
+    },
+    {
+      "canonical": "Black Hills State University",
+      "tier": "krillion",
+      "detail": "Hosted the inaugural MathPath camps in 2002–2003 in Spearfish, South Dakota.",
+      "aliases": [
+        "Black Hills State"
+      ]
+    },
+    {
+      "canonical": "Macalester College",
+      "tier": "krillion",
+      "detail": "Past host campus of MathPath in Saint Paul, Minnesota.",
+      "aliases": [
+        "Macalester"
+      ]
+    }
+  ]
+}

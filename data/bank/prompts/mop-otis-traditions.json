@@ -253,6 +253,167 @@
         "mop assassin"
       ],
       "detail": "Camp-wide elimination game played across dorms and dining halls at math camps."
+    },
+    {
+      "canonical": "MOP Singing Troupe",
+      "tier": "schooler",
+      "detail": "Tradition started ~2010 performing math-parody songs at MOP closing ceremony.",
+      "aliases": [
+        "Singing Troupe",
+        "K-MOP"
+      ]
+    },
+    {
+      "canonical": "Live-Action Mafia",
+      "tier": "schooler",
+      "detail": "Campus-wide real-time Mafia game famously played at MOP.",
+      "aliases": [
+        "LA Mafia"
+      ]
+    },
+    {
+      "canonical": "Double-Elimination Fish",
+      "tier": "rare",
+      "detail": "Recurring MOP free-time tournament of the card game Literature/Fish.",
+      "aliases": [
+        "Fish Tournament"
+      ]
+    },
+    {
+      "canonical": "OTIS Discord Server",
+      "tier": "schooler",
+      "detail": "Active ~800-member OTIS Discord community launched around 2019.",
+      "aliases": [
+        "OTIS Discord"
+      ]
+    },
+    {
+      "canonical": "Otter",
+      "tier": "rare",
+      "detail": "Preferred nickname for OTIS students in Evan Chen's OTIS syllabus.",
+      "aliases": [
+        "Otters",
+        "OTIS Otter"
+      ]
+    },
+    {
+      "canonical": "OPAL Hunt",
+      "tier": "rare",
+      "detail": "OTIS Puzzle Hunt written by CJ Quines and OTIS staff.",
+      "aliases": [
+        "OPAL",
+        "OTIS Puzzle Hunt"
+      ]
+    },
+    {
+      "canonical": "OTIS Level System",
+      "tier": "rare",
+      "detail": "RPG-style level progression earned by completing OTIS units and problem sets.",
+      "aliases": [
+        "OTIS Levels"
+      ]
+    },
+    {
+      "canonical": "Buffet Unlock System",
+      "tier": "deep_cut",
+      "detail": "OTIS mechanism where new unit PDFs unlock progressively after finishing current ones."
+    },
+    {
+      "canonical": "OTIS GM",
+      "tier": "deep_cut",
+      "detail": "Game Master role managing OTIS grading, hints, and logistics.",
+      "aliases": [
+        "OTIS Game Master"
+      ]
+    },
+    {
+      "canonical": "Virtual MOP",
+      "tier": "rare",
+      "detail": "Remote June 2020 edition of MOP held online during COVID-19."
+    },
+    {
+      "canonical": "Noon Embargo",
+      "tier": "deep_cut",
+      "detail": "Embargo keeping TSTST problems off public forums until noon Eastern Monday.",
+      "aliases": [
+        "TSTST Embargo"
+      ]
+    },
+    {
+      "canonical": "Georgetown University",
+      "tier": "rare",
+      "detail": "Hosted US MOP in Washington, D.C. in the late 1990s and early 2000s.",
+      "aliases": [
+        "Georgetown"
+      ]
+    },
+    {
+      "canonical": "United States Naval Academy",
+      "tier": "rare",
+      "detail": "Hosted US MOP in Annapolis during the 1980s and 1990s.",
+      "aliases": [
+        "Naval Academy",
+        "USNA"
+      ]
+    },
+    {
+      "canonical": "West Point",
+      "tier": "deep_cut",
+      "detail": "Hosted US MOP in the late 1970s and early 1980s.",
+      "aliases": [
+        "USMA"
+      ]
+    },
+    {
+      "canonical": "Rutgers University",
+      "tier": "deep_cut",
+      "detail": "Hosted the inaugural US MOP in 1974–1975.",
+      "aliases": [
+        "Rutgers"
+      ]
+    },
+    {
+      "canonical": "MOPper",
+      "tier": "schooler",
+      "detail": "Standard nickname for any student attending the Mathematical Olympiad Program.",
+      "aliases": [
+        "MOPpers"
+      ]
+    },
+    {
+      "canonical": "RMM / EGMO Team Selection",
+      "tier": "rare",
+      "detail": "US RMM and EGMO teams selected from the three TSTST exam days.",
+      "aliases": [
+        "RMM Selection",
+        "EGMO Selection"
+      ]
+    },
+    {
+      "canonical": "McDonald's Victory Trip",
+      "tier": "deep_cut",
+      "detail": "Celebratory McDonald's run after a US international olympiad victory.",
+      "aliases": [
+        "McDonald's Trip"
+      ]
+    },
+    {
+      "canonical": "Reading Comprehension Gate",
+      "tier": "krillion",
+      "detail": "OTIS application check requiring nonnegative integers summing to 6.",
+      "aliases": [
+        "OTIS Reading Comprehension"
+      ]
+    },
+    {
+      "canonical": "OTIS Cover Art",
+      "tier": "deep_cut",
+      "detail": "Custom illustrated cover art commissioned for OTIS handouts and syllabus."
+    },
+    {
+      "canonical": "Canmoo",
+      "tier": "krillion",
+      "detail": "Cult US olympiad camp inside tradition mentioned on Evan Chen's blog."
     }
   ]
 }
