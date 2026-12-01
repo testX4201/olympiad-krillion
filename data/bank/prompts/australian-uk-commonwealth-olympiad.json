@@ -338,6 +338,77 @@
         "csmc"
       ],
       "detail": "University of Waterloo CEMC's flagship Grade 11–12 proof and short-answer contest!"
+    },
+    {
+      "canonical": "National Mathematics Summer School",
+      "tier": "schooler",
+      "detail": "Australia's flagship two-week summer math school at ANU in Canberra since 1969.",
+      "aliases": [
+        "NMSS"
+      ]
+    },
+    {
+      "canonical": "UKMT Intermediate Mathematical Challenge",
+      "tier": "schooler",
+      "detail": "UKMT national contest for Years 9–11 qualifying for Cayley, Hamilton, and Maclaurin.",
+      "aliases": [
+        "IMC UKMT"
+      ]
+    },
+    {
+      "canonical": "UKMT Junior Mathematical Challenge",
+      "tier": "schooler",
+      "detail": "UKMT national contest for Years 7–8 qualifying for JMO.",
+      "aliases": [
+        "JMC UKMT"
+      ]
+    },
+    {
+      "canonical": "UKMT Junior Mathematical Olympiad",
+      "tier": "schooler",
+      "detail": "UKMT proof olympiad for top Junior Mathematical Challenge scorers.",
+      "aliases": [
+        "JMO UKMT"
+      ]
+    },
+    {
+      "canonical": "UKMT Mentoring Scheme",
+      "tier": "rare",
+      "detail": "UKMT's monthly correspondence problem-sheet mentoring program.",
+      "aliases": [
+        "UKMT Mentoring"
+      ]
+    },
+    {
+      "canonical": "UKMT Team Maths Challenge",
+      "tier": "rare",
+      "detail": "UKMT regional and national team competition with Group, Crossnumber, Shuttle, and Relay rounds.",
+      "aliases": [
+        "TMC UKMT",
+        "Senior Team Maths Challenge"
+      ]
+    },
+    {
+      "canonical": "NZMOC",
+      "tier": "deep_cut",
+      "detail": "New Zealand Mathematical Olympiad Camp selecting the NZ IMO team."
+    },
+    {
+      "canonical": "AMT Mathematical Challenge",
+      "tier": "rare",
+      "detail": "Australian Mathematics Trust's three-week problem-solving challenge stage.",
+      "aliases": [
+        "MCYA Challenge"
+      ]
+    },
+    {
+      "canonical": "AMT Enrichment Stage",
+      "tier": "deep_cut",
+      "detail": "Australian Mathematics Trust's Euler, Gauss, Noether, and Polya enrichment series.",
+      "aliases": [
+        "Polya Enrichment",
+        "Noether Enrichment"
+      ]
     }
   ]
 }

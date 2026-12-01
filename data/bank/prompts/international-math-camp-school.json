@@ -308,6 +308,113 @@
         "trinity camp"
       ],
       "detail": "UKMT's annual Cambridge/Oxford training camps selecting the British IMO team!"
+    },
+    {
+      "canonical": "National Mathematics Summer School (NMSS)",
+      "tier": "schooler",
+      "detail": "Australia's flagship two-week summer math school at ANU in Canberra since 1969.",
+      "aliases": [
+        "NMSS",
+        "NMSS Australia"
+      ]
+    },
+    {
+      "canonical": "UKMT Leeds Summer School",
+      "tier": "rare",
+      "detail": "UKMT National Mathematics Summer School hosted at the University of Leeds.",
+      "aliases": [
+        "Leeds Summer School"
+      ]
+    },
+    {
+      "canonical": "Dubna Summer School",
+      "tier": "deep_cut",
+      "detail": "Famous Russian summer school 'Contemporary Mathematics' held in Dubna near Moscow.",
+      "aliases": [
+        "Contemporary Mathematics Dubna"
+      ]
+    },
+    {
+      "canonical": "Chinese Winter Camp",
+      "tier": "schooler",
+      "detail": "China's national olympiad final (CMO) and winter training camp selecting the CTST squad.",
+      "aliases": [
+        "CMO Winter Camp China",
+        "China Winter Camp"
+      ]
+    },
+    {
+      "canonical": "HBCSE IMOTC",
+      "tier": "schooler",
+      "detail": "India's month-long IMO Training Camp at Homi Bhabha Centre for Science Education, Mumbai.",
+      "aliases": [
+        "HBCSE Camp"
+      ]
+    },
+    {
+      "canonical": "NZMOC",
+      "tier": "rare",
+      "detail": "New Zealand Mathematical Olympiad Camp held annually in January in Auckland.",
+      "aliases": [
+        "New Zealand Math Olympiad Camp"
+      ]
+    },
+    {
+      "canonical": "MaMuT Camp",
+      "tier": "deep_cut",
+      "detail": "Hungarian olympiad and recreational math summer camp organized by the KöMaL community.",
+      "aliases": [
+        "MaMuT"
+      ]
+    },
+    {
+      "canonical": "Romanian Lotul Lărgit",
+      "tier": "deep_cut",
+      "detail": "Romania's national extended IMO training squad and selection camps.",
+      "aliases": [
+        "Lotul Largit"
+      ]
+    },
+    {
+      "canonical": "KMO Winter School",
+      "tier": "rare",
+      "detail": "South Korea's national Korean Mathematical Olympiad winter training camp.",
+      "aliases": [
+        "Korea Winter School"
+      ]
+    },
+    {
+      "canonical": "JMO Spring Camp",
+      "tier": "rare",
+      "detail": "Japan's national spring training camp selecting the Japanese IMO team.",
+      "aliases": [
+        "Japan Spring Camp"
+      ]
+    },
+    {
+      "canonical": "Singapore IMO National Team Training",
+      "tier": "rare",
+      "detail": "Singapore Mathematical Society's Senior/National Team olympiad training program.",
+      "aliases": [
+        "SMO Senior Team"
+      ]
+    },
+    {
+      "canonical": "St. Petersburg Lyceum 239 Camp",
+      "tier": "deep_cut",
+      "detail": "Olympiad training camps associated with St. Petersburg's legendary Presidential Physics & Math Lyceum 239.",
+      "aliases": [
+        "Lyceum 239",
+        "School 239"
+      ]
+    },
+    {
+      "canonical": "Moscow School 57",
+      "tier": "deep_cut",
+      "detail": "Legendary Moscow math school famous for its proof-sheet ('listochki') olympiad culture.",
+      "aliases": [
+        "School 57"
+      ]
     }
   ]
 }

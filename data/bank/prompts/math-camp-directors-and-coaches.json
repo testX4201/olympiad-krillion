@@ -1,0 +1,331 @@
+{
+  "id": "math-camp-directors-and-coaches",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a famous math olympiad coach, camp director, or IMO team leader",
+  "scopeNote": "Directors, founders, or iconic coaches/leaders of MOP, PROMYS, Ross, Mathcamp, HCSSiM, OTIS, AMOC, UKMT, or national IMO teams.",
+  "placeholder": "Your guess…",
+  "matchMode": "text",
+  "featuredClassic": false,
+  "sourceLabel": "IMO official leader records & math camp histories",
+  "answers": [
+    {
+      "canonical": "Evan Chen",
+      "tier": "plankton",
+      "detail": "Founder of OTIS, Assistant Academic Director of MOP, and author of EGMO.",
+      "aliases": [
+        "vEnhance"
+      ]
+    },
+    {
+      "canonical": "Po-Shen Loh",
+      "tier": "plankton",
+      "detail": "US IMO Head Coach and MOP Academic Director (2014–2024).",
+      "aliases": [
+        "Po Shen Loh",
+        "Loh"
+      ]
+    },
+    {
+      "canonical": "Titu Andreescu",
+      "tier": "plankton",
+      "detail": "Former US IMO Head Coach, MOP Director (1995–2002), and founder of AwesomeMath.",
+      "aliases": [
+        "Andreescu"
+      ]
+    },
+    {
+      "canonical": "Zuming Feng",
+      "tier": "plankton",
+      "detail": "US IMO Head Coach and MOP Director (2003–2013); Phillips Exeter teacher.",
+      "aliases": [
+        "Feng"
+      ]
+    },
+    {
+      "canonical": "Arnold Ross",
+      "tier": "plankton",
+      "detail": "Founder of the Ross Mathematics Program (1957) who coined 'Think deeply of simple things.'",
+      "aliases": [
+        "Ross"
+      ]
+    },
+    {
+      "canonical": "Yufei Zhao",
+      "tier": "schooler",
+      "detail": "MIT professor, US IMO coach, and author of classic olympiad geometry handouts.",
+      "aliases": [
+        "Zhao"
+      ]
+    },
+    {
+      "canonical": "Kiran Kedlaya",
+      "tier": "schooler",
+      "detail": "UCSD professor, Putnam/MOP coach, and author of Geometry Unbound.",
+      "aliases": [
+        "Kedlaya"
+      ]
+    },
+    {
+      "canonical": "Murray Klamkin",
+      "tier": "schooler",
+      "detail": "Legendary coach of the earliest US IMO teams and inaugural 1974 MOP.",
+      "aliases": [
+        "Klamkin"
+      ]
+    },
+    {
+      "canonical": "Glenn Stevens",
+      "tier": "schooler",
+      "detail": "Co-founder and longtime director of PROMYS at Boston University.",
+      "aliases": [
+        "Stevens"
+      ]
+    },
+    {
+      "canonical": "David Kelly",
+      "tier": "schooler",
+      "detail": "Founder of HCSSiM (1971) and famous steward of the number 17 and Yellow Pigs lore.",
+      "aliases": [
+        "Kelly"
+      ]
+    },
+    {
+      "canonical": "Paul Zeitz",
+      "tier": "schooler",
+      "detail": "US IMO coach (1994 perfect team) and author of The Art and Craft of Problem Solving.",
+      "aliases": [
+        "Zeitz"
+      ]
+    },
+    {
+      "canonical": "Geoff Smith",
+      "tier": "schooler",
+      "detail": "Longtime UK IMO Team Leader, Chair of the IMO Advisory Board, and Bath professor.",
+      "aliases": [
+        "Geoffrey Smith"
+      ]
+    },
+    {
+      "canonical": "Angelo Di Pasquale",
+      "tier": "schooler",
+      "detail": "Australia's longtime Director of Training (AMOC) and IMO Team Leader.",
+      "aliases": [
+        "Di Pasquale"
+      ]
+    },
+    {
+      "canonical": "Richard Rusczyk",
+      "tier": "schooler",
+      "detail": "Founder of Art of Problem Solving (AoPS) and co-author of AoPS Volumes 1 & 2.",
+      "aliases": [
+        "Rusczyk"
+      ]
+    },
+    {
+      "canonical": "Ravi Vakil",
+      "tier": "schooler",
+      "detail": "Stanford professor, 4x Putnam Fellow, and mentor at SUMaC and Canadian olympiad camps.",
+      "aliases": [
+        "Vakil"
+      ]
+    },
+    {
+      "canonical": "Razvan Gelca",
+      "tier": "rare",
+      "detail": "US/Romanian olympiad coach and co-author of Putnam and Beyond.",
+      "aliases": [
+        "Gelca"
+      ]
+    },
+    {
+      "canonical": "Joseph Myers",
+      "tier": "rare",
+      "detail": "UK IMO Deputy Leader/Leader, Trinity Camp organizer, and IMO Shortlist veteran.",
+      "aliases": [
+        "Myers"
+      ]
+    },
+    {
+      "canonical": "Norman Do",
+      "tier": "rare",
+      "detail": "Monash professor, Australian IMO coach, and prolific olympiad problem proposer.",
+      "aliases": [
+        "Do"
+      ]
+    },
+    {
+      "canonical": "Peter Taylor",
+      "tier": "rare",
+      "detail": "Former Executive Director of the Australian Mathematics Trust and IMO Advisory Board Chair.",
+      "aliases": []
+    },
+    {
+      "canonical": "Nazar Agakhanov",
+      "tier": "rare",
+      "detail": "Longtime Russian IMO Team Leader and Chair of the All-Russian Olympiad.",
+      "aliases": [
+        "Agakhanov"
+      ]
+    },
+    {
+      "canonical": "Pavel Kozhevnikov",
+      "tier": "rare",
+      "detail": "Russian IMO coach, geometry problem author, and MIPT faculty member.",
+      "aliases": [
+        "Kozhevnikov"
+      ]
+    },
+    {
+      "canonical": "Ilya Bogdanov",
+      "tier": "rare",
+      "detail": "Russian IMO Deputy Leader and longtime IMO Problem Selection Committee member.",
+      "aliases": [
+        "Bogdanov"
+      ]
+    },
+    {
+      "canonical": "József Pelikán",
+      "tier": "rare",
+      "detail": "Longtime Hungarian IMO Team Leader and former Chair of the IMO Advisory Board.",
+      "aliases": [
+        "Jozsef Pelikan",
+        "Pelikan"
+      ]
+    },
+    {
+      "canonical": "Géza Kós",
+      "tier": "rare",
+      "detail": "Editor-in-chief of KöMaL and Hungarian IMO coach.",
+      "aliases": [
+        "Geza Kos"
+      ]
+    },
+    {
+      "canonical": "Radu Gologan",
+      "tier": "rare",
+      "detail": "President of the Romanian Mathematical Society and longtime Romanian IMO Leader.",
+      "aliases": [
+        "Gologan"
+      ]
+    },
+    {
+      "canonical": "Dan Schwarz",
+      "tier": "rare",
+      "detail": "Romanian olympiad coach and co-founder of the Romanian Master of Mathematics (RMM).",
+      "aliases": [
+        "Schwarz"
+      ]
+    },
+    {
+      "canonical": "Rick Sommer",
+      "tier": "rare",
+      "detail": "Founding Director of SUMaC (Stanford University Mathematics Camp, 1995).",
+      "aliases": [
+        "Sommer"
+      ]
+    },
+    {
+      "canonical": "Mira Bernstein",
+      "tier": "rare",
+      "detail": "Longtime Executive Director of Canada/USA Mathcamp.",
+      "aliases": [
+        "Bernstein"
+      ]
+    },
+    {
+      "canonical": "Marisa Debowsky",
+      "tier": "rare",
+      "detail": "Executive Director of Canada/USA Mathcamp.",
+      "aliases": [
+        "Debowsky"
+      ]
+    },
+    {
+      "canonical": "Daniel Shapiro",
+      "tier": "deep_cut",
+      "detail": "Longtime Director of the Ross Mathematics Program after Arnold Ross.",
+      "aliases": [
+        "Shapiro"
+      ]
+    },
+    {
+      "canonical": "Sam Vandervelde",
+      "tier": "deep_cut",
+      "detail": "Author of Circle in a Box and longtime coach at MOP and MathPath.",
+      "aliases": [
+        "Vandervelde"
+      ]
+    },
+    {
+      "canonical": "Mark Saul",
+      "tier": "deep_cut",
+      "detail": "Former US IMO coach and longtime director of the Center for Mathematical Talent.",
+      "aliases": [
+        "Saul"
+      ]
+    },
+    {
+      "canonical": "sarah-marie belcastro",
+      "tier": "deep_cut",
+      "detail": "Founder and Director of MathILy at Bryn Mawr College.",
+      "aliases": [
+        "belcastro"
+      ]
+    },
+    {
+      "canonical": "C. R. Pranesachar",
+      "tier": "deep_cut",
+      "detail": "Longtime Indian IMO coach and co-author of Mathematical Circles / Challenge and Thrill.",
+      "aliases": [
+        "Pranesachar"
+      ]
+    },
+    {
+      "canonical": "B. J. Venkatachala",
+      "tier": "deep_cut",
+      "detail": "Indian IMO coach at HBCSE and author of classic Indian olympiad books.",
+      "aliases": [
+        "Venkatachala"
+      ]
+    },
+    {
+      "canonical": "Slava Gerovitch",
+      "tier": "deep_cut",
+      "detail": "Co-founder and director of MIT PRIMES, RSI math, and SPUR.",
+      "aliases": [
+        "Gerovitch"
+      ]
+    },
+    {
+      "canonical": "George Thomas",
+      "tier": "krillion",
+      "detail": "Founder of Canada/USA Mathcamp (1993) and MathPath (2002).",
+      "aliases": []
+    },
+    {
+      "canonical": "Samuel Greitzer",
+      "tier": "krillion",
+      "detail": "Co-founder of USAMO and co-coach of the very first US IMO team in 1974.",
+      "aliases": [
+        "Greitzer"
+      ]
+    },
+    {
+      "canonical": "Cecil Rousseau",
+      "tier": "krillion",
+      "detail": "Longtime US IMO coach, Chair of USAMO committee, and Memphis professor.",
+      "aliases": [
+        "Rousseau"
+      ]
+    },
+    {
+      "canonical": "Walther Janous",
+      "tier": "krillion",
+      "detail": "Austrian olympiad coach and legendary inequality proposer in Crux Mathematicorum.",
+      "aliases": [
+        "Janous"
+      ]
+    }
+  ]
+}
