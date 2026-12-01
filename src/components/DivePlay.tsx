@@ -119,6 +119,12 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
       setTimeLeft(left);
       if (left <= 0) {
         clearInterval(iv);
+        trackEvent('prompt_answer', {
+          promptId: prompt.id,
+          promptTitle: prompt.title,
+          input: '',
+          status: 'timeout',
+        });
         finishRound({ prompt, tier: 'no_echo' });
       }
     }, 100);

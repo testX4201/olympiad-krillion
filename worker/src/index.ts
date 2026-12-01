@@ -88,7 +88,7 @@ async function handleEvent(req: Request, env: Env, cors: Record<string, string>)
   const deviceSig = String(body.deviceSig || '').slice(0, 32);
   const event = String(body.event || '').slice(0, 48);
   const payloadObj = (typeof body.payload === 'object' && body.payload !== null ? body.payload : {}) as Record<string, unknown>;
-  const payloadStr = JSON.stringify(payloadObj).slice(0, 1200);
+  const payloadStr = JSON.stringify(payloadObj).slice(0, 2400);
   if (!uid || !event) return jsonResp({ error: 'missing uid/event' }, 400, cors);
 
   const now = Date.now();
@@ -757,11 +757,22 @@ async function openUserDrawer(uid) {
     const bugs = data.bugs || [];
     const promptRows = prompts.length ? prompts.map(e => {
       let p = {}; try { p = JSON.parse(e.payload || '{}'); } catch {}
-      const detail = e.event === 'prompt_answer'
-        ? '<span class="mono">' + escHtml(p.promptId || '') + '</span> · typed <code>' + escHtml(p.input || '—') + '</code>' + (p.canonical ? ' → ' + escHtml(p.canonical) + ' (' + escHtml(p.tier || '') + ')' : '')
-        : escHtml(p.label || e.event) + (p.score !== undefined ? ' · score ' + escHtml(p.score) + '/' + escHtml(p.maxScore) : '');
+      let detail = '';
+      if (e.event === 'prompt_answer') {
+        detail = '<div class="mono primary-cell">' + escHtml(p.promptId || '') + '</div>' +
+          (p.promptTitle ? '<div class="sub">' + escHtml(p.promptTitle) + '</div>' : '') +
+          '<div class="sub">typed <code>' + escHtml(p.input || '—') + '</code>' + (p.canonical ? ' → <strong>' + escHtml(p.canonical) + '</strong> (' + escHtml(p.tier || '') + ')' : '') + '</div>';
+      } else if (e.event === 'game_start') {
+        const list = Array.isArray(p.prompts) && p.prompts.length ? '<div class="sub mono">' + p.prompts.map(escHtml).join(' · ') + '</div>' : '';
+        detail = '<div>' + escHtml(p.label || 'Game Start') + '</div>' + list;
+      } else {
+        const resList = Array.isArray(p.results) && p.results.length
+          ? '<div class="sub mono">' + p.results.map(r => escHtml(r.id) + (r.ans ? ' → ' + escHtml(r.ans) : ' (miss)')).join(' · ') + '</div>'
+          : '';
+        detail = '<div>' + escHtml(p.label || e.event) + (p.score !== undefined ? ' · score ' + escHtml(p.score) + '/' + escHtml(p.maxScore) : '') + '</div>' + resList;
+      }
       const st = e.event === 'prompt_answer' ? (p.status || 'ok') : e.event;
-      const cls = st === 'accepted' ? 'ok' : (st === 'rejected' ? 'banned' : 'triaged');
+      const cls = st === 'accepted' ? 'ok' : (st === 'rejected' || st === 'timeout' ? 'banned' : 'triaged');
       return '<tr><td class="mono muted">' + rel(Number(e.ts)) + '</td><td><span class="pill ' + cls + '">' + escHtml(st) + '</span></td><td>' + detail + '</td></tr>';
     }).join('') : '<tr><td colspan="3" class="empty-cell">No gameplay prompts logged for this user yet.</td></tr>';
     const bugList = bugs.length ? bugs.map(b =>

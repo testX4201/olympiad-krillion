@@ -82,7 +82,7 @@ export default function App() {
     if (dive.length === 0) return;
     sessionCounter.current += 1;
     setTargetDepth(0);
-    trackEvent('game_start', { label, daily, timed, rounds: dive.length });
+    trackEvent('game_start', { label, daily, timed, rounds: dive.length, prompts: dive.map(p => p.id) });
     setView({ kind: 'play', sessionId: sessionCounter.current, dive, timed, daily, label });
   };
 
@@ -99,7 +99,14 @@ export default function App() {
       recordDivePlayed(score, maxScore);
     }
     refreshStats();
-    trackEvent('game_complete', { label, daily, score, maxScore, rounds: rounds.length });
+    trackEvent('game_complete', {
+      label,
+      daily,
+      score,
+      maxScore,
+      rounds: rounds.length,
+      results: rounds.map(r => ({ id: r.prompt.id, ans: r.answer || '', tier: r.tier })),
+    });
     const finalDepth = Math.round((score / Math.max(1, maxScore)) * MAX_UNITS);
     setTargetDepth(finalDepth);
     setView({ kind: 'summary', rounds, score, daily, label, depth: finalDepth });
