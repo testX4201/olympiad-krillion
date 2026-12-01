@@ -1,7 +1,7 @@
 {
   "id": "num-nine-divisors",
   "title": "Write down a positive integer with exactly 9 positive divisors (p⁸ or p²q²)",
-  "scopeNote": "Squares with τ(n) = 9: 36, 100, 196, 225, 256 = 2⁸, 441, 484, 676, 1089, …",
+  "scopeNote": "Squares with τ(n) = 9: 36, 100, 196, 225, 256 = 2⁸, 441, 484, 676, 1089, ….",
   "placeholder": "e.g. 36, 100, 196, 225, 256, 441...",
   "pack": "numbers",
   "dailySlot": "theory",

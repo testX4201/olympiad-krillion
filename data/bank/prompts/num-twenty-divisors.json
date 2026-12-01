@@ -1,7 +1,7 @@
 {
   "id": "num-twenty-divisors",
   "title": "Write down a positive integer with exactly 20 positive divisors",
-  "scopeNote": "Any integer with τ(n) = 20 (form p¹⁹, p⁹q, p⁴q³, or p⁴qr): 240 (= 2⁴×3×5), 336, 432 (= 2⁴×3³), 528, 560, 624, 524288 (= 2¹⁹), …",
+  "scopeNote": "Any integer with τ(n) = 20 (form p¹⁹, p⁹q, p⁴q³, or p⁴qr): 240 (= 2⁴×3×5), 336, 432 (= 2⁴×3³), 528, 560, 624, 524288 (= 2¹⁹), ….",
   "placeholder": "e.g. 240, 336, 432, 528, 560, 624, 524288...",
   "pack": "numbers",
   "dailySlot": "theory",

@@ -1,7 +1,7 @@
 {
   "id": "num-one-hundred-divisors",
   "title": "Write down a positive integer with exactly 100 positive divisors",
-  "scopeNote": "Smallest is 45360 = 2⁴ × 3⁴ × 5 × 7! Others: 71280, 84240, 110160, 207360, …",
+  "scopeNote": "Smallest is 45360 = 2⁴ × 3⁴ × 5 × 7! Others: 71280, 84240, 110160, 207360, ….",
   "placeholder": "e.g. 45360, 71280, 84240, 110160, 207360...",
   "pack": "numbers",
   "dailySlot": "theory",

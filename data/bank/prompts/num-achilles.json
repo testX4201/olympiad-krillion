@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name an Achilles number (powerful, not a perfect power)",
-  "scopeNote": "A powerful integer (every prime factor appears with exponent >= 2) that is NOT a perfect power m^k (72, 108, 200, 288, 392, 432, 500, ...).",
+  "scopeNote": "A powerful integer (every prime factor appears with exponent >= 2) that is NOT a perfect power m^k (72, 108, 200, 288, 392, 432, 500,...).",
   "placeholder": "e.g. 72 or 108",
   "matchMode": "number",
   "rule": "achilles",

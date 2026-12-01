@@ -1,7 +1,7 @@
 {
   "id": "named-classic-complexity-class-big-o",
   "title": "Name a classic Big-O time complexity or computational complexity class in CS",
-  "scopeNote": "Asymptotic runtimes & complexity classes (e.g. O(1), O(log n), O(n), O(n log n), O(n^2), O(2^n), O(n!), O(alpha(n)), P, NP, NP-Complete, NP-Hard, PSPACE, BQP, Halting Problem).",
+  "scopeNote": "Asymptotic runtimes & complexity classes.",
   "placeholder": "e.g. O(1), O(log n), O(n), O(n log n), O(n^2), P, NP, NP-Complete, PSPACE...",
   "pack": "theory",
   "dailySlot": "theory",

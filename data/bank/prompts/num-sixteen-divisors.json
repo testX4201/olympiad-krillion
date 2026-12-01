@@ -1,7 +1,7 @@
 {
   "id": "num-sixteen-divisors",
   "title": "Write down a positive integer with exactly 16 positive divisors",
-  "scopeNote": "Any integer with τ(n) = 16 (form p¹⁵, p⁷q, p³q³, p³qr, or pqrs): 120 (= 5!), 168, 210 (= 2×3×5×7), 216 (= 6³), 264, 270, 32768 = 2¹⁵, …",
+  "scopeNote": "Any integer with τ(n) = 16 (form p¹⁵, p⁷q, p³q³, p³qr, or pqrs): 120 (= 5!), 168, 210 (= 2×3×5×7), 216 (= 6³), 264, 270, 32768 = 2¹⁵, ….",
   "placeholder": "e.g. 120, 168, 210, 216, 270, 384, 32768...",
   "pack": "numbers",
   "dailySlot": "theory",

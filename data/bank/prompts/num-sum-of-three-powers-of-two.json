@@ -1,7 +1,7 @@
 {
   "id": "num-sum-of-three-powers-of-two",
   "title": "Write down a positive integer with exactly three 1s in binary (2^a + 2^b + 2^c)",
-  "scopeNote": "Sums of 3 distinct powers of 2: 7 (111₂), 11, 13, 14, 19, 21, 22, 25, 26, 28, 35, 42 (101010₂), …",
+  "scopeNote": "Sums of 3 distinct powers of 2: 7 (111₂), 11, 13, 14, 19, 21, 22, 25, 26, 28, 35, 42 (101010₂), ….",
   "placeholder": "e.g. 7, 11, 13, 14, 19, 21, 42...",
   "pack": "numbers",
   "dailySlot": "theory",

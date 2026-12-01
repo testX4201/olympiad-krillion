@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a pentagonal number",
-  "scopeNote": "Numbers of the form k(3k - 1)/2 (1, 5, 12, 22, 35, 51, 70, ...).",
+  "scopeNote": "Numbers of the form k(3k - 1)/2 (1, 5, 12, 22, 35, 51, 70,...).",
   "placeholder": "e.g. 12 or 35",
   "matchMode": "number",
   "rule": "pentagonal",

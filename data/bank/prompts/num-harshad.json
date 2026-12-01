@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Write down a Harshad (Niven) number",
-  "scopeNote": "A positive integer divisible by the sum of its base-10 digits (e.g. 18 is divisible by 1+8=9).",
+  "scopeNote": "A positive integer divisible by the sum of its base-10 digits.",
   "placeholder": "e.g. 18 or 1729",
   "matchMode": "number",
   "rule": "harshad",

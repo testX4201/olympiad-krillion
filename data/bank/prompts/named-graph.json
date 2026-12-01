@@ -3,7 +3,7 @@
   "pack": "theorems",
   "dailySlot": "theory",
   "title": "Name a named graph or graph family",
-  "scopeNote": "Classic graphs and families in graph theory (e.g. Petersen graph, Tree, Hypercube).",
+  "scopeNote": "Classic graphs and families in graph theory.",
   "placeholder": "e.g. Petersen graph",
   "matchMode": "text",
   "stripSuffixes": [

@@ -1,7 +1,7 @@
 {
   "id": "combinatorics-invariant",
   "title": "Name a classic invariant or monovariant in olympiad combinatorics",
-  "scopeNote": "Quantities that stay constant or strictly decrease under allowed moves (e.g. Parity, Checkerboard Coloring, Sum, Inversions, Nim-Sum, Potential Function).",
+  "scopeNote": "Quantities that stay constant or strictly decrease under allowed moves.",
   "placeholder": "e.g. Parity, Checkerboard Coloring, Inversions, Nim-Sum...",
   "pack": "theory",
   "dailySlot": "theory",

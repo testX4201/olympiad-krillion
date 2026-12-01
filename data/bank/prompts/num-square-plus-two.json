@@ -1,7 +1,7 @@
 {
   "id": "num-square-plus-two",
   "title": "Write down a number of the form k² + 2 (k ≥ 1)",
-  "scopeNote": "3, 6, 11, 18, 27 (= 3³, the ONLY cube of the form k² + 2 by Fermat/Euler!), 38, 51, 66, 83, 102, …",
+  "scopeNote": "3, 6, 11, 18, 27 (= 3³, the ONLY cube of the form k² + 2 by Fermat/Euler!), 38, 51, 66, 83, 102, ….",
   "placeholder": "e.g. 3, 6, 11, 18, 27, 38, 51, 66...",
   "pack": "numbers",
   "dailySlot": "theory",

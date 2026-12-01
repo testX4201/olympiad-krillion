@@ -1,7 +1,7 @@
 {
   "id": "num-twenty-five-divisors",
   "title": "Write down a positive integer with exactly 25 positive divisors (p²⁴ or (pq)⁴)",
-  "scopeNote": "Every integer with 25 divisors is a PERFECT 4TH POWER! 1296 (= 6⁴), 10000 (= 10⁴), 38416 (= 14⁴), 50625 (= 15⁴), 16777216 (= 2²⁴), …",
+  "scopeNote": "Every integer with 25 divisors is a PERFECT 4TH POWER! 1296 (= 6⁴), 10000 (= 10⁴), 38416 (= 14⁴), 50625 (= 15⁴), 16777216 (= 2²⁴), ….",
   "placeholder": "e.g. 1296, 10000, 38416, 50625, 194481, 16777216...",
   "pack": "numbers",
   "dailySlot": "theory",

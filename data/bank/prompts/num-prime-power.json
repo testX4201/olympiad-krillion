@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a prime power p^k with k >= 2",
-  "scopeNote": "An integer of the form p^k where p is prime and k >= 2 (4, 8, 9, 16, 25, 27, 32, 49, ...). Expressions like 7^4 work!",
+  "scopeNote": "An integer of the form p^k where p is prime and k >= 2 (4, 8, 9, 16, 25, 27, 32, 49,...). Expressions like 7^4 work!",
   "placeholder": "e.g. 27 or 7^4",
   "matchMode": "number",
   "rule": "prime_power",

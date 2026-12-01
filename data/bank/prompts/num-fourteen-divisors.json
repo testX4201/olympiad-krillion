@@ -1,7 +1,7 @@
 {
   "id": "num-fourteen-divisors",
   "title": "Write down a positive integer with exactly 14 positive divisors (p¹³ or p⁶q)",
-  "scopeNote": "Any integer with τ(n) = 14: 192 (2⁶×3), 320 (2⁶×5), 448 (2⁶×7), 704 (2⁶×11), 832 (2⁶×13), 1458 (2×3⁶), 8192 (2¹³), …",
+  "scopeNote": "Any integer with τ(n) = 14: 192 (2⁶×3), 320 (2⁶×5), 448 (2⁶×7), 704 (2⁶×11), 832 (2⁶×13), 1458 (2×3⁶), 8192 (2¹³), ….",
   "placeholder": "e.g. 192, 320, 448, 704, 1458, 8192...",
   "pack": "numbers",
   "dailySlot": "theory",

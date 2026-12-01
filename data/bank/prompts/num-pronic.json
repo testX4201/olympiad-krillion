@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a pronic (oblong) number k(k + 1)",
-  "scopeNote": "Product of two consecutive positive integers k(k + 1): 2, 6, 12, 20, 30, 42, 56, 72, 90, 110, ...",
+  "scopeNote": "Product of two consecutive positive integers k(k + 1): 2, 6, 12, 20, 30, 42, 56, 72, 90, 110,...",
   "placeholder": "e.g. 42 or 132",
   "matchMode": "number",
   "rule": "pronic",

@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a palindromic positive integer",
-  "scopeNote": "A positive integer whose base-10 digits read the same forwards and backwards (11, 121, 12321, ...).",
+  "scopeNote": "A positive integer whose base-10 digits read the same forwards and backwards (11, 121, 12321,...).",
   "placeholder": "e.g. 12321",
   "matchMode": "number",
   "rule": "palindrome",

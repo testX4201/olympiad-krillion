@@ -1,7 +1,7 @@
 {
   "id": "num-sum-of-first-k-cubes",
   "title": "Write down a sum of the first k cubes 1³ + 2³ + … + k³ = (k(k+1)/2)²",
-  "scopeNote": "Squared triangular numbers (Nicomachus's Theorem): 1, 9, 36, 100, 225, 441, 784, 1296, 2025 = 45², 3025, …",
+  "scopeNote": "Squared triangular numbers (Nicomachus's Theorem): 1, 9, 36, 100, 225, 441, 784, 1296, 2025 = 45², 3025, ….",
   "placeholder": "e.g. 9, 36, 100, 225, 441, 1296, 2025...",
   "pack": "numbers",
   "dailySlot": "theory",

@@ -1,7 +1,7 @@
 {
   "id": "num-ten-divisors",
   "title": "Write down a positive integer with exactly 10 positive divisors (p⁹ or p⁴q)",
-  "scopeNote": "Any integer with τ(n) = 10: 48 (2⁴×3), 80 (2⁴×5), 112 (2⁴×7), 162 (2×3⁴), 176, 208, 405, 512 (2⁹), …",
+  "scopeNote": "Any integer with τ(n) = 10: 48 (2⁴×3), 80 (2⁴×5), 112 (2⁴×7), 162 (2×3⁴), 176, 208, 405, 512 (2⁹), ….",
   "placeholder": "e.g. 48, 80, 112, 162, 405, 512...",
   "pack": "numbers",
   "dailySlot": "theory",

@@ -1,7 +1,7 @@
 {
   "id": "num-thirty-divisors",
   "title": "Write down a positive integer with exactly 30 positive divisors",
-  "scopeNote": "Smallest is 720 = 6! = 2⁴ × 3² × 5! Others: 1200, 1620, 2000? (2000 has 20), 2592, 536870912 (= 2²⁹), …",
+  "scopeNote": "Smallest is 720 = 6! = 2⁴ × 3² × 5! Others: 1200, 1620, 2000? (2000 has 20), 2592, 536870912 (= 2²⁹), ….",
   "placeholder": "e.g. 720, 1200, 1620, 1872, 2448, 2592...",
   "pack": "numbers",
   "dailySlot": "theory",

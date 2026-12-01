@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a Kaprekar number",
-  "scopeNote": "A positive integer n whose square can be split into two parts (right part > 0) summing to n (1, 9, 45, 55, 99, 297, 703, 999, ...).",
+  "scopeNote": "A positive integer n whose square can be split into two parts (right part > 0) summing to n (1, 9, 45, 55, 99, 297, 703, 999,...).",
   "placeholder": "e.g. 45 or 297",
   "matchMode": "number",
   "rule": "kaprekar",

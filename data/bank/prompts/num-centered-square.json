@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a sum of two consecutive squares k^2 + (k - 1)^2",
-  "scopeNote": "Centered square numbers: 1, 5, 13, 25, 41, 61, 85, 113, 145, ...",
+  "scopeNote": "Centered square numbers: 1, 5, 13, 25, 41, 61, 85, 113, 145,...",
   "placeholder": "e.g. 13 or 41",
   "matchMode": "number",
   "rule": "centered_square",

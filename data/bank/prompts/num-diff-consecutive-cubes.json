@@ -1,7 +1,7 @@
 {
   "id": "num-diff-consecutive-cubes",
   "title": "Write down a difference of two consecutive cubes k³ − (k−1)³",
-  "scopeNote": "Centered hexagonal numbers 3k(k−1) + 1: 1, 7, 19, 37, 61, 91, 127, 169 = 13², 217, …",
+  "scopeNote": "Centered hexagonal numbers 3k(k−1) + 1: 1, 7, 19, 37, 61, 91, 127, 169 = 13², 217, ….",
   "placeholder": "e.g. 7, 19, 37, 61, 91, 169...",
   "pack": "numbers",
   "dailySlot": "theory",

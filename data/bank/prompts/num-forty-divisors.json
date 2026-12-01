@@ -1,7 +1,7 @@
 {
   "id": "num-forty-divisors",
   "title": "Write down a positive integer with exactly 40 positive divisors",
-  "scopeNote": "Smallest is 1680 = 2⁴ × 3 × 5 × 7! Others: 2160 (= 2⁴×3³×5), 2640, 3024, 3120, …",
+  "scopeNote": "Smallest is 1680 = 2⁴ × 3 × 5 × 7! Others: 2160 (= 2⁴×3³×5), 2640, 3024, 3120, ….",
   "placeholder": "e.g. 1680, 2160, 2640, 3024, 3120...",
   "pack": "numbers",
   "dailySlot": "theory",

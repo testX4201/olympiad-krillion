@@ -1,7 +1,7 @@
 {
   "id": "named-classic-signal-transform-math",
   "title": "Name a classic mathematical transform, filter, or signal-processing concept",
-  "scopeNote": "Transforms & signal math (e.g. Fourier Transform, FFT, Fourier Series, Laplace Transform, Z-Transform, Convolution, Nyquist-Shannon Sampling, Wavelet Transform, DCT, NTT, Kalman Filter, Dirac Delta, Parseval's Theorem).",
+  "scopeNote": "Transforms & signal math.",
   "placeholder": "e.g. Fourier Transform, FFT, Laplace Transform, Convolution, Nyquist-Shannon, Wavelet Transform, Kalman Filter...",
   "pack": "theory",
   "dailySlot": "theory",

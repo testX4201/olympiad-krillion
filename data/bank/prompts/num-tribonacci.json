@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a Tribonacci number (T_n = T_{n-1} + T_{n-2} + T_{n-3})",
-  "scopeNote": "Positive Tribonacci numbers starting 1, 1, 2, 4, 7, 13, 24, 44, 81, 149, 274, 504, ...",
+  "scopeNote": "Positive Tribonacci numbers starting 1, 1, 2, 4, 7, 13, 24, 44, 81, 149, 274, 504,...",
   "placeholder": "e.g. 13 or 44",
   "matchMode": "number",
   "rule": "tribonacci",

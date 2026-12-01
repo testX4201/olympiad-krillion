@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Write down a Pythagorean triple",
-  "scopeNote": "Three positive integers a, b, c with a^2 + b^2 = c^2 (e.g. '5, 12, 13'). Larger primitive triples score higher.",
+  "scopeNote": "Three positive integers a, b, c with a^2 + b^2 = c^2. Larger primitive triples score higher.",
   "placeholder": "e.g. 8, 15, 17",
   "matchMode": "number",
   "rule": "pythagorean_triple",

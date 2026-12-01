@@ -1,7 +1,7 @@
 {
   "id": "num-twenty-four-divisors",
   "title": "Write down a positive integer with exactly 24 positive divisors",
-  "scopeNote": "Any integer with τ(n) = 24: 360 (= 2³×3²×5, degrees in a circle!), 420 (= 2²×3×5×7), 480, 504, 540, 600, 630, 660, …",
+  "scopeNote": "Any integer with τ(n) = 24: 360 (= 2³×3²×5, degrees in a circle!), 420 (= 2²×3×5×7), 480, 504, 540, 600, 630, 660, ….",
   "placeholder": "e.g. 360, 420, 480, 504, 540, 600, 630, 660...",
   "pack": "numbers",
   "dailySlot": "theory",

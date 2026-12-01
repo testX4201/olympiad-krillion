@@ -1,7 +1,7 @@
 {
   "id": "num-twelve-divisors",
   "title": "Write down a positive integer with exactly 12 positive divisors",
-  "scopeNote": "Any integer with τ(n) = 12 (form p¹¹, p⁵q, p³q², or p²qr): 60, 72, 84, 90, 96, 108, 126, 132, 140, 150, 2048 = 2¹¹, …",
+  "scopeNote": "Any integer with τ(n) = 12 (form p¹¹, p⁵q, p³q², or p²qr): 60, 72, 84, 90, 96, 108, 126, 132, 140, 150, 2048 = 2¹¹, ….",
   "placeholder": "e.g. 60, 72, 84, 90, 96, 108, 2048...",
   "pack": "numbers",
   "dailySlot": "theory",

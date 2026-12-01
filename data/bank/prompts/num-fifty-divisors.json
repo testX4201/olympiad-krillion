@@ -1,7 +1,7 @@
 {
   "id": "num-fifty-divisors",
   "title": "Write down a positive integer with exactly 50 positive divisors",
-  "scopeNote": "Smallest is 6480 = 2⁴ × 3⁴ × 5! Others: 9072 (= 2⁴×3⁴×7), 14256, 16848, 30000 (= 2⁴×3×5⁴!), …",
+  "scopeNote": "Smallest is 6480 = 2⁴ × 3⁴ × 5! Others: 9072 (= 2⁴×3⁴×7), 14256, 16848, 30000 (= 2⁴×3×5⁴!), ….",
   "placeholder": "e.g. 6480, 9072, 14256, 16848, 30000...",
   "pack": "numbers",
   "dailySlot": "theory",

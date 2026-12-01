@@ -1,7 +1,7 @@
 {
   "id": "num-twenty-eight-divisors",
   "title": "Write down a positive integer with exactly 28 positive divisors",
-  "scopeNote": "Smallest is 960 = 2⁶ × 3 × 5! Others: 1344 (= 2⁶×3×7), 1728 (= 12³!), 2112, 2496, 134217728 (= 2²⁷), …",
+  "scopeNote": "Smallest is 960 = 2⁶ × 3 × 5! Others: 1344 (= 2⁶×3×7), 1728 (= 12³!), 2112, 2496, 134217728 (= 2²⁷), ….",
   "placeholder": "e.g. 960, 1344, 1728, 2112, 2496...",
   "pack": "numbers",
   "dailySlot": "theory",

@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a tetrahedral number C(k + 2, 3)",
-  "scopeNote": "Sums of the first k triangular numbers: 1, 4, 10, 20, 35, 56, 84, 120, 165, 220, ...",
+  "scopeNote": "Sums of the first k triangular numbers: 1, 4, 10, 20, 35, 56, 84, 120, 165, 220,...",
   "placeholder": "e.g. 20 or 120",
   "matchMode": "number",
   "rule": "tetrahedral",

@@ -1,7 +1,7 @@
 {
   "id": "num-fifteen-divisors",
   "title": "Write down a positive integer with exactly 15 positive divisors (p¹⁴ or p⁴q²)",
-  "scopeNote": "Every integer with 15 divisors is a PERFECT SQUARE! 144 (= 12²), 324 (= 18²), 400 (= 20²), 784 (= 28²), 16384 (= 2¹⁴), …",
+  "scopeNote": "Every integer with 15 divisors is a PERFECT SQUARE! 144 (= 12²), 324 (= 18²), 400 (= 20²), 784 (= 28²), 16384 (= 2¹⁴), ….",
   "placeholder": "e.g. 144, 324, 400, 784, 1936, 16384...",
   "pack": "numbers",
   "dailySlot": "theory",

@@ -1,7 +1,7 @@
 {
   "id": "named-classic-matrix-operation-decomposition",
   "title": "Name a classic matrix operation, invariant, or decomposition in linear algebra",
-  "scopeNote": "Core linear algebra tools (e.g. Determinant, Trace, Rank, Inverse, Transpose, Eigenvalue, Gaussian Elimination, LU, QR, SVD, Jordan Normal Form, Gram-Schmidt).",
+  "scopeNote": "Core linear algebra tools.",
   "placeholder": "e.g. Determinant, Trace, Rank, Inverse, Transpose, Eigenvalue, SVD...",
   "pack": "theory",
   "dailySlot": "theory",

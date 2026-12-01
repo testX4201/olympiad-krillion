@@ -1,7 +1,7 @@
 {
   "id": "num-sixty-divisors",
   "title": "Write down a positive integer with exactly 60 positive divisors",
-  "scopeNote": "Smallest is 5040 = 7! = 2⁴ × 3² × 5 × 7 (Plato's number!)! Others: 7920, 8400, 9360, 11340, 12240, …",
+  "scopeNote": "Smallest is 5040 = 7! = 2⁴ × 3² × 5 × 7 (Plato's number!)! Others: 7920, 8400, 9360, 11340, 12240, ….",
   "placeholder": "e.g. 5040, 7920, 8400, 9360, 11340, 12240...",
   "pack": "numbers",
   "dailySlot": "theory",

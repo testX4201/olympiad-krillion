@@ -1,7 +1,7 @@
 {
   "id": "num-forty-two-divisors",
   "title": "Write down a positive integer with exactly 42 positive divisors (IMO perfect score!)",
-  "scopeNote": "Smallest is 2880 = 2⁶ × 3² × 5! Others: 4032 (= 2⁶×3²×7), 4800 (= 2⁶×3×5²), 6336, 7488, …",
+  "scopeNote": "Smallest is 2880 = 2⁶ × 3² × 5! Others: 4032 (= 2⁶×3²×7), 4800 (= 2⁶×3×5²), 6336, 7488, ….",
   "placeholder": "e.g. 2880, 4032, 4800, 6336, 7488...",
   "pack": "numbers",
   "dailySlot": "theory",

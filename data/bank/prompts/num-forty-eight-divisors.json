@@ -1,7 +1,7 @@
 {
   "id": "num-forty-eight-divisors",
   "title": "Write down a positive integer with exactly 48 positive divisors",
-  "scopeNote": "Smallest is 2520 = lcm(1, 2, …, 10) = 2³ × 3² × 5 × 7! Others: 3360, 3960, 4320, 4680, …",
+  "scopeNote": "Smallest is 2520 = lcm(1, 2, …, 10) = 2³ × 3² × 5 × 7! Others: 3360, 3960, 4320, 4680, ….",
   "placeholder": "e.g. 2520, 3360, 3960, 4320, 4680...",
   "pack": "numbers",
   "dailySlot": "theory",

@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Write down a Fibonacci number",
-  "scopeNote": "Any positive Fibonacci number (1, 2, 3, 5, 8, 13, 21, ...). Larger Fibonacci numbers score higher.",
+  "scopeNote": "Any positive Fibonacci number (1, 2, 3, 5, 8, 13, 21,...). Larger Fibonacci numbers score higher.",
   "placeholder": "e.g. 144 or 610",
   "matchMode": "number",
   "rule": "fibonacci",

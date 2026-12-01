@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a Lucas number",
-  "scopeNote": "Members of the Lucas sequence L(0)=2, L(1)=1, L(n)=L(n-1)+L(n-2): 2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 123, ...",
+  "scopeNote": "Members of the Lucas sequence L(0)=2, L(1)=1, L(n)=L(n-1)+L(n-2): 2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 123,...",
   "placeholder": "e.g. 11 or 123",
   "matchMode": "number",
   "rule": "lucas",

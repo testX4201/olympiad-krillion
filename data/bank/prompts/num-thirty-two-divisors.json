@@ -1,7 +1,7 @@
 {
   "id": "num-thirty-two-divisors",
   "title": "Write down a positive integer with exactly 32 positive divisors",
-  "scopeNote": "Any integer with τ(n) = 32: 840 (= 2³×3×5×7, smallest!), 1080 (= 2³×3³×5), 1320, 1512, 1560, 2147483648 (= 2³¹), …",
+  "scopeNote": "Any integer with τ(n) = 32: 840 (= 2³×3×5×7, smallest!), 1080 (= 2³×3³×5), 1320, 1512, 1560, 2147483648 (= 2³¹), ….",
   "placeholder": "e.g. 840, 1080, 1320, 1512, 1560...",
   "pack": "numbers",
   "dailySlot": "theory",

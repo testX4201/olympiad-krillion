@@ -1,7 +1,7 @@
 {
   "id": "num-ninety-six-divisors",
   "title": "Write down a positive integer with exactly 96 positive divisors",
-  "scopeNote": "Smallest is 27720 = lcm(1..12) = 2³ × 3² × 5 × 7 × 11! Others: 30240, 32760, 36960, 40320 (= 8!!), …",
+  "scopeNote": "Smallest is 27720 = lcm(1..12) = 2³ × 3² × 5 × 7 × 11! Others: 30240, 32760, 36960, 40320 (= 8!!), ….",
   "placeholder": "e.g. 27720, 30240, 32760, 36960, 40320...",
   "pack": "numbers",
   "dailySlot": "theory",

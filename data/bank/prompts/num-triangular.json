@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Write down a triangular number",
-  "scopeNote": "A number of the form T(k) = k(k+1)/2 (1, 3, 6, 10, 15, ...). Larger non-round indices score higher.",
+  "scopeNote": "A number of the form T(k) = k(k+1)/2 (1, 3, 6, 10, 15,...). Larger non-round indices score higher.",
   "placeholder": "e.g. 55 or 120",
   "matchMode": "number",
   "rule": "triangular",

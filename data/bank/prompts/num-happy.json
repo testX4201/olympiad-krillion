@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a happy number",
-  "scopeNote": "A positive integer that eventually reaches 1 when repeatedly replacing it by the sum of the squares of its digits (1, 7, 10, 13, 19, 23, ...).",
+  "scopeNote": "A positive integer that eventually reaches 1 when repeatedly replacing it by the sum of the squares of its digits (1, 7, 10, 13, 19, 23,...).",
   "placeholder": "e.g. 7 or 19",
   "matchMode": "number",
   "rule": "happy",

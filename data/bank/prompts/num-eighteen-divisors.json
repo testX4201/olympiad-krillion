@@ -1,7 +1,7 @@
 {
   "id": "num-eighteen-divisors",
   "title": "Write down a positive integer with exactly 18 positive divisors",
-  "scopeNote": "Any integer with τ(n) = 18 (form p¹⁷, p⁸q, p⁵q², or p²q²r): 180 (= 2²×3²×5!), 252, 288, 300, 396, 450, 131072 (= 2¹⁷), …",
+  "scopeNote": "Any integer with τ(n) = 18 (form p¹⁷, p⁸q, p⁵q², or p²q²r): 180 (= 2²×3²×5!), 252, 288, 300, 396, 450, 131072 (= 2¹⁷), ….",
   "placeholder": "e.g. 180, 252, 288, 300, 396, 450, 131072...",
   "pack": "numbers",
   "dailySlot": "theory",

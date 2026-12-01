@@ -1,7 +1,7 @@
 {
   "id": "num-cube-minus-four",
   "title": "Write down a number of the form k³ − 4 (k ≥ 2)",
-  "scopeNote": "4 (= 2²!), 23, 60, 121 (= 11² — Fermat proved 4 and 121 are the ONLY two squares of the form k³ − 4!), 212, 339, …",
+  "scopeNote": "4 (= 2²!), 23, 60, 121 (= 11² — Fermat proved 4 and 121 are the ONLY two squares of the form k³ − 4!), 212, 339, ….",
   "placeholder": "e.g. 4, 23, 60, 121, 212, 339...",
   "pack": "numbers",
   "dailySlot": "theory",

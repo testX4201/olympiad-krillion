@@ -1,7 +1,7 @@
 {
   "id": "num-forty-five-divisors",
   "title": "Write down a positive integer with exactly 45 positive divisors (always a square!)",
-  "scopeNote": "Every integer with 45 divisors is a PERFECT SQUARE! Smallest is 3600 = 60² (seconds in 1 hour!), then 7056 (= 84²), 8100 (= 90²), 15876 (= 126²), …",
+  "scopeNote": "Every integer with 45 divisors is a PERFECT SQUARE! Smallest is 3600 = 60² (seconds in 1 hour!), then 7056 (= 84²), 8100 (= 90²), 15876 (= 126²), ….",
   "placeholder": "e.g. 3600, 7056, 8100, 15876, 17424...",
   "pack": "numbers",
   "dailySlot": "theory",

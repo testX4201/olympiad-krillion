@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a sphenic number (product of 3 distinct primes)",
-  "scopeNote": "A positive integer equal to p * q * r for three distinct primes (30, 42, 66, 70, 78, 102, 105, ...).",
+  "scopeNote": "A positive integer equal to p * q * r for three distinct primes (30, 42, 66, 70, 78, 102, 105,...).",
   "placeholder": "e.g. 30 or 105",
   "matchMode": "number",
   "rule": "sphenic",

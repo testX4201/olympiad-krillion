@@ -1,7 +1,7 @@
 {
   "id": "num-two-prime-factors",
   "title": "Write down a positive integer with exactly TWO distinct prime factors",
-  "scopeNote": "Any integer of the form p^a · q^b (p ≠ q prime, a, b ≥ 1): 6, 10, 12, 14, 15, 18, 20, 24, 36, 72, 100, 144, …",
+  "scopeNote": "Any integer of the form p^a · q^b (p ≠ q prime, a, b ≥ 1): 6, 10, 12, 14, 15, 18, 20, 24, 36, 72, 100, 144, ….",
   "placeholder": "e.g. 6, 10, 12, 15, 72, 100...",
   "pack": "numbers",
   "dailySlot": "theory",

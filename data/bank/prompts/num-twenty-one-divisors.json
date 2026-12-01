@@ -1,7 +1,7 @@
 {
   "id": "num-twenty-one-divisors",
   "title": "Write down a positive integer with exactly 21 positive divisors (p²⁰ or p⁶q²)",
-  "scopeNote": "Every integer with 21 divisors is a PERFECT SQUARE! 576 (= 24²), 1600 (= 40²), 2916 (= 54²), 3136 (= 56²), 1048576 (= 2²⁰), …",
+  "scopeNote": "Every integer with 21 divisors is a PERFECT SQUARE! 576 (= 24²), 1600 (= 40²), 2916 (= 54²), 3136 (= 56²), 1048576 (= 2²⁰), ….",
   "placeholder": "e.g. 576, 1600, 2916, 3136, 7744, 1048576...",
   "pack": "numbers",
   "dailySlot": "theory",

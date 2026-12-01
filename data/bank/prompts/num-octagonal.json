@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name an octagonal number k(3k - 2)",
-  "scopeNote": "Figurate octagonal numbers: 1, 8, 21, 40, 65, 96, 133, 176, ...",
+  "scopeNote": "Figurate octagonal numbers: 1, 8, 21, 40, 65, 96, 133, 176,...",
   "placeholder": "e.g. 21 or 65",
   "matchMode": "number",
   "rule": "octagonal",

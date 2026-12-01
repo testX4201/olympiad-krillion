@@ -1,7 +1,7 @@
 {
   "id": "named-math-operation-or-operator",
   "title": "Name a mathematical operation or operator",
-  "scopeNote": "Arithmetic, algebraic, logical, set-theoretic, vector, and calculus operations (e.g. Addition, Modulo, Derivative, Dot Product, XOR).",
+  "scopeNote": "Arithmetic, algebraic, logical, set-theoretic, vector, and calculus operations.",
   "placeholder": "e.g. Addition, Modulo, Derivative, Dot Product...",
   "pack": "theorems",
   "dailySlot": "theory",

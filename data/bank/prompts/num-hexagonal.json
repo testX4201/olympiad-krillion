@@ -3,7 +3,7 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Name a hexagonal number k(2k - 1)",
-  "scopeNote": "Every odd-indexed triangular number: 1, 6, 15, 28, 45, 66, 91, 120, ...",
+  "scopeNote": "Every odd-indexed triangular number: 1, 6, 15, 28, 45, 66, 91, 120,...",
   "placeholder": "e.g. 28 or 120",
   "matchMode": "number",
   "rule": "hexagonal",

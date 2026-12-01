@@ -1,7 +1,7 @@
 {
   "id": "num-eight-divisors",
   "title": "Write down a positive integer with exactly 8 positive divisors (p⁷, p³q, or pqr)",
-  "scopeNote": "Any integer with τ(n) = 8: 24, 30, 40, 42, 54, 56, 66, 70, 78, 88, 105, 128 = 2⁷, …",
+  "scopeNote": "Any integer with τ(n) = 8: 24, 30, 40, 42, 54, 56, 66, 70, 78, 88, 105, 128 = 2⁷, ….",
   "placeholder": "e.g. 24, 30, 40, 42, 54, 128...",
   "pack": "numbers",
   "dailySlot": "theory",

@@ -63,9 +63,8 @@ a { color: inherit; }
 .climb-video { transition: opacity 500ms ease, transform 1300ms cubic-bezier(0.22, 0.61, 0.36, 1); }
 .climb-video.on { opacity: 1; }
 /* while the video is travelling the stills step aside at once; they ease back in when it stops */
-.climb-scene.in-motion .climb-still { opacity: 0; transform: scale(1.07); transition: opacity 140ms linear, transform 900ms cubic-bezier(0.3, 0, 0.3, 1); }
-/* the camera pushes in while it climbs and eases back out as it settles */
-.climb-scene.in-motion .climb-video { transform: scale(1.07); transition: opacity 500ms ease, transform 900ms cubic-bezier(0.3, 0, 0.3, 1); }
+.climb-scene.in-motion .climb-still { opacity: 0; transition: opacity 140ms linear; }
+.climb-scene.in-motion .climb-video { transition: opacity 500ms ease; }
 .climb-veil {
   position: absolute; inset: 0; background: #0d0b12; opacity: 0;
   transition: opacity 260ms ease;
