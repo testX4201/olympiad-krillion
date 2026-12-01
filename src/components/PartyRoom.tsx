@@ -560,7 +560,7 @@ export default function PartyRoom({
               className="answer-input party-name-input"
               value={name}
               onChange={e => setName(e.target.value)}
-              placeholder="e.g. yq, GeoMain, MOPper…"
+              placeholder="e.g. Euler, Gauss, Emmy…"
               maxLength={18}
             />
             <div className="party-custom-row">
