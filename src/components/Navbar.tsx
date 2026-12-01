@@ -10,16 +10,16 @@ interface Props {
   onToggleMute: () => void;
   onHome: () => void;
   playing?: { current: number; total: number } | null;
+  showDepth?: boolean;
 }
 
-export default function Navbar({ stats, depth, muted, onToggleMute, onHome, playing }: Props) {
+export default function Navbar({ stats, depth, muted, onToggleMute, onHome, playing, showDepth }: Props) {
   return (
     <nav className="navbar">
       <div className="navbar-inner">
         <button className="navbar-brand" onClick={onHome} aria-label="Krillion home">
           <OlyMark />
           <span className="navbar-brand-name">Krillion</span>
-          <span className="navbar-pill">OLYMPIAD</span>
         </button>
         {playing && (
           <div className="navbar-center">
@@ -28,17 +28,19 @@ export default function Navbar({ stats, depth, muted, onToggleMute, onHome, play
                 <span key={i} className={'hud-dot' + (i === playing.current ? ' active' : '')} />
               ))}
             </div>
-            <span className="hud-progress-label">PROMPT {playing.current + 1} OF {playing.total}</span>
+            <span className="hud-progress-label">{playing.current + 1}/{playing.total}</span>
           </div>
         )}
         <div className="navbar-right">
-          {!playing && (
-            <>
-              <span className="nav-chip" title="Day streak"><Flame size={13} strokeWidth={1.75} />{stats.streak}</span>
-              <span className="nav-chip" title="Best score"><Trophy size={13} strokeWidth={1.75} />{stats.bestScore}</span>
-            </>
+          {!playing && stats.streak > 0 && (
+            <span className="nav-chip" title="Day streak"><Flame size={13} strokeWidth={1.75} />{stats.streak}</span>
           )}
-          <span className="nav-chip depth-chip">{COPY.hudProgressLabel} {formatUnitsShort(depth).replace('M','')}</span>
+          {!playing && stats.bestScore > 0 && (
+            <span className="nav-chip" title="Best score"><Trophy size={13} strokeWidth={1.75} />{stats.bestScore}</span>
+          )}
+          {showDepth && (
+            <span className="nav-chip depth-chip">{COPY.hudProgressLabel} {formatUnitsShort(depth).replace('M','')}</span>
+          )}
           <button className="icon-btn" onClick={onToggleMute} aria-label="Toggle sound">
             {muted ? <VolumeX size={15} strokeWidth={1.75} /> : <Volume2 size={15} strokeWidth={1.75} />}
           </button>

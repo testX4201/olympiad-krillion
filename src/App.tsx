@@ -168,6 +168,7 @@ export default function App() {
   }
 
   const playing = view.kind === 'play' ? roundInfo : null;
+  const showDepth = view.kind === 'play' || view.kind === 'summary';
   return (
     <div className={'app-shell' + (view.kind === 'play' && climbMoving ? ' travelling' : '')}>
       <ClimbScene target={targetDepth} onProgress={setDisplayDepth} plungePulse={plungePulse} plungePoints={plungePoints} celebration={view.kind === 'summary'} onMoving={setClimbMoving} />
@@ -178,8 +179,9 @@ export default function App() {
         onToggleMute={toggleMute}
         onHome={goHome}
         playing={playing}
+        showDepth={showDepth}
       />
-      <DepthRuler depth={displayDepth} />
+      {view.kind === 'play' && <DepthRuler depth={displayDepth} />}
       {content}
     </div>
   );
