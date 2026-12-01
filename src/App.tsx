@@ -39,6 +39,15 @@ export default function App() {
   const [roundInfo, setRoundInfo] = useState<{ current: number; total: number } | null>(null);
 
   useEffect(() => {
+    const onMove = (e: PointerEvent) => {
+      document.documentElement.style.setProperty('--mx', `${(e.clientX / window.innerWidth) * 100}%`);
+      document.documentElement.style.setProperty('--my', `${(e.clientY / window.innerHeight) * 100}%`);
+    };
+    window.addEventListener('pointermove', onMove, { passive: true });
+    return () => window.removeEventListener('pointermove', onMove);
+  }, []);
+
+  useEffect(() => {
     const u = new URLSearchParams(window.location.search).get('u');
     if (u !== null) {
       setTargetDepth(Math.max(0, Math.min(MAX_UNITS, Number(u) || 0)));
