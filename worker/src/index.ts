@@ -294,6 +294,7 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
       <td>${fmtTs(u.last_seen)}</td>
       <td><span class="pill ${esc(status)}">${esc(status)}</span>${u.flag_reason ? `<div class="sub">${esc(u.flag_reason)}</div>` : ''}</td>
       <td class="actions">
+        ${btn('inspect', { uid: u.uid }, 'Inspect')}
         ${status === 'banned'
           ? btn('unban', { kind: 'uid', value: u.uid }, 'Unban')
           : btn('ban', { kind: 'uid', value: u.uid }, 'Ban UID', 'danger')}
@@ -509,6 +510,16 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
   #toast.show { opacity: 1; transform: none; }
   #toast.err { border-left-color: var(--rose); }
 
+  /* User Inspector slide-over drawer */
+  #drawer-bg { position: fixed; inset: 0; background: rgba(9,9,11,0.72); backdrop-filter: blur(4px); display: none; justify-content: flex-end; z-index: 40; }
+  #drawer-bg.open { display: flex; }
+  #drawer { width: min(680px, 100vw); height: 100dvh; overflow-y: auto; background: var(--bg); border-left: 1px solid var(--line-strong); padding: 28px 32px 48px; }
+  .drawer-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--line); margin-bottom: 22px; }
+  .drawer-head h2 { margin: 2px 0 0; font-size: 18px; font-weight: 600; letter-spacing: -0.02em; }
+  .drawer-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-bottom: 20px; border-bottom: 1px solid var(--line); margin-bottom: 24px; }
+  .drawer-sec { margin-bottom: 26px; }
+  .drawer-sec h3 { margin: 0 0 10px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-3); }
+
   @media (max-width: 960px) {
     .shell { grid-template-columns: 1fr; }
     aside { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 16px; gap: 14px; }
@@ -611,6 +622,7 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
         <div class="seg" data-filter="bugs">
           <button class="on" data-status="all">All</button>
           <button data-status="open">Open</button>
+          <button data-status="missing">Missing Answers</button>
           <button data-status="triaged">Triaged</button>
           <button data-status="resolved">Resolved</button>
           <button data-status="spam">Spam</button>
@@ -669,6 +681,7 @@ async function renderAdminDashboard(env: Env, key: string): Promise<Response> {
     </section>
   </main>
 </div>
+<div id="drawer-bg"><div id="drawer"><div id="drawer-body"></div></div></div>
 <div id="toast"></div>
 
 <script>
@@ -707,7 +720,7 @@ function applyFilter(name) {
   $$('tbody tr', tbl).forEach(tr => {
     if (!tr.dataset.search) return;
     const okQ = !f.q || tr.dataset.search.includes(f.q);
-    const okS = f.status === 'all' || tr.dataset.status === f.status;
+    const okS = f.status === 'all' || (f.status === 'missing' ? tr.dataset.search.includes('missing answer') : tr.dataset.status === f.status);
     tr.style.display = okQ && okS ? '' : 'none';
   });
 }
@@ -728,10 +741,60 @@ async function api(path, body) {
 }
 function reloadSoon() { setTimeout(() => location.reload(), 650); }
 
+function escHtml(s) {
+  return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+async function openUserDrawer(uid) {
+  const bg = $('#drawer-bg'), body = $('#drawer-body');
+  bg.classList.add('open');
+  body.innerHTML = '<div class="empty-inline">Loading activity for ' + escHtml(uid) + '…</div>';
+  try {
+    const r = await fetch('/api/admin/user?uid=' + encodeURIComponent(uid) + '&key=' + encodeURIComponent(KEY));
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const data = await r.json();
+    const u = data.user || {};
+    const prompts = (data.events || []).filter(e => e.event === 'prompt_answer' || e.event === 'game_start' || e.event === 'game_complete');
+    const bugs = data.bugs || [];
+    const promptRows = prompts.length ? prompts.map(e => {
+      let p = {}; try { p = JSON.parse(e.payload || '{}'); } catch {}
+      const detail = e.event === 'prompt_answer'
+        ? '<span class="mono">' + escHtml(p.promptId || '') + '</span> · typed <code>' + escHtml(p.input || '—') + '</code>' + (p.canonical ? ' → ' + escHtml(p.canonical) + ' (' + escHtml(p.tier || '') + ')' : '')
+        : escHtml(p.label || e.event) + (p.score !== undefined ? ' · score ' + escHtml(p.score) + '/' + escHtml(p.maxScore) : '');
+      const st = e.event === 'prompt_answer' ? (p.status || 'ok') : e.event;
+      const cls = st === 'accepted' ? 'ok' : (st === 'rejected' ? 'banned' : 'triaged');
+      return '<tr><td class="mono muted">' + rel(Number(e.ts)) + '</td><td><span class="pill ' + cls + '">' + escHtml(st) + '</span></td><td>' + detail + '</td></tr>';
+    }).join('') : '<tr><td colspan="3" class="empty-cell">No gameplay prompts logged for this user yet.</td></tr>';
+    const bugList = bugs.length ? bugs.map(b =>
+      '<tr><td class="mono primary-cell">' + escHtml(b.bug_id) + '<div class="sub">' + rel(Number(b.ts)) + '</div></td>' +
+      '<td><div class="cat-lbl">' + escHtml(b.category) + '</div>' + (b.prompt_id ? '<div class="mono sub">' + escHtml(b.prompt_id) + '</div>' : '') + (b.typed_answer ? '<div class="sub">typed <code>' + escHtml(b.typed_answer) + '</code></div>' : '') + '</td>' +
+      '<td class="msg">' + escHtml(b.message) + '</td>' +
+      '<td><span class="pill ' + escHtml(b.status) + '">' + escHtml(b.status) + '</span></td></tr>'
+    ).join('') : '<tr><td colspan="4" class="empty-cell">No bug or missing-answer reports submitted by this user.</td></tr>';
+    body.innerHTML =
+      '<div class="drawer-head"><div><div class="page-eyebrow">User Inspector</div><h2 class="mono">' + escHtml(u.uid || uid) + '</h2></div>' +
+      '<button class="btn" id="close-drawer">Close</button></div>' +
+      '<div class="drawer-meta">' +
+        '<div><div class="kpi-lbl">IP &amp; Region</div><div class="mono">' + escHtml(u.last_ip || '—') + '</div><div class="sub">' + escHtml(u.country || '—') + ' · ' + escHtml(u.asn || '—') + '</div></div>' +
+        '<div><div class="kpi-lbl">Device Sig</div><div class="mono">' + escHtml(u.device_sig || '—') + '</div><div class="sub">' + escHtml(u.last_handle || 'anonymous') + '</div></div>' +
+        '<div><div class="kpi-lbl">Activity</div><div class="mono">' + escHtml(u.games ?? 0) + ' games · ' + escHtml(u.events ?? 0) + ' events</div><div class="sub">' + escHtml(u.bugs ?? 0) + ' reports · status ' + escHtml(u.status || 'ok') + '</div></div>' +
+      '</div>' +
+      '<div class="drawer-sec"><h3>Played Prompts &amp; Answers (' + prompts.length + ')</h3><div class="tbl-wrap"><table><thead><tr><th>When</th><th>Outcome</th><th>Prompt &amp; Input</th></tr></thead><tbody>' + promptRows + '</tbody></table></div></div>' +
+      '<div class="drawer-sec"><h3>Submitted Reports &amp; Missing Answers (' + bugs.length + ')</h3><div class="tbl-wrap"><table><thead><tr><th>Bug ID</th><th>Context</th><th>Report</th><th>Status</th></tr></thead><tbody>' + bugList + '</tbody></table></div></div>';
+    $('#close-drawer')?.addEventListener('click', () => bg.classList.remove('open'));
+  } catch (err) {
+    body.innerHTML = '<div class="empty-inline">Failed to load user: ' + escHtml(err.message) + '</div>';
+  }
+}
+$('#drawer-bg').addEventListener('click', e => { if (e.target === e.currentTarget) e.currentTarget.classList.remove('open'); });
+
 document.addEventListener('click', async e => {
   const b = e.target.closest('button.act'); if (!b) return;
   const d = b.dataset;
   try {
+    if (d.action === 'inspect') {
+      await openUserDrawer(d.uid);
+      return;
+    }
     if (d.action === 'ban') {
       if (!d.value || d.value === 'unknown') return toast('No valid value to ban', true);
       const reason = prompt('Ban ' + d.kind + ' ' + d.value + '? Reason:', 'manual');
@@ -795,6 +858,16 @@ export default {
       }
       if (req.method === 'GET' && url.pathname === '/admin') {
         return renderAdminDashboard(env, url.searchParams.get('key') || '');
+      }
+      if (req.method === 'GET' && url.pathname === '/api/admin/user') {
+        const uid = url.searchParams.get('uid') || '';
+        if (!uid) return jsonResp({ error: 'uid required' }, 400);
+        const [user, eventsRes, bugsRes] = await Promise.all([
+          env.DB.prepare(`SELECT * FROM users WHERE uid = ?`).bind(uid).first(),
+          env.DB.prepare(`SELECT ts, event, country, payload FROM events WHERE uid = ? ORDER BY ts DESC LIMIT 120`).bind(uid).all(),
+          env.DB.prepare(`SELECT * FROM bugs WHERE uid = ? ORDER BY ts DESC LIMIT 100`).bind(uid).all(),
+        ]);
+        return jsonResp({ user, events: eventsRes.results, bugs: bugsRes.results });
       }
       const body = (await req.json().catch(() => ({}))) as Record<string, string>;
       if (url.pathname === '/api/admin/ban' && body.kind && body.value) {

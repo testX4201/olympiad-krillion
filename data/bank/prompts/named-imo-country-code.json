@@ -1,8 +1,8 @@
 {
   "id": "named-imo-country-code",
   "title": "Name an IMO 3-letter country code",
-  "scopeNote": "Official 3-letter IMO team codes from imo-official.org.",
-  "placeholder": "Type a 3-letter country code…",
+  "scopeNote": "Official 3-letter IMO team codes from imo-official.org, including historical teams (e.g. USA).",
+  "placeholder": "e.g. USA…",
   "pack": "imo_lore",
   "dailySlot": "imo_history",
   "answers": [
@@ -10,7 +10,8 @@
       "canonical": "USA",
       "tier": "plankton",
       "aliases": [
-        "united states"
+        "united states",
+        "united states of america"
       ],
       "detail": "United States of America — 9-time #1 IMO team."
     },
@@ -18,7 +19,8 @@
       "canonical": "CHN",
       "tier": "plankton",
       "aliases": [
-        "china"
+        "china",
+        "people's republic of china"
       ],
       "detail": "People's Republic of China — record 25-time #1 IMO team."
     },
@@ -52,7 +54,8 @@
       "tier": "plankton",
       "aliases": [
         "south korea",
-        "korea"
+        "korea",
+        "republic of korea"
       ],
       "detail": "Republic of Korea — 3-time #1 IMO team."
     },
@@ -60,7 +63,8 @@
       "canonical": "RUS",
       "tier": "plankton",
       "aliases": [
-        "russia"
+        "russia",
+        "russian federation"
       ],
       "detail": "Russian Federation — perennial top-3 IMO powerhouse."
     },
@@ -68,7 +72,8 @@
       "canonical": "ROU",
       "tier": "too_clever",
       "aliases": [
-        "romania"
+        "romania",
+        "rom"
       ],
       "detail": "Romania — founder and host of the very first IMO in 1959!"
     },
@@ -84,7 +89,8 @@
       "canonical": "VNM",
       "tier": "too_clever",
       "aliases": [
-        "vietnam"
+        "vietnam",
+        "vie"
       ],
       "detail": "Vietnam — top-10 powerhouse and host of IMO 2007 (Hanoi)."
     },
@@ -124,7 +130,9 @@
       "canonical": "TWN",
       "tier": "schooler",
       "aliases": [
-        "taiwan"
+        "taiwan",
+        "tpe",
+        "chinese taipei"
       ],
       "detail": "Taiwan — consistent top-15 IMO team."
     },
@@ -132,7 +140,8 @@
       "canonical": "SGP",
       "tier": "schooler",
       "aliases": [
-        "singapore"
+        "singapore",
+        "sin"
       ],
       "detail": "Singapore — powerhouse relative to population."
     },
@@ -148,7 +157,9 @@
       "canonical": "IRN",
       "tier": "schooler",
       "aliases": [
-        "iran"
+        "iran",
+        "islamic republic of iran",
+        "iri"
       ],
       "detail": "Islamic Republic of Iran — #1 overall at IMO 1998."
     },
@@ -188,7 +199,8 @@
       "canonical": "BGR",
       "tier": "rare",
       "aliases": [
-        "bulgaria"
+        "bulgaria",
+        "bul"
       ],
       "detail": "Bulgaria — competed in every single IMO since 1959; #1 in 2003."
     },
@@ -204,7 +216,8 @@
       "canonical": "TUR",
       "tier": "rare",
       "aliases": [
-        "turkey"
+        "turkey",
+        "türkiye"
       ],
       "detail": "Türkiye — host of IMO 1993 (Istanbul)."
     },
@@ -244,7 +257,9 @@
       "canonical": "NLD",
       "tier": "rare",
       "aliases": [
-        "netherlands"
+        "netherlands",
+        "ned",
+        "holland"
       ],
       "detail": "Netherlands — host of IMO 2011 (Amsterdam)."
     },
@@ -294,7 +309,9 @@
       "tier": "krillion",
       "aliases": [
         "ussr",
-        "soviet union"
+        "soviet union",
+        "union of soviet socialist republics",
+        "urs"
       ],
       "detail": "Historical IMO code for the USSR (14-time #1 IMO team!)."
     },
@@ -302,7 +319,9 @@
       "canonical": "GDR",
       "tier": "krillion",
       "aliases": [
-        "east germany"
+        "east germany",
+        "german democratic republic",
+        "ddr"
       ],
       "detail": "Historical IMO code for East Germany (#1 in 1968 and 1974)."
     },
@@ -319,7 +338,6 @@
       "tier": "plankton",
       "aliases": [
         "ger",
-        "germany",
         "deu"
       ],
       "detail": "Germany's official IMO country code — top-10 powerhouse and host of IMO 1989 & 2009!"
@@ -415,6 +433,911 @@
         "sri lanka"
       ],
       "detail": "Long-standing South Asian IMO team since 1995!"
+    },
+    {
+      "canonical": "AFG",
+      "tier": "midnight",
+      "aliases": [
+        "afghanistan"
+      ],
+      "detail": "Afghanistan — official IMO team code (AFG)."
+    },
+    {
+      "canonical": "AGO",
+      "tier": "midnight",
+      "aliases": [
+        "angola"
+      ],
+      "detail": "Angola — official IMO team code (AGO)."
+    },
+    {
+      "canonical": "ALB",
+      "tier": "midnight",
+      "aliases": [
+        "albania"
+      ],
+      "detail": "Albania — official IMO team code (ALB)."
+    },
+    {
+      "canonical": "ALG",
+      "tier": "midnight",
+      "aliases": [
+        "algeria"
+      ],
+      "detail": "Algeria — official IMO team code (ALG)."
+    },
+    {
+      "canonical": "ARG",
+      "tier": "midnight",
+      "aliases": [
+        "argentina"
+      ],
+      "detail": "Argentina — official IMO team code (ARG)."
+    },
+    {
+      "canonical": "ARM",
+      "tier": "midnight",
+      "aliases": [
+        "armenia"
+      ],
+      "detail": "Armenia — official IMO team code (ARM)."
+    },
+    {
+      "canonical": "AUT",
+      "tier": "midnight",
+      "aliases": [
+        "austria"
+      ],
+      "detail": "Austria — official IMO team code (AUT)."
+    },
+    {
+      "canonical": "AZE",
+      "tier": "midnight",
+      "aliases": [
+        "azerbaijan"
+      ],
+      "detail": "Azerbaijan — official IMO team code (AZE)."
+    },
+    {
+      "canonical": "BAH",
+      "tier": "midnight",
+      "aliases": [
+        "bahrain"
+      ],
+      "detail": "Bahrain — official IMO team code (BAH)."
+    },
+    {
+      "canonical": "BEL",
+      "tier": "midnight",
+      "aliases": [
+        "belgium"
+      ],
+      "detail": "Belgium — official IMO team code (BEL)."
+    },
+    {
+      "canonical": "BEN",
+      "tier": "midnight",
+      "aliases": [
+        "benin"
+      ],
+      "detail": "Benin — official IMO team code (BEN)."
+    },
+    {
+      "canonical": "BFA",
+      "tier": "midnight",
+      "aliases": [
+        "burkina faso"
+      ],
+      "detail": "Burkina Faso — official IMO team code (BFA)."
+    },
+    {
+      "canonical": "BGD",
+      "tier": "midnight",
+      "aliases": [
+        "bangladesh"
+      ],
+      "detail": "Bangladesh — official IMO team code (BGD)."
+    },
+    {
+      "canonical": "BIH",
+      "tier": "midnight",
+      "aliases": [
+        "bosnia and herzegovina"
+      ],
+      "detail": "Bosnia and Herzegovina — official IMO team code (BIH)."
+    },
+    {
+      "canonical": "BLR",
+      "tier": "midnight",
+      "aliases": [
+        "belarus"
+      ],
+      "detail": "Belarus — official IMO team code (BLR)."
+    },
+    {
+      "canonical": "BMU",
+      "tier": "midnight",
+      "aliases": [
+        "bermuda"
+      ],
+      "detail": "Bermuda — official IMO team code (BMU)."
+    },
+    {
+      "canonical": "BOL",
+      "tier": "midnight",
+      "aliases": [
+        "bolivia"
+      ],
+      "detail": "Bolivia — official IMO team code (BOL)."
+    },
+    {
+      "canonical": "BRU",
+      "tier": "midnight",
+      "aliases": [
+        "brunei"
+      ],
+      "detail": "Brunei — official IMO team code (BRU)."
+    },
+    {
+      "canonical": "BTN",
+      "tier": "midnight",
+      "aliases": [
+        "bhutan"
+      ],
+      "detail": "Bhutan — official IMO team code (BTN)."
+    },
+    {
+      "canonical": "BWA",
+      "tier": "krillion",
+      "aliases": [
+        "botswana"
+      ],
+      "detail": "Botswana — official IMO team code (BWA)."
+    },
+    {
+      "canonical": "CHI",
+      "tier": "midnight",
+      "aliases": [
+        "chile"
+      ],
+      "detail": "Chile — official IMO team code (CHI)."
+    },
+    {
+      "canonical": "CIS",
+      "tier": "krillion",
+      "aliases": [
+        "commonwealth of independent states"
+      ],
+      "detail": "Commonwealth of Independent States — competed at IMO 1992 (Moscow) after the USSR dissolved."
+    },
+    {
+      "canonical": "CIV",
+      "tier": "midnight",
+      "aliases": [
+        "ivory coast"
+      ],
+      "detail": "Ivory Coast — official IMO team code (CIV)."
+    },
+    {
+      "canonical": "CMR",
+      "tier": "midnight",
+      "aliases": [
+        "cameroon"
+      ],
+      "detail": "Cameroon — official IMO team code (CMR)."
+    },
+    {
+      "canonical": "COL",
+      "tier": "midnight",
+      "aliases": [
+        "colombia"
+      ],
+      "detail": "Colombia — official IMO team code (COL)."
+    },
+    {
+      "canonical": "CRI",
+      "tier": "midnight",
+      "aliases": [
+        "costa rica",
+        "crc"
+      ],
+      "detail": "Costa Rica — official IMO team code (CRI)."
+    },
+    {
+      "canonical": "CUB",
+      "tier": "midnight",
+      "aliases": [
+        "cuba"
+      ],
+      "detail": "Cuba — official IMO team code (CUB)."
+    },
+    {
+      "canonical": "CYP",
+      "tier": "midnight",
+      "aliases": [
+        "cyprus"
+      ],
+      "detail": "Cyprus — official IMO team code (CYP)."
+    },
+    {
+      "canonical": "CZS",
+      "tier": "krillion",
+      "aliases": [
+        "tch"
+      ],
+      "detail": "Czechoslovakia — competed at the IMO from 1959 to 1992."
+    },
+    {
+      "canonical": "DEN",
+      "tier": "midnight",
+      "aliases": [
+        "denmark"
+      ],
+      "detail": "Denmark — official IMO team code (DEN)."
+    },
+    {
+      "canonical": "DOM",
+      "tier": "midnight",
+      "aliases": [
+        "dominican republic"
+      ],
+      "detail": "Dominican Republic — official IMO team code (DOM)."
+    },
+    {
+      "canonical": "ECU",
+      "tier": "midnight",
+      "aliases": [
+        "ecuador"
+      ],
+      "detail": "Ecuador — official IMO team code (ECU)."
+    },
+    {
+      "canonical": "EGY",
+      "tier": "midnight",
+      "aliases": [
+        "egypt"
+      ],
+      "detail": "Egypt — official IMO team code (EGY)."
+    },
+    {
+      "canonical": "ESP",
+      "tier": "midnight",
+      "aliases": [
+        "spain"
+      ],
+      "detail": "Spain — official IMO team code (ESP)."
+    },
+    {
+      "canonical": "EST",
+      "tier": "midnight",
+      "aliases": [
+        "estonia"
+      ],
+      "detail": "Estonia — official IMO team code (EST)."
+    },
+    {
+      "canonical": "ETH",
+      "tier": "midnight",
+      "aliases": [
+        "ethiopia"
+      ],
+      "detail": "Ethiopia — official IMO team code (ETH)."
+    },
+    {
+      "canonical": "FIN",
+      "tier": "midnight",
+      "aliases": [
+        "finland"
+      ],
+      "detail": "Finland — official IMO team code (FIN)."
+    },
+    {
+      "canonical": "GEO",
+      "tier": "midnight",
+      "aliases": [
+        "georgia"
+      ],
+      "detail": "Georgia — official IMO team code (GEO)."
+    },
+    {
+      "canonical": "GER",
+      "tier": "midnight",
+      "aliases": [],
+      "detail": "Germany — official IMO team code (GER)."
+    },
+    {
+      "canonical": "GHA",
+      "tier": "krillion",
+      "aliases": [
+        "ghana"
+      ],
+      "detail": "Ghana — official IMO team code (GHA)."
+    },
+    {
+      "canonical": "GMB",
+      "tier": "midnight",
+      "aliases": [
+        "gambia"
+      ],
+      "detail": "Gambia — official IMO team code (GMB)."
+    },
+    {
+      "canonical": "GTM",
+      "tier": "midnight",
+      "aliases": [
+        "guatemala"
+      ],
+      "detail": "Guatemala — official IMO team code (GTM)."
+    },
+    {
+      "canonical": "HEL",
+      "tier": "midnight",
+      "aliases": [
+        "greece"
+      ],
+      "detail": "Greece — official IMO team code (HEL)."
+    },
+    {
+      "canonical": "HND",
+      "tier": "midnight",
+      "aliases": [
+        "honduras"
+      ],
+      "detail": "Honduras — official IMO team code (HND)."
+    },
+    {
+      "canonical": "HRV",
+      "tier": "midnight",
+      "aliases": [
+        "croatia",
+        "cro"
+      ],
+      "detail": "Croatia — official IMO team code (HRV)."
+    },
+    {
+      "canonical": "IDN",
+      "tier": "midnight",
+      "aliases": [
+        "indonesia",
+        "ina"
+      ],
+      "detail": "Indonesia — official IMO team code (IDN)."
+    },
+    {
+      "canonical": "IRL",
+      "tier": "midnight",
+      "aliases": [
+        "ireland"
+      ],
+      "detail": "Ireland — official IMO team code (IRL)."
+    },
+    {
+      "canonical": "IRQ",
+      "tier": "krillion",
+      "aliases": [
+        "iraq"
+      ],
+      "detail": "Iraq — official IMO team code (IRQ)."
+    },
+    {
+      "canonical": "ISL",
+      "tier": "midnight",
+      "aliases": [
+        "iceland"
+      ],
+      "detail": "Iceland — official IMO team code (ISL)."
+    },
+    {
+      "canonical": "JAM",
+      "tier": "midnight",
+      "aliases": [
+        "jamaica"
+      ],
+      "detail": "Jamaica — official IMO team code (JAM)."
+    },
+    {
+      "canonical": "KEN",
+      "tier": "midnight",
+      "aliases": [
+        "kenya"
+      ],
+      "detail": "Kenya — official IMO team code (KEN)."
+    },
+    {
+      "canonical": "KGZ",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Kyrgyzstan — official IMO team code (KGZ)."
+    },
+    {
+      "canonical": "KHM",
+      "tier": "krillion",
+      "aliases": [
+        "cambodia"
+      ],
+      "detail": "Cambodia — official IMO team code (KHM)."
+    },
+    {
+      "canonical": "KSV",
+      "tier": "midnight",
+      "aliases": [
+        "kosovo"
+      ],
+      "detail": "Kosovo — official IMO team code (KSV)."
+    },
+    {
+      "canonical": "KWT",
+      "tier": "krillion",
+      "aliases": [
+        "kuwait"
+      ],
+      "detail": "Kuwait — official IMO team code (KWT)."
+    },
+    {
+      "canonical": "LAO",
+      "tier": "krillion",
+      "aliases": [
+        "laos"
+      ],
+      "detail": "Laos — official IMO team code (LAO)."
+    },
+    {
+      "canonical": "LBN",
+      "tier": "midnight",
+      "aliases": [
+        "lebanon"
+      ],
+      "detail": "Lebanon — official IMO team code (LBN)."
+    },
+    {
+      "canonical": "LBY",
+      "tier": "midnight",
+      "aliases": [
+        "libya"
+      ],
+      "detail": "Libya — official IMO team code (LBY)."
+    },
+    {
+      "canonical": "LIE",
+      "tier": "krillion",
+      "aliases": [
+        "liechtenstein"
+      ],
+      "detail": "Liechtenstein — official IMO team code (LIE)."
+    },
+    {
+      "canonical": "LKA",
+      "tier": "midnight",
+      "aliases": [],
+      "detail": "Sri Lanka — official IMO team code (LKA)."
+    },
+    {
+      "canonical": "LTU",
+      "tier": "midnight",
+      "aliases": [
+        "lithuania"
+      ],
+      "detail": "Lithuania — official IMO team code (LTU)."
+    },
+    {
+      "canonical": "LUX",
+      "tier": "midnight",
+      "aliases": [
+        "luxembourg"
+      ],
+      "detail": "Luxembourg — official IMO team code (LUX)."
+    },
+    {
+      "canonical": "LVA",
+      "tier": "midnight",
+      "aliases": [
+        "latvia"
+      ],
+      "detail": "Latvia — official IMO team code (LVA)."
+    },
+    {
+      "canonical": "MAC",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Macau — official IMO team code (MAC)."
+    },
+    {
+      "canonical": "MAR",
+      "tier": "midnight",
+      "aliases": [
+        "morocco"
+      ],
+      "detail": "Morocco — official IMO team code (MAR)."
+    },
+    {
+      "canonical": "MAS",
+      "tier": "midnight",
+      "aliases": [
+        "malaysia"
+      ],
+      "detail": "Malaysia — official IMO team code (MAS)."
+    },
+    {
+      "canonical": "MDA",
+      "tier": "midnight",
+      "aliases": [
+        "republic of moldova"
+      ],
+      "detail": "Republic of Moldova — official IMO team code (MDA)."
+    },
+    {
+      "canonical": "MDG",
+      "tier": "midnight",
+      "aliases": [
+        "madagascar"
+      ],
+      "detail": "Madagascar — official IMO team code (MDG)."
+    },
+    {
+      "canonical": "MEX",
+      "tier": "midnight",
+      "aliases": [
+        "mexico"
+      ],
+      "detail": "Mexico — official IMO team code (MEX)."
+    },
+    {
+      "canonical": "MKD",
+      "tier": "midnight",
+      "aliases": [],
+      "detail": "North Macedonia — official IMO team code (MKD)."
+    },
+    {
+      "canonical": "MMR",
+      "tier": "krillion",
+      "aliases": [
+        "myanmar"
+      ],
+      "detail": "Myanmar — official IMO team code (MMR)."
+    },
+    {
+      "canonical": "MNE",
+      "tier": "midnight",
+      "aliases": [],
+      "detail": "Montenegro — official IMO team code (MNE)."
+    },
+    {
+      "canonical": "MOZ",
+      "tier": "midnight",
+      "aliases": [
+        "mozambique"
+      ],
+      "detail": "Mozambique — official IMO team code (MOZ)."
+    },
+    {
+      "canonical": "MRT",
+      "tier": "midnight",
+      "aliases": [
+        "mauritania"
+      ],
+      "detail": "Mauritania — official IMO team code (MRT)."
+    },
+    {
+      "canonical": "MUS",
+      "tier": "midnight",
+      "aliases": [
+        "mauritius"
+      ],
+      "detail": "Mauritius — official IMO team code (MUS)."
+    },
+    {
+      "canonical": "NAM",
+      "tier": "midnight",
+      "aliases": [
+        "namibia"
+      ],
+      "detail": "Namibia — official IMO team code (NAM)."
+    },
+    {
+      "canonical": "NCY",
+      "tier": "midnight",
+      "aliases": [
+        "turkish republic of northern cyprus"
+      ],
+      "detail": "Turkish Republic of Northern Cyprus — official IMO team code (NCY)."
+    },
+    {
+      "canonical": "NGA",
+      "tier": "midnight",
+      "aliases": [
+        "nigeria"
+      ],
+      "detail": "Nigeria — official IMO team code (NGA)."
+    },
+    {
+      "canonical": "NIC",
+      "tier": "midnight",
+      "aliases": [
+        "nicaragua"
+      ],
+      "detail": "Nicaragua — official IMO team code (NIC)."
+    },
+    {
+      "canonical": "NPL",
+      "tier": "midnight",
+      "aliases": [
+        "nepal"
+      ],
+      "detail": "Nepal — official IMO team code (NPL)."
+    },
+    {
+      "canonical": "OMN",
+      "tier": "krillion",
+      "aliases": [
+        "oman"
+      ],
+      "detail": "Oman — official IMO team code (OMN)."
+    },
+    {
+      "canonical": "PAK",
+      "tier": "midnight",
+      "aliases": [
+        "pakistan"
+      ],
+      "detail": "Pakistan — official IMO team code (PAK)."
+    },
+    {
+      "canonical": "PAN",
+      "tier": "midnight",
+      "aliases": [
+        "panama"
+      ],
+      "detail": "Panama — official IMO team code (PAN)."
+    },
+    {
+      "canonical": "PAR",
+      "tier": "midnight",
+      "aliases": [
+        "paraguay"
+      ],
+      "detail": "Paraguay — official IMO team code (PAR)."
+    },
+    {
+      "canonical": "PHI",
+      "tier": "midnight",
+      "aliases": [
+        "philippines"
+      ],
+      "detail": "Philippines — official IMO team code (PHI)."
+    },
+    {
+      "canonical": "POR",
+      "tier": "midnight",
+      "aliases": [
+        "portugal"
+      ],
+      "detail": "Portugal — official IMO team code (POR)."
+    },
+    {
+      "canonical": "PRI",
+      "tier": "krillion",
+      "aliases": [
+        "puerto rico",
+        "pur"
+      ],
+      "detail": "Puerto Rico — official IMO team code (PRI)."
+    },
+    {
+      "canonical": "PRK",
+      "tier": "midnight",
+      "aliases": [
+        "democratic people's republic of korea"
+      ],
+      "detail": "Democratic People's Republic of Korea — official IMO team code (PRK)."
+    },
+    {
+      "canonical": "PSE",
+      "tier": "krillion",
+      "aliases": [
+        "palestine"
+      ],
+      "detail": "Palestine — official IMO team code (PSE)."
+    },
+    {
+      "canonical": "QAT",
+      "tier": "krillion",
+      "aliases": [
+        "qatar"
+      ],
+      "detail": "Qatar — official IMO team code (QAT)."
+    },
+    {
+      "canonical": "RWA",
+      "tier": "midnight",
+      "aliases": [
+        "rwanda"
+      ],
+      "detail": "Rwanda — official IMO team code (RWA)."
+    },
+    {
+      "canonical": "SAF",
+      "tier": "midnight",
+      "aliases": [],
+      "detail": "South Africa — official IMO team code (SAF)."
+    },
+    {
+      "canonical": "SAU",
+      "tier": "midnight",
+      "aliases": [
+        "saudi arabia"
+      ],
+      "detail": "Saudi Arabia — official IMO team code (SAU)."
+    },
+    {
+      "canonical": "SCG",
+      "tier": "krillion",
+      "aliases": [
+        "serbia and montenegro"
+      ],
+      "detail": "Serbia and Montenegro — competed at the IMO from 2003 to 2006."
+    },
+    {
+      "canonical": "SEN",
+      "tier": "midnight",
+      "aliases": [
+        "senegal"
+      ],
+      "detail": "Senegal — official IMO team code (SEN)."
+    },
+    {
+      "canonical": "SLV",
+      "tier": "midnight",
+      "aliases": [
+        "el salvador",
+        "esa"
+      ],
+      "detail": "El Salvador — official IMO team code (SLV)."
+    },
+    {
+      "canonical": "SUI",
+      "tier": "midnight",
+      "aliases": [
+        "switzerland"
+      ],
+      "detail": "Switzerland — official IMO team code (SUI)."
+    },
+    {
+      "canonical": "SVK",
+      "tier": "midnight",
+      "aliases": [
+        "slovakia"
+      ],
+      "detail": "Slovakia — official IMO team code (SVK)."
+    },
+    {
+      "canonical": "SVN",
+      "tier": "midnight",
+      "aliases": [
+        "slovenia",
+        "slo"
+      ],
+      "detail": "Slovenia — official IMO team code (SVN)."
+    },
+    {
+      "canonical": "SWE",
+      "tier": "midnight",
+      "aliases": [
+        "sweden"
+      ],
+      "detail": "Sweden — official IMO team code (SWE)."
+    },
+    {
+      "canonical": "SYR",
+      "tier": "krillion",
+      "aliases": [
+        "syria"
+      ],
+      "detail": "Syria — official IMO team code (SYR)."
+    },
+    {
+      "canonical": "TJK",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Tajikistan — official IMO team code (TJK)."
+    },
+    {
+      "canonical": "TKM",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Turkmenistan — official IMO team code (TKM)."
+    },
+    {
+      "canonical": "TTO",
+      "tier": "midnight",
+      "aliases": [
+        "trinidad and tobago"
+      ],
+      "detail": "Trinidad and Tobago — official IMO team code (TTO)."
+    },
+    {
+      "canonical": "TUN",
+      "tier": "midnight",
+      "aliases": [
+        "tunisia"
+      ],
+      "detail": "Tunisia — official IMO team code (TUN)."
+    },
+    {
+      "canonical": "TZA",
+      "tier": "midnight",
+      "aliases": [
+        "tanzania"
+      ],
+      "detail": "Tanzania — official IMO team code (TZA)."
+    },
+    {
+      "canonical": "UAE",
+      "tier": "midnight",
+      "aliases": [
+        "united arab emirates"
+      ],
+      "detail": "United Arab Emirates — official IMO team code (UAE)."
+    },
+    {
+      "canonical": "UGA",
+      "tier": "krillion",
+      "aliases": [
+        "uganda"
+      ],
+      "detail": "Uganda — official IMO team code (UGA)."
+    },
+    {
+      "canonical": "UNK",
+      "tier": "midnight",
+      "aliases": [],
+      "detail": "United Kingdom — official IMO team code (UNK)."
+    },
+    {
+      "canonical": "URY",
+      "tier": "midnight",
+      "aliases": [
+        "uruguay",
+        "uru"
+      ],
+      "detail": "Uruguay — official IMO team code (URY)."
+    },
+    {
+      "canonical": "UZB",
+      "tier": "midnight",
+      "aliases": [],
+      "detail": "Uzbekistan — official IMO team code (UZB)."
+    },
+    {
+      "canonical": "VEN",
+      "tier": "midnight",
+      "aliases": [
+        "venezuela"
+      ],
+      "detail": "Venezuela — official IMO team code (VEN)."
+    },
+    {
+      "canonical": "YEM",
+      "tier": "midnight",
+      "aliases": [
+        "yemen"
+      ],
+      "detail": "Yemen — official IMO team code (YEM)."
+    },
+    {
+      "canonical": "YUG",
+      "tier": "krillion",
+      "aliases": [
+        "yugoslavia"
+      ],
+      "detail": "Yugoslavia — competed at the IMO from 1963 to 2002 and hosted IMO 1967 & 1977."
+    },
+    {
+      "canonical": "ZWE",
+      "tier": "midnight",
+      "aliases": [
+        "zimbabwe"
+      ],
+      "detail": "Zimbabwe — official IMO team code (ZWE)."
     }
   ],
   "matchMode": "text"

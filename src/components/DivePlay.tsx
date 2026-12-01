@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
-import { ArrowRight, ChevronDown, ChevronUp, ExternalLink, Search, Timer, X } from 'lucide-react';
+import { ArrowRight, Check, ChevronDown, ChevronUp, ExternalLink, Flag, Search, Timer, X } from 'lucide-react';
 import type { OutcomeTier, ProblemLookup, Prompt, Tier } from '../engine/types';
 import { TIER_META, TIER_ORDER } from '../engine/types';
 import { matchAnswer, type MatchResult } from '../engine/matcher';
 import { recordRoundBest } from '../engine/storage';
+import { submitBugReport, trackEvent } from '../engine/telemetry';
 import MathText from './MathText';
 import { COPY, MAX_UNITS, UNIT_LABEL, formatGain, toMohs } from '../theme/world';
 import { ASCENT, ascentWait } from '../engine/climb';
@@ -56,7 +57,10 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
   const [current, setCurrent] = useState<RoundResult | null>(null);
   const [sandbox, setSandbox] = useState('');
   const [sandboxResult, setSandboxResult] = useState<string | null>(null);
+  const [sandboxRejected, setSandboxRejected] = useState<string | null>(null);
   const [sandboxOpen, setSandboxOpen] = useState(false);
+  const [rejectedInput, setRejectedInput] = useState<string | null>(null);
+  const [reportState, setReportState] = useState<{ text: string; status: 'idle' | 'sending' | 'sent' | 'err'; bugId?: string } | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const sandboxRef = useRef<HTMLInputElement>(null);
   const escTimes = useRef<number[]>([]);
@@ -91,7 +95,10 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
       setCurrent(null);
       setSandbox('');
       setSandboxResult(null);
+      setSandboxRejected(null);
       setSandboxOpen(false);
+      setRejectedInput(null);
+      setReportState(null);
       setTimeLeft(ROUND_SECONDS);
     }
   }, [roundIdx, dive.length, onFinish]);
@@ -144,12 +151,53 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
     return () => window.removeEventListener('keydown', onKey);
   }, [phase, next, finishRound, prompt]);
 
+  const quickReportValid = async (candidate: string) => {
+    const clean = candidate.trim();
+    if (!clean) return;
+    setReportState({ text: clean, status: 'sending' });
+    const res = await submitBugReport({
+      category: 'Missing Answer / Alias',
+      message: `Player submitted "${clean}" as a valid answer for "${prompt.title}" (${prompt.id}).`,
+      context: {
+        view: phase,
+        promptId: prompt.id,
+        promptTitle: prompt.title,
+        lastInput: clean,
+        mode: timed ? 'timed' : 'untimed',
+      },
+    });
+    if (res.blocked || res.error) {
+      setReportState({ text: clean, status: 'err' });
+    } else {
+      setReportState({ text: clean, status: 'sent', bugId: res.bugId });
+    }
+  };
+
   const submit = () => {
     if (phase !== 'guessing') return;
+    const trimmed = input.trim();
     const res: MatchResult = matchAnswer(prompt, input, lookup ?? undefined);
     if (res.status === 'accepted') {
+      trackEvent('prompt_answer', {
+        promptId: prompt.id,
+        promptTitle: prompt.title,
+        input: trimmed,
+        status: 'accepted',
+        tier: res.entry.tier,
+        canonical: res.entry.canonical,
+      });
       finishRound({ prompt, tier: res.entry.tier, answer: res.entry.canonical, detail: res.entry.detail, matchKind: res.matchKind });
     } else if (res.status === 'rejected' && res.miss) {
+      trackEvent('prompt_answer', {
+        promptId: prompt.id,
+        promptTitle: prompt.title,
+        input: trimmed,
+        status: 'rejected',
+      });
+      if (trimmed) {
+        setRejectedInput(trimmed);
+        setReportState(null);
+      }
       const nextMisses = misses + 1;
       if (nextMisses >= MAX_MISSES) {
         finishRound({ prompt, tier: 'no_echo' });
@@ -162,6 +210,18 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
         setTimeout(() => setShaking(false), 450);
       }
     } else {
+      if (trimmed) {
+        trackEvent('prompt_answer', {
+          promptId: prompt.id,
+          promptTitle: prompt.title,
+          input: trimmed,
+          status: res.status,
+        });
+        if (res.status === 'rejected') {
+          setRejectedInput(trimmed);
+          setReportState(null);
+        }
+      }
       setHint({ text: res.hint, close: res.status === 'close' });
       if (res.status === 'rejected') playReject();
       setShaking(true);
@@ -171,19 +231,29 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
 
   const pass = () => {
     if (phase !== 'guessing') return;
+    trackEvent('prompt_answer', {
+      promptId: prompt.id,
+      promptTitle: prompt.title,
+      input: input.trim(),
+      status: 'pass',
+    });
     finishRound({ prompt, tier: 'no_echo' });
   };
 
   const sandboxCheck = () => {
-    if (!sandbox.trim()) return;
+    const trimmed = sandbox.trim();
+    if (!trimmed) return;
     const res = matchAnswer(prompt, sandbox, lookup ?? undefined);
     if (res.status === 'accepted') {
       const meta = TIER_META[res.entry.tier];
       setSandboxResult(`Accepted: ${res.entry.canonical} — ${meta.label} (+${meta.points})${res.matchKind === 'typo' ? ' (typo match)' : ''}`);
+      setSandboxRejected(null);
     } else if (res.status === 'close') {
       setSandboxResult(`Close — ${res.hint}`);
+      setSandboxRejected(trimmed);
     } else {
       setSandboxResult(`Rejected — ${res.hint}`);
+      setSandboxRejected(trimmed);
     }
   };
 
@@ -243,6 +313,23 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
             <span className={'hint-text ' + (hint ? (hint.close ? 'hint-close' : 'hint-rejected') : '')}>{hint?.text ?? ''}</span>
             <button className="pass-btn" onClick={pass}>Pass <span className="keycap">Esc ×2</span></button>
           </div>
+          {rejectedInput && (
+            <div className="inline-report-bar">
+              {reportState?.status === 'sent' && reportState.text === rejectedInput ? (
+                <span className="inline-report-done"><Check size={13} strokeWidth={2} /> Submitted &ldquo;{rejectedInput}&rdquo; for review ({reportState.bugId})</span>
+              ) : (
+                <button
+                  type="button"
+                  className="inline-report-btn"
+                  disabled={reportState?.status === 'sending'}
+                  onClick={() => void quickReportValid(rejectedInput)}
+                >
+                  <Flag size={12} strokeWidth={1.75} />
+                  {reportState?.status === 'sending' ? 'Submitting…' : `Think "${rejectedInput}" is valid? Report for review`}
+                </button>
+              )}
+            </div>
+          )}
         </div>
       )}
 
@@ -316,6 +403,23 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
                 <button className="btn btn-ghost btn-sm" onClick={sandboxCheck}>Test</button>
               </div>
               {sandboxResult && <div className="sandbox-verdict">{sandboxResult}</div>}
+              {sandboxRejected && (
+                <div className="inline-report-bar">
+                  {reportState?.status === 'sent' && reportState.text === sandboxRejected ? (
+                    <span className="inline-report-done"><Check size={13} strokeWidth={2} /> Submitted &ldquo;{sandboxRejected}&rdquo; for review ({reportState.bugId})</span>
+                  ) : (
+                    <button
+                      type="button"
+                      className="inline-report-btn"
+                      disabled={reportState?.status === 'sending'}
+                      onClick={() => void quickReportValid(sandboxRejected)}
+                    >
+                      <Flag size={12} strokeWidth={1.75} />
+                      {reportState?.status === 'sending' ? 'Submitting…' : `Should "${sandboxRejected}" be accepted? Report for review`}
+                    </button>
+                  )}
+                </div>
+              )}
             </div>
           ) : (
             <button className="sandbox-toggle" onClick={() => setSandboxOpen(true)}>

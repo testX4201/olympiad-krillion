@@ -1736,6 +1736,55 @@ if _overrides_path.exists():
                 if _k in _ov and isinstance(_ov[_k], str):
                     _p[_k] = _ov[_k]
 
+# Add 1 Trivial-tier (plankton) clarifying example to vague / format-sensitive prompts
+_VAGUE_PATTERNS = (
+    "slang", "meme", "lore", "tradition", "archetype", "character", "technique",
+    "strategy", "condition", "tool", "code", "abbreviation", "puzzle", "structure",
+    "statement", "feature", "bash", "invariant", "monovariant", "config", "handout",
+    "family", "way to", "culture", "trick", "fallacy", "paradox", "notation",
+    "symbol", "word", "term", "nickname", "format", "ritual", "event", "game",
+    "joke", "phrase", "quote", "mistake", "blunder", "rule", "law", "principle",
+    "object", "property", "representation", "transform", "construction", "proof",
+    "method", "approach", "heuristic", "concept", "idea", "phenomenon", "effect",
+    "camp", "journal", "publication", "media", "website", "forum", "community",
+)
+_CLEAR_PREFIXES = (
+    "name a country", "name an imo host", "name a city", "name a fields medalist",
+    "name an abel", "name a mathematician", "name a woman mathematician",
+    "name an ancient", "name a prime", "name a polygon", "name a polyhedron",
+    "name a geometric shape", "name a special kind of", "name a geometry theorem",
+    "name an algebra theorem", "name a combinatorics theorem", "name a number theory theorem",
+    "name a named inequality", "name a triangle center", "name an imo gold",
+)
+_eg_added = 0
+for _p in PROMPTS:
+    _sn = (_p.get("scopeNote") or "").strip()
+    _ph = (_p.get("placeholder") or "").strip()
+    if "e.g." in _sn.lower() or "e.g." in _ph.lower():
+        continue
+    if _p.get("answerKind") == "problem":
+        continue
+    _title_l = (_p.get("title") or "").lower()
+    if any(_title_l.startswith(pref) for pref in _CLEAR_PREFIXES):
+        continue
+    _blob = f"{_p['id']} {_title_l}".lower()
+    if not any(tok in _blob for tok in _VAGUE_PATTERNS):
+        continue
+    _plankton = [
+        a["canonical"] for a in _p.get("answers", [])
+        if a.get("tier") == "plankton"
+        and isinstance(a.get("canonical"), str)
+        and 2 <= len(a["canonical"]) <= 28
+        and "(" not in a["canonical"]
+    ]
+    if not _plankton:
+        continue
+    _ex = _plankton[0]
+    _base = _sn.rstrip(".")
+    _p["scopeNote"] = f"{_base} (e.g. {_ex})." if _base else f"e.g. {_ex}."
+    _eg_added += 1
+print(f"Added 1 Trivial clarifying example to {_eg_added} vague/format-sensitive prompts")
+
 with open(OUT / "prompts.json", "w") as f:
     json.dump(PROMPTS, f, ensure_ascii=False, separators=(",", ":"))
 with open(OUT / "problem_lookup.json", "w") as f:
