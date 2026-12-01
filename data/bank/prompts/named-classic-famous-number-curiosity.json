@@ -1,0 +1,288 @@
+{
+  "id": "named-classic-famous-number-curiosity",
+  "title": "Name a famous specific number, numerical curiosity, or iconic number-theory anecdote",
+  "scopeNote": "Iconic numbers & lore (e.g. 1729 Hardy-Ramanujan, 6174 Kaprekar's Constant, 142857, 42, 163 Heegner Number, 57 Grothendieck Prime, 2520, 1089 Trick, 153, 220 and 284, 73 Sheldon's Prime, 998244353, 10^9 + 7).",
+  "placeholder": "e.g. 1729, 6174, 142857, 42, 163, 57, 2520, 1089, 73, 998244353...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "1729 (Hardy-Ramanujan Number)",
+      "tier": "plankton",
+      "aliases": [
+        "1729",
+        "taxicab number",
+        "hardy-ramanujan number"
+      ],
+      "detail": "Smallest positive integer expressible as a sum of two positive cubes in two ways: 1³ + 12³ = 9³ + 10³!"
+    },
+    {
+      "canonical": "6174 (Kaprekar's Constant)",
+      "tier": "plankton",
+      "aliases": [
+        "6174",
+        "kaprekar's constant",
+        "kaprekar routine"
+      ],
+      "detail": "Take ANY 4-digit number (not all same digit), sort digits descending minus ascending → ALWAYS hits 6174 in ≤ 7 steps!"
+    },
+    {
+      "canonical": "495 (3-Digit Kaprekar Constant)",
+      "tier": "too_clever",
+      "aliases": [
+        "495"
+      ],
+      "detail": "The 3-digit twin of 6174 — every valid 3-digit number converges to 495!"
+    },
+    {
+      "canonical": "142857 (Cyclic Number)",
+      "tier": "plankton",
+      "aliases": [
+        "142857",
+        "1/7 repeating digits"
+      ],
+      "detail": "Multiply 142857 by 2, 3, 4, 5, 6 and the EXACT same digits cyclically rotate — and × 7 = 999999!"
+    },
+    {
+      "canonical": "42 (Answer & Sum of 3 Cubes)",
+      "tier": "plankton",
+      "aliases": [
+        "42",
+        "forty-two"
+      ],
+      "detail": "Douglas Adams's answer to everything — and the final number under 100 cracked as a sum of 3 integer cubes (in 2019)!"
+    },
+    {
+      "canonical": "163 (Largest Heegner Number)",
+      "tier": "too_clever",
+      "aliases": [
+        "163",
+        "ramanujan's constant",
+        "e^(pi sqrt(163))"
+      ],
+      "detail": "e^{π√163} = 262537412640768743.99999999999925… — an almost-integer to TWELVE nines!"
+    },
+    {
+      "canonical": "57 (Grothendieck Prime)",
+      "tier": "plankton",
+      "aliases": [
+        "57",
+        "grothendieck prime"
+      ],
+      "detail": "When asked for a concrete prime during a seminar, Alexander Grothendieck famously replied '57' (= 3 × 19)!"
+    },
+    {
+      "canonical": "51 (Fake Prime)",
+      "tier": "plankton",
+      "aliases": [
+        "51",
+        "3 x 17"
+      ],
+      "detail": "The ultimate AMC trap that looks prime until you check 5 + 1 = 6 → 51 = 3 × 17!"
+    },
+    {
+      "canonical": "2520 (lcm of 1 to 10)",
+      "tier": "plankton",
+      "aliases": [
+        "2520"
+      ],
+      "detail": "Smallest positive integer divisible by EVERY single integer from 1 through 10!"
+    },
+    {
+      "canonical": "5040 (7! & Plato's Ideal City)",
+      "tier": "too_clever",
+      "aliases": [
+        "5040"
+      ],
+      "detail": "7! = 5040 has 60 divisors (superior highly composite) — Plato picked it as the ideal number of citizens in Laws!"
+    },
+    {
+      "canonical": "1089 Trick",
+      "tier": "plankton",
+      "aliases": [
+        "1089"
+      ],
+      "detail": "Take any 3-digit abc (a > c), subtract cba, add its reverse → ALWAYS 1089!"
+    },
+    {
+      "canonical": "153 (Narcissistic Number)",
+      "tier": "plankton",
+      "aliases": [
+        "153",
+        "armstrong number 153"
+      ],
+      "detail": "1³ + 5³ + 3³ = 153 — AND cubing the digits of any multiple of 3 ALWAYS lands on 153!"
+    },
+    {
+      "canonical": "6 (Smallest Perfect Number)",
+      "tier": "plankton",
+      "aliases": [
+        "6"
+      ],
+      "detail": "1 + 2 + 3 = 1 × 2 × 3 = 6!"
+    },
+    {
+      "canonical": "28 (Second Perfect Number)",
+      "tier": "plankton",
+      "aliases": [
+        "28"
+      ],
+      "detail": "1 + 2 + 4 + 7 + 14 = 28 — and 28 = 1³ + 3³!"
+    },
+    {
+      "canonical": "220 and 284 (Smallest Amicable Pair)",
+      "tier": "plankton",
+      "aliases": [
+        "220",
+        "284",
+        "220 and 284"
+      ],
+      "detail": "Pythagoras's symbol of friendship: proper divisors of 220 sum to 284, and vice versa!"
+    },
+    {
+      "canonical": "73 (Sheldon's Prime)",
+      "tier": "plankton",
+      "aliases": [
+        "73",
+        "sheldon prime"
+      ],
+      "detail": "21st prime; mirror 37 is the 12th prime; 7 × 3 = 21; binary 1001001 is a palindrome — PROVEN unique in 2019!"
+    },
+    {
+      "canonical": "37 (Most Random Prime)",
+      "tier": "plankton",
+      "aliases": [
+        "37",
+        "37 x 3 = 111"
+      ],
+      "detail": "Humans pick 37 most often when asked for a 'random' number 1–100 — and 37 × 3 = 111!"
+    },
+    {
+      "canonical": "137 (Fine-Structure Constant)",
+      "tier": "too_clever",
+      "aliases": [
+        "137",
+        "1/137"
+      ],
+      "detail": "Inverse of the dimensionless electromagnetic coupling constant α ≈ 1/137.036 — obsessed over by Feynman & Pauli!"
+    },
+    {
+      "canonical": "998244353 (NTT Prime)",
+      "tier": "plankton",
+      "aliases": [
+        "998244353"
+      ],
+      "detail": "119 × 2²³ + 1 — the beloved competitive programming prime for Fast Number Theoretic Transforms!"
+    },
+    {
+      "canonical": "1000000007 (10^9 + 7)",
+      "tier": "plankton",
+      "aliases": [
+        "10^9 + 7",
+        "1000000007",
+        "1e9+7"
+      ],
+      "detail": "The most famous modulus in all of competitive programming — prime, fits in 32-bit int, and its square fits in 64-bit!"
+    },
+    {
+      "canonical": "65537 (Largest Known Fermat Prime)",
+      "tier": "plankton",
+      "aliases": [
+        "65537",
+        "2^16 + 1"
+      ],
+      "detail": "2^{16} + 1 — standard RSA public exponent AND the largest known constructible prime-gon!"
+    },
+    {
+      "canonical": "561 (Smallest Carmichael Number)",
+      "tier": "too_clever",
+      "aliases": [
+        "561",
+        "3 x 11 x 17"
+      ],
+      "detail": "3 × 11 × 17 — composite yet fools Fermat's Little Theorem for EVERY coprime base a!"
+    },
+    {
+      "canonical": "341 (Smallest Base-2 Pseudoprime)",
+      "tier": "schooler",
+      "aliases": [
+        "341",
+        "11 x 31"
+      ],
+      "detail": "11 × 31 — smallest composite with 2^{n−1} ≡ 1 (mod n)!"
+    },
+    {
+      "canonical": "41 (Euler's Prime Polynomial)",
+      "tier": "plankton",
+      "aliases": [
+        "41",
+        "n^2 + n + 41"
+      ],
+      "detail": "n² + n + 41 spits out 40 CONSECUTIVE primes for n = 0, 1, …, 39!"
+    },
+    {
+      "canonical": "196884 (Monstrous Moonshine)",
+      "tier": "schooler",
+      "aliases": [
+        "196884",
+        "196883 + 1"
+      ],
+      "detail": "McKay's jaw-dropping coincidence: j-function coefficient 196884 = 196883 + 1 (dimension of the Monster group)!"
+    },
+    {
+      "canonical": "2 (Only Even Prime)",
+      "tier": "plankton",
+      "aliases": [
+        "2",
+        "oddest prime"
+      ],
+      "detail": "'2 is the oddest prime' — the ONLY even prime number!"
+    },
+    {
+      "canonical": "0.999... = 1",
+      "tier": "plankton",
+      "aliases": [
+        "0.999...",
+        "0.9 repeating"
+      ],
+      "detail": "Endless internet debate settled in one line: 3 × (1/3) = 3 × 0.333… = 0.999… = 1!"
+    },
+    {
+      "canonical": "1 + 2 + 3 + ... = -1/12",
+      "tier": "plankton",
+      "aliases": [
+        "-1/12",
+        "ramanujan summation"
+      ],
+      "detail": "Analytic continuation ζ(−1) = −1/12 of the Riemann Zeta function (infamous from Numberphile & string theory!)!"
+    },
+    {
+      "canonical": "2047 (First Mersenne Composite Prime Exponent)",
+      "tier": "rare",
+      "aliases": [
+        "2047",
+        "2^11 - 1"
+      ],
+      "detail": "2¹¹ − 1 = 23 × 89 — first prime p where 2^p − 1 is NOT prime!"
+    },
+    {
+      "canonical": "4294967297 (Euler's Fermat Counterexample)",
+      "tier": "deep_cut",
+      "aliases": [
+        "4294967297",
+        "2^32 + 1",
+        "641 x 6700417"
+      ],
+      "detail": "F_5 = 2^{32} + 1 = 641 × 6700417 — Euler shattered Fermat's conjecture that all 2^{2^n}+1 are prime!"
+    },
+    {
+      "canonical": "78557 (Smallest Known Sierpinski Number)",
+      "tier": "krillion",
+      "aliases": [
+        "78557"
+      ],
+      "detail": "78557 × 2^n + 1 is ALWAYS composite for EVERY positive integer n (covered by {3, 5, 7, 13, 19, 37, 73})!"
+    }
+  ]
+}

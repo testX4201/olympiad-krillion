@@ -1,0 +1,87 @@
+{
+  "id": "num-cube-plus-one",
+  "title": "Write down a number of the form k³ + 1 (k ≥ 1)",
+  "scopeNote": "Any integer equal to k³ + 1 = (k + 1)(k² − k + 1) (2, 9, 28, 65, 126, …, 1001, 1729, …).",
+  "placeholder": "e.g. 9, 28, 65, 126, 1001, 1729...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "cube_plus_one",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 4 (2, 9, 28, 65)",
+    "too_clever": "5 ≤ k ≤ 9 (126, 217, 344, 513, 730)",
+    "schooler": "10 ≤ k ≤ 20 (1001, 1332, 1729, …)",
+    "rare": "21 ≤ k ≤ 50",
+    "deep_cut": "51 ≤ k ≤ 150",
+    "krillion": "k > 150"
+  },
+  "answers": [
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1³ + 1 (the ONLY prime of the form k³ + 1!)."
+    },
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2³ + 1 = 3² (Catalan's unique power pair!)."
+    },
+    {
+      "canonical": "28",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3³ + 1 (second perfect number!)."
+    },
+    {
+      "canonical": "65",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4³ + 1 = 5 × 13."
+    },
+    {
+      "canonical": "126",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5³ + 1."
+    },
+    {
+      "canonical": "513",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "8³ + 1."
+    },
+    {
+      "canonical": "1001",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "10³ + 1 = 7 × 11 × 13!"
+    },
+    {
+      "canonical": "1729",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "12³ + 1 = 10³ + 9³ (Hardy-Ramanujan taxicab number!)."
+    },
+    {
+      "canonical": "27001",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "30³ + 1."
+    },
+    {
+      "canonical": "1000001",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "100³ + 1 = 101 × 9901."
+    },
+    {
+      "canonical": "8000001",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "200³ + 1."
+    }
+  ]
+}

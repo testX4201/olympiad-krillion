@@ -1,0 +1,300 @@
+{
+  "id": "named-classic-random-process",
+  "title": "Name a classic random process, stochastic model, or probability experiment",
+  "scopeNote": "Core probability experiments & stochastic processes (e.g. Coin Flip, Dice Roll, Random Walk, Gambler's Ruin, Markov Chain, Poisson Process, Brownian Motion, Monte Carlo).",
+  "placeholder": "e.g. Coin Flip, Dice Roll, Random Walk, Gambler's Ruin, Markov Chain, Brownian Motion...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Coin Flip",
+      "tier": "plankton",
+      "aliases": [
+        "coin toss",
+        "bernoulli trial",
+        "bernoulli process"
+      ],
+      "detail": "Independent 50/50 Heads/Tails trials — foundation of binomial probability!"
+    },
+    {
+      "canonical": "Dice Roll",
+      "tier": "plankton",
+      "aliases": [
+        "rolling dice",
+        "die roll"
+      ],
+      "detail": "Uniform {1, 2, 3, 4, 5, 6} experiment that literally birthed probability theory (Pascal & Fermat 1654)!"
+    },
+    {
+      "canonical": "Card Shuffle",
+      "tier": "plankton",
+      "aliases": [
+        "riffle shuffle",
+        "shuffling cards"
+      ],
+      "detail": "Bayer & Diaconis proved 7 riffle shuffles are needed to randomize a 52-card deck!"
+    },
+    {
+      "canonical": "Random Walk",
+      "tier": "plankton",
+      "aliases": [
+        "drunkard's walk",
+        "simple random walk"
+      ],
+      "detail": "Pólya's Theorem: a random walker ALWAYS returns home in 1D and 2D, but escapes forever in 3D!"
+    },
+    {
+      "canonical": "Gambler's Ruin",
+      "tier": "plankton",
+      "aliases": [
+        "absorbing random walk"
+      ],
+      "detail": "Player betting $1 per round with starting stake k hits N before 0 with probability k/N (for fair bets)!"
+    },
+    {
+      "canonical": "Markov Chain",
+      "tier": "plankton",
+      "aliases": [
+        "markov process",
+        "transition matrix"
+      ],
+      "detail": "Memoryless state transitions where the future depends ONLY on the present state!"
+    },
+    {
+      "canonical": "Poisson Process",
+      "tier": "too_clever",
+      "aliases": [
+        "poisson arrivals"
+      ],
+      "detail": "Random events arriving independently at constant average rate λ (exponential inter-arrival times!)!"
+    },
+    {
+      "canonical": "Brownian Motion",
+      "tier": "plankton",
+      "aliases": [
+        "wiener process"
+      ],
+      "detail": "Continuous-time scaling limit of a random walk — continuous EVERYWHERE, differentiable NOWHERE!"
+    },
+    {
+      "canonical": "Monte Carlo Simulation",
+      "tier": "plankton",
+      "aliases": [
+        "monte carlo",
+        "monte carlo method"
+      ],
+      "detail": "Estimate integrals and probabilities (like π via dart throws!) by random sampling!"
+    },
+    {
+      "canonical": "Urn Model",
+      "tier": "too_clever",
+      "aliases": [
+        "polya's urn",
+        "drawing balls from an urn"
+      ],
+      "detail": "Draw a ball, replace it with extra copies of the same color — rich-get-richer limit is Beta-distributed!"
+    },
+    {
+      "canonical": "Coupon Collector",
+      "tier": "plankton",
+      "aliases": [
+        "coupon collector's problem"
+      ],
+      "detail": "Expected draws to collect all n distinct coupons is n H_n ≈ n ln n!"
+    },
+    {
+      "canonical": "Branching Process",
+      "tier": "schooler",
+      "aliases": [
+        "galton-watson process",
+        "galton-watson branching process"
+      ],
+      "detail": "Models family-name or epidemic survival: dies out with probability 1 iff mean offspring μ ≤ 1!"
+    },
+    {
+      "canonical": "Percolation",
+      "tier": "schooler",
+      "aliases": [
+        "bond percolation",
+        "site percolation"
+      ],
+      "detail": "Randomly open grid edges with probability p — sharp phase transition at p_c = 1/2 in 2D!"
+    },
+    {
+      "canonical": "Erdős-Rényi Random Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "random graph",
+        "g(n, p)"
+      ],
+      "detail": "Include each edge independently with probability p — giant component explodes at p = 1/n!"
+    },
+    {
+      "canonical": "Martingale",
+      "tier": "schooler",
+      "aliases": [
+        "fair game process",
+        "optional stopping"
+      ],
+      "detail": "Stochastic process with E[X_{n+1} | history] = X_n — powers Abracadabra monkey-typing expected time!"
+    },
+    {
+      "canonical": "Queueing Process",
+      "tier": "too_clever",
+      "aliases": [
+        "m/m/1 queue",
+        "queueing theory"
+      ],
+      "detail": "Random arrivals and service times at a checkout counter or network router!"
+    },
+    {
+      "canonical": "Birth-Death Process",
+      "tier": "schooler",
+      "aliases": [
+        "birth and death chain"
+      ],
+      "detail": "Continuous-time Markov chain moving only ±1 step at a time."
+    },
+    {
+      "canonical": "Buffon's Needle Drop",
+      "tier": "plankton",
+      "aliases": [
+        "buffon's needle"
+      ],
+      "detail": "Dropping a needle of length L onto parallel lines spaced D apart crosses a line with probability 2L/(πD)!"
+    },
+    {
+      "canonical": "Roulette / Spinner",
+      "tier": "plankton",
+      "aliases": [
+        "roulette",
+        "wheel of fortune",
+        "uniform spinner"
+      ],
+      "detail": "Uniformly random angular spin on [0, 1)."
+    },
+    {
+      "canonical": "Simulated Annealing",
+      "tier": "schooler",
+      "aliases": [
+        "metropolis-hastings",
+        "mcmc",
+        "markov chain monte carlo"
+      ],
+      "detail": "Randomized cooling/sampling algorithms escaping local minima in huge combinatorial spaces!"
+    },
+    {
+      "canonical": "Ising Model",
+      "tier": "schooler",
+      "aliases": [
+        "spin glass",
+        "ferromagnet model"
+      ],
+      "detail": "Random ±1 lattice spins exhibiting a dramatic phase transition between magnetism and disorder!"
+    },
+    {
+      "canonical": "Ehrenfest Model",
+      "tier": "rare",
+      "aliases": [
+        "ehrenfest urn",
+        "dog-flea model"
+      ],
+      "detail": "Fleas jumping randomly between two dogs — resolves the thermodynamic arrow-of-time paradox!"
+    },
+    {
+      "canonical": "Random Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "wigner matrix",
+        "wigner semicircle"
+      ],
+      "detail": "Eigenvalues of a large random symmetric matrix follow Wigner's universal semicircle law!"
+    },
+    {
+      "canonical": "PageRank Random Surfer",
+      "tier": "too_clever",
+      "aliases": [
+        "random surfer"
+      ],
+      "detail": "Web surfer clicking random outgoing links (or teleporting with probability 0.15)!"
+    },
+    {
+      "canonical": "Self-Avoiding Walk",
+      "tier": "rare",
+      "aliases": [
+        "saw"
+      ],
+      "detail": "Random lattice path forbidden from ever revisiting a vertex — models polymer chains!"
+    },
+    {
+      "canonical": "Geometric Brownian Motion",
+      "tier": "schooler",
+      "aliases": [
+        "black-scholes process"
+      ],
+      "detail": "Multiplicative log-normal Brownian motion modeling stock prices!"
+    },
+    {
+      "canonical": "Chinese Restaurant Process",
+      "tier": "rare",
+      "aliases": [
+        "ewens sampling formula"
+      ],
+      "detail": "Sequential random-partition process whose cycle counts match random permutations!"
+    },
+    {
+      "canonical": "Ballot Random Walk",
+      "tier": "too_clever",
+      "aliases": [
+        "dyck random walk",
+        "reflection principle"
+      ],
+      "detail": "Random walk constrained to stay strictly positive — solved cleanly by André's Reflection Principle!"
+    },
+    {
+      "canonical": "Lévy Flight",
+      "tier": "deep_cut",
+      "aliases": [
+        "levy process",
+        "stable process"
+      ],
+      "detail": "Heavy-tailed random walk punctuated by rare gigantic jumps (used by foraging albatrosses!)!"
+    },
+    {
+      "canonical": "Schramm-Loewner Evolution",
+      "tier": "krillion",
+      "aliases": [
+        "sle"
+      ],
+      "detail": "Conformally invariant family of random planar fractal curves (Fields Medals for Werner & Smirnov!)!"
+    },
+    {
+      "canonical": "Galton Board",
+      "tier": "too_clever",
+      "aliases": [
+        "quincunx",
+        "bean machine"
+      ],
+      "detail": "Pegboard dropping balls left/right 50/50 — physically builds the Binomial → Normal bell curve!"
+    },
+    {
+      "canonical": "Renewal Process",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Counting process generalizing Poisson processes to arbitrary i.i.d. positive interarrival times!"
+    },
+    {
+      "canonical": "Wright–Fisher Model (Genetic Drift)",
+      "tier": "rare",
+      "aliases": [
+        "wright-fisher model",
+        "wright fisher model"
+      ],
+      "detail": "Discrete-time binomial Markov chain modeling allele-frequency drift to fixation or extinction!"
+    }
+  ],
+  "stripSuffixes": [
+    "model"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "named-polyhedron",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a Platonic, Archimedean, or named 3D polyhedron",
+  "scopeNote": "Named 3D polyhedra (Platonic solids, Archimedean solids, Catalan solids, Kepler-Poinsot, etc.).",
+  "placeholder": "e.g. Dodecahedron",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "polyhedron"
+  ],
+  "sourceLabel": "Geometry",
+  "answers": [
+    {
+      "canonical": "Cube",
+      "tier": "plankton",
+      "detail": "Regular hexahedron: 6 square faces.",
+      "aliases": [
+        "Hexahedron",
+        "Regular hexahedron"
+      ]
+    },
+    {
+      "canonical": "Tetrahedron",
+      "tier": "plankton",
+      "detail": "4 equilateral triangle faces.",
+      "aliases": [
+        "Regular tetrahedron"
+      ]
+    },
+    {
+      "canonical": "Octahedron",
+      "tier": "plankton",
+      "detail": "8 equilateral triangle faces.",
+      "aliases": [
+        "Regular octahedron"
+      ]
+    },
+    {
+      "canonical": "Dodecahedron",
+      "tier": "plankton",
+      "detail": "12 regular pentagonal faces.",
+      "aliases": [
+        "Regular dodecahedron"
+      ]
+    },
+    {
+      "canonical": "Icosahedron",
+      "tier": "too_clever",
+      "detail": "20 equilateral triangle faces.",
+      "aliases": [
+        "Regular icosahedron"
+      ]
+    },
+    {
+      "canonical": "Truncated Icosahedron",
+      "tier": "too_clever",
+      "detail": "Soccer ball shape: 12 pentagons and 20 hexagons.",
+      "aliases": [
+        "Buckyball",
+        "Soccer ball"
+      ]
+    },
+    {
+      "canonical": "Cuboctahedron",
+      "tier": "schooler",
+      "detail": "Archimedean solid with 8 triangles and 6 squares.",
+      "aliases": []
+    },
+    {
+      "canonical": "Truncated Octahedron",
+      "tier": "schooler",
+      "detail": "Space-filling Archimedean solid (14 faces).",
+      "aliases": []
+    },
+    {
+      "canonical": "Rhombic Dodecahedron",
+      "tier": "schooler",
+      "detail": "Catalan dual of the cuboctahedron (12 rhombic faces).",
+      "aliases": []
+    },
+    {
+      "canonical": "Truncated Tetrahedron",
+      "tier": "schooler",
+      "detail": "Archimedean solid with 4 triangles and 4 hexagons.",
+      "aliases": []
+    },
+    {
+      "canonical": "Truncated Cube",
+      "tier": "schooler",
+      "detail": "Archimedean solid with 8 triangles and 6 octagons.",
+      "aliases": []
+    },
+    {
+      "canonical": "Icosidodecahedron",
+      "tier": "rare",
+      "detail": "Archimedean solid with 20 triangles and 12 pentagons.",
+      "aliases": []
+    },
+    {
+      "canonical": "Rhombicuboctahedron",
+      "tier": "rare",
+      "detail": "Archimedean solid with 8 triangles and 18 squares.",
+      "aliases": []
+    },
+    {
+      "canonical": "Snub Cube",
+      "tier": "rare",
+      "detail": "Chiral Archimedean solid with 32 triangles and 6 squares.",
+      "aliases": []
+    },
+    {
+      "canonical": "Snub Dodecahedron",
+      "tier": "rare",
+      "detail": "Chiral Archimedean solid with 80 triangles and 12 pentagons.",
+      "aliases": []
+    },
+    {
+      "canonical": "Rhombic Triacontahedron",
+      "tier": "rare",
+      "detail": "Catalan solid with 30 rhombic faces.",
+      "aliases": []
+    },
+    {
+      "canonical": "Great Stellated Dodecahedron",
+      "tier": "deep_cut",
+      "detail": "Kepler-Poinsot star polyhedron with 12 pentagram faces.",
+      "aliases": []
+    },
+    {
+      "canonical": "Small Stellated Dodecahedron",
+      "tier": "deep_cut",
+      "detail": "Kepler-Poinsot star polyhedron with 12 pentagram faces.",
+      "aliases": []
+    },
+    {
+      "canonical": "Deltoidal Icositetrahedron",
+      "tier": "deep_cut",
+      "detail": "Catalan dual of the rhombicuboctahedron (24 kite faces).",
+      "aliases": []
+    },
+    {
+      "canonical": "Rhombicosidodecahedron",
+      "tier": "deep_cut",
+      "detail": "Archimedean solid with 62 faces.",
+      "aliases": []
+    },
+    {
+      "canonical": "Szilassi Polyhedron",
+      "tier": "krillion",
+      "detail": "Toroidal 7-face polyhedron where every pair of faces shares an edge.",
+      "aliases": [
+        "Szilassi"
+      ]
+    },
+    {
+      "canonical": "Császár Polyhedron",
+      "tier": "krillion",
+      "detail": "Toroidal 14-face polyhedron with no diagonals (dual of Szilassi).",
+      "aliases": [
+        "Csaszar"
+      ]
+    },
+    {
+      "canonical": "Jessen's Icosahedron",
+      "tier": "krillion",
+      "detail": "Non-convex orthogonal icosahedron with all dihedral angles 90 degrees.",
+      "aliases": [
+        "Jessen icosahedron"
+      ]
+    },
+    {
+      "canonical": "Great Icosahedron",
+      "tier": "deep_cut",
+      "detail": "Kepler-Poinsot star polyhedron with 20 intersecting triangle faces.",
+      "aliases": []
+    },
+    {
+      "canonical": "Disdyakis Triacontahedron",
+      "tier": "deep_cut",
+      "detail": "Catalan solid with 120 scalene triangle faces.",
+      "aliases": []
+    },
+    {
+      "canonical": "Pentagonal Hexecontahedron",
+      "tier": "krillion",
+      "detail": "Catalan dual of the snub dodecahedron (60 pentagonal faces).",
+      "aliases": []
+    },
+    {
+      "canonical": "Great Dodecahedron",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "One of the four non-convex Kepler-Poinsot regular star polyhedra."
+    },
+    {
+      "canonical": "Triangular Prism",
+      "tier": "plankton",
+      "aliases": [
+        "3-prism"
+      ],
+      "detail": "5-face, 6-vertex, 9-edge prism with two congruent triangular bases!"
+    },
+    {
+      "canonical": "Rectangular Prism (Cuboid)",
+      "tier": "plankton",
+      "aliases": [
+        "rectangular prism",
+        "cuboid",
+        "box"
+      ],
+      "detail": "6-face orthogonal prism with 8 vertices and 12 edges!"
+    },
+    {
+      "canonical": "Square Pyramid",
+      "tier": "plankton",
+      "aliases": [
+        "great pyramid"
+      ],
+      "detail": "5-face Johnson solid J₁ with a square base and 4 triangular lateral faces!"
+    },
+    {
+      "canonical": "Hexagonal Prism",
+      "tier": "plankton",
+      "aliases": [
+        "6-prism"
+      ],
+      "detail": "8-face, 12-vertex, 18-edge prism with two hexagonal bases!"
+    },
+    {
+      "canonical": "Great Rhombicosidodecahedron (Truncated Icosidodecahedron)",
+      "tier": "rare",
+      "aliases": [
+        "great rhombicosidodecahedron"
+      ],
+      "detail": "Largest Archimedean solid: 62 faces (30 squares, 20 hexagons, 12 decagons) and 120 vertices!"
+    },
+    {
+      "canonical": "Pentakis Dodecahedron",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Catalan solid with 60 isosceles triangle faces (dual of the truncated icosahedron / soccer ball)!"
+    },
+    {
+      "canonical": "Deltoidal Hexecontahedron",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "60-kite Catalan solid (dual of the rhombicosidodecahedron)!"
+    }
+  ]
+}

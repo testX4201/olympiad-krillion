@@ -1,0 +1,279 @@
+{
+  "id": "named-math-number-set",
+  "title": "Name a classic set or system of numbers in mathematics",
+  "scopeNote": "Number systems from Naturals and Integers up to Complex, Quaternions, p-adics, and Surreals.",
+  "placeholder": "e.g. Natural Numbers, Integers, Rational Numbers, Complex Numbers...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Natural Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "naturals",
+        "counting numbers",
+        "positive integers"
+      ],
+      "detail": "N = {1, 2, 3, …} (or including 0 in logic/CS)."
+    },
+    {
+      "canonical": "Whole Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "nonnegative integers"
+      ],
+      "detail": "{0, 1, 2, 3, …}."
+    },
+    {
+      "canonical": "Integers",
+      "tier": "plankton",
+      "aliases": [
+        "z",
+        "whole integers"
+      ],
+      "detail": "Z = {…, −2, −1, 0, 1, 2, …}."
+    },
+    {
+      "canonical": "Rational Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "rationals",
+        "q",
+        "fractions"
+      ],
+      "detail": "Q = {p/q : p, q ∈ Z, q ≠ 0} — countable and dense in R."
+    },
+    {
+      "canonical": "Irrational Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "irrationals"
+      ],
+      "detail": "Real numbers not expressible as a ratio of integers (√2, π, e)."
+    },
+    {
+      "canonical": "Real Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "reals",
+        "r"
+      ],
+      "detail": "R — unique complete ordered field."
+    },
+    {
+      "canonical": "Complex Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "complex",
+        "c"
+      ],
+      "detail": "C = {a + bi : a, b ∈ R} — algebraically closed field."
+    },
+    {
+      "canonical": "Imaginary Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "purely imaginary numbers"
+      ],
+      "detail": "Real multiples of i = √(−1)."
+    },
+    {
+      "canonical": "Prime Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "primes"
+      ],
+      "detail": "Integers > 1 divisible only by 1 and themselves."
+    },
+    {
+      "canonical": "Algebraic Numbers",
+      "tier": "too_clever",
+      "aliases": [
+        "algebraic",
+        "q-bar"
+      ],
+      "detail": "Complex roots of nonzero integer polynomials — countable!"
+    },
+    {
+      "canonical": "Transcendental Numbers",
+      "tier": "too_clever",
+      "aliases": [
+        "transcendentals"
+      ],
+      "detail": "Numbers not a root of any nonzero integer polynomial (e, π, Liouville's constant)."
+    },
+    {
+      "canonical": "Gaussian Integers",
+      "tier": "too_clever",
+      "aliases": [
+        "z[i]"
+      ],
+      "detail": "Z[i] = {a + bi : a, b ∈ Z} — Euclidean domain explaining Fermat's two-square theorem!"
+    },
+    {
+      "canonical": "Quaternions",
+      "tier": "too_clever",
+      "aliases": [
+        "hamiltonians",
+        "h"
+      ],
+      "detail": "Hamilton's 4D non-commutative division algebra a + bi + cj + dk (i² = j² = k² = ijk = −1)."
+    },
+    {
+      "canonical": "Finite Fields",
+      "tier": "schooler",
+      "aliases": [
+        "galois fields",
+        "f_p",
+        "z/pz"
+      ],
+      "detail": "Fields F_{p^k} of prime-power order — backbone of modular arithmetic & coding theory."
+    },
+    {
+      "canonical": "Eisenstein Integers",
+      "tier": "schooler",
+      "aliases": [
+        "z[omega]"
+      ],
+      "detail": "Z[ω] with ω = e^{2πi/3} — triangular lattice ring used in Fermat's Last Theorem for n = 3."
+    },
+    {
+      "canonical": "Constructible Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "compass and straightedge numbers"
+      ],
+      "detail": "Numbers reachable from Q by +, −, ×, ÷, and √ — degree must be a power of 2."
+    },
+    {
+      "canonical": "Octonions",
+      "tier": "schooler",
+      "aliases": [
+        "cayley numbers",
+        "o"
+      ],
+      "detail": "8D non-associative normed division algebra — the largest by Hurwitz's theorem!"
+    },
+    {
+      "canonical": "Surreal Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "conway numbers"
+      ],
+      "detail": "John Conway's proper class containing all reals, ordinals, and infinitesimals."
+    },
+    {
+      "canonical": "p-adic Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "p-adics",
+        "q_p"
+      ],
+      "detail": "Completion of Q with respect to the p-adic valuation |x|_p = p^{-v_p(x)}."
+    },
+    {
+      "canonical": "Ordinal Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "ordinals"
+      ],
+      "detail": "Order types of well-ordered sets (0, 1, …, ω, ω+1, …, ε_0, …)."
+    },
+    {
+      "canonical": "Cardinal Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "cardinals",
+        "aleph numbers"
+      ],
+      "detail": "Sizes of sets (ℵ_0, 2^{ℵ_0}, …)."
+    },
+    {
+      "canonical": "Dyadic Rationals",
+      "tier": "rare",
+      "aliases": [
+        "dyadic fractions"
+      ],
+      "detail": "Fractions of the form a / 2^k — exact floating-point numbers and finite Hackenbush values."
+    },
+    {
+      "canonical": "Hyperreal Numbers",
+      "tier": "rare",
+      "aliases": [
+        "nonstandard reals",
+        "*r"
+      ],
+      "detail": "Robinson's extension of R containing rigorous infinitesimals and infinite numbers."
+    },
+    {
+      "canonical": "Computable Numbers",
+      "tier": "rare",
+      "aliases": [
+        "recursive reals"
+      ],
+      "detail": "Real numbers computable to arbitrary precision by a Turing machine (Turing 1936)."
+    },
+    {
+      "canonical": "Dual Numbers",
+      "tier": "rare",
+      "aliases": [
+        "r[eps]/(eps^2)"
+      ],
+      "detail": "Numbers a + bε with ε² = 0 — power forward-mode automatic differentiation!"
+    },
+    {
+      "canonical": "Extended Real Line",
+      "tier": "rare",
+      "aliases": [
+        "affinely extended reals"
+      ],
+      "detail": "R ∪ {−∞, +∞}."
+    },
+    {
+      "canonical": "Algebraic Integers",
+      "tier": "deep_cut",
+      "aliases": [
+        "ring of integers"
+      ],
+      "detail": "Roots of monic integer polynomials — form a ring!"
+    },
+    {
+      "canonical": "Split-Complex Numbers",
+      "tier": "deep_cut",
+      "aliases": [
+        "hyperbolic numbers",
+        "perplex numbers"
+      ],
+      "detail": "a + bj with j² = +1 (j ≠ ±1)."
+    },
+    {
+      "canonical": "Sedenions",
+      "tier": "krillion",
+      "aliases": [
+        "16-dimensional cayley-dickson"
+      ],
+      "detail": "16D Cayley-Dickson algebra with zero divisors."
+    },
+    {
+      "canonical": "Periods",
+      "tier": "krillion",
+      "aliases": [
+        "kontsevich-zagier periods"
+      ],
+      "detail": "Integrals of algebraic functions over algebraic domains (contains algebraic numbers, π, ln 2, ζ(3)!)."
+    },
+    {
+      "canonical": "Nimbers",
+      "tier": "krillion",
+      "aliases": [
+        "grundy numbers",
+        "nim-field"
+      ],
+      "detail": "Ordinals with XOR addition and nim-multiplication — form an algebraically closed field of characteristic 2!"
+    }
+  ],
+  "stripSuffixes": [
+    "numbers"
+  ]
+}

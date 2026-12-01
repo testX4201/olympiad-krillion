@@ -1,0 +1,330 @@
+{
+  "id": "named-famous-math-quote-or-meme",
+  "title": "Name a famous math quote, proverb, or proof cliché",
+  "scopeNote": "Iconic quotes from mathematicians and classic proof-writing clichés/memes (e.g. Left as an Exercise, Q.E.D., The Book, Margin Too Narrow).",
+  "placeholder": "e.g. Left as an Exercise, Q.E.D., The Book, Clearly...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Left as an Exercise",
+      "tier": "plankton",
+      "aliases": [
+        "left as an exercise to the reader",
+        "exercise for the reader"
+      ],
+      "detail": "The most feared phrase in any math textbook — translation: 'I didn't want to type the 3-page proof.'"
+    },
+    {
+      "canonical": "Trivial",
+      "tier": "plankton",
+      "aliases": [
+        "it is trivial",
+        "trivially"
+      ],
+      "detail": "Mathematician's word for 'I just spent 45 minutes figuring this out, now it seems obvious.'"
+    },
+    {
+      "canonical": "Q.E.D.",
+      "tier": "plankton",
+      "aliases": [
+        "qed",
+        "quod erat demonstrandum",
+        "this completes the proof"
+      ],
+      "detail": "Latin for 'which was to be demonstrated' — triumphant finish to a proof."
+    },
+    {
+      "canonical": "Without Loss of Generality",
+      "tier": "plankton",
+      "aliases": [
+        "wlog"
+      ],
+      "detail": "Assuming a ≤ b ≤ c by symmetry — until you accidentally use it on a cyclic-only inequality!"
+    },
+    {
+      "canonical": "Clearly",
+      "tier": "plankton",
+      "aliases": [
+        "obviously",
+        "it is easily seen"
+      ],
+      "detail": "One-word bridge across a 20-line logical chasm."
+    },
+    {
+      "canonical": "Eureka",
+      "tier": "plankton",
+      "aliases": [
+        "i have found it"
+      ],
+      "detail": "Archimedes' legendary cry upon discovering buoyancy in his bath."
+    },
+    {
+      "canonical": "The Book",
+      "tier": "too_clever",
+      "aliases": [
+        "proofs from the book",
+        "erdos's book"
+      ],
+      "detail": "Paul Erdős's mythical heavenly ledger containing God's shortest, most perfect proof of every theorem."
+    },
+    {
+      "canonical": "Margin Too Narrow",
+      "tier": "too_clever",
+      "aliases": [
+        "fermat's margin",
+        "truly marvelous proof"
+      ],
+      "detail": "Fermat's 1637 scribble claiming a marvelous proof of x^n + y^n = z^n that 'this margin is too narrow to contain.'"
+    },
+    {
+      "canonical": "Coffee into Theorems",
+      "tier": "too_clever",
+      "aliases": [
+        "machine for turning coffee into theorems",
+        "renyi quote"
+      ],
+      "detail": "Alfréd Rényi's quip (often attributed to Erdős): 'A mathematician is a device for turning coffee into theorems.'"
+    },
+    {
+      "canonical": "Proof by Contradiction",
+      "tier": "plankton",
+      "aliases": [
+        "suppose for the sake of contradiction",
+        "reductio ad absurdum",
+        "assume the contrary"
+      ],
+      "detail": "Assume the opposite and watch the universe explode."
+    },
+    {
+      "canonical": "Proof by Intimidation",
+      "tier": "too_clever",
+      "aliases": [
+        "proof by authority"
+      ],
+      "detail": "Declaring a step 'obvious to anyone with a basic background' so nobody dares question it."
+    },
+    {
+      "canonical": "Coffee Cup and Donut",
+      "tier": "too_clever",
+      "aliases": [
+        "topologist coffee cup donut",
+        "mug and torus"
+      ],
+      "detail": "Classic joke: a topologist is someone who cannot tell a coffee mug from a doughnut (both genus 1!)."
+    },
+    {
+      "canonical": "Queen of the Sciences",
+      "tier": "too_clever",
+      "aliases": [
+        "mathematics is the queen of the sciences"
+      ],
+      "detail": "Carl Friedrich Gauss: 'Mathematics is the queen of the sciences, and number theory is the queen of mathematics.'"
+    },
+    {
+      "canonical": "No Royal Road to Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "there is no royal road to geometry"
+      ],
+      "detail": "Euclid's reply to King Ptolemy I when asked for an easier shortcut to learning geometry."
+    },
+    {
+      "canonical": "God Created the Integers",
+      "tier": "schooler",
+      "aliases": [
+        "kronecker quote"
+      ],
+      "detail": "Leopold Kronecker: 'God made the integers; all else is the work of man.'"
+    },
+    {
+      "canonical": "Do Not Disturb My Circles",
+      "tier": "schooler",
+      "aliases": [
+        "noli turbare circulos meos"
+      ],
+      "detail": "Archimedes' apocryphal last words to a Roman soldier during the Siege of Syracuse."
+    },
+    {
+      "canonical": "By Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "similarly",
+        "analogously"
+      ],
+      "detail": "Two-word magic wand that cuts a proof's length in half."
+    },
+    {
+      "canonical": "Let No One Ignorant of Geometry Enter",
+      "tier": "schooler",
+      "aliases": [
+        "plato's academy motto"
+      ],
+      "detail": "Legendarily inscribed above the entrance to Plato's Academy in Athens."
+    },
+    {
+      "canonical": "Follows Immediately",
+      "tier": "too_clever",
+      "aliases": [
+        "immediate consequence",
+        "omitted for brevity",
+        "it follows"
+      ],
+      "detail": "Textbook euphemism for a 40-minute detour."
+    },
+    {
+      "canonical": "Not Even Wrong",
+      "tier": "schooler",
+      "aliases": [
+        "pauli quote"
+      ],
+      "detail": "Wolfgang Pauli's savage critique of an untestable or incoherent claim."
+    },
+    {
+      "canonical": "Draw a Big Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "draw a good diagram",
+        "big neat diagram"
+      ],
+      "detail": "Rule #1 of olympiad geometry — a clean compass-and-ruler sketch reveals collinearities instantly!"
+    },
+    {
+      "canonical": "Check Small Cases",
+      "tier": "plankton",
+      "aliases": [
+        "test small cases",
+        "try n=1 2 3"
+      ],
+      "detail": "Rule #1 of olympiad combinatorics and number theory: plug in n = 1, 2, 3 before guessing!"
+    },
+    {
+      "canonical": "Standing on the Shoulders of Giants",
+      "tier": "too_clever",
+      "aliases": [
+        "shoulders of giants"
+      ],
+      "detail": "Isaac Newton's 1675 letter to Robert Hooke."
+    },
+    {
+      "canonical": "Number Rules the Universe",
+      "tier": "schooler",
+      "aliases": [
+        "all is number"
+      ],
+      "detail": "Motto of the Pythagoreans."
+    },
+    {
+      "canonical": "Young Man, in Mathematics You Don't Understand Things",
+      "tier": "rare",
+      "aliases": [
+        "you just get used to them",
+        "von neumann quote"
+      ],
+      "detail": "John von Neumann: 'In mathematics you don't understand things. You just get used to them.'"
+    },
+    {
+      "canonical": "Math Is Not a Spectator Sport",
+      "tier": "rare",
+      "aliases": [
+        "not a spectator sport"
+      ],
+      "detail": "George Pólya's reminder that you only learn problem-solving by actually solving problems."
+    },
+    {
+      "canonical": "If You Can't Solve a Problem, There Is an Easier Problem You Can Solve",
+      "tier": "rare",
+      "aliases": [
+        "polya's rule",
+        "find an easier problem"
+      ],
+      "detail": "Core maxim from George Pólya's 'How to Solve It'."
+    },
+    {
+      "canonical": "Proof by Example",
+      "tier": "schooler",
+      "aliases": [
+        "proof by small cases",
+        "works for n=1 2 3"
+      ],
+      "detail": "Comedic fallacy of checking n = 1, 2, 3 and declaring 'by induction, true for all n!'"
+    },
+    {
+      "canonical": "Shut Up and Calculate",
+      "tier": "rare",
+      "aliases": [
+        "david mermin quote"
+      ],
+      "detail": "David Mermin's tongue-in-cheek summary of pragmatic computation over philosophical debate."
+    },
+    {
+      "canonical": "Beauty Is the First Test",
+      "tier": "deep_cut",
+      "aliases": [
+        "no permanent place in the world for ugly mathematics",
+        "hardy quote"
+      ],
+      "detail": "G. H. Hardy in 'A Mathematician's Apology': 'There is no permanent place in the world for ugly mathematics.'"
+    },
+    {
+      "canonical": "57 Is a Grothendieck Prime",
+      "tier": "krillion",
+      "aliases": [
+        "grothendieck prime",
+        "57 is prime"
+      ],
+      "detail": "Legend says Grothendieck was asked for a concrete prime example and replied '57' (= 3 × 19)!"
+    },
+    {
+      "canonical": "The Rising Sea",
+      "tier": "krillion",
+      "aliases": [
+        "grothendieck rising sea"
+      ],
+      "detail": "Grothendieck's metaphor: soften a hard problem by raising the sea of theory until the nut opens effortlessly."
+    },
+    {
+      "canonical": "My Brain Is Open",
+      "tier": "krillion",
+      "aliases": [
+        "erdos my brain is open"
+      ],
+      "detail": "Paul Erdős's famous greeting upon arriving at a colleague's doorstep with a suitcase ready to prove theorems."
+    },
+    {
+      "canonical": "By Inspection",
+      "tier": "too_clever",
+      "aliases": [
+        "obvious by inspection"
+      ],
+      "detail": "Spotting x = 1, 2, 3 immediately without showing how you found it."
+    },
+    {
+      "canonical": "It is easy to see",
+      "tier": "plankton",
+      "aliases": [
+        "it is easy to show"
+      ],
+      "detail": "Classic textbook/AoPS euphemism for a 3-page computation left to the reader!"
+    },
+    {
+      "canonical": "God made the integers, all else is the work of man",
+      "tier": "plankton",
+      "aliases": [
+        "god made the integers",
+        "kronecker integers quote"
+      ],
+      "detail": "Leopold Kronecker's famous finitist declaration!"
+    },
+    {
+      "canonical": "I have discovered a truly marvelous proof",
+      "tier": "plankton",
+      "aliases": [
+        "margin is too narrow",
+        "fermat margin quote"
+      ],
+      "detail": "Pierre de Fermat's legendary 1637 margin note that launched 358 years of number theory!"
+    }
+  ]
+}

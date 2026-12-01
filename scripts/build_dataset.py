@@ -752,6 +752,231 @@ add_prompt(dict(
     placeholder="e.g. China", matchMode="text",
     sourceLabel="IMO Official Mirror (1959\u20132025)", answers=tf_answers))
 
+# ---------------------------------------------------------------- host countries
+hctry = {}
+for t in editions:
+    c = t["country"]
+    hctry.setdefault(c, []).append(t["year"])
+hctry_sorted = sorted(hctry.items(), key=lambda kv: (-len(kv[1]), -max(kv[1])))
+hctry_answers = []
+for i, (cname, yrs) in enumerate(hctry_sorted):
+    yrs = sorted(yrs)
+    cnt = len(yrs)
+    aliases = list(COUNTRY_ALIASES.get(cname, []))
+    yrstr = ", ".join(map(str, yrs))
+    det = f"Hosted IMO {cnt} time{'s' if cnt != 1 else ''}: {yrstr}"
+    if cnt >= 4 or max(yrs) >= 2023: tier = "plankton"
+    elif cnt == 3 or max(yrs) >= 2018: tier = "too_clever"
+    elif cnt == 2 or max(yrs) >= 2005: tier = "schooler"
+    elif max(yrs) >= 1990: tier = "rare"
+    elif max(yrs) >= 1975: tier = "deep_cut"
+    else: tier = "krillion"
+    hctry_answers.append(dict(canonical=cname, tier=tier, detail=det, aliases=aliases))
+if hctry_answers and not any(a["tier"] == "krillion" for a in hctry_answers):
+    hctry_answers[-1]["tier"] = "krillion"
+add_prompt(dict(
+    id="imo-host-country", pack="imo_lore", dailySlot="imo_history",
+    title="Name a country that has hosted the IMO",
+    scopeNote="Countries that have hosted a completed IMO, 1959\u20132025.",
+    placeholder="e.g. Romania or Japan", matchMode="text",
+    sourceLabel="IMO Official Mirror (1959\u20132025)", answers=hctry_answers))
+
+# ---------------------------------------------------------------- team top 3
+t3 = {}
+for ys_, recs in ctry.items():
+    y = int(ys_)
+    for r in recs:
+        rk = r.get("rank")
+        if rk in (1, 2, 3):
+            e = t3.setdefault(r["country"], {"years": [], "code": r["code"]})
+            e["years"].append(y)
+t3_sorted = sorted(t3.items(), key=lambda kv: -len(kv[1]["years"]))
+t3_answers = []
+n3 = len(t3_sorted)
+for i, (cname, e) in enumerate(t3_sorted):
+    yrs = sorted(e["years"])
+    cnt = len(yrs)
+    aliases = list(COUNTRY_ALIASES.get(cname, [])) + [e["code"]]
+    yrstr = ", ".join(map(str, yrs)) if cnt <= 10 else f"{yrs[0]}\u2013{yrs[-1]} ({cnt} times)"
+    det = f"{cnt} top-3 team finish{'es' if cnt != 1 else ''}: {yrstr}"
+    if cnt >= 20: tier = "plankton"
+    elif cnt >= 12: tier = "too_clever"
+    elif cnt >= 5: tier = "schooler"
+    elif cnt >= 2: tier = "rare"
+    elif i < n3 - 2: tier = "deep_cut"
+    else: tier = "krillion"
+    t3_answers.append(dict(canonical=cname, tier=tier, detail=det, aliases=aliases))
+add_prompt(dict(
+    id="imo-team-top3", pack="imo_lore", dailySlot="imo_history",
+    title="Name a country that has finished in the top 3 overall at an IMO",
+    scopeNote="Countries with at least one top-3 unofficial team ranking at the IMO, 1959\u20132025.",
+    placeholder="e.g. Hungary or South Korea", matchMode="text",
+    sourceLabel="IMO Official Mirror (1959\u20132025)", answers=t3_answers))
+
+# ---------------------------------------------------------------- triple gold (3+ golds)
+tg_answers = []
+for pid, p in sorted(people.items(), key=lambda kv: (-kv[1]["g"], -kv[1]["years"][-1])):
+    if p["g"] < 3:
+        continue
+    det = medal_summary(p)
+    if p["g"] >= 5 or p["name"] in ("Zhuo Qun (Alex) Song", "Reid Barton"): tier = "plankton"
+    elif p["g"] == 4 or p["name"] in LEGENDS: tier = "too_clever"
+    elif p["years"][-1] >= 2015: tier = "schooler"
+    elif p["years"][-1] >= 1995: tier = "rare"
+    elif p["years"][-1] >= 1975: tier = "deep_cut"
+    else: tier = "krillion"
+    tg_answers.append(dict(canonical=p["name"], tier=tier, detail=det, aliases=person_aliases(p["name"])))
+if tg_answers and not any(a["tier"] == "krillion" for a in tg_answers):
+    tg_answers[-1]["tier"] = "krillion"
+add_prompt(dict(
+    id="imo-triple-gold", pack="imo_lore", dailySlot="imo_people",
+    title="Name a contestant who has won 3 or more IMO Gold Medals",
+    scopeNote="Contestants with at least three IMO gold medals (1959\u20132025).",
+    placeholder="e.g. Alex Song or Peter Scholze", matchMode="person",
+    sourceLabel="IMO Official Mirror (1959\u20132025)", answers=tg_answers))
+
+# ---------------------------------------------------------------- 4+ IMO medals (any color)
+fm_answers = []
+for pid, p in sorted(people.items(), key=lambda kv: (-(kv[1]["g"] + kv[1]["s"] + kv[1]["b"]), -kv[1]["years"][-1])):
+    tot = p["g"] + p["s"] + p["b"]
+    if tot < 4:
+        continue
+    det = medal_summary(p)
+    if tot >= 6 or p["name"] in ("Zhuo Qun (Alex) Song", "Christian Reiher", "Lisa Sauermann"): tier = "plankton"
+    elif tot == 5 or p["name"] in LEGENDS: tier = "too_clever"
+    elif p["years"][-1] >= 2015: tier = "schooler"
+    elif p["years"][-1] >= 1998: tier = "rare"
+    elif p["years"][-1] >= 1980: tier = "deep_cut"
+    else: tier = "krillion"
+    fm_answers.append(dict(canonical=p["name"], tier=tier, detail=det, aliases=person_aliases(p["name"])))
+if fm_answers and not any(a["tier"] == "krillion" for a in fm_answers):
+    fm_answers[-1]["tier"] = "krillion"
+add_prompt(dict(
+    id="imo-four-medals", pack="imo_lore", dailySlot="imo_people",
+    title="Name a contestant who has won 4 or more IMO medals (any color)",
+    scopeNote="Contestants with at least four IMO medals (Gold, Silver, or Bronze), 1959\u20132025.",
+    placeholder="e.g. Lisa Sauermann", matchMode="person",
+    sourceLabel="IMO Official Mirror (1959\u20132025)", answers=fm_answers))
+
+# ---------------------------------------------------------------- country-specific IMO gold medalists & recent golds
+def country_gold_prompt(pid, title, scope, placeholder, codes):
+    ans = []
+    for _pid, p in sorted(people.items(), key=lambda kv: (-kv[1]["g"], -kv[1]["years"][-1])):
+        if p["g"] < 1:
+            continue
+        if p.get("cc") not in codes:
+            continue
+        det = medal_summary(p)
+        if p["g"] >= 3 or p["name"] in LEGENDS: tier = "plankton"
+        elif p["g"] == 2: tier = "too_clever"
+        elif p["years"][-1] >= 2016: tier = "schooler"
+        elif p["years"][-1] >= 2002: tier = "rare"
+        elif p["years"][-1] >= 1985: tier = "deep_cut"
+        else: tier = "krillion"
+        ans.append(dict(canonical=p["name"], tier=tier, detail=det, aliases=person_aliases(p["name"])))
+    if ans:
+        ensure_tier_spread_people(ans)
+    add_prompt(dict(
+        id=pid, pack="imo_lore", dailySlot="imo_people",
+        title=title, scopeNote=scope, placeholder=placeholder, matchMode="person",
+        sourceLabel="IMO Official Mirror (1959\u20132025)", answers=ans))
+
+def ensure_tier_spread_people(ans):
+    present = {a["tier"] for a in ans}
+    if "krillion" not in present and ans:
+        ans[-1]["tier"] = "krillion"
+    if "deep_cut" not in present and len(ans) >= 2:
+        ans[-2]["tier"] = "deep_cut"
+    if "plankton" not in present and ans:
+        ans[0]["tier"] = "plankton"
+    if "too_clever" not in present and len(ans) >= 2:
+        ans[1]["tier"] = "too_clever"
+
+# Recent IMO Gold Medalists (2020-2025)
+rec_g = []
+for _pid, p in sorted(people.items(), key=lambda kv: (-kv[1]["g"], -kv[1]["years"][-1])):
+    if p["g"] < 1 or max(p["years"]) < 2020:
+        continue
+    det = medal_summary(p)
+    if p["g"] >= 3 or p["name"] in LEGENDS: tier = "plankton"
+    elif p["g"] == 2: tier = "too_clever"
+    elif p["years"][-1] >= 2024: tier = "schooler"
+    elif p["years"][-1] >= 2022: tier = "rare"
+    elif p["years"][-1] == 2021: tier = "deep_cut"
+    else: tier = "krillion"
+    rec_g.append(dict(canonical=p["name"], tier=tier, detail=det, aliases=person_aliases(p["name"])))
+ensure_tier_spread_people(rec_g)
+add_prompt(dict(
+    id="imo-recent-gold", pack="imo_lore", dailySlot="imo_people",
+    title="Name an IMO Gold Medalist from 2020\u20132025",
+    scopeNote="Contestants who won an IMO Gold Medal and competed in 2020\u20132025.",
+    placeholder="e.g. Luke Robitaille or Wang Chunji", matchMode="person",
+    sourceLabel="IMO Official Mirror (2020\u20132025)", answers=rec_g))
+
+# Countries that hosted the IMO 2+ times
+mh = []
+for cname, yrs in sorted(hctry.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+    if len(yrs) < 2:
+        continue
+    cnt = len(yrs)
+    aliases = list(COUNTRY_ALIASES.get(cname, []))
+    det = f"Hosted {cnt} times: {', '.join(map(str, sorted(yrs)))}"
+    if cnt >= 5: tier = "plankton"
+    elif cnt >= 4: tier = "too_clever"
+    elif cnt == 3: tier = "schooler"
+    elif max(yrs) >= 2010: tier = "rare"
+    elif max(yrs) >= 1995: tier = "deep_cut"
+    else: tier = "krillion"
+    mh.append(dict(canonical=cname, tier=tier, detail=det, aliases=aliases))
+if mh and not any(a["tier"] == "krillion" for a in mh):
+    mh[-1]["tier"] = "krillion"
+add_prompt(dict(
+    id="imo-multi-host", pack="imo_lore", dailySlot="imo_history",
+    title="Name a country that has hosted the IMO 2 or more times",
+    scopeNote="Repeat IMO host countries (1959\u20132025).",
+    placeholder="e.g. Romania or United Kingdom", matchMode="text",
+    sourceLabel="IMO Official Mirror (1959\u20132025)", answers=mh))
+
+# Team top 5 & top 10
+def team_top_k(pid, k, title, scope, placeholder):
+    tk = {}
+    for ys_, recs in ctry.items():
+        y = int(ys_)
+        for r in recs:
+            rk = r.get("rank")
+            if rk is not None and 1 <= rk <= k:
+                e = tk.setdefault(r["country"], {"years": [], "code": r["code"]})
+                e["years"].append(y)
+    sorted_k = sorted(tk.items(), key=lambda kv: -len(kv[1]["years"]))
+    ans = []
+    nk = len(sorted_k)
+    for i, (cname, e) in enumerate(sorted_k):
+        yrs = sorted(e["years"])
+        cnt = len(yrs)
+        aliases = list(COUNTRY_ALIASES.get(cname, [])) + [e["code"]]
+        yrstr = ", ".join(map(str, yrs)) if cnt <= 8 else f"{yrs[0]}\u2013{yrs[-1]} ({cnt} times)"
+        det = f"{cnt} top-{k} finish{'es' if cnt != 1 else ''}: {yrstr}"
+        if cnt >= 25: tier = "plankton"
+        elif cnt >= 12: tier = "too_clever"
+        elif cnt >= 5: tier = "schooler"
+        elif cnt >= 2: tier = "rare"
+        elif i < nk - 3: tier = "deep_cut"
+        else: tier = "krillion"
+        ans.append(dict(canonical=cname, tier=tier, detail=det, aliases=aliases))
+    add_prompt(dict(
+        id=pid, pack="imo_lore", dailySlot="imo_history",
+        title=title, scopeNote=scope, placeholder=placeholder, matchMode="text",
+        sourceLabel="IMO Official Mirror (1959\u20132025)", answers=ans))
+
+team_top_k("imo-team-top5", 5,
+    "Name a country that has finished in the top 5 overall at an IMO",
+    "Countries with at least one top-5 unofficial team ranking at the IMO (1959\u20132025).",
+    "e.g. Vietnam or Poland")
+team_top_k("imo-team-top10", 10,
+    "Name a country that has finished in the top 10 overall at an IMO",
+    "Countries with at least one top-10 unofficial team ranking at the IMO (1959\u20132025).",
+    "e.g. Australia or Thailand")
+
 # ---------------------------------------------------------------- IMOSL cross-match with IMO
 imo_norms = {}
 for (y, num), r in imo_rows.items():
@@ -863,6 +1088,46 @@ imosl_hunter("imosl-combo-grid",
     "Name an IMOSL Combinatorics problem mentioning a 'grid', 'board', or 'chessboard'",
     "IMO Shortlist 2006\u20132023 Combinatorics problems about grids, boards, tables or chessboards. Format: e.g. '2014 C2'.",
     "e.g. 2014 C2", "C", r"\b(grid|grids|chessboard|chessboards|board|boards|table|tables)\b", r"grid|grids|chessboard|chessboards|board|boards|table|tables")
+imosl_hunter("imosl-geo-circumcircle",
+    "Name an IMOSL Geometry problem with the word 'circumcircle' in its statement",
+    "IMO Shortlist 2006\u20132023 Geometry problems mentioning a circumcircle. Format: e.g. '2018 G1'.",
+    "e.g. 2018 G1", "G", r"\bcircumcircles?\b", r"circumcircles?")
+imosl_hunter("imosl-geo-circumcenter",
+    "Name an IMOSL Geometry problem with the word 'circumcenter' in its statement",
+    "IMO Shortlist 2006\u20132023 Geometry problems mentioning a circumcenter. Format: e.g. '2019 G2'.",
+    "e.g. 2019 G2", "G", r"\bcircumcent(?:er|re)s?\b", r"circumcent(er|re)s?")
+imosl_hunter("imosl-geo-cyclic",
+    "Name an IMOSL Geometry problem with the word 'cyclic' in its statement",
+    "IMO Shortlist 2006\u20132023 Geometry problems mentioning cyclic points or quadrilaterals. Format: e.g. '2016 G2'.",
+    "e.g. 2016 G2", "G", r"\bcyclic\b", r"cyclic")
+imosl_hunter("imosl-geo-bisector",
+    "Name an IMOSL Geometry problem with the word 'bisector' in its statement",
+    "IMO Shortlist 2006\u20132023 Geometry problems mentioning angle or perpendicular bisectors. Format: e.g. '2017 G1'.",
+    "e.g. 2017 G1", "G", r"\bbisectors?\b", r"bisectors?")
+imosl_hunter("imosl-alg-polynomial",
+    "Name an IMOSL Algebra problem with the word 'polynomial' in its statement",
+    "IMO Shortlist 2006\u20132023 Algebra problems mentioning polynomials. Format: e.g. '2016 A2'.",
+    "e.g. 2016 A2", "A", r"\bpolynomials?\b", r"polynomials?")
+imosl_hunter("imosl-alg-sequence",
+    "Name an IMOSL Algebra problem with the word 'sequence' in its statement",
+    "IMO Shortlist 2006\u20132023 Algebra problems mentioning sequences. Format: e.g. '2018 A1'.",
+    "e.g. 2018 A1", "A", r"\bsequences?\b", r"sequences?")
+imosl_hunter("imosl-nt-divisor",
+    "Name an IMOSL Number Theory problem with the word 'divisor' in its statement",
+    "IMO Shortlist 2006\u20132023 Number Theory problems mentioning divisors. Format: e.g. '2017 N1'.",
+    "e.g. 2017 N1", "N", r"\bdivisors?\b", r"divisors?")
+imosl_hunter("imosl-nt-polynomial",
+    "Name an IMOSL Number Theory problem with the word 'polynomial' in its statement",
+    "IMO Shortlist 2006\u20132023 Number Theory problems mentioning polynomials. Format: e.g. '2019 N2'.",
+    "e.g. 2019 N2", "N", r"\bpolynomials?\b", r"polynomials?")
+imosl_hunter("imosl-combo-game",
+    "Name an IMOSL Combinatorics problem about a game or two players",
+    "IMO Shortlist 2006\u20132023 Combinatorics game problems (players, turns, moves, winning). Format: e.g. '2018 C3'.",
+    "e.g. 2018 C3", "C", r"\b(Alice|Bob|players?|turns?|moves?|wins?)\b", r"Alice|Bob|players?|turns?|moves?|wins?")
+imosl_hunter("imosl-combo-coloring",
+    "Name an IMOSL Combinatorics problem about coloring",
+    "IMO Shortlist 2006\u20132023 Combinatorics problems mentioning colors or coloring. Format: e.g. '2016 C2'.",
+    "e.g. 2016 C2", "C", r"\b(colou?r(?:ed|ing|s)?|red|blue)\b", r"colou?r(ed|ing|s)?|red|blue")
 
 # ---------------------------------------------------------------- imo-hard-problems
 hard = []
@@ -933,6 +1198,153 @@ add_prompt(dict(
     placeholder="e.g. 2019 P2", matchMode="usamo_code", highlightTerm=r"primes?",
     sourceLabel="USAMO (1972\u20132025)", answers=us_prime))
 
+def usamo_hunter(pid, title, scope, placeholder, pattern, highlight):
+    rx = re.compile(pattern, re.I)
+    hits = []
+    for (y, num), r in sorted(usamo_rows.items()):
+        stmt = strip_prefix_junk(strip_marker(strip_proposer(clean_statement(r["problem"]))))
+        if not rx.search(stmt):
+            continue
+        canon = f"{y} P{num}"
+        tier = "schooler" if y >= 2015 else ("rare" if y >= 1995 else "deep_cut")
+        hits.append(dict(canonical=canon, tier=tier, detail=f"USAMO {y} Problem {num}",
+                         statement=stmt, aopsQuery=f"USAMO {y} Problem {num}",
+                         aliases=[f"{y}P{num}", f"{y} {num}", f"usamo {y} p{num}", f"usamo {y} problem {num}", f"P{num} {y}"]))
+    if hits:
+        gem = min(hits, key=lambda a: a["canonical"][:4])
+        gem["tier"] = "krillion"
+        gem["detail"] += " \u00b7 earliest matching USAMO problem"
+        for a in hits[:2]:
+            if a["tier"] != "krillion":
+                a["tier"] = "too_clever"
+        recent = [a for a in hits if int(a["canonical"][:4]) >= 2018]
+        if recent:
+            recent[0]["tier"] = "plankton"
+    print(f"{pid}: {len(hits)} matches, tiers {sorted({a['tier'] for a in hits})}")
+    add_prompt(dict(
+        id=pid, pack="problem_hunter", dailySlot="problem_hunter_2",
+        title=title, scopeNote=scope, placeholder=placeholder,
+        matchMode="usamo_code", highlightTerm=highlight,
+        sourceLabel="USAMO (1972\u20132025)", answers=hits))
+
+usamo_hunter("usamo-polynomial",
+    "Name a USAMO problem with the word 'polynomial' in its statement",
+    "USAMO problems (1972\u20132025) mentioning polynomials. Format: e.g. '2018 P4'.",
+    "e.g. 2018 P4", r"\bpolynomials?\b", r"polynomials?")
+usamo_hunter("usamo-triangle",
+    "Name a USAMO problem with the word 'triangle' in its statement",
+    "USAMO problems (1972\u20132025) mentioning triangles. Format: e.g. '2021 P1'.",
+    "e.g. 2021 P1", r"\btriangles?\b", r"triangles?")
+usamo_hunter("usamo-circle",
+    "Name a USAMO problem with the word 'circle' in its statement",
+    "USAMO problems (1972\u20132025) mentioning circles. Format: e.g. '2020 P1'.",
+    "e.g. 2020 P1", r"\bcircles?\b", r"circles?")
+usamo_hunter("usamo-grid",
+    "Name a USAMO problem mentioning a 'grid', 'board', or 'chessboard'",
+    "USAMO problems (1972\u20132025) about grids, boards, tables, or chessboards. Format: e.g. '2019 P1'.",
+    "e.g. 2019 P1", r"\b(grid|chessboard|board|table)s?\b", r"(grid|chessboard|board|table)s?")
+
+def imo_hunter(pid, title, scope, placeholder, pattern, highlight):
+    rx = re.compile(pattern, re.I)
+    hits = []
+    for (y, num), r in sorted(imo_rows.items()):
+        stmt = strip_prefix_junk(strip_marker(strip_proposer(clean_statement(r["problem"]))))
+        if not rx.search(stmt):
+            continue
+        canon = f"{y} P{num}"
+        if y >= 2018 and num in (1, 4): tier = "plankton"
+        elif y >= 2012 and num in (3, 6): tier = "too_clever"
+        elif y >= 2012: tier = "schooler"
+        elif y >= 1995: tier = "rare"
+        else: tier = "deep_cut"
+        hits.append(dict(canonical=canon, tier=tier, detail=f"IMO {y} Problem {num}",
+                         statement=stmt, aopsQuery=f"IMO {y} Problem {num}",
+                         aliases=[f"{y}P{num}", f"{y} {num}", f"{y}p{num}", f"P{num} {y}", f"imo {y} p{num}", f"imo {y} problem {num}"]))
+    if hits:
+        gem = min(hits, key=lambda a: (int(a["canonical"][:4]), -int(a["canonical"][-1])))
+        gem["tier"] = "krillion"
+        gem["detail"] += " \u00b7 earliest matching IMO problem"
+    print(f"{pid}: {len(hits)} matches, tiers {sorted({a['tier'] for a in hits})}")
+    add_prompt(dict(
+        id=pid, pack="problem_hunter", dailySlot="problem_hunter_2",
+        title=title, scopeNote=scope, placeholder=placeholder,
+        matchMode="imo_code", highlightTerm=highlight,
+        sourceLabel="IMO (1959\u20132025)", answers=hits))
+
+imo_hunter("imo-triangle",
+    "Name an IMO problem with the word 'triangle' in its statement",
+    "IMO problems (1959\u20132025) mentioning triangles. Format: e.g. '2019 P2'.",
+    "e.g. 2019 P2", r"\btriangles?\b", r"triangles?")
+imo_hunter("imo-prime",
+    "Name an IMO problem with the word 'prime' in its statement",
+    "IMO problems (1959\u20132025) mentioning primes. Format: e.g. '2018 P5'.",
+    "e.g. 2018 P5", r"\bprimes?\b", r"primes?")
+imo_hunter("imo-function",
+    "Name an IMO functional equation problem",
+    "IMO problems (1959\u20132025) asking to find or determine all functions. Format: e.g. '2019 P1'.",
+    "e.g. 2019 P1", r"(find|determine)\s+all\s+functions", r"functions?")
+imo_hunter("imo-circle",
+    "Name an IMO problem with the word 'circle' in its statement",
+    "IMO problems (1959\u20132025) mentioning circles. Format: e.g. '2019 P2'.",
+    "e.g. 2019 P2", r"\bcircles?\b", r"circles?")
+imo_hunter("imo-sequence",
+    "Name an IMO problem with the word 'sequence' in its statement",
+    "IMO problems (1959\u20132025) mentioning sequences. Format: e.g. '2018 P2'.",
+    "e.g. 2018 P2", r"\bsequences?\b", r"sequences?")
+imo_hunter("imo-real",
+    "Name an IMO problem mentioning 'real numbers'",
+    "IMO problems (1959\u20132025) mentioning real numbers. Format: e.g. '2019 P1'.",
+    "e.g. 2019 P1", r"\breal numbers?\b", r"real numbers?")
+imo_hunter("imo-integer",
+    "Name an IMO problem mentioning 'positive integers'",
+    "IMO problems (1959\u20132025) mentioning positive integers. Format: e.g. '2019 P4'.",
+    "e.g. 2019 P4", r"\bpositive integers?\b", r"positive integers?")
+usamo_hunter("usamo-integer",
+    "Name a USAMO problem mentioning 'positive integers'",
+    "USAMO problems mentioning positive integers. Format: e.g. '2019 P1'.",
+    "e.g. 2019 P1", r"\bpositive integers?\b", r"positive integers?")
+usamo_hunter("usamo-function",
+    "Name a USAMO problem mentioning 'function'",
+    "USAMO problems mentioning functions. Format: e.g. '2018 P1'.",
+    "e.g. 2018 P1", r"\bfunctions?\b", r"functions?")
+
+imosl_hunter("imosl-geo-midpoint",
+    "Name an IMO Shortlist Geometry problem with 'midpoint' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning midpoints. Format: e.g. '2019 G1'.",
+    "e.g. 2019 G1", "G", r"\bmidpoints?\b", r"midpoints?")
+imosl_hunter("imosl-geo-perpendicular",
+    "Name an IMO Shortlist Geometry problem with 'perpendicular' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning perpendicularity. Format: e.g. '2018 G1'.",
+    "e.g. 2018 G1", "G", r"\bperpendicular\b", r"perpendicular")
+imosl_hunter("imosl-alg-positive-reals",
+    "Name an IMO Shortlist Algebra problem about 'positive real numbers'",
+    "IMOSL 2006\u20132023 Algebra problems over positive real numbers. Format: e.g. '2017 A1'.",
+    "e.g. 2017 A1", "A", r"\bpositive real numbers?\b", r"positive real numbers?")
+imosl_hunter("imosl-combo-graph",
+    "Name an IMO Shortlist Combinatorics problem mentioning graphs or vertices",
+    "IMOSL 2006\u20132023 Combinatorics problems mentioning graphs, vertices, or edges. Format: e.g. '2016 C2'.",
+    "e.g. 2016 C2", "C", r"\b(graphs?|vertices|vertex|edges?)\b", r"graphs?|vertices|vertex|edges?")
+imosl_hunter("imosl-geo-altitude",
+    "Name an IMO Shortlist Geometry problem with 'altitude' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning altitudes. Format: e.g. '2018 G2'.",
+    "e.g. 2018 G2", "G", r"\baltitudes?\b", r"altitudes?")
+imosl_hunter("imosl-geo-incircle",
+    "Name an IMO Shortlist Geometry problem with 'incircle' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning an incircle. Format: e.g. '2017 G1'.",
+    "e.g. 2017 G1", "G", r"\bincircles?\b", r"incircles?")
+imosl_hunter("imosl-geo-parallel",
+    "Name an IMO Shortlist Geometry problem with 'parallel' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning parallel lines. Format: e.g. '2019 G1'.",
+    "e.g. 2019 G1", "G", r"\bparallel\b", r"parallel")
+imosl_hunter("imosl-geo-collinear",
+    "Name an IMO Shortlist Geometry problem with 'collinear' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning collinear points. Format: e.g. '2016 G1'.",
+    "e.g. 2016 G1", "G", r"\bcollinear\b", r"collinear")
+imosl_hunter("imosl-geo-concurrent",
+    "Name an IMO Shortlist Geometry problem with 'concurrent' in its statement",
+    "IMOSL 2006\u20132023 Geometry problems mentioning concurrent lines. Format: e.g. '2015 G1'.",
+    "e.g. 2015 G1", "G", r"\bconcur(?:rent|s)?\b", r"concur(?:rent|s)?")
+
 # ---------------------------------------------------------------- tier coverage enforcement for small factual sets
 def ensure_coverage(prompt, donor_pref=None):
     """Ensure all 6 tiers present by reassigning from populous tiers (deterministic)."""
@@ -968,7 +1380,7 @@ def ensure_coverage(prompt, donor_pref=None):
         d["tier"] = t
 
 for p in PROMPTS:
-    if p["matchMode"] in ("imosl_code", "usamo_code"):
+    if p["matchMode"] in ("imosl_code", "usamo_code", "imo_code"):
         ensure_coverage(p)
 
 # ---------------------------------------------------------------- auto short aliases for text prompts

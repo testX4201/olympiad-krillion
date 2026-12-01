@@ -1,0 +1,87 @@
+{
+  "id": "num-cube-minus-one",
+  "title": "Write down a positive number of the form k³ − 1 (k ≥ 2)",
+  "scopeNote": "Any integer equal to k³ − 1 = (k − 1)(k² + k + 1) (7, 26, 63, 124, 215, 342, 511, 728, 999, …).",
+  "placeholder": "e.g. 7, 26, 63, 124, 999...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "cube_minus_one",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 4 (7, 26, 63)",
+    "too_clever": "5 ≤ k ≤ 9 (124, 215, 342, 511, 728)",
+    "schooler": "10 ≤ k ≤ 20 (999, 1330, 1727, …)",
+    "rare": "21 ≤ k ≤ 50",
+    "deep_cut": "51 ≤ k ≤ 150",
+    "krillion": "k > 150"
+  },
+  "answers": [
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2³ − 1 (the ONLY prime of the form k³ − 1!)."
+    },
+    {
+      "canonical": "26",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3³ − 1 (sandwiched between 5² and 3³ — Fermat's favorite!)."
+    },
+    {
+      "canonical": "63",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4³ − 1 = 2⁶ − 1."
+    },
+    {
+      "canonical": "124",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5³ − 1."
+    },
+    {
+      "canonical": "511",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "8³ − 1 = 2⁹ − 1 = 7 × 73."
+    },
+    {
+      "canonical": "728",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "9³ − 1."
+    },
+    {
+      "canonical": "999",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "10³ − 1 = 27 × 37."
+    },
+    {
+      "canonical": "1727",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "12³ − 1."
+    },
+    {
+      "canonical": "26999",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "30³ − 1."
+    },
+    {
+      "canonical": "999999",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "100³ − 1."
+    },
+    {
+      "canonical": "7999999",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "200³ − 1."
+    }
+  ]
+}

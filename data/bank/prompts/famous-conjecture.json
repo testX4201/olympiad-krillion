@@ -1,0 +1,308 @@
+{
+  "id": "famous-conjecture",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous mathematical conjecture or open problem",
+  "scopeNote": "Open problems and famous conjectures (including recently solved ones still known as conjectures).",
+  "placeholder": "e.g. Goldbach's Conjecture",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "conjecture",
+    "hypothesis",
+    "problem"
+  ],
+  "sourceLabel": "Standard mathematics",
+  "answers": [
+    {
+      "canonical": "Riemann Hypothesis",
+      "tier": "plankton",
+      "detail": "All non-trivial zeros of zeta(s) have real part 1/2.",
+      "aliases": [
+        "RH",
+        "riemann"
+      ]
+    },
+    {
+      "canonical": "Goldbach's Conjecture",
+      "tier": "plankton",
+      "detail": "Every even integer > 2 is the sum of two primes.",
+      "aliases": [
+        "Goldbach",
+        "goldbachs"
+      ]
+    },
+    {
+      "canonical": "Collatz Conjecture",
+      "tier": "plankton",
+      "detail": "The 3n+1 map always reaches 1.",
+      "aliases": [
+        "Collatz",
+        "3n+1",
+        "3n+1 problem"
+      ]
+    },
+    {
+      "canonical": "Twin Prime Conjecture",
+      "tier": "plankton",
+      "detail": "There are infinitely many primes p with p+2 also prime.",
+      "aliases": [
+        "Twin Primes",
+        "twin prime"
+      ]
+    },
+    {
+      "canonical": "P vs NP",
+      "tier": "too_clever",
+      "detail": "Does every problem verifiable in poly-time also have a poly-time solver?",
+      "aliases": [
+        "P = NP",
+        "P vs NP problem",
+        "p versus np"
+      ]
+    },
+    {
+      "canonical": "abc Conjecture",
+      "tier": "too_clever",
+      "detail": "Bounds c in terms of rad(abc) for coprime a + b = c.",
+      "aliases": [
+        "Oesterlé-Masser",
+        "abc"
+      ]
+    },
+    {
+      "canonical": "Birch and Swinnerton-Dyer Conjecture",
+      "tier": "schooler",
+      "detail": "Relates rank of an elliptic curve to its L-function at s=1.",
+      "aliases": [
+        "BSD",
+        "BSD conjecture",
+        "birch-swinnerton-dyer"
+      ]
+    },
+    {
+      "canonical": "Hodge Conjecture",
+      "tier": "schooler",
+      "detail": "Millennium problem on algebraic cycles and Hodge classes.",
+      "aliases": [
+        "Hodge"
+      ]
+    },
+    {
+      "canonical": "Navier-Stokes Existence and Smoothness",
+      "tier": "schooler",
+      "detail": "Millennium problem on 3D fluid equations.",
+      "aliases": [
+        "Navier-Stokes"
+      ]
+    },
+    {
+      "canonical": "Yang-Mills Existence and Mass Gap",
+      "tier": "schooler",
+      "detail": "Millennium problem in quantum gauge theory.",
+      "aliases": [
+        "Yang-Mills",
+        "mass gap"
+      ]
+    },
+    {
+      "canonical": "Legendre's Conjecture",
+      "tier": "schooler",
+      "detail": "There is always a prime between n^2 and (n+1)^2.",
+      "aliases": [
+        "Legendre"
+      ]
+    },
+    {
+      "canonical": "Erdős-Straus Conjecture",
+      "tier": "rare",
+      "detail": "4/n = 1/x + 1/y + 1/z has positive integer solutions for all n >= 2.",
+      "aliases": [
+        "Erdos-Straus"
+      ]
+    },
+    {
+      "canonical": "Polignac's Conjecture",
+      "tier": "rare",
+      "detail": "Every even 2k is the difference of two consecutive primes infinitely often.",
+      "aliases": [
+        "Polignac"
+      ]
+    },
+    {
+      "canonical": "Bunyakovsky Conjecture",
+      "tier": "rare",
+      "detail": "Irreducible polynomials with no fixed divisor hit infinitely many primes.",
+      "aliases": [
+        "Bunyakovsky"
+      ]
+    },
+    {
+      "canonical": "Hadwiger's Conjecture",
+      "tier": "rare",
+      "detail": "Every k-chromatic graph contains K_k as a minor.",
+      "aliases": [
+        "Hadwiger"
+      ]
+    },
+    {
+      "canonical": "Lonely Runner Conjecture",
+      "tier": "rare",
+      "detail": "Each of k runners with distinct speeds gets distance >= 1/k from all others.",
+      "aliases": [
+        "Lonely Runner"
+      ]
+    },
+    {
+      "canonical": "Singmaster's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Bounded multiplicity of any number > 1 in Pascal's triangle.",
+      "aliases": [
+        "Singmaster"
+      ]
+    },
+    {
+      "canonical": "Brocard's Problem",
+      "tier": "deep_cut",
+      "detail": "Are (4,5), (5,11), (7,71) the only solutions to n! + 1 = m^2?",
+      "aliases": [
+        "Brocard"
+      ]
+    },
+    {
+      "canonical": "Jacobian Conjecture",
+      "tier": "deep_cut",
+      "detail": "Polynomial map with nonzero constant Jacobian determinant is invertible.",
+      "aliases": [
+        "Jacobian"
+      ]
+    },
+    {
+      "canonical": "Schanuel's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Transcendence degree of z_i and e^{z_i} for Q-linearly independent z_i.",
+      "aliases": [
+        "Schanuel"
+      ]
+    },
+    {
+      "canonical": "Sendov's Conjecture",
+      "tier": "krillion",
+      "detail": "Root of P' within distance 1 of each root of P in the unit disk.",
+      "aliases": [
+        "Sendov",
+        "Ilieff's conjecture"
+      ]
+    },
+    {
+      "canonical": "Gilbreath's Conjecture",
+      "tier": "krillion",
+      "detail": "Repeated absolute differences of primes always start with 1.",
+      "aliases": [
+        "Gilbreath"
+      ]
+    },
+    {
+      "canonical": "Lehmer's Mahler Measure Problem",
+      "tier": "krillion",
+      "detail": "Is there a positive gap above 1 for Mahler measures of polynomials?",
+      "aliases": [
+        "Lehmer's conjecture",
+        "Lehmer's problem"
+      ]
+    },
+    {
+      "canonical": "Hadwiger-Nelson Problem",
+      "tier": "rare",
+      "detail": "Chromatic number of the unit distance graph of the plane (5, 6, or 7).",
+      "aliases": [
+        "Hadwiger-Nelson"
+      ]
+    },
+    {
+      "canonical": "Union-Closed Sets Conjecture",
+      "tier": "rare",
+      "detail": "Frankl's conjecture: some element lies in at least half of a union-closed family.",
+      "aliases": [
+        "Frankl's conjecture",
+        "frankl conjecture",
+        "union closed"
+      ]
+    },
+    {
+      "canonical": "Fermat's Last Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "fermat",
+        "flt"
+      ],
+      "detail": "Conjectured in 1637, proved by Andrew Wiles in 1994: x^n + y^n = z^n has no positive integer solutions for n ≥ 3."
+    },
+    {
+      "canonical": "Poincaré Conjecture",
+      "tier": "too_clever",
+      "aliases": [
+        "poincare"
+      ],
+      "detail": "Only solved Millennium Problem (Perelman, 2003): every simply connected closed 3-manifold is S^3."
+    },
+    {
+      "canonical": "Four Color Conjecture",
+      "tier": "too_clever",
+      "aliases": [
+        "four color theorem",
+        "4 color"
+      ],
+      "detail": "Proved by Appel and Haken (1976): every planar map is 4-colorable."
+    },
+    {
+      "canonical": "Kepler Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "kepler"
+      ],
+      "detail": "Proved by Thomas Hales: densest sphere packing in 3D has density π/(3√2)."
+    },
+    {
+      "canonical": "Catalan's Conjecture",
+      "tier": "schooler",
+      "aliases": [
+        "mihailescu theorem",
+        "catalan"
+      ],
+      "detail": "Proved by Mihăilescu (2002): 8 and 9 are the only consecutive perfect powers."
+    },
+    {
+      "canonical": "Sensitivity Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "sensitivity",
+        "hao huang"
+      ],
+      "detail": "Spectacularly proved in 2 pages by Hao Huang (2019) via hypercube eigenvalues."
+    },
+    {
+      "canonical": "Artin's Conjecture on Primitive Roots",
+      "tier": "krillion",
+      "aliases": [
+        "artin primitive root"
+      ],
+      "detail": "Any non-square integer a ≠ -1 is a primitive root modulo infinitely many primes."
+    },
+    {
+      "canonical": "Bunkbed Conjecture",
+      "tier": "krillion",
+      "aliases": [
+        "bunkbed"
+      ],
+      "detail": "Long-believed percolation conjecture dramatically disproved in 2024!"
+    },
+    {
+      "canonical": "Odd Perfect Number Conjecture",
+      "tier": "too_clever",
+      "aliases": [
+        "no odd perfect numbers"
+      ],
+      "detail": "Conjectured since antiquity that no odd integer equals the sum of its proper divisors!"
+    }
+  ]
+}

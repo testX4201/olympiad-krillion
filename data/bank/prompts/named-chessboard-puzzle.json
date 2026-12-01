@@ -1,0 +1,275 @@
+{
+  "id": "named-chessboard-puzzle",
+  "title": "Name a classic chessboard, grid, or tiling puzzle",
+  "scopeNote": "Iconic grid/chessboard puzzles and combinatorial objects from math olympiads and recreational math.",
+  "placeholder": "e.g. Eight Queens, Knight's Tour, Mutilated Chessboard...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "answers": [
+    {
+      "canonical": "Eight Queens Puzzle",
+      "tier": "plankton",
+      "aliases": [
+        "8 queens",
+        "n queens",
+        "n-queens",
+        "eight queens"
+      ],
+      "detail": "Place 8 non-attacking queens on an 8×8 chessboard (92 solutions, 12 fundamental)."
+    },
+    {
+      "canonical": "Knight's Tour",
+      "tier": "plankton",
+      "aliases": [
+        "knights tour",
+        "knight tour"
+      ],
+      "detail": "Path visiting every square of a chessboard exactly once by knight moves."
+    },
+    {
+      "canonical": "Mutilated Chessboard",
+      "tier": "plankton",
+      "aliases": [
+        "mutilated chessboard problem",
+        "domino chessboard"
+      ],
+      "detail": "Remove two opposite corners of an 8×8 board — impossible to tile with dominoes by coloring!"
+    },
+    {
+      "canonical": "Magic Square",
+      "tier": "plankton",
+      "aliases": [
+        "lo shu square"
+      ],
+      "detail": "n×n grid whose rows, columns, and diagonals all share the same sum."
+    },
+    {
+      "canonical": "Sudoku",
+      "tier": "plankton",
+      "aliases": [
+        "number place"
+      ],
+      "detail": "9×9 Latin square with 3×3 box constraints (minimum 17 clues for unique solution)."
+    },
+    {
+      "canonical": "Domino Tiling",
+      "tier": "too_clever",
+      "aliases": [
+        "dimer tiling",
+        "dominoes"
+      ],
+      "detail": "Covering a grid region with 1×2 rectangles (counted by Fibonacci on 2×n, Kasteleyn in general)."
+    },
+    {
+      "canonical": "Latin Square",
+      "tier": "too_clever",
+      "aliases": [
+        "latin squares"
+      ],
+      "detail": "n×n array where each symbol appears once per row and column."
+    },
+    {
+      "canonical": "15-Puzzle",
+      "tier": "too_clever",
+      "aliases": [
+        "fifteen puzzle",
+        "sliding puzzle"
+      ],
+      "detail": "Sam Loyd's parity invariant classic: half of all permutations are unreachable."
+    },
+    {
+      "canonical": "Conway's Game of Life",
+      "tier": "too_clever",
+      "aliases": [
+        "game of life"
+      ],
+      "detail": "Turing-complete cellular automaton on an infinite square grid."
+    },
+    {
+      "canonical": "Polyomino",
+      "tier": "too_clever",
+      "aliases": [
+        "tetromino",
+        "pentomino",
+        "tromino",
+        "polyomino tiling",
+        "polyominoes"
+      ],
+      "detail": "Plane figure formed by joining unit squares edge-to-edge."
+    },
+    {
+      "canonical": "Lights Out",
+      "tier": "schooler",
+      "aliases": [
+        "lights out puzzle"
+      ],
+      "detail": "Grid toggling puzzle solved by linear algebra over F_2."
+    },
+    {
+      "canonical": "Conway's Soldiers",
+      "tier": "schooler",
+      "aliases": [
+        "checker jumping",
+        "conway soldiers"
+      ],
+      "detail": "Golden-ratio potential function proves you can never reach row 5."
+    },
+    {
+      "canonical": "Chomp",
+      "tier": "schooler",
+      "aliases": [
+        "chomp game"
+      ],
+      "detail": "Chocolate-bar grid game with a non-constructive strategy-stealing win for player 1."
+    },
+    {
+      "canonical": "Hex",
+      "tier": "schooler",
+      "aliases": [
+        "hex game"
+      ],
+      "detail": "Hexagonal-grid connection game equivalent to the 2D Brouwer Fixed Point Theorem."
+    },
+    {
+      "canonical": "Aztec Diamond",
+      "tier": "schooler",
+      "aliases": [
+        "aztec diamond tiling",
+        "arctic circle theorem"
+      ],
+      "detail": "Order-n diamond has 2^{n(n+1)/2} domino tilings and exhibits the Arctic Circle phenomenon."
+    },
+    {
+      "canonical": "Rook Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "rook placement"
+      ],
+      "detail": "Generating polynomial for placing non-attacking rooks on a board."
+    },
+    {
+      "canonical": "Langton's Ant",
+      "tier": "rare",
+      "aliases": [
+        "langtons ant"
+      ],
+      "detail": "2D Turing machine that builds a periodic 104-step highway after ~10,000 chaotic steps."
+    },
+    {
+      "canonical": "Lozenge Tiling",
+      "tier": "rare",
+      "aliases": [
+        "rhombus tiling",
+        "plane partition"
+      ],
+      "detail": "Tilings of hexagons by unit rhombi, in bijection with 3D boxed plane partitions."
+    },
+    {
+      "canonical": "Soma Cube",
+      "tier": "rare",
+      "aliases": [
+        "soma"
+      ],
+      "detail": "Piet Hein's 7-piece 3D polycube puzzle forming a 3×3×3 cube in 240 ways."
+    },
+    {
+      "canonical": "Nonogram",
+      "tier": "rare",
+      "aliases": [
+        "picross",
+        "griddler"
+      ],
+      "detail": "Grid logic puzzle from run-length row/column clues."
+    },
+    {
+      "canonical": "Graeco-Latin Square",
+      "tier": "rare",
+      "aliases": [
+        "euler's 36 officers",
+        "orthogonal latin squares"
+      ],
+      "detail": "Pair of orthogonal Latin squares — impossible for n=2 and n=6 (Euler's conjecture disproved for n=10!)."
+    },
+    {
+      "canonical": "Pebbling Chessboard",
+      "tier": "deep_cut",
+      "aliases": [
+        "clone pebbling",
+        "kontsevich pebbling"
+      ],
+      "detail": "Splitting a pebble into right/up neighbors — weight 2^{-(x+y)} proves you can't clear the 2×2 corner."
+    },
+    {
+      "canonical": "Golomb's Tromino Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "l-tromino tiling",
+        "tromino tiling"
+      ],
+      "detail": "Any 2^n × 2^n board missing one square can be tiled by L-trominoes (classic induction!)."
+    },
+    {
+      "canonical": "De Bruijn's Brick Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "brick packing"
+      ],
+      "detail": "An a×b×c box can be packed with p×q×r harmonic bricks iff dimensions match."
+    },
+    {
+      "canonical": "No-Three-in-Line Problem",
+      "tier": "krillion",
+      "aliases": [
+        "no three in line"
+      ],
+      "detail": "Max points on an n×n grid with no 3 collinear (at most 2n; still open for large n!)."
+    },
+    {
+      "canonical": "Domino-Tiling Arctic Circle",
+      "tier": "krillion",
+      "aliases": [
+        "arctic circle"
+      ],
+      "detail": "Random Aztec diamond tilings freeze outside the inscribed circle."
+    },
+    {
+      "canonical": "Instant Insanity",
+      "tier": "krillion",
+      "aliases": [
+        "four cubes puzzle"
+      ],
+      "detail": "4-colored-cubes stacking puzzle solved cleanly by a 4-vertex multigraph decomposition."
+    },
+    {
+      "canonical": "Pentomino Tiling (8×8 minus 2×2)",
+      "tier": "too_clever",
+      "aliases": [
+        "pentomino tiling",
+        "pentominoes"
+      ],
+      "detail": "Dana Scott's 1958 classic: tiling an 8×8 chessboard minus the central 2×2 with all 12 pentominoes (65 solutions)!"
+    },
+    {
+      "canonical": "Deficient Chessboard (L-Tromino Tiling)",
+      "tier": "plankton",
+      "aliases": [
+        "deficient chessboard",
+        "l-tromino tiling"
+      ],
+      "detail": "Golomb's induction gem: any 2^n × 2^n chessboard with one square removed can be tiled by L-trominoes!"
+    },
+    {
+      "canonical": "Peg Solitaire",
+      "tier": "plankton",
+      "aliases": [
+        "hi-q"
+      ],
+      "detail": "33-hole cross board jump-capture puzzle analyzed via Conway's pagoda-function invariant!"
+    }
+  ],
+  "matchMode": "text",
+  "stripSuffixes": [
+    "theorem",
+    "square"
+  ]
+}

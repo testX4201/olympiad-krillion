@@ -1,0 +1,82 @@
+{
+  "id": "num-prime-power",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a prime power p^k with k >= 2",
+  "scopeNote": "An integer of the form p^k where p is prime and k >= 2 (4, 8, 9, 16, 25, 27, 32, 49, ...). Expressions like 7^4 work!",
+  "placeholder": "e.g. 27 or 7^4",
+  "matchMode": "number",
+  "rule": "prime_power",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "<= 16",
+    "too_clever": "2^k or 3^k <= 128",
+    "schooler": "<= 1000",
+    "rare": "<= 100,000",
+    "deep_cut": "up to 10^6",
+    "krillion": "> 10^6"
+  },
+  "sourceLabel": "Number Theory (verified live)",
+  "answers": [
+    {
+      "canonical": "4",
+      "tier": "plankton",
+      "detail": "2^2"
+    },
+    {
+      "canonical": "8",
+      "tier": "plankton",
+      "detail": "2^3"
+    },
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "detail": "3^2"
+    },
+    {
+      "canonical": "16",
+      "tier": "plankton",
+      "detail": "2^4"
+    },
+    {
+      "canonical": "27",
+      "tier": "too_clever",
+      "detail": "3^3"
+    },
+    {
+      "canonical": "64",
+      "tier": "too_clever",
+      "detail": "2^6"
+    },
+    {
+      "canonical": "81",
+      "tier": "too_clever",
+      "detail": "3^4"
+    },
+    {
+      "canonical": "125",
+      "tier": "schooler",
+      "detail": "5^3"
+    },
+    {
+      "canonical": "343",
+      "tier": "schooler",
+      "detail": "7^3"
+    },
+    {
+      "canonical": "2401",
+      "tier": "rare",
+      "detail": "7^4"
+    },
+    {
+      "canonical": "161051",
+      "tier": "deep_cut",
+      "detail": "11^5"
+    },
+    {
+      "canonical": "1771561",
+      "tier": "krillion",
+      "detail": "11^6"
+    }
+  ]
+}

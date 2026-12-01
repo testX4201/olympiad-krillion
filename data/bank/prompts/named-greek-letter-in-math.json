@@ -1,0 +1,237 @@
+{
+  "id": "named-greek-letter-in-math",
+  "title": "Name a Greek letter used in mathematics",
+  "scopeNote": "Any of the 24 standard Greek letters (or archaic Greek letters like Digamma/Koppa) used as math symbols.",
+  "placeholder": "e.g. Pi, Theta, Sigma, Lambda...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "answers": [
+    {
+      "canonical": "Pi",
+      "tier": "plankton",
+      "aliases": [
+        "π"
+      ],
+      "detail": "Circle ratio π ≈ 3.14159, product operator Π, and prime-counting function π(x)."
+    },
+    {
+      "canonical": "Alpha",
+      "tier": "plankton",
+      "aliases": [
+        "α"
+      ],
+      "detail": "First Greek letter; classic angle and root variable."
+    },
+    {
+      "canonical": "Beta",
+      "tier": "plankton",
+      "aliases": [
+        "β"
+      ],
+      "detail": "Angle, root, and Euler's Beta function B(x, y)."
+    },
+    {
+      "canonical": "Theta",
+      "tier": "plankton",
+      "aliases": [
+        "θ"
+      ],
+      "detail": "Standard polar angle and big-Theta asymptotic notation."
+    },
+    {
+      "canonical": "Sigma",
+      "tier": "plankton",
+      "aliases": [
+        "σ",
+        "Σ"
+      ],
+      "detail": "Summation Σ, divisor-sum σ(n), standard deviation σ, and permutations."
+    },
+    {
+      "canonical": "Delta",
+      "tier": "plankton",
+      "aliases": [
+        "δ",
+        "Δ"
+      ],
+      "detail": "Difference/discriminant/Laplacian Δ and ε-δ continuity."
+    },
+    {
+      "canonical": "Gamma",
+      "tier": "too_clever",
+      "aliases": [
+        "γ",
+        "Γ"
+      ],
+      "detail": "Euler-Mascheroni constant γ and Gamma function Γ(z)."
+    },
+    {
+      "canonical": "Epsilon",
+      "tier": "too_clever",
+      "aliases": [
+        "ε"
+      ],
+      "detail": "Arbitrarily small positive quantity in analysis."
+    },
+    {
+      "canonical": "Lambda",
+      "tier": "too_clever",
+      "aliases": [
+        "λ"
+      ],
+      "detail": "Eigenvalues, Lagrange multipliers, and Carmichael's λ(n)."
+    },
+    {
+      "canonical": "Phi",
+      "tier": "too_clever",
+      "aliases": [
+        "φ",
+        "Φ"
+      ],
+      "detail": "Golden ratio φ and Euler's totient function φ(n)."
+    },
+    {
+      "canonical": "Omega",
+      "tier": "too_clever",
+      "aliases": [
+        "ω",
+        "Ω"
+      ],
+      "detail": "Roots of unity, distinct prime factors ω(n), and asymptotic Ω."
+    },
+    {
+      "canonical": "Mu",
+      "tier": "schooler",
+      "aliases": [
+        "μ"
+      ],
+      "detail": "Möbius function μ(n) and mean/measure μ."
+    },
+    {
+      "canonical": "Tau",
+      "tier": "schooler",
+      "aliases": [
+        "τ"
+      ],
+      "detail": "Divisor-count function τ(n) and 2π."
+    },
+    {
+      "canonical": "Rho",
+      "tier": "schooler",
+      "aliases": [
+        "ρ"
+      ],
+      "detail": "Radius, correlation coefficient, and Pollard's rho."
+    },
+    {
+      "canonical": "Psi",
+      "tier": "schooler",
+      "aliases": [
+        "ψ"
+      ],
+      "detail": "Digamma function ψ(x) and Chebyshev's ψ(x)."
+    },
+    {
+      "canonical": "Chi",
+      "tier": "schooler",
+      "aliases": [
+        "χ"
+      ],
+      "detail": "Chromatic number χ(G), Euler characteristic χ, and Dirichlet characters."
+    },
+    {
+      "canonical": "Zeta",
+      "tier": "schooler",
+      "aliases": [
+        "ζ"
+      ],
+      "detail": "Riemann zeta function ζ(s) and roots of unity."
+    },
+    {
+      "canonical": "Eta",
+      "tier": "rare",
+      "aliases": [
+        "η"
+      ],
+      "detail": "Dedekind eta function η(τ) and Dirichlet eta function."
+    },
+    {
+      "canonical": "Kappa",
+      "tier": "rare",
+      "aliases": [
+        "κ"
+      ],
+      "detail": "Curvature κ and condition number."
+    },
+    {
+      "canonical": "Nu",
+      "tier": "rare",
+      "aliases": [
+        "ν"
+      ],
+      "detail": "p-adic valuation ν_p(n) — staple of olympiad number theory!"
+    },
+    {
+      "canonical": "Xi",
+      "tier": "rare",
+      "aliases": [
+        "ξ",
+        "Ξ"
+      ],
+      "detail": "Riemann xi function ξ(s) and mean-value intermediate point."
+    },
+    {
+      "canonical": "Iota",
+      "tier": "rare",
+      "aliases": [
+        "ι"
+      ],
+      "detail": "Inclusion map ι and index generator."
+    },
+    {
+      "canonical": "Omicron",
+      "tier": "deep_cut",
+      "aliases": [
+        "ο",
+        "Ο"
+      ],
+      "detail": "Origin of Big-O notation (Landau)."
+    },
+    {
+      "canonical": "Upsilon",
+      "tier": "deep_cut",
+      "aliases": [
+        "υ",
+        "Υ"
+      ],
+      "detail": "20th Greek letter; rarely used in math because it looks like u/v/Y."
+    },
+    {
+      "canonical": "Digamma",
+      "tier": "krillion",
+      "aliases": [
+        "ϝ",
+        "wau"
+      ],
+      "detail": "Archaic Greek letter ϝ (value 6) — namesake of the Digamma function ψ(z)."
+    },
+    {
+      "canonical": "Koppa",
+      "tier": "krillion",
+      "aliases": [
+        "ϙ",
+        "qoppa"
+      ],
+      "detail": "Archaic Greek numeral letter for 90."
+    },
+    {
+      "canonical": "Sampi",
+      "tier": "krillion",
+      "aliases": [
+        "ϡ"
+      ],
+      "detail": "Archaic Greek numeral letter for 900."
+    }
+  ],
+  "matchMode": "text"
+}

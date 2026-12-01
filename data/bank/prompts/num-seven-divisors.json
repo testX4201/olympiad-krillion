@@ -1,0 +1,81 @@
+{
+  "id": "num-seven-divisors",
+  "title": "Write down a positive integer with exactly 7 positive divisors (p⁶)",
+  "scopeNote": "Only sixth powers of primes p⁶ have τ(n) = 7 (64, 729, 15625, 117649, 1771561, …).",
+  "placeholder": "e.g. 64, 729, 15625, 117649...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "seven_divisors",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "2⁶, 3⁶ (64, 729)",
+    "too_clever": "5⁶, 7⁶ (15625, 117649)",
+    "schooler": "11⁶, 13⁶",
+    "rare": "17⁶..29⁶",
+    "deep_cut": "31⁶..79⁶",
+    "krillion": "83⁶ or larger"
+  },
+  "answers": [
+    {
+      "canonical": "64",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁶ (divisors 1, 2, 4, 8, 16, 32, 64)."
+    },
+    {
+      "canonical": "729",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3⁶."
+    },
+    {
+      "canonical": "15625",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5⁶."
+    },
+    {
+      "canonical": "117649",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "7⁶."
+    },
+    {
+      "canonical": "1771561",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "11⁶."
+    },
+    {
+      "canonical": "4826809",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "13⁶."
+    },
+    {
+      "canonical": "24137569",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "17⁶."
+    },
+    {
+      "canonical": "47045881",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "19⁶."
+    },
+    {
+      "canonical": "887503681",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "31⁶."
+    },
+    {
+      "canonical": "326940373369",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "83⁶."
+    }
+  ]
+}

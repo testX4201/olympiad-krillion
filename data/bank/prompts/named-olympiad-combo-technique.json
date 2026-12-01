@@ -1,0 +1,422 @@
+{
+  "id": "named-olympiad-combo-technique",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name an olympiad combinatorics technique or strategy",
+  "scopeNote": "Core olympiad combo proof techniques (invariant, monovariant, coloring, extremal principle, induction, double counting, probabilistic method, Hall's theorem, etc.).",
+  "placeholder": "e.g. Invariant or Extremal principle",
+  "matchMode": "text",
+  "sourceLabel": "Olympiad Combinatorics",
+  "answers": [
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "detail": "Dirichlet's box principle.",
+      "aliases": [
+        "PHP"
+      ]
+    },
+    {
+      "canonical": "Mathematical Induction",
+      "tier": "plankton",
+      "detail": "Base case + inductive step P(n) => P(n+1).",
+      "aliases": [
+        "Induction",
+        "Strong induction"
+      ]
+    },
+    {
+      "canonical": "Coloring",
+      "tier": "plankton",
+      "detail": "Chessboard / modular / periodic coloring to obstruct tilings or moves.",
+      "aliases": [
+        "Checkerboard coloring"
+      ]
+    },
+    {
+      "canonical": "Parity",
+      "tier": "plankton",
+      "detail": "Even/odd invariant arguments."
+    },
+    {
+      "canonical": "Invariant",
+      "tier": "too_clever",
+      "detail": "Quantity unchanged by every legal move, proving a target state is unreachable.",
+      "aliases": [
+        "Invariants",
+        "invariant/monovariant"
+      ]
+    },
+    {
+      "canonical": "Monovariant",
+      "tier": "too_clever",
+      "detail": "Quantity that strictly increases or decreases every move, proving termination.",
+      "aliases": [
+        "Semi-invariant",
+        "Monovariants"
+      ]
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "too_clever",
+      "detail": "Consider the smallest, largest, or closest object to force a contradiction or structure."
+    },
+    {
+      "canonical": "Double Counting",
+      "tier": "too_clever",
+      "detail": "Counting a bipartite incidence relation from both sides.",
+      "aliases": [
+        "double count"
+      ]
+    },
+    {
+      "canonical": "Greedy Algorithm",
+      "tier": "schooler",
+      "detail": "Iteratively choosing the locally optimal step to construct a valid configuration.",
+      "aliases": [
+        "Greedy"
+      ]
+    },
+    {
+      "canonical": "Graph Modeling",
+      "tier": "schooler",
+      "detail": "Translating relationships into vertices and edges.",
+      "aliases": [
+        "Graph theory"
+      ]
+    },
+    {
+      "canonical": "Bijection",
+      "tier": "schooler",
+      "detail": "1-to-1 correspondence between two combinatorial sets."
+    },
+    {
+      "canonical": "Probabilistic Method",
+      "tier": "schooler",
+      "detail": "Erdős's method: show a random object has positive probability or expectation >= k.",
+      "aliases": [
+        "Linearity of expectation",
+        "probability method",
+        "prob method"
+      ]
+    },
+    {
+      "canonical": "Strategy Stealing",
+      "tier": "schooler",
+      "detail": "Assuming the second player has a winning strategy and copying it after a dummy move."
+    },
+    {
+      "canonical": "Pairing Strategy",
+      "tier": "schooler",
+      "detail": "Partitioning board cells into pairs so Player 2 mirrors Player 1.",
+      "aliases": [
+        "Tweedledum-Tweedledee",
+        "Symmetry strategy"
+      ]
+    },
+    {
+      "canonical": "Generating Functions",
+      "tier": "rare",
+      "detail": "Turning combinatorial structures into formal power series."
+    },
+    {
+      "canonical": "Smoothing",
+      "tier": "rare",
+      "detail": "Local-improvement shifts preserving constraints until reaching an extremal configuration."
+    },
+    {
+      "canonical": "Hall's Marriage Theorem",
+      "tier": "rare",
+      "detail": "Perfect matching condition |N(S)| >= |S| for every subset S.",
+      "aliases": [
+        "Hall's theorem"
+      ]
+    },
+    {
+      "canonical": "Linear Algebra Method",
+      "tier": "rare",
+      "detail": "Proving combinatorial bounds via vector-space dimension and rank (Oddtown / Fisher's inequality).",
+      "aliases": [
+        "linear algebra/eigenvalue method"
+      ]
+    },
+    {
+      "canonical": "Polynomial Method",
+      "tier": "deep_cut",
+      "detail": "Combinatorial Nullstellensatz / Alon's polynomial method.",
+      "aliases": [
+        "Combinatorial Nullstellensatz"
+      ]
+    },
+    {
+      "canonical": "Lovász Local Lemma",
+      "tier": "deep_cut",
+      "detail": "Proving simultaneous avoidance of mostly-independent bad events.",
+      "aliases": [
+        "LLL"
+      ]
+    },
+    {
+      "canonical": "Sperner's Lemma",
+      "tier": "deep_cut",
+      "detail": "Triangulation coloring parity guaranteeing a rainbow simplex."
+    },
+    {
+      "canonical": "Dilworth's Theorem",
+      "tier": "deep_cut",
+      "detail": "Minimum chain cover equals maximum antichain size in any poset."
+    },
+    {
+      "canonical": "Borsuk-Ulam Method",
+      "tier": "krillion",
+      "detail": "Topological combinatorics (necklace splitting, Kneser graph chromatic number)."
+    },
+    {
+      "canonical": "Regularity Lemma",
+      "tier": "krillion",
+      "detail": "Szemerédi's decomposition of huge dense graphs into pseudorandom bipartite pairs."
+    },
+    {
+      "canonical": "Entropy Method",
+      "tier": "krillion",
+      "detail": "Shannon entropy / Shearer's inequality for combinatorial counting bounds."
+    },
+    {
+      "canonical": "Constructive Proof",
+      "tier": "too_clever",
+      "detail": "Explicitly building a valid configuration or example.",
+      "aliases": [
+        "Construction"
+      ]
+    },
+    {
+      "canonical": "Complementary Counting",
+      "tier": "plankton",
+      "aliases": [
+        "complement counting",
+        "counting the complement"
+      ],
+      "detail": "Count total outcomes minus bad outcomes."
+    },
+    {
+      "canonical": "Infinite Descent",
+      "tier": "schooler",
+      "aliases": [
+        "fermat descent",
+        "method of infinite descent"
+      ],
+      "detail": "Assume a minimal counterexample and construct a strictly smaller one."
+    },
+    {
+      "canonical": "Inclusion-Exclusion",
+      "tier": "plankton",
+      "aliases": [
+        "pie",
+        "principle of inclusion-exclusion"
+      ],
+      "detail": "Alternating sum over intersections — solves derangements, surjections, and Euler's φ(n)!"
+    },
+    {
+      "canonical": "Graph Theory Modeling",
+      "tier": "plankton",
+      "aliases": [
+        "model as a graph"
+      ],
+      "detail": "Turn people, cities, or pairs into vertices and edges to unlock handshaking, trees, and Hall's theorem!"
+    },
+    {
+      "canonical": "Recurrence Relations",
+      "tier": "plankton",
+      "aliases": [
+        "recurrence",
+        "recursion",
+        "dynamic programming"
+      ],
+      "detail": "Express a_n in terms of a_{n−1}, a_{n−2} by conditioning on the last step!"
+    },
+    {
+      "canonical": "Stars and Bars",
+      "tier": "plankton",
+      "aliases": [
+        "sticks and stones",
+        "balls and urns"
+      ],
+      "detail": "C(n + k − 1, k − 1) nonnegative integer solutions to x_1 + … + x_k = n!"
+    },
+    {
+      "canonical": "Turán's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "turan",
+        "mantel's theorem",
+        "extremal graph theory"
+      ],
+      "detail": "Exact maximum edges in a K_{r+1}-free graph!"
+    },
+    {
+      "canonical": "Ramsey Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "ramsey",
+        "monochromatic clique"
+      ],
+      "detail": "Complete disorder is impossible: every 2-coloring of K_6 forces a monochromatic triangle!"
+    },
+    {
+      "canonical": "Euler's Formula",
+      "tier": "plankton",
+      "aliases": [
+        "v - e + f = 2",
+        "planar graph bound"
+      ],
+      "detail": "V − E + F = 2 ⇒ every planar graph has E ≤ 3V − 6 and a vertex of degree ≤ 5!"
+    },
+    {
+      "canonical": "Involution / Pairing",
+      "tier": "too_clever",
+      "aliases": [
+        "sign-reversing involution",
+        "pairing"
+      ],
+      "detail": "Pair bad objects with opposite signs so only the fixed points survive!"
+    },
+    {
+      "canonical": "Weighting / Potential Weights",
+      "tier": "too_clever",
+      "aliases": [
+        "assigning weights",
+        "conway's soldiers weights",
+        "weight function"
+      ],
+      "detail": "Assign golden-ratio or powers-of-two weights to grid cells (like Conway's Soldiers!) to bound reachability!"
+    },
+    {
+      "canonical": "Smoothing / Shifting",
+      "tier": "schooler",
+      "aliases": [
+        "compression",
+        "steiner symmetrization"
+      ],
+      "detail": "Gradually push a set system or graph toward a simpler canonical shape without decreasing the target count!"
+    },
+    {
+      "canonical": "Alteration Method",
+      "tier": "rare",
+      "aliases": [
+        "deletion method"
+      ],
+      "detail": "Generate a random structure, then delete the few remaining flaws to get a clean deterministic example!"
+    },
+    {
+      "canonical": "Container Method",
+      "tier": "deep_cut",
+      "aliases": [
+        "hypergraph containers"
+      ],
+      "detail": "Balogh-Morris-Samotij / Saxton-Thomason method packing all independent sets into a small family of 'containers'!"
+    },
+    {
+      "canonical": "Flag Algebras",
+      "tier": "krillion",
+      "aliases": [
+        "razborov flag algebras"
+      ],
+      "detail": "Alexander Razborov's semidefinite-programming calculus for asymptotic extremal graph density bounds!"
+    },
+    {
+      "canonical": "Proof by Contradiction",
+      "tier": "plankton",
+      "aliases": [
+        "contradiction",
+        "reductio ad absurdum"
+      ],
+      "detail": "Assume the opposite of what you want to prove and force an impossible clash!"
+    },
+    {
+      "canonical": "Symmetry Argument",
+      "tier": "plankton",
+      "aliases": [
+        "symmetry",
+        "pairing by symmetry"
+      ],
+      "detail": "Pair up states or copycat opponent moves to force exact cancellation or winning strategies!"
+    },
+    {
+      "canonical": "Casework / Partition into Cases",
+      "tier": "plankton",
+      "aliases": [
+        "partition into cases",
+        "case analysis",
+        "casework"
+      ],
+      "detail": "Split the counting space cleanly into disjoint exhaustive cases!"
+    },
+    {
+      "canonical": "Minimal Counterexample (Extremal Principle)",
+      "tier": "plankton",
+      "aliases": [
+        "minimal counterexample",
+        "smallest counterexample"
+      ],
+      "detail": "Assume a counterexample exists, pick the smallest one, and derive an even smaller one!"
+    },
+    {
+      "canonical": "Discharging Method",
+      "tier": "rare",
+      "aliases": [
+        "discharging"
+      ],
+      "detail": "Assign Euler-formula charges to vertices/faces and redistribute locally — proved the Four Color Theorem!"
+    },
+    {
+      "canonical": "Shifting / Compression (Steiner / Combinatorial Shifting)",
+      "tier": "rare",
+      "aliases": [
+        "shifting",
+        "shifting (compression)",
+        "compression"
+      ],
+      "detail": "Iteratively push sets toward smaller elements without shrinking size — proves Kruskal–Katona and Erdős–Ko–Rado!"
+    },
+    {
+      "canonical": "Probabilistic Method with Alteration (Deletion Method)",
+      "tier": "schooler",
+      "aliases": [
+        "alteration method",
+        "deletion method",
+        "probabilistic method with alteration"
+      ],
+      "detail": "Sample randomly and delete one element per bad event to prove existence of sparse/Ramsey structures!"
+    },
+    {
+      "canonical": "Weighted Double Counting",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Assign non-uniform weights to incidence pairs before summing by rows and columns!"
+    },
+    {
+      "canonical": "Chain Decomposition (Dilworth's Theorem)",
+      "tier": "schooler",
+      "aliases": [
+        "chain decomposition",
+        "chain decomposition (dilworth)"
+      ],
+      "detail": "Partition a poset into the minimum number of chains equal to its maximum antichain!"
+    },
+    {
+      "canonical": "Involution Principle (Sign-Reversing Involution)",
+      "tier": "rare",
+      "aliases": [
+        "involution principle",
+        "sign-reversing involution"
+      ],
+      "detail": "Pair off unwanted objects with a fixed-point-free involution — powers Zagier's one-sentence proof of Fermat's two-squares theorem!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "principle",
+    "method"
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "id": "named-classic-map-projection-navigation",
+  "title": "Name a classic map projection, navigation concept, or cartographic math concept",
+  "scopeNote": "Maps & spherical navigation (e.g. Mercator Projection, Robinson Projection, Gall-Peters, Stereographic Projection, Latitude, Longitude, Great Circle, Rhumb Line, Antipodes, Trilateration / GPS, Contour Line, Theorema Egregium).",
+  "placeholder": "e.g. Mercator Projection, Robinson Projection, Latitude, Longitude, Great Circle, Antipodes, Trilateration, Contour Line...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Mercator Projection",
+      "tier": "plankton",
+      "aliases": [
+        "mercator",
+        "web mercator"
+      ],
+      "detail": "1569 conformal cylindrical map preserving local angles — makes Greenland look the size of Africa!"
+    },
+    {
+      "canonical": "Robinson Projection",
+      "tier": "plankton",
+      "aliases": [
+        "robinson map"
+      ],
+      "detail": "Pseudo-cylindrical compromise projection beloved by National Geographic!"
+    },
+    {
+      "canonical": "Gall-Peters Projection",
+      "tier": "too_clever",
+      "aliases": [
+        "peters projection",
+        "equal-area cylindrical",
+        "gall-peters"
+      ],
+      "detail": "Equal-area projection showing Africa's true gigantic size while stretching shapes near the equator!"
+    },
+    {
+      "canonical": "Winkel Tripel Projection",
+      "tier": "schooler",
+      "aliases": [
+        "winkel tripel"
+      ],
+      "detail": "Minimizes combined area, direction, and distance distortion — National Geographic's official world map since 1998!"
+    },
+    {
+      "canonical": "Mollweide Projection",
+      "tier": "too_clever",
+      "aliases": [
+        "homolographic projection"
+      ],
+      "detail": "Elliptical equal-area projection standard for cosmic microwave background & global climate maps!"
+    },
+    {
+      "canonical": "Azimuthal Equidistant Projection",
+      "tier": "too_clever",
+      "aliases": [
+        "un flag map",
+        "polar projection"
+      ],
+      "detail": "Exact distances and directions from the center pole — literally the map on the United Nations flag!"
+    },
+    {
+      "canonical": "Gnomonic Projection",
+      "tier": "schooler",
+      "aliases": [
+        "central projection"
+      ],
+      "detail": "Projects from Earth's center onto a tangent plane — EVERY great circle becomes a straight line!"
+    },
+    {
+      "canonical": "Stereographic Projection",
+      "tier": "plankton",
+      "aliases": [
+        "riemann sphere projection"
+      ],
+      "detail": "Projects from the North Pole — conformal AND maps every circle on the sphere to a circle or line!"
+    },
+    {
+      "canonical": "Lambert Conformal Conic",
+      "tier": "schooler",
+      "aliases": [
+        "lambert projection",
+        "conic projection"
+      ],
+      "detail": "Standard aviation sectional chart projection across mid-latitude continents!"
+    },
+    {
+      "canonical": "Goode Homolosine",
+      "tier": "schooler",
+      "aliases": [
+        "interrupted orange-peel map",
+        "homolosine"
+      ],
+      "detail": "Equal-area map slicing open the oceans like a peeled orange to keep continents undistorted!"
+    },
+    {
+      "canonical": "Dymaxion Map",
+      "tier": "schooler",
+      "aliases": [
+        "fuller projection",
+        "icosahedral world map"
+      ],
+      "detail": "Buckminster Fuller's unfolded icosahedron displaying all continents as one nearly unbroken island!"
+    },
+    {
+      "canonical": "Latitude",
+      "tier": "plankton",
+      "aliases": [
+        "parallels",
+        "tropic of cancer",
+        "arctic circle"
+      ],
+      "detail": "North-South angular coordinate from 90°S to 90°N!"
+    },
+    {
+      "canonical": "Longitude",
+      "tier": "plankton",
+      "aliases": [
+        "meridians"
+      ],
+      "detail": "East-West angular coordinate from 180°W to 180°E!"
+    },
+    {
+      "canonical": "Prime Meridian",
+      "tier": "plankton",
+      "aliases": [
+        "greenwich meridian",
+        "0 degrees longitude"
+      ],
+      "detail": "Zero-longitude reference arc running straight through the Royal Observatory in Greenwich!"
+    },
+    {
+      "canonical": "Equator",
+      "tier": "plankton",
+      "aliases": [
+        "0 degrees latitude"
+      ],
+      "detail": "Earth's 40,075 km great circle separating Northern and Southern Hemispheres!"
+    },
+    {
+      "canonical": "International Date Line",
+      "tier": "plankton",
+      "aliases": [
+        "180th meridian"
+      ],
+      "detail": "Zigzagging Pacific boundary where crossing westward jumps forward a full calendar day!"
+    },
+    {
+      "canonical": "Great Circle",
+      "tier": "plankton",
+      "aliases": [
+        "great circle route",
+        "geodesic on sphere"
+      ],
+      "detail": "Shortest path between any two cities on Earth — why Tokyo-to-NYC flights arc over Alaska!"
+    },
+    {
+      "canonical": "Rhumb Line",
+      "tier": "too_clever",
+      "aliases": [
+        "loxodrome"
+      ],
+      "detail": "Constant-compass-bearing spiral curving toward the poles — appears as a straight line on Mercator!"
+    },
+    {
+      "canonical": "Antipodes",
+      "tier": "plankton",
+      "aliases": [
+        "antipodal points",
+        "borsuk-ulam"
+      ],
+      "detail": "Diametrically opposite points on Earth (Borsuk-Ulam guarantees two antipodes share exact temperature AND pressure right now!)!"
+    },
+    {
+      "canonical": "Haversine Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "spherical law of cosines"
+      ],
+      "detail": "Numerically stable formula computing exact great-circle distance from two lat/lon pairs!"
+    },
+    {
+      "canonical": "Triangulation",
+      "tier": "plankton",
+      "aliases": [
+        "surveying triangulation"
+      ],
+      "detail": "Measuring angles from a known baseline to pinpoint distant mountain peaks!"
+    },
+    {
+      "canonical": "Trilateration",
+      "tier": "plankton",
+      "aliases": [
+        "gps trilateration",
+        "gps"
+      ],
+      "detail": "Intersecting spheres of time-of-flight distances from 4 GPS satellites to solve (x, y, z, t)!"
+    },
+    {
+      "canonical": "Sextant",
+      "tier": "plankton",
+      "aliases": [
+        "celestial navigation",
+        "astrolabe"
+      ],
+      "detail": "Double-mirror optical angle meter measuring the Sun or Polaris above the horizon to find latitude!"
+    },
+    {
+      "canonical": "Marine Chronometer",
+      "tier": "too_clever",
+      "aliases": [
+        "harrison h4",
+        "longitude prize"
+      ],
+      "detail": "John Harrison's precision sea clock solving the 18th-century Longitude Problem (15° = 1 hour)!"
+    },
+    {
+      "canonical": "Contour Line",
+      "tier": "plankton",
+      "aliases": [
+        "topographic map",
+        "isoline",
+        "level curve"
+      ],
+      "detail": "Curve of constant elevation — closely packed lines scream steep cliff!"
+    },
+    {
+      "canonical": "Magnetic Declination",
+      "tier": "too_clever",
+      "aliases": [
+        "true north vs magnetic north",
+        "compass bearing"
+      ],
+      "detail": "Angle between compass North and true geographic North Pole!"
+    },
+    {
+      "canonical": "Time Zones",
+      "tier": "plankton",
+      "aliases": [
+        "utc",
+        "gmt",
+        "15 degrees per hour"
+      ],
+      "detail": "360° / 24 hours = 15° of longitude per standard solar hour!"
+    },
+    {
+      "canonical": "Tissot's Indicatrix",
+      "tier": "rare",
+      "aliases": [
+        "distortion ellipses"
+      ],
+      "detail": "Grid of tiny circles projected onto a map to visually expose exact area and angular distortion!"
+    },
+    {
+      "canonical": "Theorema Egregium",
+      "tier": "too_clever",
+      "aliases": [
+        "gauss theorema egregium",
+        "gaussian curvature"
+      ],
+      "detail": "Gauss's 'Remarkable Theorem': a sphere has positive Gaussian curvature while a plane has zero — NO flat map can EVER preserve all distances!"
+    },
+    {
+      "canonical": "Geoid / WGS 84",
+      "tier": "rare",
+      "aliases": [
+        "oblate spheroid",
+        "wgs84"
+      ],
+      "detail": "Earth's true equipotential gravity surface & GPS reference oblate ellipsoid!"
+    },
+    {
+      "canonical": "Authagraph Projection",
+      "tier": "deep_cut",
+      "aliases": [
+        "hajime narukawa map"
+      ],
+      "detail": "2016 award-winning tetrahedron-unfolding world map preserving near-exact continental proportions!"
+    },
+    {
+      "canonical": "Peirce Quincuncial Projection",
+      "tier": "krillion",
+      "aliases": [
+        "quincuncial map"
+      ],
+      "detail": "Charles Sanders Peirce's 1879 conformal world map tiling the entire plane periodically via Jacobi elliptic functions!"
+    },
+    {
+      "canonical": "Transverse Mercator Projection (UTM)",
+      "tier": "too_clever",
+      "aliases": [
+        "transverse mercator",
+        "transverse mercator projection"
+      ],
+      "detail": "Rotated conformal cylindrical projection powering the Universal Transverse Mercator (UTM) grid!"
+    },
+    {
+      "canonical": "Albers Equal-Area Conic Projection",
+      "tier": "schooler",
+      "aliases": [
+        "albers equal area conic projection",
+        "albers projection"
+      ],
+      "detail": "Standard USGS two-standard-parallel equal-area conic projection for mid-latitude countries!"
+    },
+    {
+      "canonical": "Cassini Projection (Cassini–Soldner)",
+      "tier": "rare",
+      "aliases": [
+        "cassini projection"
+      ],
+      "detail": "Transverse equirectangular projection historically used for the Ordnance Survey of Great Britain!"
+    }
+  ],
+  "stripSuffixes": [
+    "projection"
+  ]
+}

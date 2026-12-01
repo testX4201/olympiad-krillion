@@ -1,0 +1,350 @@
+{
+  "id": "named-classic-angle-or-line-pair",
+  "title": "Name a classic type of angle or pair of angles/lines in Euclidean geometry",
+  "scopeNote": "Core angle & line terms (e.g. Right Angle, Acute, Obtuse, Complementary, Supplementary, Vertical Angles, Inscribed Angle, Parallel, Skew Lines, Directed Angle).",
+  "placeholder": "e.g. Right Angle, Acute Angle, Complementary Angles, Vertical Angles, Inscribed Angle...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Right Angle",
+      "tier": "plankton",
+      "aliases": [
+        "90 degree angle",
+        "right"
+      ],
+      "detail": "Exactly 90° (π/2 radians)."
+    },
+    {
+      "canonical": "Acute Angle",
+      "tier": "plankton",
+      "aliases": [
+        "acute"
+      ],
+      "detail": "Strictly between 0° and 90°."
+    },
+    {
+      "canonical": "Obtuse Angle",
+      "tier": "plankton",
+      "aliases": [
+        "obtuse"
+      ],
+      "detail": "Strictly between 90° and 180°."
+    },
+    {
+      "canonical": "Straight Angle",
+      "tier": "plankton",
+      "aliases": [
+        "180 degree angle"
+      ],
+      "detail": "Exactly 180° (π radians) — forms a straight line."
+    },
+    {
+      "canonical": "Reflex Angle",
+      "tier": "plankton",
+      "aliases": [
+        "reflex"
+      ],
+      "detail": "Strictly between 180° and 360°."
+    },
+    {
+      "canonical": "Full Angle",
+      "tier": "plankton",
+      "aliases": [
+        "complete angle",
+        "perigon",
+        "360 degree angle"
+      ],
+      "detail": "Exactly 360° (2π radians) — one full turn."
+    },
+    {
+      "canonical": "Complementary Angles",
+      "tier": "plankton",
+      "aliases": [
+        "complementary"
+      ],
+      "detail": "Two angles summing to 90°."
+    },
+    {
+      "canonical": "Supplementary Angles",
+      "tier": "plankton",
+      "aliases": [
+        "supplementary"
+      ],
+      "detail": "Two angles summing to 180°."
+    },
+    {
+      "canonical": "Vertical Angles",
+      "tier": "plankton",
+      "aliases": [
+        "vertically opposite angles",
+        "opposite angles"
+      ],
+      "detail": "Opposite angles formed by two intersecting lines — ALWAYS equal!"
+    },
+    {
+      "canonical": "Adjacent Angles",
+      "tier": "plankton",
+      "aliases": [
+        "linear pair"
+      ],
+      "detail": "Two angles sharing a common vertex and side (a linear pair sums to 180°)."
+    },
+    {
+      "canonical": "Alternate Interior Angles",
+      "tier": "plankton",
+      "aliases": [
+        "alternate angles",
+        "alternate exterior angles"
+      ],
+      "detail": "Equal angles on opposite sides of a transversal crossing parallel lines!"
+    },
+    {
+      "canonical": "Corresponding Angles",
+      "tier": "plankton",
+      "aliases": [
+        "f-angles"
+      ],
+      "detail": "Matching-corner angles formed by a transversal crossing parallel lines."
+    },
+    {
+      "canonical": "Co-Interior Angles",
+      "tier": "plankton",
+      "aliases": [
+        "consecutive interior angles",
+        "same-side interior angles"
+      ],
+      "detail": "Interior angles on the same side of a transversal — sum to 180° for parallel lines!"
+    },
+    {
+      "canonical": "Interior Angle",
+      "tier": "plankton",
+      "aliases": [
+        "exterior angle"
+      ],
+      "detail": "Interior angles of an n-gon sum to (n−2)×180°; exterior angles ALWAYS sum to 360°!"
+    },
+    {
+      "canonical": "Central Angle",
+      "tier": "plankton",
+      "aliases": [
+        "angle at center"
+      ],
+      "detail": "Angle subtended at a circle's center — TWICE the inscribed angle on the same arc!"
+    },
+    {
+      "canonical": "Inscribed Angle",
+      "tier": "plankton",
+      "aliases": [
+        "circumferential angle"
+      ],
+      "detail": "Angle formed by two chords meeting on a circle — equals half the intercepted arc!"
+    },
+    {
+      "canonical": "Parallel Lines",
+      "tier": "plankton",
+      "aliases": [
+        "parallel"
+      ],
+      "detail": "Coplanar lines that never intersect (meet at a point at infinity in projective geometry!)."
+    },
+    {
+      "canonical": "Perpendicular Lines",
+      "tier": "plankton",
+      "aliases": [
+        "perpendicular",
+        "orthogonal lines"
+      ],
+      "detail": "Lines intersecting at a 90° angle (slopes multiply to −1!)."
+    },
+    {
+      "canonical": "Skew Lines",
+      "tier": "too_clever",
+      "aliases": [
+        "skew"
+      ],
+      "detail": "Two lines in 3D space that are NEITHER parallel NOR intersecting!"
+    },
+    {
+      "canonical": "Concurrent Lines",
+      "tier": "plankton",
+      "aliases": [
+        "concurrency"
+      ],
+      "detail": "Three or more lines passing through a single common point."
+    },
+    {
+      "canonical": "Tangent Line",
+      "tier": "plankton",
+      "aliases": [
+        "tangent"
+      ],
+      "detail": "Line touching a circle/curve at one point, perpendicular to the radius at contact!"
+    },
+    {
+      "canonical": "Secant Line",
+      "tier": "plankton",
+      "aliases": [
+        "secant",
+        "chord"
+      ],
+      "detail": "Line intersecting a circle in two distinct points."
+    },
+    {
+      "canonical": "Directed Angle",
+      "tier": "schooler",
+      "aliases": [
+        "directed angles",
+        "angle mod 180"
+      ],
+      "detail": "Angles measured modulo 180° — eliminates EVERY acute/obtuse configuration-dependence case in olympiad geometry!"
+    },
+    {
+      "canonical": "Antiparallel Lines",
+      "tier": "schooler",
+      "aliases": [
+        "antiparallel"
+      ],
+      "detail": "Two lines making equal opposite angles with two rays — makes a cyclic quadrilateral immediately!"
+    },
+    {
+      "canonical": "Isogonal Lines",
+      "tier": "schooler",
+      "aliases": [
+        "isogonal conjugates",
+        "symmedian"
+      ],
+      "detail": "Two rays through a triangle vertex symmetric across the angle bisector!"
+    },
+    {
+      "canonical": "Explementary Angles",
+      "tier": "too_clever",
+      "aliases": [
+        "conjugate angles"
+      ],
+      "detail": "Two angles summing to a full 360°!"
+    },
+    {
+      "canonical": "Transversal",
+      "tier": "plankton",
+      "aliases": [
+        "transversal line"
+      ],
+      "detail": "A line crossing two or more other lines in the same plane."
+    },
+    {
+      "canonical": "Orthogonal Circles",
+      "tier": "schooler",
+      "aliases": [
+        "perpendicular circles"
+      ],
+      "detail": "Two circles whose tangents meet at 90° (r_1² + r_2² = d²)!"
+    },
+    {
+      "canonical": "Isotomic Lines",
+      "tier": "rare",
+      "aliases": [
+        "isotomic conjugates"
+      ],
+      "detail": "Cevians hitting opposite sides at points equidistant from the side midpoints!"
+    },
+    {
+      "canonical": "Harmonic Bundle",
+      "tier": "deep_cut",
+      "aliases": [
+        "harmonic pencil"
+      ],
+      "detail": "Four concurrent lines with cross-ratio −1 — projects every transversal into a harmonic quadruple!"
+    },
+    {
+      "canonical": "Brocard Angle",
+      "tier": "krillion",
+      "aliases": [
+        "omega angle"
+      ],
+      "detail": "Unique angle ω in △ABC with cot ω = cot A + cot B + cot C (always ω ≤ 30°!)!"
+    },
+    {
+      "canonical": "Tangent-Chord Angle",
+      "tier": "schooler",
+      "aliases": [
+        "alternate segment angle",
+        "tangent chord angle"
+      ],
+      "detail": "Angle between a tangent and chord equals the inscribed angle in the alternate segment!"
+    },
+    {
+      "canonical": "Dihedral Angle",
+      "tier": "schooler",
+      "aliases": [
+        "angle between two planes"
+      ],
+      "detail": "Angle between two intersecting planes in 3D geometry."
+    },
+    {
+      "canonical": "Solid Angle",
+      "tier": "schooler",
+      "aliases": [
+        "steradian angle"
+      ],
+      "detail": "3D generalization of planar angle measured in steradians (full sphere = 4π sr)."
+    },
+    {
+      "canonical": "Angle of Elevation",
+      "tier": "too_clever",
+      "aliases": [
+        "elevation angle"
+      ],
+      "detail": "Angle upward from the horizontal to a line of sight."
+    },
+    {
+      "canonical": "Angle of Depression",
+      "tier": "too_clever",
+      "aliases": [
+        "depression angle"
+      ],
+      "detail": "Angle downward from the horizontal to a line of sight."
+    },
+    {
+      "canonical": "Coterminal Angles",
+      "tier": "schooler",
+      "aliases": [
+        "coterminal"
+      ],
+      "detail": "Angles differing by an integer multiple of 360° (2π)."
+    },
+    {
+      "canonical": "Reference Angle",
+      "tier": "schooler",
+      "aliases": [
+        "related acute angle"
+      ],
+      "detail": "Acute angle between a terminal ray and the x-axis."
+    },
+    {
+      "canonical": "Golden Angle",
+      "tier": "rare",
+      "aliases": [
+        "137.5 degrees"
+      ],
+      "detail": "360°/φ² ≈ 137.508° — governs spiral phyllotaxis in sunflowers!"
+    },
+    {
+      "canonical": "Horn Angle",
+      "tier": "krillion",
+      "aliases": [
+        "contingence angle"
+      ],
+      "detail": "Zero-measure curvilinear angle between a circle and its tangent line (debated since Euclid!)."
+    },
+    {
+      "canonical": "Trihedral Angle",
+      "tier": "krillion",
+      "aliases": [
+        "3d corner angle"
+      ],
+      "detail": "Region bounded by three rays from a common vertex in 3D space."
+    }
+  ]
+}

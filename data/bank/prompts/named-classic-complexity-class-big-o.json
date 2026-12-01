@@ -1,0 +1,309 @@
+{
+  "id": "named-classic-complexity-class-big-o",
+  "title": "Name a classic Big-O time complexity or computational complexity class in CS",
+  "scopeNote": "Asymptotic runtimes & complexity classes (e.g. O(1), O(log n), O(n), O(n log n), O(n^2), O(2^n), O(n!), O(alpha(n)), P, NP, NP-Complete, NP-Hard, PSPACE, BQP, Halting Problem).",
+  "placeholder": "e.g. O(1), O(log n), O(n), O(n log n), O(n^2), P, NP, NP-Complete, PSPACE...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "O(1)",
+      "tier": "plankton",
+      "aliases": [
+        "constant time",
+        "o(1) time"
+      ],
+      "detail": "Instant constant-time lookup (array indexing, hash-table average)!"
+    },
+    {
+      "canonical": "O(log n)",
+      "tier": "plankton",
+      "aliases": [
+        "logarithmic time",
+        "log n",
+        "o(logn)",
+        "ologn"
+      ],
+      "detail": "Halves the problem every step (Binary Search, balanced BST lookup, GCD)!"
+    },
+    {
+      "canonical": "O(sqrt(n))",
+      "tier": "plankton",
+      "aliases": [
+        "square root time",
+        "o(n^(1/2))"
+      ],
+      "detail": "Trial-division primality test, baby-step giant-step, and square-root decomposition!"
+    },
+    {
+      "canonical": "O(n)",
+      "tier": "plankton",
+      "aliases": [
+        "linear time"
+      ],
+      "detail": "Single pass over the input (linear scan, BFS/DFS, Kadane's algorithm)!"
+    },
+    {
+      "canonical": "O(n log n)",
+      "tier": "plankton",
+      "aliases": [
+        "linearithmic",
+        "n log n",
+        "o(nlogn)",
+        "nlogn"
+      ],
+      "detail": "Optimal comparison sorting (Merge Sort, Heap Sort), FFT, and Convex Hull!"
+    },
+    {
+      "canonical": "O(n^2)",
+      "tier": "plankton",
+      "aliases": [
+        "quadratic time",
+        "n squared"
+      ],
+      "detail": "Nested loop over all pairs (Bubble/Insertion Sort, naive matrix-vector)!"
+    },
+    {
+      "canonical": "O(n^3)",
+      "tier": "plankton",
+      "aliases": [
+        "cubic time",
+        "n cubed"
+      ],
+      "detail": "Schoolbook matrix multiplication, Gaussian elimination, and Floyd-Warshall!"
+    },
+    {
+      "canonical": "O(2^n)",
+      "tier": "plankton",
+      "aliases": [
+        "exponential time"
+      ],
+      "detail": "Checking all subsets of an n-element set!"
+    },
+    {
+      "canonical": "Factorial Time",
+      "tier": "plankton",
+      "aliases": [
+        "n factorial time",
+        "o(n factorial)"
+      ],
+      "detail": "Brute-forcing all n! permutations (naive Traveling Salesman)!"
+    },
+    {
+      "canonical": "O(n log log n)",
+      "tier": "too_clever",
+      "aliases": [
+        "sieve of eratosthenes complexity"
+      ],
+      "detail": "Iconic runtime of the Sieve of Eratosthenes from ∑_{p ≤ n} 1/p ≈ ln ln n!"
+    },
+    {
+      "canonical": "O(alpha(n))",
+      "tier": "too_clever",
+      "aliases": [
+        "inverse ackermann",
+        "almost constant"
+      ],
+      "detail": "Amortized runtime of Union-Find (DSU) with path compression + union by rank — ≤ 4 for every n in the universe!"
+    },
+    {
+      "canonical": "P",
+      "tier": "plankton",
+      "aliases": [
+        "polynomial time",
+        "class p"
+      ],
+      "detail": "Decision problems solvable deterministically in polynomial time O(n^k)!"
+    },
+    {
+      "canonical": "NP",
+      "tier": "plankton",
+      "aliases": [
+        "nondeterministic polynomial",
+        "class np"
+      ],
+      "detail": "Decision problems whose 'yes' answer can be VERIFIED in polynomial time!"
+    },
+    {
+      "canonical": "NP-Complete",
+      "tier": "plankton",
+      "aliases": [
+        "npc",
+        "np complete"
+      ],
+      "detail": "The hardest problems inside NP (3-SAT, Clique, Hamiltonian Cycle, Subset Sum)!"
+    },
+    {
+      "canonical": "NP-Hard",
+      "tier": "plankton",
+      "aliases": [
+        "np hard"
+      ],
+      "detail": "At least as hard as every problem in NP (includes optimization TSP and even undecidable problems!)!"
+    },
+    {
+      "canonical": "co-NP",
+      "tier": "too_clever",
+      "aliases": [
+        "conp"
+      ],
+      "detail": "Problems whose 'NO' answers have short verifiable proofs (like Tautology)!"
+    },
+    {
+      "canonical": "PSPACE",
+      "tier": "too_clever",
+      "aliases": [
+        "pspace-complete",
+        "polynomial space"
+      ],
+      "detail": "Solvable using polynomial memory (includes generalized Chess, Go, Hex, and TQBF)!"
+    },
+    {
+      "canonical": "EXPTIME",
+      "tier": "too_clever",
+      "aliases": [
+        "exponential time class"
+      ],
+      "detail": "Strictly larger than P by the Time Hierarchy Theorem!"
+    },
+    {
+      "canonical": "BPP",
+      "tier": "schooler",
+      "aliases": [
+        "bounded-error probabilistic polynomial",
+        "rp",
+        "zpp"
+      ],
+      "detail": "Problems solvable efficiently with coin flips and error ≤ 1/3!"
+    },
+    {
+      "canonical": "BQP",
+      "tier": "too_clever",
+      "aliases": [
+        "quantum polynomial time"
+      ],
+      "detail": "Problems solvable efficiently on a quantum computer (contains integer factoring via Shor's Algorithm!)!"
+    },
+    {
+      "canonical": "L and NL",
+      "tier": "schooler",
+      "aliases": [
+        "logspace",
+        "nondeterministic logspace"
+      ],
+      "detail": "Problems solvable in O(log n) workspace (directed s-t connectivity is NL-complete!)!"
+    },
+    {
+      "canonical": "P vs NP",
+      "tier": "plankton",
+      "aliases": [
+        "p = np",
+        "p vs np problem"
+      ],
+      "detail": "The most famous $1,000,000 open problem in computer science: does easy verification imply easy solving?"
+    },
+    {
+      "canonical": "Cook-Levin Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "sat is np-complete"
+      ],
+      "detail": "Proved Boolean Satisfiability (SAT) is the very first NP-Complete problem!"
+    },
+    {
+      "canonical": "Master Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "divide and conquer recurrence"
+      ],
+      "detail": "Instantly solves T(n) = a T(n/b) + f(n) for divide-and-conquer runtimes!"
+    },
+    {
+      "canonical": "Halting Problem",
+      "tier": "plankton",
+      "aliases": [
+        "undecidable",
+        "turing halting problem"
+      ],
+      "detail": "Alan Turing proved NO algorithm can decide whether an arbitrary program halts!"
+    },
+    {
+      "canonical": "Big-Omega and Big-Theta",
+      "tier": "plankton",
+      "aliases": [
+        "big theta",
+        "big omega",
+        "asymptotic tight bound"
+      ],
+      "detail": "Θ(f) gives BOTH upper O(f) and lower Ω(f) asymptotic bounds!"
+    },
+    {
+      "canonical": "Sharp-P",
+      "tier": "schooler",
+      "aliases": [
+        "sharp p",
+        "counting complexity"
+      ],
+      "detail": "Counting HOW MANY solutions an NP problem has (Valiant proved computing the Permanent is #P-complete!)!"
+    },
+    {
+      "canonical": "Polynomial Hierarchy",
+      "tier": "rare",
+      "aliases": [
+        "ph"
+      ],
+      "detail": "Alternating ∀∃∀ quantifiers generalizing NP and co-NP — collapses if P = NP!"
+    },
+    {
+      "canonical": "IP = PSPACE",
+      "tier": "deep_cut",
+      "aliases": [
+        "shamir's theorem",
+        "interactive proofs"
+      ],
+      "detail": "Adi Shamir's 1990 stunner: interactive proof systems with a polynomial verifier match ALL of PSPACE!"
+    },
+    {
+      "canonical": "MIP* = RE",
+      "tier": "krillion",
+      "aliases": [
+        "entangled multiprover interactive proofs"
+      ],
+      "detail": "2020 breakthrough: entangled quantum provers can verify ANY recursively enumerable problem — even the Halting Problem (disproving Connes' Embedding Conjecture!)!"
+    },
+    {
+      "canonical": "O(n^{1.585}) (Karatsuba Multiplication)",
+      "tier": "schooler",
+      "aliases": [
+        "o(n^1.585)",
+        "o(n^{1.585})",
+        "o(n^log2(3))"
+      ],
+      "detail": "Divide-and-conquer integer multiplication using 3 half-size products instead of 4: O(n^{log₂ 3})!"
+    },
+    {
+      "canonical": "O(n^{2.807}) (Strassen Matrix Multiplication)",
+      "tier": "schooler",
+      "aliases": [
+        "o(n^2.807)",
+        "o(n^{2.807})",
+        "o(n^log2(7))"
+      ],
+      "detail": "2×2 block matrix multiplication in 7 multiplications instead of 8: O(n^{log₂ 7})!"
+    },
+    {
+      "canonical": "O(2^{√n}) (Sub-Exponential Time)",
+      "tier": "rare",
+      "aliases": [
+        "o(2^{sqrt(n)})",
+        "o(2^sqrt(n))",
+        "subexponential"
+      ],
+      "detail": "Faster than any c^n exponential yet slower than polynomial — appears in planar graphs and integer factoring!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem"
+  ]
+}

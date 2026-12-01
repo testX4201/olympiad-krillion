@@ -1,0 +1,87 @@
+{
+  "id": "num-sum-of-two-consecutive-cubes",
+  "title": "Write down a sum of two consecutive positive cubes k³ + (k+1)³",
+  "scopeNote": "Numbers of the form k³ + (k+1)³ (9, 35, 91, 189, 341, …, 1729 = 9³ + 10³, …) — always divisible by 2k + 1!",
+  "placeholder": "e.g. 9, 35, 91, 189, 1729...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "sum_of_two_consecutive_cubes",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 3 (9, 35, 91)",
+    "too_clever": "4 ≤ k ≤ 8 (189, 341, 559, 855, 1241)",
+    "schooler": "9 ≤ k ≤ 16 (1729 = 9³ + 10³, …)",
+    "rare": "17 ≤ k ≤ 45",
+    "deep_cut": "46 ≤ k ≤ 150",
+    "krillion": "k > 150"
+  },
+  "answers": [
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1³ + 2³."
+    },
+    {
+      "canonical": "35",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2³ + 3³."
+    },
+    {
+      "canonical": "91",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3³ + 4³ = 7 × 13 (also 6³ − 5³!)."
+    },
+    {
+      "canonical": "189",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "4³ + 5³."
+    },
+    {
+      "canonical": "341",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5³ + 6³ = 11 × 31 (smallest base-2 Fermat pseudoprime!)."
+    },
+    {
+      "canonical": "559",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "6³ + 7³."
+    },
+    {
+      "canonical": "1729",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "9³ + 10³ = 1³ + 12³ (Hardy-Ramanujan taxicab number!)."
+    },
+    {
+      "canonical": "2331",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "10³ + 11³."
+    },
+    {
+      "canonical": "17261",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "20³ + 21³."
+    },
+    {
+      "canonical": "2030301",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "100³ + 101³."
+    },
+    {
+      "canonical": "16120601",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "200³ + 201³."
+    }
+  ]
+}

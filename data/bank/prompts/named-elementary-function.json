@@ -1,0 +1,352 @@
+{
+  "id": "named-elementary-function",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name an elementary or standard mathematical function",
+  "scopeNote": "Standard functions from school math through calculus (polynomial, exponential, logarithm, sine, cosine, tangent, absolute value, floor, ceiling, sinh, gamma, etc.).",
+  "placeholder": "e.g. Sine, Logarithm, or Floor function",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "function"
+  ],
+  "sourceLabel": "Functions & Calculus",
+  "answers": [
+    {
+      "canonical": "Sine",
+      "tier": "plankton",
+      "detail": "sin(x): odd periodic trigonometric wave.",
+      "aliases": [
+        "sin",
+        "Sine function"
+      ]
+    },
+    {
+      "canonical": "Cosine",
+      "tier": "plankton",
+      "detail": "cos(x): even periodic trigonometric wave.",
+      "aliases": [
+        "cos",
+        "Cosine function"
+      ]
+    },
+    {
+      "canonical": "Tangent",
+      "tier": "plankton",
+      "detail": "tan(x) = sin(x) / cos(x).",
+      "aliases": [
+        "tan",
+        "Tangent function"
+      ]
+    },
+    {
+      "canonical": "Exponential",
+      "tier": "plankton",
+      "detail": "e^x (or a^x): unique function equal to its own derivative.",
+      "aliases": [
+        "Exponential function",
+        "exp"
+      ]
+    },
+    {
+      "canonical": "Logarithm",
+      "tier": "plankton",
+      "detail": "log(x) / ln(x): inverse of the exponential function.",
+      "aliases": [
+        "Natural logarithm",
+        "ln",
+        "log",
+        "Logarithm function"
+      ]
+    },
+    {
+      "canonical": "Linear",
+      "tier": "plankton",
+      "detail": "f(x) = mx + b.",
+      "aliases": [
+        "Linear function"
+      ]
+    },
+    {
+      "canonical": "Quadratic",
+      "tier": "plankton",
+      "detail": "f(x) = ax^2 + bx + c: parabola.",
+      "aliases": [
+        "Quadratic function"
+      ]
+    },
+    {
+      "canonical": "Polynomial",
+      "tier": "too_clever",
+      "detail": "Finite sum of nonnegative integer powers a_n x^n + ... + a_0.",
+      "aliases": [
+        "Polynomial function"
+      ]
+    },
+    {
+      "canonical": "Absolute Value",
+      "tier": "too_clever",
+      "detail": "|x|: distance from 0 on the real line.",
+      "aliases": [
+        "Absolute Value function",
+        "abs"
+      ]
+    },
+    {
+      "canonical": "Square Root",
+      "tier": "too_clever",
+      "detail": "sqrt(x): inverse of x^2 on [0, infinity).",
+      "aliases": [
+        "Square Root function",
+        "sqrt"
+      ]
+    },
+    {
+      "canonical": "Floor",
+      "tier": "too_clever",
+      "detail": "floor(x): greatest integer <= x.",
+      "aliases": [
+        "Greatest integer function",
+        "Floor function"
+      ]
+    },
+    {
+      "canonical": "Ceiling",
+      "tier": "too_clever",
+      "detail": "ceil(x): least integer >= x.",
+      "aliases": [
+        "Ceiling function",
+        "ceil"
+      ]
+    },
+    {
+      "canonical": "Cubic",
+      "tier": "schooler",
+      "detail": "Degree-3 polynomial ax^3 + bx^2 + cx + d.",
+      "aliases": [
+        "Cubic function"
+      ]
+    },
+    {
+      "canonical": "Secant",
+      "tier": "schooler",
+      "detail": "sec(x) = 1 / cos(x).",
+      "aliases": [
+        "sec",
+        "Secant function"
+      ]
+    },
+    {
+      "canonical": "Cosecant",
+      "tier": "schooler",
+      "detail": "csc(x) = 1 / sin(x).",
+      "aliases": [
+        "csc",
+        "Cosecant function"
+      ]
+    },
+    {
+      "canonical": "Cotangent",
+      "tier": "schooler",
+      "detail": "cot(x) = cos(x) / sin(x).",
+      "aliases": [
+        "cot",
+        "Cotangent function"
+      ]
+    },
+    {
+      "canonical": "Arcsine",
+      "tier": "schooler",
+      "detail": "arcsin(x) = sin^{-1}(x).",
+      "aliases": [
+        "arcsin",
+        "Arcsine function"
+      ]
+    },
+    {
+      "canonical": "Arccosine",
+      "tier": "schooler",
+      "detail": "arccos(x) = cos^{-1}(x).",
+      "aliases": [
+        "arccos",
+        "Arccosine function"
+      ]
+    },
+    {
+      "canonical": "Arctangent",
+      "tier": "schooler",
+      "detail": "arctan(x) = tan^{-1}(x).",
+      "aliases": [
+        "arctan",
+        "Arctangent function"
+      ]
+    },
+    {
+      "canonical": "Reciprocal",
+      "tier": "schooler",
+      "detail": "f(x) = 1/x: standard hyperbola.",
+      "aliases": [
+        "Reciprocal function"
+      ]
+    },
+    {
+      "canonical": "Rational Function",
+      "tier": "schooler",
+      "detail": "Ratio P(x)/Q(x) of two polynomials."
+    },
+    {
+      "canonical": "Hyperbolic Sine",
+      "tier": "rare",
+      "detail": "sinh(x) = (e^x - e^{-x})/2.",
+      "aliases": [
+        "sinh",
+        "Hyperbolic Sine function"
+      ]
+    },
+    {
+      "canonical": "Hyperbolic Cosine",
+      "tier": "rare",
+      "detail": "cosh(x) = (e^x + e^{-x})/2: catenary curve.",
+      "aliases": [
+        "cosh",
+        "Hyperbolic Cosine function"
+      ]
+    },
+    {
+      "canonical": "Hyperbolic Tangent",
+      "tier": "rare",
+      "detail": "tanh(x) = sinh(x) / cosh(x).",
+      "aliases": [
+        "tanh",
+        "Hyperbolic Tangent function"
+      ]
+    },
+    {
+      "canonical": "Signum",
+      "tier": "rare",
+      "detail": "sgn(x): -1, 0, or +1 according to the sign of x.",
+      "aliases": [
+        "Sign function",
+        "sgn",
+        "Signum function"
+      ]
+    },
+    {
+      "canonical": "Sigmoid",
+      "tier": "rare",
+      "detail": "Logistic function 1 / (1 + e^{-x}).",
+      "aliases": [
+        "Logistic function",
+        "Sigmoid function"
+      ]
+    },
+    {
+      "canonical": "Gaussian",
+      "tier": "rare",
+      "detail": "Bell curve e^{-x^2}.",
+      "aliases": [
+        "Bell curve",
+        "Gaussian function"
+      ]
+    },
+    {
+      "canonical": "Fractional Part",
+      "tier": "deep_cut",
+      "detail": "{x} = x - floor(x) in [0, 1).",
+      "aliases": [
+        "Fractional Part function"
+      ]
+    },
+    {
+      "canonical": "Heaviside Step",
+      "tier": "deep_cut",
+      "detail": "Unit step function: 0 for x < 0, 1 for x >= 0.",
+      "aliases": [
+        "Step function",
+        "Heaviside Step function"
+      ]
+    },
+    {
+      "canonical": "Gamma",
+      "tier": "deep_cut",
+      "detail": "Gamma(z): analytic continuation of (n - 1)! to complex numbers.",
+      "aliases": [
+        "Gamma function"
+      ]
+    },
+    {
+      "canonical": "Error Function",
+      "tier": "deep_cut",
+      "detail": "erf(x) = (2/sqrt(pi)) int_0^x e^{-t^2} dt.",
+      "aliases": [
+        "erf"
+      ]
+    },
+    {
+      "canonical": "Lambert W",
+      "tier": "krillion",
+      "detail": "Product logarithm: inverse of w e^w = z.",
+      "aliases": [
+        "Product log",
+        "Lambert W function"
+      ]
+    },
+    {
+      "canonical": "Bessel Function",
+      "tier": "krillion",
+      "detail": "Cylindrical wave solutions to Bessel's differential equation."
+    },
+    {
+      "canonical": "Riemann Zeta",
+      "tier": "krillion",
+      "detail": "zeta(s) = sum 1/n^s analytically continued to C \\ {1}.",
+      "aliases": [
+        "Riemann Zeta function"
+      ]
+    },
+    {
+      "canonical": "Arcsecant (arcsec x)",
+      "tier": "schooler",
+      "aliases": [
+        "arcsecant",
+        "arcsec"
+      ],
+      "detail": "Inverse of the secant function for |x| ≥ 1!"
+    },
+    {
+      "canonical": "Arccosecant (arccsc x)",
+      "tier": "schooler",
+      "aliases": [
+        "arccosecant",
+        "arccsc"
+      ],
+      "detail": "Inverse of the cosecant function for |x| ≥ 1!"
+    },
+    {
+      "canonical": "Hyperbolic Secant (sech x)",
+      "tier": "schooler",
+      "aliases": [
+        "hyperbolic secant",
+        "sech"
+      ],
+      "detail": "sech(x) = 1 / cosh(x) = 2 / (e^x + e^{-x}) — bell-shaped soliton profile!"
+    },
+    {
+      "canonical": "Hyperbolic Cosecant (csch x)",
+      "tier": "rare",
+      "aliases": [
+        "hyperbolic cosecant",
+        "csch"
+      ],
+      "detail": "csch(x) = 1 / sinh(x) = 2 / (e^x − e^{-x})!"
+    },
+    {
+      "canonical": "Beta Function (B(x, y))",
+      "tier": "rare",
+      "aliases": [
+        "beta function",
+        "euler beta function"
+      ],
+      "detail": "B(x, y) = Γ(x)Γ(y)/Γ(x+y) = ∫₀¹ t^{x-1}(1−t)^{y-1} dt!"
+    }
+  ]
+}

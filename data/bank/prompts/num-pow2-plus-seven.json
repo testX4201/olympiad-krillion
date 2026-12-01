@@ -1,0 +1,164 @@
+{
+  "id": "num-pow2-plus-seven",
+  "title": "Name a positive integer of the form 2^k + 7 (k ≥ 1)",
+  "scopeNote": "Any integer 2^k + 7 for k ≥ 1 (9, 11, 15, 23, 39, 71, 135, 263, …). Expressions like 2^10+7 accepted.",
+  "sourceLabel": "Computed BigInt rule",
+  "placeholder": "e.g. 23",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "pow2_plus_seven",
+  "expressions": true,
+  "answers": [
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "detail": "2^1 + 7 = 9!"
+    },
+    {
+      "canonical": "11",
+      "tier": "plankton",
+      "detail": "2^2 + 7 = 11!"
+    },
+    {
+      "canonical": "15",
+      "tier": "plankton",
+      "detail": "2^3 + 7 = 15!"
+    },
+    {
+      "canonical": "23",
+      "tier": "plankton",
+      "detail": "2^4 + 7 = 23!"
+    },
+    {
+      "canonical": "39",
+      "tier": "plankton",
+      "detail": "2^5 + 7 = 39!"
+    },
+    {
+      "canonical": "71",
+      "tier": "plankton",
+      "detail": "2^6 + 7 = 71!"
+    },
+    {
+      "canonical": "135",
+      "tier": "too_clever",
+      "detail": "2^7 + 7 = 135!"
+    },
+    {
+      "canonical": "263",
+      "tier": "too_clever",
+      "detail": "2^8 + 7 = 263!"
+    },
+    {
+      "canonical": "519",
+      "tier": "too_clever",
+      "detail": "2^9 + 7 = 519!"
+    },
+    {
+      "canonical": "1031",
+      "tier": "too_clever",
+      "detail": "2^10 + 7 = 1031!"
+    },
+    {
+      "canonical": "2055",
+      "tier": "too_clever",
+      "detail": "2^11 + 7 = 2055!"
+    },
+    {
+      "canonical": "4103",
+      "tier": "too_clever",
+      "detail": "2^12 + 7 = 4103!"
+    },
+    {
+      "canonical": "8199",
+      "tier": "schooler",
+      "detail": "2^13 + 7 = 8199!"
+    },
+    {
+      "canonical": "16391",
+      "tier": "schooler",
+      "detail": "2^14 + 7 = 16391!"
+    },
+    {
+      "canonical": "32775",
+      "tier": "schooler",
+      "detail": "2^15 + 7 = 32775!"
+    },
+    {
+      "canonical": "65543",
+      "tier": "schooler",
+      "detail": "2^16 + 7 = 65543!"
+    },
+    {
+      "canonical": "131079",
+      "tier": "schooler",
+      "detail": "2^17 + 7 = 131079!"
+    },
+    {
+      "canonical": "262151",
+      "tier": "schooler",
+      "detail": "2^18 + 7 = 262151!"
+    },
+    {
+      "canonical": "524295",
+      "tier": "rare",
+      "detail": "2^19 + 7 = 524295!"
+    },
+    {
+      "canonical": "1048583",
+      "tier": "rare",
+      "detail": "2^20 + 7 = 1048583!"
+    },
+    {
+      "canonical": "2097159",
+      "tier": "rare",
+      "detail": "2^21 + 7 = 2097159!"
+    },
+    {
+      "canonical": "4194311",
+      "tier": "rare",
+      "detail": "2^22 + 7 = 4194311!"
+    },
+    {
+      "canonical": "8388615",
+      "tier": "rare",
+      "detail": "2^23 + 7 = 8388615!"
+    },
+    {
+      "canonical": "16777223",
+      "tier": "rare",
+      "detail": "2^24 + 7 = 16777223!"
+    },
+    {
+      "canonical": "33554439",
+      "tier": "deep_cut",
+      "detail": "2^25 + 7 = 33554439!"
+    },
+    {
+      "canonical": "67108871",
+      "tier": "deep_cut",
+      "detail": "2^26 + 7 = 67108871!"
+    },
+    {
+      "canonical": "134217735",
+      "tier": "deep_cut",
+      "detail": "2^27 + 7 = 134217735!"
+    },
+    {
+      "canonical": "268435463",
+      "tier": "deep_cut",
+      "detail": "2^28 + 7 = 268435463!"
+    },
+    {
+      "canonical": "536870919",
+      "tier": "deep_cut",
+      "detail": "2^29 + 7 = 536870919!"
+    },
+    {
+      "canonical": "1073741831",
+      "tier": "krillion",
+      "detail": "2^30 + 7 = 1073741831!"
+    }
+  ]
+}

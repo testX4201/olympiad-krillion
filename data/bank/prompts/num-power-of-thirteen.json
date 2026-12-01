@@ -1,0 +1,81 @@
+{
+  "id": "num-power-of-thirteen",
+  "title": "Write down a positive power of 13 (13^k)",
+  "scopeNote": "1, 13, 169, 2197, 28561, 371293, 4826809, … — expressions like 13^7 work too!",
+  "placeholder": "e.g. 13, 169, 2197, 28561, 371293...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "power_of_thirteen",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "13^0..13^3 (1, 13, 169, 2197)",
+    "too_clever": "13^4..13^5 (28561, 371293)",
+    "schooler": "13^6..13^8",
+    "rare": "13^9..13^12",
+    "deep_cut": "13^13..13^20",
+    "krillion": "13^21 or larger"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "13^0."
+    },
+    {
+      "canonical": "13",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "13^1."
+    },
+    {
+      "canonical": "169",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "13^2 (5² + 12² = 13²!)."
+    },
+    {
+      "canonical": "2197",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "13^3."
+    },
+    {
+      "canonical": "28561",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "13^4."
+    },
+    {
+      "canonical": "371293",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "13^5."
+    },
+    {
+      "canonical": "4826809",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "13^6."
+    },
+    {
+      "canonical": "10604499373",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "13^9."
+    },
+    {
+      "canonical": "302875106592253",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "13^13."
+    },
+    {
+      "canonical": "247064529072692534332613",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "13^21."
+    }
+  ]
+}

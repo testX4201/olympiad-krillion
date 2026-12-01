@@ -1,0 +1,302 @@
+{
+  "id": "named-classic-chem-bio-math-model",
+  "title": "Name a classic mathematical formula, model, or law in chemistry and biology",
+  "scopeNote": "Math in bio & chem (e.g. Half-Life, Hardy-Weinberg Equilibrium, Punnett Square, SIR Epidemic Model, R_0, Turing Patterns, Square-Cube Law, Arrhenius Equation, Michaelis-Menten, Gibbs Free Energy, Beer-Lambert Law).",
+  "placeholder": "e.g. Half-Life, Hardy-Weinberg Equilibrium, Punnett Square, SIR Epidemic Model, Square-Cube Law, Arrhenius Equation...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Half-Life",
+      "tier": "plankton",
+      "aliases": [
+        "exponential decay",
+        "radiocarbon dating",
+        "carbon-14 dating"
+      ],
+      "detail": "N(t) = N_0 (1/2)^{t/T} — time for half of a radioactive isotope or drug dose to decay!"
+    },
+    {
+      "canonical": "Hardy-Weinberg Equilibrium",
+      "tier": "plankton",
+      "aliases": [
+        "hardy-weinberg",
+        "p^2 + 2pq + q^2 = 1"
+      ],
+      "detail": "(p + q)² = p² + 2pq + q² = 1 — literally the binomial square governing population allele frequencies!"
+    },
+    {
+      "canonical": "Punnett Square",
+      "tier": "plankton",
+      "aliases": [
+        "mendelian ratios",
+        "3:1 ratio",
+        "9:3:3:1"
+      ],
+      "detail": "2×2 (or 4×4) Cartesian product table computing Mendelian inheritance probabilities!"
+    },
+    {
+      "canonical": "SIR Epidemic Model",
+      "tier": "plankton",
+      "aliases": [
+        "sir model",
+        "kermack-mckendrick"
+      ],
+      "detail": "Coupled ODEs tracking Susceptible, Infected, and Recovered populations during an outbreak!"
+    },
+    {
+      "canonical": "Basic Reproduction Number",
+      "tier": "plankton",
+      "aliases": [
+        "r0",
+        "r_0",
+        "herd immunity threshold",
+        "basic reproduction number r0"
+      ],
+      "detail": "R_0 = average secondary infections per case — epidemic explodes iff R_0 > 1 (herd immunity at 1 − 1/R_0)!"
+    },
+    {
+      "canonical": "Square-Cube Law",
+      "tier": "plankton",
+      "aliases": [
+        "surface-area-to-volume ratio"
+      ],
+      "detail": "Scale an animal by k: area grows by k² while weight grows by k³ (explains why mice shiver and elephants have pillar legs!)!"
+    },
+    {
+      "canonical": "Turing Patterns",
+      "tier": "too_clever",
+      "aliases": [
+        "reaction-diffusion",
+        "turing morphogenesis"
+      ],
+      "detail": "Alan Turing's 1952 PDE model explaining how chemical diffusion creates zebra stripes, leopard spots, and seashells!"
+    },
+    {
+      "canonical": "Fibonacci Phyllotaxis",
+      "tier": "plankton",
+      "aliases": [
+        "sunflower spirals",
+        "golden angle phyllotaxis"
+      ],
+      "detail": "Spiral counts on sunflowers and pinecones are consecutive Fibonacci numbers (21, 34, 55, 89)!"
+    },
+    {
+      "canonical": "Arrhenius Equation",
+      "tier": "plankton",
+      "aliases": [
+        "k = a e^(-ea/rt)"
+      ],
+      "detail": "k = A e^{−E_a/(RT)} — exponential temperature sensitivity of chemical reaction rates!"
+    },
+    {
+      "canonical": "Gibbs Free Energy",
+      "tier": "plankton",
+      "aliases": [
+        "delta g = delta h - t delta s",
+        "gibbs free energy equation"
+      ],
+      "detail": "ΔG = ΔH − TΔS — reaction runs spontaneously iff ΔG < 0!"
+    },
+    {
+      "canonical": "Henderson-Hasselbalch Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "buffer ph equation"
+      ],
+      "detail": "pH = pK_a + log₁₀([A⁻]/[HA]) — logarithmic titration & blood-buffer formula!"
+    },
+    {
+      "canonical": "Beer-Lambert Law",
+      "tier": "plankton",
+      "aliases": [
+        "beer's law",
+        "a = elc"
+      ],
+      "detail": "A = ε l c — linear absorbance of light through a colored chemical solution!"
+    },
+    {
+      "canonical": "Michaelis-Menten Kinetics",
+      "tier": "too_clever",
+      "aliases": [
+        "enzyme kinetics",
+        "v_max [s]/(k_m + [s])",
+        "michaelis-menten",
+        "michaelis-menten equation"
+      ],
+      "detail": "Hyperbolic saturation curve v = V_max [S] / (K_m + [S]) for enzyme-catalyzed reactions!"
+    },
+    {
+      "canonical": "Nernst Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "electrochemical potential"
+      ],
+      "detail": "Logarithmic cell voltage formula powering both batteries and nerve action potentials!"
+    },
+    {
+      "canonical": "VSEPR Geometry",
+      "tier": "plankton",
+      "aliases": [
+        "tetrahedral angle 109.5",
+        "molecular geometry"
+      ],
+      "detail": "Electron pairs repel on a sphere into exact Platonic angles (180°, 120°, 109.5° = arccos(−1/3)!)!"
+    },
+    {
+      "canonical": "Law of Mass Action",
+      "tier": "plankton",
+      "aliases": [
+        "equilibrium constant k",
+        "rate law"
+      ],
+      "detail": "Chemical equilibrium ratio K = [Products]^p / [Reactants]^r!"
+    },
+    {
+      "canonical": "Fick's Laws of Diffusion",
+      "tier": "too_clever",
+      "aliases": [
+        "fick's law",
+        "diffusion equation"
+      ],
+      "detail": "Diffusive flux J = −D ∇c flows downhill from high to low concentration!"
+    },
+    {
+      "canonical": "Kleiber's Law",
+      "tier": "too_clever",
+      "aliases": [
+        "allometric scaling",
+        "3/4 power law"
+      ],
+      "detail": "Animal metabolic rate scales as body mass to the 3/4 power (M^{0.75}) from bacteria to blue whales!"
+    },
+    {
+      "canonical": "Hückel's Rule",
+      "tier": "too_clever",
+      "aliases": [
+        "huckel 4n+2",
+        "aromaticity rule"
+      ],
+      "detail": "Planar ring molecules are extraordinarily stable aromatic rings iff they have 4n + 2 π-electrons (6 for benzene!)!"
+    },
+    {
+      "canonical": "Hodgkin-Huxley Model",
+      "tier": "schooler",
+      "aliases": [
+        "neuron action potential model"
+      ],
+      "detail": "1952 Nobel-winning 4-variable nonlinear ODE model of how squid giant axons fire electrical spikes!"
+    },
+    {
+      "canonical": "Raoult's Law",
+      "tier": "too_clever",
+      "aliases": [
+        "henry's law",
+        "colligative properties"
+      ],
+      "detail": "Vapor pressure of an ideal mixture is a weighted linear combination of mole fractions!"
+    },
+    {
+      "canonical": "Avogadro's Law",
+      "tier": "plankton",
+      "aliases": [
+        "stoichiometry",
+        "molar ratio"
+      ],
+      "detail": "Equal gas volumes at the same T and P contain the EXACT same number of molecules!"
+    },
+    {
+      "canonical": "Shannon Diversity Index",
+      "tier": "schooler",
+      "aliases": [
+        "simpson diversity index",
+        "ecological entropy"
+      ],
+      "detail": "H' = −∑ p_i ln p_i — Shannon's information entropy measuring species biodiversity!"
+    },
+    {
+      "canonical": "Evolutionary Game Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "hawk-dove game",
+        "evolutionarily stable strategy",
+        "ess"
+      ],
+      "detail": "John Maynard Smith's replicator dynamics explaining animal cooperation, sex ratios, and territorial fights!"
+    },
+    {
+      "canonical": "Wright-Fisher Model",
+      "tier": "schooler",
+      "aliases": [
+        "genetic drift",
+        "moran process"
+      ],
+      "detail": "Binomial Markov chain modeling random fixation or extinction of neutral mutations!"
+    },
+    {
+      "canonical": "Luria-Delbrück Distribution",
+      "tier": "rare",
+      "aliases": [
+        "fluctuation test"
+      ],
+      "detail": "Heavy-tailed jackpots proving bacterial mutations occur RANDOMLY before selection, not in response to it!"
+    },
+    {
+      "canonical": "Price Equation",
+      "tier": "rare",
+      "aliases": [
+        "covariance natural selection"
+      ],
+      "detail": "Exact mathematical identity Δz̄ = Cov(w, z)/w̄ + E(w Δz)/w̄ unifying ALL of natural selection!"
+    },
+    {
+      "canonical": "Eigen's Error Threshold",
+      "tier": "deep_cut",
+      "aliases": [
+        "quasispecies equation"
+      ],
+      "detail": "Maximum mutation rate a replicating genome can endure before genetic information melts into noise!"
+    },
+    {
+      "canonical": "Hamilton's Rule (Kin Selection)",
+      "tier": "too_clever",
+      "aliases": [
+        "rb > c",
+        "kin selection"
+      ],
+      "detail": "Altruism evolves whenever relatedness × benefit exceeds cost: rB > C!"
+    },
+    {
+      "canonical": "Gillespie Algorithm",
+      "tier": "krillion",
+      "aliases": [
+        "stochastic simulation algorithm"
+      ],
+      "detail": "Exact continuous-time Markov-chain Monte Carlo engine simulating single-molecule biochemical reactions inside living cells!"
+    },
+    {
+      "canonical": "Lotka-Volterra Equations",
+      "tier": "plankton",
+      "aliases": [
+        "predator-prey equations",
+        "lotka-volterra"
+      ],
+      "detail": "Coupled nonlinear ODEs producing oscillating predator-prey population cycles!"
+    },
+    {
+      "canonical": "Hill Equation (Cooperativity)",
+      "tier": "rare",
+      "aliases": [
+        "hill equation",
+        "hill-langmuir"
+      ],
+      "detail": "Sigmoidal ligand-binding curve modeling hemoglobin's cooperative oxygen uptake!"
+    }
+  ],
+  "stripSuffixes": [
+    "law",
+    "equation",
+    "model"
+  ]
+}

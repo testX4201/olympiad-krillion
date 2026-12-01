@@ -1,0 +1,271 @@
+{
+  "id": "named-graph-property",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named graph type or graph theory concept",
+  "scopeNote": "Types of graphs and standard graph theory concepts (tree, bipartite graph, planar graph, spanning tree, Eulerian path, clique, matching, etc.).",
+  "placeholder": "e.g. Bipartite graph or Spanning tree",
+  "matchMode": "text",
+  "sourceLabel": "Graph Theory",
+  "answers": [
+    {
+      "canonical": "Tree",
+      "tier": "plankton",
+      "detail": "Connected acyclic graph (n vertices, n - 1 edges)."
+    },
+    {
+      "canonical": "Complete Graph",
+      "tier": "plankton",
+      "detail": "K_n: every pair of distinct vertices is connected by an edge.",
+      "aliases": [
+        "K_n"
+      ]
+    },
+    {
+      "canonical": "Bipartite Graph",
+      "tier": "plankton",
+      "detail": "Graph whose vertices split into two independent sets (2-colorable)."
+    },
+    {
+      "canonical": "Planar Graph",
+      "tier": "plankton",
+      "detail": "Graph embeddable in the plane with no crossing edges."
+    },
+    {
+      "canonical": "Directed Graph",
+      "tier": "plankton",
+      "detail": "Graph whose edges have orientations (digraph).",
+      "aliases": [
+        "Digraph"
+      ]
+    },
+    {
+      "canonical": "Spanning Tree",
+      "tier": "too_clever",
+      "detail": "Acyclic connected subgraph containing every vertex."
+    },
+    {
+      "canonical": "Eulerian Path",
+      "tier": "too_clever",
+      "detail": "Trail visiting every edge exactly once (Königsberg bridges).",
+      "aliases": [
+        "Eulerian circuit",
+        "Eulerian cycle"
+      ]
+    },
+    {
+      "canonical": "Hamiltonian Cycle",
+      "tier": "too_clever",
+      "detail": "Cycle visiting every vertex exactly once.",
+      "aliases": [
+        "Hamiltonian path"
+      ]
+    },
+    {
+      "canonical": "Matching",
+      "tier": "too_clever",
+      "detail": "Set of pairwise non-adjacent edges (Hall's Marriage Theorem).",
+      "aliases": [
+        "Perfect matching"
+      ]
+    },
+    {
+      "canonical": "Clique",
+      "tier": "schooler",
+      "detail": "Subset of vertices that are all pairwise adjacent."
+    },
+    {
+      "canonical": "Independent Set",
+      "tier": "schooler",
+      "detail": "Subset of vertices with no edges between them."
+    },
+    {
+      "canonical": "Chromatic Number",
+      "tier": "schooler",
+      "detail": "Minimum number of colors needed for a proper vertex coloring."
+    },
+    {
+      "canonical": "Directed Acyclic Graph",
+      "tier": "schooler",
+      "detail": "Directed graph with no directed cycles (admits topological sort).",
+      "aliases": [
+        "DAG"
+      ]
+    },
+    {
+      "canonical": "Tournament",
+      "tier": "schooler",
+      "detail": "Directed graph obtained by orienting every edge of a complete graph."
+    },
+    {
+      "canonical": "Vertex Cover",
+      "tier": "rare",
+      "detail": "Set of vertices touching every edge (Kőnig's theorem)."
+    },
+    {
+      "canonical": "Bridge",
+      "tier": "rare",
+      "detail": "Cut-edge whose removal increases the number of connected components.",
+      "aliases": [
+        "Cut edge"
+      ]
+    },
+    {
+      "canonical": "Articulation Point",
+      "tier": "rare",
+      "detail": "Cut-vertex whose removal disconnects the graph.",
+      "aliases": [
+        "Cut vertex"
+      ]
+    },
+    {
+      "canonical": "Strongly Connected Component",
+      "tier": "rare",
+      "detail": "Maximal subgraph of a digraph where every vertex reaches every other.",
+      "aliases": [
+        "SCC"
+      ]
+    },
+    {
+      "canonical": "Chordal Graph",
+      "tier": "deep_cut",
+      "detail": "Graph in which every cycle of length >= 4 has a chord."
+    },
+    {
+      "canonical": "Perfect Graph",
+      "tier": "deep_cut",
+      "detail": "Graph where chromatic number equals clique number for every induced subgraph."
+    },
+    {
+      "canonical": "Expander Graph",
+      "tier": "deep_cut",
+      "detail": "Sparse graph with strong vertex/edge connectivity."
+    },
+    {
+      "canonical": "Outerplanar Graph",
+      "tier": "deep_cut",
+      "detail": "Planar graph with all vertices on the outer face."
+    },
+    {
+      "canonical": "Cograph",
+      "tier": "krillion",
+      "detail": "P_4-free graph built from single vertices via disjoint union and join."
+    },
+    {
+      "canonical": "Claw-Free Graph",
+      "tier": "krillion",
+      "detail": "Graph containing no induced K_{1,3} (line graphs are claw-free)."
+    },
+    {
+      "canonical": "Distance-Regular Graph",
+      "tier": "krillion",
+      "detail": "Highly symmetric graph where intersection numbers depend only on distance."
+    },
+    {
+      "canonical": "Chromatic Polynomial",
+      "tier": "schooler",
+      "detail": "Polynomial P(G, k) counting proper k-colorings of G."
+    },
+    {
+      "canonical": "Treewidth",
+      "tier": "rare",
+      "detail": "Measures how close a graph is to a tree via tree decompositions."
+    },
+    {
+      "canonical": "Tutte Polynomial",
+      "tier": "deep_cut",
+      "detail": "Two-variable graph polynomial generalizing chromatic and flow polynomials."
+    },
+    {
+      "canonical": "Line Graph",
+      "tier": "rare",
+      "aliases": [
+        "edge graph",
+        "l(g)"
+      ],
+      "detail": "Graph whose vertices represent edges of G, adjacent when sharing an endpoint."
+    },
+    {
+      "canonical": "Cycle Graph",
+      "tier": "plankton",
+      "aliases": [
+        "c_n",
+        "cycle",
+        "cyclic graph"
+      ],
+      "detail": "Single closed loop C_n of n vertices and n edges!"
+    },
+    {
+      "canonical": "Path Graph",
+      "tier": "plankton",
+      "aliases": [
+        "p_n",
+        "path",
+        "linear graph"
+      ],
+      "detail": "Tree P_n with two endpoints of degree 1 and all internal vertices of degree 2!"
+    },
+    {
+      "canonical": "Interval Graph",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Intersection graph of intervals on the real line — chordal, perfect, and linear-time colorable!"
+    },
+    {
+      "canonical": "Split Graph",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Graph whose vertices partition into a clique and an independent set!"
+    },
+    {
+      "canonical": "Threshold Graph",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Constructed from a single vertex by repeatedly adding an isolated vertex or a dominating vertex!"
+    },
+    {
+      "canonical": "Permutation Graph",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Edges represent inversions of a permutation — always comparability and co-comparability!"
+    },
+    {
+      "canonical": "Comparability Graph",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Undirected graph admitting a transitive orientation (comparability relation of a poset)!"
+    },
+    {
+      "canonical": "Cactus Graph",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Connected graph in which every edge belongs to at most one simple cycle!"
+    },
+    {
+      "canonical": "Turán Graph (T(n, r))",
+      "tier": "too_clever",
+      "aliases": [
+        "turan graph"
+      ],
+      "detail": "Complete r-partite graph with balanced part sizes — maximizes edges without containing K_{r+1}!"
+    },
+    {
+      "canonical": "Hypohamiltonian Graph",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Non-Hamiltonian graph where deleting ANY single vertex makes it Hamiltonian (smallest is the Petersen graph)!"
+    },
+    {
+      "canonical": "Block Graph (Clique Tree)",
+      "tier": "rare",
+      "aliases": [
+        "block graph"
+      ],
+      "detail": "Graph in which every biconnected component (block) is a complete clique!"
+    }
+  ],
+  "stripSuffixes": [
+    "graph",
+    "polynomial"
+  ]
+}

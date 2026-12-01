@@ -1,0 +1,358 @@
+{
+  "id": "named-classic-math-misconception-surprise",
+  "title": "Name a famous math misconception, popular myth, or counterintuitive surprise",
+  "scopeNote": "Classic surprises & myths (e.g. 0.999... = 1, Dividing by Zero, Freshman's Dream, Gambler's Fallacy, Simpson's Paradox, Survivorship Bias, Zero Is Even, 1 Is Not Prime, 0! = 1, Benford's Law).",
+  "placeholder": "e.g. 0.999... = 1, Freshman's Dream, Gambler's Fallacy, Simpson's Paradox, Zero Is Even, 0! = 1...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "0.999... = 1",
+      "tier": "plankton",
+      "aliases": [
+        "0.999 repeating equals 1",
+        "0.9 repeating"
+      ],
+      "detail": "0.999… is NOT 'infinitesimally less than 1' — it is LITERALLY equal to 1 (3 × 1/3 = 1)!"
+    },
+    {
+      "canonical": "Dividing by Zero",
+      "tier": "plankton",
+      "aliases": [
+        "division by zero",
+        "1/0 is undefined"
+      ],
+      "detail": "1/0 is NOT infinity — it is undefined because no number × 0 equals 1!"
+    },
+    {
+      "canonical": "Freshman's Dream",
+      "tier": "plankton",
+      "aliases": [
+        "(a+b)^2 != a^2+b^2",
+        "distributing exponents"
+      ],
+      "detail": "(a + b)² ≠ a² + b² — you dropped the 2ab (unless you're working mod 2!)!"
+    },
+    {
+      "canonical": "Gambler's Fallacy",
+      "tier": "plankton",
+      "aliases": [
+        "monte carlo fallacy",
+        "coins have no memory"
+      ],
+      "detail": "After 10 heads in a row, the next fair coin flip is STILL 50/50 — not 'due' for tails!"
+    },
+    {
+      "canonical": "Monty Hall Switching",
+      "tier": "plankton",
+      "aliases": [
+        "monty hall",
+        "switching wins 2/3",
+        "monty hall problem"
+      ],
+      "detail": "Switching doors doubles your win probability from 1/3 to 2/3!"
+    },
+    {
+      "canonical": "Birthday Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "23 people birthday"
+      ],
+      "detail": "Just 23 people in a room already exceed a 50% chance of a shared birthday!"
+    },
+    {
+      "canonical": "Simpson's Paradox",
+      "tier": "plankton",
+      "aliases": [
+        "simpson paradox",
+        "aggregation reversal"
+      ],
+      "detail": "Treatment A can beat Treatment B in EVERY subgroup yet LOSE when all data is combined!"
+    },
+    {
+      "canonical": "Base Rate Fallacy",
+      "tier": "too_clever",
+      "aliases": [
+        "false positive paradox",
+        "medical test paradox"
+      ],
+      "detail": "A 99%-accurate test for a 1-in-10,000 disease still produces ~99% false positives!"
+    },
+    {
+      "canonical": "Survivorship Bias",
+      "tier": "plankton",
+      "aliases": [
+        "wald's airplanes",
+        "bullet holes on planes"
+      ],
+      "detail": "Abraham Wald armored the UNHIT areas of returning WWII planes because planes hit there never made it home!"
+    },
+    {
+      "canonical": "Correlation Is Not Causation",
+      "tier": "plankton",
+      "aliases": [
+        "spurious correlation",
+        "confounding variable"
+      ],
+      "detail": "Ice cream sales and shark attacks rise together because BOTH are driven by summer heat!"
+    },
+    {
+      "canonical": "Zero Is Even",
+      "tier": "plankton",
+      "aliases": [
+        "0 is even"
+      ],
+      "detail": "0 = 2 × 0 satisfies the exact definition of an even integer (and alternates with odd −1 and 1)!"
+    },
+    {
+      "canonical": "1 Is Not Prime",
+      "tier": "plankton",
+      "aliases": [
+        "one is not prime"
+      ],
+      "detail": "Excluded so prime factorization (Fundamental Theorem of Arithmetic) is UNIQUE!"
+    },
+    {
+      "canonical": "0! = 1",
+      "tier": "plankton",
+      "aliases": [
+        "zero factorial equals 1"
+      ],
+      "detail": "There is exactly ONE way to arrange zero objects (and keeps n! = n(n − 1)! unbroken at n = 1)!"
+    },
+    {
+      "canonical": "Square Root of x² Is |x|",
+      "tier": "plankton",
+      "aliases": [
+        "sqrt(x^2) = |x|",
+        "principal square root"
+      ],
+      "detail": "√(x²) = |x|, NOT x — and √9 is ONLY +3, not ±3!"
+    },
+    {
+      "canonical": "Negative Times Negative Is Positive",
+      "tier": "plankton",
+      "aliases": [
+        "(-1)(-1) = 1"
+      ],
+      "detail": "Forced by the distributive law: (−1)(1 + (−1)) = 0 ⇒ −1 + (−1)(−1) = 0!"
+    },
+    {
+      "canonical": "Pi Is Not 22/7",
+      "tier": "plankton",
+      "aliases": [
+        "22/7 is not pi",
+        "pi is irrational"
+      ],
+      "detail": "22/7 = 3.142857… is just a handy rational approximation — π is irrational and transcendental!"
+    },
+    {
+      "canonical": "Percent Up Then Down Trap",
+      "tier": "plankton",
+      "aliases": [
+        "+20% then -20%",
+        "percentage asymmetry"
+      ],
+      "detail": "Up 20% then down 20% leaves you at 96%, NOT 100%!"
+    },
+    {
+      "canonical": "Harmonic Mean Speed Trap",
+      "tier": "plankton",
+      "aliases": [
+        "average speed is not arithmetic mean"
+      ],
+      "detail": "Driving there at 30 mph and back at 60 mph averages 40 mph, NOT 45!"
+    },
+    {
+      "canonical": "Regression to the Mean",
+      "tier": "too_clever",
+      "aliases": [
+        "sophomore slump"
+      ],
+      "detail": "Extreme performances naturally drift back toward average purely by randomness!"
+    },
+    {
+      "canonical": "Hot Hand Fallacy",
+      "tier": "too_clever",
+      "aliases": [
+        "streaks in randomness"
+      ],
+      "detail": "Even pure i.i.d. coin flips naturally produce long streaks that feel 'non-random' to human brains!"
+    },
+    {
+      "canonical": "Benford's Law",
+      "tier": "too_clever",
+      "aliases": [
+        "first digit law",
+        "30% start with 1"
+      ],
+      "detail": "In real-world datasets (populations, rivers, invoices), leading digit 1 appears 30.1% of the time — NOT 11.1%!"
+    },
+    {
+      "canonical": "Gabriel's Horn",
+      "tier": "too_clever",
+      "aliases": [
+        "torricelli's trumpet",
+        "finite volume infinite surface"
+      ],
+      "detail": "Revolving y = 1/x (x ≥ 1) creates a horn you can FILL with π units of paint yet NEVER finish painting its surface!"
+    },
+    {
+      "canonical": "Coastline Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "infinite perimeter finite area",
+        "koch snowflake"
+      ],
+      "detail": "Measured coastline length diverges toward ∞ as your ruler shrinks — fractal dimension > 1!"
+    },
+    {
+      "canonical": "Infinity Is Not a Number",
+      "tier": "plankton",
+      "aliases": [
+        "infinity - infinity is indeterminate",
+        "different sizes of infinity"
+      ],
+      "detail": "∞ − ∞ is undefined, and Cantor proved ℝ is STRICTLY bigger than ℕ!"
+    },
+    {
+      "canonical": "0^0 = 1 Convention",
+      "tier": "too_clever",
+      "aliases": [
+        "zero to the zero"
+      ],
+      "detail": "In combinatorics & polynomials 0⁰ = 1 (empty product!), while in calculus limits 0^0 is an indeterminate form!"
+    },
+    {
+      "canonical": "Two Is the Only Even Prime",
+      "tier": "plankton",
+      "aliases": [
+        "2 is prime",
+        "oddest prime"
+      ],
+      "detail": "2 is prime (and the ONLY even prime — making it 'the oddest prime'!)!"
+    },
+    {
+      "canonical": "Banach-Tarski Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "doubling a sphere"
+      ],
+      "detail": "Using the Axiom of Choice, a solid 3D ball can be split into 5 non-measurable pieces and reassembled into TWO identical balls!"
+    },
+    {
+      "canonical": "Friendship Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "your friends have more friends"
+      ],
+      "detail": "On average, your friends have MORE friends than you do (because high-degree people appear in more friend lists!)!"
+    },
+    {
+      "canonical": "Inspection Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "waiting time paradox",
+        "bus paradox"
+      ],
+      "detail": "Arriving at a random time lands you in a LONGER-than-average bus gap!"
+    },
+    {
+      "canonical": "Stein's Paradox",
+      "tier": "rare",
+      "aliases": [
+        "james-stein estimator"
+      ],
+      "detail": "In 3+ dimensions, shrinking sample means toward zero beats the ordinary sample mean EVERYWHERE — even for totally unrelated quantities!"
+    },
+    {
+      "canonical": "Parrondo's Paradox",
+      "tier": "deep_cut",
+      "aliases": [
+        "two losing games make a winner"
+      ],
+      "detail": "Alternating between TWO individually losing casino games can produce a strictly WINNING strategy!"
+    },
+    {
+      "canonical": "Braess's Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "adding a road worsens traffic"
+      ],
+      "detail": "Adding a brand-new shortcut highway can make EVERY driver's Nash-equilibrium commute SLOWER!"
+    },
+    {
+      "canonical": "Non-Transitive Dice",
+      "tier": "schooler",
+      "aliases": [
+        "efron's dice"
+      ],
+      "detail": "Die A beats B, B beats C, and C beats A — rock-paper-scissors with numbered dice!"
+    },
+    {
+      "canonical": "Will Rogers Phenomenon",
+      "tier": "krillion",
+      "aliases": [
+        "stage migration"
+      ],
+      "detail": "Moving one borderline item from group A to group B can raise the average of BOTH groups simultaneously!"
+    },
+    {
+      "canonical": "Hilbert's Hotel (Infinite Hotel Paradox)",
+      "tier": "plankton",
+      "aliases": [
+        "hilbert's hotel",
+        "hilberts hotel"
+      ],
+      "detail": "A completely full countably infinite hotel can still accommodate infinitely many new buses of guests!"
+    },
+    {
+      "canonical": "Two Envelopes Problem",
+      "tier": "schooler",
+      "aliases": [
+        "two envelopes paradox"
+      ],
+      "detail": "Naive expected-value calculation claims you should always switch envelopes — a subtle prior-distribution trap!"
+    },
+    {
+      "canonical": "Sleeping Beauty Problem",
+      "tier": "rare",
+      "aliases": [
+        "sleeping beauty paradox"
+      ],
+      "detail": "Famous self-locating probability split between 'halfer' (1/2) and 'thirder' (1/3) camps!"
+    },
+    {
+      "canonical": "St. Petersburg Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "saint petersburg paradox"
+      ],
+      "detail": "Coin-flip lottery with infinite expected payout Σ 2^k · 2^{-k} = ∞ yet nobody pays $100 to play!"
+    },
+    {
+      "canonical": "Boy or Girl Paradox (Two-Child Problem)",
+      "tier": "too_clever",
+      "aliases": [
+        "boy or girl paradox",
+        "two child paradox"
+      ],
+      "detail": "'At least one boy' gives P(both boys) = 1/3, while 'at least one boy born on Tuesday' shifts it to 13/27!"
+    },
+    {
+      "canonical": "Bertrand's Paradox (Random Chord)",
+      "tier": "schooler",
+      "aliases": [
+        "bertrand's paradox",
+        "bertrand paradox"
+      ],
+      "detail": "Three reasonable definitions of 'random chord of a circle' give probabilities 1/2, 1/3, and 1/4!"
+    }
+  ],
+  "stripSuffixes": [
+    "paradox",
+    "trap",
+    "fallacy"
+  ]
+}

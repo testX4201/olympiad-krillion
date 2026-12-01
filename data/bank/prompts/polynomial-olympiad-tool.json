@@ -1,0 +1,333 @@
+{
+  "id": "polynomial-olympiad-tool",
+  "title": "Name a classic tool, theorem, or trick for olympiad polynomials",
+  "scopeNote": "Core polynomial weapons from Factor Theorem, Vieta, and a − b | P(a) − P(b) to Lagrange Interpolation, Eisenstein, and Roots of Unity Filter.",
+  "placeholder": "e.g. Vieta's Formulas, Factor Theorem, Lagrange Interpolation, Eisenstein...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Factor Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "root factor theorem"
+      ],
+      "detail": "(x − r) divides P(x) iff P(r) = 0."
+    },
+    {
+      "canonical": "Remainder Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "polynomial remainder theorem"
+      ],
+      "detail": "Remainder of P(x) divided by (x − a) is P(a)."
+    },
+    {
+      "canonical": "Vieta's Formulas",
+      "tier": "plankton",
+      "aliases": [
+        "vieta",
+        "vietas"
+      ],
+      "detail": "Relates elementary symmetric sums of roots to polynomial coefficients."
+    },
+    {
+      "canonical": "Rational Root Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "rational zero theorem"
+      ],
+      "detail": "Any rational root p/q of an integer polynomial has p | a_0 and q | a_n."
+    },
+    {
+      "canonical": "Fundamental Theorem of Algebra",
+      "tier": "plankton",
+      "aliases": [
+        "fta"
+      ],
+      "detail": "Every nonconstant complex polynomial has at least one complex root (and exact degree-n factorization)."
+    },
+    {
+      "canonical": "Divisibility Property",
+      "tier": "too_clever",
+      "aliases": [
+        "a - b | p(a) - p(b)",
+        "integer polynomial divisibility",
+        "a-b divides p(a)-p(b)"
+      ],
+      "detail": "a − b divides P(a) − P(b) for every integer polynomial P — the #1 olympiad polynomial lemma!"
+    },
+    {
+      "canonical": "Lagrange Interpolation",
+      "tier": "too_clever",
+      "aliases": [
+        "interpolation"
+      ],
+      "detail": "Uniquely reconstructs a degree ≤ n polynomial from n + 1 point values."
+    },
+    {
+      "canonical": "Newton's Sums",
+      "tier": "too_clever",
+      "aliases": [
+        "newton's identities"
+      ],
+      "detail": "Links power sums p_k = ∑ r_i^k to elementary symmetric polynomials e_k."
+    },
+    {
+      "canonical": "Degree Comparison",
+      "tier": "plankton",
+      "aliases": [
+        "comparing degrees",
+        "leading coefficient"
+      ],
+      "detail": "Matching degrees and leading terms on both sides of a polynomial equation."
+    },
+    {
+      "canonical": "Identity Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "infinitely many roots",
+        "more roots than degree"
+      ],
+      "detail": "A degree-d polynomial with > d roots must be identically zero!"
+    },
+    {
+      "canonical": "Eisenstein's Criterion",
+      "tier": "schooler",
+      "aliases": [
+        "eisenstein"
+      ],
+      "detail": "Prime p dividing a_0..a_{n−1}, not a_n, and p² ∤ a_0 proves P(x) is irreducible over Q!"
+    },
+    {
+      "canonical": "Gauss's Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "primitive polynomial lemma"
+      ],
+      "detail": "A polynomial in Z[x] is irreducible over Q iff it is irreducible over Z."
+    },
+    {
+      "canonical": "Finite Differences",
+      "tier": "too_clever",
+      "aliases": [
+        "discrete derivative",
+        "newton forward difference"
+      ],
+      "detail": "Taking d successive differences of a degree-d polynomial yields the constant d! · a_d!"
+    },
+    {
+      "canonical": "Cyclotomic Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "phi_n(x)",
+        "roots of unity polynomial"
+      ],
+      "detail": "Irreducible minimal polynomial of primitive n-th roots of unity: x^n − 1 = ∏_{d|n} Φ_d(x)."
+    },
+    {
+      "canonical": "Chebyshev Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "t_n(x)",
+        "cos(n theta)"
+      ],
+      "detail": "T_n(cos θ) = cos(nθ) — minimizes max |P(x)| on [−1, 1]!"
+    },
+    {
+      "canonical": "Symmetric Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "elementary symmetric polynomial",
+        "fundamental theorem of symmetric polynomials",
+        "symmetric polynomials"
+      ],
+      "detail": "Every symmetric polynomial is uniquely a polynomial in e_1, …, e_n."
+    },
+    {
+      "canonical": "Roots of Unity Filter",
+      "tier": "schooler",
+      "aliases": [
+        "multisection",
+        "rou filter"
+      ],
+      "detail": "Average P(ω^k) over n-th roots of unity to extract every n-th coefficient!"
+    },
+    {
+      "canonical": "Descartes' Rule of Signs",
+      "tier": "too_clever",
+      "aliases": [
+        "rule of signs",
+        "descartes rule"
+      ],
+      "detail": "Number of positive real roots ≤ sign changes in coefficients (same parity!)."
+    },
+    {
+      "canonical": "Rolle's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "derivative root counting"
+      ],
+      "detail": "Between any two real roots of P lies a root of P' — forces multiple roots to divide gcd(P, P')!"
+    },
+    {
+      "canonical": "Discriminant",
+      "tier": "plankton",
+      "aliases": [
+        "polynomial discriminant"
+      ],
+      "detail": "Zero iff P(x) has a repeated root."
+    },
+    {
+      "canonical": "Reciprocal Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "palindromic polynomial"
+      ],
+      "detail": "Coefficients read the same forwards and backwards — divide by x^{n/2} and substitute t = x + 1/x!"
+    },
+    {
+      "canonical": "Polynomial Long Division",
+      "tier": "plankton",
+      "aliases": [
+        "euclidean division of polynomials",
+        "synthetic division"
+      ],
+      "detail": "P(x) = Q(x) D(x) + R(x) with deg R < deg D."
+    },
+    {
+      "canonical": "Partial Fractions",
+      "tier": "plankton",
+      "aliases": [
+        "partial fraction decomposition"
+      ],
+      "detail": "Splits rational functions into simple fractions for telescoping and Lagrange interpolation."
+    },
+    {
+      "canonical": "Conjugate Root Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "complex conjugate roots",
+        "complex conjugate root theorem"
+      ],
+      "detail": "Non-real roots of real polynomials always come in conjugate pairs a ± bi."
+    },
+    {
+      "canonical": "Integer-Valued Polynomials",
+      "tier": "rare",
+      "aliases": [
+        "binomial basis",
+        "polya integer-valued polynomials"
+      ],
+      "detail": "P(Z) ⊆ Z iff P(x) is an integer linear combination of C(x, k)!"
+    },
+    {
+      "canonical": "Cohn's Irreducibility Criterion",
+      "tier": "rare",
+      "aliases": [
+        "cohn criterion",
+        "prime in base 10"
+      ],
+      "detail": "If ∑ d_k 10^k is prime (0 ≤ d_k ≤ 9), then ∑ d_k x^k is irreducible over Z!"
+    },
+    {
+      "canonical": "Perron's Irreducibility Criterion",
+      "tier": "rare",
+      "aliases": [
+        "perron criterion"
+      ],
+      "detail": "Monic integer polynomial with |a_{n−1}| > 1 + |a_{n−2}| + … + |a_0| and a_0 ≠ 0 is irreducible!"
+    },
+    {
+      "canonical": "Resultant",
+      "tier": "rare",
+      "aliases": [
+        "sylvester matrix"
+      ],
+      "detail": "Determinant that vanishes iff two polynomials share a common root!"
+    },
+    {
+      "canonical": "Schur's Irreducibility Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "schur polynomial irreducibility"
+      ],
+      "detail": "∏ (x − a_i) − 1 is irreducible for distinct integers a_i (and ∏(x − a_i) + 1 almost always)!"
+    },
+    {
+      "canonical": "Mason-Stothers Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "polynomial abc conjecture"
+      ],
+      "detail": "The polynomial version of the ABC conjecture — gives a 3-line proof of Fermat's Last Theorem for polynomials!"
+    },
+    {
+      "canonical": "Reduction Modulo p Irreducibility Test",
+      "tier": "schooler",
+      "aliases": [
+        "reduction mod p"
+      ],
+      "detail": "If P(x) mod p is irreducible in 𝔽_p[x] (with p ∤ leading coeff), then P(x) is irreducible over ℚ!"
+    },
+    {
+      "canonical": "Reciprocal Polynomial Substitution (y = x + 1/x)",
+      "tier": "too_clever",
+      "aliases": [
+        "reciprocal polynomial substitution",
+        "palindromic polynomial"
+      ],
+      "detail": "Halves the degree of any symmetric/palindromic polynomial by dividing by x^n and setting y = x + 1/x!"
+    },
+    {
+      "canonical": "Sophie Germain Identity (a⁴ + 4b⁴)",
+      "tier": "plankton",
+      "aliases": [
+        "sophie germain identity"
+      ],
+      "detail": "a⁴ + 4b⁴ = (a² − 2ab + 2b²)(a² + 2ab + 2b²) — instant olympiad composite-number killer!"
+    },
+    {
+      "canonical": "Cyclotomic Polynomial Factorization (x^n − 1 = Π Φ_d(x))",
+      "tier": "schooler",
+      "aliases": [
+        "cyclotomic polynomial factorization",
+        "cyclotomic factorization"
+      ],
+      "detail": "Factors x^n − 1 into irreducible cyclotomic polynomials Φ_d(x) over ℚ!"
+    },
+    {
+      "canonical": "Finite Difference Method (Δ^k P(n))",
+      "tier": "too_clever",
+      "aliases": [
+        "finite difference method",
+        "finite differences"
+      ],
+      "detail": "The d-th forward difference of a degree-d polynomial is constant equal to d! · a_d!"
+    },
+    {
+      "canonical": "Rolle's Theorem Root Interlacing",
+      "tier": "schooler",
+      "aliases": [
+        "rolle's theorem",
+        "root interlacing"
+      ],
+      "detail": "Between any two real roots of P(x) lies a real root of P'(x) — forces real-rootedness and caps root counts!"
+    },
+    {
+      "canonical": "Gauss's Lemma for Polynomials",
+      "tier": "too_clever",
+      "aliases": [
+        "gauss's lemma for polynomials",
+        "gauss lemma"
+      ],
+      "detail": "A primitive integer polynomial irreducible over ℤ is also irreducible over ℚ!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "criterion",
+    "polynomial"
+  ]
+}

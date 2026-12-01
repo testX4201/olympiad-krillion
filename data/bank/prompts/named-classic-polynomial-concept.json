@@ -1,0 +1,349 @@
+{
+  "id": "named-classic-polynomial-concept",
+  "title": "Name a classic concept, type, or property of polynomials",
+  "scopeNote": "Core polynomial vocabulary from Algebra 1 to IMO (e.g. Degree, Root, Multiplicity, Monic, Irreducible, Discriminant, Symmetric, Homogeneous, Cyclotomic, Chebyshev).",
+  "placeholder": "e.g. Degree, Root, Monic, Irreducible, Discriminant, Symmetric, Cyclotomic...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Degree",
+      "tier": "plankton",
+      "aliases": [
+        "order of polynomial"
+      ],
+      "detail": "Highest exponent with a nonzero coefficient."
+    },
+    {
+      "canonical": "Leading Coefficient",
+      "tier": "plankton",
+      "aliases": [
+        "constant term",
+        "coefficient"
+      ],
+      "detail": "Coefficient of the highest-degree term x^n."
+    },
+    {
+      "canonical": "Root",
+      "tier": "plankton",
+      "aliases": [
+        "zero",
+        "roots",
+        "zeros"
+      ],
+      "detail": "Value r where P(r) = 0 (equivalent to (x − r) | P(x) by the Factor Theorem!)."
+    },
+    {
+      "canonical": "Multiplicity",
+      "tier": "plankton",
+      "aliases": [
+        "double root",
+        "multiple root",
+        "repeated root"
+      ],
+      "detail": "Highest k such that (x − r)^k divides P(x) (iff P(r) = P'(r) = … = P^{(k−1)}(r) = 0!)."
+    },
+    {
+      "canonical": "Monic Polynomial",
+      "tier": "plankton",
+      "aliases": [
+        "monic"
+      ],
+      "detail": "Polynomial whose leading coefficient equals 1!"
+    },
+    {
+      "canonical": "Irreducible Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "irreducible",
+        "prime polynomial"
+      ],
+      "detail": "Cannot be factored into two non-constant polynomials over the base field/ring!"
+    },
+    {
+      "canonical": "Reducible Polynomial",
+      "tier": "plankton",
+      "aliases": [
+        "reducible",
+        "factorable"
+      ],
+      "detail": "Factors into a product of lower-degree polynomials."
+    },
+    {
+      "canonical": "Discriminant",
+      "tier": "plankton",
+      "aliases": [
+        "b^2 - 4ac"
+      ],
+      "detail": "Symmetric polynomial in the roots that vanishes iff P has a repeated root!"
+    },
+    {
+      "canonical": "Symmetric Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "elementary symmetric polynomial",
+        "symmetric"
+      ],
+      "detail": "Unchanged under any permutation of its variables — EVERY symmetric polynomial is a polynomial in e_1, e_2, …, e_n!"
+    },
+    {
+      "canonical": "Homogeneous Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "homogeneous",
+        "form"
+      ],
+      "detail": "Every nonzero term has the EXACT same total degree d!"
+    },
+    {
+      "canonical": "Cyclotomic Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "cyclotomic",
+        "phi_n(x)"
+      ],
+      "detail": "Φ_n(x) — monic irreducible polynomial whose roots are the primitive n-th roots of unity!"
+    },
+    {
+      "canonical": "Palindromic Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "reciprocal polynomial",
+        "self-reciprocal"
+      ],
+      "detail": "Coefficients read identically forwards and backwards (a_k = a_{n−k}) — divide by x^{n/2} and set t = x + 1/x!"
+    },
+    {
+      "canonical": "Minimal Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "minimum polynomial"
+      ],
+      "detail": "Unique monic polynomial of smallest degree having algebraic number α (or matrix A) as a root!"
+    },
+    {
+      "canonical": "Characteristic Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "det(xI - A)"
+      ],
+      "detail": "det(xI − A) — its roots are the eigenvalues of matrix A (and P(A) = 0 by Cayley-Hamilton!)!"
+    },
+    {
+      "canonical": "Lagrange Interpolating Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "interpolating polynomial",
+        "newton interpolating polynomial",
+        "newton sums"
+      ],
+      "detail": "Unique degree ≤ n polynomial passing through any n + 1 points with distinct x-coordinates!"
+    },
+    {
+      "canonical": "Chebyshev Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "chebyshev"
+      ],
+      "detail": "T_n(cos θ) = cos(nθ) — minimizes max |P(x)| on [−1, 1] among all monic polynomials!"
+    },
+    {
+      "canonical": "Taylor Polynomial",
+      "tier": "plankton",
+      "aliases": [
+        "maclaurin polynomial"
+      ],
+      "detail": "Degree-n local polynomial approximation matching derivatives at a point."
+    },
+    {
+      "canonical": "Integer-Valued Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "binomial polynomial",
+        "x choose k"
+      ],
+      "detail": "Takes integer values at all integers — spanned over ℤ by the binomial polynomials C(x, k)!"
+    },
+    {
+      "canonical": "Primitive Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "content",
+        "gauss content"
+      ],
+      "detail": "Integer polynomial whose coefficients have gcd = 1 (product of two primitive polynomials is primitive — Gauss's Lemma!)."
+    },
+    {
+      "canonical": "Formal Derivative",
+      "tier": "too_clever",
+      "aliases": [
+        "derivative of a polynomial"
+      ],
+      "detail": "Purely algebraic derivative detecting multiple roots via gcd(P, P') even over finite fields!"
+    },
+    {
+      "canonical": "Chromatic Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "graph coloring polynomial"
+      ],
+      "detail": "P(G, k) counts proper k-colorings of graph G — always a polynomial in k!"
+    },
+    {
+      "canonical": "Resultant",
+      "tier": "rare",
+      "aliases": [
+        "sylvester matrix",
+        "sylvester resultant"
+      ],
+      "detail": "Determinant vanishing iff two polynomials P and Q share a common root!"
+    },
+    {
+      "canonical": "Orthogonal Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "legendre polynomial",
+        "hermite polynomial",
+        "laguerre polynomial"
+      ],
+      "detail": "Families of polynomials orthogonal with respect to an inner-product weight!"
+    },
+    {
+      "canonical": "Bernstein Polynomial",
+      "tier": "rare",
+      "aliases": [
+        "bezier basis"
+      ],
+      "detail": "Constructive proof of the Weierstrass Approximation Theorem — also powers Bézier curves in computer graphics!"
+    },
+    {
+      "canonical": "Alternating Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "vandermonde polynomial",
+        "skew-symmetric polynomial"
+      ],
+      "detail": "Flips sign when swapping any two variables — ALWAYS divisible by the Vandermonde product ∏(x_i − x_j)!"
+    },
+    {
+      "canonical": "Zero Polynomial",
+      "tier": "plankton",
+      "aliases": [
+        "constant polynomial",
+        "linear polynomial",
+        "quadratic polynomial"
+      ],
+      "detail": "Identically 0 (degree −∞) — the ONLY polynomial with infinitely many roots!"
+    },
+    {
+      "canonical": "Quadratic / Cubic / Quartic",
+      "tier": "plankton",
+      "aliases": [
+        "binomial",
+        "trinomial",
+        "monomial"
+      ],
+      "detail": "Classic names by degree (2, 3, 4) or number of terms (1, 2, 3)."
+    },
+    {
+      "canonical": "Square-Free Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "separable polynomial",
+        "no repeated roots"
+      ],
+      "detail": "Has no repeated roots (gcd(P, P') = 1)."
+    },
+    {
+      "canonical": "Sparse Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "lacunary polynomial",
+        "fefferman"
+      ],
+      "detail": "Polynomial with very few nonzero terms — Descartes' Rule of Signs bounds its real roots by term count!"
+    },
+    {
+      "canonical": "Hurwitz / Stable Polynomial",
+      "tier": "deep_cut",
+      "aliases": [
+        "routh-hurwitz"
+      ],
+      "detail": "Every complex root lies strictly in the left half-plane Re(z) < 0 (guarantees stability of dynamical systems!)."
+    },
+    {
+      "canonical": "Schur Polynomial",
+      "tier": "krillion",
+      "aliases": [
+        "schur function"
+      ],
+      "detail": "Orthonormal basis of symmetric polynomials indexed by Young tableaux — characters of irreducible GL_n representations!"
+    },
+    {
+      "canonical": "Factor",
+      "tier": "plankton",
+      "aliases": [
+        "linear factor",
+        "divisor"
+      ],
+      "detail": "Polynomial D(x) dividing P(x) with zero remainder (x − r is a factor iff P(r) = 0!)."
+    },
+    {
+      "canonical": "Remainder",
+      "tier": "plankton",
+      "aliases": [
+        "polynomial remainder",
+        "quotient"
+      ],
+      "detail": "R(x) in P(x) = Q(x)D(x) + R(x) with deg R < deg D (for D = x − a, R = P(a)!)."
+    },
+    {
+      "canonical": "Gauss's Lemma (Content of Polynomials)",
+      "tier": "schooler",
+      "aliases": [
+        "gauss's lemma",
+        "gauss lemma"
+      ],
+      "detail": "A primitive polynomial irreducible over ℤ is also irreducible over ℚ!"
+    },
+    {
+      "canonical": "Eisenstein's Criterion",
+      "tier": "schooler",
+      "aliases": [
+        "eisenstein criterion",
+        "eisenstein"
+      ],
+      "detail": "Prime p dividing all non-leading coefficients (with p² ∤ a₀) forces irreducibility over ℚ!"
+    },
+    {
+      "canonical": "Newton's Identities (Newton's Sums)",
+      "tier": "schooler",
+      "aliases": [
+        "newton's identities",
+        "newtons identities"
+      ],
+      "detail": "Links power sums p_k = Σ r_i^k to elementary symmetric polynomials e_k!"
+    },
+    {
+      "canonical": "Descartes' Rule of Signs",
+      "tier": "too_clever",
+      "aliases": [
+        "descartes rule of signs"
+      ],
+      "detail": "Number of positive real roots is at most the number of sign changes in the coefficients (and same parity)!"
+    },
+    {
+      "canonical": "Sturm Sequence (Sturm's Theorem)",
+      "tier": "deep_cut",
+      "aliases": [
+        "sturm sequence",
+        "sturm's theorem"
+      ],
+      "detail": "Remainder sequence counting the EXACT number of distinct real roots in any interval (a, b]!"
+    }
+  ],
+  "stripSuffixes": [
+    "polynomial"
+  ]
+}

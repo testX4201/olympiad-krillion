@@ -1,0 +1,304 @@
+{
+  "id": "probability-distribution",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a probability distribution",
+  "scopeNote": "Discrete or continuous probability distributions from probability and statistics.",
+  "placeholder": "e.g. Poisson distribution",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "distribution"
+  ],
+  "sourceLabel": "Probability & Statistics",
+  "answers": [
+    {
+      "canonical": "Normal Distribution",
+      "tier": "plankton",
+      "detail": "Bell curve N(mu, sigma^2).",
+      "aliases": [
+        "Gaussian",
+        "Gaussian distribution",
+        "Normal",
+        "bell curve",
+        "normal/gaussian",
+        "gaussian/normal"
+      ]
+    },
+    {
+      "canonical": "Binomial Distribution",
+      "tier": "plankton",
+      "detail": "Number of successes in n independent Bernoulli trials.",
+      "aliases": [
+        "Binomial"
+      ]
+    },
+    {
+      "canonical": "Uniform Distribution",
+      "tier": "plankton",
+      "detail": "Equal probability across a finite set or interval.",
+      "aliases": [
+        "Uniform",
+        "discrete uniform"
+      ]
+    },
+    {
+      "canonical": "Bernoulli Distribution",
+      "tier": "plankton",
+      "detail": "Single coin flip with success probability p.",
+      "aliases": [
+        "Bernoulli"
+      ]
+    },
+    {
+      "canonical": "Poisson Distribution",
+      "tier": "too_clever",
+      "detail": "Counts of rare events in a fixed interval, P(k) = e^{-lambda} lambda^k / k!.",
+      "aliases": [
+        "Poisson"
+      ]
+    },
+    {
+      "canonical": "Geometric Distribution",
+      "tier": "too_clever",
+      "detail": "Number of trials until the first success.",
+      "aliases": [
+        "Geometric"
+      ]
+    },
+    {
+      "canonical": "Exponential Distribution",
+      "tier": "schooler",
+      "detail": "Memoryless waiting time between Poisson events.",
+      "aliases": [
+        "Exponential"
+      ]
+    },
+    {
+      "canonical": "Hypergeometric Distribution",
+      "tier": "schooler",
+      "detail": "Sampling without replacement from a finite population.",
+      "aliases": [
+        "Hypergeometric"
+      ]
+    },
+    {
+      "canonical": "Negative Binomial Distribution",
+      "tier": "schooler",
+      "detail": "Number of trials until the r-th success.",
+      "aliases": [
+        "Negative binomial",
+        "pascal distribution"
+      ]
+    },
+    {
+      "canonical": "Chi-Squared Distribution",
+      "tier": "schooler",
+      "detail": "Sum of squares of k independent standard normals.",
+      "aliases": [
+        "Chi-square",
+        "Chi squared"
+      ]
+    },
+    {
+      "canonical": "Student's t-Distribution",
+      "tier": "schooler",
+      "detail": "Heavy-tailed distribution used in small-sample inference.",
+      "aliases": [
+        "t-distribution",
+        "Student t"
+      ]
+    },
+    {
+      "canonical": "Gamma Distribution",
+      "tier": "rare",
+      "detail": "Continuous generalization of the waiting time for k Poisson events.",
+      "aliases": [
+        "Gamma",
+        "erlang distribution"
+      ]
+    },
+    {
+      "canonical": "Beta Distribution",
+      "tier": "rare",
+      "detail": "Continuous distribution on [0,1], conjugate prior for Bernoulli.",
+      "aliases": [
+        "Beta"
+      ]
+    },
+    {
+      "canonical": "Cauchy Distribution",
+      "tier": "rare",
+      "detail": "f(x) = 1/(pi(1+x^2)); has neither mean nor variance.",
+      "aliases": [
+        "Cauchy",
+        "Lorentz distribution"
+      ]
+    },
+    {
+      "canonical": "Log-Normal Distribution",
+      "tier": "rare",
+      "detail": "Distribution of e^X where X is normal.",
+      "aliases": [
+        "Lognormal",
+        "log normal"
+      ]
+    },
+    {
+      "canonical": "Pareto Distribution",
+      "tier": "rare",
+      "detail": "Power-law distribution behind the 80-20 rule.",
+      "aliases": [
+        "Pareto",
+        "power law"
+      ]
+    },
+    {
+      "canonical": "Multinomial Distribution",
+      "tier": "deep_cut",
+      "detail": "Generalization of binomial to k outcomes.",
+      "aliases": [
+        "Multinomial"
+      ]
+    },
+    {
+      "canonical": "Weibull Distribution",
+      "tier": "deep_cut",
+      "detail": "Widely used in reliability and survival analysis.",
+      "aliases": [
+        "Weibull"
+      ]
+    },
+    {
+      "canonical": "Zipf Distribution",
+      "tier": "deep_cut",
+      "detail": "Discrete power-law distribution for word frequencies.",
+      "aliases": [
+        "Zipf",
+        "Zipf's law",
+        "zeta distribution"
+      ]
+    },
+    {
+      "canonical": "Dirichlet Distribution",
+      "tier": "deep_cut",
+      "detail": "Multivariate generalization of the Beta distribution.",
+      "aliases": [
+        "Dirichlet"
+      ]
+    },
+    {
+      "canonical": "Laplace Distribution",
+      "tier": "deep_cut",
+      "detail": "Double exponential distribution e^{-|x-mu|/b}/(2b).",
+      "aliases": [
+        "Laplace",
+        "double exponential"
+      ]
+    },
+    {
+      "canonical": "Gumbel Distribution",
+      "tier": "krillion",
+      "detail": "Extreme value distribution for the maximum of many samples.",
+      "aliases": [
+        "Gumbel",
+        "extreme value"
+      ]
+    },
+    {
+      "canonical": "Skellam Distribution",
+      "tier": "krillion",
+      "detail": "Difference of two independent Poisson random variables.",
+      "aliases": [
+        "Skellam"
+      ]
+    },
+    {
+      "canonical": "Arcsine Distribution",
+      "tier": "krillion",
+      "detail": "U-shaped law governing the time spent positive by a random walk.",
+      "aliases": [
+        "Arcsine"
+      ]
+    },
+    {
+      "canonical": "Wishart Distribution",
+      "tier": "deep_cut",
+      "detail": "Multivariate generalization of chi-squared for sample covariance matrices.",
+      "aliases": [
+        "Wishart"
+      ]
+    },
+    {
+      "canonical": "Yule-Simon Distribution",
+      "tier": "krillion",
+      "detail": "Discrete power-law distribution from preferential attachment.",
+      "aliases": [
+        "Yule-Simon"
+      ]
+    },
+    {
+      "canonical": "F-Distribution",
+      "tier": "rare",
+      "aliases": [
+        "fisher-snedecor"
+      ],
+      "detail": "Ratio of two scaled independent chi-squared variables."
+    },
+    {
+      "canonical": "Rayleigh Distribution",
+      "tier": "deep_cut",
+      "aliases": [
+        "rayleigh"
+      ],
+      "detail": "Norm sqrt(X^2 + Y^2) of a 2D isotropic Gaussian vector."
+    },
+    {
+      "canonical": "Rademacher Distribution",
+      "tier": "deep_cut",
+      "aliases": [
+        "rademacher"
+      ],
+      "detail": "Takes +1 and -1 with probability 1/2 each."
+    },
+    {
+      "canonical": "Benford's Law",
+      "tier": "deep_cut",
+      "aliases": [
+        "benford"
+      ],
+      "detail": "Leading digit d occurs with probability log_10(1 + 1/d)."
+    },
+    {
+      "canonical": "Irwin-Hall Distribution",
+      "tier": "krillion",
+      "aliases": [
+        "irwin-hall",
+        "uniform sum"
+      ],
+      "detail": "Sum of n independent Uniform(0, 1) random variables."
+    },
+    {
+      "canonical": "Beta-Binomial Distribution",
+      "tier": "schooler",
+      "aliases": [
+        "beta binomial distribution",
+        "beta-binomial"
+      ],
+      "detail": "Compound binomial distribution whose success probability p is drawn from Beta(α, β)!"
+    },
+    {
+      "canonical": "Negative Hypergeometric Distribution",
+      "tier": "rare",
+      "aliases": [
+        "negative hypergeometric"
+      ],
+      "detail": "Number of draws without replacement until observing r successes!"
+    },
+    {
+      "canonical": "Bates Distribution",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Distribution of the mean of n independent Uniform(0, 1) random variables (rescaled Irwin–Hall)!"
+    }
+  ]
+}

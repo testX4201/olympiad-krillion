@@ -1,0 +1,340 @@
+{
+  "id": "named-classic-math-etymology-origin",
+  "title": "Name a math word with a famous etymology or real-world origin story",
+  "scopeNote": "Everyday math words whose Greek, Arabic, or Latin roots carry a vivid literal meaning (e.g. Calculus = pebble).",
+  "sourceLabel": "Curated math etymology bank",
+  "placeholder": "e.g. Algebra",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Algebra (al-jabr: reunion of broken parts)",
+      "tier": "plankton",
+      "aliases": [
+        "algebra",
+        "al-jabr"
+      ],
+      "detail": "From Arabic 'al-jabr' (restoration/bonesetting) in al-Khwarizmi's 9th-century treatise!"
+    },
+    {
+      "canonical": "Algorithm (al-Khwarizmi)",
+      "tier": "plankton",
+      "aliases": [
+        "algorithm",
+        "algorism"
+      ],
+      "detail": "Latinization of Persian mathematician Muhammad ibn Musa al-Khwarizmi's name!"
+    },
+    {
+      "canonical": "Geometry (earth-measuring)",
+      "tier": "plankton",
+      "aliases": [
+        "geometry",
+        "geometria"
+      ],
+      "detail": "Greek 'geo' (earth) + 'metron' (measure) — born from re-surveying Nile farmland after floods!"
+    },
+    {
+      "canonical": "Calculus (small pebble)",
+      "tier": "plankton",
+      "aliases": [
+        "calculus",
+        "calculate"
+      ],
+      "detail": "Latin 'calculus' = tiny pebble used for counting on an abacus (also why kidney stones are calculi!)!"
+    },
+    {
+      "canonical": "Zero (sifr / cipher / zephyrum)",
+      "tier": "plankton",
+      "aliases": [
+        "zero",
+        "cipher",
+        "sifr"
+      ],
+      "detail": "Sanskrit 'śūnya' (empty) → Arabic 'ṣifr' → Italian 'zefiro/zero' AND English 'cipher'!"
+    },
+    {
+      "canonical": "Sine (jiva → jaib → sinus 'bay/fold')",
+      "tier": "too_clever",
+      "aliases": [
+        "sine",
+        "sinus"
+      ],
+      "detail": "Famous mistranslation chain: Sanskrit 'jīva' (bowstring) → Arabic 'jyb' → read as 'jaib' (bosom/bay) → Latin 'sinus'!"
+    },
+    {
+      "canonical": "Trigonometry (triangle-measuring)",
+      "tier": "plankton",
+      "aliases": [
+        "trigonometry",
+        "trig"
+      ],
+      "detail": "Greek 'trigonon' (triangle) + 'metron' (measure)!"
+    },
+    {
+      "canonical": "Hypotenuse (stretched under)",
+      "tier": "plankton",
+      "aliases": [
+        "hypotenuse"
+      ],
+      "detail": "Greek 'hypoteinousa' = cord stretched underneath the right angle!"
+    },
+    {
+      "canonical": "Tangent (touching)",
+      "tier": "plankton",
+      "aliases": [
+        "tangent"
+      ],
+      "detail": "Latin 'tangere' (to touch) — a line that kisses a curve at a single point!"
+    },
+    {
+      "canonical": "Secant (cutting)",
+      "tier": "plankton",
+      "aliases": [
+        "secant"
+      ],
+      "detail": "Latin 'secare' (to cut) — a line slicing right through a circle!"
+    },
+    {
+      "canonical": "Asymptote (not falling together)",
+      "tier": "plankton",
+      "aliases": [
+        "asymptote"
+      ],
+      "detail": "Greek 'a-sym-ptotos' = not falling together (approaches forever without meeting)!"
+    },
+    {
+      "canonical": "Parabola (throwing alongside)",
+      "tier": "plankton",
+      "aliases": [
+        "parabola"
+      ],
+      "detail": "Apollonius's Greek 'para-ballein' (exact match: eccentricity e = 1)!"
+    },
+    {
+      "canonical": "Ellipse (falling short)",
+      "tier": "plankton",
+      "aliases": [
+        "ellipse"
+      ],
+      "detail": "Greek 'elleipsis' (deficiency: eccentricity e < 1; same root as 'ellipsis'…)!"
+    },
+    {
+      "canonical": "Hyperbola (throwing beyond)",
+      "tier": "plankton",
+      "aliases": [
+        "hyperbola"
+      ],
+      "detail": "Greek 'hyper-ballein' (excess: eccentricity e > 1; same root as 'hyperbole'!)!"
+    },
+    {
+      "canonical": "Rhombus (spinning top)",
+      "tier": "schooler",
+      "aliases": [
+        "rhombus"
+      ],
+      "detail": "Greek 'rhombos' = bullroarer / spinning top whose silhouette is a diamond!"
+    },
+    {
+      "canonical": "Trapezoid (little table)",
+      "tier": "too_clever",
+      "aliases": [
+        "trapezoid",
+        "trapezium"
+      ],
+      "detail": "Greek 'trapezion' = small four-legged dining table!"
+    },
+    {
+      "canonical": "Polygon (many knees)",
+      "tier": "plankton",
+      "aliases": [
+        "polygon"
+      ],
+      "detail": "Greek 'polys' (many) + 'gonia' (knee/angle)!"
+    },
+    {
+      "canonical": "Polyhedron (many seats/faces)",
+      "tier": "plankton",
+      "aliases": [
+        "polyhedron"
+      ],
+      "detail": "Greek 'polys' (many) + 'hedra' (seat/base)!"
+    },
+    {
+      "canonical": "Axiom (that which is worthy)",
+      "tier": "plankton",
+      "aliases": [
+        "axiom"
+      ],
+      "detail": "Greek 'axioma' = self-evidently worthy of acceptance without proof!"
+    },
+    {
+      "canonical": "Theorem (spectacle / thing beheld)",
+      "tier": "plankton",
+      "aliases": [
+        "theorem"
+      ],
+      "detail": "Greek 'theorema' = a sight to behold (same root as 'theater'!)!"
+    },
+    {
+      "canonical": "Lemma (something taken/assumed)",
+      "tier": "plankton",
+      "aliases": [
+        "lemma"
+      ],
+      "detail": "Greek 'lemma' = a stepping-stone gift received on the way to a bigger theorem!"
+    },
+    {
+      "canonical": "Matrix (womb / source)",
+      "tier": "schooler",
+      "aliases": [
+        "matrix"
+      ],
+      "detail": "Coined by J. J. Sylvester (1850) from Latin 'mater/matrix' (womb) because determinants are born from it!"
+    },
+    {
+      "canonical": "Vector (carrier / rider)",
+      "tier": "plankton",
+      "aliases": [
+        "vector"
+      ],
+      "detail": "Coined by W. R. Hamilton from Latin 'vehere' (to carry a point from A to B)!"
+    },
+    {
+      "canonical": "Scalar (ladder / scale)",
+      "tier": "plankton",
+      "aliases": [
+        "scalar"
+      ],
+      "detail": "Hamilton's word from Latin 'scala' (ladder) — numbers along a 1D scale from −∞ to +∞!"
+    },
+    {
+      "canonical": "Googol (coined by a 9-year-old)",
+      "tier": "plankton",
+      "aliases": [
+        "googol",
+        "googolplex"
+      ],
+      "detail": "Invented in 1920 by mathematician Edward Kasner's 9-year-old nephew Milton Sirotta!"
+    },
+    {
+      "canonical": "Integer (untouched / whole)",
+      "tier": "plankton",
+      "aliases": [
+        "integer"
+      ],
+      "detail": "Latin 'in-tagere' = untouched, intact, unbroken (same root as 'integrity'!)!"
+    },
+    {
+      "canonical": "Fraction (broken)",
+      "tier": "plankton",
+      "aliases": [
+        "fraction"
+      ],
+      "detail": "Latin 'frangere/fractus' = broken piece (same root as 'fracture' and 'fractal'!)!"
+    },
+    {
+      "canonical": "Logarithm (ratio-number)",
+      "tier": "too_clever",
+      "aliases": [
+        "logarithm",
+        "log"
+      ],
+      "detail": "Coined by John Napier (1614) from Greek 'logos' (ratio) + 'arithmos' (number)!"
+    },
+    {
+      "canonical": "Abacus (dust / sand table)",
+      "tier": "schooler",
+      "aliases": [
+        "abacus"
+      ],
+      "detail": "Semitic 'abaq' (dust) → Greek 'abax' (sand-covered calculating board)!"
+    },
+    {
+      "canonical": "Abscissa (cut-off line)",
+      "tier": "rare",
+      "aliases": [
+        "abscissa",
+        "ordinate"
+      ],
+      "detail": "Latin 'abscissa' = the x-segment cut off along the horizontal axis!"
+    },
+    {
+      "canonical": "Mantis / Mantissa (makeweight / leftover)",
+      "tier": "deep_cut",
+      "aliases": [
+        "mantissa"
+      ],
+      "detail": "Etruscan-Latin 'mantissa' = a minor addition/leftover — the fractional part of a logarithm!"
+    },
+    {
+      "canonical": "Surd (deaf / mute number)",
+      "tier": "krillion",
+      "aliases": [
+        "surd",
+        "absurd"
+      ],
+      "detail": "Greek 'alogos' (unspeakable/irrational) → Arabic 'asamm' (deaf) → Latin 'surdus' (mute) — hence 'surd'!"
+    },
+    {
+      "canonical": "Arithmetic (arithmos: number/counting)",
+      "tier": "plankton",
+      "aliases": [
+        "arithmetic"
+      ],
+      "detail": "Greek 'arithmetike' = the art of 'arithmos' (number)!"
+    },
+    {
+      "canonical": "Radius (spoke of a wheel)",
+      "tier": "plankton",
+      "aliases": [
+        "radius"
+      ],
+      "detail": "Latin 'radius' = chariot wheel spoke (or ray of light)!"
+    },
+    {
+      "canonical": "Diameter (measuring across)",
+      "tier": "plankton",
+      "aliases": [
+        "diameter"
+      ],
+      "detail": "Greek 'dia' (through/across) + 'metron' (measure)!"
+    },
+    {
+      "canonical": "Cosine (complementi sinus)",
+      "tier": "plankton",
+      "aliases": [
+        "cosine",
+        "cos"
+      ],
+      "detail": "Short for Latin 'complementi sinus' — the sine of the complementary angle (90° − θ)!"
+    },
+    {
+      "canonical": "Statistics (status: the state / census)",
+      "tier": "plankton",
+      "aliases": [
+        "statistics",
+        "stats"
+      ],
+      "detail": "From German 'Statistik' / Latin 'status' — literally the science of data about the state!"
+    },
+    {
+      "canonical": "Digit (Latin digitus: finger / toe)",
+      "tier": "plankton",
+      "aliases": [
+        "digit"
+      ],
+      "detail": "From Latin 'digitus' (finger) — why base 10 has 10 digits!"
+    },
+    {
+      "canonical": "Percent (Latin per centum: per hundred)",
+      "tier": "plankton",
+      "aliases": [
+        "percent",
+        "percentage"
+      ],
+      "detail": "Literally 'per hundred' — the % symbol evolved from Italian 'per cento' ligature 'pc°'!"
+    }
+  ]
+}

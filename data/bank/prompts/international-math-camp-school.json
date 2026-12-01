@@ -1,0 +1,313 @@
+{
+  "id": "international-math-camp-school",
+  "title": "Name a national IMO training camp or famous math summer school",
+  "scopeNote": "Residential or online math camps and national olympiad training schools worldwide.",
+  "placeholder": "e.g. MOP, PROMYS, Ross, Mathcamp, IMOTC, Sirius...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "camp",
+    "program",
+    "school"
+  ],
+  "answers": [
+    {
+      "canonical": "MOP",
+      "tier": "plankton",
+      "aliases": [
+        "mosp",
+        "mathematical olympiad program",
+        "Math Olympiad Program"
+      ],
+      "detail": "USA's 3-week IMO training camp."
+    },
+    {
+      "canonical": "PROMYS",
+      "tier": "plankton",
+      "aliases": [
+        "promys europe",
+        "promys india"
+      ],
+      "detail": "6-week Boston University number-theory immersion camp (with sister camps in Oxford and Bangalore)."
+    },
+    {
+      "canonical": "Ross Mathematics Program",
+      "tier": "plankton",
+      "aliases": [
+        "ross",
+        "ross asia",
+        "Ross Program"
+      ],
+      "detail": "6-week intensive number-theory summer camp founded by Arnold Ross in 1957."
+    },
+    {
+      "canonical": "Canada/USA Mathcamp",
+      "tier": "plankton",
+      "aliases": [
+        "mathcamp",
+        "canadian mathematical olympiad training camp"
+      ],
+      "detail": "5-week roving math summer camp with student-chosen classes and quilts."
+    },
+    {
+      "canonical": "AwesomeMath",
+      "tier": "plankton",
+      "aliases": [
+        "awesomemath summer program"
+      ],
+      "detail": "Olympiad training summer camp founded by Titu Andreescu."
+    },
+    {
+      "canonical": "SUMaC",
+      "tier": "too_clever",
+      "aliases": [
+        "stanford university mathematics camp"
+      ],
+      "detail": "Stanford's 4-week summer program in Abstract Algebra/NT and Algebraic Topology."
+    },
+    {
+      "canonical": "HCSSiM",
+      "tier": "too_clever",
+      "aliases": [
+        "hampshire college summer studies in mathematics"
+      ],
+      "detail": "6-week Hampshire College math camp famed for yellow pigs and the number 17."
+    },
+    {
+      "canonical": "OTIS",
+      "tier": "too_clever",
+      "aliases": [
+        "olympiad training for individual study"
+      ],
+      "detail": "Evan Chen's year-round self-paced online olympiad training program."
+    },
+    {
+      "canonical": "WOOT",
+      "tier": "too_clever",
+      "aliases": [
+        "worldwide online olympiad training"
+      ],
+      "detail": "AoPS's 7-month online olympiad training program."
+    },
+    {
+      "canonical": "RSI",
+      "tier": "too_clever",
+      "aliases": [
+        "research science institute"
+      ],
+      "detail": "MIT's 6-week summer STEM research institute."
+    },
+    {
+      "canonical": "AMOC School of Excellence",
+      "tier": "schooler",
+      "aliases": [
+        "amoc selection school",
+        "school of excellence",
+        "AMOC"
+      ],
+      "detail": "Australia's residential math olympiad camps run by AMT/AMOC."
+    },
+    {
+      "canonical": "IMOTC",
+      "tier": "schooler",
+      "aliases": [
+        "indian imo training camp"
+      ],
+      "detail": "India's month-long IMO Training Camp at HBCSE Mumbai."
+    },
+    {
+      "canonical": "MIT PRIMES",
+      "tier": "schooler",
+      "aliases": [
+        "primes",
+        "primes-usa"
+      ],
+      "detail": "MIT's year-long math and CS research mentorship program for high-schoolers."
+    },
+    {
+      "canonical": "MathILy",
+      "tier": "schooler",
+      "aliases": [
+        "mathily-er"
+      ],
+      "detail": "5-week inquiry-based math summer camp at Bryn Mawr College."
+    },
+    {
+      "canonical": "Sirius",
+      "tier": "schooler",
+      "aliases": [
+        "sirius sochi",
+        "all-russian camp",
+        "Sirius Math Camp"
+      ],
+      "detail": "Russia's Sochi educational center hosting national olympiad training camps."
+    },
+    {
+      "canonical": "CTST",
+      "tier": "rare",
+      "aliases": [
+        "chinese national training team",
+        "china imo camp"
+      ],
+      "detail": "China's intense 60-student National Training Team camp selecting the 6-member IMO team."
+    },
+    {
+      "canonical": "UKMT Oxford Camp",
+      "tier": "rare",
+      "aliases": [
+        "ukmt hungary camp",
+        "trinity pre-imo camp"
+      ],
+      "detail": "UKMT's residential olympiad camps at Oxford, Hungary, and Trinity College Cambridge."
+    },
+    {
+      "canonical": "Canada Winter Training",
+      "tier": "rare",
+      "aliases": [
+        "cms winter camp",
+        "cms summer camp"
+      ],
+      "detail": "Canadian Mathematical Society's semiannual IMO training camps."
+    },
+    {
+      "canonical": "Honors Summer Math Camp",
+      "tier": "rare",
+      "aliases": [
+        "hsmc",
+        "mathworks"
+      ],
+      "detail": "Texas State University's 6-week Mathworks Honors Summer Math Camp."
+    },
+    {
+      "canonical": "Idea Math",
+      "tier": "rare",
+      "aliases": [
+        "ideamath"
+      ],
+      "detail": "Olympiad math camp founded by Zuming Feng."
+    },
+    {
+      "canonical": "Athemath",
+      "tier": "deep_cut",
+      "aliases": [
+        "athemath camp"
+      ],
+      "detail": "Virtual math community and camp for female and non-binary students."
+    },
+    {
+      "canonical": "Everaise Academy",
+      "tier": "deep_cut",
+      "aliases": [
+        "everaise"
+      ],
+      "detail": "Student-founded online olympiad math, physics, and biology summer courses."
+    },
+    {
+      "canonical": "Kirov Summer Math School",
+      "tier": "deep_cut",
+      "aliases": [
+        "lmsh",
+        "kirov camp"
+      ],
+      "detail": "Legendary Russian summer mathematics school (LMSH) founded in 1965."
+    },
+    {
+      "canonical": "Siberian Summer School",
+      "tier": "deep_cut",
+      "aliases": [
+        "novosibirsk summer school"
+      ],
+      "detail": "Historic Soviet/Russian math camp in Akademgorodok, Novosibirsk."
+    },
+    {
+      "canonical": "G2 Math Program",
+      "tier": "krillion",
+      "aliases": [
+        "g2"
+      ],
+      "detail": "Intensive girls' math olympiad enrichment program."
+    },
+    {
+      "canonical": "Duluth REU",
+      "tier": "krillion",
+      "aliases": [
+        "gallian duluth"
+      ],
+      "detail": "Joe Gallian's legendary undergraduate combinatorics/NT summer REU attended by countless IMO alumni."
+    },
+    {
+      "canonical": "SPUR",
+      "tier": "krillion",
+      "aliases": [
+        "mit spur"
+      ],
+      "detail": "MIT Summer Program in Undergraduate Research for math majors."
+    },
+    {
+      "canonical": "MathPath",
+      "tier": "schooler",
+      "detail": "Summer camp for mathematically talented middle school students."
+    },
+    {
+      "canonical": "SPARC",
+      "tier": "schooler",
+      "detail": "Summer Program for Applied Rationality and Cognition."
+    },
+    {
+      "canonical": "CTY",
+      "tier": "schooler",
+      "detail": "Johns Hopkins Center for Talented Youth."
+    },
+    {
+      "canonical": "Euler Circle",
+      "tier": "rare",
+      "detail": "Palo Alto advanced math classes founded by Simon Rubinstein-Salzedo."
+    },
+    {
+      "canonical": "UKMT National Mathematics Summer School",
+      "tier": "rare",
+      "detail": "UK Mathematics Trust summer olympiad training school.",
+      "aliases": [
+        "UKMT Summer School"
+      ]
+    },
+    {
+      "canonical": "CMO Winter Camp",
+      "tier": "deep_cut",
+      "detail": "Chinese Mathematical Olympiad national team training camp / TST."
+    },
+    {
+      "canonical": "Budapest Semesters in Mathematics",
+      "tier": "deep_cut",
+      "detail": "BSM: celebrated undergraduate math study-abroad program in Hungary.",
+      "aliases": [
+        "BSM"
+      ]
+    },
+    {
+      "canonical": "MathZoom",
+      "tier": "krillion",
+      "detail": "Areteem Institute's summer olympiad training camp."
+    },
+    {
+      "canonical": "Epsilon Camp",
+      "tier": "krillion",
+      "detail": "Intensive summer math camp for young prodigies aged 7–11."
+    },
+    {
+      "canonical": "MOP Red/Blue/Green/Black",
+      "tier": "krillion",
+      "detail": "Historical color-coded group tracks at US MOP."
+    },
+    {
+      "canonical": "UK IMO Training Camp (Trinity College / UKMT)",
+      "tier": "too_clever",
+      "aliases": [
+        "uk imo training camp",
+        "trinity camp"
+      ],
+      "detail": "UKMT's annual Cambridge/Oxford training camps selecting the British IMO team!"
+    }
+  ]
+}

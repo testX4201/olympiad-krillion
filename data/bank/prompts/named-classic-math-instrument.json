@@ -1,0 +1,345 @@
+{
+  "id": "named-classic-math-instrument",
+  "title": "Name a classic mathematical, geometric, or calculating instrument",
+  "scopeNote": "Physical math tools & historic calculators (e.g. Abacus, Slide Rule, Compass, Protractor, Astrolabe, Galton Board, Planimeter, Pantograph).",
+  "placeholder": "e.g. Abacus, Slide Rule, Compass, Astrolabe, Galton Board...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Abacus",
+      "tier": "plankton",
+      "aliases": [
+        "soroban",
+        "suanpan"
+      ],
+      "detail": "Bead-frame calculating instrument used for millennia."
+    },
+    {
+      "canonical": "Slide Rule",
+      "tier": "plankton",
+      "aliases": [
+        "slipstick"
+      ],
+      "detail": "Logarithmic sliding ruler that multiplies by adding lengths — sent Apollo to the Moon!"
+    },
+    {
+      "canonical": "Compass",
+      "tier": "plankton",
+      "aliases": [
+        "dividers",
+        "pair of compasses"
+      ],
+      "detail": "Euclid's circle-drawing instrument."
+    },
+    {
+      "canonical": "Straightedge",
+      "tier": "plankton",
+      "aliases": [
+        "ruler"
+      ],
+      "detail": "Unmarked line-drawing instrument of classical Greek geometry."
+    },
+    {
+      "canonical": "Protractor",
+      "tier": "plankton",
+      "aliases": [
+        "angle measurer"
+      ],
+      "detail": "Semicircular degree-measuring instrument."
+    },
+    {
+      "canonical": "Set Square",
+      "tier": "plankton",
+      "aliases": [
+        "drafting triangle",
+        "t-square"
+      ],
+      "detail": "30-60-90 or 45-45-90 right-triangle drawing guide."
+    },
+    {
+      "canonical": "Graphing Calculator",
+      "tier": "plankton",
+      "aliases": [
+        "calculator",
+        "ti-84",
+        "ti-89"
+      ],
+      "detail": "Electronic handheld math calculator."
+    },
+    {
+      "canonical": "Astrolabe",
+      "tier": "too_clever",
+      "aliases": [
+        "planispheric astrolabe"
+      ],
+      "detail": "Ancient stereographic-projection sky calculator for time and latitude!"
+    },
+    {
+      "canonical": "Sextant",
+      "tier": "too_clever",
+      "aliases": [
+        "octant"
+      ],
+      "detail": "Doubly-reflecting navigation instrument measuring angular altitude of stars."
+    },
+    {
+      "canonical": "Sundial",
+      "tier": "plankton",
+      "aliases": [
+        "gnomon"
+      ],
+      "detail": "Tells solar time via the shadow angle of a tilted gnomon."
+    },
+    {
+      "canonical": "Galton Board",
+      "tier": "too_clever",
+      "aliases": [
+        "quincunx",
+        "bean machine"
+      ],
+      "detail": "Falling beads bouncing off pegs physically trace out Pascal's Triangle and the Normal bell curve!"
+    },
+    {
+      "canonical": "Spirograph",
+      "tier": "plankton",
+      "aliases": [
+        "hypotrochoid toy"
+      ],
+      "detail": "Rolling gear toy drawing hypotrochoids and epitrochoids!"
+    },
+    {
+      "canonical": "Pantograph",
+      "tier": "schooler",
+      "aliases": [
+        "scaling linkage"
+      ],
+      "detail": "Four-bar parallelogram linkage performing an exact geometric homothety!"
+    },
+    {
+      "canonical": "Planimeter",
+      "tier": "schooler",
+      "aliases": [
+        "polar planimeter"
+      ],
+      "detail": "Traces the boundary of ANY irregular 2D loop to measure its exact area via Green's Theorem!"
+    },
+    {
+      "canonical": "Napier's Bones",
+      "tier": "too_clever",
+      "aliases": [
+        "napier's rods"
+      ],
+      "detail": "John Napier's 1617 ivory multiplication rods."
+    },
+    {
+      "canonical": "Pascaline",
+      "tier": "too_clever",
+      "aliases": [
+        "pascal's calculator"
+      ],
+      "detail": "Blaise Pascal's 1642 mechanical gear-driven adding machine!"
+    },
+    {
+      "canonical": "Babbage Analytical Engine",
+      "tier": "too_clever",
+      "aliases": [
+        "difference engine",
+        "analytical engine"
+      ],
+      "detail": "Charles Babbage's 1837 mechanical general-purpose computer (programmed by Ada Lovelace!)."
+    },
+    {
+      "canonical": "Enigma Machine",
+      "tier": "too_clever",
+      "aliases": [
+        "bombe"
+      ],
+      "detail": "Rotor cipher machine broken by Marian Rejewski's permutation group theory and Alan Turing!"
+    },
+    {
+      "canonical": "Antikythera Mechanism",
+      "tier": "schooler",
+      "aliases": [
+        "ancient greek gear computer"
+      ],
+      "detail": "2nd-century BCE Greek geared astronomical calculator predicting eclipses!"
+    },
+    {
+      "canonical": "Caliper",
+      "tier": "plankton",
+      "aliases": [
+        "vernier caliper",
+        "micrometer"
+      ],
+      "detail": "Precision length instrument using a Vernier scale for sub-millimeter readings."
+    },
+    {
+      "canonical": "Theodolite",
+      "tier": "too_clever",
+      "aliases": [
+        "surveyor's transit"
+      ],
+      "detail": "Precision triangulation telescope measuring horizontal and vertical angles."
+    },
+    {
+      "canonical": "Tally Stick",
+      "tier": "too_clever",
+      "aliases": [
+        "ishango bone"
+      ],
+      "detail": "Notched counting bone/stick — the ~20,000-year-old Ishango bone shows prime-like groupings!"
+    },
+    {
+      "canonical": "Curta Calculator",
+      "tier": "rare",
+      "aliases": [
+        "pepper grinder calculator"
+      ],
+      "detail": "Pocket-sized crank-driven mechanical calculator invented by Curt Herzstark!"
+    },
+    {
+      "canonical": "Peaucellier-Lipkin Linkage",
+      "tier": "rare",
+      "aliases": [
+        "peaucellier inversor",
+        "straight-line linkage"
+      ],
+      "detail": "1864 mechanical linkage using CIRCLE INVERSION to convert pure circular motion into an exact straight line!"
+    },
+    {
+      "canonical": "Sector",
+      "tier": "rare",
+      "aliases": [
+        "proportional compass",
+        "galileo's compass"
+      ],
+      "detail": "Hinged proportional-scaling compass popularized by Galileo."
+    },
+    {
+      "canonical": "Nomogram",
+      "tier": "rare",
+      "aliases": [
+        "alignment chart"
+      ],
+      "detail": "Graphical 2D chart solving multi-variable equations just by laying a straightedge across scales!"
+    },
+    {
+      "canonical": "Harmonic Analyzer",
+      "tier": "deep_cut",
+      "aliases": [
+        "kelvin tide predictor"
+      ],
+      "detail": "Mechanical Fourier-series integrator summing sinusoids with pulleys and wires!"
+    },
+    {
+      "canonical": "Integrometer",
+      "tier": "krillion",
+      "aliases": [
+        "integrator",
+        "abdank-abakanowicz integraph"
+      ],
+      "detail": "Mechanical curve-tracing instrument that physically draws the antiderivative ∫ f(x) dx!"
+    },
+    {
+      "canonical": "Geoboard",
+      "tier": "plankton",
+      "aliases": [
+        "pegboard"
+      ],
+      "detail": "Lattice-peg board with rubber bands — physical playground for Pick's Theorem!"
+    },
+    {
+      "canonical": "Trammel of Archimedes",
+      "tier": "schooler",
+      "aliases": [
+        "ellipsograph"
+      ],
+      "detail": "Two-slider mechanical linkage whose tracing point draws an exact ellipse!"
+    },
+    {
+      "canonical": "Quadrant",
+      "tier": "too_clever",
+      "aliases": [
+        "astronomical quadrant",
+        "davis quadrant"
+      ],
+      "detail": "Quarter-circle angle-measuring instrument used for centuries in astronomy and navigation."
+    },
+    {
+      "canonical": "Arithmometer",
+      "tier": "schooler",
+      "aliases": [
+        "thomas arithmometer"
+      ],
+      "detail": "First commercially successful mechanical calculator (Charles Xavier Thomas, 1820)!"
+    },
+    {
+      "canonical": "Gunter's Chain (66 ft Surveying Chain)",
+      "tier": "deep_cut",
+      "aliases": [
+        "gunter's chain",
+        "gunters chain"
+      ],
+      "detail": "100-link surveying chain (66 feet) where 10 square chains equals exactly 1 acre!"
+    },
+    {
+      "canonical": "Alidade",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Rotating sighting rule on an astrolabe, sextant, or plane table for measuring angles!"
+    },
+    {
+      "canonical": "Cross-Staff",
+      "tier": "rare",
+      "aliases": [
+        "cross staff",
+        "jacob's staff"
+      ],
+      "detail": "Sliding-transom celestial angle-measuring rod!"
+    },
+    {
+      "canonical": "Backstaff (Davis Quadrant)",
+      "tier": "deep_cut",
+      "aliases": [
+        "backstaff",
+        "davis quadrant"
+      ],
+      "detail": "Navigational shadow-casting quadrant letting sailors measure solar altitude without staring into the sun!"
+    },
+    {
+      "canonical": "Reduction Compass (Proportional Divider)",
+      "tier": "rare",
+      "aliases": [
+        "reduction compass",
+        "proportional divider"
+      ],
+      "detail": "Double-ended hinged divider scaling lengths in a fixed geometric ratio!"
+    },
+    {
+      "canonical": "Gunter's Scale",
+      "tier": "deep_cut",
+      "aliases": [
+        "gunters scale",
+        "gunter scale"
+      ],
+      "detail": "Edmund Gunter's 1620 logarithmic ruler — direct precursor to the slide rule!"
+    },
+    {
+      "canonical": "Spherometer",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Three-legged micrometer screw gauge measuring the exact radius of curvature of lenses and spheres!"
+    },
+    {
+      "canonical": "Opisometer (Curvimeter / Map Measurer)",
+      "tier": "rare",
+      "aliases": [
+        "opisometer",
+        "curvimeter"
+      ],
+      "detail": "Rolling-wheel mechanical dial measuring curved path lengths directly off maps!"
+    }
+  ]
+}

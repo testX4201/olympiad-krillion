@@ -1,0 +1,337 @@
+{
+  "id": "named-classic-cp-algorithm-paradigm",
+  "title": "Name a classic algorithm design paradigm or problem-solving technique in CS / USACO / IOI",
+  "scopeNote": "Core algorithmic paradigms (e.g. Greedy, Divide and Conquer, Dynamic Programming, Binary Search, Two Pointers, Sliding Window, Prefix Sums, Sweep Line, Meet in the Middle, Mo's Algorithm).",
+  "placeholder": "e.g. Greedy, Divide and Conquer, Dynamic Programming, Binary Search, Two Pointers, Prefix Sums...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Brute Force",
+      "tier": "plankton",
+      "aliases": [
+        "complete search",
+        "exhaustive search"
+      ],
+      "detail": "Check every valid state directly — baseline for small n and stress-testing!"
+    },
+    {
+      "canonical": "Greedy Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "greedy",
+        "exchange argument"
+      ],
+      "detail": "Always pick the locally optimal choice (proven via exchange argument!)!"
+    },
+    {
+      "canonical": "Divide and Conquer",
+      "tier": "plankton",
+      "aliases": [
+        "d&c",
+        "dnc"
+      ],
+      "detail": "Split a problem into halves, solve recursively, and merge in O(n log n)!"
+    },
+    {
+      "canonical": "Dynamic Programming",
+      "tier": "plankton",
+      "aliases": [
+        "dp",
+        "memoization",
+        "tabulation"
+      ],
+      "detail": "Cache overlapping subproblems to turn exponential recursion into polynomial time!"
+    },
+    {
+      "canonical": "Recursion",
+      "tier": "plankton",
+      "aliases": [
+        "recursive",
+        "backtracking"
+      ],
+      "detail": "Solve a problem by reducing it to smaller copies of itself (plus backtracking with pruning!)."
+    },
+    {
+      "canonical": "Binary Search",
+      "tier": "plankton",
+      "aliases": [
+        "binary search on the answer",
+        "bisection"
+      ],
+      "detail": "Halve the search interval each step in O(log n) — turns optimization into yes/no feasibility!"
+    },
+    {
+      "canonical": "Ternary Search",
+      "tier": "too_clever",
+      "aliases": [
+        "unimodal search"
+      ],
+      "detail": "Finds the exact peak or valley of a unimodal function in O(log n)!"
+    },
+    {
+      "canonical": "Two Pointers",
+      "tier": "plankton",
+      "aliases": [
+        "two pointer",
+        "inchworm"
+      ],
+      "detail": "Advance left and right indices monotonically across a sorted array in O(n) total!"
+    },
+    {
+      "canonical": "Sliding Window",
+      "tier": "plankton",
+      "aliases": [
+        "moving window"
+      ],
+      "detail": "Maintain a rolling subarray aggregate in O(1) per shift!"
+    },
+    {
+      "canonical": "Prefix Sums",
+      "tier": "plankton",
+      "aliases": [
+        "prefix sum",
+        "cumulative sum",
+        "2d prefix sums"
+      ],
+      "detail": "Precompute P[i] = a_1 + … + a_i to answer ANY range sum in O(1)!"
+    },
+    {
+      "canonical": "Difference Array",
+      "tier": "too_clever",
+      "aliases": [
+        "range update trick"
+      ],
+      "detail": "Dual of prefix sums: add +v to range [l, r] in O(1) by updating just d[l] and d[r+1]!"
+    },
+    {
+      "canonical": "Sweep Line",
+      "tier": "too_clever",
+      "aliases": [
+        "line sweep",
+        "event sorting"
+      ],
+      "detail": "Sort geometric or interval endpoints and sweep left-to-right maintaining active objects!"
+    },
+    {
+      "canonical": "Coordinate Compression",
+      "tier": "too_clever",
+      "aliases": [
+        "index compression"
+      ],
+      "detail": "Map sparse coordinates up to 10⁹ down to 1..n so Fenwick & Segment Trees fit in memory!"
+    },
+    {
+      "canonical": "Meet in the Middle",
+      "tier": "too_clever",
+      "aliases": [
+        "mitm"
+      ],
+      "detail": "Split n = 40 into two halves of 20 so O(2^n) drops to O(2^{n/2}) = 10⁶!"
+    },
+    {
+      "canonical": "Bitmask DP",
+      "tier": "too_clever",
+      "aliases": [
+        "subset dp",
+        "sos dp"
+      ],
+      "detail": "Encode a subset of ≤ 20 items as a single integer bitmask!"
+    },
+    {
+      "canonical": "Tree DP",
+      "tier": "too_clever",
+      "aliases": [
+        "rerooting dp",
+        "dp on trees"
+      ],
+      "detail": "Compute subtree answers bottom-up (and reroot in O(n) for all-roots queries)!"
+    },
+    {
+      "canonical": "Digit DP",
+      "tier": "schooler",
+      "aliases": [
+        "dp on digits"
+      ],
+      "detail": "Count integers up to 10¹⁸ with digit constraints by building numbers digit by digit!"
+    },
+    {
+      "canonical": "BFS / DFS",
+      "tier": "plankton",
+      "aliases": [
+        "breadth-first search",
+        "depth-first search",
+        "flood fill"
+      ],
+      "detail": "Foundational O(V + E) graph & grid traversal engines!"
+    },
+    {
+      "canonical": "Randomized Algorithm",
+      "tier": "too_clever",
+      "aliases": [
+        "monte carlo",
+        "las vegas",
+        "randomization"
+      ],
+      "detail": "Flip coins to dodge worst-case inputs (QuickSort, Freivalds, Karger Min-Cut)!"
+    },
+    {
+      "canonical": "Amortized Analysis",
+      "tier": "too_clever",
+      "aliases": [
+        "potential method",
+        "monotonic stack"
+      ],
+      "detail": "Prove a sequence of n operations averages O(1) each even if rare steps cost O(n)!"
+    },
+    {
+      "canonical": "Branch and Bound",
+      "tier": "too_clever",
+      "aliases": [
+        "alpha-beta pruning",
+        "a* pruning"
+      ],
+      "detail": "Prune entire search subtrees whenever their optimistic bound cannot beat the best solution found!"
+    },
+    {
+      "canonical": "Square-Root Decomposition",
+      "tier": "schooler",
+      "aliases": [
+        "sqrt decomposition",
+        "mo's algorithm",
+        "batching"
+      ],
+      "detail": "Split n items into √n blocks (or sort offline queries in Mo's order) for O(n√n) magic!"
+    },
+    {
+      "canonical": "Binary Lifting",
+      "tier": "schooler",
+      "aliases": [
+        "sparse table jump",
+        "2^k ancestor"
+      ],
+      "detail": "Precompute 2^k-th ancestors to answer LCA and k-th ancestor queries in O(log n)!"
+    },
+    {
+      "canonical": "Small-to-Large Merging",
+      "tier": "schooler",
+      "aliases": [
+        "dsu on tree",
+        "sack",
+        "weighted union"
+      ],
+      "detail": "Always merge the smaller set into the larger — each element moves at most log n times!"
+    },
+    {
+      "canonical": "Heavy-Light Decomposition",
+      "tier": "schooler",
+      "aliases": [
+        "hld"
+      ],
+      "detail": "Decomposes any tree into O(log n) heavy paths so path queries reduce to Segment Trees!"
+    },
+    {
+      "canonical": "Centroid Decomposition",
+      "tier": "schooler",
+      "aliases": [
+        "tree centroid"
+      ],
+      "detail": "Divide-and-conquer on trees of depth O(log n) — crushes all-pairs path-length counting!"
+    },
+    {
+      "canonical": "Convex Hull Trick",
+      "tier": "rare",
+      "aliases": [
+        "cht",
+        "li chao tree"
+      ],
+      "detail": "Optimizes DP transitions dp[i] = min(m_j x_i + b_j) from O(n²) down to O(n log n) or O(n)!"
+    },
+    {
+      "canonical": "Divide and Conquer DP",
+      "tier": "rare",
+      "aliases": [
+        "knuth optimization",
+        "quadrangle inequality"
+      ],
+      "detail": "Exploits monotonic optimal split points to slash O(kn²) DP down to O(kn log n)!"
+    },
+    {
+      "canonical": "CDQ Divide and Conquer",
+      "tier": "deep_cut",
+      "aliases": [
+        "cdq d&c",
+        "offline 3d dominance"
+      ],
+      "detail": "Solves 3D partial-order & dynamic offline queries by computing left-half contributions to the right half!"
+    },
+    {
+      "canonical": "Aliens Trick",
+      "tier": "krillion",
+      "aliases": [
+        "wqs binary search",
+        "lagrangian relaxation dp"
+      ],
+      "detail": "Binary search on a per-segment Lagrange penalty λ to drop an O(k) DP dimension down to O(n log C) (IOI 2016 Aliens!)!"
+    },
+    {
+      "canonical": "Disjoint Set Union (DSU)",
+      "tier": "plankton",
+      "aliases": [
+        "dsu",
+        "union-find",
+        "union find"
+      ],
+      "detail": "Near-O(1) amortized α(n) connected-component tracking with path compression & union by rank!"
+    },
+    {
+      "canonical": "Divide and Conquer DP Optimization",
+      "tier": "rare",
+      "aliases": [
+        "d&c dp",
+        "divide and conquer dp"
+      ],
+      "detail": "Speeds up O(kn²) DP to O(kn log n) when the optimal split point is monotone!"
+    },
+    {
+      "canonical": "Sum Over Subsets (SOS) DP",
+      "tier": "schooler",
+      "aliases": [
+        "sum over subsets dp",
+        "sos dp"
+      ],
+      "detail": "Computes F[mask] = Σ_{sub ⊆ mask} A[sub] for all 2^n bitmasks in O(n 2^n) time!"
+    },
+    {
+      "canonical": "Parallel Binary Search",
+      "tier": "rare",
+      "aliases": [
+        "pbs"
+      ],
+      "detail": "Answers Q offline threshold queries simultaneously in O((N + Q) log N) via a single divide-and-conquer pass!"
+    },
+    {
+      "canonical": "Slope Trick (Convex Piecewise-Linear DP)",
+      "tier": "rare",
+      "aliases": [
+        "slope trick"
+      ],
+      "detail": "Maintains breakpoints of a convex DP function in two priority queues for O(n log n) transitions!"
+    },
+    {
+      "canonical": "Rerooting Technique (Tree DP Rerooting)",
+      "tier": "schooler",
+      "aliases": [
+        "rerooting",
+        "rerooting technique",
+        "rerooting dp"
+      ],
+      "detail": "Computes tree DP for every node as root in O(n) via one bottom-up and one top-down DFS!"
+    }
+  ],
+  "stripSuffixes": [
+    "algorithm",
+    "trick"
+  ]
+}

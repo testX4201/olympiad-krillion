@@ -1,0 +1,394 @@
+{
+  "id": "named-sequence",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous integer sequence",
+  "scopeNote": "Named integer sequences from combinatorics, number theory, and OEIS.",
+  "placeholder": "e.g. Catalan numbers",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "numbers",
+    "number",
+    "sequence"
+  ],
+  "sourceLabel": "OEIS / Standard mathematics",
+  "answers": [
+    {
+      "canonical": "Fibonacci Sequence",
+      "tier": "plankton",
+      "detail": "1, 1, 2, 3, 5, 8, 13, 21, ...",
+      "aliases": [
+        "Fibonacci",
+        "Fibonacci numbers",
+        "a000045"
+      ]
+    },
+    {
+      "canonical": "Prime Numbers",
+      "tier": "plankton",
+      "detail": "2, 3, 5, 7, 11, 13, 17, ...",
+      "aliases": [
+        "Primes",
+        "a000040"
+      ]
+    },
+    {
+      "canonical": "Triangular Numbers",
+      "tier": "plankton",
+      "detail": "n(n+1)/2: 1, 3, 6, 10, 15, ...",
+      "aliases": [
+        "Triangular",
+        "a000217"
+      ]
+    },
+    {
+      "canonical": "Factorial Numbers",
+      "tier": "plankton",
+      "detail": "n!: 1, 1, 2, 6, 24, 120, ...",
+      "aliases": [
+        "Factorials",
+        "factorial",
+        "a000142"
+      ]
+    },
+    {
+      "canonical": "Catalan Numbers",
+      "tier": "too_clever",
+      "detail": "C_n = C(2n,n)/(n+1): 1, 1, 2, 5, 14, 42, ...",
+      "aliases": [
+        "Catalan",
+        "a000108"
+      ]
+    },
+    {
+      "canonical": "Lucas Numbers",
+      "tier": "too_clever",
+      "detail": "2, 1, 3, 4, 7, 11, 18, ...",
+      "aliases": [
+        "Lucas",
+        "a000032"
+      ]
+    },
+    {
+      "canonical": "Bell Numbers",
+      "tier": "schooler",
+      "detail": "Number of partitions of an n-element set: 1, 1, 2, 5, 15, 52, ...",
+      "aliases": [
+        "Bell",
+        "a000110"
+      ]
+    },
+    {
+      "canonical": "Partition Numbers",
+      "tier": "schooler",
+      "detail": "p(n): 1, 1, 2, 3, 5, 7, 11, 15, ...",
+      "aliases": [
+        "Integer partitions",
+        "partitions",
+        "p(n)",
+        "a000041"
+      ]
+    },
+    {
+      "canonical": "Derangements",
+      "tier": "schooler",
+      "detail": "Subfactorial !n: 1, 0, 1, 2, 9, 44, ...",
+      "aliases": [
+        "Subfactorials",
+        "Derangement numbers",
+        "a000166"
+      ]
+    },
+    {
+      "canonical": "Pell Numbers",
+      "tier": "schooler",
+      "detail": "P_n = 2P_{n-1} + P_{n-2}: 0, 1, 2, 5, 12, 29, ...",
+      "aliases": [
+        "Pell",
+        "a000129"
+      ]
+    },
+    {
+      "canonical": "Stirling Numbers",
+      "tier": "schooler",
+      "detail": "Stirling numbers of the first and second kind.",
+      "aliases": [
+        "Stirling numbers of the second kind",
+        "Stirling numbers of the first kind",
+        "stirling numbers second kind"
+      ]
+    },
+    {
+      "canonical": "Motzkin Numbers",
+      "tier": "rare",
+      "detail": "1, 1, 2, 4, 9, 21, 51, 127, ...",
+      "aliases": [
+        "Motzkin",
+        "a001006"
+      ]
+    },
+    {
+      "canonical": "Recamán's Sequence",
+      "tier": "rare",
+      "detail": "0, 1, 3, 6, 2, 7, 13, 20, 12, ...",
+      "aliases": [
+        "Recaman",
+        "Recaman sequence",
+        "a005132"
+      ]
+    },
+    {
+      "canonical": "Look-and-Say Sequence",
+      "tier": "rare",
+      "detail": "1, 11, 21, 1211, 111221, ...",
+      "aliases": [
+        "Conway's look-and-say",
+        "look and say",
+        "conway sequence",
+        "a005150"
+      ]
+    },
+    {
+      "canonical": "Thue-Morse Sequence",
+      "tier": "rare",
+      "detail": "Binary parity of popcount(n): 0, 1, 1, 0, 1, 0, 0, 1, ...",
+      "aliases": [
+        "Thue-Morse",
+        "Prouhet-Thue-Morse",
+        "a010060"
+      ]
+    },
+    {
+      "canonical": "Padovan Sequence",
+      "tier": "rare",
+      "detail": "P(n) = P(n-2) + P(n-3): 1, 1, 1, 2, 2, 3, 4, 5, ...",
+      "aliases": [
+        "Padovan",
+        "perrin sequence"
+      ]
+    },
+    {
+      "canonical": "Sylvester's Sequence",
+      "tier": "deep_cut",
+      "detail": "a_{n+1} = a_n^2 - a_n + 1: 2, 3, 7, 43, 1807, ...",
+      "aliases": [
+        "Sylvester sequence",
+        "sylvester",
+        "a000058"
+      ]
+    },
+    {
+      "canonical": "Narayana Numbers",
+      "tier": "deep_cut",
+      "detail": "Refinement of Catalan numbers by peaks in Dyck paths.",
+      "aliases": [
+        "Narayana"
+      ]
+    },
+    {
+      "canonical": "Golomb Sequence",
+      "tier": "deep_cut",
+      "detail": "Self-describing non-decreasing sequence: 1, 2, 2, 3, 3, 4, 4, 4, ...",
+      "aliases": [
+        "Golomb"
+      ]
+    },
+    {
+      "canonical": "Schröder Numbers",
+      "tier": "deep_cut",
+      "detail": "1, 2, 6, 22, 90, 394, ... (lattice paths with diagonal steps).",
+      "aliases": [
+        "Super-Catalan",
+        "schroder"
+      ]
+    },
+    {
+      "canonical": "Moser's Circle Sequence",
+      "tier": "krillion",
+      "detail": "1, 2, 4, 8, 16, 31, 57, ... (regions of a circle divided by chords).",
+      "aliases": [
+        "Moser's circle",
+        "Cake numbers",
+        "moser circle",
+        "a000127"
+      ]
+    },
+    {
+      "canonical": "Stern's Diatomic Series",
+      "tier": "krillion",
+      "detail": "Stern-Brocot fusc(n): 0, 1, 1, 2, 1, 3, 2, 3, 1, ...",
+      "aliases": [
+        "Stern diatomic",
+        "fusc"
+      ]
+    },
+    {
+      "canonical": "Hofstadter Q Sequence",
+      "tier": "krillion",
+      "detail": "Q(n) = Q(n - Q(n-1)) + Q(n - Q(n-2)).",
+      "aliases": [
+        "Hofstadter Q",
+        "a005185"
+      ]
+    },
+    {
+      "canonical": "Powers of 2",
+      "tier": "plankton",
+      "detail": "1, 2, 4, 8, 16, 32, 64, ...",
+      "aliases": []
+    },
+    {
+      "canonical": "Van Eck's Sequence",
+      "tier": "rare",
+      "detail": "0, 0, 1, 0, 2, 0, 2, 2, 1, 6, ... (distance to previous occurrence).",
+      "aliases": [
+        "Van Eck",
+        "Van Eck sequence",
+        "a181391"
+      ]
+    },
+    {
+      "canonical": "Kolakoski Sequence",
+      "tier": "deep_cut",
+      "detail": "Self-describing run-length sequence over {1, 2}: 1, 2, 2, 1, 1, 2, 1, ...",
+      "aliases": [
+        "Kolakoski",
+        "a000002"
+      ]
+    },
+    {
+      "canonical": "Square Numbers",
+      "tier": "plankton",
+      "detail": "1, 4, 9, 16, 25, 36, ... (n^2).",
+      "aliases": [
+        "Perfect squares",
+        "squares"
+      ]
+    },
+    {
+      "canonical": "Euler Zigzag Numbers",
+      "tier": "deep_cut",
+      "detail": "Counts alternating permutations (tan x + sec x generating function).",
+      "aliases": [
+        "Up/down numbers",
+        "Alternating permutations"
+      ]
+    },
+    {
+      "canonical": "Powers of Two",
+      "tier": "plankton",
+      "aliases": [
+        "2^n"
+      ],
+      "detail": "1, 2, 4, 8, 16, 32, 64, ..."
+    },
+    {
+      "canonical": "Tribonacci Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "tribonacci",
+        "a000073"
+      ],
+      "detail": "0, 0, 1, 1, 2, 4, 7, 13, 24, 44, ..."
+    },
+    {
+      "canonical": "Mersenne Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "mersenne"
+      ],
+      "detail": "2^n - 1: 1, 3, 7, 15, 31, 63, 127, ..."
+    },
+    {
+      "canonical": "Fermat Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "fermat"
+      ],
+      "detail": "2^{2^n} + 1: 3, 5, 17, 257, 65537, ..."
+    },
+    {
+      "canonical": "Lazy Caterer's Sequence",
+      "tier": "rare",
+      "aliases": [
+        "central polygonal",
+        "a000124"
+      ],
+      "detail": "Max pieces from n straight cuts of a pancake: n(n+1)/2 + 1."
+    },
+    {
+      "canonical": "Stern's Diatomic Sequence",
+      "tier": "krillion",
+      "aliases": [
+        "a002487"
+      ],
+      "detail": "0, 1, 1, 2, 1, 3, 2, 3, 1, 4, ... — adjacent ratios enumerate all positive rationals!"
+    },
+    {
+      "canonical": "Cube Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "perfect cubes"
+      ],
+      "detail": "A000578: 1, 8, 27, 64, 125, …"
+    },
+    {
+      "canonical": "Central Binomial Coefficients",
+      "tier": "schooler",
+      "aliases": [
+        "c(2n, n)"
+      ],
+      "detail": "A000984: 1, 2, 6, 20, 70, 252, 924, …"
+    },
+    {
+      "canonical": "Bernoulli Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "bernoulli sequence"
+      ],
+      "detail": "Govern Faulhaber's power-sum formula and ζ(2n)!"
+    },
+    {
+      "canonical": "Euler Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "zigzag numbers"
+      ],
+      "detail": "A000111: 1, 1, 1, 2, 5, 16, 61, 272, … — counts alternating permutations!"
+    },
+    {
+      "canonical": "Busy Beaver Numbers",
+      "tier": "rare",
+      "aliases": [
+        "bb(n)",
+        "rado sigma function"
+      ],
+      "detail": "A060843: 1, 6, 21, 107, 47176870, … — uncomputable max steps of an n-state halting Turing machine!"
+    },
+    {
+      "canonical": "Golomb's Sequence",
+      "tier": "deep_cut",
+      "aliases": [
+        "silverman sequence"
+      ],
+      "detail": "A001462: 1, 2, 2, 3, 3, 4, 4, 4, 5, … — a(n) is the number of times n appears in the sequence!"
+    },
+    {
+      "canonical": "Eulerian Numbers",
+      "tier": "rare",
+      "aliases": [
+        "eulerian number"
+      ],
+      "detail": "A(n, k) counts permutations of {1..n} with exactly k ascents!"
+    },
+    {
+      "canonical": "Perfect Numbers (6, 28, 496, 8128, …)",
+      "tier": "plankton",
+      "aliases": [
+        "perfect numbers",
+        "perfect number"
+      ],
+      "detail": "Numbers equal to the sum of their proper divisors — even ones are 2^{p-1}(2^p − 1) for Mersenne primes!"
+    }
+  ]
+}

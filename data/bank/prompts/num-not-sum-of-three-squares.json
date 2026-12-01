@@ -1,0 +1,87 @@
+{
+  "id": "num-not-sum-of-three-squares",
+  "title": "Write down a number that is NOT a sum of 3 squares",
+  "scopeNote": "By Legendre's Three-Square Theorem, exactly the numbers of the form 4^a(8b + 7): 7, 15, 23, 28, 31, …",
+  "placeholder": "e.g. 7, 15, 28, 60, 112...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "tierNotes": {
+    "plankton": "7, 15, 23, 31",
+    "too_clever": "other valid n ≤ 100 (e.g. 28, 60, 92)",
+    "schooler": "4^a(8b+7) with a ≥ 1 up to 500 (e.g. 112, 240)",
+    "rare": "n up to 5000",
+    "deep_cut": "n up to 100000",
+    "krillion": "n > 100000"
+  },
+  "answers": [
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Smallest positive integer not a sum of 3 squares (7 ≡ 7 mod 8)."
+    },
+    {
+      "canonical": "15",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "8·1 + 7."
+    },
+    {
+      "canonical": "23",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "8·2 + 7."
+    },
+    {
+      "canonical": "28",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "4 × 7 (first even example!)."
+    },
+    {
+      "canonical": "60",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "4 × 15."
+    },
+    {
+      "canonical": "112",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "16 × 7 = 4² · 7."
+    },
+    {
+      "canonical": "240",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "16 × 15."
+    },
+    {
+      "canonical": "448",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "64 × 7 = 4³ · 7."
+    },
+    {
+      "canonical": "1792",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "256 × 7 = 4⁴ · 7."
+    },
+    {
+      "canonical": "7168",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "1024 × 7 = 4⁵ · 7."
+    },
+    {
+      "canonical": "114688",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "4⁷ · 7."
+    }
+  ],
+  "rule": "not_sum_of_three_squares",
+  "expressions": true
+}

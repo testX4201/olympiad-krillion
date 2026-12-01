@@ -1,0 +1,93 @@
+{
+  "id": "num-pell",
+  "title": "Write down a Pell number (P_n = 2P_{n−1} + P_{n−2})",
+  "scopeNote": "Sequence 1, 2, 5, 12, 29, 70, 169, … arising from √2 convergents and Pell's equation x² − 2y² = ±1.",
+  "placeholder": "e.g. 5, 12, 29, 70, 169...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "tierNotes": {
+    "plankton": "P_1..P_4 (1, 2, 5, 12)",
+    "too_clever": "P_5..P_7 (29, 70, 169)",
+    "schooler": "P_8..P_11 (408..5741)",
+    "rare": "P_12..P_16",
+    "deep_cut": "P_17..P_22",
+    "krillion": "P_23 and beyond"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "P_1 = 1."
+    },
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "P_2 = 2."
+    },
+    {
+      "canonical": "5",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "P_3 = 5."
+    },
+    {
+      "canonical": "12",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "P_4 = 12."
+    },
+    {
+      "canonical": "29",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "P_5 = 29."
+    },
+    {
+      "canonical": "70",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "P_6 = 70."
+    },
+    {
+      "canonical": "169",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "P_7 = 169 = 13² (only nontrivial square Pell number!)."
+    },
+    {
+      "canonical": "408",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "P_8 = 408."
+    },
+    {
+      "canonical": "985",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "P_9 = 985."
+    },
+    {
+      "canonical": "13860",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "P_12 = 13860."
+    },
+    {
+      "canonical": "1136689",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "P_17 = 1136689."
+    },
+    {
+      "canonical": "225058681",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "P_23 = 225058681."
+    }
+  ],
+  "rule": "pell",
+  "expressions": true
+}

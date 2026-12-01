@@ -1,0 +1,87 @@
+{
+  "id": "num-centered-pentagonal",
+  "title": "Write down a centered pentagonal number (5k² + 5k + 2)/2",
+  "scopeNote": "1, 6, 16, 31, 51, 76, 106, 141, 181, 226, … — concentric pentagonal layers around a central dot!",
+  "placeholder": "e.g. 1, 6, 16, 31, 51, 76, 106...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "centered_pentagonal",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 5 (1, 6, 16, 31, 51, 76)",
+    "too_clever": "6 ≤ k ≤ 12 (106..391)",
+    "schooler": "13 ≤ k ≤ 30",
+    "rare": "31 ≤ k ≤ 100",
+    "deep_cut": "101 ≤ k ≤ 500",
+    "krillion": "k > 500"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 0."
+    },
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 1."
+    },
+    {
+      "canonical": "16",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 2 (= 4²)."
+    },
+    {
+      "canonical": "31",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 3 (Mersenne prime!)."
+    },
+    {
+      "canonical": "51",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 4."
+    },
+    {
+      "canonical": "76",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 5 (automorphic!)."
+    },
+    {
+      "canonical": "106",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "k = 6."
+    },
+    {
+      "canonical": "1051",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "k = 20."
+    },
+    {
+      "canonical": "25251",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "k = 100."
+    },
+    {
+      "canonical": "626251",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "k = 500."
+    },
+    {
+      "canonical": "2502501",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "k = 1000."
+    }
+  ]
+}

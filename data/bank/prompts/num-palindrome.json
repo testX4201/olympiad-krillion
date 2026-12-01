@@ -1,0 +1,77 @@
+{
+  "id": "num-palindrome",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a palindromic positive integer",
+  "scopeNote": "A positive integer whose base-10 digits read the same forwards and backwards (11, 121, 12321, ...).",
+  "placeholder": "e.g. 12321",
+  "matchMode": "number",
+  "rule": "palindrome",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "1-2 digits",
+    "too_clever": "3 digits",
+    "schooler": "4-5 digits",
+    "rare": "6-8 digits",
+    "deep_cut": "9-12 digits",
+    "krillion": "13+ digits"
+  },
+  "sourceLabel": "Number Theory (verified live)",
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "1-digit"
+    },
+    {
+      "canonical": "11",
+      "tier": "plankton",
+      "detail": "2-digit"
+    },
+    {
+      "canonical": "99",
+      "tier": "plankton",
+      "detail": "2-digit"
+    },
+    {
+      "canonical": "101",
+      "tier": "too_clever",
+      "detail": "3-digit"
+    },
+    {
+      "canonical": "121",
+      "tier": "too_clever",
+      "detail": "3-digit"
+    },
+    {
+      "canonical": "1221",
+      "tier": "schooler",
+      "detail": "4-digit"
+    },
+    {
+      "canonical": "12321",
+      "tier": "schooler",
+      "detail": "5-digit"
+    },
+    {
+      "canonical": "123321",
+      "tier": "rare",
+      "detail": "6-digit"
+    },
+    {
+      "canonical": "1234321",
+      "tier": "rare",
+      "detail": "7-digit"
+    },
+    {
+      "canonical": "123454321",
+      "tier": "deep_cut",
+      "detail": "9-digit"
+    },
+    {
+      "canonical": "1234567654321",
+      "tier": "krillion",
+      "detail": "13-digit"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "num-forty-eight-divisors",
+  "title": "Write down a positive integer with exactly 48 positive divisors",
+  "scopeNote": "Smallest is 2520 = lcm(1, 2, …, 10) = 2³ × 3² × 5 × 7! Others: 3360, 3960, 4320, 4680, …",
+  "placeholder": "e.g. 2520, 3360, 3960, 4320, 4680...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "forty_eight_divisors",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "n ≤ 6000 (2520 = lcm(1..10), 3360, 3960, 4320, 4680)",
+    "too_clever": "6001..30000",
+    "schooler": "30001..300000",
+    "rare": "300001..3000000",
+    "deep_cut": "3000001..50000000",
+    "krillion": "n > 50000000 (includes 2⁴⁷!)"
+  },
+  "answers": [
+    {
+      "canonical": "2520",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2³ × 3² × 5 × 7 = lcm(1..10) — smallest integer with 48 divisors!"
+    },
+    {
+      "canonical": "3360",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ × 3 × 5 × 7."
+    },
+    {
+      "canonical": "3960",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2³ × 3² × 5 × 11."
+    },
+    {
+      "canonical": "4320",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ × 3³ × 5."
+    },
+    {
+      "canonical": "4680",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2³ × 3² × 5 × 13."
+    },
+    {
+      "canonical": "6120",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2³ × 3² × 5 × 17."
+    },
+    {
+      "canonical": "43008",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2¹¹ × 3 × 7."
+    },
+    {
+      "canonical": "819200",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2¹⁵ × 5²."
+    },
+    {
+      "canonical": "25165824",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2²³ × 3."
+    },
+    {
+      "canonical": "140737488355328",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "2⁴⁷ (smallest prime 47th power!)."
+    }
+  ]
+}

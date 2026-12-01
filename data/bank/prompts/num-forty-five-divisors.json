@@ -1,0 +1,81 @@
+{
+  "id": "num-forty-five-divisors",
+  "title": "Write down a positive integer with exactly 45 positive divisors (always a square!)",
+  "scopeNote": "Every integer with 45 divisors is a PERFECT SQUARE! Smallest is 3600 = 60² (seconds in 1 hour!), then 7056 (= 84²), 8100 (= 90²), 15876 (= 126²), …",
+  "placeholder": "e.g. 3600, 7056, 8100, 15876, 17424...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "forty_five_divisors",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "n ≤ 20000 (3600 = 60², 7056 = 84², 8100 = 90², 15876 = 126², 17424 = 132²)",
+    "too_clever": "20001..100000",
+    "schooler": "100001..1000000",
+    "rare": "1000001..10000000",
+    "deep_cut": "10000001..200000000",
+    "krillion": "n > 200000000"
+  },
+  "answers": [
+    {
+      "canonical": "3600",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁴ × 3² × 5² = 60² (exact seconds in 1 hour — smallest integer with 45 divisors!)."
+    },
+    {
+      "canonical": "7056",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁴ × 3² × 7² = 84²."
+    },
+    {
+      "canonical": "8100",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 3⁴ × 5² = 90²."
+    },
+    {
+      "canonical": "15876",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² × 3⁴ × 7² = 126²."
+    },
+    {
+      "canonical": "17424",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁴ × 3² × 11² = 132²."
+    },
+    {
+      "canonical": "20736",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2⁸ × 3⁴ = 144² (one gross squared!)."
+    },
+    {
+      "canonical": "147456",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2¹⁴ × 3² = 384² (15 × 3 = 45 divisors!)."
+    },
+    {
+      "canonical": "1982464",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2¹⁴ × 11² = 1408²."
+    },
+    {
+      "canonical": "22429696",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2¹⁴ × 37² = 4736²."
+    },
+    {
+      "canonical": "167133184",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "2¹⁴ × 101² = 12928² (15 × 3 = 45 divisors!)."
+    }
+  ]
+}

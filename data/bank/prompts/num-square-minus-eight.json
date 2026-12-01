@@ -1,0 +1,81 @@
+{
+  "id": "num-square-minus-eight",
+  "title": "Write down a number of the form k² − 8 (k ≥ 3)",
+  "scopeNote": "1, 8, 17, 28, 41, 56, 73, 92, 113, … — every odd prime factor is ≡ ±1 (mod 8)!",
+  "placeholder": "e.g. 1, 8, 17, 28, 41, 56, 73, 92...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "square_minus_eight",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 10 (1..92)",
+    "too_clever": "11 ≤ k ≤ 25",
+    "schooler": "26 ≤ k ≤ 100",
+    "rare": "101 ≤ k ≤ 1000",
+    "deep_cut": "1001 ≤ k ≤ 10000",
+    "krillion": "k > 10000"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3² − 8."
+    },
+    {
+      "canonical": "17",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5² − 8 (prime ≡ 1 mod 8!)."
+    },
+    {
+      "canonical": "41",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "7² − 8 (prime ≡ 1 mod 8!)."
+    },
+    {
+      "canonical": "73",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "9² − 8 (prime ≡ 1 mod 8!)."
+    },
+    {
+      "canonical": "92",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "10² − 8."
+    },
+    {
+      "canonical": "392",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "20² − 8."
+    },
+    {
+      "canonical": "2492",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "50² − 8."
+    },
+    {
+      "canonical": "159992",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "400² − 8."
+    },
+    {
+      "canonical": "3999992",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2000² − 8."
+    },
+    {
+      "canonical": "9999999992",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "100000² − 8."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "num-power-of-eight",
+  "title": "Write down a positive power of 8 (8^k)",
+  "scopeNote": "1, 8, 64, 512, 4096, 32768, 262144, … — every power of 8 is both a power of 2 and a perfect cube! Expressions like 8^10 work too!",
+  "placeholder": "e.g. 8, 64, 512, 4096, 32768...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "power_of_eight",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "8^0..8^4 (1..4096)",
+    "too_clever": "8^5..8^7 (32768..2097152)",
+    "schooler": "8^8..8^11",
+    "rare": "8^12..8^16",
+    "deep_cut": "8^17..8^24",
+    "krillion": "8^25 or larger"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "8^0."
+    },
+    {
+      "canonical": "8",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "8^1 = 2^3."
+    },
+    {
+      "canonical": "64",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "8^2 = 2^6 = 4^3."
+    },
+    {
+      "canonical": "512",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "8^3 = 2^9."
+    },
+    {
+      "canonical": "4096",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "8^4 = 2^12."
+    },
+    {
+      "canonical": "32768",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "8^5 = 2^15."
+    },
+    {
+      "canonical": "262144",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "8^6 = 2^18."
+    },
+    {
+      "canonical": "16777216",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "8^8 = 2^24."
+    },
+    {
+      "canonical": "68719476736",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "8^12 = 2^36."
+    },
+    {
+      "canonical": "2251799813685248",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "8^17 = 2^51."
+    },
+    {
+      "canonical": "37778931862957161709568",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "8^25 = 2^75."
+    }
+  ]
+}

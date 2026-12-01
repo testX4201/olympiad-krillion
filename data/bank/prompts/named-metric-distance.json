@@ -1,0 +1,240 @@
+{
+  "id": "named-metric-distance",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named distance, metric, or divergence in math/CS",
+  "scopeNote": "Distance functions and metrics (Euclidean, Manhattan, Chebyshev, Hamming, Levenshtein, Hausdorff, Wasserstein, p-adic, etc.).",
+  "placeholder": "e.g. Manhattan distance or Hamming distance",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "distance",
+    "metric",
+    "divergence"
+  ],
+  "sourceLabel": "Metric Spaces & Data Science",
+  "answers": [
+    {
+      "canonical": "Euclidean Distance",
+      "tier": "plankton",
+      "detail": "Standard straight-line L_2 distance sqrt(sum (x_i - y_i)^2).",
+      "aliases": [
+        "L2 distance",
+        "L2"
+      ]
+    },
+    {
+      "canonical": "Manhattan Distance",
+      "tier": "plankton",
+      "detail": "Taxicab / L_1 grid distance sum |x_i - y_i|.",
+      "aliases": [
+        "Taxicab distance",
+        "L1 distance",
+        "L1",
+        "Taxicab"
+      ]
+    },
+    {
+      "canonical": "Hamming Distance",
+      "tier": "too_clever",
+      "detail": "Number of positions at which two equal-length strings differ.",
+      "aliases": []
+    },
+    {
+      "canonical": "Chebyshev Distance",
+      "tier": "too_clever",
+      "detail": "L_infinity chessboard king-move distance max |x_i - y_i|.",
+      "aliases": [
+        "L_infinity",
+        "Chessboard distance"
+      ]
+    },
+    {
+      "canonical": "Cosine Distance",
+      "tier": "too_clever",
+      "detail": "1 - cos(theta) measuring angular separation between vectors.",
+      "aliases": [
+        "Cosine similarity"
+      ]
+    },
+    {
+      "canonical": "Levenshtein Distance",
+      "tier": "schooler",
+      "detail": "Minimum single-character insertions, deletions, and substitutions between strings.",
+      "aliases": [
+        "Edit distance"
+      ]
+    },
+    {
+      "canonical": "Minkowski Distance",
+      "tier": "schooler",
+      "detail": "L_p norm distance (sum |x_i - y_i|^p)^{1/p} generalizing Manhattan and Euclidean.",
+      "aliases": [
+        "Lp distance"
+      ]
+    },
+    {
+      "canonical": "Great-Circle Distance",
+      "tier": "schooler",
+      "detail": "Shortest distance between two points on a sphere.",
+      "aliases": [
+        "Spherical distance",
+        "Haversine distance"
+      ]
+    },
+    {
+      "canonical": "Geodesic Distance",
+      "tier": "schooler",
+      "detail": "Shortest path length along a curved surface or Riemannian manifold.",
+      "aliases": []
+    },
+    {
+      "canonical": "Graph Distance",
+      "tier": "schooler",
+      "detail": "Length of the shortest path between two vertices in a graph.",
+      "aliases": []
+    },
+    {
+      "canonical": "Jaccard Distance",
+      "tier": "schooler",
+      "detail": "1 - |A cap B| / |A cup B| comparing two sets.",
+      "aliases": []
+    },
+    {
+      "canonical": "Discrete Metric",
+      "tier": "rare",
+      "detail": "d(x, y) = 0 if x = y, else 1.",
+      "aliases": []
+    },
+    {
+      "canonical": "Hausdorff Distance",
+      "tier": "rare",
+      "detail": "Distance between two nonempty compact subsets of a metric space.",
+      "aliases": []
+    },
+    {
+      "canonical": "Mahalanobis Distance",
+      "tier": "rare",
+      "detail": "Covariance-normalized distance sqrt((x-y)^T Sigma^{-1} (x-y)).",
+      "aliases": []
+    },
+    {
+      "canonical": "KL Divergence",
+      "tier": "rare",
+      "detail": "Kullback-Leibler relative entropy D_{KL}(P || Q) between probability distributions.",
+      "aliases": [
+        "Kullback-Leibler",
+        "Relative entropy"
+      ]
+    },
+    {
+      "canonical": "p-adic Metric",
+      "tier": "rare",
+      "detail": "Ultrametric where numbers divisible by high powers of p are close.",
+      "aliases": [
+        "p-adic"
+      ]
+    },
+    {
+      "canonical": "Wasserstein Distance",
+      "tier": "deep_cut",
+      "detail": "Optimal-transport Earth Mover's Distance between probability measures.",
+      "aliases": [
+        "Earth mover's distance",
+        "EMD"
+      ]
+    },
+    {
+      "canonical": "Total Variation Distance",
+      "tier": "deep_cut",
+      "detail": "Maximum difference in probabilities assigned to any event: (1/2) sum |P(x) - Q(x)|.",
+      "aliases": []
+    },
+    {
+      "canonical": "Hellinger Distance",
+      "tier": "deep_cut",
+      "detail": "Symmetric probability metric bounded in [0, 1].",
+      "aliases": []
+    },
+    {
+      "canonical": "Hyperbolic Distance",
+      "tier": "deep_cut",
+      "detail": "Poincaré disk / upper half-plane metric of constant curvature -1.",
+      "aliases": []
+    },
+    {
+      "canonical": "Jensen-Shannon Divergence",
+      "tier": "deep_cut",
+      "detail": "Symmetrized, smoothed version of KL divergence.",
+      "aliases": []
+    },
+    {
+      "canonical": "Gromov-Hausdorff Distance",
+      "tier": "krillion",
+      "detail": "Measures how far two compact metric spaces are from being isometric.",
+      "aliases": []
+    },
+    {
+      "canonical": "Fréchet Distance",
+      "tier": "krillion",
+      "detail": "Dog-walking distance between two parameterized curves.",
+      "aliases": []
+    },
+    {
+      "canonical": "Bhattacharyya Distance",
+      "tier": "krillion",
+      "detail": "-ln(sum sqrt(p_i q_i)) measuring overlap of two distributions.",
+      "aliases": []
+    },
+    {
+      "canonical": "Kullback-Leibler Divergence",
+      "tier": "schooler",
+      "aliases": [
+        "kl divergence",
+        "relative entropy"
+      ],
+      "detail": "Information-theoretic measure D_KL(P || Q) = ∑ P(x) log(P(x)/Q(x))."
+    },
+    {
+      "canonical": "Haversine Distance (Great-Circle)",
+      "tier": "too_clever",
+      "aliases": [
+        "haversine"
+      ],
+      "detail": "Shortest surface distance between two latitude/longitude points on a sphere!"
+    },
+    {
+      "canonical": "Damerau-Levenshtein Distance",
+      "tier": "too_clever",
+      "aliases": [
+        "optimal string alignment"
+      ],
+      "detail": "Edit distance counting insertions, deletions, substitutions, AND adjacent transpositions (used in Krillion's own matcher!)!"
+    },
+    {
+      "canonical": "Lévy–Prokhorov Metric (Prokhorov Metric)",
+      "tier": "deep_cut",
+      "aliases": [
+        "prokhorov metric",
+        "levy-prokhorov metric"
+      ],
+      "detail": "Metrizes weak convergence of probability measures on a separable metric space!"
+    },
+    {
+      "canonical": "Rényi Divergence",
+      "tier": "rare",
+      "aliases": [
+        "renyi divergence"
+      ],
+      "detail": "Order-α family generalizing KL divergence (α → 1) and Bhattacharyya distance!"
+    },
+    {
+      "canonical": "Sørensen–Dice Distance (Dice Dissimilarity)",
+      "tier": "schooler",
+      "aliases": [
+        "sorensen-dice distance",
+        "dice distance"
+      ],
+      "detail": "1 − 2|A ∩ B|/(|A| + |B|) — sister to Jaccard distance!"
+    }
+  ]
+}

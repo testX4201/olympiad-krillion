@@ -1,0 +1,402 @@
+{
+  "id": "named-complex-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a concept or theorem about complex numbers / complex analysis",
+  "scopeNote": "Complex numbers in olympiads and analysis (complex conjugate, modulus, roots of unity, Euler's formula, Residue theorem, Cauchy-Riemann, etc.).",
+  "placeholder": "e.g. Roots of unity or Residue theorem",
+  "matchMode": "text",
+  "sourceLabel": "Complex Numbers & Analysis",
+  "answers": [
+    {
+      "canonical": "Complex Conjugate",
+      "tier": "plankton",
+      "detail": "z bar = a - bi reflecting across the real axis.",
+      "aliases": [
+        "Conjugate",
+        "z bar"
+      ]
+    },
+    {
+      "canonical": "Modulus",
+      "tier": "plankton",
+      "detail": "|a + bi| = sqrt(a^2 + b^2).",
+      "aliases": [
+        "Absolute value",
+        "|z|",
+        "magnitude"
+      ]
+    },
+    {
+      "canonical": "Argument",
+      "tier": "plankton",
+      "detail": "Angle arg(z) measured counterclockwise from the positive real axis.",
+      "aliases": [
+        "arg(z)",
+        "phase angle"
+      ]
+    },
+    {
+      "canonical": "Imaginary Unit",
+      "tier": "plankton",
+      "detail": "i satisfying i^2 = -1.",
+      "aliases": [
+        "i",
+        "sqrt(-1)"
+      ]
+    },
+    {
+      "canonical": "Roots of Unity",
+      "tier": "too_clever",
+      "detail": "Complex solutions to z^n = 1 forming a regular n-gon on the unit circle.",
+      "aliases": [
+        "nth roots of unity",
+        "primitive root of unity"
+      ]
+    },
+    {
+      "canonical": "Polar Form",
+      "tier": "too_clever",
+      "detail": "z = r(cos theta + i sin theta) = r e^{i theta}.",
+      "aliases": [
+        "cis",
+        "trigonometric form",
+        "cis form",
+        "exponential form"
+      ]
+    },
+    {
+      "canonical": "Argand Diagram",
+      "tier": "too_clever",
+      "detail": "Geometric representation of complex numbers in the 2D plane.",
+      "aliases": [
+        "Complex plane",
+        "gaussian plane"
+      ]
+    },
+    {
+      "canonical": "Fundamental Theorem of Algebra",
+      "tier": "too_clever",
+      "detail": "Every nonconstant complex polynomial has a complex root.",
+      "aliases": [
+        "FTA"
+      ]
+    },
+    {
+      "canonical": "Möbius Transformation",
+      "tier": "schooler",
+      "detail": "f(z) = (az + b)/(cz + d) mapping circles and lines to circles and lines.",
+      "aliases": [
+        "Linear fractional transformation",
+        "fractional linear transformation",
+        "mobius map"
+      ]
+    },
+    {
+      "canonical": "Riemann Sphere",
+      "tier": "schooler",
+      "detail": "Extended complex plane C U {infinity} identified with S^2.",
+      "aliases": [
+        "extended complex plane",
+        "point at infinity"
+      ]
+    },
+    {
+      "canonical": "Cauchy-Riemann Equations",
+      "tier": "schooler",
+      "detail": "u_x = v_y and u_y = -v_x characterizing holomorphic functions.",
+      "aliases": [
+        "Cauchy-Riemann",
+        "holomorphic",
+        "analytic function",
+        "cr equations"
+      ]
+    },
+    {
+      "canonical": "Contour Integral",
+      "tier": "schooler",
+      "detail": "Line integral of a complex function along a curve in C.",
+      "aliases": []
+    },
+    {
+      "canonical": "Residue Theorem",
+      "tier": "schooler",
+      "detail": "Evaluates closed contour integrals as 2 pi i times the sum of enclosed residues.",
+      "aliases": [
+        "Cauchy's residue theorem",
+        "cauchy integral formula",
+        "contour integration"
+      ]
+    },
+    {
+      "canonical": "Cauchy's Integral Formula",
+      "tier": "rare",
+      "detail": "f(a) = (1 / 2 pi i) oint f(z)/(z - a) dz.",
+      "aliases": []
+    },
+    {
+      "canonical": "Liouville's Theorem",
+      "tier": "rare",
+      "detail": "Every bounded entire function is constant.",
+      "aliases": []
+    },
+    {
+      "canonical": "Laurent Series",
+      "tier": "rare",
+      "detail": "Power series with both positive and negative powers around a singularity.",
+      "aliases": []
+    },
+    {
+      "canonical": "Conformal Map",
+      "tier": "rare",
+      "detail": "Angle-preserving holomorphic map with nonzero derivative.",
+      "aliases": [
+        "Conformal mapping"
+      ]
+    },
+    {
+      "canonical": "Winding Number",
+      "tier": "rare",
+      "detail": "Integer count of how many times a closed curve wraps around a point.",
+      "aliases": []
+    },
+    {
+      "canonical": "Maximum Modulus Principle",
+      "tier": "deep_cut",
+      "detail": "A nonconstant holomorphic function cannot attain a local max of |f| in the interior.",
+      "aliases": [
+        "mmp"
+      ]
+    },
+    {
+      "canonical": "Rouché's Theorem",
+      "tier": "deep_cut",
+      "detail": "Counts zeros inside a contour by comparing |f| and |g| on the boundary.",
+      "aliases": [
+        "dog walking theorem"
+      ]
+    },
+    {
+      "canonical": "Analytic Continuation",
+      "tier": "deep_cut",
+      "detail": "Extending a holomorphic function uniquely beyond its original domain.",
+      "aliases": []
+    },
+    {
+      "canonical": "Identity Theorem",
+      "tier": "deep_cut",
+      "detail": "Two holomorphic functions agreeing on a set with an accumulation point are identical.",
+      "aliases": []
+    },
+    {
+      "canonical": "Riemann Mapping Theorem",
+      "tier": "krillion",
+      "detail": "Every nonempty simply connected proper open subset of C is biholomorphic to the unit disk.",
+      "aliases": []
+    },
+    {
+      "canonical": "Picard's Great Theorem",
+      "tier": "krillion",
+      "detail": "Near an essential singularity, f takes every complex value infinitely often with at most one exception.",
+      "aliases": [
+        "Picard's theorem"
+      ]
+    },
+    {
+      "canonical": "Schwarz Lemma",
+      "tier": "krillion",
+      "detail": "Self-maps of the unit disk fixing 0 satisfy |f(z)| <= |z| and |f'(0)| <= 1.",
+      "aliases": []
+    },
+    {
+      "canonical": "Euler's Formula",
+      "tier": "plankton",
+      "detail": "e^{i theta} = cos theta + i sin theta (and e^{i pi} + 1 = 0).",
+      "aliases": [
+        "euler's identity",
+        "e^(i pi) + 1 = 0"
+      ]
+    },
+    {
+      "canonical": "De Moivre's Theorem",
+      "tier": "too_clever",
+      "detail": "(cos theta + i sin theta)^n = cos(n theta) + i sin(n theta).",
+      "aliases": [
+        "De Moivre's formula",
+        "de moivre"
+      ]
+    },
+    {
+      "canonical": "Triangle Inequality",
+      "tier": "plankton",
+      "detail": "|z + w| <= |z| + |w| in the complex plane.",
+      "aliases": [
+        "|z + w| <= |z| + |w|"
+      ]
+    },
+    {
+      "canonical": "Cauchy's Integral Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy integral theorem",
+        "cauchy-goursat theorem"
+      ],
+      "detail": "Contour integral of a holomorphic function over a closed loop in a simply connected domain is 0."
+    },
+    {
+      "canonical": "Argument Principle",
+      "tier": "rare",
+      "aliases": [
+        "cauchy's argument principle"
+      ],
+      "detail": "Winding number of f(z) around 0 equals zeros minus poles inside the contour."
+    },
+    {
+      "canonical": "Real Part",
+      "tier": "plankton",
+      "aliases": [
+        "re(z)"
+      ],
+      "detail": "Re(z) = (z + z̄)/2."
+    },
+    {
+      "canonical": "Imaginary Part",
+      "tier": "plankton",
+      "aliases": [
+        "im(z)"
+      ],
+      "detail": "Im(z) = (z − z̄)/(2i)."
+    },
+    {
+      "canonical": "Unit Circle",
+      "tier": "plankton",
+      "aliases": [
+        "|z| = 1"
+      ],
+      "detail": "On the unit circle, z̄ = 1/z — the superpower behind olympiad complex bash!"
+    },
+    {
+      "canonical": "Conjugate Root Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "complex conjugate roots"
+      ],
+      "detail": "Non-real roots of real polynomials come in conjugate pairs z and z̄."
+    },
+    {
+      "canonical": "Gaussian Integer",
+      "tier": "too_clever",
+      "aliases": [
+        "z[i]",
+        "gaussian primes"
+      ],
+      "detail": "Complex numbers a + bi with integer a, b — forms a unique factorization domain!"
+    },
+    {
+      "canonical": "Parallelogram Law",
+      "tier": "too_clever",
+      "aliases": [
+        "|z+w|^2 + |z-w|^2 = 2(|z|^2+|w|^2)"
+      ],
+      "detail": "|z + w|² + |z − w|² = 2(|z|² + |w|²)."
+    },
+    {
+      "canonical": "Complex Bash",
+      "tier": "schooler",
+      "aliases": [
+        "unit circle bash"
+      ],
+      "detail": "Put (ABC) on the unit circle: orthocenter is a + b + c, nine-point center is (a+b+c)/2!"
+    },
+    {
+      "canonical": "Mandelbrot Set",
+      "tier": "too_clever",
+      "aliases": [
+        "julia set"
+      ],
+      "detail": "Parameters c ∈ C where z_{n+1} = z_n² + c stays bounded!"
+    },
+    {
+      "canonical": "Complex Cross-Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "concyclic criterion"
+      ],
+      "detail": "Four points a, b, c, d are concyclic or collinear iff (a−c)(b−d)/((a−d)(b−c)) is REAL!"
+    },
+    {
+      "canonical": "Quaternion",
+      "tier": "too_clever",
+      "aliases": [
+        "hamilton quaternions"
+      ],
+      "detail": "4D non-commutative extension a + bi + cj + dk with i² = j² = k² = ijk = −1."
+    },
+    {
+      "canonical": "Spiral Similarity",
+      "tier": "schooler",
+      "aliases": [
+        "complex multiplication rotation"
+      ],
+      "detail": "Multiplying by r e^{iθ} simultaneously rotates by θ and scales by r!"
+    },
+    {
+      "canonical": "Eisenstein Integer",
+      "tier": "rare",
+      "aliases": [
+        "z[omega]"
+      ],
+      "detail": "a + bω where ω = e^{2πi/3} — triangular lattice UFD that proves Fermat's Last Theorem for n = 3!"
+    },
+    {
+      "canonical": "Casorati-Weierstrass Theorem",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Near an essential singularity, a holomorphic function hits EVERY complex value (except at most one!) infinitely often!"
+    },
+    {
+      "canonical": "Gauss–Lucas Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "gauss lucas theorem",
+        "gauss-lucas theorem"
+      ],
+      "detail": "All roots of P'(z) lie inside the convex hull of the roots of P(z) in ℂ!"
+    },
+    {
+      "canonical": "Marden's Theorem (Steiner Inellipse)",
+      "tier": "deep_cut",
+      "aliases": [
+        "marden's theorem",
+        "marden theorem"
+      ],
+      "detail": "The roots of a cubic's derivative P'(z) are the exact foci of the Steiner inellipse of its root triangle!"
+    },
+    {
+      "canonical": "Poisson Integral Formula",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Reconstructs any harmonic function inside the unit disk from its boundary values!"
+    },
+    {
+      "canonical": "Jensen's Formula (Complex Analysis)",
+      "tier": "deep_cut",
+      "aliases": [
+        "jensen's formula",
+        "jensen formula"
+      ],
+      "detail": "Links the average of log|f| on a circle to the moduli of its zeros inside the disk!"
+    },
+    {
+      "canonical": "Schwarz Reflection Principle",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Holomorphic function real on the real axis extends analytically by f(z̄) = f(z)̄!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "formula",
+    "principle"
+  ]
+}

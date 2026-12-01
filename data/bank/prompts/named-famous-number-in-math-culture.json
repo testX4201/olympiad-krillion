@@ -1,0 +1,350 @@
+{
+  "id": "named-famous-number-in-math-culture",
+  "title": "Name a famous integer in math or olympiad lore (by number or nickname)",
+  "scopeNote": "Type the number (e.g. 1729, 6174, 42, 57, 561, 142857) or its nickname (e.g. Taxicab Number, Kaprekar's Constant, Grothendieck Prime).",
+  "placeholder": "e.g. 1729, 6174, 42, 57, 561, 142857...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "1729",
+      "tier": "plankton",
+      "aliases": [
+        "taxicab number",
+        "hardy-ramanujan number",
+        "1729 taxicab",
+        "1729 taxicab number"
+      ],
+      "detail": "Smallest positive integer expressible as a sum of two positive cubes in TWO ways: 1³+12³ = 9³+10³!"
+    },
+    {
+      "canonical": "42",
+      "tier": "plankton",
+      "aliases": [
+        "imo perfect score",
+        "answer to life the universe and everything",
+        "42 imo perfect score"
+      ],
+      "detail": "Perfect score on the IMO (6 × 7 = 42) and Hitchhiker's Guide to the Galaxy!"
+    },
+    {
+      "canonical": "6174",
+      "tier": "plankton",
+      "aliases": [
+        "kaprekar's constant",
+        "kaprekar constant",
+        "6174 kaprekar",
+        "6174 kaprekar constant"
+      ],
+      "detail": "Every 4-digit number (not all equal digits) reaches 6174 in at most 7 steps of descending − ascending!"
+    },
+    {
+      "canonical": "57",
+      "tier": "too_clever",
+      "aliases": [
+        "grothendieck prime",
+        "57 grothendieck prime"
+      ],
+      "detail": "Infamous 'prime' Alexander Grothendieck named on the spot during a lecture (actually 3 × 19)!"
+    },
+    {
+      "canonical": "137",
+      "tier": "too_clever",
+      "aliases": [
+        "fine structure constant",
+        "1/137"
+      ],
+      "detail": "Inverse fine-structure constant in physics (and 33rd prime!)."
+    },
+    {
+      "canonical": "561",
+      "tier": "too_clever",
+      "aliases": [
+        "smallest carmichael number",
+        "561 carmichael number",
+        "carmichael number"
+      ],
+      "detail": "3 × 11 × 17 — smallest composite number fooling Fermat's Little Theorem for every coprime base!"
+    },
+    {
+      "canonical": "163",
+      "tier": "schooler",
+      "aliases": [
+        "largest heegner number",
+        "ramanujan constant 163",
+        "163 heegner number",
+        "heegner number"
+      ],
+      "detail": "Largest Heegner number — makes e^{π√163} = 262537412640768743.99999999999925… eerily close to an integer!"
+    },
+    {
+      "canonical": "142857",
+      "tier": "too_clever",
+      "aliases": [
+        "cyclic number",
+        "1/7 repeating block",
+        "142857 cyclic number"
+      ],
+      "detail": "Multiply by 2, 3, 4, 5, or 6 and you get the EXACT same 6 digits cyclically permuted (×7 = 999999!)!"
+    },
+    {
+      "canonical": "1089",
+      "tier": "plankton",
+      "aliases": [
+        "1089 trick",
+        "1089 magic number"
+      ],
+      "detail": "Take any 3-digit number (a > c), subtract its reverse, add the result's reverse — ALWAYS 1089!"
+    },
+    {
+      "canonical": "2520",
+      "tier": "plankton",
+      "aliases": [
+        "lcm of 1 to 10"
+      ],
+      "detail": "Smallest positive integer divisible by EVERY integer from 1 through 10!"
+    },
+    {
+      "canonical": "5040",
+      "tier": "too_clever",
+      "aliases": [
+        "7!",
+        "plato's number"
+      ],
+      "detail": "7! = 5040 has 60 divisors — Plato's ideal number of citizens in his Laws!"
+    },
+    {
+      "canonical": "65537",
+      "tier": "too_clever",
+      "aliases": [
+        "largest known fermat prime",
+        "f4",
+        "65537 fermat prime"
+      ],
+      "detail": "2^{16} + 1 — largest known Fermat prime (and 65537-gon is constructible with compass & straightedge!)."
+    },
+    {
+      "canonical": "1001",
+      "tier": "plankton",
+      "aliases": [
+        "7 x 11 x 13",
+        "scheherazade number"
+      ],
+      "detail": "7 × 11 × 13 — why abcabc is always divisible by 7, 11, and 13!"
+    },
+    {
+      "canonical": "153",
+      "tier": "too_clever",
+      "aliases": [
+        "narcissistic 153",
+        "1^3+5^3+3^3"
+      ],
+      "detail": "1³ + 5³ + 3³ = 153 = 1! + 2! + 3! + 4! + 5! = T_{17}!"
+    },
+    {
+      "canonical": "365",
+      "tier": "plankton",
+      "aliases": [
+        "days in a year",
+        "10^2+11^2+12^2"
+      ],
+      "detail": "10² + 11² + 12² = 13² + 14² = 365!"
+    },
+    {
+      "canonical": "2025",
+      "tier": "plankton",
+      "aliases": [
+        "45 squared"
+      ],
+      "detail": "45² = (1 + 2 + … + 9)² = 1³ + 2³ + … + 9³!"
+    },
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "aliases": [
+        "smallest perfect number"
+      ],
+      "detail": "1 + 2 + 3 = 1 × 2 × 3 = 6 — smallest perfect number."
+    },
+    {
+      "canonical": "28",
+      "tier": "plankton",
+      "aliases": [
+        "second perfect number"
+      ],
+      "detail": "1 + 2 + 4 + 7 + 14 = 28."
+    },
+    {
+      "canonical": "496",
+      "tier": "too_clever",
+      "aliases": [
+        "third perfect number"
+      ],
+      "detail": "2⁴(2⁵ − 1) = 496."
+    },
+    {
+      "canonical": "120",
+      "tier": "plankton",
+      "aliases": [
+        "putnam perfect score",
+        "5!"
+      ],
+      "detail": "Perfect score on the Putnam Exam (12 problems × 10 points = 120) — median is famously 0, 1, or 2!"
+    },
+    {
+      "canonical": "150",
+      "tier": "plankton",
+      "aliases": [
+        "amc perfect score"
+      ],
+      "detail": "Perfect score on the AMC 10 and AMC 12 (25 × 6 = 150)!"
+    },
+    {
+      "canonical": "15",
+      "tier": "plankton",
+      "aliases": [
+        "aime perfect score"
+      ],
+      "detail": "Perfect score on the AIME (15 problems, answers 000–999)!"
+    },
+    {
+      "canonical": "91",
+      "tier": "too_clever",
+      "aliases": [
+        "fake prime",
+        "7 x 13"
+      ],
+      "detail": "The #1 composite number that tricks olympiad contestants into thinking it's prime (7 × 13)!"
+    },
+    {
+      "canonical": "341",
+      "tier": "schooler",
+      "aliases": [
+        "smallest base-2 pseudoprime"
+      ],
+      "detail": "11 × 31 — smallest composite where 2^{n−1} ≡ 1 (mod n)!"
+    },
+    {
+      "canonical": "2047",
+      "tier": "schooler",
+      "aliases": [
+        "2^11 - 1"
+      ],
+      "detail": "23 × 89 — first composite Mersenne number with a prime exponent!"
+    },
+    {
+      "canonical": "4294967297",
+      "tier": "schooler",
+      "aliases": [
+        "f5",
+        "641 x 6700417"
+      ],
+      "detail": "2^{32} + 1 = 641 × 6700417 — Euler's 1732 refutation of Fermat's conjecture that all F_n are prime!"
+    },
+    {
+      "canonical": "4900",
+      "tier": "schooler",
+      "aliases": [
+        "cannonball number",
+        "70^2"
+      ],
+      "detail": "1² + 2² + … + 24² = 70² = 4900 — ONLY nontrivial square pyramidal square!"
+    },
+    {
+      "canonical": "196883",
+      "tier": "rare",
+      "aliases": [
+        "monster group dimension",
+        "196884"
+      ],
+      "detail": "Smallest nontrivial dimension of the Monster group (+1 = 196884, coefficient of the j-invariant — Monstrous Moonshine!)!"
+    },
+    {
+      "canonical": "1728",
+      "tier": "too_clever",
+      "aliases": [
+        "12 cubed",
+        "great gross"
+      ],
+      "detail": "12³ = 1728 (and coefficient of Klein's j-invariant!)."
+    },
+    {
+      "canonical": "5041",
+      "tier": "schooler",
+      "aliases": [
+        "7! + 1",
+        "brocard 5041"
+      ],
+      "detail": "7! + 1 = 71² — largest known solution to Brocard's problem n! + 1 = m²!"
+    },
+    {
+      "canonical": "41",
+      "tier": "too_clever",
+      "aliases": [
+        "euler prime polynomial 41"
+      ],
+      "detail": "n² + n + 41 is PRIME for every n = 0, 1, 2, …, 39!"
+    },
+    {
+      "canonical": "73",
+      "tier": "rare",
+      "aliases": [
+        "sheldon prime"
+      ],
+      "detail": "21st prime, mirror 37 is 12th prime, 7×3 = 21, and 1001001₂ is a binary palindrome!"
+    },
+    {
+      "canonical": "1093",
+      "tier": "deep_cut",
+      "aliases": [
+        "smallest wieferich prime"
+      ],
+      "detail": "Smallest prime with 2^{p−1} ≡ 1 (mod p²)!"
+    },
+    {
+      "canonical": "808017424794512875886459904961710757005754368000000000",
+      "tier": "krillion",
+      "aliases": [
+        "order of the monster group",
+        "monster group size"
+      ],
+      "detail": "Exact order (~8 × 10⁵³) of the largest sporadic finite simple group!"
+    },
+    {
+      "canonical": "220",
+      "tier": "too_clever",
+      "aliases": [
+        "220 amicable number",
+        "smallest amicable number"
+      ],
+      "detail": "Smaller half of the first amicable pair (220, 284): proper divisors of 220 sum to 284!"
+    },
+    {
+      "canonical": "284",
+      "tier": "too_clever",
+      "aliases": [
+        "284 amicable number"
+      ],
+      "detail": "Partner of 220 in the first amicable pair discovered by the Pythagoreans!"
+    },
+    {
+      "canonical": "495",
+      "tier": "too_clever",
+      "aliases": [
+        "495 kaprekar constant",
+        "3-digit kaprekar constant"
+      ],
+      "detail": "3-digit Kaprekar constant: every 3-digit number (not all equal digits) reaches 495 under descending − ascending!"
+    },
+    {
+      "canonical": "3435 (Munchausen Number)",
+      "tier": "schooler",
+      "aliases": [
+        "3435",
+        "munchausen number"
+      ],
+      "detail": "The ONLY nontrivial base-10 number equal to the sum of its digits raised to themselves: 3³+4⁴+3³+5⁵ = 3435!"
+    }
+  ]
+}

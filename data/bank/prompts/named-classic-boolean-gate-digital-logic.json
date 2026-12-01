@@ -1,0 +1,370 @@
+{
+  "id": "named-classic-boolean-gate-digital-logic",
+  "title": "Name a classic Boolean logic gate, truth-table law, or digital-logic concept",
+  "scopeNote": "Boolean & digital logic (e.g. AND Gate, OR Gate, NOT Gate, XOR Gate, NAND Gate, NOR Gate, Truth Table, De Morgan's Laws, Half Adder, Full Adder, Karnaugh Map, CNF, DNF, SAT).",
+  "placeholder": "e.g. AND Gate, NOT Gate, XOR Gate, NAND Gate, Truth Table, De Morgan's Laws, Half Adder...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "AND Gate",
+      "tier": "plankton",
+      "aliases": [
+        "and",
+        "conjunction gate"
+      ],
+      "detail": "Outputs 1 ONLY when ALL inputs are 1!"
+    },
+    {
+      "canonical": "OR Gate",
+      "tier": "plankton",
+      "aliases": [
+        "or",
+        "disjunction gate"
+      ],
+      "detail": "Outputs 1 whenever AT LEAST ONE input is 1!"
+    },
+    {
+      "canonical": "NOT Gate",
+      "tier": "plankton",
+      "aliases": [
+        "not",
+        "inverter"
+      ],
+      "detail": "Flips 0 to 1 and 1 to 0!"
+    },
+    {
+      "canonical": "XOR Gate",
+      "tier": "plankton",
+      "aliases": [
+        "xor",
+        "exclusive or"
+      ],
+      "detail": "Outputs 1 when inputs DIFFER (addition mod 2 — heart of binary adders & Nim!)!"
+    },
+    {
+      "canonical": "NAND Gate",
+      "tier": "plankton",
+      "aliases": [
+        "nand",
+        "sheffer stroke"
+      ],
+      "detail": "Universal gate — EVERY digital computer circuit can be built using ONLY NAND gates!"
+    },
+    {
+      "canonical": "NOR Gate",
+      "tier": "plankton",
+      "aliases": [
+        "nor",
+        "peirce arrow"
+      ],
+      "detail": "Universal gate — the Apollo Guidance Computer was built entirely out of NOR gates!"
+    },
+    {
+      "canonical": "XNOR Gate",
+      "tier": "plankton",
+      "aliases": [
+        "xnor",
+        "equivalence gate"
+      ],
+      "detail": "Outputs 1 iff both binary inputs are EQUAL!"
+    },
+    {
+      "canonical": "Truth Table",
+      "tier": "plankton",
+      "aliases": [
+        "boolean truth table"
+      ],
+      "detail": "Exhaustive 2^n-row table listing the exact output for every input bit combination!"
+    },
+    {
+      "canonical": "De Morgan's Laws",
+      "tier": "plankton",
+      "aliases": [
+        "de morgan's law",
+        "demorgan's laws"
+      ],
+      "detail": "¬(A ∧ B) ≡ ¬A ∨ ¬B and ¬(A ∨ B) ≡ ¬A ∧ ¬B!"
+    },
+    {
+      "canonical": "Boolean Algebra",
+      "tier": "plankton",
+      "aliases": [
+        "george boole",
+        "switching algebra"
+      ],
+      "detail": "Algebra of True/False (1/0) founded by George Boole and applied to circuits by Claude Shannon!"
+    },
+    {
+      "canonical": "Distributive Law",
+      "tier": "plankton",
+      "aliases": [
+        "boolean distributivity"
+      ],
+      "detail": "BOTH AND over OR AND OR over AND distribute in Boolean algebra!"
+    },
+    {
+      "canonical": "Idempotent Law",
+      "tier": "too_clever",
+      "aliases": [
+        "a and a = a",
+        "a or a = a"
+      ],
+      "detail": "A ∧ A = A and A ∨ A = A!"
+    },
+    {
+      "canonical": "Absorption Law",
+      "tier": "too_clever",
+      "aliases": [
+        "a or (a and b) = a"
+      ],
+      "detail": "A ∨ (A ∧ B) = A — instantly simplifies redundant circuit terms!"
+    },
+    {
+      "canonical": "Double Negation",
+      "tier": "plankton",
+      "aliases": [
+        "involution law",
+        "not not a = a"
+      ],
+      "detail": "¬(¬A) = A!"
+    },
+    {
+      "canonical": "Tautology",
+      "tier": "plankton",
+      "aliases": [
+        "always true",
+        "law of excluded middle"
+      ],
+      "detail": "Boolean formula evaluating to TRUE on EVERY single row of its truth table!"
+    },
+    {
+      "canonical": "Contradiction",
+      "tier": "plankton",
+      "aliases": [
+        "unsatisfiable",
+        "always false"
+      ],
+      "detail": "Boolean formula evaluating to FALSE on EVERY row of its truth table!"
+    },
+    {
+      "canonical": "Boolean Satisfiability (SAT)",
+      "tier": "plankton",
+      "aliases": [
+        "sat",
+        "3-sat",
+        "satisfiability"
+      ],
+      "detail": "Does there exist ANY True/False assignment making a formula true? First NP-Complete problem!"
+    },
+    {
+      "canonical": "Conjunctive Normal Form",
+      "tier": "too_clever",
+      "aliases": [
+        "cnf",
+        "product of sums"
+      ],
+      "detail": "AND of OR-clauses — standard input format for every modern SAT solver!"
+    },
+    {
+      "canonical": "Disjunctive Normal Form",
+      "tier": "too_clever",
+      "aliases": [
+        "dnf",
+        "sum of products"
+      ],
+      "detail": "OR of AND-minterms — read directly off the 1-rows of any truth table!"
+    },
+    {
+      "canonical": "Karnaugh Map",
+      "tier": "too_clever",
+      "aliases": [
+        "k-map",
+        "kmap"
+      ],
+      "detail": "Gray-code grid for visually grouping adjacent 1s to minimize Boolean circuits by hand!"
+    },
+    {
+      "canonical": "Half Adder",
+      "tier": "plankton",
+      "aliases": [
+        "binary half adder"
+      ],
+      "detail": "1 XOR gate (Sum) + 1 AND gate (Carry) adds two single bits!"
+    },
+    {
+      "canonical": "Full Adder",
+      "tier": "plankton",
+      "aliases": [
+        "ripple-carry adder",
+        "binary full adder"
+      ],
+      "detail": "Adds A + B + Carry_in — chain 64 of them to build a 64-bit CPU ALU!"
+    },
+    {
+      "canonical": "Multiplexer",
+      "tier": "too_clever",
+      "aliases": [
+        "mux",
+        "data selector"
+      ],
+      "detail": "Hardware switch using selector bits to route one of 2^k inputs to the output!"
+    },
+    {
+      "canonical": "Flip-Flop",
+      "tier": "too_clever",
+      "aliases": [
+        "sr latch",
+        "d flip-flop",
+        "sequential logic"
+      ],
+      "detail": "Bistable feedback circuit storing 1 single bit of computer memory!"
+    },
+    {
+      "canonical": "Functional Completeness",
+      "tier": "schooler",
+      "aliases": [
+        "universal gate set",
+        "post's theorem"
+      ],
+      "detail": "A gate set that can synthesize EVERY Boolean function (like {NAND}, {NOR}, or {AND, NOT})!"
+    },
+    {
+      "canonical": "Implication",
+      "tier": "plankton",
+      "aliases": [
+        "if-then",
+        "material conditional"
+      ],
+      "detail": "A → B ≡ ¬A ∨ B (only false when A is true and B is false)!"
+    },
+    {
+      "canonical": "Contrapositive",
+      "tier": "plankton",
+      "aliases": [
+        "converse and inverse"
+      ],
+      "detail": "¬B → ¬A is ALWAYS logically equivalent to A → B!"
+    },
+    {
+      "canonical": "Shannon Expansion",
+      "tier": "schooler",
+      "aliases": [
+        "boole's expansion theorem"
+      ],
+      "detail": "f(x, y) = (x ∧ f(1, y)) ∨ (¬x ∧ f(0, y)) — decomposes any Boolean function on one variable!"
+    },
+    {
+      "canonical": "Binary Decision Diagram",
+      "tier": "rare",
+      "aliases": [
+        "bdd",
+        "robdd"
+      ],
+      "detail": "Compressed DAG representation of Boolean functions enabling formal verification of million-gate chips!"
+    },
+    {
+      "canonical": "Quine-McCluskey Algorithm",
+      "tier": "deep_cut",
+      "aliases": [
+        "prime implicants"
+      ],
+      "detail": "Exact tabular algorithm computing the minimal sum-of-products form for arbitrarily many variables!"
+    },
+    {
+      "canonical": "Zhegalkin Polynomial",
+      "tier": "krillion",
+      "aliases": [
+        "algebraic normal form",
+        "anf",
+        "reed-muller expansion"
+      ],
+      "detail": "Unique XOR-of-ANDs polynomial over F_2 representing every Boolean function!"
+    },
+    {
+      "canonical": "Consensus Theorem (XY + X'Z + YZ = XY + X'Z)",
+      "tier": "rare",
+      "aliases": [
+        "consensus theorem"
+      ],
+      "detail": "Eliminates redundant consensus terms and static-1 hazards in Boolean circuits!"
+    },
+    {
+      "canonical": "Quine–McCluskey Method",
+      "tier": "schooler",
+      "aliases": [
+        "quine mccluskey",
+        "quine-mccluskey method"
+      ],
+      "detail": "Tabular exact algorithm for minimizing Boolean expressions to minimal sum of products!"
+    },
+    {
+      "canonical": "Don't-Care Condition (X)",
+      "tier": "too_clever",
+      "aliases": [
+        "don't-care condition",
+        "dont care condition",
+        "don't care"
+      ],
+      "detail": "Unreachable input combinations that can be assigned 0 or 1 freely to shrink a Karnaugh map!"
+    },
+    {
+      "canonical": "Carry-Lookahead Adder (CLA)",
+      "tier": "schooler",
+      "aliases": [
+        "carry-lookahead adder",
+        "carry lookahead adder"
+      ],
+      "detail": "Computes carry bits in O(log n) gate depth using propagate P_i and generate G_i signals!"
+    },
+    {
+      "canonical": "Priority Encoder",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Combinational circuit outputting the binary index of the highest-priority active input!"
+    },
+    {
+      "canonical": "Master–Slave Flip-Flop",
+      "tier": "schooler",
+      "aliases": [
+        "master slave flip flop",
+        "master-slave flip-flop"
+      ],
+      "detail": "Two cascaded latches clocked on opposite edges to eliminate race-around oscillation!"
+    },
+    {
+      "canonical": "Mealy Machine",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Finite-state transducer whose outputs depend on BOTH the current state and the current input!"
+    },
+    {
+      "canonical": "Duality Principle (Boolean Algebra)",
+      "tier": "too_clever",
+      "aliases": [
+        "duality principle"
+      ],
+      "detail": "Swapping AND ↔ OR and 0 ↔ 1 preserves every valid Boolean identity!"
+    },
+    {
+      "canonical": "Minterm (Standard Product Term)",
+      "tier": "too_clever",
+      "aliases": [
+        "minterm"
+      ],
+      "detail": "Product of all n literals true on exactly one row of the truth table!"
+    },
+    {
+      "canonical": "Maxterm (Standard Sum Term)",
+      "tier": "too_clever",
+      "aliases": [
+        "maxterm"
+      ],
+      "detail": "Sum of all n literals false on exactly one row of the truth table!"
+    }
+  ],
+  "stripSuffixes": [
+    "law"
+  ]
+}

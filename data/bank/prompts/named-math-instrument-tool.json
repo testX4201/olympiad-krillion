@@ -1,0 +1,181 @@
+{
+  "id": "named-math-instrument-tool",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a physical mathematical instrument, drawing tool, or device",
+  "scopeNote": "Classic physical math/geometry tools and calculating devices (compass, straightedge, abacus, slide rule, protractor, Hagoromo chalk, Galton board, etc.).",
+  "placeholder": "e.g. Compass or Slide rule",
+  "matchMode": "text",
+  "sourceLabel": "Mathematical Instruments",
+  "answers": [
+    {
+      "canonical": "Compass",
+      "tier": "plankton",
+      "detail": "Euclidean circle-drawing instrument."
+    },
+    {
+      "canonical": "Ruler",
+      "tier": "plankton",
+      "detail": "Marked length-measuring straight tool."
+    },
+    {
+      "canonical": "Protractor",
+      "tier": "plankton",
+      "detail": "Semicircular angle-measuring instrument."
+    },
+    {
+      "canonical": "Abacus",
+      "tier": "plankton",
+      "detail": "Bead-frame manual calculating device used for millennia."
+    },
+    {
+      "canonical": "Calculator",
+      "tier": "plankton",
+      "detail": "Electronic or mechanical arithmetic device."
+    },
+    {
+      "canonical": "Straightedge",
+      "tier": "too_clever",
+      "detail": "Unmarked Euclidean line-drawing edge."
+    },
+    {
+      "canonical": "Slide Rule",
+      "tier": "too_clever",
+      "detail": "Logarithmic analog calculator used by engineers until the 1970s."
+    },
+    {
+      "canonical": "Set Square",
+      "tier": "too_clever",
+      "detail": "Right-angled triangular drafting template (30-60-90 or 45-45-90).",
+      "aliases": [
+        "Triangle ruler"
+      ]
+    },
+    {
+      "canonical": "Chalkboard",
+      "tier": "too_clever",
+      "detail": "Classic math department proof surface.",
+      "aliases": [
+        "Blackboard"
+      ]
+    },
+    {
+      "canonical": "Hagoromo Chalk",
+      "tier": "schooler",
+      "detail": "Legendary ultra-smooth Japanese calcium carbonate chalk treasured by mathematicians.",
+      "aliases": [
+        "Hagoromo"
+      ]
+    },
+    {
+      "canonical": "Galton Board",
+      "tier": "schooler",
+      "detail": "Pegboard demonstrating the binomial / normal distribution via falling beads.",
+      "aliases": [
+        "Bean machine",
+        "Quincunx"
+      ]
+    },
+    {
+      "canonical": "Spirograph",
+      "tier": "schooler",
+      "detail": "Geared plastic toy drawing hypotrochoids and epitrochoids."
+    },
+    {
+      "canonical": "Astrolabe",
+      "tier": "schooler",
+      "detail": "Ancient stereographic-projection astronomical calculator."
+    },
+    {
+      "canonical": "Sextant",
+      "tier": "schooler",
+      "detail": "Doubly-reflecting navigation instrument measuring angular altitude."
+    },
+    {
+      "canonical": "Geoboard",
+      "tier": "schooler",
+      "detail": "Peg grid for exploring Pick's theorem and lattice polygons with rubber bands."
+    },
+    {
+      "canonical": "Napier's Bones",
+      "tier": "rare",
+      "detail": "John Napier's 1617 ivory multiplication rods."
+    },
+    {
+      "canonical": "Pascaline",
+      "tier": "rare",
+      "detail": "Blaise Pascal's 1642 mechanical adding machine."
+    },
+    {
+      "canonical": "Pantograph",
+      "tier": "rare",
+      "detail": "Parallelogram linkage scaling drawings by homothety."
+    },
+    {
+      "canonical": "Planimeter",
+      "tier": "rare",
+      "detail": "Mechanical device measuring the area of any closed curve via Green's theorem!"
+    },
+    {
+      "canonical": "Curta",
+      "tier": "rare",
+      "detail": "Tiny hand-cranked cylindrical mechanical calculator (1948)."
+    },
+    {
+      "canonical": "Difference Engine",
+      "tier": "deep_cut",
+      "detail": "Charles Babbage's mechanical polynomial tabulator using finite differences."
+    },
+    {
+      "canonical": "Analytical Engine",
+      "tier": "deep_cut",
+      "detail": "Babbage's general-purpose programmable mechanical computer design."
+    },
+    {
+      "canonical": "Antikythera Mechanism",
+      "tier": "deep_cut",
+      "detail": "Ancient Greek geared analog astronomical computer (~100 BCE)."
+    },
+    {
+      "canonical": "Peaucellier-Lipkin Linkage",
+      "tier": "krillion",
+      "detail": "First planar linkage converting pure circular motion into exact straight-line motion via inversion!"
+    },
+    {
+      "canonical": "Integraph",
+      "tier": "krillion",
+      "detail": "Mechanical instrument that traces the integral curve of a given function."
+    },
+    {
+      "canonical": "Harmonic Analyzer",
+      "tier": "krillion",
+      "detail": "Mechanical Fourier-coefficient calculator (Michelson & Stratton, Kelvin)."
+    },
+    {
+      "canonical": "Divider",
+      "tier": "too_clever",
+      "detail": "Two-pointed compass for transferring distances accurately.",
+      "aliases": [
+        "Dividers"
+      ]
+    },
+    {
+      "canonical": "T-Square",
+      "tier": "too_clever",
+      "detail": "T-shaped drafting guide for drawing parallel horizontal lines."
+    },
+    {
+      "canonical": "French Curve",
+      "tier": "schooler",
+      "detail": "Curved drafting template for smooth non-circular curves."
+    },
+    {
+      "canonical": "Soroban (Japanese Abacus)",
+      "tier": "too_clever",
+      "aliases": [
+        "soroban"
+      ],
+      "detail": "Japanese base-10 1:4 bead abacus famed for blazing-fast mental-arithmetic (anzan) training!"
+    }
+  ]
+}

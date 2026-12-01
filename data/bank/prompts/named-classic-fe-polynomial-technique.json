@@ -1,0 +1,603 @@
+{
+  "id": "named-classic-fe-polynomial-technique",
+  "title": "Name a classic olympiad functional equation or polynomial technique",
+  "scopeNote": "Go-to FE & polynomial weapons (e.g. Plug In 0 and 1, Injectivity, Surjectivity, Cauchy's FE, Swap x and y, Induction on Q, Factor Theorem, Vieta's Formulas, Lagrange Interpolation, Finite Differences).",
+  "placeholder": "e.g. Plug In 0 and 1, Injectivity, Surjectivity, Cauchy's FE, Vieta's Formulas, Finite Differences...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Plug In 0 and 1",
+      "tier": "plankton",
+      "aliases": [
+        "test x=0",
+        "plug in small values",
+        "substitution"
+      ],
+      "detail": "First 10 seconds of every FE: substitute x = 0, y = 0, x = y, x = −y, or x = 1!"
+    },
+    {
+      "canonical": "Injectivity",
+      "tier": "plankton",
+      "aliases": [
+        "injective",
+        "one-to-one",
+        "prove injective"
+      ],
+      "detail": "Show f(a) = f(b) ⇒ a = b so you can strip outer f's from f(A) = f(B)!"
+    },
+    {
+      "canonical": "Surjectivity",
+      "tier": "plankton",
+      "aliases": [
+        "surjective",
+        "onto",
+        "prove surjective"
+      ],
+      "detail": "Show f hits every value (especially 0!) so you can plug in f(a) = 0 cleanly!"
+    },
+    {
+      "canonical": "Bijectivity",
+      "tier": "plankton",
+      "aliases": [
+        "bijective",
+        "invertible"
+      ],
+      "detail": "Both injective and surjective — unlocks f⁻¹(x)!"
+    },
+    {
+      "canonical": "Cauchy's Functional Equation",
+      "tier": "plankton",
+      "aliases": [
+        "cauchy's fe",
+        "cauchy fe",
+        "additive function"
+      ],
+      "detail": "f(x + y) = f(x) + f(y) ⇒ f(x) = cx on ℚ (and on ℝ if continuous, monotone, or bounded on an interval)!"
+    },
+    {
+      "canonical": "Swap x and y",
+      "tier": "plankton",
+      "aliases": [
+        "symmetry in x and y",
+        "symmetrize"
+      ],
+      "detail": "When one side is symmetric in x, y and the other isn't, swap x ↔ y and equate!"
+    },
+    {
+      "canonical": "Fixed Points",
+      "tier": "too_clever",
+      "aliases": [
+        "fixed point",
+        "f(c) = c"
+      ],
+      "detail": "Find a special value c with f(c) = c (or f(0) = 0) to collapse messy expressions!"
+    },
+    {
+      "canonical": "Involution",
+      "tier": "too_clever",
+      "aliases": [
+        "f(f(x)) = x",
+        "self-inverse"
+      ],
+      "detail": "Proving f(f(x)) = x immediately forces f to be a bijection!"
+    },
+    {
+      "canonical": "Induction from N to Q",
+      "tier": "plankton",
+      "aliases": [
+        "induction on q",
+        "bootstrapping to rationals",
+        "induction"
+      ],
+      "detail": "Prove f(n) = cn on ℕ, extend to ℤ via negatives, then to ℚ via fractions!"
+    },
+    {
+      "canonical": "Monotonicity / Boundedness",
+      "tier": "too_clever",
+      "aliases": [
+        "monotone",
+        "bounded on an interval",
+        "nonnegativity"
+      ],
+      "detail": "Proving f(x) ≥ 0 for x ≥ 0 forces Cauchy's FE to be linear f(x) = cx (killing Hamel-basis monsters)!"
+    },
+    {
+      "canonical": "Shift Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "g(x) = f(x) - c",
+        "recentering"
+      ],
+      "detail": "Define g(x) = f(x) − f(0) so g(0) = 0 cleanly!"
+    },
+    {
+      "canonical": "Cancel a Term",
+      "tier": "plankton",
+      "aliases": [
+        "set y = -f(x)",
+        "eliminate a variable",
+        "clever substitution"
+      ],
+      "detail": "Choose y to make an entire bracket vanish (like y = −f(x) or y = 1/x)!"
+    },
+    {
+      "canonical": "Three-Variable Associativity",
+      "tier": "schooler",
+      "aliases": [
+        "adding a free variable",
+        "compute f(x+y+z) two ways"
+      ],
+      "detail": "Evaluate a 3-variable expression in two different groupings to force linearity!"
+    },
+    {
+      "canonical": "Check Constant & Linear Solutions",
+      "tier": "plankton",
+      "aliases": [
+        "guess solutions first",
+        "verify solutions"
+      ],
+      "detail": "ALWAYS plug your candidate solutions BACK into the original FE (don't miss f ≡ 0!)!"
+    },
+    {
+      "canonical": "Factor Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "root factoring",
+        "p(r) = 0",
+        "polynomial remainder theorem"
+      ],
+      "detail": "P(r) = 0 ⇔ (x − r) divides P(x) — a degree-d polynomial with d + 1 roots is IDENTICALLY ZERO!"
+    },
+    {
+      "canonical": "Vieta's Formulas",
+      "tier": "plankton",
+      "aliases": [
+        "vieta",
+        "sum and product of roots"
+      ],
+      "detail": "Relates polynomial coefficients directly to sums and products of roots!"
+    },
+    {
+      "canonical": "Leading Term / Degree Comparison",
+      "tier": "plankton",
+      "aliases": [
+        "compare degrees",
+        "leading coefficient"
+      ],
+      "detail": "Match the highest-degree term on both sides of P(Q(x)) = R(x) to pin down deg(P) immediately!"
+    },
+    {
+      "canonical": "Lagrange Interpolation",
+      "tier": "too_clever",
+      "aliases": [
+        "polynomial interpolation"
+      ],
+      "detail": "Explicitly reconstructs any degree-n polynomial from its values at n + 1 points!"
+    },
+    {
+      "canonical": "Finite Differences",
+      "tier": "too_clever",
+      "aliases": [
+        "delta^n p",
+        "method of differences"
+      ],
+      "detail": "Taking d-th differences of a degree-d polynomial yields the constant d! · a_d!"
+    },
+    {
+      "canonical": "Polynomial Divisibility",
+      "tier": "plankton",
+      "aliases": [
+        "a - b divides p(a) - p(b)",
+        "integer polynomial divisibility"
+      ],
+      "detail": "For EVERY integer polynomial P(x) ∈ ℤ[x], (a − b) ALWAYS divides P(a) − P(b)!"
+    },
+    {
+      "canonical": "Rational Root Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "rational zeros test"
+      ],
+      "detail": "Every rational root p/q of a_n x^n + … + a_0 has p | a_0 and q | a_n!"
+    },
+    {
+      "canonical": "Eisenstein's Criterion",
+      "tier": "too_clever",
+      "aliases": [
+        "eisenstein irreducibility"
+      ],
+      "detail": "Prime p divides all non-leading coefficients, p ∤ a_n, p² ∤ a_0 ⇒ irreducible over ℚ!"
+    },
+    {
+      "canonical": "Roots of Unity Filter",
+      "tier": "schooler",
+      "aliases": [
+        "evaluating at roots of unity",
+        "multisection"
+      ],
+      "detail": "Plug in ω = e^{2πi/k} to extract every k-th coefficient of a polynomial cleanly!"
+    },
+    {
+      "canonical": "Comparing Coefficients",
+      "tier": "plankton",
+      "aliases": [
+        "equate coefficients",
+        "undetermined coefficients",
+        "compare coefficients"
+      ],
+      "detail": "Two polynomials equal for infinitely many x MUST match coefficient by coefficient!"
+    },
+    {
+      "canonical": "Orbit / Iteration Analysis",
+      "tier": "schooler",
+      "aliases": [
+        "f^k(x)",
+        "periodic points",
+        "functional graph"
+      ],
+      "detail": "Track x → f(x) → f(f(x)) → … as a directed functional graph to force cycles or fixed points!"
+    },
+    {
+      "canonical": "Jensen's Functional Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "midpoint convexity",
+        "f((x+y)/2)"
+      ],
+      "detail": "f((x + y)/2) = (f(x) + f(y))/2 reduces directly to Cauchy's FE via g(x) = f(x) − f(0)!"
+    },
+    {
+      "canonical": "Isolate / Squeeze f(x)",
+      "tier": "too_clever",
+      "aliases": [
+        "bounding f(x)",
+        "sandwiching"
+      ],
+      "detail": "Prove BOTH f(x) ≥ x and f(x) ≤ x (or f(x) ≥ 0) to pin down f(x) = x!"
+    },
+    {
+      "canonical": "Schur's Polynomial Prime Theorem",
+      "tier": "rare",
+      "aliases": [
+        "infinitely many prime divisors of p(n)"
+      ],
+      "detail": "Every non-constant integer polynomial P(n) has INFINITELY MANY distinct prime divisors!"
+    },
+    {
+      "canonical": "Pointwise Trap / Monster Construction",
+      "tier": "deep_cut",
+      "aliases": [
+        "pointwise trap",
+        "non-linear solution"
+      ],
+      "detail": "Watch out for piecewise/sign-flipping solutions when (f(x) − x)(f(x) + x) = 0 holds POINTWISE (not globally!)!"
+    },
+    {
+      "canonical": "Hamel Basis",
+      "tier": "krillion",
+      "aliases": [
+        "q-basis of r",
+        "pathological additive function"
+      ],
+      "detail": "Basis of ℝ as a vector space over ℚ — constructs wild non-linear solutions to f(x+y) = f(x) + f(y) whose graph is dense in ℝ²!"
+    },
+    {
+      "canonical": "Plug in Zero",
+      "tier": "plankton",
+      "aliases": [
+        "x = 0",
+        "set x = y = 0",
+        "plug in 0"
+      ],
+      "detail": "First move of almost every functional equation: evaluate at 0 (or 1)!"
+    },
+    {
+      "canonical": "Swap Variables",
+      "tier": "plankton",
+      "aliases": [
+        "switch x and y",
+        "symmetry"
+      ],
+      "detail": "Compare P(x, y) with P(y, x) whenever one side is symmetric!"
+    },
+    {
+      "canonical": "Plug in Equal Variables",
+      "tier": "plankton",
+      "aliases": [
+        "set x = y",
+        "x = y",
+        "set x equal y"
+      ],
+      "detail": "Collapse a 2-variable FE into a 1-variable relation P(x, x)!"
+    },
+    {
+      "canonical": "Guess the Solutions",
+      "tier": "plankton",
+      "aliases": [
+        "check constant solutions",
+        "check linear solutions",
+        "ansatz"
+      ],
+      "detail": "Always test f(x) = 0, c, x, −x, 1/x first so you know what you're aiming to prove!"
+    },
+    {
+      "canonical": "Prove Injectivity",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Show f(a) = f(b) ⇒ a = b so you can cancel outer f's!"
+    },
+    {
+      "canonical": "Prove Surjectivity",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Show every y is hit as f(x) so you can replace f(x) with a free variable!"
+    },
+    {
+      "canonical": "Prove Bijectivity",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Injective + surjective ⇒ f⁻¹ exists!"
+    },
+    {
+      "canonical": "Find Zeros",
+      "tier": "too_clever",
+      "aliases": [
+        "f(a) = 0",
+        "find a root"
+      ],
+      "detail": "Find a point a with f(a) = 0 to annihilate whole products!"
+    },
+    {
+      "canonical": "Find Fixed Points",
+      "tier": "too_clever",
+      "aliases": [
+        "f(a) = a",
+        "look for fixed points"
+      ],
+      "detail": "Locate a point satisfying f(a) = a to anchor substitutions."
+    },
+    {
+      "canonical": "Induction on Integers",
+      "tier": "plankton",
+      "aliases": [
+        "induction to q",
+        "bootstrap to rationals"
+      ],
+      "detail": "Prove f(n) = cn on N, extend to Z, then to Q!"
+    },
+    {
+      "canonical": "Idempotent",
+      "tier": "too_clever",
+      "aliases": [
+        "f(f(x)) = f(x)"
+      ],
+      "detail": "f(f(x)) = f(x) means f fixes every element of its own image!"
+    },
+    {
+      "canonical": "Prove Monotonicity",
+      "tier": "too_clever",
+      "aliases": [
+        "increasing",
+        "decreasing",
+        "monotonic",
+        "use monotonicity"
+      ],
+      "detail": "Proving f is monotone kills pathological Hamel-basis solutions of Cauchy's FE!"
+    },
+    {
+      "canonical": "Prove Boundedness",
+      "tier": "too_clever",
+      "aliases": [
+        "nonnegative"
+      ],
+      "detail": "If f(x) ≥ 0 for x ≥ 0 (e.g. via f(x²) = f(x)²), Cauchy's FE forces f(x) = cx!"
+    },
+    {
+      "canonical": "Shift and Normalize",
+      "tier": "too_clever",
+      "aliases": [
+        "g(x) = f(x) - f(0)",
+        "shift"
+      ],
+      "detail": "Define g(x) = f(x) − c to force g(0) = 0 and simplify the equation!"
+    },
+    {
+      "canonical": "Plug in f(x)",
+      "tier": "too_clever",
+      "aliases": [
+        "nested substitution",
+        "iterate f",
+        "iterate the equation"
+      ],
+      "detail": "Substitute y = f(x) to match nested terms like f(x + f(y))!"
+    },
+    {
+      "canonical": "Even and Odd Decomposition",
+      "tier": "too_clever",
+      "aliases": [
+        "f(-x)",
+        "parity"
+      ],
+      "detail": "Compare P(x, y) with P(−x, −y) to prove f(−x) = −f(x) or f(−x) = f(x)!"
+    },
+    {
+      "canonical": "Associativity / Triple Evaluation",
+      "tier": "schooler",
+      "aliases": [
+        "compute f(f(x)+y+z) two ways",
+        "three-variable trick"
+      ],
+      "detail": "Evaluate a symmetric 3-variable expression in two different groupings to eliminate terms!"
+    },
+    {
+      "canonical": "Linear Recurrence in f^n(x)",
+      "tier": "schooler",
+      "aliases": [
+        "iteration recurrence",
+        "characteristic equation"
+      ],
+      "detail": "If f(f(x)) + a f(x) + b x = 0, solve the recurrence for the orbit a_n = f^n(x)!"
+    },
+    {
+      "canonical": "Divisibility / Modular Reduction",
+      "tier": "schooler",
+      "aliases": [
+        "p-adic valuation in z-fe",
+        "check mod p"
+      ],
+      "detail": "For f: Z → Z, use a − b | f(a) − f(b) or test modulo a prime p!"
+    },
+    {
+      "canonical": "Periodicity",
+      "tier": "too_clever",
+      "aliases": [
+        "f(x+t) = f(x)"
+      ],
+      "detail": "Show f(x + T) = f(x) to reduce the entire domain to one period."
+    },
+    {
+      "canonical": "Archimedean / Density Argument",
+      "tier": "schooler",
+      "aliases": [
+        "density of rationals"
+      ],
+      "detail": "Extend f(q) = cq from Q to R using monotonicity or continuity."
+    },
+    {
+      "canonical": "Multiplicative Cauchy FE",
+      "tier": "schooler",
+      "aliases": [
+        "f(xy) = f(x)f(y)",
+        "log substitution"
+      ],
+      "detail": "Take logs (or check f(x²) ≥ 0) to reduce f(xy) = f(x) f(y) to additive Cauchy!"
+    },
+    {
+      "canonical": "d'Alembert's Functional Equation",
+      "tier": "rare",
+      "aliases": [
+        "f(x+y)+f(x-y)=2f(x)f(y)"
+      ],
+      "detail": "f(x+y) + f(x−y) = 2 f(x) f(y) — continuous solutions are cos(cx) and cosh(cx)!"
+    },
+    {
+      "canonical": "Darboux's Theorem (FE)",
+      "tier": "deep_cut",
+      "aliases": [
+        "bounded on an interval implies linear"
+      ],
+      "detail": "An additive function bounded on ANY tiny interval (a, b) is automatically f(x) = cx everywhere!"
+    },
+    {
+      "canonical": "Pexider's Functional Equation",
+      "tier": "krillion",
+      "aliases": [
+        "f(x+y) = g(x) + h(y)"
+      ],
+      "detail": "Three-function generalization f(x + y) = g(x) + h(y) reduces cleanly to Cauchy's FE!"
+    },
+    {
+      "canonical": "Plug in One",
+      "tier": "plankton",
+      "aliases": [
+        "x = 1",
+        "set x = y = 1",
+        "plug in 1"
+      ],
+      "detail": "Essential first move for multiplicative or positive-real functional equations!"
+    },
+    {
+      "canonical": "Degree Comparison",
+      "tier": "plankton",
+      "aliases": [
+        "comparing degrees",
+        "degree bounding"
+      ],
+      "detail": "Matching the leading degrees of both sides of a polynomial equation to pin down deg P!"
+    },
+    {
+      "canonical": "Leading Coefficient Comparison",
+      "tier": "plankton",
+      "aliases": [
+        "compare leading coefficients"
+      ],
+      "detail": "Match the highest-degree terms on both sides of a polynomial equation to pin down degree and leading coefficient!"
+    },
+    {
+      "canonical": "Degree Comparison Argument",
+      "tier": "plankton",
+      "aliases": [
+        "degree comparison",
+        "compare degrees"
+      ],
+      "detail": "Compare deg(LHS) vs deg(RHS) to immediately force deg P ∈ {0, 1} or contradiction!"
+    },
+    {
+      "canonical": "Coefficient Comparison After Expansion",
+      "tier": "plankton",
+      "aliases": [
+        "coefficient comparison"
+      ],
+      "detail": "Equate coefficients of x^k on both sides of a polynomial identity!"
+    },
+    {
+      "canonical": "Remainder Theorem (P(a) = Remainder mod (x − a))",
+      "tier": "plankton",
+      "aliases": [
+        "remainder theorem",
+        "polynomial remainder theorem"
+      ],
+      "detail": "Dividing P(x) by (x − a) leaves remainder P(a) — yields (a − b) | (P(a) − P(b))!"
+    },
+    {
+      "canonical": "Even–Odd Decomposition (f(x) = f_even(x) + f_odd(x))",
+      "tier": "too_clever",
+      "aliases": [
+        "even-odd decomposition",
+        "even odd decomposition",
+        "odd-even decomposition"
+      ],
+      "detail": "Split any function uniquely into (f(x)+f(−x))/2 + (f(x)−f(−x))/2!"
+    },
+    {
+      "canonical": "Vieta Jumping (Root Flipping)",
+      "tier": "schooler",
+      "aliases": [
+        "vieta jumping"
+      ],
+      "detail": "Treat a Diophantine equation as a quadratic in one variable and jump to the other Vieta root!"
+    },
+    {
+      "canonical": "Pexider's Equation (f(x+y) = g(x) + h(y))",
+      "tier": "schooler",
+      "aliases": [
+        "pexider's equation",
+        "pexider equation"
+      ],
+      "detail": "Three-function generalization of Cauchy's FE reducing directly to f(x) = cx + a + b!"
+    },
+    {
+      "canonical": "Newton's Identities (Power Sums ↔ Coefficients)",
+      "tier": "schooler",
+      "aliases": [
+        "newton's identities",
+        "newtons identities"
+      ],
+      "detail": "Links Σ r_i^k to elementary symmetric polynomials e_k!"
+    },
+    {
+      "canonical": "Lagrange Interpolation at Roots",
+      "tier": "too_clever",
+      "aliases": [
+        "lagrange interpolation"
+      ],
+      "detail": "Reconstructs any degree-(n−1) polynomial uniquely from its values at n points!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "equation"
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "id": "named-classic-math-educator-author",
+  "title": "Name a famous math educator, olympiad coach, textbook author, or popularizer",
+  "scopeNote": "Beloved math writers, coaches & communicators (e.g. Evan Chen, Martin Gardner, George Pólya, Richard Rusczyk, Titu Andreescu, Arthur Engel, Paul Zeitz, Grant Sanderson, Terence Tao, Po-Shen Loh).",
+  "placeholder": "e.g. Evan Chen, Martin Gardner, George Pólya, Richard Rusczyk, Titu Andreescu, Grant Sanderson...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Evan Chen",
+      "tier": "plankton",
+      "aliases": [
+        "vEnhance",
+        "egmo author",
+        "otis founder"
+      ],
+      "detail": "Author of Euclidean Geometry in Mathematical Olympiads (EGMO), Napkin, and founder of OTIS!"
+    },
+    {
+      "canonical": "Martin Gardner",
+      "tier": "plankton",
+      "aliases": [
+        "gardner"
+      ],
+      "detail": "Legendary Scientific American 'Mathematical Games' columnist who inspired generations of mathematicians!"
+    },
+    {
+      "canonical": "George Pólya",
+      "tier": "plankton",
+      "aliases": [
+        "polya",
+        "how to solve it author"
+      ],
+      "detail": "Author of How to Solve It — codified modern mathematical problem-solving heuristics!"
+    },
+    {
+      "canonical": "Richard Rusczyk",
+      "tier": "plankton",
+      "aliases": [
+        "rusczyk",
+        "aops founder"
+      ],
+      "detail": "Founder of Art of Problem Solving (AoPS) and co-author of the AoPS textbook series!"
+    },
+    {
+      "canonical": "Titu Andreescu",
+      "tier": "plankton",
+      "aliases": [
+        "andreescu",
+        "titu"
+      ],
+      "detail": "Prolific olympiad author (104 Number Theory Problems, AwesomeMath) and former USA IMO coach!"
+    },
+    {
+      "canonical": "Arthur Engel",
+      "tier": "too_clever",
+      "aliases": [
+        "engel"
+      ],
+      "detail": "Author of the iconic green bible Problem-Solving Strategies!"
+    },
+    {
+      "canonical": "Paul Zeitz",
+      "tier": "too_clever",
+      "aliases": [
+        "zeitz"
+      ],
+      "detail": "Author of The Art and Craft of Problem Solving and 1994 USA IMO team coach!"
+    },
+    {
+      "canonical": "Grant Sanderson",
+      "tier": "plankton",
+      "aliases": [
+        "3blue1brown",
+        "3b1b"
+      ],
+      "detail": "Creator of 3Blue1Brown and Manim — visual linear algebra & calculus legend!"
+    },
+    {
+      "canonical": "Terence Tao",
+      "tier": "plankton",
+      "aliases": [
+        "terry tao",
+        "tao"
+      ],
+      "detail": "Fields Medalist, youngest IMO Gold (age 13), and author of Solving Mathematical Problems & legendary blog!"
+    },
+    {
+      "canonical": "Po-Shen Loh",
+      "tier": "plankton",
+      "aliases": [
+        "po shen loh"
+      ],
+      "detail": "CMU professor, former USA IMO head coach (4 team #1 titles!), and viral quadratic-method educator!"
+    },
+    {
+      "canonical": "Yufei Zhao",
+      "tier": "too_clever",
+      "aliases": [
+        "yufei"
+      ],
+      "detail": "MIT combinatorics professor, MOP legend, and author of Graph Theory and Additive Combinatorics!"
+    },
+    {
+      "canonical": "Zuming Feng",
+      "tier": "too_clever",
+      "aliases": [
+        "feng"
+      ],
+      "detail": "Phillips Exeter legend and longtime USA IMO head coach & MOP director!"
+    },
+    {
+      "canonical": "Kiran Kedlaya",
+      "tier": "schooler",
+      "aliases": [
+        "kedlaya"
+      ],
+      "detail": "3× Putnam Fellow, Geometry Unbound author, and longtime Putnam Exam archive curator!"
+    },
+    {
+      "canonical": "John Conway",
+      "tier": "plankton",
+      "aliases": [
+        "john horton conway",
+        "conway"
+      ],
+      "detail": "Creator of the Game of Life, Surreal Numbers, Doomsday Rule, and Winning Ways!"
+    },
+    {
+      "canonical": "Raymond Smullyan",
+      "tier": "too_clever",
+      "aliases": [
+        "smullyan"
+      ],
+      "detail": "Master of Knights & Knaves logic puzzle books (What Is the Name of This Book?)!"
+    },
+    {
+      "canonical": "Matt Parker",
+      "tier": "plankton",
+      "aliases": [
+        "stand-up maths",
+        "standupmaths"
+      ],
+      "detail": "Stand-up Maths YouTuber, Humble Pi author, and Parker Square legend!"
+    },
+    {
+      "canonical": "Hannah Fry",
+      "tier": "plankton",
+      "aliases": [
+        "fry"
+      ],
+      "detail": "UCL mathematician, Numberphile regular, and author of Hello World!"
+    },
+    {
+      "canonical": "Steven Strogatz",
+      "tier": "too_clever",
+      "aliases": [
+        "strogatz"
+      ],
+      "detail": "Cornell mathematician and author of Infinite Powers & Nonlinear Dynamics and Chaos!"
+    },
+    {
+      "canonical": "Ian Stewart",
+      "tier": "too_clever",
+      "aliases": [
+        "stewart"
+      ],
+      "detail": "Author of dozens of beloved popular math books (Concepts of Modern Mathematics, Cabinet of Mathematical Curiosities)!"
+    },
+    {
+      "canonical": "Simon Singh",
+      "tier": "plankton",
+      "aliases": [
+        "singh"
+      ],
+      "detail": "Author of Fermat's Enigma and The Code Book — brought Andrew Wiles's proof to millions!"
+    },
+    {
+      "canonical": "Jordan Ellenberg",
+      "tier": "too_clever",
+      "aliases": [
+        "ellenberg"
+      ],
+      "detail": "2× IMO Gold Medalist and author of How Not to Be Wrong & Shape!"
+    },
+    {
+      "canonical": "Marcus du Sautoy",
+      "tier": "too_clever",
+      "aliases": [
+        "du sautoy"
+      ],
+      "detail": "Oxford Simonyi Professor and author of The Music of the Primes!"
+    },
+    {
+      "canonical": "Vi Hart",
+      "tier": "plankton",
+      "aliases": [
+        "vihart"
+      ],
+      "detail": "Creator of Doodling in Math Class and hexaflexagon viral videos!"
+    },
+    {
+      "canonical": "Brady Haran",
+      "tier": "plankton",
+      "aliases": [
+        "numberphile"
+      ],
+      "detail": "Creator of Numberphile — brought hundreds of research mathematicians onto YouTube!"
+    },
+    {
+      "canonical": "Michael Penn",
+      "tier": "too_clever",
+      "aliases": [
+        "penn"
+      ],
+      "detail": "Beloved daily Putnam, olympiad, and integration-bee YouTube problem solver!"
+    },
+    {
+      "canonical": "Ravi Vakil",
+      "tier": "too_clever",
+      "aliases": [
+        "vakil"
+      ],
+      "detail": "4× Putnam Fellow, Stanford algebraic geometer, and author of A Mathematical Mosaic!"
+    },
+    {
+      "canonical": "Viktor Prasolov",
+      "tier": "schooler",
+      "aliases": [
+        "prasolov"
+      ],
+      "detail": "Author of the monumental Russian geometry problem collection Problems in Plane Geometry!"
+    },
+    {
+      "canonical": "Dmitri Fomin",
+      "tier": "schooler",
+      "aliases": [
+        "fomin"
+      ],
+      "detail": "Co-author of Mathematical Circles (Russian Experience) — classic olympiad gateway book!"
+    },
+    {
+      "canonical": "Lewis Carroll",
+      "tier": "plankton",
+      "aliases": [
+        "charles dodgson"
+      ],
+      "detail": "Oxford mathematician who wrote Pillow Problems, Symbolic Logic, and Alice in Wonderland!"
+    },
+    {
+      "canonical": "Alex Bellos",
+      "tier": "too_clever",
+      "aliases": [
+        "bellos"
+      ],
+      "detail": "Guardian puzzle columnist and author of Here's Looking at Euclid!"
+    },
+    {
+      "canonical": "Sam Loyd",
+      "tier": "rare",
+      "aliases": [
+        "henry dudeney",
+        "dudeney"
+      ],
+      "detail": "19th-century puzzle titans (15-puzzle, Haberdasher's dissection, Get Off the Earth)!"
+    },
+    {
+      "canonical": "Murray Klamkin",
+      "tier": "deep_cut",
+      "aliases": [
+        "klamkin"
+      ],
+      "detail": "Founding father of the USAMO and prolific problem proposer for Crux Mathematicorum!"
+    },
+    {
+      "canonical": "Ross Honsberger",
+      "tier": "krillion",
+      "aliases": [
+        "honsberger"
+      ],
+      "detail": "Waterloo legend whose Mathematical Gems & Episodes in 19th-Century Geometry series preserved hundreds of forgotten olympiad jewels!"
+    },
+    {
+      "canonical": "Sal Khan",
+      "tier": "plankton",
+      "aliases": [
+        "salman khan",
+        "khan academy"
+      ],
+      "detail": "Founder of Khan Academy — taught algebra, calculus, and linear algebra to over 100 million students worldwide!"
+    }
+  ]
+}

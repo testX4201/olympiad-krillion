@@ -1,0 +1,93 @@
+{
+  "id": "num-product-of-three-consecutive",
+  "title": "Write down a product of 3 consecutive positive integers m(m+1)(m+2)",
+  "scopeNote": "Any integer of the form m(m+1)(m+2) (6, 24, 60, 120, 210, 336, 504, 720, …) — always divisible by 6 and never a perfect power!",
+  "placeholder": "e.g. 6, 24, 60, 120, 720...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "tierNotes": {
+    "plankton": "m ≤ 4 (6, 24, 60, 120)",
+    "too_clever": "5 ≤ m ≤ 10 (210, 336, 504, 720, 990, 1320)",
+    "schooler": "11 ≤ m ≤ 25",
+    "rare": "26 ≤ m ≤ 80",
+    "deep_cut": "81 ≤ m ≤ 300",
+    "krillion": "m > 300"
+  },
+  "answers": [
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1 × 2 × 3."
+    },
+    {
+      "canonical": "24",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2 × 3 × 4."
+    },
+    {
+      "canonical": "60",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3 × 4 × 5."
+    },
+    {
+      "canonical": "120",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4 × 5 × 6 = 5!."
+    },
+    {
+      "canonical": "210",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5 × 6 × 7 = 2·3·5·7 (primorial!)."
+    },
+    {
+      "canonical": "720",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "8 × 9 × 10 = 6! — famous Olympiad coincidence!"
+    },
+    {
+      "canonical": "1320",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "10 × 11 × 12."
+    },
+    {
+      "canonical": "1716",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "11 × 12 × 13."
+    },
+    {
+      "canonical": "15600",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "24 × 25 × 26."
+    },
+    {
+      "canonical": "1030200",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "100 × 101 × 102."
+    },
+    {
+      "canonical": "1003002000",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1000 × 1001 × 1002."
+    },
+    {
+      "canonical": "132600",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "50 × 51 × 52."
+    }
+  ],
+  "rule": "product_of_three_consecutive",
+  "expressions": true
+}

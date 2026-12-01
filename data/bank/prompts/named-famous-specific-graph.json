@@ -1,0 +1,371 @@
+{
+  "id": "named-famous-specific-graph",
+  "title": "Name a famous named graph in graph theory",
+  "scopeNote": "Iconic graphs and graph families from combinatorics (e.g. Petersen Graph, Complete Graph K_n, Utility Graph K_{3,3}, Hypercube Q_n).",
+  "placeholder": "e.g. Petersen Graph, Complete Graph, Hypercube Graph...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Complete Graph",
+      "tier": "plankton",
+      "aliases": [
+        "k_n",
+        "clique",
+        "k5",
+        "k_5"
+      ],
+      "detail": "K_n — every pair of the n vertices is connected by an edge."
+    },
+    {
+      "canonical": "Complete Bipartite Graph",
+      "tier": "plankton",
+      "aliases": [
+        "k_{m,n}",
+        "k_m,n",
+        "biclique"
+      ],
+      "detail": "K_{m,n} — all edges between an m-set and an n-set."
+    },
+    {
+      "canonical": "Petersen Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "petersen",
+        "kg(5,2)"
+      ],
+      "detail": "10-vertex, 15-edge 3-regular graph — the universal counterexample in graph theory!"
+    },
+    {
+      "canonical": "Cycle Graph",
+      "tier": "plankton",
+      "aliases": [
+        "c_n",
+        "cycle"
+      ],
+      "detail": "C_n — n vertices arranged in a single closed loop."
+    },
+    {
+      "canonical": "Path Graph",
+      "tier": "plankton",
+      "aliases": [
+        "p_n",
+        "path"
+      ],
+      "detail": "P_n — n vertices connected in a single chain."
+    },
+    {
+      "canonical": "Star Graph",
+      "tier": "plankton",
+      "aliases": [
+        "s_n",
+        "k_{1,n}"
+      ],
+      "detail": "K_{1,n} — one central hub connected to n leaves."
+    },
+    {
+      "canonical": "Hypercube Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "q_n",
+        "cube graph",
+        "n-cube"
+      ],
+      "detail": "Q_n — binary strings of length n connected when they differ in 1 bit."
+    },
+    {
+      "canonical": "Utility Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "k_{3,3}",
+        "k33",
+        "three utilities graph"
+      ],
+      "detail": "K_{3,3} — smallest non-planar bipartite graph (Kuratowski's theorem!)."
+    },
+    {
+      "canonical": "Wheel Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "w_n",
+        "wheel"
+      ],
+      "detail": "Cycle C_n plus a universal hub vertex connected to every rim vertex."
+    },
+    {
+      "canonical": "Königsberg Bridges Graph",
+      "tier": "plankton",
+      "aliases": [
+        "konigsberg bridges",
+        "seven bridges of konigsberg"
+      ],
+      "detail": "4-vertex, 7-edge multigraph whose lack of an Eulerian walk founded graph theory (Euler 1736)!"
+    },
+    {
+      "canonical": "Tetrahedral Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "k_4",
+        "k4"
+      ],
+      "detail": "K_4 — skeleton of the regular tetrahedron."
+    },
+    {
+      "canonical": "Octahedral Graph",
+      "tier": "schooler",
+      "aliases": [
+        "k_{2,2,2}"
+      ],
+      "detail": "6-vertex, 12-edge 4-regular skeleton of the octahedron."
+    },
+    {
+      "canonical": "Dodecahedral Graph",
+      "tier": "schooler",
+      "aliases": [
+        "dodecahedron graph"
+      ],
+      "detail": "20-vertex, 30-edge 3-regular planar graph — inspiration for Hamilton's Icosian game!"
+    },
+    {
+      "canonical": "Icosahedral Graph",
+      "tier": "schooler",
+      "aliases": [
+        "icosahedron graph"
+      ],
+      "detail": "12-vertex, 30-edge 5-regular planar graph."
+    },
+    {
+      "canonical": "Turán Graph",
+      "tier": "schooler",
+      "aliases": [
+        "turan graph",
+        "t(n,r)"
+      ],
+      "detail": "Balanced complete r-partite graph maximizing edges without containing K_{r+1}!"
+    },
+    {
+      "canonical": "Kneser Graph",
+      "tier": "schooler",
+      "aliases": [
+        "kg(n,k)"
+      ],
+      "detail": "Vertices are k-subsets of [n], adjacent when disjoint — KG(5, 2) is the Petersen graph!"
+    },
+    {
+      "canonical": "Heawood Graph",
+      "tier": "rare",
+      "aliases": [
+        "fano plane incidence graph"
+      ],
+      "detail": "14-vertex, 21-edge bipartite 3-regular graph — incidence graph of the Fano plane!"
+    },
+    {
+      "canonical": "Moser Spindle",
+      "tier": "rare",
+      "aliases": [
+        "moser graph"
+      ],
+      "detail": "7-vertex unit-distance graph with chromatic number 4 (Hadwiger-Nelson lower bound!)."
+    },
+    {
+      "canonical": "Grötzsch Graph",
+      "tier": "rare",
+      "aliases": [
+        "grotzsch graph",
+        "mycielskian of c5"
+      ],
+      "detail": "Smallest triangle-free graph with chromatic number 4 (11 vertices, 20 edges)!"
+    },
+    {
+      "canonical": "Friendship Graph",
+      "tier": "schooler",
+      "aliases": [
+        "windmill graph",
+        "dutch windmill"
+      ],
+      "detail": "n triangles sharing one universal vertex — only graphs satisfying the Friendship Theorem!"
+    },
+    {
+      "canonical": "Claw Graph",
+      "tier": "schooler",
+      "aliases": [
+        "k_{1,3}",
+        "k13"
+      ],
+      "detail": "Star with 3 leaves — forbidden subgraph defining claw-free graphs (like line graphs)."
+    },
+    {
+      "canonical": "Ladder Graph",
+      "tier": "schooler",
+      "aliases": [
+        "p_n x p_2"
+      ],
+      "detail": "Cartesian product P_n × P_2."
+    },
+    {
+      "canonical": "Prism Graph",
+      "tier": "schooler",
+      "aliases": [
+        "c_n x p_2",
+        "circular ladder"
+      ],
+      "detail": "Skeleton of an n-gonal prism."
+    },
+    {
+      "canonical": "Möbius Ladder",
+      "tier": "rare",
+      "aliases": [
+        "mobius ladder"
+      ],
+      "detail": "Ladder with a half-twist — non-planar cubic graph M_{2n}."
+    },
+    {
+      "canonical": "Paley Graph",
+      "tier": "rare",
+      "aliases": [
+        "quadratic residue graph"
+      ],
+      "detail": "Vertices F_q (q ≡ 1 mod 4), adjacent when difference is a nonzero square — self-complementary!"
+    },
+    {
+      "canonical": "Hoffman-Singleton Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "hoffman-singleton"
+      ],
+      "detail": "50-vertex, 7-regular Moore graph of girth 5!"
+    },
+    {
+      "canonical": "Tutte Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "tutte's counterexample"
+      ],
+      "detail": "46-vertex 3-connected cubic planar graph with NO Hamiltonian cycle (disproved Tait's conjecture!)."
+    },
+    {
+      "canonical": "Clebsch Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "greenwood-gleason graph"
+      ],
+      "detail": "16-vertex, 5-regular triangle-free graph from Ramsey R(3,3,3) = 17!"
+    },
+    {
+      "canonical": "Frucht Graph",
+      "tier": "krillion",
+      "aliases": [
+        "frucht's graph"
+      ],
+      "detail": "Smallest 3-regular asymmetric graph (trivial automorphism group, 12 vertices)."
+    },
+    {
+      "canonical": "Shrikhande Graph",
+      "tier": "krillion",
+      "aliases": [
+        "shrikhande"
+      ],
+      "detail": "16-vertex strongly regular graph sharing all parameters with the 4×4 rook's graph!"
+    },
+    {
+      "canonical": "Chvátal Graph",
+      "tier": "krillion",
+      "aliases": [
+        "chvatal graph"
+      ],
+      "detail": "Smallest triangle-free 4-regular 4-chromatic graph (12 vertices, 24 edges)."
+    },
+    {
+      "canonical": "Pappus Graph",
+      "tier": "rare",
+      "aliases": [
+        "pappus"
+      ],
+      "detail": "18-vertex, 27-edge bipartite 3-regular Levi graph of the Pappus configuration!"
+    },
+    {
+      "canonical": "Complete Graph K_n",
+      "tier": "plankton",
+      "aliases": [
+        "kn"
+      ],
+      "detail": "Every pair of n vertices connected by an edge — C(n, 2) edges total!"
+    },
+    {
+      "canonical": "Utility Graph K_{3,3}",
+      "tier": "plankton",
+      "aliases": [
+        "k3,3"
+      ],
+      "detail": "Complete bipartite graph on 3+3 vertices — one of Kuratowski's two forbidden non-planar minors!"
+    },
+    {
+      "canonical": "Hypercube Graph Q_n",
+      "tier": "too_clever",
+      "aliases": [
+        "hypercube q_n"
+      ],
+      "detail": "n-regular bipartite graph on 2^n binary strings differing in 1 bit!"
+    },
+    {
+      "canonical": "Cycle Graph C_n",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Single closed cycle of n vertices and n edges!"
+    },
+    {
+      "canonical": "Path Graph P_n",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Simple path on n vertices with n − 1 edges!"
+    },
+    {
+      "canonical": "Star Graph K_{1,n}",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "One central hub connected to n leaf vertices!"
+    },
+    {
+      "canonical": "Wheel Graph W_n",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Cycle C_n joined to a central universal hub vertex!"
+    },
+    {
+      "canonical": "Complete Bipartite Graph K_{m,n}",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Two vertex parts of sizes m and n with all mn edges between them!"
+    },
+    {
+      "canonical": "Desargues Graph (GP(10, 3))",
+      "tier": "rare",
+      "aliases": [
+        "desargues graph"
+      ],
+      "detail": "20-vertex 3-regular symmetric bipartite graph representing the Desargues configuration!"
+    },
+    {
+      "canonical": "Möbius-Kantor Graph (GP(8, 3))",
+      "tier": "deep_cut",
+      "aliases": [
+        "mobius-kantor graph",
+        "moebius-kantor graph"
+      ],
+      "detail": "16-vertex 3-regular symmetric graph of the Möbius-Kantor configuration!"
+    },
+    {
+      "canonical": "Rook's Graph (K_m □ K_n)",
+      "tier": "schooler",
+      "aliases": [
+        "rook's graph",
+        "rooks graph"
+      ],
+      "detail": "Cartesian product of two cliques representing all legal chess rook moves on an m × n board!"
+    }
+  ],
+  "stripSuffixes": [
+    "graph"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "num-prime-1-mod-4",
+  "title": "Write down a prime congruent to 1 (mod 4)",
+  "scopeNote": "By Fermat's Two-Square Theorem, these are exactly the odd primes expressible as a² + b² (5, 13, 17, 29, 37, …).",
+  "placeholder": "e.g. 5, 13, 17, 29, 97, 137...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "tierNotes": {
+    "plankton": "5, 13, 17, 29, 37, 41",
+    "too_clever": "53..113 (53, 61, 73, 89, 97, 101, 109, 113)",
+    "schooler": "137..500",
+    "rare": "501..5000",
+    "deep_cut": "5001..100000 (e.g. 65537)",
+    "krillion": "p > 100000"
+  },
+  "answers": [
+    {
+      "canonical": "5",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1² + 2²."
+    },
+    {
+      "canonical": "13",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² + 3²."
+    },
+    {
+      "canonical": "17",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1² + 4² (Fermat prime)."
+    },
+    {
+      "canonical": "29",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² + 5²."
+    },
+    {
+      "canonical": "97",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "4² + 9² — largest 2-digit prime!"
+    },
+    {
+      "canonical": "101",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "1² + 10²."
+    },
+    {
+      "canonical": "137",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "4² + 11² — inverse fine-structure constant!"
+    },
+    {
+      "canonical": "257",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "1² + 16² (Fermat prime)."
+    },
+    {
+      "canonical": "1009",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "15² + 28² — smallest 4-digit prime!"
+    },
+    {
+      "canonical": "65537",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "1² + 256² (largest known Fermat prime!)."
+    },
+    {
+      "canonical": "1000033",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Prime ≡ 1 (mod 4) above 10⁶."
+    }
+  ],
+  "rule": "prime_1_mod_4",
+  "expressions": true
+}

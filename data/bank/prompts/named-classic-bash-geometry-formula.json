@@ -1,0 +1,402 @@
+{
+  "id": "named-classic-bash-geometry-formula",
+  "title": "Name a classic coordinate, barycentric, or complex-bash geometry formula",
+  "scopeNote": "Computational geometry workhorses (e.g. Distance Formula, Shoelace Formula, Centroid (A+B+C)/3, Orthocenter a+b+c, Barycentric Coordinates, Conway Notation).",
+  "placeholder": "e.g. Distance Formula, Shoelace Formula, Barycentric Coordinates, Orthocenter a+b+c...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Distance Formula",
+      "tier": "plankton",
+      "aliases": [
+        "euclidean distance"
+      ],
+      "detail": "√((x_2 − x_1)² + (y_2 − y_1)²)."
+    },
+    {
+      "canonical": "Midpoint Formula",
+      "tier": "plankton",
+      "aliases": [
+        "(a+b)/2"
+      ],
+      "detail": "((x_1 + x_2)/2, (y_1 + y_2)/2)."
+    },
+    {
+      "canonical": "Slope Formula",
+      "tier": "plankton",
+      "aliases": [
+        "rise over run",
+        "gradient formula"
+      ],
+      "detail": "(y_2 − y_1)/(x_2 − x_1) — perpendicular iff m_1 m_2 = −1!"
+    },
+    {
+      "canonical": "Point-to-Line Distance",
+      "tier": "plankton",
+      "aliases": [
+        "perpendicular distance formula"
+      ],
+      "detail": "|Ax_0 + By_0 + C| / √(A² + B²)."
+    },
+    {
+      "canonical": "Shoelace Formula",
+      "tier": "plankton",
+      "aliases": [
+        "gauss's area formula",
+        "surveyor's formula",
+        "area by coordinates formula",
+        "area by coordinates"
+      ],
+      "detail": "1/2 |∑ (x_i y_{i+1} − x_{i+1} y_i)| computes ANY polygon's area from its vertex coordinates!"
+    },
+    {
+      "canonical": "Section Formula",
+      "tier": "plankton",
+      "aliases": [
+        "internal division",
+        "weighted average point"
+      ],
+      "detail": "(mB + nA)/(m + n) divides segment AB in ratio m : n."
+    },
+    {
+      "canonical": "Circle Equation",
+      "tier": "plankton",
+      "aliases": [
+        "(x-h)^2 + (y-k)^2 = r^2"
+      ],
+      "detail": "(x − h)² + (y − k)² = r²."
+    },
+    {
+      "canonical": "Centroid Formula",
+      "tier": "plankton",
+      "aliases": [
+        "(a+b+c)/3",
+        "centroid (a+b+c)/3",
+        "centroid formula (a+b+c)/3",
+        "centroid formula"
+      ],
+      "detail": "G = (A + B + C)/3 in Cartesian, complex, AND barycentric coordinates!"
+    },
+    {
+      "canonical": "Incenter Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "(aa+bb+cc)/(a+b+c)",
+        "incenter barycentric coordinates (a:b:c)",
+        "incenter barycentric coordinates"
+      ],
+      "detail": "I = (aA + bB + cC)/(a + b + c) — barycentric coordinates (a : b : c)!"
+    },
+    {
+      "canonical": "Orthocenter on Unit Circle",
+      "tier": "too_clever",
+      "aliases": [
+        "h = a + b + c",
+        "orthocenter a+b+c",
+        "orthocenter formula a+b+c",
+        "h=a+b+c"
+      ],
+      "detail": "When (ABC) is the unit circle, H = a + b + c!"
+    },
+    {
+      "canonical": "Nine-Point Center on Unit Circle",
+      "tier": "too_clever",
+      "aliases": [
+        "n = (a+b+c)/2"
+      ],
+      "detail": "On the unit circle, N_9 = (a + b + c)/2!"
+    },
+    {
+      "canonical": "Barycentric Coordinates",
+      "tier": "too_clever",
+      "aliases": [
+        "bary bash",
+        "areal coordinates"
+      ],
+      "detail": "Express every point P as a unique weighted average xA + yB + zC with x + y + z = 1!"
+    },
+    {
+      "canonical": "Trilinear Coordinates",
+      "tier": "schooler",
+      "aliases": [
+        "trilinears"
+      ],
+      "detail": "Signed distances from P to the three sides BC, CA, AB (incenter is 1 : 1 : 1!)."
+    },
+    {
+      "canonical": "Mass Points",
+      "tier": "too_clever",
+      "aliases": [
+        "center of mass geometry"
+      ],
+      "detail": "Assign weights to vertices so every cevian intersection is a fulcrum — crushes ratio problems!"
+    },
+    {
+      "canonical": "Tangents Intersection on Unit Circle",
+      "tier": "schooler",
+      "aliases": [
+        "2ab/(a+b)",
+        "unit circle tangents"
+      ],
+      "detail": "Tangents to the unit circle at a and b meet at 2ab/(a + b)!"
+    },
+    {
+      "canonical": "Foot of Perpendicular on Unit Circle",
+      "tier": "schooler",
+      "aliases": [
+        "(a+b+z-ab zbar)/2",
+        "reflection across chord"
+      ],
+      "detail": "Reflection of z across chord ab on the unit circle is a + b − ab z̄!"
+    },
+    {
+      "canonical": "Complex Concyclicity Criterion",
+      "tier": "schooler",
+      "aliases": [
+        "real cross-ratio",
+        "complex cross-ratio"
+      ],
+      "detail": "Four complex numbers a, b, c, d are concyclic/collinear iff (a−c)(b−d)/((a−d)(b−c)) ∈ R!"
+    },
+    {
+      "canonical": "Complex Collinearity Criterion",
+      "tier": "schooler",
+      "aliases": [
+        "chord equation z + ab zbar = a + b",
+        "complex unit circle formula"
+      ],
+      "detail": "Line through unit-circle points a and b has equation z + ab z̄ = a + b!"
+    },
+    {
+      "canonical": "Conway Notation",
+      "tier": "schooler",
+      "aliases": [
+        "s_a s_b s_c",
+        "conway triangle notation"
+      ],
+      "detail": "S_A = (b² + c² − a²)/2 = bc cos A — makes barycentric perpendicularity formulas compact!"
+    },
+    {
+      "canonical": "Barycentric Circle Equation",
+      "tier": "rare",
+      "aliases": [
+        "a^2 yz + b^2 zx + c^2 xy = 0"
+      ],
+      "detail": "Circumcircle (ABC) is simply a²yz + b²zx + c²xy = 0; any circle adds (x+y+z)(ux+vy+wz) = 0!"
+    },
+    {
+      "canonical": "Barycentric Distance Formula",
+      "tier": "rare",
+      "aliases": [
+        "displacement vector distance"
+      ],
+      "detail": "|PQ|² = −(a² Δy Δz + b² Δz Δx + c² Δx Δy) for normalized displacement (Δx, Δy, Δz)!"
+    },
+    {
+      "canonical": "Barycentric Collinearity Determinant",
+      "tier": "schooler",
+      "aliases": [
+        "3x3 determinant = 0"
+      ],
+      "detail": "Three points are collinear iff the 3×3 determinant of their barycentric coordinates is 0!"
+    },
+    {
+      "canonical": "Barycentric Area Formula",
+      "tier": "schooler",
+      "aliases": [
+        "determinant triangle area"
+      ],
+      "detail": "[PQR] / [ABC] equals the 3×3 determinant of normalized barycentric coordinates of P, Q, R!"
+    },
+    {
+      "canonical": "Stewart's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "man + dad = bmb + cnc"
+      ],
+      "detail": "man + dad = bmb + cnc — computes ANY cevian length in seconds!"
+    },
+    {
+      "canonical": "Dot Product Perpendicularity",
+      "tier": "plankton",
+      "aliases": [
+        "u . v = 0"
+      ],
+      "detail": "Two vectors are perpendicular iff u · v = 0."
+    },
+    {
+      "canonical": "Cross Product Area",
+      "tier": "plankton",
+      "aliases": [
+        "1/2 |u x v|"
+      ],
+      "detail": "Triangle area equals 1/2 |u × v|."
+    },
+    {
+      "canonical": "Rotation by 90 Degrees",
+      "tier": "plankton",
+      "aliases": [
+        "multiply by i",
+        "(-y, x)",
+        "rotation formula"
+      ],
+      "detail": "(x, y) ↦ (−y, x), or simply multiply by i in the complex plane!"
+    },
+    {
+      "canonical": "Isogonal Conjugate in Barycentrics",
+      "tier": "rare",
+      "aliases": [
+        "(a^2/x : b^2/y : c^2/z)"
+      ],
+      "detail": "Isogonal conjugate of (x : y : z) is (a²/x : b²/y : c²/z) — symmedian point is (a² : b² : c²)!"
+    },
+    {
+      "canonical": "Barycentric Perpendicularity Criterion",
+      "tier": "deep_cut",
+      "aliases": [
+        "efft perpendicularity",
+        "conway perpendicularity"
+      ],
+      "detail": "0 = a²(y_1 z_2 + z_1 y_2) + … checks perpendicularity of two displacement vectors in barycentrics!"
+    },
+    {
+      "canonical": "Evan Chen's Complex Incircle Setup",
+      "tier": "krillion",
+      "aliases": [
+        "a = u^2 b = v^2 c = w^2",
+        "incenter = -(uv+vw+wu)"
+      ],
+      "detail": "Set a = u², b = v², c = w² on the unit circle: arc midpoints are −vw, −wu, −uv and I = −(uv + vw + wu)!"
+    },
+    {
+      "canonical": "Orthocenter Formula (Unit Circle)",
+      "tier": "plankton",
+      "aliases": [
+        "orthocenter formula"
+      ],
+      "detail": "When ΔABC lies on the unit circle, the orthocenter is simply h = a + b + c!"
+    },
+    {
+      "canonical": "Circumcenter Formula",
+      "tier": "plankton",
+      "aliases": [
+        "circumcenter complex formula",
+        "circumcenter barycentric"
+      ],
+      "detail": "O = 0 on the unit circle, or (a²S_A : b²S_B : c²S_C) in barycentric coordinates!"
+    },
+    {
+      "canonical": "Complex Rotation Formula",
+      "tier": "plankton",
+      "aliases": [
+        "rotation by i",
+        "complex rotation"
+      ],
+      "detail": "Rotating z around center c by angle θ: c + (z − c) e^{iθ} (multiply by i for 90°!)!"
+    },
+    {
+      "canonical": "Euler Line Formula",
+      "tier": "plankton",
+      "aliases": [
+        "og = 1/3 oh",
+        "h = 3g - 2o"
+      ],
+      "detail": "H − O = 3(G − O) — instant vector/complex relation tying O, G, and H!"
+    },
+    {
+      "canonical": "Point-Line Distance Formula",
+      "tier": "plankton",
+      "aliases": [
+        "distance from point to line"
+      ],
+      "detail": "|ax₀ + by₀ + c| / √(a² + b²) — essential coordinate-bash workhorse!"
+    },
+    {
+      "canonical": "Determinant Area Formula",
+      "tier": "plankton",
+      "aliases": [
+        "triangle area determinant"
+      ],
+      "detail": "Area of ΔABC = ½ |det[[x₁,y₁,1],[x₂,y₂,1],[x₃,y₃,1]]|!"
+    },
+    {
+      "canonical": "Incenter Barycentrics (a : b : c)",
+      "tier": "plankton",
+      "aliases": [
+        "incenter barycentrics",
+        "incenter (a:b:c)"
+      ],
+      "detail": "Incenter I has the cleanest barycentric coordinates of all: (a : b : c)!"
+    },
+    {
+      "canonical": "Ceva's Theorem in Barycentrics",
+      "tier": "too_clever",
+      "aliases": [
+        "ceva in barycentrics",
+        "barycentric ceva"
+      ],
+      "detail": "Cevian points (0:y:z), (x:0:z), (x:y:0) concur iff the product of ratios is 1!"
+    },
+    {
+      "canonical": "Apollonius's Theorem (Median Length m_a² = (2b²+2c²−a²)/4)",
+      "tier": "plankton",
+      "aliases": [
+        "apollonius's theorem",
+        "apollonius theorem"
+      ],
+      "detail": "Instant median length from side lengths — special case of Stewart's theorem!"
+    },
+    {
+      "canonical": "Routh's Theorem (Cevian Triangle Area Ratio)",
+      "tier": "schooler",
+      "aliases": [
+        "routh's theorem",
+        "routh theorem"
+      ],
+      "detail": "Exact area ratio of the triangle formed by three arbitrary cevians dividing the sides in ratios x, y, z!"
+    },
+    {
+      "canonical": "Euler's Formula (OI² = R(R − 2r))",
+      "tier": "too_clever",
+      "aliases": [
+        "euler's formula oi^2 = r(r-2r)",
+        "euler oi^2 = r(r-2r)"
+      ],
+      "detail": "Exact distance between circumcenter O and incenter I — immediately implies R ≥ 2r!"
+    },
+    {
+      "canonical": "Complex Orthocenter (h = a + b + c on Unit Circle)",
+      "tier": "plankton",
+      "aliases": [
+        "complex orthocenter h = a+b+c",
+        "h = a+b+c"
+      ],
+      "detail": "The #1 reason olympiad geometry kids reach for unit-circle complex bash!"
+    },
+    {
+      "canonical": "Barycentric Line Equation (ux + vy + wz = 0)",
+      "tier": "too_clever",
+      "aliases": [
+        "barycentric line equation ux+vy+wz=0",
+        "barycentric line equation"
+      ],
+      "detail": "Every line in homogeneous barycentrics is a linear equation, and concurrency is a 3×3 determinant = 0!"
+    },
+    {
+      "canonical": "Symmedian Point Barycentrics (a² : b² : c²)",
+      "tier": "too_clever",
+      "aliases": [
+        "symmedian point barycentrics (a^2:b^2:c^2)",
+        "symmedian point barycentrics"
+      ],
+      "detail": "Lemoine/symmedian point K has the cleanest barycentric coordinates in the triangle!"
+    }
+  ],
+  "stripSuffixes": [
+    "formula",
+    "equation",
+    "criterion"
+  ]
+}

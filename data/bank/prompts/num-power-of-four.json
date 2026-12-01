@@ -1,0 +1,93 @@
+{
+  "id": "num-power-of-four",
+  "title": "Write down a positive power of 4 (4^k)",
+  "scopeNote": "Any exact power of 4 (1, 4, 16, 64, 256, 1024, 4096, 16384, 65536, …). Expressions like 4^12 work too!",
+  "placeholder": "e.g. 4, 16, 64, 256, 1024, 4096...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "power_of_four",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "4^0..4^5 (1..1024)",
+    "too_clever": "4^6..4^9 (4096..262144)",
+    "schooler": "4^10..4^14",
+    "rare": "4^15..4^20",
+    "deep_cut": "4^21..4^30",
+    "krillion": "4^31 or larger"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4^0."
+    },
+    {
+      "canonical": "4",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4^1."
+    },
+    {
+      "canonical": "16",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4^2."
+    },
+    {
+      "canonical": "64",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4^3 = 2^6."
+    },
+    {
+      "canonical": "256",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4^4."
+    },
+    {
+      "canonical": "1024",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4^5 = 2^10."
+    },
+    {
+      "canonical": "4096",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "4^6 = 2^12."
+    },
+    {
+      "canonical": "65536",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "4^8 = 2^16."
+    },
+    {
+      "canonical": "1048576",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "4^10 = 2^20."
+    },
+    {
+      "canonical": "1073741824",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "4^15 = 2^30."
+    },
+    {
+      "canonical": "4398046511104",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "4^21 = 2^42."
+    },
+    {
+      "canonical": "4611686018427387904",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "4^31 = 2^62."
+    }
+  ]
+}

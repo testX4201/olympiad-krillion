@@ -1,0 +1,351 @@
+{
+  "id": "named-olympiad-exam-day-habit",
+  "title": "Name a classic math olympiad exam-day tool, habit, or ritual",
+  "scopeNote": "Everyday contest-day essentials & habits (e.g. Compass, Straightedge, Scratch Paper, Small Cases First, Big Clean Diagram, Snacks, Partial Credit).",
+  "placeholder": "e.g. Compass, Straightedge, Small Cases First, Big Clean Diagram, Snacks...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Compass",
+      "tier": "plankton",
+      "aliases": [
+        "drawing compass"
+      ],
+      "detail": "Essential for drawing accurate circles in geometry problems!"
+    },
+    {
+      "canonical": "Straightedge",
+      "tier": "plankton",
+      "aliases": [
+        "ruler"
+      ],
+      "detail": "For clean straight lines (and measuring ratios to sanity-check conjectures!)."
+    },
+    {
+      "canonical": "Pencil",
+      "tier": "plankton",
+      "aliases": [
+        "mechanical pencil",
+        "pen"
+      ],
+      "detail": "Your primary weapon for 4.5 hours."
+    },
+    {
+      "canonical": "Eraser",
+      "tier": "plankton",
+      "aliases": [
+        "rubber"
+      ],
+      "detail": "Always disappears into another dimension mid-exam."
+    },
+    {
+      "canonical": "Scratch Paper",
+      "tier": "plankton",
+      "aliases": [
+        "rough paper",
+        "scrap paper"
+      ],
+      "detail": "Where 95% of your real work lives before the clean write-up."
+    },
+    {
+      "canonical": "Water Bottle",
+      "tier": "plankton",
+      "aliases": [
+        "water"
+      ],
+      "detail": "Stay hydrated during a 4.5-hour exam!"
+    },
+    {
+      "canonical": "Snacks",
+      "tier": "plankton",
+      "aliases": [
+        "chocolate",
+        "bananas",
+        "food"
+      ],
+      "detail": "Dark chocolate, trail mix, or bananas for the Hour-3 brain slump."
+    },
+    {
+      "canonical": "Analog Watch",
+      "tier": "plankton",
+      "aliases": [
+        "watch",
+        "clock",
+        "time management",
+        "timer"
+      ],
+      "detail": "Track your 4.5 hours (smartwatches are strictly banned!)."
+    },
+    {
+      "canonical": "Big Clean Diagram",
+      "tier": "plankton",
+      "aliases": [
+        "draw a big diagram",
+        "draw to scale"
+      ],
+      "detail": "Rule #1 of olympiad geometry: a huge, accurate diagram practically solves P1/P4 for you!"
+    },
+    {
+      "canonical": "Small Cases First",
+      "tier": "plankton",
+      "aliases": [
+        "test small cases",
+        "try n=1 2 3"
+      ],
+      "detail": "Never stare at general n before testing n = 1, 2, 3, 4 by hand!"
+    },
+    {
+      "canonical": "Read All Problems First",
+      "tier": "plankton",
+      "aliases": [
+        "read all three problems"
+      ],
+      "detail": "Read P1, P2, P3 in the first 10 minutes so your subconscious chews on P2/P3 while you solve P1!"
+    },
+    {
+      "canonical": "Check Edge Cases",
+      "tier": "plankton",
+      "aliases": [
+        "edge cases",
+        "boundary cases",
+        "check n=1"
+      ],
+      "detail": "Catch n = 0, negative numbers, collinear points, or degenerate triangles before turning in!"
+    },
+    {
+      "canonical": "Sanity Check",
+      "tier": "plankton",
+      "aliases": [
+        "check for silly mistakes",
+        "silly check",
+        "check work"
+      ],
+      "detail": "Plug simple numbers into your final formula to catch sign or factor-of-2 errors!"
+    },
+    {
+      "canonical": "Clean Write-Up",
+      "tier": "plankton",
+      "aliases": [
+        "write up cleanly",
+        "clear proof"
+      ],
+      "detail": "Make the grader's life effortless — clearly state claims, lemmas, and base cases!"
+    },
+    {
+      "canonical": "Partial Credit Write-Up",
+      "tier": "too_clever",
+      "aliases": [
+        "write down partial progress",
+        "partial credit"
+      ],
+      "detail": "In the last 20 minutes, cleanly write every proved lemma on unsolved problems — often worth 1–3 points!"
+    },
+    {
+      "canonical": "Bathroom Walk",
+      "tier": "too_clever",
+      "aliases": [
+        "take a walk",
+        "mental reset"
+      ],
+      "detail": "Standing up and walking down the hall breaks tunnel vision better than staring at paper!"
+    },
+    {
+      "canonical": "Re-read the Problem Statement",
+      "tier": "plankton",
+      "aliases": [
+        "reread the problem",
+        "read twice"
+      ],
+      "detail": "Saves you from proving the wrong theorem because you missed 'distinct' or 'positive'!"
+    },
+    {
+      "canonical": "Colored Pens",
+      "tier": "too_clever",
+      "aliases": [
+        "highlighters",
+        "colored pencils"
+      ],
+      "detail": "Color-coding equal angles and cyclic quads on a messy geometry diagram!"
+    },
+    {
+      "canonical": "Check Equality Case",
+      "tier": "too_clever",
+      "aliases": [
+        "equality case"
+      ],
+      "detail": "In every inequality, check when equality holds — it immediately reveals which bounds are tight!"
+    },
+    {
+      "canonical": "Sleep Well the Night Before",
+      "tier": "plankton",
+      "aliases": [
+        "good sleep"
+      ],
+      "detail": "Worth more than 5 extra hours of midnight cramming."
+    },
+    {
+      "canonical": "Graph Paper",
+      "tier": "plankton",
+      "aliases": [
+        "grid paper"
+      ],
+      "detail": "Lifesaver for coordinate bashing and polyomino/grid combo problems."
+    },
+    {
+      "canonical": "Avoid Fake-Solving",
+      "tier": "too_clever",
+      "aliases": [
+        "check every step",
+        "dont fake solve"
+      ],
+      "detail": "Actively try to BREAK your own proof before celebrating!"
+    },
+    {
+      "canonical": "Coordinate Bash Backup",
+      "tier": "schooler",
+      "aliases": [
+        "emergency bash",
+        "complex bash backup"
+      ],
+      "detail": "When synthetic geo stalls at Hour 3, drop axes and bash your way to 7/7!"
+    },
+    {
+      "canonical": "Box the Final Answer",
+      "tier": "plankton",
+      "aliases": [
+        "highlight final answer"
+      ],
+      "detail": "Make sure your final answer or theorem statement stands out unambiguously."
+    },
+    {
+      "canonical": "Label Every Point",
+      "tier": "too_clever",
+      "aliases": [
+        "define all notation"
+      ],
+      "detail": "Define every new point or variable before using it so Coordinators don't dock a point!"
+    },
+    {
+      "canonical": "Clarification Card",
+      "tier": "schooler",
+      "aliases": [
+        "ask a clarification question"
+      ],
+      "detail": "Ask the Jury during the first 30 minutes if a wording detail seems ambiguous."
+    },
+    {
+      "canonical": "Double-Check Induction Base Case",
+      "tier": "too_clever",
+      "aliases": [
+        "base case check"
+      ],
+      "detail": "Classic 6/7 heartbreaker: forgetting n = 1 or n = 2 in strong induction!"
+    },
+    {
+      "canonical": "No Protractor",
+      "tier": "schooler",
+      "aliases": [
+        "protractor banned"
+      ],
+      "detail": "Protractors are banned at the IMO — only straightedge and compass are allowed!"
+    },
+    {
+      "canonical": "Lucky Mascot",
+      "tier": "rare",
+      "aliases": [
+        "team plushie",
+        "lucky charm"
+      ],
+      "detail": "Many IMO teams bring a tiny plushie mascot to sit on their desk for good luck!"
+    },
+    {
+      "canonical": "Silly-Proofing Checklist",
+      "tier": "deep_cut",
+      "aliases": [
+        "evan chen silly checklist"
+      ],
+      "detail": "End-of-exam audit: did I use every hypothesis, handle division by zero, and check all cases?"
+    },
+    {
+      "canonical": "The 7-Point Stare",
+      "tier": "krillion",
+      "aliases": [
+        "post-exam depression check"
+      ],
+      "detail": "Re-reading your proof 5 times after finishing early to make 100% sure there isn't a hidden gap!"
+    },
+    {
+      "canonical": "Bring Extra Pencils & Erasers",
+      "tier": "plankton",
+      "aliases": [
+        "extra pencils",
+        "spare pencils"
+      ],
+      "detail": "Rule #1 of exam day: never rely on a single mechanical pencil lead!"
+    },
+    {
+      "canonical": "Label Your Diagram Cleanly",
+      "tier": "plankton",
+      "aliases": [
+        "label diagram",
+        "label the diagram"
+      ],
+      "detail": "Mark equal angles, right angles, and cyclic quads clearly so you don't misread your own sketch!"
+    },
+    {
+      "canonical": "Write Down All Givens",
+      "tier": "plankton",
+      "aliases": [
+        "write down givens",
+        "list givens"
+      ],
+      "detail": "Re-copying every condition catches hidden hypotheses like 'positive integers' or 'distinct'!"
+    },
+    {
+      "canonical": "Sanity-Check Your Final Answer",
+      "tier": "plankton",
+      "aliases": [
+        "check your answer",
+        "check ur answer",
+        "double check answer"
+      ],
+      "detail": "Verify units digits, sign, bounds, and small cases before boxing the final number!"
+    },
+    {
+      "canonical": "Two-Pass Strategy (Easy First, Hard Second)",
+      "tier": "plankton",
+      "aliases": [
+        "two-pass strategy",
+        "two pass strategy"
+      ],
+      "detail": "Sweep all quick solves on Pass 1, then invest deep focus on hard problems on Pass 2!"
+    },
+    {
+      "canonical": "Halfway Time Check",
+      "tier": "plankton",
+      "aliases": [
+        "time check"
+      ],
+      "detail": "Check the clock at the midpoint so you never run out of time to write up your best proof!"
+    },
+    {
+      "canonical": "Box Your Final Answer",
+      "tier": "plankton",
+      "aliases": [
+        "box final answer"
+      ],
+      "detail": "Clearly box your final answer and double-check that you answered what the problem actually asked!"
+    },
+    {
+      "canonical": "Lucky Pen / Favorite Mechanical Pencil",
+      "tier": "too_clever",
+      "aliases": [
+        "lucky pen",
+        "lucky pencil"
+      ],
+      "detail": "Every veteran olympiad student has a trusted writing instrument they never leave home without!"
+    }
+  ]
+}

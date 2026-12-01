@@ -1,0 +1,343 @@
+{
+  "id": "named-classic-geometric-quantity",
+  "title": "Name a classic geometric quantity, measure, or invariant of a shape",
+  "scopeNote": "Core shape measurements & invariants (e.g. Perimeter, Area, Volume, Surface Area, Semiperimeter, Inradius, Circumradius, Apothem, Curvature, Euler Characteristic, Genus).",
+  "placeholder": "e.g. Perimeter, Area, Volume, Surface Area, Semiperimeter, Inradius, Circumradius...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Length",
+      "tier": "plankton",
+      "aliases": [
+        "side length",
+        "width",
+        "height",
+        "altitude",
+        "base"
+      ],
+      "detail": "1D linear extent of a segment or side."
+    },
+    {
+      "canonical": "Perimeter",
+      "tier": "plankton",
+      "aliases": [
+        "circumference"
+      ],
+      "detail": "Total length around the boundary of a 2D shape."
+    },
+    {
+      "canonical": "Area",
+      "tier": "plankton",
+      "aliases": [
+        "signed area",
+        "cross-sectional area"
+      ],
+      "detail": "2D measure of the interior region of a shape."
+    },
+    {
+      "canonical": "Surface Area",
+      "tier": "plankton",
+      "aliases": [
+        "lateral surface area",
+        "total surface area"
+      ],
+      "detail": "Total 2D area covering the outer boundary of a 3D solid."
+    },
+    {
+      "canonical": "Volume",
+      "tier": "plankton",
+      "aliases": [
+        "capacity"
+      ],
+      "detail": "3D space enclosed inside a solid."
+    },
+    {
+      "canonical": "Semiperimeter",
+      "tier": "plankton",
+      "aliases": [
+        "half perimeter",
+        "s = (a+b+c)/2"
+      ],
+      "detail": "s = (a + b + c)/2 — stars in Heron's formula √(s(s−a)(s−b)(s−c)) and A = rs!"
+    },
+    {
+      "canonical": "Radius",
+      "tier": "plankton",
+      "aliases": [
+        "diameter"
+      ],
+      "detail": "Distance from center to boundary (diameter = 2r)."
+    },
+    {
+      "canonical": "Inradius",
+      "tier": "plankton",
+      "aliases": [
+        "inscribed radius"
+      ],
+      "detail": "Radius r of the inscribed circle: r = Area / s!"
+    },
+    {
+      "canonical": "Circumradius",
+      "tier": "plankton",
+      "aliases": [
+        "circumscribed radius"
+      ],
+      "detail": "Radius R of the circumscribed circle: R = abc / (4 Area) = a / (2 sin A) (Euler: R ≥ 2r!)!"
+    },
+    {
+      "canonical": "Exradius",
+      "tier": "too_clever",
+      "aliases": [
+        "escribed radius"
+      ],
+      "detail": "Radius r_a = Area / (s − a) of an excircle (satisfies 1/r_a + 1/r_b + 1/r_c = 1/r!)!"
+    },
+    {
+      "canonical": "Apothem",
+      "tier": "too_clever",
+      "aliases": [
+        "inradius of regular polygon"
+      ],
+      "detail": "Perpendicular distance from the center of a regular polygon to the midpoint of a side (Area = ½ × perimeter × apothem!)."
+    },
+    {
+      "canonical": "Diagonal",
+      "tier": "plankton",
+      "aliases": [
+        "space diagonal",
+        "face diagonal"
+      ],
+      "detail": "Segment joining two non-adjacent vertices of a polygon or polyhedron."
+    },
+    {
+      "canonical": "Slant Height",
+      "tier": "plankton",
+      "aliases": [
+        "lateral height"
+      ],
+      "detail": "Distance along the sloped face of a cone or pyramid from apex to base edge."
+    },
+    {
+      "canonical": "Angle",
+      "tier": "plankton",
+      "aliases": [
+        "interior angle",
+        "exterior angle",
+        "interior angle sum"
+      ],
+      "detail": "Measure of turn between two rays (radians or degrees)."
+    },
+    {
+      "canonical": "Dihedral Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "angle between two planes"
+      ],
+      "detail": "Angle between two intersecting faces of a 3D polyhedron!"
+    },
+    {
+      "canonical": "Solid Angle",
+      "tier": "schooler",
+      "aliases": [
+        "steradian"
+      ],
+      "detail": "3D analogue of a planar angle measured in steradians (a full sphere spans 4π steradians!)."
+    },
+    {
+      "canonical": "Arc Length",
+      "tier": "plankton",
+      "aliases": [
+        "curve length"
+      ],
+      "detail": "Distance measured along a curved path (s = rθ for a circle; ∫ √(1 + (y')²) dx in general!)."
+    },
+    {
+      "canonical": "Curvature",
+      "tier": "too_clever",
+      "aliases": [
+        "gaussian curvature",
+        "mean curvature",
+        "radius of curvature"
+      ],
+      "detail": "How sharply a curve or surface bends (Gauss's Theorema Egregium: Gaussian curvature is intrinsic!)!"
+    },
+    {
+      "canonical": "Euler Characteristic",
+      "tier": "too_clever",
+      "aliases": [
+        "v - e + f",
+        "chi"
+      ],
+      "detail": "χ = V − E + F = 2 − 2g — equals 2 for every convex polyhedron and sphere, 0 for every torus!"
+    },
+    {
+      "canonical": "Genus",
+      "tier": "too_clever",
+      "aliases": [
+        "number of holes",
+        "topological genus"
+      ],
+      "detail": "Number of handles/holes in a closed orientable surface (sphere = 0, donut/torus = 1!)."
+    },
+    {
+      "canonical": "Winding Number",
+      "tier": "schooler",
+      "aliases": [
+        "turning number"
+      ],
+      "detail": "Integer count of how many times a closed loop winds counterclockwise around a point!"
+    },
+    {
+      "canonical": "Convex Hull",
+      "tier": "too_clever",
+      "aliases": [
+        "convex envelope"
+      ],
+      "detail": "Smallest convex shape wrapping around a set of points (like a stretched rubber band!)."
+    },
+    {
+      "canonical": "Dimension",
+      "tier": "plankton",
+      "aliases": [
+        "hausdorff dimension",
+        "fractal dimension"
+      ],
+      "detail": "Degrees of freedom (1D line, 2D plane, 3D space — or fractional log 3 / log 2 ≈ 1.585 for Sierpiński's triangle!)."
+    },
+    {
+      "canonical": "Width / Constant Width",
+      "tier": "too_clever",
+      "aliases": [
+        "breadth",
+        "diameter of a set"
+      ],
+      "detail": "Distance between parallel supporting lines (Barbier's Theorem: every curve of constant width w has perimeter πw!)!"
+    },
+    {
+      "canonical": "Centroid / Center of Mass",
+      "tier": "plankton",
+      "aliases": [
+        "barycenter"
+      ],
+      "detail": "Balance point of a uniform 2D/3D shape."
+    },
+    {
+      "canonical": "Moment of Inertia",
+      "tier": "too_clever",
+      "aliases": [
+        "second moment of area"
+      ],
+      "detail": "∫ r² dm — measures rotational resistance around an axis (stars in Pappus's & parallel-axis theorems!)."
+    },
+    {
+      "canonical": "Torsion",
+      "tier": "schooler",
+      "aliases": [
+        "curve torsion"
+      ],
+      "detail": "Measures how rapidly a 3D space curve twists out of its osculating plane!"
+    },
+    {
+      "canonical": "Betti Number",
+      "tier": "rare",
+      "aliases": [
+        "betti numbers"
+      ],
+      "detail": "Counts independent k-dimensional holes (b_0 components, b_1 loops, b_2 cavities; χ = ∑ (−1)^k b_k!)!"
+    },
+    {
+      "canonical": "Dehn Invariant",
+      "tier": "deep_cut",
+      "aliases": [
+        "dehn-sydler invariant"
+      ],
+      "detail": "Max Dehn's 1900 tensor invariant proving a regular tetrahedron CANNOT be scissor-cut and reassembled into a cube (Hilbert's 3rd Problem!)!"
+    },
+    {
+      "canonical": "Systole",
+      "tier": "krillion",
+      "aliases": [
+        "systolic length"
+      ],
+      "detail": "Length of the shortest non-contractible loop on a Riemannian manifold (Loewner's torus inequality!)!"
+    },
+    {
+      "canonical": "Sagitta",
+      "tier": "rare",
+      "aliases": [
+        "versine height"
+      ],
+      "detail": "Depth of a circular arc from the midpoint of its chord to the arc!"
+    },
+    {
+      "canonical": "Eccentricity (e)",
+      "tier": "too_clever",
+      "aliases": [
+        "eccentricity"
+      ],
+      "detail": "Conic shape parameter: 0 for circle, (0,1) for ellipse, 1 for parabola, >1 for hyperbola!"
+    },
+    {
+      "canonical": "Latus Rectum",
+      "tier": "rare",
+      "aliases": [
+        "semi-latus rectum"
+      ],
+      "detail": "Chord of a conic through a focus parallel to the directrix (length 2b²/a for an ellipse)!"
+    },
+    {
+      "canonical": "Semi-Major Axis",
+      "tier": "too_clever",
+      "aliases": [
+        "semimajor axis"
+      ],
+      "detail": "Half the longest diameter of an ellipse — governs orbital period in Kepler's third law!"
+    },
+    {
+      "canonical": "Semi-Minor Axis",
+      "tier": "too_clever",
+      "aliases": [
+        "semiminor axis"
+      ],
+      "detail": "Half the shortest diameter of an ellipse, perpendicular to the major axis!"
+    },
+    {
+      "canonical": "Spherical Excess (E = A + B + C − π)",
+      "tier": "rare",
+      "aliases": [
+        "spherical excess"
+      ],
+      "detail": "By Girard's theorem, the area of a spherical triangle on radius R is R² · E!"
+    },
+    {
+      "canonical": "Angle Defect (Descartes' Theorem)",
+      "tier": "deep_cut",
+      "aliases": [
+        "angle defect",
+        "angular defect"
+      ],
+      "detail": "2π minus the sum of face angles at a polyhedron vertex — sums to 4π over any convex polyhedron!"
+    },
+    {
+      "canonical": "Midradius (Midsphere Radius)",
+      "tier": "rare",
+      "aliases": [
+        "midradius"
+      ],
+      "detail": "Radius of the sphere tangent to every edge of a regular or Archimedean polyhedron!"
+    },
+    {
+      "canonical": "Geodesic Curvature (κ_g)",
+      "tier": "rare",
+      "aliases": [
+        "geodesic curvature"
+      ],
+      "detail": "Intrinsic curvature of a curve within a surface — vanishes identically along geodesics!"
+    }
+  ],
+  "stripSuffixes": [
+    "number"
+  ]
+}

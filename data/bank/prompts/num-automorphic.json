@@ -1,0 +1,82 @@
+{
+  "id": "num-automorphic",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name an automorphic number (n^2 ends in n)",
+  "scopeNote": "A positive integer n whose square ends in the exact digits of n (1, 5, 6, 25, 76, 376, 625, 9376, 90625, ...).",
+  "placeholder": "e.g. 25, 76, or 376",
+  "matchMode": "number",
+  "rule": "automorphic",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "1-digit (1, 5, 6)",
+    "too_clever": "2-digit (25, 76)",
+    "schooler": "3-digit (376, 625)",
+    "rare": "4-digit (9376)",
+    "deep_cut": "5-6 digits",
+    "krillion": "7+ digits"
+  },
+  "sourceLabel": "Number Theory (verified live)",
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "1^2 = 1"
+    },
+    {
+      "canonical": "5",
+      "tier": "plankton",
+      "detail": "5^2 = 25"
+    },
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "detail": "6^2 = 36"
+    },
+    {
+      "canonical": "25",
+      "tier": "too_clever",
+      "detail": "25^2 = 625"
+    },
+    {
+      "canonical": "76",
+      "tier": "too_clever",
+      "detail": "76^2 = 5776"
+    },
+    {
+      "canonical": "376",
+      "tier": "schooler",
+      "detail": "376^2 = 141376"
+    },
+    {
+      "canonical": "625",
+      "tier": "schooler",
+      "detail": "625^2 = 390625"
+    },
+    {
+      "canonical": "9376",
+      "tier": "rare",
+      "detail": "9376^2 = 87909376"
+    },
+    {
+      "canonical": "90625",
+      "tier": "deep_cut",
+      "detail": "90625^2 = 8212890625"
+    },
+    {
+      "canonical": "109376",
+      "tier": "deep_cut",
+      "detail": "109376^2 ends in 109376"
+    },
+    {
+      "canonical": "890625",
+      "tier": "deep_cut",
+      "detail": "890625^2 ends in 890625"
+    },
+    {
+      "canonical": "2890625",
+      "tier": "krillion",
+      "detail": "2890625^2 ends in 2890625"
+    }
+  ]
+}

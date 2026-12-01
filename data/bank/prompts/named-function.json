@@ -1,0 +1,505 @@
+{
+  "id": "named-function",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous mathematical function",
+  "scopeNote": "Named functions from elementary math, number theory, analysis, and combinatorics.",
+  "placeholder": "e.g. Euler's totient function",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "function"
+  ],
+  "sourceLabel": "Standard mathematics",
+  "answers": [
+    {
+      "canonical": "Sine",
+      "tier": "plankton",
+      "detail": "sin(x), fundamental trigonometric function.",
+      "aliases": [
+        "sin",
+        "sine function"
+      ]
+    },
+    {
+      "canonical": "Cosine",
+      "tier": "plankton",
+      "detail": "cos(x).",
+      "aliases": [
+        "cos",
+        "cosine function"
+      ]
+    },
+    {
+      "canonical": "Exponential Function",
+      "tier": "plankton",
+      "detail": "e^x.",
+      "aliases": [
+        "exp",
+        "e^x"
+      ]
+    },
+    {
+      "canonical": "Logarithm",
+      "tier": "plankton",
+      "detail": "Inverse of exponentiation (ln x, log x).",
+      "aliases": [
+        "Natural logarithm",
+        "ln",
+        "log"
+      ]
+    },
+    {
+      "canonical": "Floor Function",
+      "tier": "too_clever",
+      "detail": "Greatest integer <= x.",
+      "aliases": [
+        "Floor",
+        "Greatest integer function"
+      ]
+    },
+    {
+      "canonical": "Euler's Totient Function",
+      "tier": "too_clever",
+      "detail": "phi(n): counts integers in 1..n coprime to n.",
+      "aliases": [
+        "Totient",
+        "Euler phi",
+        "phi(n)"
+      ]
+    },
+    {
+      "canonical": "Riemann Zeta Function",
+      "tier": "too_clever",
+      "detail": "zeta(s) = sum_{n>=1} n^{-s}.",
+      "aliases": [
+        "Zeta",
+        "Zeta function"
+      ]
+    },
+    {
+      "canonical": "Gamma Function",
+      "tier": "schooler",
+      "detail": "Extends factorial: Gamma(n) = (n-1)!.",
+      "aliases": [
+        "Gamma",
+        "euler gamma function"
+      ]
+    },
+    {
+      "canonical": "Möbius Function",
+      "tier": "schooler",
+      "detail": "mu(n): (-1)^k for k distinct primes, 0 if squared factor.",
+      "aliases": [
+        "Mobius"
+      ]
+    },
+    {
+      "canonical": "Ceiling Function",
+      "tier": "schooler",
+      "detail": "Least integer >= x.",
+      "aliases": [
+        "Ceiling"
+      ]
+    },
+    {
+      "canonical": "Prime-Counting Function",
+      "tier": "schooler",
+      "detail": "pi(x): number of primes <= x.",
+      "aliases": [
+        "pi(x)"
+      ]
+    },
+    {
+      "canonical": "Divisor Function",
+      "tier": "schooler",
+      "detail": "d(n) or sigma_k(n), counting/summing divisors.",
+      "aliases": [
+        "tau(n)",
+        "sigma(n)"
+      ]
+    },
+    {
+      "canonical": "Lambert W Function",
+      "tier": "rare",
+      "detail": "Inverse of f(w) = w e^w.",
+      "aliases": [
+        "Lambert W",
+        "Product log",
+        "product logarithm"
+      ]
+    },
+    {
+      "canonical": "Ackermann Function",
+      "tier": "rare",
+      "detail": "Total computable function growing faster than any primitive recursive function.",
+      "aliases": [
+        "Ackermann"
+      ]
+    },
+    {
+      "canonical": "Dirichlet Function",
+      "tier": "rare",
+      "detail": "1 on rationals, 0 on irrationals; nowhere continuous.",
+      "aliases": [
+        "Dirichlet",
+        "dirichlet indicator"
+      ]
+    },
+    {
+      "canonical": "Cantor Function",
+      "tier": "rare",
+      "detail": "Devil's staircase: continuous, increasing, derivative 0 a.e.",
+      "aliases": [
+        "Devil's staircase",
+        "Cantor"
+      ]
+    },
+    {
+      "canonical": "Weierstrass Function",
+      "tier": "rare",
+      "detail": "Everywhere continuous, nowhere differentiable.",
+      "aliases": [
+        "Weierstrass"
+      ]
+    },
+    {
+      "canonical": "Thomae's Function",
+      "tier": "deep_cut",
+      "detail": "Popcorn function: continuous at irrationals, discontinuous at rationals.",
+      "aliases": [
+        "Popcorn function",
+        "Thomae",
+        "raindrop function"
+      ]
+    },
+    {
+      "canonical": "Error Function",
+      "tier": "deep_cut",
+      "detail": "erf(x) = (2/sqrt(pi)) int_0^x e^{-t^2} dt.",
+      "aliases": [
+        "erf",
+        "gauss error function"
+      ]
+    },
+    {
+      "canonical": "Bessel Function",
+      "tier": "deep_cut",
+      "detail": "Solutions to Bessel's differential equation.",
+      "aliases": [
+        "Bessel"
+      ]
+    },
+    {
+      "canonical": "Minkowski's Question-Mark Function",
+      "tier": "krillion",
+      "detail": "?(x) maps quadratic irrationals to dyadic rationals.",
+      "aliases": [
+        "Minkowski question mark",
+        "Question mark function"
+      ]
+    },
+    {
+      "canonical": "Volterra's Function",
+      "tier": "krillion",
+      "detail": "Differentiable everywhere with bounded non-Riemann-integrable derivative.",
+      "aliases": [
+        "Volterra"
+      ]
+    },
+    {
+      "canonical": "Blancmange Function",
+      "tier": "krillion",
+      "detail": "Takagi curve: continuous nowhere-differentiable fractal sum of sawtooths.",
+      "aliases": [
+        "Takagi function",
+        "Blancmange",
+        "takagi"
+      ]
+    },
+    {
+      "canonical": "Airy Function",
+      "tier": "rare",
+      "detail": "Ai(x) and Bi(x), solutions to y'' - xy = 0.",
+      "aliases": [
+        "Airy"
+      ]
+    },
+    {
+      "canonical": "von Mangoldt Function",
+      "tier": "deep_cut",
+      "detail": "Lambda(n) = ln(p) if n = p^k else 0.",
+      "aliases": [
+        "von Mangoldt"
+      ]
+    },
+    {
+      "canonical": "Dedekind Eta Function",
+      "tier": "krillion",
+      "detail": "Modular form eta(tau) = q^{1/24} prod (1 - q^n).",
+      "aliases": [
+        "Dedekind eta"
+      ]
+    },
+    {
+      "canonical": "Dirac Delta Function",
+      "tier": "plankton",
+      "aliases": [
+        "dirac delta",
+        "delta function"
+      ],
+      "detail": "Generalized unit-impulse distribution with total integral 1 concentrated at 0."
+    },
+    {
+      "canonical": "Sigmoid Function",
+      "tier": "plankton",
+      "aliases": [
+        "logistic function",
+        "sigmoid"
+      ],
+      "detail": "σ(x) = 1 / (1 + e^{-x}) — smooth S-curve mapping R to (0, 1)."
+    },
+    {
+      "canonical": "Beta Function",
+      "tier": "too_clever",
+      "aliases": [
+        "euler beta function",
+        "beta"
+      ],
+      "detail": "B(x, y) = ∫_0^1 t^{x-1}(1-t)^{y-1} dt = Γ(x)Γ(y)/Γ(x+y)."
+    },
+    {
+      "canonical": "Heaviside Step Function",
+      "tier": "too_clever",
+      "aliases": [
+        "heaviside",
+        "unit step function"
+      ],
+      "detail": "0 for x < 0 and 1 for x ≥ 0; antiderivative of the Dirac delta."
+    },
+    {
+      "canonical": "Sinc Function",
+      "tier": "too_clever",
+      "aliases": [
+        "sinc",
+        "sin(x)/x"
+      ],
+      "detail": "sinc(x) = sin(x)/x — Fourier transform of the rectangular pulse."
+    },
+    {
+      "canonical": "ReLU",
+      "tier": "schooler",
+      "aliases": [
+        "rectified linear unit",
+        "softmax"
+      ],
+      "detail": "max(0, x) — piecewise-linear activation function ubiquitous in neural networks."
+    },
+    {
+      "canonical": "Polylogarithm",
+      "tier": "rare",
+      "aliases": [
+        "dilogarithm",
+        "li_s(z)"
+      ],
+      "detail": "Li_s(z) = Σ z^k / k^s generalizing -ln(1-z) and ζ(s)."
+    },
+    {
+      "canonical": "Digamma Function",
+      "tier": "rare",
+      "aliases": [
+        "digamma",
+        "psi function"
+      ],
+      "detail": "Logarithmic derivative Γ'(z)/Γ(z) interpolating harmonic numbers."
+    },
+    {
+      "canonical": "Hypergeometric Function",
+      "tier": "rare",
+      "aliases": [
+        "hypergeometric",
+        "2f1"
+      ],
+      "detail": "Power series unifying almost all elementary and special functions."
+    },
+    {
+      "canonical": "Elliptic Integral",
+      "tier": "rare",
+      "aliases": [
+        "jacobi elliptic",
+        "weierstrass p"
+      ],
+      "detail": "Integrals arising from arc length of an ellipse and the nonlinear pendulum."
+    },
+    {
+      "canonical": "Minkowski Question-Mark Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "minkowski ?(x)"
+      ],
+      "detail": "Maps quadratic irrationals to rationals and rationals to dyadic rationals."
+    },
+    {
+      "canonical": "Conway Base-13 Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "conway base 13"
+      ],
+      "detail": "Pathological function taking EVERY real value on every nonempty open interval!"
+    },
+    {
+      "canonical": "Logarithmic Integral",
+      "tier": "deep_cut",
+      "aliases": [
+        "li(x)"
+      ],
+      "detail": "li(x) = ∫_0^x dt / ln t — the prime-counting approximation in the Prime Number Theorem."
+    },
+    {
+      "canonical": "Barnes G-Function",
+      "tier": "krillion",
+      "aliases": [
+        "barnes g",
+        "superfactorial"
+      ],
+      "detail": "Smooth extension of superfactorials: G(n+2) = 0! 1! ... n!."
+    },
+    {
+      "canonical": "Meijer G-Function",
+      "tier": "krillion",
+      "aliases": [
+        "meijer g"
+      ],
+      "detail": "Ultra-general contour integral subsuming nearly all named special functions."
+    },
+    {
+      "canonical": "Busy Beaver Function",
+      "tier": "krillion",
+      "aliases": [
+        "bb(n)",
+        "rado sigma"
+      ],
+      "detail": "Uncomputable function growing faster than every computable function."
+    },
+    {
+      "canonical": "Weierstrass Elliptic Function",
+      "tier": "rare",
+      "aliases": [
+        "weierstrass elliptic"
+      ],
+      "detail": "Doubly periodic meromorphic function ℘(z) parameterizing elliptic curves."
+    },
+    {
+      "canonical": "Dirichlet Eta Function",
+      "tier": "rare",
+      "aliases": [
+        "dirichlet eta",
+        "alternating zeta"
+      ],
+      "detail": "η(s) = Σ (-1)^{n-1}/n^s = (1 - 2^{1-s}) ζ(s)."
+    },
+    {
+      "canonical": "Partition Function p(n)",
+      "tier": "too_clever",
+      "aliases": [
+        "partition function",
+        "p(n)"
+      ],
+      "detail": "Counts ways to write n as a sum of positive integers — Ramanujan congruences & Hardy-Ramanujan!"
+    },
+    {
+      "canonical": "Chebyshev Function (ϑ(x) / ψ(x))",
+      "tier": "schooler",
+      "aliases": [
+        "chebyshev function",
+        "chebyshev psi function"
+      ],
+      "detail": "Logarithmic prime-counting functions central to elementary & analytic proofs of the PNT!"
+    },
+    {
+      "canonical": "Absolute Value Function |x|",
+      "tier": "plankton",
+      "aliases": [
+        "absolute value function",
+        "abs"
+      ],
+      "detail": "Distance from zero — continuous everywhere, non-differentiable at x = 0!"
+    },
+    {
+      "canonical": "Sign Function (sgn(x))",
+      "tier": "plankton",
+      "aliases": [
+        "sign function",
+        "signum",
+        "sgn"
+      ],
+      "detail": "Returns −1, 0, or +1 according to the sign of x!"
+    },
+    {
+      "canonical": "Liouville Function (λ(n) = (−1)^{Ω(n)})",
+      "tier": "rare",
+      "aliases": [
+        "liouville function"
+      ],
+      "detail": "Completely multiplicative ±1 parity of total prime factors!"
+    },
+    {
+      "canonical": "Carmichael Function (λ(n))",
+      "tier": "schooler",
+      "aliases": [
+        "carmichael function"
+      ],
+      "detail": "Exponent of the multiplicative group (ℤ/nℤ)*!"
+    },
+    {
+      "canonical": "Mertens Function (M(n) = Σ μ(k))",
+      "tier": "rare",
+      "aliases": [
+        "mertens function"
+      ],
+      "detail": "Summatory function of the Möbius function — M(x) = O(x^{1/2 + ε}) is equivalent to the Riemann Hypothesis!"
+    },
+    {
+      "canonical": "Jordan Totient Function (J_k(n))",
+      "tier": "deep_cut",
+      "aliases": [
+        "jordan totient function"
+      ],
+      "detail": "Counts k-tuples in {1..n}^k whose gcd with n is 1 — generalizes Euler's φ(n) = J₁(n)!"
+    },
+    {
+      "canonical": "Dedekind Psi Function (ψ(n))",
+      "tier": "deep_cut",
+      "aliases": [
+        "dedekind psi function"
+      ],
+      "detail": "Multiplicative function n Π_{p|n} (1 + 1/p) — index of the congruence subgroup Γ₀(n) in SL₂(ℤ)!"
+    },
+    {
+      "canonical": "Chebyshev Theta Function (θ(x) = Σ_{p ≤ x} ln p)",
+      "tier": "rare",
+      "aliases": [
+        "chebyshev theta function",
+        "first chebyshev function"
+      ],
+      "detail": "Prime-counting weight function — PNT is equivalent to θ(x) ~ x!"
+    },
+    {
+      "canonical": "Ramanujan Tau Function (τ(n))",
+      "tier": "rare",
+      "aliases": [
+        "ramanujan tau function",
+        "tau function"
+      ],
+      "detail": "Fourier coefficients of the discriminant modular form Δ(q) = q Π(1 − q^n)²⁴!"
+    },
+    {
+      "canonical": "Integer Partition Function (p(n))",
+      "tier": "plankton",
+      "aliases": [
+        "integer partition function",
+        "partition function"
+      ],
+      "detail": "Counts ways to write n as an unordered sum of positive integers — governed by Euler's pentagonal number theorem!"
+    }
+  ]
+}

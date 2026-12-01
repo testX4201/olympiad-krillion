@@ -1,0 +1,457 @@
+{
+  "id": "imo-problem-archetype",
+  "title": "Name a classic IMO / USAMO problem category or recurring theme",
+  "scopeNote": "Common olympiad problem genres (e.g. Functional Equation, Synthetic Geometry, Diophantine Equation, Inequality, Combinatorial Game, Grid Coloring).",
+  "placeholder": "e.g. Functional Equation, Synthetic Geometry, Inequality, Combinatorial Game...",
+  "pack": "imo_lore",
+  "dailySlot": "imo_history",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Functional Equation",
+      "tier": "plankton",
+      "aliases": [
+        "fe",
+        "functional equations (fe)"
+      ],
+      "detail": "Find all functions f satisfying a given relation (often A1/A4 or P1/P4!)."
+    },
+    {
+      "canonical": "Synthetic Geometry",
+      "tier": "plankton",
+      "aliases": [
+        "euclidean geometry",
+        "geometry",
+        "synthetic geometry",
+        "synth geo"
+      ],
+      "detail": "Circles, triangles, tangencies, collinearity, and concurrency."
+    },
+    {
+      "canonical": "Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "algebraic inequality",
+        "inequalities"
+      ],
+      "detail": "Prove a symmetric or cyclic inequality using AM-GM, Cauchy-Schwarz, or Schur."
+    },
+    {
+      "canonical": "Diophantine Equation",
+      "tier": "plankton",
+      "aliases": [
+        "integer equation",
+        "exponential diophantine"
+      ],
+      "detail": "Find all integer or positive-integer solutions to an algebraic or exponential equation!"
+    },
+    {
+      "canonical": "Combinatorial Game",
+      "tier": "plankton",
+      "aliases": [
+        "alice and bob",
+        "two-player game",
+        "game theory"
+      ],
+      "detail": "Alice and Bob alternate moves — determine who has a winning strategy!"
+    },
+    {
+      "canonical": "Graph Theory",
+      "tier": "plankton",
+      "aliases": [
+        "graphs",
+        "networks"
+      ],
+      "detail": "Vertices, edges, degrees, trees, matchings, and Turán bounds."
+    },
+    {
+      "canonical": "Grid Coloring",
+      "tier": "plankton",
+      "aliases": [
+        "chessboard coloring",
+        "board coloring"
+      ],
+      "detail": "Coloring an m × n grid or tiling it with dominoes / trominoes."
+    },
+    {
+      "canonical": "Polynomials",
+      "tier": "plankton",
+      "aliases": [
+        "polynomial problem",
+        "polynomial equation"
+      ],
+      "detail": "Integer-valued polynomials, roots, irreducibility, and divisibility a − b | P(a) − P(b)."
+    },
+    {
+      "canonical": "Sequences and Recurrences",
+      "tier": "plankton",
+      "aliases": [
+        "sequence",
+        "recurrence"
+      ],
+      "detail": "Divisibility, periodicity, or closed forms of recursively defined sequences."
+    },
+    {
+      "canonical": "Divisibility and Modular Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "number theory",
+        "modular arithmetic"
+      ],
+      "detail": "Primes, Euler/Fermat, orders, and lifting the exponent."
+    },
+    {
+      "canonical": "Invariant and Monovariant",
+      "tier": "too_clever",
+      "aliases": [
+        "process termination",
+        "algorithm problem",
+        "invariants/monovariants",
+        "monovariants"
+      ],
+      "detail": "Repeated operations on numbers or tokens — prove the process terminates or find reachable states!"
+    },
+    {
+      "canonical": "Extremal Combinatorics",
+      "tier": "too_clever",
+      "aliases": [
+        "extremal problem",
+        "max/min combinatorics"
+      ],
+      "detail": "Find the maximum or minimum size of a set/graph avoiding a forbidden configuration."
+    },
+    {
+      "canonical": "Combinatorial Geometry",
+      "tier": "too_clever",
+      "aliases": [
+        "points and lines",
+        "discrete geometry"
+      ],
+      "detail": "Convex hulls, Sylvester-Gallai, crossings, and point configurations in the plane!"
+    },
+    {
+      "canonical": "Tiling and Polyominoes",
+      "tier": "too_clever",
+      "aliases": [
+        "domino tiling",
+        "polyomino"
+      ],
+      "detail": "Covering a board with 1×2 dominoes, L-trominoes, or tetrominoes."
+    },
+    {
+      "canonical": "Pigeonhole and Double Counting",
+      "tier": "too_clever",
+      "aliases": [
+        "counting two ways",
+        "pigeonhole",
+        "pigeonhole principle"
+      ],
+      "detail": "Counting incidences or pairs in two ways to force a desired substructure!"
+    },
+    {
+      "canonical": "Cyclic Quadrilateral Geometry",
+      "tier": "too_clever",
+      "aliases": [
+        "angle chasing",
+        "circle geometry"
+      ],
+      "detail": "Finding hidden cyclic quads, Miquel points, and radical axes."
+    },
+    {
+      "canonical": "Lifting the Exponent",
+      "tier": "too_clever",
+      "aliases": [
+        "lte",
+        "p-adic valuation"
+      ],
+      "detail": "Comparing v_p of powers and sums in olympiad number theory."
+    },
+    {
+      "canonical": "Floor and Ceiling Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "floor function problem",
+        "beatty sequence"
+      ],
+      "detail": "Equations or sequences involving ⌊x⌋ and fractional parts {x}!"
+    },
+    {
+      "canonical": "Prime Divisors of a Sequence",
+      "tier": "schooler",
+      "aliases": [
+        "kobayashi / zsigmondy",
+        "infinite prime divisors"
+      ],
+      "detail": "Prove a polynomial or recurrence has infinitely many prime divisors (or classify all of them)!"
+    },
+    {
+      "canonical": "Tournament",
+      "tier": "schooler",
+      "aliases": [
+        "directed graph",
+        "round-robin tournament"
+      ],
+      "detail": "Complete directed graphs modeling round-robin matches — kings, Hamiltonian paths, and score sequences!"
+    },
+    {
+      "canonical": "3D Geometry",
+      "tier": "too_clever",
+      "aliases": [
+        "solid geometry",
+        "tetrahedron geometry"
+      ],
+      "detail": "Rare IMO guest appearance: tetrahedra, spheres, and 3D polyhedra!"
+    },
+    {
+      "canonical": "Projective and Inversion Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "inversion",
+        "projective geometry"
+      ],
+      "detail": "High-powered IMO P3/P6 geometry using harmonic bundles, poles/polars, and inversion."
+    },
+    {
+      "canonical": "Ramsey Theory",
+      "tier": "schooler",
+      "aliases": [
+        "edge coloring",
+        "monochromatic triangle"
+      ],
+      "detail": "Every 2-coloring of a large enough structure contains a monochromatic pattern!"
+    },
+    {
+      "canonical": "Probabilistic Construction",
+      "tier": "schooler",
+      "aliases": [
+        "probabilistic method",
+        "expected value combinatorics"
+      ],
+      "detail": "Show an object exists by proving a random choice works with positive probability!"
+    },
+    {
+      "canonical": "Additive Combinatorics",
+      "tier": "rare",
+      "aliases": [
+        "sumsets",
+        "cauchy-davenport"
+      ],
+      "detail": "Sizes of A + B, zero-sum subsequences (Erdős-Ginzburg-Ziv), and arithmetic progressions!"
+    },
+    {
+      "canonical": "Frog / Jumping Coins",
+      "tier": "schooler",
+      "aliases": [
+        "jumping frogs",
+        "coin moving"
+      ],
+      "detail": "Classic IMO combo genre: frogs/tokens jumping over each other on a line or grid!"
+    },
+    {
+      "canonical": "Polynomial Method in Combinatorics",
+      "tier": "rare",
+      "aliases": [
+        "combinatorial nullstellensatz",
+        "linear algebra in combo"
+      ],
+      "detail": "Using linear independence or Combinatorial Nullstellensatz to crush an impossible-looking combo problem!"
+    },
+    {
+      "canonical": "Geometric Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "triangle inequality optimization"
+      ],
+      "detail": "Proving an inequality among a triangle's sides, angles, R, and r!"
+    },
+    {
+      "canonical": "Vieta Jumping",
+      "tier": "deep_cut",
+      "aliases": [
+        "root flipping"
+      ],
+      "detail": "Infamous IMO 1988 P6 genre: quadratic descent via Vieta's formulas!"
+    },
+    {
+      "canonical": "Zsigmondy / Order Bounding",
+      "tier": "krillion",
+      "aliases": [
+        "multiplicative order nt"
+      ],
+      "detail": "Classic IMO P3/P6 NT: bounding ord_p(a) using Fermat + Zsigmondy!"
+    },
+    {
+      "canonical": "Cyclic Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "symmetric inequality",
+        "olympiad inequality"
+      ],
+      "detail": "Prove an inequality for positive reals with a, b, c (AM-GM, Cauchy, Schur, Jensen!)."
+    },
+    {
+      "canonical": "Polynomial Divisibility",
+      "tier": "too_clever",
+      "aliases": [
+        "integer polynomial",
+        "polynomial nt"
+      ],
+      "detail": "Using a − b | P(a) − P(b) and prime divisors to pin down all integer polynomials."
+    },
+    {
+      "canonical": "Invariant Game",
+      "tier": "too_clever",
+      "aliases": [
+        "monovariant",
+        "invariant problem",
+        "invariant method"
+      ],
+      "detail": "Board/chip process where an invariant or monovariant proves termination or impossibility."
+    },
+    {
+      "canonical": "Extremal Graph Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "ramsey problem"
+      ],
+      "detail": "Bounding edges, cliques, or matchings in graphs (Turán, Mantel, Hall, Ramsey)."
+    },
+    {
+      "canonical": "Double Counting",
+      "tier": "too_clever",
+      "aliases": [
+        "incidence counting"
+      ],
+      "detail": "Counting pairs (x, y) in two ways and applying Cauchy-Schwarz to get a sharp bound."
+    },
+    {
+      "canonical": "Sequence Recurrence",
+      "tier": "too_clever",
+      "aliases": [
+        "sequence problem",
+        "integer sequence"
+      ],
+      "detail": "Proving periodicity, divisibility, or boundedness of a recursively defined sequence."
+    },
+    {
+      "canonical": "Circle Inversion",
+      "tier": "schooler",
+      "aliases": [
+        "inversion geometry"
+      ],
+      "detail": "Transforming tangled circles into straight lines to solve hard G3/G6 problems."
+    },
+    {
+      "canonical": "Barycentric Bash",
+      "tier": "schooler",
+      "aliases": [
+        "bary bash",
+        "coordinate bash"
+      ],
+      "detail": "Converting a triangle geometry problem into homogeneous coordinates."
+    },
+    {
+      "canonical": "Complex Bash",
+      "tier": "schooler",
+      "aliases": [
+        "unit circle bash"
+      ],
+      "detail": "Putting the circumcircle on the unit circle |z| = 1 and grinding with conjugates."
+    },
+    {
+      "canonical": "Spiral Similarity",
+      "tier": "rare",
+      "aliases": [
+        "miquel point"
+      ],
+      "detail": "Pairing similar triangles via a center of rotation + dilation."
+    },
+    {
+      "canonical": "Algorithmic Construction",
+      "tier": "rare",
+      "aliases": [
+        "interactive problem",
+        "coin weighing"
+      ],
+      "detail": "Minimize the number of queries/weighings/moves to guarantee a target state."
+    },
+    {
+      "canonical": "Covering / Packing",
+      "tier": "rare",
+      "aliases": [
+        "tiling problem"
+      ],
+      "detail": "Can an m×n board be tiled by trominoes, dominoes, or L-tetrominoes?"
+    },
+    {
+      "canonical": "Quadratic Residues",
+      "tier": "schooler",
+      "aliases": [
+        "legendre symbol nt",
+        "quadratic reciprocity"
+      ],
+      "detail": "Ruling out integer solutions using primes p ≡ 3 (mod 4) and Legendre symbols."
+    },
+    {
+      "canonical": "Polynomial Method",
+      "tier": "deep_cut",
+      "detail": "Alon's Combinatorial Nullstellensatz or Chevalley-Warning on C6/C7 problems."
+    },
+    {
+      "canonical": "Moving Points",
+      "tier": "deep_cut",
+      "aliases": [
+        "projective animation",
+        "degree counting geometry"
+      ],
+      "detail": "Varying a point along a circle/line and checking a degree-2 projective map at 3 special positions!"
+    },
+    {
+      "canonical": "Pell Equation Descent",
+      "tier": "deep_cut",
+      "aliases": [
+        "pell nt"
+      ],
+      "detail": "Generating infinitely many solutions or proving none via x² − Dy² = 1."
+    },
+    {
+      "canonical": "Zsigmondy Prime Bash",
+      "tier": "krillion",
+      "aliases": [
+        "primitive prime divisor"
+      ],
+      "detail": "Invoking Zsigmondy's theorem to find a brand-new prime factor of a^n − b^n."
+    },
+    {
+      "canonical": "Beatty / Sturmian Sequence",
+      "tier": "krillion",
+      "aliases": [
+        "floor sequence"
+      ],
+      "detail": "Floor-function partitioning ⌊nα⌋ and ⌊nβ⌋ with 1/α + 1/β = 1."
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "plankton",
+      "aliases": [
+        "minimal counterexample"
+      ],
+      "detail": "Pick the largest, smallest, or closest object in a finite configuration to force a contradiction."
+    },
+    {
+      "canonical": "Power of a Point",
+      "tier": "plankton",
+      "aliases": [
+        "pop",
+        "radical axis geometry"
+      ],
+      "detail": "Chord/secant/tangent product equalities and radical axes in circle geometry."
+    }
+  ],
+  "stripSuffixes": [
+    "inequality",
+    "equation",
+    "sequence",
+    "construction"
+  ]
+}

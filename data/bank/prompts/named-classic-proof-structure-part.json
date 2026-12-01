@@ -1,0 +1,280 @@
+{
+  "id": "named-classic-proof-structure-part",
+  "title": "Name a classic component or statement type inside a mathematical paper or proof",
+  "scopeNote": "Building blocks of math writing (e.g. Definition, Axiom, Lemma, Theorem, Proposition, Corollary, Conjecture, Claim, Base Case, Inductive Step, Counterexample, Remark).",
+  "placeholder": "e.g. Definition, Axiom, Lemma, Theorem, Proposition, Corollary, Conjecture, Claim...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Definition",
+      "tier": "plankton",
+      "aliases": [
+        "def"
+      ],
+      "detail": "Exact, unambiguous specification of what a new term or symbol means."
+    },
+    {
+      "canonical": "Axiom",
+      "tier": "plankton",
+      "aliases": [
+        "postulate"
+      ],
+      "detail": "Foundational statement accepted without proof as the starting point of a theory."
+    },
+    {
+      "canonical": "Lemma",
+      "tier": "plankton",
+      "aliases": [
+        "helper theorem",
+        "sublemma"
+      ],
+      "detail": "Stepping-stone result proved on the way to a bigger theorem (some lemmas like Zorn's & Bézout's become legends!)."
+    },
+    {
+      "canonical": "Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "main theorem"
+      ],
+      "detail": "Major proven mathematical truth."
+    },
+    {
+      "canonical": "Proposition",
+      "tier": "plankton",
+      "aliases": [
+        "prop"
+      ],
+      "detail": "Standalone proven result of intermediate importance between a lemma and a theorem."
+    },
+    {
+      "canonical": "Corollary",
+      "tier": "plankton",
+      "aliases": [
+        "cor"
+      ],
+      "detail": "Immediate consequence that drops out in 1–2 lines from a theorem just proved!"
+    },
+    {
+      "canonical": "Conjecture",
+      "tier": "plankton",
+      "aliases": [
+        "hypothesis",
+        "open conjecture"
+      ],
+      "detail": "Statement strongly believed to be true (often backed by mountains of evidence) but not yet proved!"
+    },
+    {
+      "canonical": "Claim",
+      "tier": "plankton",
+      "aliases": [
+        "subclaim"
+      ],
+      "detail": "Mini-assertion boxed inside a proof to break a long olympiad solution into clean, readable modules!"
+    },
+    {
+      "canonical": "Proof",
+      "tier": "plankton",
+      "aliases": [
+        "pf",
+        "demonstration"
+      ],
+      "detail": "Complete logical argument establishing a claim from axioms and prior theorems."
+    },
+    {
+      "canonical": "Base Case",
+      "tier": "plankton",
+      "aliases": [
+        "anchor step",
+        "n = 1 case"
+      ],
+      "detail": "Proving the smallest case (n = 0 or n = 1) so the domino chain of induction can start!"
+    },
+    {
+      "canonical": "Inductive Step",
+      "tier": "plankton",
+      "aliases": [
+        "induction step"
+      ],
+      "detail": "Proving P(k) ⇒ P(k + 1) to knock down every remaining domino!"
+    },
+    {
+      "canonical": "Induction Hypothesis",
+      "tier": "plankton",
+      "aliases": [
+        "ih",
+        "inductive hypothesis"
+      ],
+      "detail": "The assumption that P(k) (or all P(j) for j ≤ k) holds inside the inductive step."
+    },
+    {
+      "canonical": "Casework",
+      "tier": "plankton",
+      "aliases": [
+        "case",
+        "case split",
+        "subcase"
+      ],
+      "detail": "Partitioning all possibilities into exhaustive branches (Case 1, Case 2, …) and proving each!"
+    },
+    {
+      "canonical": "Counterexample",
+      "tier": "plankton",
+      "aliases": [
+        "disproof"
+      ],
+      "detail": "Single concrete example proving a statement is FALSE!"
+    },
+    {
+      "canonical": "Example",
+      "tier": "plankton",
+      "aliases": [
+        "non-example",
+        "illustration"
+      ],
+      "detail": "Concrete instance showing a definition is nonempty and illuminating how a theorem works."
+    },
+    {
+      "canonical": "Remark",
+      "tier": "plankton",
+      "aliases": [
+        "note",
+        "comment"
+      ],
+      "detail": "Helpful side observation, motivation, or extension that doesn't interrupt the main proof."
+    },
+    {
+      "canonical": "Observation",
+      "tier": "plankton",
+      "aliases": [
+        "fact",
+        "key observation"
+      ],
+      "detail": "Short, crisp fact noticed directly from the hypotheses."
+    },
+    {
+      "canonical": "Construction",
+      "tier": "plankton",
+      "aliases": [
+        "explicit construction",
+        "witness"
+      ],
+      "detail": "Building an explicit example achieving the bound (the other half of 'find the maximum/minimum' olympiad problems!)!"
+    },
+    {
+      "canonical": "Existence",
+      "tier": "plankton",
+      "aliases": [
+        "existence proof"
+      ],
+      "detail": "Proving AT LEAST ONE object with the desired property exists."
+    },
+    {
+      "canonical": "Uniqueness",
+      "tier": "plankton",
+      "aliases": [
+        "uniqueness proof"
+      ],
+      "detail": "Proving AT MOST ONE object with the desired property exists (usually: assume two exist and show x = y!)."
+    },
+    {
+      "canonical": "Setup",
+      "tier": "plankton",
+      "aliases": [
+        "notation",
+        "convention",
+        "preliminaries"
+      ],
+      "detail": "Fixing symbols, coordinates, and standing assumptions before the proof starts."
+    },
+    {
+      "canonical": "Proof Sketch",
+      "tier": "too_clever",
+      "aliases": [
+        "outline",
+        "proof idea"
+      ],
+      "detail": "High-level roadmap of the proof's core insight before diving into details."
+    },
+    {
+      "canonical": "Forward Direction",
+      "tier": "too_clever",
+      "aliases": [
+        "only if direction",
+        "reverse direction",
+        "if direction"
+      ],
+      "detail": "The (⇒) and (⇐) halves required to prove any 'if and only if' theorem!"
+    },
+    {
+      "canonical": "Open Problem",
+      "tier": "plankton",
+      "aliases": [
+        "unsolved problem",
+        "question"
+      ],
+      "detail": "Unresolved question posed at the end of a paper to invite future research."
+    },
+    {
+      "canonical": "Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "procedure"
+      ],
+      "detail": "Explicit step-by-step finite procedure constructing an output or winning strategy."
+    },
+    {
+      "canonical": "Abstract",
+      "tier": "plankton",
+      "aliases": [
+        "introduction",
+        "references",
+        "bibliography"
+      ],
+      "detail": "Front-and-back framing of a math paper summarizing main theorems and citing prior work."
+    },
+    {
+      "canonical": "Porism",
+      "tier": "rare",
+      "aliases": [
+        "poncelet porism"
+      ],
+      "detail": "Classical Euclidean term for a result where a configuration exists either NEVER or INFINITELY MANY times (like Poncelet's Porism!)!"
+    },
+    {
+      "canonical": "Scholium",
+      "tier": "rare",
+      "aliases": [
+        "addendum"
+      ],
+      "detail": "Historic term (used throughout Newton's Principia & Euclid!) for an extended commentary following a proposition."
+    },
+    {
+      "canonical": "Erratum",
+      "tier": "schooler",
+      "aliases": [
+        "corrigendum"
+      ],
+      "detail": "Published correction fixing a gap or typo discovered in an earlier paper!"
+    },
+    {
+      "canonical": "Standing Hypothesis",
+      "tier": "deep_cut",
+      "aliases": [
+        "blanket assumption",
+        "general position"
+      ],
+      "detail": "Global assumption (like 'all points in general position') declared once at the start of a section."
+    },
+    {
+      "canonical": "Folklore",
+      "tier": "krillion",
+      "aliases": [
+        "folklore theorem",
+        "well-known"
+      ],
+      "detail": "Result widely known and passed down orally among mathematicians whose original author is lost to history!"
+    }
+  ]
+}

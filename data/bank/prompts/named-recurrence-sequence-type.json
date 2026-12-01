@@ -1,0 +1,386 @@
+{
+  "id": "named-recurrence-sequence-type",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a type of sequence, series, or recurrence concept",
+  "scopeNote": "Sequence and series types & tools (arithmetic progression, geometric progression, harmonic series, Cauchy sequence, linear recurrence, generating function, etc.).",
+  "placeholder": "e.g. Arithmetic progression or Generating function",
+  "matchMode": "text",
+  "sourceLabel": "Sequences & Series",
+  "answers": [
+    {
+      "canonical": "Arithmetic Progression",
+      "tier": "plankton",
+      "detail": "Constant common difference a_{n+1} - a_n = d.",
+      "aliases": [
+        "Arithmetic sequence",
+        "AP",
+        "arithmetic series"
+      ]
+    },
+    {
+      "canonical": "Geometric Progression",
+      "tier": "plankton",
+      "detail": "Constant common ratio a_{n+1} / a_n = r.",
+      "aliases": [
+        "Geometric sequence",
+        "GP",
+        "geometric series"
+      ]
+    },
+    {
+      "canonical": "Harmonic Series",
+      "tier": "plankton",
+      "detail": "Divergent series 1 + 1/2 + 1/3 + 1/4 + ...",
+      "aliases": [
+        "Harmonic progression",
+        "harmonic sequence"
+      ]
+    },
+    {
+      "canonical": "Power Series",
+      "tier": "plankton",
+      "detail": "Infinite polynomial sum a_n (x - c)^n.",
+      "aliases": []
+    },
+    {
+      "canonical": "Convergent Sequence",
+      "tier": "too_clever",
+      "detail": "Sequence approaching a finite limit L as n -> infinity.",
+      "aliases": [
+        "Convergent series"
+      ]
+    },
+    {
+      "canonical": "Divergent Series",
+      "tier": "too_clever",
+      "detail": "Series whose partial sums do not approach a finite limit.",
+      "aliases": [
+        "Divergent sequence"
+      ]
+    },
+    {
+      "canonical": "Alternating Series",
+      "tier": "too_clever",
+      "detail": "Series whose terms alternate in sign (+, -, +, -).",
+      "aliases": [
+        "alternating harmonic series"
+      ]
+    },
+    {
+      "canonical": "Linear Recurrence",
+      "tier": "too_clever",
+      "detail": "a_n = c_1 a_{n-1} + ... + c_k a_{n-k} solved via its characteristic polynomial.",
+      "aliases": []
+    },
+    {
+      "canonical": "Generating Function",
+      "tier": "schooler",
+      "detail": "Formal power series encoding a sequence for algebraic manipulation.",
+      "aliases": [
+        "Ordinary generating function",
+        "OGF",
+        "EGF"
+      ]
+    },
+    {
+      "canonical": "Characteristic Equation",
+      "tier": "schooler",
+      "detail": "Polynomial whose roots give closed-form solutions to a linear recurrence.",
+      "aliases": [
+        "Characteristic polynomial"
+      ]
+    },
+    {
+      "canonical": "Cauchy Sequence",
+      "tier": "schooler",
+      "detail": "Terms become arbitrarily close to each other: |a_m - a_n| < eps.",
+      "aliases": [
+        "fundamental sequence"
+      ]
+    },
+    {
+      "canonical": "Monotone Sequence",
+      "tier": "schooler",
+      "detail": "Entirely non-decreasing or non-increasing sequence.",
+      "aliases": []
+    },
+    {
+      "canonical": "Periodic Sequence",
+      "tier": "schooler",
+      "detail": "Repeats with fixed period T: a_{n+T} = a_n.",
+      "aliases": [
+        "eventually periodic"
+      ]
+    },
+    {
+      "canonical": "Subsequence",
+      "tier": "schooler",
+      "detail": "Sequence formed by deleting some terms without changing order.",
+      "aliases": []
+    },
+    {
+      "canonical": "Taylor Series",
+      "tier": "schooler",
+      "detail": "Power series expansion of a smooth function from its derivatives at a point.",
+      "aliases": [
+        "Maclaurin series"
+      ]
+    },
+    {
+      "canonical": "Fourier Series",
+      "tier": "schooler",
+      "detail": "Decomposing a periodic function into sines and cosines.",
+      "aliases": [
+        "trigonometric series"
+      ]
+    },
+    {
+      "canonical": "p-Series",
+      "tier": "rare",
+      "detail": "sum 1/n^p: converges iff p > 1.",
+      "aliases": [
+        "riemann zeta series"
+      ]
+    },
+    {
+      "canonical": "Absolute Convergence",
+      "tier": "rare",
+      "detail": "sum |a_n| converges, allowing arbitrary rearrangement of terms.",
+      "aliases": []
+    },
+    {
+      "canonical": "Conditional Convergence",
+      "tier": "rare",
+      "detail": "sum a_n converges but sum |a_n| diverges (Riemann rearrangement theorem applies!).",
+      "aliases": []
+    },
+    {
+      "canonical": "Arithmetic-Geometric Progression",
+      "tier": "rare",
+      "detail": "Terms of the form (a + nd) r^n.",
+      "aliases": [
+        "AGP"
+      ]
+    },
+    {
+      "canonical": "Master Theorem",
+      "tier": "rare",
+      "detail": "Asymptotic solver for divide-and-conquer recurrences T(n) = a T(n/b) + f(n).",
+      "aliases": []
+    },
+    {
+      "canonical": "Dirichlet Series",
+      "tier": "deep_cut",
+      "detail": "sum a_n / n^s, central to analytic number theory.",
+      "aliases": [
+        "l-series"
+      ]
+    },
+    {
+      "canonical": "Formal Power Series",
+      "tier": "deep_cut",
+      "detail": "Algebraic ring R[[x]] treating power series without worrying about convergence.",
+      "aliases": []
+    },
+    {
+      "canonical": "Akra-Bazzi Method",
+      "tier": "krillion",
+      "detail": "Generalization of the Master Theorem to unequal divide-and-conquer subproblems.",
+      "aliases": []
+    },
+    {
+      "canonical": "Cesàro Summation",
+      "tier": "krillion",
+      "detail": "Assigns a generalized sum via the limit of averages of partial sums.",
+      "aliases": []
+    },
+    {
+      "canonical": "Borel Summation",
+      "tier": "krillion",
+      "detail": "Resummation method giving finite values to factorially divergent asymptotic series.",
+      "aliases": []
+    },
+    {
+      "canonical": "Fibonacci Sequence",
+      "tier": "plankton",
+      "detail": "F_n = F_{n-1} + F_{n-2}: most famous linear recurrence.",
+      "aliases": [
+        "fibonacci series"
+      ]
+    },
+    {
+      "canonical": "Telescoping Series",
+      "tier": "too_clever",
+      "detail": "Series whose partial sums cancel term by term.",
+      "aliases": [
+        "telescoping sum"
+      ]
+    },
+    {
+      "canonical": "Recurrence Relation",
+      "tier": "plankton",
+      "detail": "Equation defining each term of a sequence from preceding terms.",
+      "aliases": []
+    },
+    {
+      "canonical": "Recurrence Sequence",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Each term defined from previous terms (characteristic polynomial solves linear ones!)."
+    },
+    {
+      "canonical": "Monotonic Sequence",
+      "tier": "too_clever",
+      "aliases": [
+        "increasing sequence",
+        "decreasing sequence"
+      ],
+      "detail": "Always non-decreasing or non-increasing (bounded + monotonic ⇒ convergent!)."
+    },
+    {
+      "canonical": "Lucas Sequence",
+      "tier": "too_clever",
+      "aliases": [
+        "lucas numbers"
+      ],
+      "detail": "2, 1, 3, 4, 7, 11, 18, 29, … — twin of the Fibonacci sequence."
+    },
+    {
+      "canonical": "Farey Sequence",
+      "tier": "schooler",
+      "aliases": [
+        "farey fractions"
+      ],
+      "detail": "Reduced fractions in [0, 1] with denominator ≤ n in order — neighbors satisfy bc − ad = 1!"
+    },
+    {
+      "canonical": "Look-and-Say Sequence",
+      "tier": "schooler",
+      "aliases": [
+        "conway sequence",
+        "morris sequence"
+      ],
+      "detail": "1, 11, 21, 1211, 111221, … — grows at Conway's constant λ ≈ 1.303577!"
+    },
+    {
+      "canonical": "Thue-Morse Sequence",
+      "tier": "schooler",
+      "aliases": [
+        "prouhet-thue-morse"
+      ],
+      "detail": "0110100110010110… (binary parity of n) — cube-free and solves fair-sharing problems!"
+    },
+    {
+      "canonical": "Collatz Sequence",
+      "tier": "too_clever",
+      "aliases": [
+        "hailstone sequence",
+        "3n+1 sequence"
+      ],
+      "detail": "n → n/2 if even, 3n+1 if odd — conjectured to always reach 1!"
+    },
+    {
+      "canonical": "Arithmetic-Geometric Series",
+      "tier": "too_clever",
+      "aliases": [
+        "arithmetico-geometric progression"
+      ],
+      "detail": "∑ (a + kd) r^k — crushed by multiplying by (1 − r)!"
+    },
+    {
+      "canonical": "Beatty Sequence",
+      "tier": "rare",
+      "aliases": [
+        "rayleigh sequence"
+      ],
+      "detail": "⌊nα⌋ and ⌊nβ⌋ partition the positive integers iff 1/α + 1/β = 1 with irrational α!"
+    },
+    {
+      "canonical": "De Bruijn Sequence",
+      "tier": "rare",
+      "aliases": [
+        "de bruijn cycle"
+      ],
+      "detail": "Cyclic string containing every length-n substring exactly once!"
+    },
+    {
+      "canonical": "Recamán's Sequence",
+      "tier": "rare",
+      "aliases": [
+        "recaman sequence"
+      ],
+      "detail": "0, 1, 3, 6, 2, 7, 13, 20, 12, … — subtract n if positive & unseen, else add n!"
+    },
+    {
+      "canonical": "Sylvester's Sequence",
+      "tier": "rare",
+      "aliases": [
+        "euclid-mullin sequence"
+      ],
+      "detail": "2, 3, 7, 43, 1807, … (a_{n+1} = a_n² − a_n + 1) — greedy Egyptian fraction expansion of 1!"
+    },
+    {
+      "canonical": "Grandi's Series",
+      "tier": "schooler",
+      "aliases": [
+        "1 - 1 + 1 - 1"
+      ],
+      "detail": "1 − 1 + 1 − 1 + … (divergent, Cesàro sum = 1/2)."
+    },
+    {
+      "canonical": "Sturmian Sequence",
+      "tier": "deep_cut",
+      "aliases": [
+        "sturmian word"
+      ],
+      "detail": "Infinite binary sequence with the lowest possible non-periodic complexity: n + 1 factors of length n!"
+    },
+    {
+      "canonical": "Stern's Diatomic Series",
+      "tier": "krillion",
+      "aliases": [
+        "stern-brocot sequence"
+      ],
+      "detail": "0, 1, 1, 2, 1, 3, 2, 3, 1, 4, … — ratios of adjacent terms enumerate EVERY positive rational exactly once!"
+    },
+    {
+      "canonical": "Catalan Sequence",
+      "tier": "too_clever",
+      "aliases": [
+        "catalan numbers"
+      ],
+      "detail": "1, 1, 2, 5, 14, 42, 132, … — counts Dyck paths, triangulations, and binary trees!"
+    },
+    {
+      "canonical": "Bernoulli Numbers",
+      "tier": "schooler",
+      "aliases": [
+        "bernoulli sequence"
+      ],
+      "detail": "Rational sequence governing sums of powers ∑ k^p and ζ(2n)!"
+    },
+    {
+      "canonical": "Stolz–Cesàro Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "stolz cesaro theorem",
+        "stolz-cesaro"
+      ],
+      "detail": "Discrete L'Hôpital's rule for sequence limits: lim a_n/b_n = lim (a_{n+1}−a_n)/(b_{n+1}−b_n)!"
+    },
+    {
+      "canonical": "Continued Fraction Convergent Recurrence",
+      "tier": "schooler",
+      "aliases": [
+        "continued fraction",
+        "continued fractions"
+      ],
+      "detail": "p_n = a_n p_{n-1} + p_{n-2} and q_n = a_n q_{n-1} + q_{n-2} generating best rational approximations!"
+    }
+  ],
+  "stripSuffixes": [
+    "sequence",
+    "series"
+  ]
+}

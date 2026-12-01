@@ -1,0 +1,343 @@
+{
+  "id": "named-classic-real-analysis-concept",
+  "title": "Name a classic concept or theorem in real analysis and metric spaces",
+  "scopeNote": "Core analysis foundations (e.g. Epsilon-Delta Limit, Cauchy Sequence, Supremum, Infimum, Completeness, Bolzano-Weierstrass, Heine-Borel, Compact Set, Uniform Continuity, Uniform Convergence).",
+  "placeholder": "e.g. Cauchy Sequence, Supremum, Infimum, Bolzano-Weierstrass, Heine-Borel, Compact Set, Uniform Continuity...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Epsilon-Delta Limit",
+      "tier": "plankton",
+      "aliases": [
+        "epsilon-delta",
+        "formal limit definition"
+      ],
+      "detail": "For every ε > 0 there exists δ > 0 such that 0 < |x − a| < δ ⇒ |f(x) − L| < ε!"
+    },
+    {
+      "canonical": "Cauchy Sequence",
+      "tier": "plankton",
+      "aliases": [
+        "cauchy criterion",
+        "cauchy"
+      ],
+      "detail": "Terms eventually get arbitrarily close to EACH OTHER — converges automatically in every complete space like ℝ!"
+    },
+    {
+      "canonical": "Completeness",
+      "tier": "plankton",
+      "aliases": [
+        "least upper bound property",
+        "completeness axiom"
+      ],
+      "detail": "Every nonempty bounded-above subset of ℝ has a supremum (distinguishes ℝ from ℚ!)!"
+    },
+    {
+      "canonical": "Supremum",
+      "tier": "plankton",
+      "aliases": [
+        "sup",
+        "least upper bound",
+        "lub"
+      ],
+      "detail": "Smallest real number ≥ every element of set S!"
+    },
+    {
+      "canonical": "Infimum",
+      "tier": "plankton",
+      "aliases": [
+        "inf",
+        "greatest lower bound",
+        "glb"
+      ],
+      "detail": "Largest real number ≤ every element of set S!"
+    },
+    {
+      "canonical": "Bolzano-Weierstrass Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "bolzano-weierstrass"
+      ],
+      "detail": "Every BOUNDED sequence in ℝ^n has a CONVERGENT subsequence!"
+    },
+    {
+      "canonical": "Heine-Borel Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "heine-borel"
+      ],
+      "detail": "A subset of ℝ^n is compact iff it is CLOSED AND BOUNDED!"
+    },
+    {
+      "canonical": "Compact Set",
+      "tier": "plankton",
+      "aliases": [
+        "compactness",
+        "open cover finite subcover"
+      ],
+      "detail": "Every open cover has a finite subcover — guarantees continuous functions attain global max and min!"
+    },
+    {
+      "canonical": "Open Set",
+      "tier": "plankton",
+      "aliases": [
+        "open ball",
+        "neighborhood"
+      ],
+      "detail": "Every point sits inside a small ε-ball completely contained in the set!"
+    },
+    {
+      "canonical": "Closed Set",
+      "tier": "plankton",
+      "aliases": [
+        "closure",
+        "limit point",
+        "accumulation point"
+      ],
+      "detail": "Contains ALL of its limit points (complement of an open set)!"
+    },
+    {
+      "canonical": "Connected Set",
+      "tier": "plankton",
+      "aliases": [
+        "path-connected",
+        "connectedness"
+      ],
+      "detail": "Cannot be split into two disjoint nonempty open pieces (in ℝ, connected ⇔ interval!)!"
+    },
+    {
+      "canonical": "Dense Subset",
+      "tier": "plankton",
+      "aliases": [
+        "density of rationals",
+        "dense"
+      ],
+      "detail": "Closure equals the whole space — between ANY two real numbers sits a rational number!"
+    },
+    {
+      "canonical": "Uniform Continuity",
+      "tier": "plankton",
+      "aliases": [
+        "uniformly continuous"
+      ],
+      "detail": "One single δ works EVERYWHERE on the domain (automatic for continuous functions on compact sets!)!"
+    },
+    {
+      "canonical": "Lipschitz Continuity",
+      "tier": "too_clever",
+      "aliases": [
+        "lipschitz",
+        "bounded slope"
+      ],
+      "detail": "|f(x) − f(y)| ≤ K |x − y| — stronger than uniform continuity!"
+    },
+    {
+      "canonical": "Uniform Convergence",
+      "tier": "too_clever",
+      "aliases": [
+        "uniformly convergent",
+        "pointwise convergence"
+      ],
+      "detail": "sup |f_n(x) − f(x)| → 0 — preserves continuity, integrals, and (with f'_n) derivatives!"
+    },
+    {
+      "canonical": "Monotone Convergence Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "mct",
+        "bounded monotone sequence"
+      ],
+      "detail": "Every increasing sequence bounded above MUST converge to its supremum!"
+    },
+    {
+      "canonical": "Metric Space",
+      "tier": "plankton",
+      "aliases": [
+        "distance function",
+        "triangle inequality metric"
+      ],
+      "detail": "Set equipped with a distance d(x, y) satisfying positivity, symmetry, and the triangle inequality!"
+    },
+    {
+      "canonical": "Limit Superior and Limit Inferior",
+      "tier": "too_clever",
+      "aliases": [
+        "limsup",
+        "liminf"
+      ],
+      "detail": "Largest and smallest subsequential limits — ALWAYS exist in [−∞, +∞] even when lim does not!"
+    },
+    {
+      "canonical": "Intermediate Value Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "ivt"
+      ],
+      "detail": "Continuous f on [a, b] hits every value between f(a) and f(b)!"
+    },
+    {
+      "canonical": "Extreme Value Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "evt"
+      ],
+      "detail": "Continuous f on compact [a, b] attains both a global maximum and a global minimum!"
+    },
+    {
+      "canonical": "Mean Value Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "mvt",
+        "rolle's theorem"
+      ],
+      "detail": "Smooth curve on [a, b] has a tangent parallel to the secant chord: f'(c) = (f(b)−f(a))/(b−a)!"
+    },
+    {
+      "canonical": "Riemann Integrability",
+      "tier": "plankton",
+      "aliases": [
+        "darboux sums",
+        "upper and lower sums"
+      ],
+      "detail": "Upper and lower Darboux sums squeeze to the same limit (holds iff discontinuities have measure zero!)!"
+    },
+    {
+      "canonical": "Measure Zero",
+      "tier": "too_clever",
+      "aliases": [
+        "lebesgue measure",
+        "null set"
+      ],
+      "detail": "Can be covered by open intervals of arbitrarily tiny total length ε (true for ℚ and the Cantor Set!)!"
+    },
+    {
+      "canonical": "Cantor's Intersection Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "nested intervals theorem"
+      ],
+      "detail": "A nested decreasing chain of nonempty compact sets ALWAYS has nonempty intersection!"
+    },
+    {
+      "canonical": "Banach Fixed-Point Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "contraction mapping theorem"
+      ],
+      "detail": "Every contraction d(Tx, Ty) ≤ c d(x, y) (c < 1) on a complete metric space has a UNIQUE fixed point!"
+    },
+    {
+      "canonical": "Baire Category Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "baire category",
+        "meager set"
+      ],
+      "detail": "A complete metric space CANNOT be a countable union of nowhere-dense sets (proves most continuous functions are nowhere differentiable!)!"
+    },
+    {
+      "canonical": "Stone-Weierstrass Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "weierstrass approximation theorem"
+      ],
+      "detail": "Every continuous function on [a, b] can be uniformly approximated arbitrarily closely by a POLYNOMIAL!"
+    },
+    {
+      "canonical": "Arzelà-Ascoli Theorem",
+      "tier": "rare",
+      "aliases": [
+        "arzela-ascoli",
+        "equicontinuity"
+      ],
+      "detail": "Uniformly bounded & equicontinuous function families on [a, b] ALWAYS have a uniformly convergent subsequence!"
+    },
+    {
+      "canonical": "Dominated Convergence Theorem",
+      "tier": "rare",
+      "aliases": [
+        "dct",
+        "fatou's lemma",
+        "lebesgue integral"
+      ],
+      "detail": "If |f_n| ≤ g with ∫ g < ∞, you can safely swap lim and ∫!"
+    },
+    {
+      "canonical": "Fubini's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "tonelli's theorem",
+        "swapping integrals"
+      ],
+      "detail": "Lets you swap the order of double integration ∫∫ f(x, y) dx dy = ∫∫ f(x, y) dy dx!"
+    },
+    {
+      "canonical": "Banach-Steinhaus Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "uniform boundedness principle"
+      ],
+      "detail": "Pointwise boundedness of continuous linear operators on a Banach space implies UNIFORM operator-norm boundedness!"
+    },
+    {
+      "canonical": "Riesz Representation Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "riesz-markov-kakutani"
+      ],
+      "detail": "Every continuous linear functional on a Hilbert space is uniquely given by inner product ⟨·, v⟩!"
+    },
+    {
+      "canonical": "Sequential Compactness",
+      "tier": "too_clever",
+      "aliases": [
+        "sequentially compact"
+      ],
+      "detail": "Every sequence has a convergent subsequence in the set (equivalent to compactness in every metric space!)!"
+    },
+    {
+      "canonical": "Total Boundedness",
+      "tier": "schooler",
+      "aliases": [
+        "totally bounded"
+      ],
+      "detail": "For every ε > 0, the set can be covered by FINITELY many ε-balls (complete + totally bounded ⇔ compact!)!"
+    },
+    {
+      "canonical": "Dini's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "dini theorem"
+      ],
+      "detail": "Monotone pointwise convergence of continuous functions to a continuous limit on a compact set is uniform!"
+    },
+    {
+      "canonical": "Weierstrass M-Test",
+      "tier": "schooler",
+      "aliases": [
+        "weierstrass m test"
+      ],
+      "detail": "Uniform and absolute convergence of Σ f_n when |f_n(x)| ≤ M_n and Σ M_n < ∞!"
+    },
+    {
+      "canonical": "Lebesgue Number Lemma",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Every open cover of a compact metric space has a δ > 0 so every set of diameter < δ lies in one cover element!"
+    },
+    {
+      "canonical": "Heine–Cantor Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "heine cantor theorem",
+        "heine-cantor theorem"
+      ],
+      "detail": "Every continuous function on a compact metric space is automatically uniformly continuous!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem"
+  ]
+}

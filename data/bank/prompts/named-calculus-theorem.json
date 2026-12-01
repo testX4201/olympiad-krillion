@@ -1,0 +1,433 @@
+{
+  "id": "named-calculus-theorem",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous calculus or real analysis theorem or rule",
+  "scopeNote": "Core calculus & analysis rules/theorems (Chain rule, Mean Value Theorem, L'Hôpital's rule, Fundamental Theorem of Calculus, Squeeze Theorem, etc.).",
+  "placeholder": "e.g. Mean Value Theorem or L'Hopital's rule",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "theorem",
+    "rule",
+    "formula"
+  ],
+  "sourceLabel": "Calculus & Real Analysis",
+  "answers": [
+    {
+      "canonical": "Fundamental Theorem of Calculus",
+      "tier": "plankton",
+      "detail": "Links differentiation and definite integration.",
+      "aliases": [
+        "FTC"
+      ]
+    },
+    {
+      "canonical": "Chain Rule",
+      "tier": "plankton",
+      "detail": "Derivative of a composite function: (f(g(x)))' = f'(g(x)) g'(x).",
+      "aliases": []
+    },
+    {
+      "canonical": "Product Rule",
+      "tier": "plankton",
+      "detail": "(fg)' = f'g + fg' (Leibniz rule).",
+      "aliases": []
+    },
+    {
+      "canonical": "Quotient Rule",
+      "tier": "plankton",
+      "detail": "(f/g)' = (f'g - fg') / g^2.",
+      "aliases": []
+    },
+    {
+      "canonical": "L'Hôpital's Rule",
+      "tier": "plankton",
+      "detail": "Evaluates 0/0 or inf/inf limits via derivatives.",
+      "aliases": [
+        "LHopital",
+        "L'Hopital"
+      ]
+    },
+    {
+      "canonical": "Mean Value Theorem",
+      "tier": "too_clever",
+      "detail": "f'(c) = (f(b) - f(a)) / (b - a) for some c in (a, b).",
+      "aliases": [
+        "MVT"
+      ]
+    },
+    {
+      "canonical": "Intermediate Value Theorem",
+      "tier": "too_clever",
+      "detail": "A continuous function takes every value between f(a) and f(b).",
+      "aliases": [
+        "IVT"
+      ]
+    },
+    {
+      "canonical": "Rolle's Theorem",
+      "tier": "too_clever",
+      "detail": "If f(a) = f(b) for differentiable f, then f'(c) = 0 for some c in (a, b).",
+      "aliases": []
+    },
+    {
+      "canonical": "Squeeze Theorem",
+      "tier": "too_clever",
+      "detail": "Sandwich theorem for limits trapped between two functions with equal limit.",
+      "aliases": [
+        "Sandwich theorem"
+      ]
+    },
+    {
+      "canonical": "Integration by Parts",
+      "tier": "schooler",
+      "detail": "int u dv = uv - int v du.",
+      "aliases": []
+    },
+    {
+      "canonical": "Taylor's Theorem",
+      "tier": "schooler",
+      "detail": "Approximates smooth functions by Taylor polynomials with remainder.",
+      "aliases": [
+        "Taylor series"
+      ]
+    },
+    {
+      "canonical": "Extreme Value Theorem",
+      "tier": "schooler",
+      "detail": "A continuous function on a compact interval attains its max and min.",
+      "aliases": [
+        "EVT"
+      ]
+    },
+    {
+      "canonical": "Bolzano-Weierstrass Theorem",
+      "tier": "schooler",
+      "detail": "Every bounded sequence in R^n has a convergent subsequence.",
+      "aliases": [
+        "Bolzano-Weierstrass"
+      ]
+    },
+    {
+      "canonical": "Green's Theorem",
+      "tier": "schooler",
+      "detail": "Relates a line integral around a closed curve to a double integral over its interior.",
+      "aliases": []
+    },
+    {
+      "canonical": "Stokes' Theorem",
+      "tier": "rare",
+      "detail": "Generalizes Green's theorem to surfaces in R^3 and differential forms.",
+      "aliases": []
+    },
+    {
+      "canonical": "Divergence Theorem",
+      "tier": "rare",
+      "detail": "Gauss-Ostrogradsky theorem relating flux through a closed surface to volume divergence.",
+      "aliases": [
+        "Gauss's theorem"
+      ]
+    },
+    {
+      "canonical": "Leibniz Integral Rule",
+      "tier": "rare",
+      "detail": "Differentiation under the integral sign (Feynman's trick).",
+      "aliases": [
+        "Feynman's trick"
+      ]
+    },
+    {
+      "canonical": "Fubini's Theorem",
+      "tier": "rare",
+      "detail": "Justifies swapping the order of integration in a double integral.",
+      "aliases": []
+    },
+    {
+      "canonical": "Heine-Borel Theorem",
+      "tier": "rare",
+      "detail": "Subsets of R^n are compact iff they are closed and bounded.",
+      "aliases": []
+    },
+    {
+      "canonical": "Monotone Convergence Theorem",
+      "tier": "deep_cut",
+      "detail": "Bounded monotone sequences converge (and Lebesgue integral version).",
+      "aliases": []
+    },
+    {
+      "canonical": "Dominated Convergence Theorem",
+      "tier": "deep_cut",
+      "detail": "Lebesgue's theorem justifying passing limits inside integrals.",
+      "aliases": [
+        "DCT"
+      ]
+    },
+    {
+      "canonical": "Inverse Function Theorem",
+      "tier": "deep_cut",
+      "detail": "Nonzero Jacobian guarantees a smooth local inverse.",
+      "aliases": []
+    },
+    {
+      "canonical": "Implicit Function Theorem",
+      "tier": "deep_cut",
+      "detail": "Solves F(x, y) = 0 locally for y = g(x) when dF/dy is invertible.",
+      "aliases": []
+    },
+    {
+      "canonical": "Arzelà-Ascoli Theorem",
+      "tier": "krillion",
+      "detail": "Characterizes precompact subsets of continuous functions via equicontinuity.",
+      "aliases": [
+        "Arzela-Ascoli"
+      ]
+    },
+    {
+      "canonical": "Stone-Weierstrass Theorem",
+      "tier": "krillion",
+      "detail": "Polynomials (and separating subalgebras) are dense in C(K).",
+      "aliases": []
+    },
+    {
+      "canonical": "Darboux's Theorem",
+      "tier": "krillion",
+      "detail": "Every derivative has the intermediate value property, even if discontinuous.",
+      "aliases": []
+    },
+    {
+      "canonical": "Cauchy's Mean Value Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy mean value theorem",
+        "extended mean value theorem"
+      ],
+      "detail": "Generalizes MVT to two functions: (f(b)-f(a))/(g(b)-g(a)) = f'(c)/g'(c)."
+    },
+    {
+      "canonical": "Derivative",
+      "tier": "plankton",
+      "aliases": [
+        "differentiation"
+      ],
+      "detail": "Instantaneous rate of change f'(x)."
+    },
+    {
+      "canonical": "Integral",
+      "tier": "plankton",
+      "aliases": [
+        "antiderivative",
+        "integration"
+      ],
+      "detail": "Signed area under a curve ∫ f(x) dx."
+    },
+    {
+      "canonical": "Limit",
+      "tier": "plankton",
+      "aliases": [
+        "epsilon-delta limit"
+      ],
+      "detail": "Value a function approaches as x → a."
+    },
+    {
+      "canonical": "Power Rule",
+      "tier": "plankton",
+      "aliases": [
+        "nx^(n-1)"
+      ],
+      "detail": "(x^n)' = n x^{n−1}."
+    },
+    {
+      "canonical": "U-Substitution",
+      "tier": "plankton",
+      "aliases": [
+        "substitution rule",
+        "change of variables"
+      ],
+      "detail": "Reverse of the chain rule for integrals."
+    },
+    {
+      "canonical": "Riemann Sum",
+      "tier": "plankton",
+      "aliases": [
+        "trapezoidal rule",
+        "simpson's rule"
+      ],
+      "detail": "Approximating an integral by summing thin rectangles."
+    },
+    {
+      "canonical": "Implicit Differentiation",
+      "tier": "too_clever",
+      "aliases": [
+        "implicit derivative"
+      ],
+      "detail": "Differentiating F(x, y) = 0 directly with respect to x."
+    },
+    {
+      "canonical": "Related Rates",
+      "tier": "too_clever",
+      "aliases": [
+        "rate of change"
+      ],
+      "detail": "Differentiating a geometric relation with respect to time t."
+    },
+    {
+      "canonical": "Critical Point",
+      "tier": "plankton",
+      "aliases": [
+        "stationary point",
+        "local extremum"
+      ],
+      "detail": "Point where f'(x) = 0 or fails to exist."
+    },
+    {
+      "canonical": "Inflection Point",
+      "tier": "too_clever",
+      "aliases": [
+        "point of inflection"
+      ],
+      "detail": "Point where concavity changes sign (f'' changes sign)."
+    },
+    {
+      "canonical": "Improper Integral",
+      "tier": "too_clever",
+      "aliases": [
+        "infinite integral"
+      ],
+      "detail": "Integral over an unbounded interval or across a vertical asymptote."
+    },
+    {
+      "canonical": "Ratio Test",
+      "tier": "too_clever",
+      "aliases": [
+        "d'alembert ratio test"
+      ],
+      "detail": "Series ∑ a_n converges absolutely if lim |a_{n+1}/a_n| < 1."
+    },
+    {
+      "canonical": "Integral Test",
+      "tier": "schooler",
+      "aliases": [
+        "maclaurin-cauchy test"
+      ],
+      "detail": "For positive decreasing f, ∑ f(n) converges iff ∫_1^∞ f(x) dx converges."
+    },
+    {
+      "canonical": "Alternating Series Test",
+      "tier": "too_clever",
+      "aliases": [
+        "leibniz test"
+      ],
+      "detail": "∑ (−1)^n b_n converges if b_n ↓ 0."
+    },
+    {
+      "canonical": "Newton's Method",
+      "tier": "too_clever",
+      "aliases": [
+        "newton-raphson"
+      ],
+      "detail": "x_{n+1} = x_n − f(x_n)/f'(x_n) converges quadratically to a root!"
+    },
+    {
+      "canonical": "Partial Derivative",
+      "tier": "too_clever",
+      "aliases": [
+        "gradient",
+        "directional derivative"
+      ],
+      "detail": "Derivative of a multivariable function holding all other variables fixed."
+    },
+    {
+      "canonical": "Lagrange Multipliers",
+      "tier": "schooler",
+      "aliases": [
+        "constrained optimization"
+      ],
+      "detail": "∇f = λ ∇g finds extrema subject to a constraint g(x) = 0."
+    },
+    {
+      "canonical": "King's Property",
+      "tier": "deep_cut",
+      "aliases": [
+        "king's rule"
+      ],
+      "detail": "∫_a^b f(x) dx = ∫_a^b f(a + b − x) dx — iconic JEE/olympiad definite-integral shortcut!"
+    },
+    {
+      "canonical": "Weierstrass Substitution",
+      "tier": "krillion",
+      "aliases": [
+        "tangent half-angle substitution",
+        "t = tan(x/2)"
+      ],
+      "detail": "t = tan(x/2) converts any rational function of sin x and cos x into a rational function of t!"
+    },
+    {
+      "canonical": "Comparison Test",
+      "tier": "plankton",
+      "aliases": [
+        "direct comparison test",
+        "limit comparison test"
+      ],
+      "detail": "Bound a positive series above by a convergent series (or below by a divergent one)!"
+    },
+    {
+      "canonical": "Stolz–Cesàro Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "stolz-cesaro theorem",
+        "stolz cesaro"
+      ],
+      "detail": "Discrete L'Hôpital's rule for sequence limits!"
+    },
+    {
+      "canonical": "Cauchy Condensation Test",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Decreasing positive Σ a_n converges iff Σ 2^k a_{2^k} converges!"
+    },
+    {
+      "canonical": "Dirichlet's Test for Convergence",
+      "tier": "rare",
+      "aliases": [
+        "dirichlet's test",
+        "dirichlet test"
+      ],
+      "detail": "Bounded partial sums times monotone null sequence converges!"
+    },
+    {
+      "canonical": "Abel's Theorem for Power Series",
+      "tier": "rare",
+      "aliases": [
+        "abel's theorem",
+        "abel limit theorem"
+      ],
+      "detail": "If Σ a_n converges, then lim_{x→1⁻} Σ a_n x^n = Σ a_n!"
+    },
+    {
+      "canonical": "Weierstrass M-Test",
+      "tier": "schooler",
+      "aliases": [
+        "weierstrass m test"
+      ],
+      "detail": "|f_n(x)| ≤ M_n with Σ M_n < ∞ guarantees uniform convergence!"
+    },
+    {
+      "canonical": "Fermat's Theorem on Interior Extrema (Stationary Points)",
+      "tier": "plankton",
+      "aliases": [
+        "fermat's theorem on interior extrema",
+        "fermat interior extrema"
+      ],
+      "detail": "At any differentiable interior local max or min, f'(x) = 0!"
+    },
+    {
+      "canonical": "Cauchy–Hadamard Theorem (Radius of Convergence)",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy-hadamard theorem",
+        "cauchy hadamard"
+      ],
+      "detail": "1/R = limsup |a_n|^{1/n} gives the exact radius of convergence of any power series!"
+    }
+  ]
+}

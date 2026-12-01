@@ -1,0 +1,93 @@
+{
+  "id": "num-perfect-cube",
+  "title": "Write down a perfect cube (n³)",
+  "scopeNote": "Any positive cube n³ (1, 8, 27, 64, 125, …). Larger cubes earn higher tiers.",
+  "placeholder": "e.g. 27, 125, 729, 1728...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "tierNotes": {
+    "plankton": "1³ .. 5³ (1..125)",
+    "too_clever": "6³ .. 10³ (216..1000)",
+    "schooler": "11³ .. 20³ (1331..8000)",
+    "rare": "21³ .. 50³",
+    "deep_cut": "51³ .. 120³",
+    "krillion": "121³ and beyond"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1³."
+    },
+    {
+      "canonical": "8",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2³."
+    },
+    {
+      "canonical": "27",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3³."
+    },
+    {
+      "canonical": "125",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5³."
+    },
+    {
+      "canonical": "216",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "6³ = 3³ + 4³ + 5³."
+    },
+    {
+      "canonical": "729",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "9³ = 3^6 = 27²."
+    },
+    {
+      "canonical": "1000",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "10³."
+    },
+    {
+      "canonical": "1728",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "12³ (a great gross, and the j-invariant constant!)."
+    },
+    {
+      "canonical": "4096",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "16³ = 2^12 = 64²."
+    },
+    {
+      "canonical": "27000",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "30³."
+    },
+    {
+      "canonical": "1000000",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "100³."
+    },
+    {
+      "canonical": "1860867",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "123³."
+    }
+  ],
+  "rule": "perfect_cube",
+  "expressions": true
+}

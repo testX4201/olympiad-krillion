@@ -1,0 +1,258 @@
+{
+  "id": "mop-otis-traditions",
+  "title": "Name a MOP, OTIS, or IMO camp tradition, track, or institution",
+  "scopeNote": "Real tracks, events, hosts, and rituals from MOP, OTIS, and the IMO.",
+  "placeholder": "e.g. Black MOP, ELMO, Mock Coordination...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "tradition",
+    "track"
+  ],
+  "answers": [
+    {
+      "canonical": "Black MOP",
+      "tier": "plankton",
+      "aliases": [
+        "black",
+        "black group"
+      ],
+      "detail": "Top MOP track (IMO team + top TST/USAMO returners)."
+    },
+    {
+      "canonical": "Blue MOP",
+      "tier": "plankton",
+      "aliases": [
+        "blue",
+        "blue group"
+      ],
+      "detail": "Upper-intermediate MOP track (roughly silver/high-USAMO qualifiers)."
+    },
+    {
+      "canonical": "Green MOP",
+      "tier": "plankton",
+      "aliases": [
+        "green",
+        "green group"
+      ],
+      "detail": "Younger USAMO/USAJMO qualifiers track at MOP."
+    },
+    {
+      "canonical": "Red MOP",
+      "tier": "plankton",
+      "aliases": [
+        "red",
+        "red group"
+      ],
+      "detail": "Introductory MOP track for freshmen/sophomores and USAJMO qualifiers."
+    },
+    {
+      "canonical": "ELMO",
+      "tier": "plankton",
+      "aliases": [
+        "elmo contest"
+      ],
+      "detail": "Annual student-run mock olympiad at MOP written by returners for rookies, with a new backronym every year."
+    },
+    {
+      "canonical": "Mock IMO",
+      "tier": "too_clever",
+      "aliases": [
+        "mock imo test"
+      ],
+      "detail": "Staff-run practice IMO at MOP using IMO Shortlist problems and mock coordination."
+    },
+    {
+      "canonical": "TSTST",
+      "tier": "too_clever",
+      "aliases": [
+        "team selection test selection test"
+      ],
+      "detail": "The 9-problem exam at the end of MOP that selects the next year's USA IMO TST group."
+    },
+    {
+      "canonical": "IMO Coordination",
+      "tier": "too_clever",
+      "aliases": [
+        "coordination",
+        "mock coordination"
+      ],
+      "detail": "Face-to-face grading negotiations where team leaders defend students' scripts to coordinators."
+    },
+    {
+      "canonical": "Carnegie Mellon University",
+      "tier": "too_clever",
+      "aliases": [
+        "cmu",
+        "carnegie mellon"
+      ],
+      "detail": "Host campus of MOP from 2015 to 2024 under Po-Shen Loh."
+    },
+    {
+      "canonical": "MOHS",
+      "tier": "too_clever",
+      "aliases": [
+        "math olympiad hardness scale"
+      ],
+      "detail": "Evan Chen's 0–50 difficulty rating scale used across OTIS and AoPS."
+    },
+    {
+      "canonical": "MOP T-shirt",
+      "tier": "schooler",
+      "aliases": [
+        "mop shirt",
+        "black on grey"
+      ],
+      "detail": "Traditionally black ink on a grey shirt with every participant's signature on the back."
+    },
+    {
+      "canonical": "MOP Puzzle Hunt",
+      "tier": "schooler",
+      "aliases": [
+        "puzzle hunt"
+      ],
+      "detail": "Annual MOP puzzle hunt (famous editions led by Evan Chen, Luke Robitaille, and Sanjana Das)."
+    },
+    {
+      "canonical": "OTIS Units",
+      "tier": "schooler",
+      "aliases": [
+        "b d z units",
+        "bdz",
+        "otis buffet"
+      ],
+      "detail": "Self-paced B/D/Z-level problem sets unlocked buffet-style in Evan Chen's OTIS."
+    },
+    {
+      "canonical": "OTIS Diamonds",
+      "tier": "schooler",
+      "aliases": [
+        "diamonds"
+      ],
+      "detail": "Hidden Easter eggs planted across the OTIS website and handouts."
+    },
+    {
+      "canonical": "University of Nebraska-Lincoln",
+      "tier": "schooler",
+      "aliases": [
+        "unl",
+        "nebraska"
+      ],
+      "detail": "Longtime host campus of MOP prior to 2015."
+    },
+    {
+      "canonical": "IMSA",
+      "tier": "schooler",
+      "aliases": [
+        "illinois mathematics and science academy"
+      ],
+      "detail": "Host campus of MOP 1995 and MOP 2025."
+    },
+    {
+      "canonical": "Pink Cutoff",
+      "tier": "rare",
+      "aliases": [
+        "pink mop",
+        "pink"
+      ],
+      "detail": "Unofficial student slang for the EGMO/female invitation cutoff to MOP."
+    },
+    {
+      "canonical": "MOP Homework",
+      "tier": "rare",
+      "aliases": [
+        "pre-mop homework"
+      ],
+      "detail": "Fun pre-camp problem set sent out so MOPpers have something to talk about at airports."
+    },
+    {
+      "canonical": "Discord MOP",
+      "tier": "rare",
+      "aliases": [
+        "online mop",
+        "mop 2020",
+        "mop 2021"
+      ],
+      "detail": "The 2020 and 2021 editions of MOP held online on Discord during COVID-19."
+    },
+    {
+      "canonical": "IMO Excursion",
+      "tier": "rare",
+      "aliases": [
+        "excursion day"
+      ],
+      "detail": "Post-exam sightseeing day at the IMO while leaders and coordinators grade."
+    },
+    {
+      "canonical": "IMO Jury",
+      "tier": "rare",
+      "aliases": [
+        "jury",
+        "problem selection committee"
+      ],
+      "detail": "Assembly of team leaders that selects the 6 IMO problems from the Shortlist and translates them."
+    },
+    {
+      "canonical": "Silent S in MOSP",
+      "tier": "deep_cut",
+      "aliases": [
+        "mosp",
+        "silent s"
+      ],
+      "detail": "Everyone ignored the S in MOSP for decades until MAA officially renamed it MOP in 2017."
+    },
+    {
+      "canonical": "OTIS Walkthroughs",
+      "tier": "deep_cut",
+      "aliases": [
+        "walkthroughs"
+      ],
+      "detail": "Step-by-step guided example proofs inside every OTIS unit."
+    },
+    {
+      "canonical": "OTIS Spades",
+      "tier": "deep_cut",
+      "aliases": [
+        "otis clubs",
+        "otis hearts",
+        "otis rpg"
+      ],
+      "detail": "Gamified RPG stats (clubs, hearts, spades, diamonds) on the OTIS-WEB dashboard."
+    },
+    {
+      "canonical": "IMO Opening Ceremony",
+      "tier": "deep_cut",
+      "aliases": [
+        "parade of nations",
+        "opening ceremony"
+      ],
+      "detail": "Parade of 100+ national teams with flags and costumes before Day 1."
+    },
+    {
+      "canonical": "Dummy Unit",
+      "tier": "krillion",
+      "aliases": [
+        "otis dummy unit"
+      ],
+      "detail": "Blank position-0 test unit in the OTIS catalog that hundreds of students unlock for fun."
+    },
+    {
+      "canonical": "MOPper World",
+      "tier": "krillion",
+      "aliases": [
+        "mopper world 2.0"
+      ],
+      "detail": "Archive of MOP schedules, T-shirts, quotes, and Mock IMOs (original 1997–2004, revived by Evan Chen)."
+    },
+    {
+      "canonical": "Assassin",
+      "tier": "krillion",
+      "aliases": [
+        "spoon assassin",
+        "mop assassin"
+      ],
+      "detail": "Camp-wide elimination game played across dorms and dining halls at math camps."
+    }
+  ]
+}

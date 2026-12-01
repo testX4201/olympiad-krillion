@@ -1,0 +1,359 @@
+{
+  "id": "named-math-textbook-series",
+  "title": "Name a famous math book series or publisher",
+  "scopeNote": "Iconic problem-solving & math textbook series/publishers known to olympiad students (e.g. AoPS, Springer, XYZ Press, Mir).",
+  "placeholder": "e.g. AoPS, XYZ Press, Mir Publishers, Dover...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Art of Problem Solving",
+      "tier": "plankton",
+      "aliases": [
+        "aops",
+        "aops books"
+      ],
+      "detail": "Richard Rusczyk's iconic competition-math curriculum (Intro & Intermediate series, Vol 1 & 2)."
+    },
+    {
+      "canonical": "Springer",
+      "tier": "plankton",
+      "aliases": [
+        "springer-verlag",
+        "springer problem books"
+      ],
+      "detail": "Home of 'Problem Books in Mathematics' (Engel, Larson, Andreescu) and the yellow GTM series."
+    },
+    {
+      "canonical": "Dover",
+      "tier": "plankton",
+      "aliases": [
+        "dover publications",
+        "dover mathematics"
+      ],
+      "detail": "Affordable paperback reprints of timeless math classics (Polya, Courant, Hardy, Coxeter)."
+    },
+    {
+      "canonical": "MAA Press",
+      "tier": "plankton",
+      "aliases": [
+        "mathematical association of america",
+        "maa"
+      ],
+      "detail": "Publisher of the AMC/USAMO books, New Mathematical Library, and Dolciani series."
+    },
+    {
+      "canonical": "AMS",
+      "tier": "plankton",
+      "aliases": [
+        "american mathematical society"
+      ],
+      "detail": "Publisher of Evan Chen's EGMO (MAA/AMS) and the MSRI Mathematical Circles Library."
+    },
+    {
+      "canonical": "XYZ Press",
+      "tier": "too_clever",
+      "aliases": [
+        "xyz"
+      ],
+      "detail": "Titu Andreescu's olympiad publisher (101–116 Problems series, AwesomeMath books)."
+    },
+    {
+      "canonical": "Mir Publishers",
+      "tier": "too_clever",
+      "aliases": [
+        "mir",
+        "mir moscow"
+      ],
+      "detail": "Legendary Soviet publishing house (Prasolov, Sharygin, Kvant, Little Mathematics Library)."
+    },
+    {
+      "canonical": "Graduate Texts in Mathematics",
+      "tier": "too_clever",
+      "aliases": [
+        "gtm",
+        "yellow books"
+      ],
+      "detail": "Springer's iconic yellow-covered graduate math series (over 300 volumes)."
+    },
+    {
+      "canonical": "New Mathematical Library",
+      "tier": "too_clever",
+      "aliases": [
+        "nml",
+        "anneli lax"
+      ],
+      "detail": "MAA/AMS series for high schoolers: Coxeter & Greitzer's 'Geometry Revisited', Niven, Yaglom."
+    },
+    {
+      "canonical": "World Scientific",
+      "tier": "too_clever",
+      "aliases": [
+        "world scientific olympiad"
+      ],
+      "detail": "Publisher of the Mathematical Olympiad Series (Chen Chuan-Chong, Xiong Bin, Chinese IMO books)."
+    },
+    {
+      "canonical": "Undergraduate Texts in Mathematics",
+      "tier": "schooler",
+      "aliases": [
+        "utm"
+      ],
+      "detail": "Springer's undergraduate series (Axler, Stillwell, Abbott)."
+    },
+    {
+      "canonical": "MSRI Mathematical Circles Library",
+      "tier": "schooler",
+      "aliases": [
+        "mathematical circles library",
+        "msri"
+      ],
+      "detail": "AMS/MSRI series of Russian-style math circle problem books."
+    },
+    {
+      "canonical": "UKMT Handbooks",
+      "tier": "schooler",
+      "aliases": [
+        "ukmt",
+        "ukmt books"
+      ],
+      "detail": "United Kingdom Mathematics Trust olympiad handbooks (Geoff Smith, Tony Gardiner)."
+    },
+    {
+      "canonical": "Australian Mathematics Trust",
+      "tier": "schooler",
+      "aliases": [
+        "amt",
+        "amt enrichment"
+      ],
+      "detail": "Publisher of the Australian Mathematical Olympiad and Tournament of Towns book series."
+    },
+    {
+      "canonical": "Cambridge University Press",
+      "tier": "schooler",
+      "aliases": [
+        "cup",
+        "cambridge mathematical library",
+        "cambridge up"
+      ],
+      "detail": "Publisher of Hardy's 'A Mathematician's Apology', Bollobás, and IMO Compendium classics."
+    },
+    {
+      "canonical": "Oxford University Press",
+      "tier": "schooler",
+      "aliases": [
+        "oup",
+        "oxford up"
+      ],
+      "detail": "Publisher of Hardy & Wright's 'An Introduction to the Theory of Numbers'."
+    },
+    {
+      "canonical": "Princeton University Press",
+      "tier": "schooler",
+      "aliases": [
+        "pup",
+        "princeton lectures",
+        "princeton up"
+      ],
+      "detail": "Publisher of Pólya's 'How to Solve It' and Stein & Shakarchi's Princeton Lectures in Analysis."
+    },
+    {
+      "canonical": "Birkhäuser",
+      "tier": "rare",
+      "aliases": [
+        "birkhauser"
+      ],
+      "detail": "Publisher of Titu Andreescu's 'Putnam and Beyond' and 'Mathematical Olympiad Treasures'."
+    },
+    {
+      "canonical": "Dolciani Mathematical Expositions",
+      "tier": "rare",
+      "aliases": [
+        "dolciani"
+      ],
+      "detail": "MAA expository series featuring Ross Honsberger's olympiad gems."
+    },
+    {
+      "canonical": "AwesomeMath",
+      "tier": "rare",
+      "aliases": [
+        "awesomemath books"
+      ],
+      "detail": "Training books and handouts from Titu Andreescu's AwesomeMath program."
+    },
+    {
+      "canonical": "Kvant Library",
+      "tier": "rare",
+      "aliases": [
+        "kvant",
+        "bibliotechka kvant"
+      ],
+      "detail": "Beloved Soviet/Russian math & physics pocketbook series for students."
+    },
+    {
+      "canonical": "Bourbaki",
+      "tier": "rare",
+      "aliases": [
+        "elements of mathematics",
+        "nicolas bourbaki"
+      ],
+      "detail": "Collective pseudonym behind the hyper-rigorous 'Éléments de mathématique' treatise."
+    },
+    {
+      "canonical": "Schaum's Outlines",
+      "tier": "too_clever",
+      "aliases": [
+        "schaums"
+      ],
+      "detail": "Worked-problem study guides covering every branch of math."
+    },
+    {
+      "canonical": "Carus Mathematical Monographs",
+      "tier": "deep_cut",
+      "aliases": [
+        "carus"
+      ],
+      "detail": "Classic MAA short expository monographs (Niven's 'Irrational Numbers', Boas)."
+    },
+    {
+      "canonical": "Little Mathematics Library",
+      "tier": "deep_cut",
+      "aliases": [
+        "mir little mathematics library"
+      ],
+      "detail": "Mir Publishers' iconic thin pocket monographs on induction, inequalities, and geometry."
+    },
+    {
+      "canonical": "Mathematical World",
+      "tier": "deep_cut",
+      "aliases": [
+        "ams mathematical world"
+      ],
+      "detail": "AMS series translating classic Russian olympiad books (Fomin's 'Mathematical Circles')."
+    },
+    {
+      "canonical": "Kluwer / Academic Press",
+      "tier": "krillion",
+      "aliases": [
+        "academic press",
+        "kluwer"
+      ],
+      "detail": "Classic pure mathematics reference publishers."
+    },
+    {
+      "canonical": "Teubner",
+      "tier": "krillion",
+      "aliases": [
+        "bg teubner"
+      ],
+      "detail": "Historic German math publisher of Klein, Hilbert, and the Encyklopädie."
+    },
+    {
+      "canonical": "Chelsea Publishing",
+      "tier": "krillion",
+      "aliases": [
+        "ams chelsea"
+      ],
+      "detail": "Legendary reprint house for classic pure-math treatises, now part of AMS."
+    },
+    {
+      "canonical": "Cambridge University Press (LMS / Mathematical Textbooks)",
+      "tier": "plankton",
+      "detail": "Home of Hardy & Wright, Bollobás, and the London Mathematical Society Student Texts!"
+    },
+    {
+      "canonical": "Oxford University Press (Oxford Mathematical Monographs)",
+      "tier": "plankton",
+      "detail": "Publisher of Hardy & Wright's Number Theory and classic Oxford Graduate Texts!"
+    },
+    {
+      "canonical": "Kvant Selecta (AMS Mathematical World)",
+      "tier": "schooler",
+      "aliases": [
+        "kvant selecta",
+        "kvant"
+      ],
+      "detail": "Iconic Soviet/Russian math-physics magazine problem collections translated by the AMS!"
+    },
+    {
+      "canonical": "Nauka (Fizmatlit Russian Math Series)",
+      "tier": "rare",
+      "aliases": [
+        "nauka",
+        "fizmatlit"
+      ],
+      "detail": "Legendary Soviet scientific publisher behind Sharygin, Prasolov, Yaglom, and Arnol'd!"
+    },
+    {
+      "canonical": "Anneli Lax New Mathematical Library (MAA)",
+      "tier": "too_clever",
+      "aliases": [
+        "anneli lax new mathematical library",
+        "new mathematical library",
+        "nml"
+      ],
+      "detail": "Classic MAA green-spine series: Coxeter's 'Geometry Revisited', Niven, Honsberger, and IMO Compendium classics!"
+    },
+    {
+      "canonical": "Problem Books in Mathematics (Springer)",
+      "tier": "too_clever",
+      "aliases": [
+        "problem books in mathematics"
+      ],
+      "detail": "Springer's iconic yellow-jacket olympiad series including Engel's 'Problem-Solving Strategies'!"
+    },
+    {
+      "canonical": "Mathematical Olympiad Series (World Scientific)",
+      "tier": "schooler",
+      "aliases": [
+        "mathematical olympiad series"
+      ],
+      "detail": "World Scientific's blue-cover Chinese/international olympiad series!"
+    },
+    {
+      "canonical": "MCCME (Moscow Center for Continuous Mathematical Education)",
+      "tier": "schooler",
+      "aliases": [
+        "mccme",
+        "mcnmo"
+      ],
+      "detail": "Moscow's legendary publisher of Russian olympiad books, Kvant, and Prasolov's texts!"
+    },
+    {
+      "canonical": "Hindustan Book Agency (TRIM Series)",
+      "tier": "rare",
+      "aliases": [
+        "hindustan book agency",
+        "trim"
+      ],
+      "detail": "India's premier math publisher (Texts and Readings in Mathematics — Terence Tao's 'Analysis I & II')!"
+    },
+    {
+      "canonical": "AMS Chelsea Publishing",
+      "tier": "schooler",
+      "aliases": [
+        "ams chelsea",
+        "chelsea publishing"
+      ],
+      "detail": "Keeps timeless mathematical classics in print forever!"
+    },
+    {
+      "canonical": "Universitext (Springer)",
+      "tier": "too_clever",
+      "aliases": [
+        "universitext"
+      ],
+      "detail": "Springer's clean accessible undergraduate & early-graduate math series!"
+    },
+    {
+      "canonical": "Student Mathematical Library (AMS)",
+      "tier": "schooler",
+      "aliases": [
+        "student mathematical library",
+        "stml"
+      ],
+      "detail": "AMS series written specifically for talented high-school & undergrad readers!"
+    }
+  ]
+}

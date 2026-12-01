@@ -1,0 +1,260 @@
+{
+  "id": "named-famous-circle-geometry",
+  "title": "Name a famous named circle in triangle or Euclidean geometry",
+  "scopeNote": "From Unit Circle, Incircle, and Nine-Point Circle to Apollonius, Mixtilinear, Ford, and Conway Circles.",
+  "placeholder": "e.g. Unit Circle, Incircle, Nine-Point Circle, Apollonius Circle...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Unit Circle",
+      "tier": "plankton",
+      "aliases": [
+        "circle of radius 1"
+      ],
+      "detail": "x² + y² = 1 — home of sin θ, cos θ, and complex-bash geometry!"
+    },
+    {
+      "canonical": "Circumcircle",
+      "tier": "plankton",
+      "aliases": [
+        "circumscribed circle"
+      ],
+      "detail": "Unique circle passing through all three vertices A, B, C of a triangle."
+    },
+    {
+      "canonical": "Incircle",
+      "tier": "plankton",
+      "aliases": [
+        "inscribed circle"
+      ],
+      "detail": "Largest circle inside a triangle, tangent to all three sides."
+    },
+    {
+      "canonical": "Excircle",
+      "tier": "too_clever",
+      "aliases": [
+        "escribed circle"
+      ],
+      "detail": "Circle outside a triangle tangent to one side and the extensions of the other two."
+    },
+    {
+      "canonical": "Nine-Point Circle",
+      "tier": "too_clever",
+      "aliases": [
+        "feuerbach circle",
+        "euler circle",
+        "9-point circle"
+      ],
+      "detail": "Passes through 3 side midpoints, 3 altitude feet, and 3 Euler midpoints — tangent to incircle and all 3 excircles (Feuerbach's theorem)!"
+    },
+    {
+      "canonical": "Great Circle",
+      "tier": "plankton",
+      "aliases": [
+        "equator",
+        "geodesic circle"
+      ],
+      "detail": "Largest circle on a sphere, sharing the sphere's center (shortest spherical paths!)."
+    },
+    {
+      "canonical": "Thales Circle",
+      "tier": "too_clever",
+      "aliases": [
+        "circle on diameter"
+      ],
+      "detail": "Circle with segment AB as diameter — locus of all right angles ∠APB = 90°!"
+    },
+    {
+      "canonical": "Apollonius Circle",
+      "tier": "schooler",
+      "aliases": [
+        "circle of apollonius"
+      ],
+      "detail": "Locus of points P with fixed distance ratio PA / PB = k (k ≠ 1)."
+    },
+    {
+      "canonical": "Mixtilinear Incircle",
+      "tier": "schooler",
+      "aliases": [
+        "a-mixtilinear incircle",
+        "mixtilinear circle"
+      ],
+      "detail": "Circle internally tangent to two sides of a triangle and to its circumcircle — an IMO G3/G6 superstar!"
+    },
+    {
+      "canonical": "Circle of Inversion",
+      "tier": "schooler",
+      "aliases": [
+        "inversion circle"
+      ],
+      "detail": "Reference circle of radius R mapping P to P' with OP · OP' = R²."
+    },
+    {
+      "canonical": "Osculating Circle",
+      "tier": "schooler",
+      "aliases": [
+        "circle of curvature"
+      ],
+      "detail": "Best-fitting tangent circle to a smooth curve at a point (radius = 1/κ)."
+    },
+    {
+      "canonical": "Brocard Circle",
+      "tier": "schooler",
+      "aliases": [
+        "seven-point circle"
+      ],
+      "detail": "Circle with diameter OK (circumcenter to symmedian point) passing through both Brocard points!"
+    },
+    {
+      "canonical": "Spieker Circle",
+      "tier": "schooler",
+      "aliases": [
+        "medial incircle"
+      ],
+      "detail": "Incircle of the medial triangle — its center is the triangle's perimeter center of mass."
+    },
+    {
+      "canonical": "Director Circle",
+      "tier": "schooler",
+      "aliases": [
+        "orthoptic circle",
+        "monge circle"
+      ],
+      "detail": "Locus of points from which two perpendicular tangents can be drawn to an ellipse/hyperbola."
+    },
+    {
+      "canonical": "Ford Circles",
+      "tier": "rare",
+      "aliases": [
+        "ford circle"
+      ],
+      "detail": "Tangent circles above each reduced fraction p/q of radius 1/(2q²) — visually encoding Farey sequences!"
+    },
+    {
+      "canonical": "Soddy Circles",
+      "tier": "rare",
+      "aliases": [
+        "descartes kissing circles",
+        "kissing circles"
+      ],
+      "detail": "Inner and outer circles tangent to three mutually tangent circles (Descartes' circle theorem!)."
+    },
+    {
+      "canonical": "Malfatti Circles",
+      "tier": "rare",
+      "aliases": [
+        "malfatti's circles"
+      ],
+      "detail": "Three mutually tangent circles packed inside a triangle, each tangent to two sides."
+    },
+    {
+      "canonical": "Lemoine Circle",
+      "tier": "rare",
+      "aliases": [
+        "first lemoine circle",
+        "second lemoine circle",
+        "cosine circle"
+      ],
+      "detail": "Six-point circle formed by parallels through the symmedian point K to the triangle's sides."
+    },
+    {
+      "canonical": "Taylor Circle",
+      "tier": "rare",
+      "aliases": [
+        "taylor's circle"
+      ],
+      "detail": "Six-point circle through the feet of perpendiculars from the three altitude feet to the other two sides!"
+    },
+    {
+      "canonical": "Polar Circle",
+      "tier": "rare",
+      "aliases": [
+        "self-polar circle"
+      ],
+      "detail": "Circle centered at the orthocenter H of an obtuse triangle with radius √(−HA·HD)."
+    },
+    {
+      "canonical": "Orthocentroidal Circle",
+      "tier": "rare",
+      "aliases": [
+        "hg diameter circle"
+      ],
+      "detail": "Circle with diameter HG (orthocenter to centroid) — contains the incenter I!"
+    },
+    {
+      "canonical": "Conway Circle",
+      "tier": "deep_cut",
+      "aliases": [
+        "conway's circle"
+      ],
+      "detail": "Extending each side of a triangle past both vertices by the opposite side length gives 6 concyclic points!"
+    },
+    {
+      "canonical": "Fuhrmann Circle",
+      "tier": "deep_cut",
+      "aliases": [
+        "fuhrmann's circle"
+      ],
+      "detail": "Circle with diameter from orthocenter H to Nagel point Na — passes through the reflections of arc midpoints."
+    },
+    {
+      "canonical": "Tucker Circle",
+      "tier": "deep_cut",
+      "aliases": [
+        "tucker's circle"
+      ],
+      "detail": "One-parameter family of 6-point circles generalizing both Lemoine circles and the Taylor circle."
+    },
+    {
+      "canonical": "Lester Circle",
+      "tier": "deep_cut",
+      "aliases": [
+        "lester's theorem"
+      ],
+      "detail": "Circle passing through the circumcenter O, nine-point center N, and both Fermat points!"
+    },
+    {
+      "canonical": "Archimedes' Twin Circles",
+      "tier": "rare",
+      "aliases": [
+        "twin circles of archimedes",
+        "arbelos circles"
+      ],
+      "detail": "Two congruent circles inscribed on either side of the dividing line of an arbelos!"
+    },
+    {
+      "canonical": "Adams' Circle",
+      "tier": "krillion",
+      "aliases": [
+        "adams circle"
+      ],
+      "detail": "Six-point circle concentric with the incircle via parallels through the Gergonne point."
+    },
+    {
+      "canonical": "Van Lamoen Circle",
+      "tier": "krillion",
+      "aliases": [
+        "van lamoen's circle"
+      ],
+      "detail": "Circumcenters of the 6 small triangles formed by the three medians of ANY triangle are concyclic (2000)!"
+    },
+    {
+      "canonical": "Bankoff Circle",
+      "tier": "krillion",
+      "aliases": [
+        "bankoff triplet circle"
+      ],
+      "detail": "Third circle congruent to Archimedes' twin circles hidden inside the arbelos (1974)."
+    },
+    {
+      "canonical": "Droz-Farny Circle",
+      "tier": "krillion",
+      "aliases": [
+        "first droz-farny circle"
+      ],
+      "detail": "Six-point circle formed by perpendiculars to the sidelines at the feet of the circumcenter or via the Droz-Farny line!"
+    }
+  ]
+}

@@ -92,9 +92,10 @@ export default function DiveSummary({ rounds, score, label, depth, onPlayAgain, 
 
 function RoundDetail({ r }: { r: RoundResult }) {
   const entry = r.answer ? r.prompt.answers.find(a => a.canonical === r.answer) : null;
+  const detail = entry?.detail ?? r.detail;
   return (
     <div>
-      {entry?.detail && <div className="tex-detail"><MathText text={entry.detail} /></div>}
+      {detail && <div className="tex-detail"><MathText text={detail} /></div>}
       {entry?.statement && (
         <div className="tex-statement" style={{ marginBottom: 12 }}>
           <MathText text={entry.statement} highlightTerm={r.prompt.highlightTerm} />
@@ -103,15 +104,18 @@ function RoundDetail({ r }: { r: RoundResult }) {
       <div className="ladder">
         {TIER_ORDER.map(t => {
           const xs = r.prompt.answers.filter(a => a.tier === t as Tier);
-          if (!xs.length) return null;
+          const note = r.prompt.tierNotes?.[t];
+          if (!xs.length && !note) return null;
           const m = TIER_META[t];
           const mine = r.answer && r.tier === t;
           return (
             <div key={t} className={'ladder-row' + (mine ? ' mine' : '')}>
               <span className="ladder-tier" data-tier={t}>{m.label} +{m.points}</span>
-              <span className="ladder-examples">{xs.slice(0, 3).map(a => a.canonical).join(' · ')}</span>
+              <span className="ladder-examples">
+                {note ? `${note} (${xs.slice(0, 2).map(a => a.canonical).join(', ')})` : xs.slice(0, 3).map(a => a.canonical).join(' · ')}
+              </span>
               {mine && <span className="your-pick">YOUR PICK</span>}
-              <span className="ladder-count">{xs.length}</span>
+              <span className="ladder-count">{r.prompt.matchMode === 'number' ? '∞' : xs.length}</span>
             </div>
           );
         })}

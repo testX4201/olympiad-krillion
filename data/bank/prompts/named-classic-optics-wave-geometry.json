@@ -1,0 +1,440 @@
+{
+  "id": "named-classic-optics-wave-geometry",
+  "title": "Name a classic optics, reflection, or wave-geometry math concept",
+  "scopeNote": "Reflection/refraction laws, Fermat's principle, conic mirrors, billiards, interference, or wave patterns.",
+  "sourceLabel": "Curated optics & wave geometry bank",
+  "placeholder": "e.g. Snell's Law",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Law of Reflection",
+      "tier": "plankton",
+      "aliases": [
+        "angle of incidence equals angle of reflection",
+        "heron's problem"
+      ],
+      "detail": "θ_i = θ_r — directly proved by reflecting one endpoint across the mirror (Heron's shortest path)!"
+    },
+    {
+      "canonical": "Snell's Law",
+      "tier": "plankton",
+      "aliases": [
+        "law of refraction",
+        "snell-descartes law"
+      ],
+      "detail": "n₁ sin θ₁ = n₂ sin θ₂ — follows immediately from Fermat's Principle of Least Time!"
+    },
+    {
+      "canonical": "Fermat's Principle of Least Time",
+      "tier": "plankton",
+      "aliases": [
+        "fermat's principle",
+        "principle of least time"
+      ],
+      "detail": "Light follows the path of stationary optical travel time between two points!"
+    },
+    {
+      "canonical": "Total Internal Reflection",
+      "tier": "plankton",
+      "aliases": [
+        "tir",
+        "critical angle"
+      ],
+      "detail": "100% reflection when light hits a lower-index medium beyond sin θ_c = n₂/n₁ (fiber optics!)!"
+    },
+    {
+      "canonical": "Parabolic Mirror Focus",
+      "tier": "plankton",
+      "aliases": [
+        "parabolic reflector",
+        "focus of a parabola",
+        "parabolic mirror"
+      ],
+      "detail": "Every ray parallel to the axis reflects through the single focus — satellite dishes & headlights!"
+    },
+    {
+      "canonical": "Elliptical Whispering Gallery",
+      "tier": "plankton",
+      "aliases": [
+        "elliptical reflector",
+        "whispering gallery",
+        "elliptic mirror",
+        "ellipse billiard property",
+        "elliptic billiard"
+      ],
+      "detail": "Every ray leaving one focus of an ellipse reflects directly into the other focus!"
+    },
+    {
+      "canonical": "Mathematical Billiards",
+      "tier": "too_clever",
+      "aliases": [
+        "billiard trajectory",
+        "polygonal billiards",
+        "unfolding billiards"
+      ],
+      "detail": "Reflecting the table instead of the ball turns zig-zag bounces into straight lines!"
+    },
+    {
+      "canonical": "Caustic Curve",
+      "tier": "schooler",
+      "aliases": [
+        "nephroid caustic",
+        "cardioid caustic",
+        "coffee cup caustic",
+        "caustic"
+      ],
+      "detail": "Bright envelope of reflected rays — the glowing heart/nephroid curve inside a coffee mug!"
+    },
+    {
+      "canonical": "Rainbow Angle (42°)",
+      "tier": "too_clever",
+      "aliases": [
+        "rainbow angle",
+        "descartes rainbow",
+        "42 degrees"
+      ],
+      "detail": "Stationary minimum-deviation angle of sunlight refracting & reflecting inside spherical raindrops!"
+    },
+    {
+      "canonical": "Thin Lens Equation",
+      "tier": "plankton",
+      "aliases": [
+        "lensmaker's equation",
+        "1/f = 1/u + 1/v",
+        "mirror equation"
+      ],
+      "detail": "1/f = 1/d_o + 1/d_i linking focal length, object distance, and image distance!"
+    },
+    {
+      "canonical": "Doppler Effect",
+      "tier": "plankton",
+      "aliases": [
+        "doppler shift",
+        "redshift"
+      ],
+      "detail": "Frequency shift f' = f(v ± v_o)/(v ∓ v_s) from relative motion between source and observer!"
+    },
+    {
+      "canonical": "Standing Wave",
+      "tier": "plankton",
+      "aliases": [
+        "stationary wave",
+        "nodes and antinodes"
+      ],
+      "detail": "Superposition of opposite traveling waves creating fixed zero-amplitude nodes!"
+    },
+    {
+      "canonical": "Interference (Constructive / Destructive)",
+      "tier": "plankton",
+      "aliases": [
+        "constructive interference",
+        "destructive interference",
+        "wave interference",
+        "interference fringes"
+      ],
+      "detail": "Linear superposition of waves adding in-phase or canceling out-of-phase!"
+    },
+    {
+      "canonical": "Young's Double-Slit Experiment",
+      "tier": "plankton",
+      "aliases": [
+        "double slit",
+        "double-slit interference",
+        "young's double-slit interference",
+        "young's double slit",
+        "youngs double slit"
+      ],
+      "detail": "Fringe spacing d sin θ = mλ demonstrating the wave nature of light (and electrons!)!"
+    },
+    {
+      "canonical": "Diffraction",
+      "tier": "plankton",
+      "aliases": [
+        "diffraction grating",
+        "airy disk"
+      ],
+      "detail": "Bending and spreading of waves around obstacles and apertures!"
+    },
+    {
+      "canonical": "Huygens' Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "huygens-fresnel principle"
+      ],
+      "detail": "Every point on a wavefront acts as a secondary spherical wavelet source!"
+    },
+    {
+      "canonical": "Brewster's Angle",
+      "tier": "schooler",
+      "aliases": [
+        "polarization angle"
+      ],
+      "detail": "tan θ_B = n₂/n₁ — incidence angle where reflected light is 100% linearly polarized!"
+    },
+    {
+      "canonical": "Corner Reflector (Retroreflector)",
+      "tier": "too_clever",
+      "aliases": [
+        "corner reflector",
+        "retroreflector"
+      ],
+      "detail": "Three mutually perpendicular mirrors reflect ANY incoming ray straight back parallel to itself (on the Moon!)!"
+    },
+    {
+      "canonical": "Kaleidoscope",
+      "tier": "plankton",
+      "aliases": [
+        "dihedral mirror group"
+      ],
+      "detail": "Mirrors angled at π/n generate exact D_n dihedral symmetry!"
+    },
+    {
+      "canonical": "Lissajous Figure",
+      "tier": "too_clever",
+      "aliases": [
+        "lissajous curve",
+        "bowditch curve"
+      ],
+      "detail": "Parametric curve (A sin(at+δ), B sin(bt)) formed by two perpendicular harmonic oscillations!"
+    },
+    {
+      "canonical": "Chladni Figures",
+      "tier": "schooler",
+      "aliases": [
+        "chladni patterns",
+        "nodal lines"
+      ],
+      "detail": "Sand patterns revealing 2D eigenfunction nodal curves of a vibrating plate!"
+    },
+    {
+      "canonical": "Prism Dispersion",
+      "tier": "plankton",
+      "aliases": [
+        "chromatic dispersion",
+        "newton's prism"
+      ],
+      "detail": "Wavelength-dependent refractive index splitting white light into a spectrum!"
+    },
+    {
+      "canonical": "Spherical Aberration",
+      "tier": "too_clever",
+      "aliases": [
+        "chromatic aberration"
+      ],
+      "detail": "Spherical mirrors fail to focus marginal rays at the same point as paraxial rays (unlike parabolas)!"
+    },
+    {
+      "canonical": "Fourier Harmonics (Overtones)",
+      "tier": "plankton",
+      "aliases": [
+        "harmonics",
+        "overtones",
+        "fundamental frequency"
+      ],
+      "detail": "Integer-multiple frequencies f, 2f, 3f, … building any periodic musical waveform!"
+    },
+    {
+      "canonical": "Wave Equation",
+      "tier": "plankton",
+      "aliases": [
+        "d'alembert wave equation"
+      ],
+      "detail": "∂²u/∂t² = c² ∇²u — solved in 1D by d'Alembert's f(x−ct) + g(x+ct)!"
+    },
+    {
+      "canonical": "Polarization",
+      "tier": "plankton",
+      "aliases": [
+        "malus's law"
+      ],
+      "detail": "Transverse orientation of electric-field oscillation — intensity drops by cos²θ through a polarizer!"
+    },
+    {
+      "canonical": "Acoustic Resonance",
+      "tier": "plankton",
+      "aliases": [
+        "resonance",
+        "helmholtz resonance"
+      ],
+      "detail": "Driving a system at its natural eigenfrequency produces massive amplitude growth!"
+    },
+    {
+      "canonical": "Illumination Problem (Tokarsky Room)",
+      "tier": "rare",
+      "aliases": [
+        "illumination problem",
+        "tokarsky",
+        "penrose unilluminable room"
+      ],
+      "detail": "Polygonal mirror rooms where a candle CANNOT illuminate certain dark points!"
+    },
+    {
+      "canonical": "Poisson Spot (Arago Spot)",
+      "tier": "rare",
+      "aliases": [
+        "arago spot",
+        "fresnel bright spot"
+      ],
+      "detail": "Bright constructive-interference dot right at the dead center of a circular shadow!"
+    },
+    {
+      "canonical": "Fagnano's Orbit (Orthic Triangle)",
+      "tier": "deep_cut",
+      "aliases": [
+        "fagnano orbit",
+        "fagnano's problem"
+      ],
+      "detail": "Periodic 3-bounce billiard orbit inside any acute triangle is its orthic triangle!"
+    },
+    {
+      "canonical": "Poncelet's Porism (Elliptical Billiards)",
+      "tier": "krillion",
+      "aliases": [
+        "poncelet billiard",
+        "billiard caustic invariance",
+        "elliptic mirror",
+        "ellipse billiard property"
+      ],
+      "detail": "Every elliptical billiard trajectory stays permanently tangent to a single confocal conic caustic!"
+    },
+    {
+      "canonical": "Hyperbolic Mirror",
+      "tier": "too_clever",
+      "aliases": [
+        "cassegrain reflector",
+        "hyperbolic reflector"
+      ],
+      "detail": "Secondary mirror of Cassegrain telescopes reflecting rays aimed at one focus into the other!"
+    },
+    {
+      "canonical": "Newton's Rings",
+      "tier": "too_clever",
+      "aliases": [
+        "newton rings"
+      ],
+      "detail": "Concentric thin-film interference rings whose radii grow as √k!"
+    },
+    {
+      "canonical": "Thin-Film Interference (Soap Bubbles)",
+      "tier": "plankton",
+      "aliases": [
+        "thin film interference",
+        "soap bubble colors"
+      ],
+      "detail": "Path-length interference between top and bottom film reflections creating rainbow oil slicks!"
+    },
+    {
+      "canonical": "Bragg's Law (2d sin θ = nλ)",
+      "tier": "too_clever",
+      "aliases": [
+        "bragg law",
+        "bragg diffraction"
+      ],
+      "detail": "X-ray crystal diffraction condition that revealed the double-helix structure of DNA!"
+    },
+    {
+      "canonical": "Fresnel Equations",
+      "tier": "schooler",
+      "aliases": [
+        "fresnel reflection"
+      ],
+      "detail": "Exact s- and p-polarized reflection/transmission amplitudes at an optical interface!"
+    },
+    {
+      "canonical": "Method of Images",
+      "tier": "schooler",
+      "aliases": [
+        "mirror image method"
+      ],
+      "detail": "Reflect light paths or charges across a mirror/plane to straighten bounced trajectories!"
+    },
+    {
+      "canonical": "Unfolding Method for Billiards",
+      "tier": "schooler",
+      "aliases": [
+        "billiard unfolding",
+        "unfolding billiards"
+      ],
+      "detail": "Reflect the table across its edges so a bouncing billiard ray becomes a straight line!"
+    },
+    {
+      "canonical": "Parabolic Mirror Focusing Property",
+      "tier": "plankton",
+      "aliases": [
+        "parabolic mirror property"
+      ],
+      "detail": "All rays parallel to the axis reflect straight through the focus!"
+    },
+    {
+      "canonical": "Elliptic Mirror Property (Focus-to-Focus)",
+      "tier": "too_clever",
+      "aliases": [
+        "elliptic mirror property"
+      ],
+      "detail": "Every ray leaving one focus of an ellipse reflects directly into the other focus!"
+    },
+    {
+      "canonical": "Hyperbolic Mirror Property",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Rays aimed at one focus reflect directly away from the other focus (Cassegrain telescopes)!"
+    },
+    {
+      "canonical": "Caustic Envelope (Coffee-Cup Nephroid)",
+      "tier": "rare",
+      "aliases": [
+        "caustic envelope",
+        "caustic"
+      ],
+      "detail": "Bright envelope curve tangent to a family of reflected rays — the nephroid inside a coffee mug!"
+    },
+    {
+      "canonical": "Reflection Principle (Heron / André)",
+      "tier": "too_clever",
+      "aliases": [
+        "reflection principle"
+      ],
+      "detail": "Shortest path touching a line reflects the destination across the line!"
+    },
+    {
+      "canonical": "Heron's Reflection Principle",
+      "tier": "plankton",
+      "aliases": [
+        "heron reflection principle",
+        "heron's problem"
+      ],
+      "detail": "Light minimizes path length by making angle of incidence equal angle of reflection!"
+    },
+    {
+      "canonical": "Lloyd's Mirror",
+      "tier": "rare",
+      "aliases": [
+        "lloyds mirror"
+      ],
+      "detail": "Grazing-incidence mirror interferometer demonstrating the π phase shift upon reflection!"
+    },
+    {
+      "canonical": "Cornu Spiral (Euler / Fresnel Spiral)",
+      "tier": "rare",
+      "aliases": [
+        "cornu spiral",
+        "euler spiral"
+      ],
+      "detail": "Clothoid curve of Fresnel integrals (C(t), S(t)) visualizing knife-edge optical diffraction!"
+    },
+    {
+      "canonical": "Fagnano Billiard Orbit (Orthic Triangle)",
+      "tier": "deep_cut",
+      "aliases": [
+        "fagnano billiard orbit",
+        "fagnano orbit"
+      ],
+      "detail": "Periodic 3-bounce billiard trajectory in an acute triangle — the orthic triangle minimizes perimeter!"
+    }
+  ],
+  "stripSuffixes": [
+    "equation"
+  ]
+}

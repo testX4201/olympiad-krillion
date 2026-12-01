@@ -1,0 +1,311 @@
+{
+  "id": "us-olympiad-pipeline",
+  "title": "Name a contest, camp, or milestone in the US / AoPS math ecosystem",
+  "scopeNote": "Exams, summer camps, and programs along the US math competition & olympiad path.",
+  "placeholder": "e.g. AMC 10, AIME, USAMO, MOP, PROMYS...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "exam",
+    "contest",
+    "program",
+    "camp"
+  ],
+  "answers": [
+    {
+      "canonical": "AMC 8",
+      "tier": "plankton",
+      "aliases": [
+        "amc8"
+      ],
+      "detail": "25-question, 40-minute middle-school MAA math competition."
+    },
+    {
+      "canonical": "AMC 10",
+      "tier": "plankton",
+      "aliases": [
+        "amc10",
+        "amc 10a",
+        "amc 10b"
+      ],
+      "detail": "25-question, 75-minute MAA exam for grades 10 and below; gateway to AIME."
+    },
+    {
+      "canonical": "AMC 12",
+      "tier": "plankton",
+      "aliases": [
+        "amc12",
+        "amc 12a",
+        "amc 12b"
+      ],
+      "detail": "25-question, 75-minute high-school MAA exam; gateway to AIME."
+    },
+    {
+      "canonical": "AIME",
+      "tier": "plankton",
+      "aliases": [
+        "american invitational mathematics examination",
+        "aime i",
+        "aime ii"
+      ],
+      "detail": "15-question, 3-hour integer-answer (000–999) exam qualifying students for USA(J)MO."
+    },
+    {
+      "canonical": "USAMO",
+      "tier": "plankton",
+      "aliases": [
+        "usa mathematical olympiad"
+      ],
+      "detail": "6-problem, 9-hour proof-based US national math olympiad."
+    },
+    {
+      "canonical": "USAJMO",
+      "tier": "plankton",
+      "aliases": [
+        "usa junior mathematical olympiad",
+        "jmo"
+      ],
+      "detail": "Junior counterpart to USAMO for top AMC 10 + AIME qualifiers."
+    },
+    {
+      "canonical": "MATHCOUNTS",
+      "tier": "plankton",
+      "aliases": [
+        "math counts"
+      ],
+      "detail": "Iconic US middle-school competition featuring Sprint, Target, Team, and Countdown rounds."
+    },
+    {
+      "canonical": "MOP",
+      "tier": "too_clever",
+      "aliases": [
+        "mosp",
+        "mathematical olympiad program"
+      ],
+      "detail": "3-week summer camp for ~60 top USAMO/USAJMO scorers to train the USA IMO team."
+    },
+    {
+      "canonical": "USA IMO TST",
+      "tier": "too_clever",
+      "aliases": [
+        "tst",
+        "team selection test"
+      ],
+      "detail": "Year-long series of proof exams selecting the 6-student USA IMO team."
+    },
+    {
+      "canonical": "IMO",
+      "tier": "too_clever",
+      "aliases": [
+        "international mathematical olympiad"
+      ],
+      "detail": "Premier world high-school math olympiad (6 problems, 42 points)."
+    },
+    {
+      "canonical": "HMMT",
+      "tier": "too_clever",
+      "aliases": [
+        "harvard mit math tournament"
+      ],
+      "detail": "Flagship high-school tournament held in November (Harvard) and February (MIT)."
+    },
+    {
+      "canonical": "ARML",
+      "tier": "too_clever",
+      "aliases": [
+        "american regions mathematics league"
+      ],
+      "detail": "Annual 15-student regional team competition with Team, Power, Individual, and Relay rounds."
+    },
+    {
+      "canonical": "OTIS",
+      "tier": "schooler",
+      "aliases": [
+        "olympiad training for individual study"
+      ],
+      "detail": "Evan Chen's self-paced online olympiad training program."
+    },
+    {
+      "canonical": "PROMYS",
+      "tier": "schooler",
+      "aliases": [
+        "program in mathematics for young scientists"
+      ],
+      "detail": "6-week Boston University number-theory immersion summer camp ('think deeply of simple things')."
+    },
+    {
+      "canonical": "Ross Mathematics Program",
+      "tier": "schooler",
+      "aliases": [
+        "ross",
+        "ross program"
+      ],
+      "detail": "Historic 6-week number-theory summer program founded by Arnold Ross in 1957."
+    },
+    {
+      "canonical": "Canada/USA Mathcamp",
+      "tier": "schooler",
+      "aliases": [
+        "mathcamp"
+      ],
+      "detail": "5-week roving summer camp for mathematically talented high-schoolers."
+    },
+    {
+      "canonical": "SUMaC",
+      "tier": "schooler",
+      "aliases": [
+        "stanford university mathematics camp"
+      ],
+      "detail": "Stanford summer math camp with Abstract Algebra/NT and Algebraic Topology tracks."
+    },
+    {
+      "canonical": "AwesomeMath",
+      "tier": "schooler",
+      "aliases": [
+        "awesomemath summer program"
+      ],
+      "detail": "Olympiad training summer program and publisher founded by Titu Andreescu."
+    },
+    {
+      "canonical": "TSTST",
+      "tier": "rare",
+      "aliases": [
+        "team selection test selection test"
+      ],
+      "detail": "End-of-MOP exam selecting the ~25–30 students who take the next year's USA TST."
+    },
+    {
+      "canonical": "USEMO",
+      "tier": "rare",
+      "aliases": [
+        "us ersatz math olympiad"
+      ],
+      "detail": "Open-to-all IMO-level proof contest founded by Evan Chen in 2019."
+    },
+    {
+      "canonical": "Math Prize for Girls",
+      "tier": "rare",
+      "aliases": [
+        "mpfg",
+        "advantage testing foundation math prize for girls"
+      ],
+      "detail": "Annual MIT competition for top female high-school math students in North America."
+    },
+    {
+      "canonical": "HCSSiM",
+      "tier": "rare",
+      "aliases": [
+        "hampshire college summer studies in mathematics"
+      ],
+      "detail": "6-week Hampshire College math camp famed for yellow pigs and the number 17."
+    },
+    {
+      "canonical": "MIT PRIMES",
+      "tier": "rare",
+      "aliases": [
+        "primes",
+        "primes-usa"
+      ],
+      "detail": "Year-long MIT high-school math and CS research mentorship program."
+    },
+    {
+      "canonical": "Putnam",
+      "tier": "rare",
+      "aliases": [
+        "william lowell putnam",
+        "putnam exam"
+      ],
+      "detail": "Annual 12-problem, 120-point North American undergraduate proof exam."
+    },
+    {
+      "canonical": "ELMO",
+      "tier": "deep_cut",
+      "aliases": [
+        "elmo contest"
+      ],
+      "detail": "MOP's returning-students-run mock olympiad for rookie MOPpers."
+    },
+    {
+      "canonical": "EGMO",
+      "tier": "deep_cut",
+      "aliases": [
+        "european girls mathematical olympiad"
+      ],
+      "detail": "International proof olympiad for top female high-school mathematicians."
+    },
+    {
+      "canonical": "RMM",
+      "tier": "deep_cut",
+      "aliases": [
+        "romanian master of mathematics"
+      ],
+      "detail": "Ultra-hard invitational international olympiad held in Bucharest each winter."
+    },
+    {
+      "canonical": "RSI",
+      "tier": "deep_cut",
+      "aliases": [
+        "research science institute"
+      ],
+      "detail": "6-week MIT summer STEM research program frequently attended by MOPpers."
+    },
+    {
+      "canonical": "Athemath",
+      "tier": "krillion",
+      "aliases": [
+        "athemath camp"
+      ],
+      "detail": "Virtual math community and classes for female and non-binary middle/high-school students."
+    },
+    {
+      "canonical": "Mathelots",
+      "tier": "krillion",
+      "aliases": [
+        "mathelots portal"
+      ],
+      "detail": "Online olympiad grading/contest portal now hosting USEMO."
+    },
+    {
+      "canonical": "Mock AIME",
+      "tier": "krillion",
+      "aliases": [
+        "aops mock aime"
+      ],
+      "detail": "Community-written practice AIME contests run on the AoPS forums every winter."
+    },
+    {
+      "canonical": "USAMTS (USA Mathematical Talent Search)",
+      "tier": "plankton",
+      "aliases": [
+        "usamts"
+      ],
+      "detail": "Month-long proof-based US high-school competition whose top scorers qualify directly for AIME!"
+    },
+    {
+      "canonical": "CMIMC (Carnegie Mellon Informatics & Math Competition)",
+      "tier": "too_clever",
+      "aliases": [
+        "cmimc"
+      ],
+      "detail": "Premier student-run math & CS tournament at Carnegie Mellon University!"
+    },
+    {
+      "canonical": "BMT (Berkeley Math Tournament)",
+      "tier": "too_clever",
+      "aliases": [
+        "bmt",
+        "berkeley math tournament"
+      ],
+      "detail": "UC Berkeley's flagship annual high-school math tournament!"
+    },
+    {
+      "canonical": "MathILy (Serious Mathematics Infused with Levity)",
+      "tier": "schooler",
+      "aliases": [
+        "mathily"
+      ],
+      "detail": "Intensive 5-week summer residential math program for high-schoolers!"
+    }
+  ]
+}

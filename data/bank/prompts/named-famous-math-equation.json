@@ -1,0 +1,314 @@
+{
+  "id": "named-famous-math-equation",
+  "title": "Name a famous named equation in mathematics",
+  "scopeNote": "Iconic named equations from number theory, algebra, analysis, and mathematical physics (e.g. Euler's Identity, Pell's Equation, Cauchy's FE).",
+  "placeholder": "e.g. Euler's Identity, Pell's Equation, Cauchy's Functional Equation...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Euler's Identity",
+      "tier": "plankton",
+      "aliases": [
+        "e^{i pi} + 1 = 0",
+        "eulers identity"
+      ],
+      "detail": "e^{iπ} + 1 = 0 — unites e, i, π, 1, and 0 in one equation."
+    },
+    {
+      "canonical": "Pythagorean Equation",
+      "tier": "plankton",
+      "aliases": [
+        "a^2 + b^2 = c^2",
+        "pythagorean theorem"
+      ],
+      "detail": "a² + b² = c²."
+    },
+    {
+      "canonical": "Quadratic Equation",
+      "tier": "plankton",
+      "aliases": [
+        "ax^2 + bx + c = 0"
+      ],
+      "detail": "ax² + bx + c = 0."
+    },
+    {
+      "canonical": "Pell's Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "pell equation",
+        "x^2 - dy^2 = 1"
+      ],
+      "detail": "x² − Dy² = 1 — infinitely many integer solutions for non-square D > 0."
+    },
+    {
+      "canonical": "Cauchy's Functional Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "cauchy fe",
+        "f(x+y)=f(x)+f(y)"
+      ],
+      "detail": "f(x + y) = f(x) + f(y) — the #1 functional equation in math olympiads."
+    },
+    {
+      "canonical": "Fermat's Equation",
+      "tier": "plankton",
+      "aliases": [
+        "x^n + y^n = z^n"
+      ],
+      "detail": "x^n + y^n = z^n — no positive integer solutions for n ≥ 3 (Wiles 1994)."
+    },
+    {
+      "canonical": "Bézout's Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "bezout's equation",
+        "ax + by = gcd(a,b)"
+      ],
+      "detail": "ax + by = gcd(a, b) always has integer solutions."
+    },
+    {
+      "canonical": "Wave Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "d'alembert's equation"
+      ],
+      "detail": "u_tt = c² ∇²u governing vibrating strings and electromagnetic waves."
+    },
+    {
+      "canonical": "Heat Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "diffusion equation"
+      ],
+      "detail": "u_t = α ∇²u governing thermal diffusion and Brownian motion."
+    },
+    {
+      "canonical": "Laplace's Equation",
+      "tier": "schooler",
+      "aliases": [
+        "harmonic equation",
+        "poisson's equation"
+      ],
+      "detail": "∇²u = 0 — defines harmonic functions."
+    },
+    {
+      "canonical": "Schrödinger Equation",
+      "tier": "plankton",
+      "aliases": [
+        "schrodinger equation"
+      ],
+      "detail": "iħ ∂ψ/∂t = Ĥψ — fundamental wave equation of quantum mechanics."
+    },
+    {
+      "canonical": "Maxwell's Equations",
+      "tier": "plankton",
+      "aliases": [
+        "maxwell equations"
+      ],
+      "detail": "Four PDEs unifying electricity, magnetism, and light."
+    },
+    {
+      "canonical": "Navier-Stokes Equations",
+      "tier": "too_clever",
+      "aliases": [
+        "navier stokes"
+      ],
+      "detail": "Fluid-motion PDEs behind one of the 7 Millennium Prize Problems."
+    },
+    {
+      "canonical": "Einstein Field Equations",
+      "tier": "too_clever",
+      "aliases": [
+        "einstein equations"
+      ],
+      "detail": "G_μν + Λg_μν = (8πG/c⁴) T_μν linking spacetime curvature to energy-momentum."
+    },
+    {
+      "canonical": "Euler-Lagrange Equation",
+      "tier": "schooler",
+      "aliases": [
+        "lagrange equation"
+      ],
+      "detail": "∂L/∂q − d/dt(∂L/∂q̇) = 0 — cornerstone of the calculus of variations."
+    },
+    {
+      "canonical": "Cauchy-Riemann Equations",
+      "tier": "schooler",
+      "aliases": [
+        "cauchy riemann"
+      ],
+      "detail": "u_x = v_y, u_y = −v_x characterizing holomorphic complex functions."
+    },
+    {
+      "canonical": "Jensen's Functional Equation",
+      "tier": "schooler",
+      "aliases": [
+        "midpoint equation"
+      ],
+      "detail": "f((x + y)/2) = (f(x) + f(y))/2."
+    },
+    {
+      "canonical": "Logistic Equation",
+      "tier": "schooler",
+      "aliases": [
+        "logistic map",
+        "verhulst equation"
+      ],
+      "detail": "x_{n+1} = r x_n (1 − x_n) — simplest route to period-doubling chaos."
+    },
+    {
+      "canonical": "Black-Scholes Equation",
+      "tier": "schooler",
+      "aliases": [
+        "black scholes"
+      ],
+      "detail": "Parabolic PDE pricing European financial options (reducible to the heat equation!)."
+    },
+    {
+      "canonical": "Catalan's Equation",
+      "tier": "rare",
+      "aliases": [
+        "mihailescu's theorem",
+        "x^p - y^q = 1"
+      ],
+      "detail": "x^a − y^b = 1 has (3² − 2³ = 1) as its only solution in powers > 1 (proved 2002!)."
+    },
+    {
+      "canonical": "Markov Equation",
+      "tier": "rare",
+      "aliases": [
+        "markoff equation",
+        "x^2+y^2+z^2=3xyz"
+      ],
+      "detail": "x² + y² + z² = 3xyz — famous Vieta-jumping tree of Markov triples!"
+    },
+    {
+      "canonical": "Mordell's Equation",
+      "tier": "rare",
+      "aliases": [
+        "bachet's equation",
+        "y^2 = x^3 + k"
+      ],
+      "detail": "y² = x³ + k — classic elliptic-curve Diophantine equation."
+    },
+    {
+      "canonical": "Ramanujan-Nagell Equation",
+      "tier": "rare",
+      "aliases": [
+        "2^n - 7 = x^2"
+      ],
+      "detail": "2^n − 7 = x² — only solutions n = 3, 4, 5, 7, 15!"
+    },
+    {
+      "canonical": "Lotka-Volterra Equations",
+      "tier": "rare",
+      "aliases": [
+        "predator-prey equations"
+      ],
+      "detail": "Coupled nonlinear ODEs modeling oscillating predator and prey populations."
+    },
+    {
+      "canonical": "Dirac Equation",
+      "tier": "rare",
+      "aliases": [
+        "relativistic electron equation"
+      ],
+      "detail": "Relativistic quantum wave equation that predicted antimatter!"
+    },
+    {
+      "canonical": "Bellman Equation",
+      "tier": "schooler",
+      "aliases": [
+        "dynamic programming equation"
+      ],
+      "detail": "Recursive optimality equation for sequential decision problems."
+    },
+    {
+      "canonical": "Korteweg-de Vries Equation",
+      "tier": "deep_cut",
+      "aliases": [
+        "kdv equation"
+      ],
+      "detail": "Nonlinear PDE exhibiting stable solitary waves (solitons)."
+    },
+    {
+      "canonical": "Riccati Equation",
+      "tier": "deep_cut",
+      "aliases": [
+        "riccati ode"
+      ],
+      "detail": "First-order quadratic ODE y' = q_0 + q_1 y + q_2 y²."
+    },
+    {
+      "canonical": "Painlevé Equations",
+      "tier": "krillion",
+      "aliases": [
+        "painleve transcendents"
+      ],
+      "detail": "Six nonlinear 2nd-order ODEs whose movable singularities are only poles."
+    },
+    {
+      "canonical": "Yang-Baxter Equation",
+      "tier": "krillion",
+      "aliases": [
+        "star-triangle relation"
+      ],
+      "detail": "Consistency equation linking knot invariants, statistical mechanics, and quantum groups."
+    },
+    {
+      "canonical": "Frobenius Coin Equation",
+      "tier": "krillion",
+      "aliases": [
+        "chicken mcnugget equation"
+      ],
+      "detail": "ax + by = n — largest unrepresentable integer is ab − a − b."
+    },
+    {
+      "canonical": "Riemann Functional Equation",
+      "tier": "rare",
+      "aliases": [
+        "zeta functional equation"
+      ],
+      "detail": "Relates ζ(s) to ζ(1 − s), underpinning the symmetry of the critical strip Re(s) = 1/2."
+    },
+    {
+      "canonical": "Bernoulli's Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "bernoulli equation"
+      ],
+      "detail": "Fluid dynamics energy conservation P + ½ρv² + ρgh = const (and also the Bernoulli ODE y' + P(x)y = Q(x)y^n)."
+    },
+    {
+      "canonical": "Sine-Gordon Equation",
+      "tier": "schooler",
+      "aliases": [
+        "sine-gordon"
+      ],
+      "detail": "Nonlinear hyperbolic PDE u_tt − u_xx + sin u = 0 with soliton solutions!"
+    },
+    {
+      "canonical": "Yang-Mills Equations",
+      "tier": "too_clever",
+      "aliases": [
+        "yang-mills"
+      ],
+      "detail": "Non-abelian gauge field equations underlying the Standard Model of particle physics!"
+    },
+    {
+      "canonical": "Hamilton-Jacobi Equation",
+      "tier": "rare",
+      "aliases": [
+        "hamilton jacobi equation",
+        "hamilton-jacobi"
+      ],
+      "detail": "First-order nonlinear PDE linking classical mechanics directly to optics and quantum wavefunctions!"
+    }
+  ],
+  "stripSuffixes": [
+    "equation",
+    "identity"
+  ]
+}

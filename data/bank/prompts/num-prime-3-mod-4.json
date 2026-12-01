@@ -1,0 +1,87 @@
+{
+  "id": "num-prime-3-mod-4",
+  "title": "Write down a prime congruent to 3 (mod 4)",
+  "scopeNote": "Primes of the form 4k + 3 (3, 7, 11, 19, 23, 31, …) — where −1 is a quadratic non-residue and p stays prime in Z[i]!",
+  "placeholder": "e.g. 3, 7, 11, 19, 31, 127...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "tierNotes": {
+    "plankton": "3, 7, 11, 19, 23, 31",
+    "too_clever": "43, 47, 59, 67, 71, 79, 83",
+    "schooler": "103..399 (e.g. 127, 163)",
+    "rare": "401..5000",
+    "deep_cut": "5001..100000 (e.g. 8191)",
+    "krillion": "p > 100000 (e.g. 131071)"
+  },
+  "answers": [
+    {
+      "canonical": "3",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Smallest prime ≡ 3 (mod 4)."
+    },
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Mersenne prime 2³ − 1."
+    },
+    {
+      "canonical": "11",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Prime ≡ 3 (mod 4)."
+    },
+    {
+      "canonical": "31",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Mersenne prime 2⁵ − 1."
+    },
+    {
+      "canonical": "47",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Safe prime ≡ 3 (mod 4)."
+    },
+    {
+      "canonical": "83",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Prime ≡ 3 (mod 4)."
+    },
+    {
+      "canonical": "127",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Mersenne prime 2⁷ − 1."
+    },
+    {
+      "canonical": "163",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Largest Heegner number (e^{π√163} ≈ integer)!"
+    },
+    {
+      "canonical": "1019",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "4-digit prime ≡ 3 (mod 4)."
+    },
+    {
+      "canonical": "8191",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Mersenne prime 2¹³ − 1."
+    },
+    {
+      "canonical": "131071",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Mersenne prime 2¹⁷ − 1."
+    }
+  ],
+  "rule": "prime_3_mod_4",
+  "expressions": true
+}

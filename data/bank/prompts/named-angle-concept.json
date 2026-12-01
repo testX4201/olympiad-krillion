@@ -1,0 +1,193 @@
+{
+  "id": "named-angle-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named angle type, angle pair, or angular measure",
+  "scopeNote": "Angles and angle relationships in geometry (acute, obtuse, complementary, vertical, inscribed, central, directed angle, dihedral, radian, etc.).",
+  "placeholder": "e.g. Inscribed angle or Directed angle",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "angle",
+    "angles"
+  ],
+  "sourceLabel": "Geometry",
+  "answers": [
+    {
+      "canonical": "Right Angle",
+      "tier": "plankton",
+      "detail": "90 degrees (pi/2 radians)."
+    },
+    {
+      "canonical": "Acute Angle",
+      "tier": "plankton",
+      "detail": "Strictly between 0° and 90°."
+    },
+    {
+      "canonical": "Obtuse Angle",
+      "tier": "plankton",
+      "detail": "Strictly between 90° and 180°."
+    },
+    {
+      "canonical": "Straight Angle",
+      "tier": "plankton",
+      "detail": "180 degrees (pi radians)."
+    },
+    {
+      "canonical": "Complementary Angles",
+      "tier": "plankton",
+      "detail": "Two angles summing to 90°."
+    },
+    {
+      "canonical": "Supplementary Angles",
+      "tier": "too_clever",
+      "detail": "Two angles summing to 180°."
+    },
+    {
+      "canonical": "Vertical Angles",
+      "tier": "too_clever",
+      "detail": "Opposite congruent angles formed by two intersecting lines.",
+      "aliases": [
+        "Vertically opposite angles"
+      ]
+    },
+    {
+      "canonical": "Inscribed Angle",
+      "tier": "too_clever",
+      "detail": "Angle with vertex on a circle; measures half the intercepted arc."
+    },
+    {
+      "canonical": "Central Angle",
+      "tier": "too_clever",
+      "detail": "Angle with vertex at the center of a circle."
+    },
+    {
+      "canonical": "Reflex Angle",
+      "tier": "schooler",
+      "detail": "Angle strictly between 180° and 360°."
+    },
+    {
+      "canonical": "Alternate Interior Angles",
+      "tier": "schooler",
+      "detail": "Equal angles on opposite sides of a transversal between parallel lines."
+    },
+    {
+      "canonical": "Corresponding Angles",
+      "tier": "schooler",
+      "detail": "Equal angles in matching corners at a transversal of parallel lines."
+    },
+    {
+      "canonical": "Exterior Angle",
+      "tier": "schooler",
+      "detail": "Angle between one side of a polygon and the extension of an adjacent side."
+    },
+    {
+      "canonical": "Radian",
+      "tier": "schooler",
+      "detail": "Natural angular unit where a full circle is 2 pi."
+    },
+    {
+      "canonical": "Directed Angle",
+      "tier": "rare",
+      "detail": "Angle modulo 180° eliminating configuration issues in olympiad geometry proofs.",
+      "aliases": [
+        "Oriented angle"
+      ]
+    },
+    {
+      "canonical": "Dihedral Angle",
+      "tier": "rare",
+      "detail": "Angle between two intersecting planes in 3D."
+    },
+    {
+      "canonical": "Solid Angle",
+      "tier": "rare",
+      "detail": "3D analog of planar angle measured in steradians (full sphere = 4 pi).",
+      "aliases": [
+        "Steradian"
+      ]
+    },
+    {
+      "canonical": "Golden Angle",
+      "tier": "rare",
+      "detail": "Smaller angle dividing a circle in the golden ratio (~137.5°)."
+    },
+    {
+      "canonical": "Tangent-Chord Angle",
+      "tier": "rare",
+      "detail": "Angle between a tangent and chord equals the inscribed angle on the opposite arc."
+    },
+    {
+      "canonical": "Brocard Angle",
+      "tier": "deep_cut",
+      "detail": "Unique angle omega of a triangle with cot(omega) = cot A + cot B + cot C."
+    },
+    {
+      "canonical": "Angle of Parallelism",
+      "tier": "deep_cut",
+      "detail": "Lobachevsky's angle Pi(d) in hyperbolic geometry."
+    },
+    {
+      "canonical": "Azimuth",
+      "tier": "deep_cut",
+      "detail": "Horizontal compass bearing angle in spherical coordinates."
+    },
+    {
+      "canonical": "Euler Angles",
+      "tier": "deep_cut",
+      "detail": "Three angles describing any 3D rigid-body orientation."
+    },
+    {
+      "canonical": "Explementary Angles",
+      "tier": "krillion",
+      "detail": "Two angles summing to 360° (conjugate angles).",
+      "aliases": [
+        "Conjugate angles"
+      ]
+    },
+    {
+      "canonical": "Gradian",
+      "tier": "krillion",
+      "detail": "Gon: 1/400 of a full turn (100 gradians = right angle).",
+      "aliases": [
+        "Gon"
+      ]
+    },
+    {
+      "canonical": "Turn",
+      "tier": "krillion",
+      "detail": "Full 360° rotation = tau radians (2 pi)."
+    },
+    {
+      "canonical": "Adjacent Angles",
+      "tier": "plankton",
+      "detail": "Two angles sharing a common vertex and side without overlapping."
+    },
+    {
+      "canonical": "Linear Pair",
+      "tier": "plankton",
+      "detail": "Two adjacent angles on a straight line summing to 180°."
+    },
+    {
+      "canonical": "Coterminal Angle",
+      "tier": "plankton",
+      "aliases": [
+        "coterminal angles"
+      ],
+      "detail": "Angles differing by an integer multiple of 360° (2π) sharing the same terminal ray!"
+    },
+    {
+      "canonical": "Alternate Exterior Angle",
+      "tier": "plankton",
+      "aliases": [
+        "alternate exterior angles"
+      ],
+      "detail": "Equal opposite outer angles formed when a transversal cuts two parallel lines!"
+    },
+    {
+      "canonical": "Subtended Angle",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Angle formed at a point by the rays to the endpoints of a segment or arc!"
+    }
+  ]
+}

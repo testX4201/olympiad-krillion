@@ -1,0 +1,312 @@
+{
+  "id": "named-olympiad-handout",
+  "title": "Name a famous free Math Olympiad handout or online textbook",
+  "scopeNote": "Widely circulated PDFs, notes, and free books read by olympiad students (e.g. Napkin, Mildorf, PEN, LTE).",
+  "placeholder": "e.g. Napkin, Mildorf Inequalities, LTE, Geometry Unbound...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "handout",
+    "notes",
+    "book"
+  ],
+  "answers": [
+    {
+      "canonical": "An Infinitely Large Napkin",
+      "tier": "plankton",
+      "aliases": [
+        "napkin",
+        "the napkin",
+        "evan chen napkin",
+        "evan chen olympiad notes"
+      ],
+      "detail": "Evan Chen's free expository tour of higher mathematics written for olympiad students."
+    },
+    {
+      "canonical": "OTIS Excerpts",
+      "tier": "plankton",
+      "detail": "Evan Chen's free collection of selected OTIS algebra, NT, and combinatorics chapters."
+    },
+    {
+      "canonical": "Barycentric Coordinates in Olympiad Geometry",
+      "tier": "plankton",
+      "aliases": [
+        "barycentric coordinates",
+        "bary handout"
+      ],
+      "detail": "Evan Chen's iconic 2012 handout introducing barycentric bashing from scratch."
+    },
+    {
+      "canonical": "Bashing Geometry with Complex Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "complex numbers handout",
+        "complex bash handout"
+      ],
+      "detail": "Evan Chen's classic guide to complex-number bashing in olympiad geometry."
+    },
+    {
+      "canonical": "Lifting The Exponent Lemma",
+      "tier": "plankton",
+      "aliases": [
+        "lte",
+        "lte handout",
+        "parvardi lte"
+      ],
+      "detail": "Amir Hossein Parvardi's ubiquitous handout on p-adic valuations of a^n ± b^n."
+    },
+    {
+      "canonical": "Olympiad Inequalities (Mildorf)",
+      "tier": "too_clever",
+      "aliases": [
+        "mildorf",
+        "mildorf inequalities",
+        "olympiad inequalities"
+      ],
+      "detail": "Thomas Mildorf's legendary MIT/MOP inequalities handout."
+    },
+    {
+      "canonical": "Topics in Inequalities",
+      "tier": "too_clever",
+      "aliases": [
+        "hojoo lee inequalities"
+      ],
+      "detail": "Hojoo Lee's classic 100+ page collection of inequality theorems and techniques."
+    },
+    {
+      "canonical": "Problems in Elementary Number Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "pen",
+        "hojoo lee pen"
+      ],
+      "detail": "Hojoo Lee's famous PEN problem list — a rite of passage in olympiad NT."
+    },
+    {
+      "canonical": "Geometry Unbound",
+      "tier": "too_clever",
+      "aliases": [
+        "kedlaya geometry unbound"
+      ],
+      "detail": "Kiran Kedlaya's beloved free olympiad geometry book."
+    },
+    {
+      "canonical": "The Incenter/Excenter Lemma",
+      "tier": "too_clever",
+      "aliases": [
+        "fact 5",
+        "fact5.pdf"
+      ],
+      "detail": "Evan Chen's Fact5.pdf handout that accidentally gave Fact 5 its name."
+    },
+    {
+      "canonical": "Lemmas in AoPS Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "geoslang",
+        "aops geo slang"
+      ],
+      "detail": "Evan Chen's sardonic encyclopedia of Sharky-Devil, Humpty/Dumpty, EFFT, and Evan Is Old."
+    },
+    {
+      "canonical": "Olympiad Combinatorics",
+      "tier": "schooler",
+      "aliases": [
+        "pranav sriram",
+        "sriram combinatorics"
+      ],
+      "detail": "Pranav A. Sriram's free intermediate-advanced olympiad combinatorics book."
+    },
+    {
+      "canonical": "Modern Olympiad Number Theory",
+      "tier": "schooler",
+      "aliases": [
+        "mont",
+        "khurmi"
+      ],
+      "detail": "Aditya Khurmi's modern olympiad number theory textbook."
+    },
+    {
+      "canonical": "Cyclic Quadrilaterals — The Big Picture",
+      "tier": "schooler",
+      "aliases": [
+        "cyclic quadrilaterals",
+        "yufei zhao cyclic"
+      ],
+      "detail": "Yufei Zhao's classic Canadian winter training geometry handout."
+    },
+    {
+      "canonical": "Three Lemmas in Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "three lemmas",
+        "yufei zhao three lemmas"
+      ],
+      "detail": "Yufei Zhao's beloved handout on three recurring olympiad geometry lemmas."
+    },
+    {
+      "canonical": "Projective Geometry (Remorov)",
+      "tier": "rare",
+      "aliases": [
+        "remorov projective",
+        "alex remorov projective"
+      ],
+      "detail": "Alex Remorov's projective geometry handout (foundation for EGMO Chapter 9)."
+    },
+    {
+      "canonical": "Olympiad Graph Theory (dgrozev)",
+      "tier": "rare",
+      "aliases": [
+        "dgrozev graph theory",
+        "olympiad graph theory"
+      ],
+      "detail": "Dimitar Grozev's Bulgarian IMO camp graph theory notes."
+    },
+    {
+      "canonical": "Expected Uses of Probability",
+      "tier": "rare",
+      "aliases": [
+        "expected uses"
+      ],
+      "detail": "Evan Chen's handout on linearity of expectation and the probabilistic method."
+    },
+    {
+      "canonical": "Monsters",
+      "tier": "rare",
+      "aliases": [
+        "evan chen monsters"
+      ],
+      "detail": "Evan Chen's handout on pathological / monster functional equations."
+    },
+    {
+      "canonical": "SOS: A Dumbass's Perspective",
+      "tier": "rare",
+      "aliases": [
+        "sos handout",
+        "evan chen sos"
+      ],
+      "detail": "Evan Chen's candid guide to Sum-of-Squares inequality bashing."
+    },
+    {
+      "canonical": "Introduction to Functional Equations",
+      "tier": "deep_cut",
+      "aliases": [
+        "evan chen fe",
+        "pang-cheng wu fe"
+      ],
+      "detail": "Classic olympiad functional equations notes (Evan Chen / Pang-Cheng Wu)."
+    },
+    {
+      "canonical": "An Exploration of Olympiad Combinatorics",
+      "tier": "deep_cut",
+      "aliases": [
+        "rushil mathur"
+      ],
+      "detail": "Rushil Mathur's recommended olympiad combinatorics text."
+    },
+    {
+      "canonical": "Counting Rocks!",
+      "tier": "deep_cut",
+      "detail": "Free arXiv introductory combinatorics textbook recommended by Evan Chen."
+    },
+    {
+      "canonical": "CMUMC POTD Book",
+      "tier": "deep_cut",
+      "aliases": [
+        "potd book",
+        "thomas lam potd"
+      ],
+      "detail": "Thomas Lam's Carnegie Mellon Math Club Problem of the Day collection."
+    },
+    {
+      "canonical": "A Journey to the IMO",
+      "tier": "krillion",
+      "aliases": [
+        "yuvraj sarda"
+      ],
+      "detail": "Yuvraj Sarda's overview guide to IMO preparation from Nepal."
+    },
+    {
+      "canonical": "Intro to Proofs for the Morbidly Curious",
+      "tier": "krillion",
+      "aliases": [
+        "morbidly curious"
+      ],
+      "detail": "Evan Chen's long-form guide to how mathematical proofs actually work."
+    },
+    {
+      "canonical": "Unofficial Syllabus for Math Olympiads",
+      "tier": "krillion",
+      "aliases": [
+        "unofficial syllabus"
+      ],
+      "detail": "Evan Chen's informal syllabus of what topics actually appear on math olympiads."
+    },
+    {
+      "canonical": "Evan Chen Handouts (OTIS / Napkin)",
+      "tier": "plankton",
+      "aliases": [
+        "evan chen handouts",
+        "otis handouts"
+      ],
+      "detail": "Evan Chen's legendary free olympiad handouts (Barycentric, Complex, Lifting the Exponent, EGMO)!"
+    },
+    {
+      "canonical": "Yufei Zhao Handouts",
+      "tier": "plankton",
+      "aliases": [
+        "yufei zhao notes"
+      ],
+      "detail": "MIT professor & IMO gold medalist Yufei Zhao's classic geometry & combinatorics handouts!"
+    },
+    {
+      "canonical": "Po-Shen Loh Handouts",
+      "tier": "too_clever",
+      "detail": "Former US IMO coach Po-Shen Loh's MOP combinatorics & probabilistic method notes!"
+    },
+    {
+      "canonical": "Darij Grinberg Notes",
+      "tier": "too_clever",
+      "aliases": [
+        "darij grinberg handouts"
+      ],
+      "detail": "Ultra-thorough olympiad algebra, inequality, and combinatorics notes by Darij Grinberg!"
+    },
+    {
+      "canonical": "Kiran Kedlaya Handouts (Geometry Unbound)",
+      "tier": "too_clever",
+      "aliases": [
+        "kiran kedlaya handouts"
+      ],
+      "detail": "Kiran Kedlaya's classic MOP handouts and Geometry Unbound book!"
+    },
+    {
+      "canonical": "Pranav Sriram — Olympiad Combinatorics",
+      "tier": "too_clever",
+      "aliases": [
+        "pranav sriram olympiad combinatorics",
+        "olympiad combinatorics"
+      ],
+      "detail": "Free, beloved online book by Pranav Sriram covering every olympiad combinatorics tool!"
+    },
+    {
+      "canonical": "IMOMath (imomath.com)",
+      "tier": "too_clever",
+      "aliases": [
+        "imomath",
+        "imo math"
+      ],
+      "detail": "Classic free Serbian olympiad training website packed with handouts & problems!"
+    },
+    {
+      "canonical": "Justin Stevens's Olympiad Number Theory Through Challenging Problems",
+      "tier": "too_clever",
+      "aliases": [
+        "justin stevens olympiad number theory",
+        "justin stevens nt"
+      ],
+      "detail": "Hugely popular free olympiad number theory text written by a high-schooler on AoPS!"
+    }
+  ]
+}

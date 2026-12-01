@@ -1,0 +1,304 @@
+{
+  "id": "named-classic-algebraic-property",
+  "title": "Name a classic algebraic, function, or relational property",
+  "scopeNote": "Core properties from school & olympiad algebra (e.g. Commutative, Associative, Transitive, Injective, Symmetric, Convex).",
+  "placeholder": "e.g. Commutative, Associative, Transitive, Injective...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Commutative",
+      "tier": "plankton",
+      "aliases": [
+        "commutativity",
+        "abelian"
+      ],
+      "detail": "a * b = b * a."
+    },
+    {
+      "canonical": "Associative",
+      "tier": "plankton",
+      "aliases": [
+        "associativity"
+      ],
+      "detail": "(a * b) * c = a * (b * c)."
+    },
+    {
+      "canonical": "Distributive",
+      "tier": "plankton",
+      "aliases": [
+        "distributivity"
+      ],
+      "detail": "a(b + c) = ab + ac."
+    },
+    {
+      "canonical": "Identity",
+      "tier": "plankton",
+      "aliases": [
+        "identity element",
+        "identity property"
+      ],
+      "detail": "Element e with e * a = a * e = a."
+    },
+    {
+      "canonical": "Inverse",
+      "tier": "plankton",
+      "aliases": [
+        "inverse element",
+        "invertible"
+      ],
+      "detail": "Element a⁻¹ with a * a⁻¹ = e."
+    },
+    {
+      "canonical": "Closure",
+      "tier": "plankton",
+      "aliases": [
+        "closed"
+      ],
+      "detail": "Combining elements of a set stays inside the set."
+    },
+    {
+      "canonical": "Reflexive",
+      "tier": "plankton",
+      "aliases": [
+        "reflexivity"
+      ],
+      "detail": "a ~ a for every a."
+    },
+    {
+      "canonical": "Symmetric",
+      "tier": "plankton",
+      "aliases": [
+        "symmetry"
+      ],
+      "detail": "a ~ b ⇒ b ~ a (or unchanged under variable permutations)."
+    },
+    {
+      "canonical": "Transitive",
+      "tier": "plankton",
+      "aliases": [
+        "transitivity"
+      ],
+      "detail": "a ~ b and b ~ c ⇒ a ~ c."
+    },
+    {
+      "canonical": "Antisymmetric",
+      "tier": "too_clever",
+      "aliases": [
+        "antisymmetry"
+      ],
+      "detail": "a ≤ b and b ≤ a ⇒ a = b."
+    },
+    {
+      "canonical": "Linear",
+      "tier": "plankton",
+      "aliases": [
+        "linearity"
+      ],
+      "detail": "f(ax + by) = a f(x) + b f(y)."
+    },
+    {
+      "canonical": "Injective",
+      "tier": "too_clever",
+      "aliases": [
+        "one-to-one",
+        "injectivity"
+      ],
+      "detail": "f(a) = f(b) ⇒ a = b."
+    },
+    {
+      "canonical": "Surjective",
+      "tier": "too_clever",
+      "aliases": [
+        "onto",
+        "surjectivity"
+      ],
+      "detail": "Every target element is achieved by f."
+    },
+    {
+      "canonical": "Bijective",
+      "tier": "too_clever",
+      "aliases": [
+        "bijectivity",
+        "one-to-one correspondence"
+      ],
+      "detail": "Both injective and surjective (hence invertible!)."
+    },
+    {
+      "canonical": "Continuous",
+      "tier": "plankton",
+      "aliases": [
+        "continuity"
+      ],
+      "detail": "Small input changes produce small output changes."
+    },
+    {
+      "canonical": "Monotonic",
+      "tier": "too_clever",
+      "aliases": [
+        "monotone",
+        "increasing",
+        "decreasing"
+      ],
+      "detail": "Preserves or reverses order across its domain."
+    },
+    {
+      "canonical": "Periodic",
+      "tier": "plankton",
+      "aliases": [
+        "periodicity"
+      ],
+      "detail": "f(x + T) = f(x) for some nonzero period T."
+    },
+    {
+      "canonical": "Convex",
+      "tier": "too_clever",
+      "aliases": [
+        "convexity",
+        "concave"
+      ],
+      "detail": "Chord lies above the graph — unlocks Jensen's inequality!"
+    },
+    {
+      "canonical": "Even",
+      "tier": "plankton",
+      "aliases": [
+        "even function"
+      ],
+      "detail": "f(−x) = f(x)."
+    },
+    {
+      "canonical": "Odd",
+      "tier": "plankton",
+      "aliases": [
+        "odd function"
+      ],
+      "detail": "f(−x) = −f(x)."
+    },
+    {
+      "canonical": "Homogeneous",
+      "tier": "schooler",
+      "aliases": [
+        "homogeneity"
+      ],
+      "detail": "f(tx) = t^d f(x) — allows normalizing a + b + c = 1!"
+    },
+    {
+      "canonical": "Cyclic",
+      "tier": "schooler",
+      "aliases": [
+        "cyclicity"
+      ],
+      "detail": "Invariant under cyclic shifts (a, b, c) → (b, c, a)."
+    },
+    {
+      "canonical": "Bounded",
+      "tier": "too_clever",
+      "aliases": [
+        "boundedness"
+      ],
+      "detail": "|f(x)| ≤ M for some constant M."
+    },
+    {
+      "canonical": "Idempotent",
+      "tier": "schooler",
+      "aliases": [
+        "idempotence",
+        "f(f(x))=f(x)"
+      ],
+      "detail": "Applying the operation twice gives the same result: x * x = x (or P² = P)."
+    },
+    {
+      "canonical": "Involutory",
+      "tier": "schooler",
+      "aliases": [
+        "involution",
+        "self-inverse",
+        "f(f(x))=x"
+      ],
+      "detail": "Operation is its own inverse: f(f(x)) = x!"
+    },
+    {
+      "canonical": "Nilpotent",
+      "tier": "rare",
+      "aliases": [
+        "nilpotence"
+      ],
+      "detail": "Some positive power equals zero: A^k = 0."
+    },
+    {
+      "canonical": "Orthogonal",
+      "tier": "too_clever",
+      "aliases": [
+        "orthogonality",
+        "perpendicular"
+      ],
+      "detail": "Inner product u · v = 0 (or Q^T Q = I)."
+    },
+    {
+      "canonical": "Alternating",
+      "tier": "schooler",
+      "aliases": [
+        "skew-symmetric"
+      ],
+      "detail": "Swapping two arguments flips the sign (like determinants and cross products!)."
+    },
+    {
+      "canonical": "Multiplicative",
+      "tier": "schooler",
+      "aliases": [
+        "completely multiplicative"
+      ],
+      "detail": "f(mn) = f(m)f(n) whenever gcd(m, n) = 1 (like φ, τ, σ, μ!)."
+    },
+    {
+      "canonical": "Subadditive",
+      "tier": "rare",
+      "aliases": [
+        "subadditivity",
+        "triangle inequality property"
+      ],
+      "detail": "f(x + y) ≤ f(x) + f(y)."
+    },
+    {
+      "canonical": "Lipschitz",
+      "tier": "deep_cut",
+      "aliases": [
+        "lipschitz continuous"
+      ],
+      "detail": "|f(x) − f(y)| ≤ K |x − y| for a global constant K."
+    },
+    {
+      "canonical": "Noetherian",
+      "tier": "krillion",
+      "aliases": [
+        "ascending chain condition"
+      ],
+      "detail": "Every ascending chain of ideals terminates — Emmy Noether's signature finiteness property."
+    },
+    {
+      "canonical": "Log-Concave",
+      "tier": "krillion",
+      "aliases": [
+        "log-concavity"
+      ],
+      "detail": "a_k² ≥ a_{k−1} a_{k+1} — satisfied by binomial coefficients, Stirling numbers, and matroid f-vectors!"
+    },
+    {
+      "canonical": "Superadditive",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "f(x + y) ≥ f(x) + f(y) for all x, y in the domain!"
+    },
+    {
+      "canonical": "Trichotomous (Law of Trichotomy)",
+      "tier": "too_clever",
+      "aliases": [
+        "trichotomous",
+        "trichotomy"
+      ],
+      "detail": "For any two elements x, y, exactly one of x < y, x = y, or x > y holds!"
+    }
+  ]
+}

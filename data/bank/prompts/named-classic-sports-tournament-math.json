@@ -1,0 +1,361 @@
+{
+  "id": "named-classic-sports-tournament-math",
+  "title": "Name a classic sports, tournament, or ranking math concept",
+  "scopeNote": "Rating systems, tournament formats, bracket odds, sports analytics, or tournament-graph theorems.",
+  "sourceLabel": "Curated sports & tournament math bank",
+  "placeholder": "e.g. Elo Rating",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Elo Rating System",
+      "tier": "plankton",
+      "aliases": [
+        "elo",
+        "elo rating"
+      ],
+      "detail": "Arpad Elo's logistic chess rating system — a 400-point gap predicts a 10:1 expected score!"
+    },
+    {
+      "canonical": "Glicko Rating System",
+      "tier": "too_clever",
+      "aliases": [
+        "glicko",
+        "glicko-2"
+      ],
+      "detail": "Mark Glickman's Bayesian upgrade to Elo tracking rating deviation (uncertainty) and volatility!"
+    },
+    {
+      "canonical": "Round-Robin Tournament",
+      "tier": "plankton",
+      "aliases": [
+        "round robin",
+        "all-play-all"
+      ],
+      "detail": "Every player meets every other player once — C(n, 2) games, modeled by a tournament graph!"
+    },
+    {
+      "canonical": "Single-Elimination Bracket",
+      "tier": "plankton",
+      "aliases": [
+        "single elimination",
+        "knockout tournament",
+        "knockout bracket",
+        "single-elimination tournament"
+      ],
+      "detail": "n players require EXACTLY n − 1 matches to crown a champion (classic invariant proof!)!"
+    },
+    {
+      "canonical": "Double-Elimination Bracket",
+      "tier": "plankton",
+      "aliases": [
+        "double elimination",
+        "losers bracket"
+      ],
+      "detail": "Players must lose twice to be eliminated — takes 2n − 2 or 2n − 1 total matches!"
+    },
+    {
+      "canonical": "Swiss-System Tournament",
+      "tier": "plankton",
+      "aliases": [
+        "swiss system",
+        "swiss pairing"
+      ],
+      "detail": "Non-elimination format pairing players with matching scores each round — staple of chess & esports!"
+    },
+    {
+      "canonical": "Bye",
+      "tier": "plankton",
+      "aliases": [
+        "first-round bye"
+      ],
+      "detail": "Automatic advancement when player count n is not a power of 2 (2^k − n byes in round 1)!"
+    },
+    {
+      "canonical": "Seeding",
+      "tier": "plankton",
+      "aliases": [
+        "bracket seeding"
+      ],
+      "detail": "Placing top seeds (1 vs 16, 2 vs 15) on opposite halves so the best teams meet only in the final!"
+    },
+    {
+      "canonical": "Perfect March Madness Bracket Odds",
+      "tier": "plankton",
+      "aliases": [
+        "perfect bracket",
+        "1 in 2^63",
+        "march madness odds"
+      ],
+      "detail": "63 games give 2^63 ≈ 9.2 quintillion possible brackets — no verified perfect bracket has ever occurred!"
+    },
+    {
+      "canonical": "Pythagorean Expectation",
+      "tier": "too_clever",
+      "aliases": [
+        "bill james pythagorean",
+        "pythagorean win percentage"
+      ],
+      "detail": "Bill James's formula predicting win% ≈ RS² / (RS² + RA²) from runs scored & allowed!"
+    },
+    {
+      "canonical": "Sabermetrics",
+      "tier": "plankton",
+      "aliases": [
+        "moneyball",
+        "baseball analytics"
+      ],
+      "detail": "Empirical statistical analysis of baseball popularized by Bill James and Billy Beane!"
+    },
+    {
+      "canonical": "Expected Goals (xG)",
+      "tier": "plankton",
+      "aliases": [
+        "xg",
+        "expected goals"
+      ],
+      "detail": "Shot-quality probability model estimating how many goals a football/soccer shot should yield!"
+    },
+    {
+      "canonical": "Wins Above Replacement (WAR)",
+      "tier": "plankton",
+      "aliases": [
+        "war"
+      ],
+      "detail": "All-in-one baseball metric estimating a player's total win contribution over a replacement-level call-up!"
+    },
+    {
+      "canonical": "On-Base Percentage (OBP)",
+      "tier": "plankton",
+      "aliases": [
+        "obp",
+        "ops"
+      ],
+      "detail": "Fraction of plate appearances reaching base — core Moneyball inefficiency!"
+    },
+    {
+      "canonical": "Batting Average",
+      "tier": "plankton",
+      "aliases": [
+        "ba"
+      ],
+      "detail": "Hits divided by at-bats — famous vehicle for Simpson's Paradox in baseball!"
+    },
+    {
+      "canonical": "True Shooting Percentage (TS%)",
+      "tier": "too_clever",
+      "aliases": [
+        "ts%",
+        "true shooting",
+        "effective field goal percentage"
+      ],
+      "detail": "Basketball efficiency metric weighting 2-pointers, 3-pointers, and free throws!"
+    },
+    {
+      "canonical": "Hot Hand Fallacy",
+      "tier": "plankton",
+      "aliases": [
+        "hot hand"
+      ],
+      "detail": "Gilovich-Vallone-Tversky's famous basketball streak study (and Miller-Sanjurjo's 2018 selection-bias twist!)!"
+    },
+    {
+      "canonical": "Simpson's Paradox in Sports",
+      "tier": "too_clever",
+      "aliases": [
+        "simpson's paradox batting",
+        "jeter vs justice"
+      ],
+      "detail": "Derek Jeter beat David Justice in overall 1995–96 batting average while losing in BOTH individual years!"
+    },
+    {
+      "canonical": "Duckworth-Lewis-Stern (DLS) Method",
+      "tier": "too_clever",
+      "aliases": [
+        "duckworth-lewis",
+        "dls method",
+        "d/l method"
+      ],
+      "detail": "Exponential resource-table formula resetting cricket target scores after rain interruptions!"
+    },
+    {
+      "canonical": "Buchholz Tiebreak",
+      "tier": "schooler",
+      "aliases": [
+        "buchholz",
+        "sonneborn-berger",
+        "solkoff"
+      ],
+      "detail": "Chess Swiss tiebreaker summing the scores of all opponents you faced!"
+    },
+    {
+      "canonical": "King Chicken Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "king in a tournament",
+        "landau's theorem"
+      ],
+      "detail": "Every finite tournament graph has a 'king' who beats every other player in 1 or 2 steps!"
+    },
+    {
+      "canonical": "Hamiltonian Path in a Tournament",
+      "tier": "too_clever",
+      "aliases": [
+        "redei's theorem",
+        "tournament ranking",
+        "tournament graph hamiltonian path (redei's theorem)"
+      ],
+      "detail": "Rédei's Theorem: every round-robin tournament admits a linear ranking where each beats the next!"
+    },
+    {
+      "canonical": "Bradley-Terry Model",
+      "tier": "schooler",
+      "aliases": [
+        "bradley-terry"
+      ],
+      "detail": "Pairwise-comparison probability model P(i beats j) = p_i / (p_i + p_j)!"
+    },
+    {
+      "canonical": "Colley Matrix",
+      "tier": "rare",
+      "aliases": [
+        "colley method",
+        "massey rating"
+      ],
+      "detail": "Laplace-smoothed linear system ranking college sports teams from win-loss records!"
+    },
+    {
+      "canonical": "Home-Field Advantage",
+      "tier": "plankton",
+      "aliases": [
+        "home advantage",
+        "home court advantage"
+      ],
+      "detail": "Statistically persistent win-rate boost for the hosting team across every major sport!"
+    },
+    {
+      "canonical": "Handicap System",
+      "tier": "plankton",
+      "aliases": [
+        "golf handicap",
+        "go handicap"
+      ],
+      "detail": "Numerical offset equalizing win chances between players of different skill levels!"
+    },
+    {
+      "canonical": "TrueSkill",
+      "tier": "schooler",
+      "aliases": [
+        "microsoft trueskill"
+      ],
+      "detail": "Bayesian factor-graph rating system generalizing Elo/Glicko to multi-player & team games!"
+    },
+    {
+      "canonical": "Win Probability Added (WPA)",
+      "tier": "too_clever",
+      "aliases": [
+        "wpa",
+        "expected points added",
+        "epa"
+      ],
+      "detail": "Change in a team's real-time win probability attributable to a single play!"
+    },
+    {
+      "canonical": "Massey's Method",
+      "tier": "rare",
+      "aliases": [
+        "massey ratings",
+        "least squares ranking"
+      ],
+      "detail": "Least-squares linear algebra system fitting team ratings to point differentials!"
+    },
+    {
+      "canonical": "Condorcet / Kemeny Ranking",
+      "tier": "deep_cut",
+      "aliases": [
+        "kemeny-young ranking",
+        "minimum feedback arc set"
+      ],
+      "detail": "Ranking minimizing the total number of upsets (pairwise disagreements) in a tournament!"
+    },
+    {
+      "canonical": "Landau's Score-Sequence Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "landau score sequence",
+        "tournament score sequence"
+      ],
+      "detail": "Exact characterization of valid win-count sequences in a round-robin: ∑_{i≤k} s_i ≥ C(k, 2)!"
+    },
+    {
+      "canonical": "Condorcet Winner in a Tournament",
+      "tier": "too_clever",
+      "aliases": [
+        "condorcet winner"
+      ],
+      "detail": "A player who beats every single other participant head-to-head (source vertex of the tournament graph)!"
+    },
+    {
+      "canonical": "Schulze Method",
+      "tier": "rare",
+      "aliases": [
+        "beatpath ranking"
+      ],
+      "detail": "Widest-path tournament ranking resolving rock-paper-scissors cycles!"
+    },
+    {
+      "canonical": "Rating Percentage Index (RPI)",
+      "tier": "too_clever",
+      "aliases": [
+        "rpi"
+      ],
+      "detail": "Classic NCAA college-sports strength-of-schedule formula weighting WP (25%), OWP (50%), and OOWP (25%)!"
+    },
+    {
+      "canonical": "Camion's Theorem (Hamiltonian Cycle in Tournaments)",
+      "tier": "schooler",
+      "aliases": [
+        "camion's theorem",
+        "camion theorem"
+      ],
+      "detail": "Every strongly connected round-robin tournament on n ≥ 3 teams contains a directed Hamiltonian cycle!"
+    },
+    {
+      "canonical": "Copeland's Method",
+      "tier": "schooler",
+      "aliases": [
+        "copeland method"
+      ],
+      "detail": "Ranks competitors by pairwise wins minus pairwise losses!"
+    },
+    {
+      "canonical": "Kemeny–Young Method",
+      "tier": "rare",
+      "aliases": [
+        "kemeny-young method",
+        "kemeny young"
+      ],
+      "detail": "Finds the ranking minimizing total Kendall-tau disagreements with all pairwise comparisons!"
+    },
+    {
+      "canonical": "Borda Count",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Positional scoring system awarding n−1, n−2, …, 0 points across ranked ballots/finishes!"
+    },
+    {
+      "canonical": "Condorcet Criterion",
+      "tier": "too_clever",
+      "aliases": [
+        "condorcet winner"
+      ],
+      "detail": "Requires electing any competitor who beats every other competitor head-to-head!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "method",
+    "system"
+  ]
+}

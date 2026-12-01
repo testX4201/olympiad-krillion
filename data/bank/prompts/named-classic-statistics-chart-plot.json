@@ -1,0 +1,501 @@
+{
+  "id": "named-classic-statistics-chart-plot",
+  "title": "Name a classic chart, diagram, or plot used to visualize data in math and statistics",
+  "scopeNote": "Data & math visualizations (e.g. Bar Chart, Histogram, Line Graph, Scatter Plot, Pie Chart, Box Plot, Stem-and-Leaf Plot, Dot Plot, Venn Diagram, Heatmap, Violin Plot, Log-Log Plot, Q-Q Plot, Contour Plot).",
+  "placeholder": "e.g. Bar Chart, Histogram, Line Graph, Scatter Plot, Pie Chart, Box Plot, Venn Diagram, Heatmap...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Bar Chart",
+      "tier": "plankton",
+      "aliases": [
+        "bar graph",
+        "stacked bar chart"
+      ],
+      "detail": "Rectangular bars comparing discrete categories by height or length!"
+    },
+    {
+      "canonical": "Histogram",
+      "tier": "plankton",
+      "aliases": [
+        "frequency histogram"
+      ],
+      "detail": "Adjacent binned bars displaying the distribution shape of continuous numerical data!"
+    },
+    {
+      "canonical": "Line Graph",
+      "tier": "plankton",
+      "aliases": [
+        "line chart",
+        "time series plot"
+      ],
+      "detail": "Connected points tracking a quantity smoothly across time or an ordered axis!"
+    },
+    {
+      "canonical": "Scatter Plot",
+      "tier": "plankton",
+      "aliases": [
+        "scatterplot",
+        "scatter diagram"
+      ],
+      "detail": "2D cloud of (x, y) dots revealing correlation, clusters, and outliers!"
+    },
+    {
+      "canonical": "Pie Chart",
+      "tier": "plankton",
+      "aliases": [
+        "circle graph",
+        "donut chart"
+      ],
+      "detail": "Circular slices showing parts of a whole summing to 100%!"
+    },
+    {
+      "canonical": "Box Plot",
+      "tier": "plankton",
+      "aliases": [
+        "box-and-whisker plot",
+        "boxplot",
+        "whisker plot"
+      ],
+      "detail": "John Tukey's 5-number summary (min, Q1, median, Q3, max) plus outlier dots at a glance!"
+    },
+    {
+      "canonical": "Stem-and-Leaf Plot",
+      "tier": "plankton",
+      "aliases": [
+        "stemplot",
+        "stem and leaf"
+      ],
+      "detail": "Displays distribution shape while keeping EVERY exact original data value readable!"
+    },
+    {
+      "canonical": "Dot Plot",
+      "tier": "plankton",
+      "aliases": [
+        "line plot",
+        "strip plot"
+      ],
+      "detail": "Stacks one dot per observation above a number line!"
+    },
+    {
+      "canonical": "Venn Diagram",
+      "tier": "plankton",
+      "aliases": [
+        "euler diagram"
+      ],
+      "detail": "Overlapping circles illustrating set intersections, unions, and Inclusion-Exclusion!"
+    },
+    {
+      "canonical": "Tree Diagram",
+      "tier": "plankton",
+      "aliases": [
+        "probability tree"
+      ],
+      "detail": "Branching diagram multiplying conditional probabilities along every path!"
+    },
+    {
+      "canonical": "Frequency Polygon",
+      "tier": "too_clever",
+      "aliases": [
+        "ogive",
+        "cumulative frequency graph"
+      ],
+      "detail": "Connects histogram bin midpoints (or cumulative totals in an ogive)!"
+    },
+    {
+      "canonical": "Heatmap",
+      "tier": "plankton",
+      "aliases": [
+        "heat map",
+        "correlation matrix plot"
+      ],
+      "detail": "Encodes a 2D matrix of numbers as a rich color-intensity grid!"
+    },
+    {
+      "canonical": "Violin Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "kde box plot"
+      ],
+      "detail": "Combines a box plot with a mirrored kernel density curve to reveal bimodality!"
+    },
+    {
+      "canonical": "Bubble Chart",
+      "tier": "plankton",
+      "aliases": [
+        "bubble plot"
+      ],
+      "detail": "Scatter plot encoding a 3rd numerical variable as each dot's area!"
+    },
+    {
+      "canonical": "Area Chart",
+      "tier": "plankton",
+      "aliases": [
+        "stacked area chart"
+      ],
+      "detail": "Line graph with shaded area underneath highlighting cumulative magnitude!"
+    },
+    {
+      "canonical": "Radar Chart",
+      "tier": "too_clever",
+      "aliases": [
+        "spider chart",
+        "web chart",
+        "star plot"
+      ],
+      "detail": "Plots multivariate scores along radial spokes from a shared center!"
+    },
+    {
+      "canonical": "Log-Log Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "log plot",
+        "semi-log plot"
+      ],
+      "detail": "Turns power laws y = c x^k into straight lines of slope k (and exponentials on semi-log)!"
+    },
+    {
+      "canonical": "Q-Q Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "quantile-quantile plot",
+        "normal probability plot"
+      ],
+      "detail": "Plots sample quantiles against theoretical Normal quantiles — a straight diagonal confirms normality!"
+    },
+    {
+      "canonical": "Residual Plot",
+      "tier": "plankton",
+      "aliases": [
+        "regression residual plot"
+      ],
+      "detail": "Plots (y − ŷ) against x — random scatter confirms a linear model fits cleanly!"
+    },
+    {
+      "canonical": "Contour Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "level curves",
+        "topographic map"
+      ],
+      "detail": "2D curves of constant f(x, y) = c visualizing 3D surfaces!"
+    },
+    {
+      "canonical": "Pareto Chart",
+      "tier": "too_clever",
+      "aliases": [
+        "80-20 chart"
+      ],
+      "detail": "Sorted descending bars paired with a cumulative-percentage line spotlighting the vital few causes!"
+    },
+    {
+      "canonical": "Sankey Diagram",
+      "tier": "too_clever",
+      "aliases": [
+        "alluvial diagram",
+        "flow diagram"
+      ],
+      "detail": "Arrows whose widths are strictly proportional to flow volume (Minard's 1869 Napoleon march map!)!"
+    },
+    {
+      "canonical": "Candlestick Chart",
+      "tier": "too_clever",
+      "aliases": [
+        "ohlc chart"
+      ],
+      "detail": "Financial bar showing Open, High, Low, and Close in a single glyph!"
+    },
+    {
+      "canonical": "Vector Field Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "quiver plot",
+        "slope field",
+        "phase portrait"
+      ],
+      "detail": "Grid of arrows showing direction and magnitude of a 2D field or ODE!"
+    },
+    {
+      "canonical": "Dendrogram",
+      "tier": "schooler",
+      "aliases": [
+        "hierarchical clustering tree"
+      ],
+      "detail": "Tree diagram showing step-by-step cluster merges in hierarchical clustering or phylogenetics!"
+    },
+    {
+      "canonical": "ROC Curve",
+      "tier": "too_clever",
+      "aliases": [
+        "auc-roc",
+        "precision-recall curve"
+      ],
+      "detail": "Plots True Positive Rate vs False Positive Rate across all classifier thresholds!"
+    },
+    {
+      "canonical": "Waterfall Chart",
+      "tier": "too_clever",
+      "aliases": [
+        "bridge chart"
+      ],
+      "detail": "Floating positive/negative bars tracing how an initial value transforms into a final total!"
+    },
+    {
+      "canonical": "Ternary Plot",
+      "tier": "schooler",
+      "aliases": [
+        "simplex plot",
+        "barycentric plot"
+      ],
+      "detail": "Equilateral-triangle plot displaying 3-part compositions summing to 100% (literally barycentric coordinates!)!"
+    },
+    {
+      "canonical": "Mosaic Plot",
+      "tier": "rare",
+      "aliases": [
+        "marimekko chart"
+      ],
+      "detail": "Tiled rectangles whose areas are proportional to contingency-table cell counts!"
+    },
+    {
+      "canonical": "Bland-Altman Plot",
+      "tier": "deep_cut",
+      "aliases": [
+        "tukey mean-difference plot"
+      ],
+      "detail": "Plots (A − B) vs (A + B)/2 to expose systematic measurement bias between two instruments!"
+    },
+    {
+      "canonical": "Chernoff Faces",
+      "tier": "krillion",
+      "aliases": [
+        "multivariate faces"
+      ],
+      "detail": "Maps high-dimensional data features onto cartoon face shapes (eyes, nose, mouth) exploiting human facial recognition!"
+    },
+    {
+      "canonical": "Number Line",
+      "tier": "plankton",
+      "aliases": [
+        "real line"
+      ],
+      "detail": "1D geometric line displaying every real number in order."
+    },
+    {
+      "canonical": "Cartesian Plane",
+      "tier": "plankton",
+      "aliases": [
+        "coordinate plane",
+        "xy plane"
+      ],
+      "detail": "2D orthogonal (x, y) grid uniting algebra and geometry!"
+    },
+    {
+      "canonical": "Argand Diagram",
+      "tier": "too_clever",
+      "aliases": [
+        "complex plane"
+      ],
+      "detail": "Plots complex numbers z = a + bi with real horizontal axis and imaginary vertical axis!"
+    },
+    {
+      "canonical": "Unit Circle",
+      "tier": "plankton",
+      "aliases": [
+        "trig circle"
+      ],
+      "detail": "Radius-1 circle encoding (cos θ, sin θ) for every angle θ!"
+    },
+    {
+      "canonical": "Hasse Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "poset diagram"
+      ],
+      "detail": "Draws a partially ordered set with transitive edges stripped away (e.g. divisor lattice of 12!)."
+    },
+    {
+      "canonical": "Cayley Table",
+      "tier": "too_clever",
+      "aliases": [
+        "multiplication table",
+        "group table"
+      ],
+      "detail": "Square grid showing every product a * b in a finite group (always a Latin square!)!"
+    },
+    {
+      "canonical": "Cayley Graph",
+      "tier": "schooler",
+      "aliases": [
+        "group graph"
+      ],
+      "detail": "Colored directed graph showing how generators move elements around a group!"
+    },
+    {
+      "canonical": "Karnaugh Map",
+      "tier": "schooler",
+      "aliases": [
+        "k-map",
+        "truth table"
+      ],
+      "detail": "Gray-code grid simplifying Boolean logic expressions visually by circling powers-of-two blocks!"
+    },
+    {
+      "canonical": "Bifurcation Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "logistic map diagram",
+        "feigenbaum diagram"
+      ],
+      "detail": "Iconic period-doubling cascade into chaos for x_{n+1} = r x_n (1 − x_n)!"
+    },
+    {
+      "canonical": "Cobweb Plot",
+      "tier": "schooler",
+      "aliases": [
+        "verhulst diagram"
+      ],
+      "detail": "Bounces vertically to y = f(x) and horizontally to y = x to visualize iterated-function orbits!"
+    },
+    {
+      "canonical": "Commutative Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "arrow diagram"
+      ],
+      "detail": "Directed graph of objects and morphisms where every path with the same endpoints composes to the SAME map!"
+    },
+    {
+      "canonical": "Young Diagram",
+      "tier": "rare",
+      "aliases": [
+        "ferrers diagram"
+      ],
+      "detail": "Rows of boxes representing an integer partition — stars in Hook Length Formula and RSK!"
+    },
+    {
+      "canonical": "Dynkin Diagram",
+      "tier": "deep_cut",
+      "aliases": [
+        "coxeter-dynkin diagram"
+      ],
+      "detail": "Tiny node-and-edge graphs classifying ALL finite reflection groups and simple Lie algebras (A_n, B_n, C_n, D_n, E_6, E_7, E_8)!"
+    },
+    {
+      "canonical": "Penrose Diagram",
+      "tier": "krillion",
+      "aliases": [
+        "conformal diagram"
+      ],
+      "detail": "Conformal map compactifying ALL of infinite spacetime (including black hole horizons!) onto a finite diamond!"
+    },
+    {
+      "canonical": "Bell Curve",
+      "tier": "plankton",
+      "aliases": [
+        "normal curve",
+        "gaussian curve"
+      ],
+      "detail": "Symmetric bell-shaped density of the normal distribution."
+    },
+    {
+      "canonical": "Voronoi Diagram",
+      "tier": "schooler",
+      "aliases": [
+        "voronoi tessellation",
+        "dirichlet tessellation"
+      ],
+      "detail": "Partitions the plane into regions closest to each seed point!"
+    },
+    {
+      "canonical": "Delaunay Triangulation",
+      "tier": "schooler",
+      "aliases": [
+        "delaunay"
+      ],
+      "detail": "Dual of the Voronoi diagram — maximizes the minimum triangle angle!"
+    },
+    {
+      "canonical": "Autocorrelation Plot (ACF / Correlogram)",
+      "tier": "schooler",
+      "aliases": [
+        "autocorrelation plot",
+        "acf plot",
+        "correlogram"
+      ],
+      "detail": "Bar plot of time-series correlation at lags k = 1, 2, ... to spot periodicity and AR/MA order!"
+    },
+    {
+      "canonical": "Scree Plot",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Plots PCA eigenvalues in descending order to find the 'elbow' number of principal components!"
+    },
+    {
+      "canonical": "Biplot",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Overlays both observations (points) and variables (arrows) in a single 2D PCA projection!"
+    },
+    {
+      "canonical": "Parallel Coordinates Plot",
+      "tier": "schooler",
+      "aliases": [
+        "parallel coordinates"
+      ],
+      "detail": "Visualizes n-dimensional data as polylines crossing n parallel vertical axes!"
+    },
+    {
+      "canonical": "Hexbin Plot",
+      "tier": "too_clever",
+      "aliases": [
+        "hexbin"
+      ],
+      "detail": "2D hexagonal-binning density histogram avoiding overplotting in massive scatter datasets!"
+    },
+    {
+      "canonical": "Lorenz Curve",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Plots cumulative income/wealth share against population share — twice the area to the diagonal is the Gini coefficient!"
+    },
+    {
+      "canonical": "P–P Plot (Probability–Probability Plot)",
+      "tier": "schooler",
+      "aliases": [
+        "p-p plot",
+        "pp plot"
+      ],
+      "detail": "Plots two empirical/theoretical CDFs against each other on [0, 1]² to check distributional fit!"
+    },
+    {
+      "canonical": "Forest Plot (Blobbogram)",
+      "tier": "schooler",
+      "aliases": [
+        "forest plot"
+      ],
+      "detail": "Meta-analysis chart displaying point estimates and confidence intervals across multiple studies!"
+    },
+    {
+      "canonical": "Funnel Plot",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Scatter plot of study effect size vs precision/sample size to detect publication bias!"
+    },
+    {
+      "canonical": "Andrews Plot (Fourier Curve Plot)",
+      "tier": "deep_cut",
+      "aliases": [
+        "andrews plot",
+        "andrews curve"
+      ],
+      "detail": "Maps each high-dimensional observation to a Fourier curve on [−π, π] preserving Euclidean L² distances!"
+    }
+  ],
+  "stripSuffixes": [
+    "curve",
+    "graph"
+  ]
+}

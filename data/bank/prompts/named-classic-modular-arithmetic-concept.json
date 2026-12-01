@@ -1,0 +1,323 @@
+{
+  "id": "named-classic-modular-arithmetic-concept",
+  "title": "Name a classic concept or theorem in modular arithmetic",
+  "scopeNote": "Core olympiad mod-n tools (e.g. Congruence, Chinese Remainder Theorem, Fermat's Little Theorem, Euler's Totient, Wilson's Theorem, Primitive Root, Quadratic Reciprocity).",
+  "placeholder": "e.g. Chinese Remainder Theorem, Fermat's Little Theorem, Primitive Root, Quadratic Residue...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Congruence",
+      "tier": "plankton",
+      "aliases": [
+        "a = b (mod n)",
+        "clock arithmetic"
+      ],
+      "detail": "a ≡ b (mod n) iff n divides a − b."
+    },
+    {
+      "canonical": "Remainder",
+      "tier": "plankton",
+      "aliases": [
+        "residue",
+        "modulo"
+      ],
+      "detail": "Unique r ∈ {0, 1, …, n−1} left after dividing by n."
+    },
+    {
+      "canonical": "Modular Inverse",
+      "tier": "plankton",
+      "aliases": [
+        "multiplicative inverse mod n"
+      ],
+      "detail": "Integer x with ax ≡ 1 (mod n) — exists iff gcd(a, n) = 1!"
+    },
+    {
+      "canonical": "Euclidean Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "extended euclidean algorithm"
+      ],
+      "detail": "Computes gcd(a, b) and modular inverses in O(log b) steps."
+    },
+    {
+      "canonical": "Bézout's Identity",
+      "tier": "plankton",
+      "aliases": [
+        "bezout",
+        "ax + by = gcd(a,b)"
+      ],
+      "detail": "There always exist integers x, y with ax + by = gcd(a, b)."
+    },
+    {
+      "canonical": "Chinese Remainder Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "crt"
+      ],
+      "detail": "Simultaneous congruences mod pairwise coprime moduli have a UNIQUE solution mod their product!"
+    },
+    {
+      "canonical": "Fermat's Little Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "flt",
+        "a^(p-1) = 1 mod p"
+      ],
+      "detail": "For prime p ∤ a, a^{p−1} ≡ 1 (mod p)!"
+    },
+    {
+      "canonical": "Euler's Totient Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "euler's theorem",
+        "a^phi(n) = 1 mod n"
+      ],
+      "detail": "For gcd(a, n) = 1, a^{φ(n)} ≡ 1 (mod n)!"
+    },
+    {
+      "canonical": "Wilson's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "(p-1)! = -1 mod p"
+      ],
+      "detail": "(p − 1)! ≡ −1 (mod p) if and only if p is prime!"
+    },
+    {
+      "canonical": "Complete Residue System",
+      "tier": "too_clever",
+      "aliases": [
+        "crs",
+        "residue class"
+      ],
+      "detail": "Set of n integers representing every remainder 0, 1, …, n−1 modulo n."
+    },
+    {
+      "canonical": "Reduced Residue System",
+      "tier": "too_clever",
+      "aliases": [
+        "rrs",
+        "units mod n"
+      ],
+      "detail": "Set of φ(n) residues coprime to n."
+    },
+    {
+      "canonical": "Multiplicative Order",
+      "tier": "too_clever",
+      "aliases": [
+        "order mod n",
+        "ord_n(a)",
+        "order modulo n",
+        "order of element mod n",
+        "multiplicative order modulo n"
+      ],
+      "detail": "Smallest positive k with a^k ≡ 1 (mod n) — always divides φ(n)!"
+    },
+    {
+      "canonical": "Primitive Root",
+      "tier": "too_clever",
+      "aliases": [
+        "generator mod p",
+        "primitive root modulo n"
+      ],
+      "detail": "Element of maximal order φ(n) whose powers generate ALL coprime residues!"
+    },
+    {
+      "canonical": "Quadratic Residue",
+      "tier": "too_clever",
+      "aliases": [
+        "square mod p",
+        "quadratic nonresidue"
+      ],
+      "detail": "Remainder congruent to a perfect square x² modulo p."
+    },
+    {
+      "canonical": "Legendre Symbol",
+      "tier": "schooler",
+      "aliases": [
+        "(a/p)",
+        "jacobi symbol"
+      ],
+      "detail": "Multiplicative ±1 indicator of whether a is a square modulo an odd prime p."
+    },
+    {
+      "canonical": "Quadratic Reciprocity",
+      "tier": "schooler",
+      "aliases": [
+        "law of quadratic reciprocity"
+      ],
+      "detail": "Gauss's 'Golden Theorem': (p/q)(q/p) = (−1)^{((p−1)/2)((q−1)/2)}!"
+    },
+    {
+      "canonical": "Euler's Criterion",
+      "tier": "schooler",
+      "aliases": [
+        "a^((p-1)/2) mod p"
+      ],
+      "detail": "a^{(p−1)/2} ≡ (a/p) (mod p) for odd prime p!"
+    },
+    {
+      "canonical": "Freshman's Dream",
+      "tier": "too_clever",
+      "aliases": [
+        "(a+b)^p = a^p + b^p mod p"
+      ],
+      "detail": "(a + b)^p ≡ a^p + b^p (mod p) because p divides every middle binomial coefficient!"
+    },
+    {
+      "canonical": "Lifting the Exponent",
+      "tier": "schooler",
+      "aliases": [
+        "lte",
+        "lte lemma",
+        "lifting the exponent lemma"
+      ],
+      "detail": "Exact formula for v_p(x^n − y^n) = v_p(x − y) + v_p(n) for odd prime p!"
+    },
+    {
+      "canonical": "Hensel's Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "hensel lifting"
+      ],
+      "detail": "Newton's method mod p^k: lifts a simple root mod p uniquely to a root mod p^2, p^3, …!"
+    },
+    {
+      "canonical": "Lucas's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "binomial coefficients mod p"
+      ],
+      "detail": "C(n, k) ≡ ∏ C(n_i, k_i) (mod p) using the base-p digits of n and k!"
+    },
+    {
+      "canonical": "Casting Out Nines",
+      "tier": "plankton",
+      "aliases": [
+        "digit sum mod 9"
+      ],
+      "detail": "Since 10 ≡ 1 (mod 9), every integer is congruent to its digit sum mod 9!"
+    },
+    {
+      "canonical": "Carmichael Number",
+      "tier": "schooler",
+      "aliases": [
+        "fermat pseudoprime",
+        "561"
+      ],
+      "detail": "Composite n (smallest: 561) that fools Fermat's Little Theorem for EVERY coprime base a!"
+    },
+    {
+      "canonical": "Discrete Logarithm",
+      "tier": "schooler",
+      "aliases": [
+        "index mod p"
+      ],
+      "detail": "Finding k from g^k ≡ h (mod p) — easy to compute forward, hard to invert (Diffie-Hellman)!"
+    },
+    {
+      "canonical": "Gauss's Lemma (NT)",
+      "tier": "rare",
+      "aliases": [
+        "gauss's lemma for quadratic residues"
+      ],
+      "detail": "Counts negative least residues of a, 2a, …, ((p−1)/2)a mod p to compute (a/p)!"
+    },
+    {
+      "canonical": "Wolstenholme's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "harmonic sum mod p^2"
+      ],
+      "detail": "For prime p ≥ 5, numerator of 1 + 1/2 + … + 1/(p−1) is divisible by p² (and C(2p−1, p−1) ≡ 1 mod p³)!"
+    },
+    {
+      "canonical": "Chevalley-Warning Theorem",
+      "tier": "rare",
+      "aliases": [
+        "zero sum mod p"
+      ],
+      "detail": "Polynomials mod p with total degree < number of variables have # of solutions divisible by p!"
+    },
+    {
+      "canonical": "Kummer's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "carries in base p"
+      ],
+      "detail": "v_p(C(n, k)) equals the exact number of base-p carries when adding k and n − k!"
+    },
+    {
+      "canonical": "Zolotarev's Lemma",
+      "tier": "deep_cut",
+      "aliases": [
+        "legendre symbol as permutation sign"
+      ],
+      "detail": "(a/p) equals the sign of the permutation x ↦ ax on Z/pZ!"
+    },
+    {
+      "canonical": "Wieferich Prime",
+      "tier": "krillion",
+      "aliases": [
+        "2^(p-1) = 1 mod p^2"
+      ],
+      "detail": "Ultra-rare prime where 2^{p−1} ≡ 1 (mod p²) — only 1093 and 3511 are known!"
+    },
+    {
+      "canonical": "Carmichael Function λ(n)",
+      "tier": "schooler",
+      "aliases": [
+        "carmichael function",
+        "carmichael lambda"
+      ],
+      "detail": "Smallest exponent m such that a^m ≡ 1 (mod n) for all gcd(a, n) = 1!"
+    },
+    {
+      "canonical": "Euler's Totient Function",
+      "tier": "plankton",
+      "aliases": [
+        "eulers totient",
+        "euler totient",
+        "phi(n)"
+      ],
+      "detail": "Counts integers in 1..n coprime to n!"
+    },
+    {
+      "canonical": "Lifting the Exponent Lemma (LTE)",
+      "tier": "plankton",
+      "detail": "Computes v_p(x^n − y^n) and v_p(x^n + y^n) — the #1 olympiad number theory hammer!"
+    },
+    {
+      "canonical": "Linear Congruence (ax ≡ b mod m)",
+      "tier": "plankton",
+      "aliases": [
+        "linear congruence"
+      ],
+      "detail": "Solvable iff gcd(a, m) | b, with exactly gcd(a, m) solutions modulo m!"
+    },
+    {
+      "canonical": "Congruence Modulo n (a ≡ b mod n)",
+      "tier": "plankton",
+      "aliases": [
+        "congruence modulo n",
+        "congruence"
+      ],
+      "detail": "Gauss's equivalence relation a ≡ b (mod n) iff n | (a − b)!"
+    },
+    {
+      "canonical": "Korselt's Criterion (Carmichael Numbers)",
+      "tier": "schooler",
+      "aliases": [
+        "korselt's criterion",
+        "korselt criterion"
+      ],
+      "detail": "Composite n is a Carmichael number iff n is squarefree and (p − 1) | (n − 1) for every prime p | n!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "system"
+  ]
+}

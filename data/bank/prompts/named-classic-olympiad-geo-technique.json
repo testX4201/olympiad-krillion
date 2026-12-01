@@ -1,0 +1,376 @@
+{
+  "id": "named-classic-olympiad-geo-technique",
+  "title": "Name a classic olympiad geometry technique or problem-solving weapon",
+  "scopeNote": "Go-to geo weapons (e.g. Angle Chasing, Power of a Point, Similar Triangles, Spiral Similarity, Homothety, Inversion, Radical Axis, Phantom Point, Complex Bash, Bary Bash, Mass Points).",
+  "placeholder": "e.g. Angle Chasing, Power of a Point, Spiral Similarity, Homothety, Inversion, Complex Bash...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Angle Chasing",
+      "tier": "plankton",
+      "aliases": [
+        "directed angles",
+        "cyclic quad chasing",
+        "angle chase"
+      ],
+      "detail": "First 5 minutes of EVERY geo problem: hunt equal angles and concyclic quadruples!"
+    },
+    {
+      "canonical": "Power of a Point",
+      "tier": "plankton",
+      "aliases": [
+        "pop",
+        "intersecting chords",
+        "secant-tangent"
+      ],
+      "detail": "PA · PB = PC · PD — proves concyclicity and computes lengths in one line!"
+    },
+    {
+      "canonical": "Similar Triangles",
+      "tier": "plankton",
+      "aliases": [
+        "similarity",
+        "aa similarity",
+        "congruent triangles"
+      ],
+      "detail": "Ratio chasing from matching angles — workhorse of AMC, AIME, and IMO G1!"
+    },
+    {
+      "canonical": "Spiral Similarity",
+      "tier": "too_clever",
+      "aliases": [
+        "miquel point",
+        "dilative rotation"
+      ],
+      "detail": "Rotation + dilation pairing two segments — unlocks hidden pairs of similar triangles automatically!"
+    },
+    {
+      "canonical": "Homothety",
+      "tier": "plankton",
+      "aliases": [
+        "dilation",
+        "scaling",
+        "center of homothety"
+      ],
+      "detail": "Maps circles to tangent circles and sends parallel lines to parallel lines — proves Euler line & nine-point circle!"
+    },
+    {
+      "canonical": "Circle Inversion",
+      "tier": "too_clever",
+      "aliases": [
+        "inversion",
+        "invert"
+      ],
+      "detail": "Turns circles through the center into straight lines while preserving tangency and angles!"
+    },
+    {
+      "canonical": "Sqrt(bc) Inversion",
+      "tier": "schooler",
+      "aliases": [
+        "inversion plus reflection",
+        "root bc inversion"
+      ],
+      "detail": "Inversion at A of radius √(AB · AC) followed by reflection across ∠A bisector — swaps B ↔ C and incircle ↔ A-mixtilinear!"
+    },
+    {
+      "canonical": "Radical Axis",
+      "tier": "too_clever",
+      "aliases": [
+        "radical center",
+        "radical axis theorem"
+      ],
+      "detail": "Three pairwise radical axes of three circles ALWAYS concur — #1 concurrency proof tool!"
+    },
+    {
+      "canonical": "Phantom Point",
+      "tier": "too_clever",
+      "aliases": [
+        "phantom points"
+      ],
+      "detail": "Define X' by the target property, then prove X' = X by uniqueness!"
+    },
+    {
+      "canonical": "Projective Geometry",
+      "tier": "too_clever",
+      "aliases": [
+        "cross-ratio",
+        "harmonic bundle",
+        "harmonic quad",
+        "projection"
+      ],
+      "detail": "Cross-ratios, harmonic bundles, and sending messy lines to infinity!"
+    },
+    {
+      "canonical": "Poles and Polars",
+      "tier": "schooler",
+      "aliases": [
+        "pole and polar",
+        "la hire",
+        "brocard's theorem"
+      ],
+      "detail": "Point-line duality across a circle — turns collinearity into concurrency instantly!"
+    },
+    {
+      "canonical": "Complex Numbers Bash",
+      "tier": "too_clever",
+      "aliases": [
+        "complex bash",
+        "unit circle bash"
+      ],
+      "detail": "Put the circumcircle on |z| = 1 so O = 0, H = a + b + c, and reflections become conjugates!"
+    },
+    {
+      "canonical": "Barycentric Coordinates",
+      "tier": "schooler",
+      "aliases": [
+        "bary bash",
+        "barycentrics"
+      ],
+      "detail": "Triangle coordinates (x : y : z) where I = (a:b:c), G = (1:1:1), and Conway notation crushes angle/length problems!"
+    },
+    {
+      "canonical": "Cartesian Coordinate Bash",
+      "tier": "plankton",
+      "aliases": [
+        "coord bash",
+        "analytic geometry",
+        "coordinates"
+      ],
+      "detail": "Put a right angle or perpendicular lines on the x, y axes and compute!"
+    },
+    {
+      "canonical": "Trigonometric Bash",
+      "tier": "too_clever",
+      "aliases": [
+        "trig bash",
+        "trig ceva",
+        "law of sines bash"
+      ],
+      "detail": "Law of Sines + Trig Ceva crushes messy angle-chasing problems cleanly!"
+    },
+    {
+      "canonical": "Mass Points",
+      "tier": "plankton",
+      "aliases": [
+        "area method",
+        "lever balancing"
+      ],
+      "detail": "Assign weights at vertices to read off cevian segment ratios in 10 seconds!"
+    },
+    {
+      "canonical": "Vector Bash",
+      "tier": "plankton",
+      "aliases": [
+        "vectors",
+        "dot product"
+      ],
+      "detail": "Clean coordinate-free midpoints, centroids, and perpendicularities (u · v = 0)!"
+    },
+    {
+      "canonical": "Menelaus & Ceva",
+      "tier": "plankton",
+      "aliases": [
+        "ceva's theorem",
+        "menelaus's theorem"
+      ],
+      "detail": "Product of 3 signed side ratios = 1 (concurrency) or −1 (collinearity)!"
+    },
+    {
+      "canonical": "Pascal's & Brianchon's Theorems",
+      "tier": "too_clever",
+      "aliases": [
+        "pascal's theorem",
+        "brianchon's theorem"
+      ],
+      "detail": "Opposite sides of any cyclic hexagon meet at 3 COLLINEAR points!"
+    },
+    {
+      "canonical": "Desargues's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "desargues"
+      ],
+      "detail": "Two triangles are perspective from a point iff they are perspective from a line!"
+    },
+    {
+      "canonical": "Reflection",
+      "tier": "plankton",
+      "aliases": [
+        "unfolding",
+        "mirroring"
+      ],
+      "detail": "Reflect H across BC onto (ABC), or unfold broken shortest paths into a straight line!"
+    },
+    {
+      "canonical": "Rotation",
+      "tier": "plankton",
+      "aliases": [
+        "60 degree rotation",
+        "90 degree rotation"
+      ],
+      "detail": "Instant congruence weapon whenever equilateral triangles or squares sit on sides!"
+    },
+    {
+      "canonical": "Isogonal Conjugates",
+      "tier": "schooler",
+      "aliases": [
+        "symmedian",
+        "isogonal"
+      ],
+      "detail": "Reflect cevians across angle bisectors — swaps O ↔ H and medians ↔ symmedians!"
+    },
+    {
+      "canonical": "Length Chasing",
+      "tier": "plankton",
+      "aliases": [
+        "law of cosines",
+        "stewart's theorem",
+        "ptolemy"
+      ],
+      "detail": "Direct metric computation via Pythagoras, Law of Cosines, Stewart, and Ptolemy!"
+    },
+    {
+      "canonical": "Moving Points Method",
+      "tier": "rare",
+      "aliases": [
+        "animated geometry",
+        "projective moving points",
+        "zack stier method"
+      ],
+      "detail": "Let one point P vary along a circle/line and prove two rational maps agree at enough degenerate positions — modern IMO G3/G6 nuke!"
+    },
+    {
+      "canonical": "3D Lifting",
+      "tier": "rare",
+      "aliases": [
+        "lifting to 3d",
+        "monge's theorem 3d"
+      ],
+      "detail": "Lift a flat 2D configuration into 3D space (cones, spheres, planes) so collinearity becomes the intersection of two planes!"
+    },
+    {
+      "canonical": "Affine Transformation",
+      "tier": "schooler",
+      "aliases": [
+        "shear to equilateral",
+        "ellipse to circle"
+      ],
+      "detail": "Stretch an ellipse into a circle or ANY triangle into an equilateral triangle while preserving ratios and areas!"
+    },
+    {
+      "canonical": "Gauss-Bodenmiller / Complete Quad",
+      "tier": "deep_cut",
+      "aliases": [
+        "complete quadrilateral",
+        "miquel circle"
+      ],
+      "detail": "Four lines forming 4 triangles whose circumcircles ALL meet at the Miquel point and orthocenters lie on the Steiner line!"
+    },
+    {
+      "canonical": "Dual / Projective Polarity",
+      "tier": "krillion",
+      "aliases": [
+        "projective duality"
+      ],
+      "detail": "Swap every point ↔ line and collinearity ↔ concurrency to transform a hard theorem into an already-known dual!"
+    },
+    {
+      "canonical": "Cyclic Quadrilaterals",
+      "tier": "too_clever",
+      "detail": "Spotting concyclic points via equal subtended angles or opposite angles summing to 180°.",
+      "aliases": [
+        "Cyclic quads"
+      ]
+    },
+    {
+      "canonical": "Coordinate Bashing",
+      "tier": "schooler",
+      "detail": "Cartesian (x, y) analytic geometry.",
+      "aliases": [
+        "Cartesian coordinates"
+      ]
+    },
+    {
+      "canonical": "Complex Bashing",
+      "tier": "schooler",
+      "detail": "Placing the circumcircle on the unit circle |z| = 1.",
+      "aliases": [
+        "Complex numbers"
+      ]
+    },
+    {
+      "canonical": "Trigonometric Bashing",
+      "tier": "schooler",
+      "detail": "Law of sines/cosines and trig Ceva.",
+      "aliases": [
+        "Trigonometry"
+      ]
+    },
+    {
+      "canonical": "Harmonic Bundles",
+      "tier": "rare",
+      "detail": "Cross-ratio -1 configurations (A, B; C, D) = -1.",
+      "aliases": [
+        "Harmonic conjugates"
+      ]
+    },
+    {
+      "canonical": "Symmedians",
+      "tier": "rare",
+      "detail": "Isogonal conjugates of medians, key in harmonic quads and tangents.",
+      "aliases": []
+    },
+    {
+      "canonical": "Moving Points",
+      "tier": "deep_cut",
+      "detail": "Projective degree-bounding: verify an identity at deg + 1 special positions to prove it everywhere!",
+      "aliases": [
+        "Animation method"
+      ]
+    },
+    {
+      "canonical": "Isogonal Conjugation",
+      "tier": "deep_cut",
+      "detail": "Reflecting cevians across angle bisectors (O <-> H, G <-> K).",
+      "aliases": []
+    },
+    {
+      "canonical": "Desargues's Involution Theorem",
+      "tier": "krillion",
+      "detail": "DIT: pencil of conics through 4 points induces an involution on any line.",
+      "aliases": [
+        "DIT"
+      ]
+    },
+    {
+      "canonical": "DDIT",
+      "tier": "krillion",
+      "detail": "Dual Desargues Involution Theorem for lines tangent to a conic.",
+      "aliases": []
+    },
+    {
+      "canonical": "Ceva and Menelaus",
+      "tier": "too_clever",
+      "aliases": [
+        "ceva",
+        "menelaus"
+      ],
+      "detail": "Classic collinearity and concurrency criteria via signed side ratios."
+    },
+    {
+      "canonical": "Coordinate Bash",
+      "tier": "too_clever",
+      "aliases": [
+        "coordinate geometry",
+        "cartesian bash",
+        "coords"
+      ],
+      "detail": "Placing points on the Cartesian plane and computing algebraically."
+    }
+  ],
+  "stripSuffixes": [
+    "theorem"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "num-square-minus-one",
+  "title": "Write down a positive number of the form k² − 1 (k ≥ 2)",
+  "scopeNote": "Any integer equal to k² − 1 = (k − 1)(k + 1) for k ≥ 2 (3, 8, 15, 24, 35, …).",
+  "placeholder": "e.g. 8, 15, 24, 99, 143...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "tierNotes": {
+    "plankton": "k ≤ 5 (3, 8, 15, 24)",
+    "too_clever": "6 ≤ k ≤ 12 (35..143)",
+    "schooler": "13 ≤ k ≤ 30 (168..899)",
+    "rare": "31 ≤ k ≤ 100 (e.g. 9999)",
+    "deep_cut": "101 ≤ k ≤ 500",
+    "krillion": "k > 500 (e.g. 1000² − 1 = 999999)"
+  },
+  "answers": [
+    {
+      "canonical": "3",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² − 1 = 1 × 3 (only prime of the form k² − 1!)."
+    },
+    {
+      "canonical": "8",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3² − 1 = 2 × 4."
+    },
+    {
+      "canonical": "15",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4² − 1 = 3 × 5."
+    },
+    {
+      "canonical": "24",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5² − 1 = 4 × 6."
+    },
+    {
+      "canonical": "99",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "10² − 1 = 9 × 11."
+    },
+    {
+      "canonical": "143",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "12² − 1 = 11 × 13."
+    },
+    {
+      "canonical": "255",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "16² − 1 = 15 × 17."
+    },
+    {
+      "canonical": "399",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "20² − 1 = 19 × 21."
+    },
+    {
+      "canonical": "9999",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "100² − 1 = 99 × 101."
+    },
+    {
+      "canonical": "65535",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "256² − 1 = 255 × 257."
+    },
+    {
+      "canonical": "999999",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1000² − 1 = 999 × 1001."
+    }
+  ],
+  "rule": "square_minus_one",
+  "expressions": true
+}

@@ -1,0 +1,546 @@
+{
+  "id": "named-symmetry-tiling",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a tiling, tessellation, or symmetry concept",
+  "scopeNote": "Plane tilings, symmetry groups, and geometric decomposition patterns (square tiling, Penrose tiling, wallpaper group, Voronoi diagram, etc.).",
+  "placeholder": "e.g. Penrose tiling or Wallpaper group",
+  "matchMode": "text",
+  "sourceLabel": "Discrete Geometry & Symmetry",
+  "answers": [
+    {
+      "canonical": "Square Tiling",
+      "tier": "plankton",
+      "detail": "Regular {4,4} grid tiling of the plane.",
+      "aliases": [
+        "Square grid"
+      ]
+    },
+    {
+      "canonical": "Hexagonal Tiling",
+      "tier": "plankton",
+      "detail": "Honeycomb {6,3} regular tiling of the plane.",
+      "aliases": [
+        "Honeycomb tiling"
+      ]
+    },
+    {
+      "canonical": "Triangular Tiling",
+      "tier": "plankton",
+      "detail": "Regular {3,6} tiling by equilateral triangles.",
+      "aliases": [
+        "triangular grid",
+        "equilateral triangle tiling"
+      ]
+    },
+    {
+      "canonical": "Reflection Symmetry",
+      "tier": "plankton",
+      "detail": "Mirror / bilateral symmetry across a line or plane.",
+      "aliases": [
+        "Reflection",
+        "Mirror symmetry",
+        "Line symmetry",
+        "bilateral symmetry"
+      ]
+    },
+    {
+      "canonical": "Rotational Symmetry",
+      "tier": "plankton",
+      "detail": "Invariance under rotation by 2pi/n.",
+      "aliases": [
+        "Rotation",
+        "radial symmetry",
+        "cyclic symmetry"
+      ]
+    },
+    {
+      "canonical": "Tessellation",
+      "tier": "too_clever",
+      "detail": "Covering a plane with tiles with no gaps or overlaps.",
+      "aliases": [
+        "Tiling"
+      ]
+    },
+    {
+      "canonical": "Penrose Tiling",
+      "tier": "too_clever",
+      "detail": "Famous aperiodic tiling of the plane with 5-fold local symmetry (kites/darts or rhombs).",
+      "aliases": [
+        "Penrose",
+        "kites and darts",
+        "penrose rhombs"
+      ]
+    },
+    {
+      "canonical": "Translational Symmetry",
+      "tier": "too_clever",
+      "detail": "Invariance under shifting by a lattice vector.",
+      "aliases": [
+        "Translation",
+        "shift symmetry",
+        "periodic tiling"
+      ]
+    },
+    {
+      "canonical": "Glide Reflection",
+      "tier": "schooler",
+      "detail": "Reflection across a line combined with translation along it.",
+      "aliases": [
+        "glide symmetry"
+      ]
+    },
+    {
+      "canonical": "Wallpaper Group",
+      "tier": "schooler",
+      "detail": "One of the 17 symmetry groups of periodic 2D patterns.",
+      "aliases": [
+        "Plane symmetry group",
+        "17 wallpaper groups"
+      ]
+    },
+    {
+      "canonical": "Frieze Group",
+      "tier": "schooler",
+      "detail": "One of the 7 symmetry groups of repeating 1D strip patterns.",
+      "aliases": [
+        "border pattern",
+        "7 frieze groups"
+      ]
+    },
+    {
+      "canonical": "Voronoi Diagram",
+      "tier": "schooler",
+      "detail": "Partition of the plane into regions closest to each seed point.",
+      "aliases": [
+        "Voronoi tessellation"
+      ]
+    },
+    {
+      "canonical": "Delaunay Triangulation",
+      "tier": "schooler",
+      "detail": "Dual of the Voronoi diagram maximizing the minimum angle."
+    },
+    {
+      "canonical": "Point Group",
+      "tier": "rare",
+      "detail": "Isometry group fixing at least one point (cyclic C_n and dihedral D_n in 2D)."
+    },
+    {
+      "canonical": "Aperiodic Tiling",
+      "tier": "rare",
+      "detail": "Non-periodic tiling from a tile set that admits no periodic tiling at all.",
+      "aliases": [
+        "non-periodic tiling"
+      ]
+    },
+    {
+      "canonical": "Cairo Pentagonal Tiling",
+      "tier": "rare",
+      "detail": "Dual of the snub square tiling, famously used on Cairo streets.",
+      "aliases": [
+        "Cairo tiling"
+      ]
+    },
+    {
+      "canonical": "Domino Tiling",
+      "tier": "rare",
+      "detail": "Tiling of a grid region by 1x2 dominoes (Aztec diamond, Kasteleyn theorem).",
+      "aliases": [
+        "dimer tiling",
+        "aztec diamond"
+      ]
+    },
+    {
+      "canonical": "Wang Tiles",
+      "tier": "deep_cut",
+      "detail": "Unit squares with colored edges that must match; tiling decision is undecidable.",
+      "aliases": [
+        "wang dominoes"
+      ]
+    },
+    {
+      "canonical": "Einstein Monotile",
+      "tier": "deep_cut",
+      "detail": "The 'Hat' / 'Spectre' single aperiodic monotile discovered in 2023.",
+      "aliases": [
+        "Hat tile",
+        "Spectre tile",
+        "Aperiodic monotile",
+        "the hat",
+        "spectre monotile"
+      ]
+    },
+    {
+      "canonical": "Truchet Tiles",
+      "tier": "deep_cut",
+      "detail": "Square tiles decorated with non-rotationally-symmetric arcs creating maze patterns.",
+      "aliases": [
+        "truchet tiling"
+      ]
+    },
+    {
+      "canonical": "Space Group",
+      "tier": "deep_cut",
+      "detail": "One of the 230 3D crystallographic symmetry groups.",
+      "aliases": [
+        "Fedorov group"
+      ]
+    },
+    {
+      "canonical": "Ammann-Beenker Tiling",
+      "tier": "krillion",
+      "detail": "Aperiodic octagonal tiling with 8-fold symmetry.",
+      "aliases": [
+        "octagonal tiling"
+      ]
+    },
+    {
+      "canonical": "Pinwheel Tiling",
+      "tier": "krillion",
+      "detail": "Conway & Radin's aperiodic tiling whose tiles appear in infinitely many orientations.",
+      "aliases": [
+        "conway-radin pinwheel"
+      ]
+    },
+    {
+      "canonical": "Crystallographic Restriction",
+      "tier": "krillion",
+      "detail": "Periodic 2D/3D lattices can only have 1, 2, 3, 4, or 6-fold rotational symmetry."
+    },
+    {
+      "canonical": "Checkerboard",
+      "tier": "plankton",
+      "detail": "Alternating two-colored square grid tiling (classic olympiad invariant).",
+      "aliases": [
+        "Chessboard tiling",
+        "chessboard"
+      ]
+    },
+    {
+      "canonical": "Symmetry Group",
+      "tier": "too_clever",
+      "detail": "Group of all isometries mapping a figure onto itself."
+    },
+    {
+      "canonical": "Archimedean Tiling",
+      "tier": "rare",
+      "detail": "One of the 8 semiregular vertex-transitive tilings by two or more regular polygons.",
+      "aliases": [
+        "Semiregular tiling",
+        "uniform tiling"
+      ]
+    },
+    {
+      "canonical": "Quasiperiodic Tiling",
+      "tier": "rare",
+      "aliases": [
+        "aperiodic tiling"
+      ],
+      "detail": "Ordered non-repeating tiling with long-range symmetry (like Penrose tilings)."
+    },
+    {
+      "canonical": "Regular Tessellation",
+      "tier": "plankton",
+      "aliases": [
+        "regular tiling"
+      ],
+      "detail": "Edge-to-edge tiling by a single regular polygon (triangles, squares, or hexagons)."
+    },
+    {
+      "canonical": "Point Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "central symmetry",
+        "inversion symmetry",
+        "180 degree rotation"
+      ],
+      "detail": "Unchanged under half-turn (x, y) → (−x, −y)."
+    },
+    {
+      "canonical": "Honeycomb",
+      "tier": "plankton",
+      "aliases": [
+        "hex grid"
+      ],
+      "detail": "Regular 6-gon tiling — minimizes perimeter for equal-area cells (Hales's Honeycomb Theorem!)."
+    },
+    {
+      "canonical": "Dihedral Symmetry",
+      "tier": "too_clever",
+      "aliases": [
+        "d_n symmetry"
+      ],
+      "detail": "Full rotation + reflection symmetry group of a regular n-gon (size 2n)."
+    },
+    {
+      "canonical": "Lozenge Tiling",
+      "tier": "schooler",
+      "aliases": [
+        "rhombus tiling",
+        "plane partition"
+      ],
+      "detail": "Tiling a hexagon with 60°-120° rhombi — bijects to 3D stacked unit cubes!"
+    },
+    {
+      "canonical": "Tromino Tiling",
+      "tier": "too_clever",
+      "aliases": [
+        "l-tromino tiling"
+      ],
+      "detail": "Classic induction: every 2^n × 2^n board missing one square can be tiled by L-trominoes!"
+    },
+    {
+      "canonical": "Escher Tessellation",
+      "tier": "plankton",
+      "aliases": [
+        "escher tiling"
+      ],
+      "detail": "M. C. Escher's interlocking birds, lizards, and hyperbolic Circle Limit tilings."
+    },
+    {
+      "canonical": "Hyperbolic Tiling",
+      "tier": "schooler",
+      "aliases": [
+        "poincare disk tiling",
+        "circle limit"
+      ],
+      "detail": "Infinitely many regular {p, q} tilings exist in hyperbolic space whenever 1/p + 1/q < 1/2!"
+    },
+    {
+      "canonical": "Polyomino Tiling",
+      "tier": "too_clever",
+      "aliases": [
+        "pentomino tiling",
+        "tetromino tiling"
+      ],
+      "detail": "Covering regions with connected square shapes."
+    },
+    {
+      "canonical": "Spiral Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "logarithmic spiral",
+        "golden spiral"
+      ],
+      "detail": "Self-similar growth seen in nautilus shells and sunflower phyllotaxis."
+    },
+    {
+      "canonical": "Chiral Symmetry",
+      "tier": "schooler",
+      "aliases": [
+        "chirality",
+        "handedness"
+      ],
+      "detail": "Shape that cannot be superimposed onto its mirror image."
+    },
+    {
+      "canonical": "Weaire-Phelan Structure",
+      "tier": "krillion",
+      "aliases": [
+        "kelvin foam"
+      ],
+      "detail": "3D equal-volume foam tiling beating Lord Kelvin's 1887 truncated-octahedron conjecture!"
+    },
+    {
+      "canonical": "Rhombille Tiling",
+      "tier": "schooler",
+      "aliases": [
+        "tumbling blocks tiling",
+        "60-120 rhombus tiling"
+      ],
+      "detail": "Classic isometric-cube optical illusion tiling of the plane by 60°–120° rhombi!"
+    },
+    {
+      "canonical": "Scale Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "self-similarity",
+        "dilation symmetry"
+      ],
+      "detail": "Zooming in reveals exact smaller copies of the whole (signature of fractals!)!"
+    },
+    {
+      "canonical": "Polyhedral Symmetry",
+      "tier": "too_clever",
+      "aliases": [
+        "tetrahedral symmetry",
+        "octahedral symmetry",
+        "icosahedral symmetry"
+      ],
+      "detail": "3D rotational groups of the Platonic solids: A_4 (size 12), S_4 (size 24), and A_5 (size 60)!"
+    },
+    {
+      "canonical": "Crystallographic Restriction Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "2 3 4 6 fold restriction"
+      ],
+      "detail": "Proves a periodic 2D/3D crystal lattice can ONLY have 2-, 3-, 4-, or 6-fold rotational symmetry — NEVER 5-fold!"
+    },
+    {
+      "canonical": "Bieberbach's Theorem (230 Space Groups)",
+      "tier": "krillion",
+      "aliases": [
+        "230 space groups",
+        "3d crystallographic groups"
+      ],
+      "detail": "In every dimension n there are only FINITELY many crystallographic space groups (17 in 2D, 230 in 3D, 4,894 in 4D)!"
+    },
+    {
+      "canonical": "Dilation",
+      "tier": "plankton",
+      "aliases": [
+        "homothety",
+        "scaling",
+        "enlargement"
+      ],
+      "detail": "Scales all distances from a center O by a constant ratio k — maps every line to a parallel line!"
+    },
+    {
+      "canonical": "Shear",
+      "tier": "too_clever",
+      "aliases": [
+        "shear transformation",
+        "transvection"
+      ],
+      "detail": "Slides parallel layers proportionally to distance — preserves ALL areas and volumes!"
+    },
+    {
+      "canonical": "Inversion",
+      "tier": "too_clever",
+      "aliases": [
+        "circle inversion",
+        "inversive transformation"
+      ],
+      "detail": "Maps P → P' with OP · OP' = R² — turns circles through O into straight lines and preserves angles!"
+    },
+    {
+      "canonical": "Spiral Similarity",
+      "tier": "too_clever",
+      "aliases": [
+        "dilative rotation",
+        "rotational homothety"
+      ],
+      "detail": "Rotation + homothety about the same center — #1 modern olympiad geometry weapon (Miquel point!)!"
+    },
+    {
+      "canonical": "Point Reflection",
+      "tier": "plankton",
+      "aliases": [
+        "half-turn"
+      ],
+      "detail": "180° rotation about a center M: sends every point P to 2M − P!"
+    },
+    {
+      "canonical": "Isometry",
+      "tier": "plankton",
+      "aliases": [
+        "rigid motion",
+        "congruence transformation"
+      ],
+      "detail": "Transformation preserving ALL distances between points."
+    },
+    {
+      "canonical": "Similarity Transformation",
+      "tier": "plankton",
+      "aliases": [
+        "similarity"
+      ],
+      "detail": "Transformation preserving all angles and scaling all distances by a constant k."
+    },
+    {
+      "canonical": "Affine Transformation",
+      "tier": "too_clever",
+      "aliases": [
+        "linear transformation"
+      ],
+      "detail": "Maps x ↦ Ax + b — preserves parallel lines, midpoints, and area ratios!"
+    },
+    {
+      "canonical": "Projective Transformation",
+      "tier": "schooler",
+      "aliases": [
+        "homography",
+        "collineation",
+        "mobius transformation"
+      ],
+      "detail": "Preserves collinearity and cross-ratios — sends any quad to a square or any conic to a circle!"
+    },
+    {
+      "canonical": "Einstein Tile",
+      "tier": "schooler",
+      "aliases": [
+        "the hat tile"
+      ],
+      "detail": "2023 breakthrough ('ein Stein' = one stone): a SINGLE 13-sided polygon that tiles the plane ONLY aperiodically!"
+    },
+    {
+      "canonical": "Crystallographic Space Group",
+      "tier": "deep_cut",
+      "aliases": [
+        "bravais lattice"
+      ],
+      "detail": "There are EXACTLY 230 3D crystal symmetry groups classifying every mineral lattice in nature!"
+    },
+    {
+      "canonical": "p6m Wallpaper Group",
+      "tier": "deep_cut",
+      "aliases": [
+        "p6m"
+      ],
+      "detail": "Maximal 6-fold rotational + reflectional symmetry group of the regular triangular/hexagonal tiling!"
+    },
+    {
+      "canonical": "Monohedral Tiling",
+      "tier": "schooler",
+      "aliases": [
+        "monohedral"
+      ],
+      "detail": "Tiling of the plane using congruent copies of a single prototile shape!"
+    },
+    {
+      "canonical": "Rep-Tile (Self-Replicating Tile)",
+      "tier": "schooler",
+      "aliases": [
+        "rep-tile",
+        "reptile"
+      ],
+      "detail": "Polygon that can be dissected into smaller congruent copies of itself (like the L-tromino or Sphinx)!"
+    },
+    {
+      "canonical": "Fundamental Domain",
+      "tier": "schooler",
+      "aliases": [
+        "fundamental region"
+      ],
+      "detail": "Minimal region whose images under a symmetry group tile the space with no overlaps!"
+    },
+    {
+      "canonical": "Trihexagonal Tiling (Kagome Lattice)",
+      "tier": "schooler",
+      "aliases": [
+        "trihexagonal tiling",
+        "kagome"
+      ],
+      "detail": "Uniform Archimedean tiling (3.6.3.6) of alternating equilateral triangles and regular hexagons!"
+    },
+    {
+      "canonical": "Laves Tiling (Catalan Plane Tiling)",
+      "tier": "deep_cut",
+      "aliases": [
+        "laves tiling"
+      ],
+      "detail": "The 11 duals of the 11 Archimedean/uniform tilings of the Euclidean plane!"
+    },
+    {
+      "canonical": "Isohedral Tiling",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Monohedral tiling whose symmetry group acts transitively on all tiles!"
+    }
+  ],
+  "stripSuffixes": [
+    "group"
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "id": "named-classic-math-symbol-meaning",
+  "title": "Name a classic mathematical or logical symbol",
+  "scopeNote": "Iconic math notation (e.g. Sigma, Integral, Infinity, Pi, For All, There Exists, Element Of, Empty Set, Implies, Floor, Ceiling, Factorial, Divides, Nabla, Aleph).",
+  "placeholder": "e.g. Sigma, Integral, Infinity, For All, There Exists, Empty Set, Factorial...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Plus / Minus",
+      "tier": "plankton",
+      "aliases": [
+        "plus",
+        "minus",
+        "plus-minus",
+        "±"
+      ],
+      "detail": "+, −, and ± — first printed in Johannes Widmann's 1489 arithmetic book!"
+    },
+    {
+      "canonical": "Equals",
+      "tier": "plankton",
+      "aliases": [
+        "equals sign",
+        "not equal",
+        "approximately equal"
+      ],
+      "detail": "= invented by Robert Recorde in 1557 ('no two things can be more equal' than twin parallel lines!)."
+    },
+    {
+      "canonical": "Congruent / Identical",
+      "tier": "plankton",
+      "aliases": [
+        "triple bar",
+        "≡",
+        "congruence symbol"
+      ],
+      "detail": "≡ introduced by Gauss in Disquisitiones Arithmeticae (1801) for modular congruence!"
+    },
+    {
+      "canonical": "Infinity",
+      "tier": "plankton",
+      "aliases": [
+        "∞",
+        "lemniscate",
+        "infinity symbol"
+      ],
+      "detail": "∞ introduced by John Wallis in 1655!"
+    },
+    {
+      "canonical": "Sigma",
+      "tier": "plankton",
+      "aliases": [
+        "summation",
+        "∑",
+        "capital sigma"
+      ],
+      "detail": "∑ introduced by Leonhard Euler in 1755 for summation!"
+    },
+    {
+      "canonical": "Big Pi",
+      "tier": "plankton",
+      "aliases": [
+        "product symbol",
+        "∏",
+        "capital pi"
+      ],
+      "detail": "∏ denotes a repeated product of indexed factors."
+    },
+    {
+      "canonical": "Integral",
+      "tier": "plankton",
+      "aliases": [
+        "integral sign",
+        "∫",
+        "long s"
+      ],
+      "detail": "∫ invented by Gottfried Leibniz in 1675 as an elongated 'S' for summa!"
+    },
+    {
+      "canonical": "Partial Derivative",
+      "tier": "too_clever",
+      "aliases": [
+        "∂",
+        "del",
+        "curly d"
+      ],
+      "detail": "∂ differentiates with respect to one variable while holding all others fixed!"
+    },
+    {
+      "canonical": "Nabla",
+      "tier": "too_clever",
+      "aliases": [
+        "∇",
+        "gradient symbol",
+        "del operator"
+      ],
+      "detail": "Inverted triangle ∇ (named after a Hebrew harp!) for gradient, divergence, and curl!"
+    },
+    {
+      "canonical": "Radical / Square Root",
+      "tier": "plankton",
+      "aliases": [
+        "square root",
+        "radical sign",
+        "√"
+      ],
+      "detail": "√ introduced by Christoph Rudolff in 1525!"
+    },
+    {
+      "canonical": "Factorial",
+      "tier": "plankton",
+      "aliases": [
+        "!",
+        "exclamation mark"
+      ],
+      "detail": "n! introduced by Christian Kramp in 1808!"
+    },
+    {
+      "canonical": "Absolute Value",
+      "tier": "plankton",
+      "aliases": [
+        "vertical bars",
+        "|x|",
+        "norm bars"
+      ],
+      "detail": "|x| introduced by Karl Weierstrass in 1841!"
+    },
+    {
+      "canonical": "Floor",
+      "tier": "plankton",
+      "aliases": [
+        "floor brackets",
+        "greatest integer",
+        "⌊x⌋"
+      ],
+      "detail": "⌊x⌋ coined by Kenneth Iverson in 1962!"
+    },
+    {
+      "canonical": "Ceiling",
+      "tier": "plankton",
+      "aliases": [
+        "ceiling brackets",
+        "⌈x⌉"
+      ],
+      "detail": "⌈x⌉ smallest integer ≥ x (also coined by Kenneth Iverson!)."
+    },
+    {
+      "canonical": "For All",
+      "tier": "plankton",
+      "aliases": [
+        "∀",
+        "universal quantifier",
+        "upside down a"
+      ],
+      "detail": "∀ (inverted A for 'All') introduced by Gerhard Gentzen in 1935!"
+    },
+    {
+      "canonical": "There Exists",
+      "tier": "plankton",
+      "aliases": [
+        "∃",
+        "existential quantifier",
+        "backwards e"
+      ],
+      "detail": "∃ (mirrored E for 'Exists') introduced by Giuseppe Peano in 1897!"
+    },
+    {
+      "canonical": "Element Of",
+      "tier": "plankton",
+      "aliases": [
+        "∈",
+        "belongs to",
+        "membership symbol"
+      ],
+      "detail": "∈ (stylized Greek epsilon for ἐστί, 'is') introduced by Peano in 1889!"
+    },
+    {
+      "canonical": "Subset",
+      "tier": "plankton",
+      "aliases": [
+        "⊆",
+        "⊂",
+        "superset"
+      ],
+      "detail": "A ⊆ B means every element of A is also in B."
+    },
+    {
+      "canonical": "Union",
+      "tier": "plankton",
+      "aliases": [
+        "∪",
+        "cup",
+        "intersection",
+        "∩",
+        "cap"
+      ],
+      "detail": "∪ (union) and ∩ (intersection) — Peano's clean set-theory notation!"
+    },
+    {
+      "canonical": "Empty Set",
+      "tier": "plankton",
+      "aliases": [
+        "∅",
+        "null set symbol",
+        "slashed zero"
+      ],
+      "detail": "∅ introduced by André Weil (Bourbaki) in 1939 from the Norwegian letter Ø!"
+    },
+    {
+      "canonical": "Implies",
+      "tier": "plankton",
+      "aliases": [
+        "⇒",
+        "double arrow",
+        "if and only if",
+        "⇔"
+      ],
+      "detail": "⇒ (implies) and ⇔ (if and only if)."
+    },
+    {
+      "canonical": "Therefore",
+      "tier": "plankton",
+      "aliases": [
+        "∴",
+        "three dots",
+        "because",
+        "∵"
+      ],
+      "detail": "∴ (therefore) and ∵ (because) — classic three-dot proof shorthand since 1659!"
+    },
+    {
+      "canonical": "Divides",
+      "tier": "plankton",
+      "aliases": [
+        "|",
+        "vertical bar",
+        "does not divide",
+        "∤"
+      ],
+      "detail": "a | b means a divides b evenly with zero remainder!"
+    },
+    {
+      "canonical": "Perpendicular",
+      "tier": "plankton",
+      "aliases": [
+        "⊥",
+        "up tack",
+        "parallel",
+        "∥"
+      ],
+      "detail": "⊥ (perpendicular, 90°) and ∥ (parallel)."
+    },
+    {
+      "canonical": "Angle",
+      "tier": "plankton",
+      "aliases": [
+        "∠",
+        "triangle symbol",
+        "△"
+      ],
+      "detail": "∠ABC and △ABC — universal Euclidean geometry symbols."
+    },
+    {
+      "canonical": "Pi",
+      "tier": "plankton",
+      "aliases": [
+        "π",
+        "theta",
+        "θ",
+        "delta",
+        "Δ"
+      ],
+      "detail": "π popularized by William Jones (1706) and Euler (1737)!"
+    },
+    {
+      "canonical": "Aleph",
+      "tier": "too_clever",
+      "aliases": [
+        "ℵ",
+        "aleph-null",
+        "ℵ_0"
+      ],
+      "detail": "Hebrew letter ℵ chosen by Georg Cantor to index infinite cardinalities!"
+    },
+    {
+      "canonical": "Halmos Tombstone",
+      "tier": "too_clever",
+      "aliases": [
+        "qed box",
+        "■",
+        "□",
+        "tombstone"
+      ],
+      "detail": "■ / □ introduced by Paul Halmos to mark the end of a mathematical proof!"
+    },
+    {
+      "canonical": "Direct Sum / Tensor Product",
+      "tier": "schooler",
+      "aliases": [
+        "⊕",
+        "⊗",
+        "xor symbol"
+      ],
+      "detail": "⊕ (direct sum / XOR) and ⊗ (tensor / Kronecker product)."
+    },
+    {
+      "canonical": "Turnstile",
+      "tier": "rare",
+      "aliases": [
+        "⊢",
+        "⊨",
+        "proves symbol",
+        "entails"
+      ],
+      "detail": "⊢ ('syntactically proves') and ⊨ ('semantically entails') in mathematical logic!"
+    },
+    {
+      "canonical": "Weierstrass P",
+      "tier": "deep_cut",
+      "aliases": [
+        "℘",
+        "power set p"
+      ],
+      "detail": "Ornate calligraphic ℘ used for Weierstrass's elliptic function and power sets!"
+    },
+    {
+      "canonical": "Contradiction Lightning",
+      "tier": "krillion",
+      "aliases": [
+        "↯",
+        "※",
+        "contradiction symbol",
+        "blitz"
+      ],
+      "detail": "Lightning bolt ↯ (or colliding arrows ⇒⇐) marking a proof-by-contradiction blowup!"
+    },
+    {
+      "canonical": "∃ (There Exists / Existential Quantifier)",
+      "tier": "plankton",
+      "aliases": [
+        "exists",
+        "there exists",
+        "existential quantifier"
+      ],
+      "detail": "Peano's flipped E asserting at least one element satisfies a predicate!"
+    },
+    {
+      "canonical": "Congruent (≅ / ≡)",
+      "tier": "plankton",
+      "aliases": [
+        "congruent"
+      ],
+      "detail": "Geometric congruence (same shape and size) or modular congruence!"
+    },
+    {
+      "canonical": "Similar (~)",
+      "tier": "plankton",
+      "aliases": [
+        "similar"
+      ],
+      "detail": "Geometric similarity (same angles, proportional sides) or asymptotic equivalence!"
+    },
+    {
+      "canonical": "Contour Integral (∮)",
+      "tier": "too_clever",
+      "aliases": [
+        "contour integral",
+        "closed line integral"
+      ],
+      "detail": "Integral around a closed loop in vector calculus or complex analysis!"
+    },
+    {
+      "canonical": "Product (∏)",
+      "tier": "plankton",
+      "aliases": [
+        "product",
+        "capital pi"
+      ],
+      "detail": "Iterated multiplication operator Π_{i=1}^n a_i!"
+    },
+    {
+      "canonical": "QED / Tombstone (∎ / □)",
+      "tier": "plankton",
+      "aliases": [
+        "qed",
+        "halmos tombstone"
+      ],
+      "detail": "Quod erat demonstrandum — marks the triumphant end of a proof!"
+    }
+  ]
+}

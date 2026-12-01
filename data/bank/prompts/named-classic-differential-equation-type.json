@@ -1,0 +1,322 @@
+{
+  "id": "named-classic-differential-equation-type",
+  "title": "Name a classic differential equation, ODE solving method, or PDE in math and physics",
+  "scopeNote": "ODEs & PDEs (e.g. Separable ODE, Integrating Factor, Characteristic Equation, Euler's Method, Logistic Equation, Simple Harmonic Oscillator, Heat Equation, Wave Equation, Laplace's Equation, Schrödinger Equation).",
+  "placeholder": "e.g. Separable ODE, Integrating Factor, Logistic Equation, Heat Equation, Wave Equation, Euler's Method...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Separable Differential Equation",
+      "tier": "plankton",
+      "aliases": [
+        "separable ode",
+        "separation of variables"
+      ],
+      "detail": "dy/dx = f(x)g(y) — move all y's left, all x's right, and integrate both sides!"
+    },
+    {
+      "canonical": "Integrating Factor",
+      "tier": "plankton",
+      "aliases": [
+        "linear first-order ode",
+        "mu(x) = e^(integral p dx)"
+      ],
+      "detail": "Multiply y' + P(x)y = Q(x) by μ(x) = e^{∫ P dx} so the LHS collapses into (μy)'!"
+    },
+    {
+      "canonical": "Exact Differential Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "exact ode"
+      ],
+      "detail": "M dx + N dy = 0 with ∂M/∂y = ∂N/∂x — instantly integrates to a potential function F(x, y) = C!"
+    },
+    {
+      "canonical": "Characteristic Equation",
+      "tier": "plankton",
+      "aliases": [
+        "auxiliary equation",
+        "second-order linear ode",
+        "constant coefficients ode"
+      ],
+      "detail": "Plug y = e^{rx} into ay'' + by' + cy = 0 to turn calculus into a quadratic ar² + br + c = 0!"
+    },
+    {
+      "canonical": "Undetermined Coefficients",
+      "tier": "plankton",
+      "aliases": [
+        "particular solution guess"
+      ],
+      "detail": "Guess a matching polynomial/exponential/trig form for the nonhomogeneous RHS!"
+    },
+    {
+      "canonical": "Variation of Parameters",
+      "tier": "too_clever",
+      "aliases": [
+        "wronskian method"
+      ],
+      "detail": "General nonhomogeneous ODE solver using the Wronskian when undetermined coefficients fails!"
+    },
+    {
+      "canonical": "Laplace Transform",
+      "tier": "too_clever",
+      "aliases": [
+        "laplace transform method"
+      ],
+      "detail": "Converts linear ODEs with discontinuous step/impulse inputs straight into ordinary algebra!"
+    },
+    {
+      "canonical": "Euler's Method",
+      "tier": "plankton",
+      "aliases": [
+        "tangent step method"
+      ],
+      "detail": "y_{n+1} = y_n + h f(x_n, y_n) — foundational numerical ODE solver!"
+    },
+    {
+      "canonical": "Runge-Kutta Method",
+      "tier": "too_clever",
+      "aliases": [
+        "rk4"
+      ],
+      "detail": "4th-order weighted-slope numerical ODE workhorse with O(h⁴) accuracy!"
+    },
+    {
+      "canonical": "Power Series Method",
+      "tier": "too_clever",
+      "aliases": [
+        "frobenius method"
+      ],
+      "detail": "Plug y = ∑ a_n x^n directly into an ODE to get a clean coefficient recurrence!"
+    },
+    {
+      "canonical": "Exponential Growth and Decay",
+      "tier": "plankton",
+      "aliases": [
+        "dy/dt = ky",
+        "radioactive decay"
+      ],
+      "detail": "dy/dt = ky ⇒ y(t) = y_0 e^{kt}!"
+    },
+    {
+      "canonical": "Logistic Equation",
+      "tier": "plankton",
+      "aliases": [
+        "logistic growth",
+        "verhulst equation"
+      ],
+      "detail": "dy/dt = ry(1 − y/K) — S-shaped population curve leveling off at carrying capacity K!"
+    },
+    {
+      "canonical": "Simple Harmonic Oscillator",
+      "tier": "plankton",
+      "aliases": [
+        "harmonic oscillator",
+        "y'' + w^2 y = 0",
+        "damped oscillator"
+      ],
+      "detail": "y'' + ω² y = 0 ⇒ A cos(ωt) + B sin(ωt) — springs, pendulums, and LC circuits!"
+    },
+    {
+      "canonical": "Newton's Law of Cooling",
+      "tier": "plankton",
+      "aliases": [
+        "cooling equation"
+      ],
+      "detail": "dT/dt = −k(T − T_env) — hot coffee cooling exponentially toward room temperature!"
+    },
+    {
+      "canonical": "Lotka-Volterra Equations",
+      "tier": "too_clever",
+      "aliases": [
+        "predator-prey equations"
+      ],
+      "detail": "Coupled nonlinear ODEs producing oscillating rabbit-and-fox population cycles!"
+    },
+    {
+      "canonical": "Bernoulli Differential Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "bernoulli ode",
+        "bernoulli equation"
+      ],
+      "detail": "y' + P(x)y = Q(x)y^n — substitute v = y^{1−n} to make it linear!"
+    },
+    {
+      "canonical": "Euler-Cauchy Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "cauchy-euler ode",
+        "equidimensional ode"
+      ],
+      "detail": "ax² y'' + bx y' + cy = 0 — solved cleanly by trying y = x^r!"
+    },
+    {
+      "canonical": "Heat Equation",
+      "tier": "plankton",
+      "aliases": [
+        "diffusion equation",
+        "u_t = alpha u_xx"
+      ],
+      "detail": "u_t = α ∇²u — Joseph Fourier invented Fourier Series specifically to solve it!"
+    },
+    {
+      "canonical": "Wave Equation",
+      "tier": "plankton",
+      "aliases": [
+        "d'alembert wave equation",
+        "u_tt = c^2 u_xx"
+      ],
+      "detail": "u_{tt} = c² ∇²u — vibrating guitar strings, sound waves, and light!"
+    },
+    {
+      "canonical": "Laplace's Equation",
+      "tier": "plankton",
+      "aliases": [
+        "harmonic equation",
+        "poisson's equation",
+        "nabla^2 u = 0"
+      ],
+      "detail": "∇²u = 0 — steady-state heat, electrostatics, and soap-film equilibrium!"
+    },
+    {
+      "canonical": "Schrödinger Equation",
+      "tier": "plankton",
+      "aliases": [
+        "schrodinger equation",
+        "wavefunction pde"
+      ],
+      "detail": "iħ ∂ψ/∂t = Ĥψ — governing PDE of all non-relativistic quantum mechanics!"
+    },
+    {
+      "canonical": "Navier-Stokes Equations",
+      "tier": "plankton",
+      "aliases": [
+        "navier-stokes",
+        "fluid dynamics pde"
+      ],
+      "detail": "Nonlinear PDEs of fluid flow — smoothness in 3D is a $1,000,000 Clay Millennium Problem!"
+    },
+    {
+      "canonical": "Maxwell's Equations",
+      "tier": "plankton",
+      "aliases": [
+        "electromagnetic pdes"
+      ],
+      "detail": "Four coupled vector PDEs unifying electricity, magnetism, and light!"
+    },
+    {
+      "canonical": "Lorenz System",
+      "tier": "too_clever",
+      "aliases": [
+        "lorenz attractor",
+        "butterfly effect ode"
+      ],
+      "detail": "3-variable weather convection ODEs that launched modern chaos theory!"
+    },
+    {
+      "canonical": "Slope Field",
+      "tier": "plankton",
+      "aliases": [
+        "direction field",
+        "phase portrait"
+      ],
+      "detail": "Visual grid of tiny tangent segments revealing ODE solution curves without solving!"
+    },
+    {
+      "canonical": "Bessel's Equation",
+      "tier": "schooler",
+      "aliases": [
+        "bessel ode"
+      ],
+      "detail": "x² y'' + x y' + (x² − n²)y = 0 — vibrations of a circular drumhead!"
+    },
+    {
+      "canonical": "Legendre's Equation",
+      "tier": "schooler",
+      "aliases": [
+        "legendre ode"
+      ],
+      "detail": "(1 − x²)y'' − 2xy' + n(n+1)y = 0 — spherical harmonics & quantum angular momentum!"
+    },
+    {
+      "canonical": "Riccati Equation",
+      "tier": "schooler",
+      "aliases": [
+        "riccati ode"
+      ],
+      "detail": "Quadratic first-order ODE y' = q_0 + q_1 y + q_2 y² — reduces to a linear 2nd-order ODE!"
+    },
+    {
+      "canonical": "Korteweg-de Vries Equation",
+      "tier": "rare",
+      "aliases": [
+        "kdv equation",
+        "soliton pde"
+      ],
+      "detail": "u_t + 6uu_x + u_{xxx} = 0 — produces indestructible solitary water waves (solitons)!"
+    },
+    {
+      "canonical": "Burger's Equation",
+      "tier": "deep_cut",
+      "aliases": [
+        "burgers pde"
+      ],
+      "detail": "u_t + u u_x = ν u_{xx} — simplest nonlinear PDE exhibiting shock waves, solved EXACTLY by the Cole-Hopf transform!"
+    },
+    {
+      "canonical": "Painlevé Transcendents",
+      "tier": "krillion",
+      "aliases": [
+        "painleve equations"
+      ],
+      "detail": "Six nonlinear 2nd-order ODEs whose movable singularities are ONLY poles — the nonlinear special functions of modern physics!"
+    },
+    {
+      "canonical": "Clairaut's Equation (y = xy' + f(y'))",
+      "tier": "rare",
+      "aliases": [
+        "clairaut's equation",
+        "clairaut equation"
+      ],
+      "detail": "First-order ODE whose general solution is a family of lines with a singular envelope solution!"
+    },
+    {
+      "canonical": "Sturm–Liouville Problem",
+      "tier": "schooler",
+      "aliases": [
+        "sturm-liouville problem",
+        "sturm liouville"
+      ],
+      "detail": "Self-adjoint second-order boundary-value eigenvalue problem yielding orthogonal eigenfunctions!"
+    },
+    {
+      "canonical": "Airy Equation (y'' − xy = 0)",
+      "tier": "rare",
+      "aliases": [
+        "airy equation"
+      ],
+      "detail": "Simplest turning-point ODE transitioning smoothly from oscillation (x < 0) to exponential decay (x > 0)!"
+    },
+    {
+      "canonical": "Method of Characteristics",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Reduces first-order PDEs to ODEs along characteristic curves!"
+    },
+    {
+      "canonical": "Telegrapher's Equation",
+      "tier": "rare",
+      "aliases": [
+        "telegraphers equation"
+      ],
+      "detail": "Damped wave PDE modeling voltage and current along electrical transmission lines!"
+    }
+  ],
+  "stripSuffixes": [
+    "method",
+    "equation"
+  ]
+}

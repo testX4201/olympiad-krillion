@@ -1,0 +1,303 @@
+{
+  "id": "named-classic-linear-algebra-space-concept",
+  "title": "Name a classic concept, subspace, or core theorem in linear algebra",
+  "scopeNote": "Core linear algebra vocabulary (e.g. Vector Space, Subspace, Basis, Dimension, Span, Linear Independence, Kernel, Rank, Eigenvalue, Eigenvector, Rank-Nullity Theorem, Spectral Theorem).",
+  "placeholder": "e.g. Vector Space, Basis, Dimension, Span, Linear Independence, Kernel, Rank, Eigenvalue...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Vector Space",
+      "tier": "plankton",
+      "aliases": [
+        "linear space"
+      ],
+      "detail": "Set of vectors closed under addition and scalar multiplication!"
+    },
+    {
+      "canonical": "Subspace",
+      "tier": "plankton",
+      "aliases": [
+        "linear subspace"
+      ],
+      "detail": "Nonempty subset closed under vector addition and scalar multiplication (always contains 0!)."
+    },
+    {
+      "canonical": "Span",
+      "tier": "plankton",
+      "aliases": [
+        "linear span",
+        "linear combination"
+      ],
+      "detail": "Set of ALL linear combinations c_1 v_1 + … + c_k v_k!"
+    },
+    {
+      "canonical": "Linear Independence",
+      "tier": "plankton",
+      "aliases": [
+        "linearly independent",
+        "linearly dependent"
+      ],
+      "detail": "No vector in the set can be written as a linear combination of the others!"
+    },
+    {
+      "canonical": "Basis",
+      "tier": "plankton",
+      "aliases": [
+        "standard basis",
+        "basis vectors"
+      ],
+      "detail": "Minimal spanning / maximal linearly independent set — gives every vector UNIQUE coordinates!"
+    },
+    {
+      "canonical": "Dimension",
+      "tier": "plankton",
+      "aliases": [
+        "dim(v)"
+      ],
+      "detail": "Number of vectors in ANY basis of a vector space!"
+    },
+    {
+      "canonical": "Linear Transformation",
+      "tier": "plankton",
+      "aliases": [
+        "linear map",
+        "linear operator"
+      ],
+      "detail": "Map T satisfying T(au + bv) = aT(u) + bT(v) — represented by a matrix!"
+    },
+    {
+      "canonical": "Kernel",
+      "tier": "plankton",
+      "aliases": [
+        "null space",
+        "nullspace",
+        "ker(t)"
+      ],
+      "detail": "All vectors v sent to 0: T(v) = 0!"
+    },
+    {
+      "canonical": "Image",
+      "tier": "plankton",
+      "aliases": [
+        "column space",
+        "range",
+        "col(a)"
+      ],
+      "detail": "All reachable outputs T(v) — spanned by the columns of the matrix!"
+    },
+    {
+      "canonical": "Row Space",
+      "tier": "too_clever",
+      "aliases": [
+        "row(a)"
+      ],
+      "detail": "Subspace spanned by the rows of A — always has the EXACT same dimension as Column Space!"
+    },
+    {
+      "canonical": "Rank",
+      "tier": "plankton",
+      "aliases": [
+        "matrix rank",
+        "column rank",
+        "row rank"
+      ],
+      "detail": "Dimension of the image (number of pivots after Gaussian elimination!)."
+    },
+    {
+      "canonical": "Nullity",
+      "tier": "plankton",
+      "aliases": [
+        "dim ker"
+      ],
+      "detail": "Dimension of the null space (number of free variables!)."
+    },
+    {
+      "canonical": "Rank-Nullity Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "rank + nullity = n"
+      ],
+      "detail": "rank(A) + nullity(A) = number of columns n — fundamental conservation law of dimension!"
+    },
+    {
+      "canonical": "Eigenvalue",
+      "tier": "plankton",
+      "aliases": [
+        "characteristic value",
+        "lambda"
+      ],
+      "detail": "Scalar λ with Av = λv — how much A stretches along an eigenvector!"
+    },
+    {
+      "canonical": "Eigenvector",
+      "tier": "plankton",
+      "aliases": [
+        "characteristic vector",
+        "eigenspace"
+      ],
+      "detail": "Nonzero vector v whose direction stays UNCHANGED under matrix A!"
+    },
+    {
+      "canonical": "Characteristic Polynomial",
+      "tier": "plankton",
+      "aliases": [
+        "det(a - lambda i)",
+        "minimal polynomial"
+      ],
+      "detail": "p(λ) = det(A − λI) — its roots are the EXACT eigenvalues of A!"
+    },
+    {
+      "canonical": "Diagonalization",
+      "tier": "plankton",
+      "aliases": [
+        "diagonalizable",
+        "a = pdp^-1"
+      ],
+      "detail": "Rewrite A = P D P⁻¹ in an eigenbasis so A^k = P D^k P⁻¹ takes 1 second!"
+    },
+    {
+      "canonical": "Orthonormal Basis",
+      "tier": "plankton",
+      "aliases": [
+        "orthogonal basis",
+        "orthogonal vectors",
+        "orthogonality"
+      ],
+      "detail": "Mutually perpendicular unit vectors (u_i · u_j = δ_{ij})!"
+    },
+    {
+      "canonical": "Inner Product",
+      "tier": "plankton",
+      "aliases": [
+        "dot product",
+        "inner product space"
+      ],
+      "detail": "Generalizes dot product to define lengths and angles in ANY vector space (even functions!)!"
+    },
+    {
+      "canonical": "Orthogonal Projection",
+      "tier": "plankton",
+      "aliases": [
+        "projection",
+        "orthogonal complement"
+      ],
+      "detail": "Drops a perpendicular from vector v onto subspace W — gives the closest point in W!"
+    },
+    {
+      "canonical": "Change of Basis",
+      "tier": "plankton",
+      "aliases": [
+        "similar matrices",
+        "similarity"
+      ],
+      "detail": "B = P⁻¹ A P represents the EXACT same linear transformation in a new coordinate system!"
+    },
+    {
+      "canonical": "Invertibility",
+      "tier": "plankton",
+      "aliases": [
+        "nonsingular",
+        "invertible matrix theorem",
+        "singular matrix"
+      ],
+      "detail": "Square A is invertible ⇔ det(A) ≠ 0 ⇔ full rank ⇔ 0 is not an eigenvalue!"
+    },
+    {
+      "canonical": "Direct Sum",
+      "tier": "too_clever",
+      "aliases": [
+        "v = u + w"
+      ],
+      "detail": "Splits V into U ⊕ W where every vector decomposes uniquely as u + w with U ∩ W = {0}!"
+    },
+    {
+      "canonical": "Spectral Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "symmetric diagonalization"
+      ],
+      "detail": "Every REAL SYMMETRIC matrix has all real eigenvalues and an ORTHONORMAL basis of eigenvectors!"
+    },
+    {
+      "canonical": "Cayley-Hamilton Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "cayley-hamilton"
+      ],
+      "detail": "Every square matrix satisfies its OWN characteristic polynomial: p(A) = 0!"
+    },
+    {
+      "canonical": "Isomorphism",
+      "tier": "too_clever",
+      "aliases": [
+        "bijective linear map"
+      ],
+      "detail": "Two finite-dimensional vector spaces are isomorphic iff they have the EXACT same dimension!"
+    },
+    {
+      "canonical": "Dual Space",
+      "tier": "schooler",
+      "aliases": [
+        "linear functional",
+        "v*"
+      ],
+      "detail": "Space V* of all linear maps from V to the base field ℝ!"
+    },
+    {
+      "canonical": "Positive Definite",
+      "tier": "schooler",
+      "aliases": [
+        "positive semidefinite",
+        "quadratic form"
+      ],
+      "detail": "x^T A x > 0 for all x ≠ 0 ⇔ all eigenvalues of symmetric A are strictly positive!"
+    },
+    {
+      "canonical": "Quotient Space",
+      "tier": "rare",
+      "aliases": [
+        "v/w"
+      ],
+      "detail": "Collapses a subspace W to zero, with dim(V/W) = dim(V) − dim(W)!"
+    },
+    {
+      "canonical": "Perron-Frobenius Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "perron-frobenius"
+      ],
+      "detail": "Every strictly positive matrix has a unique largest positive real eigenvalue with an all-positive eigenvector (powers PageRank!)!"
+    },
+    {
+      "canonical": "Sylvester's Law of Inertia",
+      "tier": "krillion",
+      "aliases": [
+        "signature of quadratic form"
+      ],
+      "detail": "The numbers of positive, negative, and zero eigenvalues of a symmetric bilinear form are invariant under ALL basis changes!"
+    },
+    {
+      "canonical": "Determinant",
+      "tier": "plankton",
+      "aliases": [
+        "det",
+        "matrix determinant"
+      ],
+      "detail": "Signed volume scaling factor of a linear transformation (0 iff singular)!"
+    },
+    {
+      "canonical": "Singular Value Decomposition",
+      "tier": "too_clever",
+      "aliases": [
+        "svd"
+      ],
+      "detail": "Factoring any matrix M = UΣVᵀ into orthogonal rotations and non-negative scaling!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "space"
+  ]
+}

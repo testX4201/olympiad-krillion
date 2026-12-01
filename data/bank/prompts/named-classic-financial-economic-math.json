@@ -1,0 +1,353 @@
+{
+  "id": "named-classic-financial-economic-math",
+  "title": "Name a classic concept or formula in financial mathematics and economics",
+  "scopeNote": "Applied finance & econ math (e.g. Compound Interest, Continuous Compounding, Rule of 72, Present Value, Annuity, Supply and Demand, Gini Coefficient, Black-Scholes, Kelly Criterion).",
+  "placeholder": "e.g. Compound Interest, Rule of 72, Present Value, Annuity, Gini Coefficient, Black-Scholes...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Compound Interest",
+      "tier": "plankton",
+      "aliases": [
+        "compounding",
+        "a = p(1+r/n)^(nt)"
+      ],
+      "detail": "A = P(1 + r/n)^{nt} — interest earning interest!"
+    },
+    {
+      "canonical": "Continuous Compounding",
+      "tier": "plankton",
+      "aliases": [
+        "pe^rt",
+        "pert formula"
+      ],
+      "detail": "A = P e^{rt} — literally how Jacob Bernoulli discovered the constant e = 2.71828… in 1683!"
+    },
+    {
+      "canonical": "Simple Interest",
+      "tier": "plankton",
+      "aliases": [
+        "i = prt"
+      ],
+      "detail": "I = Prt — linear interest without compounding."
+    },
+    {
+      "canonical": "Rule of 72",
+      "tier": "plankton",
+      "aliases": [
+        "rule of 70",
+        "doubling time rule"
+      ],
+      "detail": "Divide 72 by annual interest rate r% to estimate years to DOUBLE your money (since ln 2 ≈ 0.693)!"
+    },
+    {
+      "canonical": "Present Value",
+      "tier": "plankton",
+      "aliases": [
+        "pv",
+        "net present value",
+        "npv",
+        "discounting"
+      ],
+      "detail": "Today's worth of future cash flows discounted by (1 + r)^t!"
+    },
+    {
+      "canonical": "Future Value",
+      "tier": "plankton",
+      "aliases": [
+        "fv"
+      ],
+      "detail": "Value of an investment grown forward to a future date."
+    },
+    {
+      "canonical": "Annuity",
+      "tier": "plankton",
+      "aliases": [
+        "perpetuity",
+        "mortgage payment",
+        "amortization"
+      ],
+      "detail": "Equal periodic payments summed via the finite (or infinite perpetuity C/r!) geometric series!"
+    },
+    {
+      "canonical": "Internal Rate of Return",
+      "tier": "too_clever",
+      "aliases": [
+        "irr"
+      ],
+      "detail": "Discount rate r making Net Present Value equal to zero!"
+    },
+    {
+      "canonical": "Supply and Demand",
+      "tier": "plankton",
+      "aliases": [
+        "market equilibrium",
+        "equilibrium price"
+      ],
+      "detail": "Intersection of upward-sloping supply and downward-sloping demand curves!"
+    },
+    {
+      "canonical": "Elasticity",
+      "tier": "plankton",
+      "aliases": [
+        "price elasticity"
+      ],
+      "detail": "Percent change in quantity divided by percent change in price: (p/q) · dq/dp!"
+    },
+    {
+      "canonical": "Marginal Cost",
+      "tier": "plankton",
+      "aliases": [
+        "marginal revenue",
+        "marginal utility"
+      ],
+      "detail": "Derivative C'(q) of total cost — profit peaks where Marginal Revenue = Marginal Cost!"
+    },
+    {
+      "canonical": "Opportunity Cost",
+      "tier": "plankton",
+      "aliases": [
+        "foregone alternative"
+      ],
+      "detail": "Value of the next-best alternative given up by making a choice."
+    },
+    {
+      "canonical": "Diminishing Marginal Returns",
+      "tier": "plankton",
+      "aliases": [
+        "concave production",
+        "diminishing returns"
+      ],
+      "detail": "Each extra unit of input adds less output than the previous one (f'' < 0)!"
+    },
+    {
+      "canonical": "Comparative Advantage",
+      "tier": "too_clever",
+      "aliases": [
+        "ricardo comparative advantage"
+      ],
+      "detail": "David Ricardo's theorem: two countries BOTH gain from trade even if one is more productive at EVERYTHING!"
+    },
+    {
+      "canonical": "Gini Coefficient",
+      "tier": "too_clever",
+      "aliases": [
+        "lorenz curve",
+        "gini index"
+      ],
+      "detail": "Twice the area between the 45° equality line and the Lorenz curve: 0 = perfect equality, 1 = one person owns all!"
+    },
+    {
+      "canonical": "Pareto Efficiency",
+      "tier": "too_clever",
+      "aliases": [
+        "pareto optimal",
+        "pareto optimality"
+      ],
+      "detail": "Allocation where nobody can be made strictly better off without making someone else worse off!"
+    },
+    {
+      "canonical": "Expected Utility",
+      "tier": "too_clever",
+      "aliases": [
+        "risk aversion",
+        "von neumann-morgenstern"
+      ],
+      "detail": "Concave utility U(w) explains insurance & risk aversion directly via Jensen's Inequality E[U(W)] ≤ U(E[W])!"
+    },
+    {
+      "canonical": "Arbitrage",
+      "tier": "plankton",
+      "aliases": [
+        "no arbitrage",
+        "no free lunch"
+      ],
+      "detail": "Risk-free profit from price discrepancies — the foundational axiom of derivative pricing!"
+    },
+    {
+      "canonical": "Diversification",
+      "tier": "plankton",
+      "aliases": [
+        "modern portfolio theory",
+        "markowitz portfolio",
+        "efficient frontier"
+      ],
+      "detail": "Combining uncorrelated assets slashes portfolio variance without cutting expected return!"
+    },
+    {
+      "canonical": "Sharpe Ratio",
+      "tier": "too_clever",
+      "aliases": [
+        "risk-adjusted return"
+      ],
+      "detail": "(E[R] − R_f) / σ — excess return per unit of volatility!"
+    },
+    {
+      "canonical": "Black-Scholes Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "black-scholes",
+        "option pricing",
+        "black-scholes pde"
+      ],
+      "detail": "Closed-form European option pricing formula derived by reducing geometric Brownian motion to the Heat Equation!"
+    },
+    {
+      "canonical": "Kelly Criterion",
+      "tier": "schooler",
+      "aliases": [
+        "kelly betting",
+        "optimal bet fraction"
+      ],
+      "detail": "f* = p − q/b — optimal bankroll fraction maximizing long-run logarithmic wealth growth!"
+    },
+    {
+      "canonical": "Vickrey Auction",
+      "tier": "schooler",
+      "aliases": [
+        "second-price auction"
+      ],
+      "detail": "Highest bidder wins and pays the SECOND-highest bid — makes bidding your EXACT true value a dominant strategy!"
+    },
+    {
+      "canonical": "Arrow's Impossibility Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "voting paradox",
+        "condorcet paradox"
+      ],
+      "detail": "Kenneth Arrow proved NO ranked-choice voting system for ≥ 3 candidates satisfies all basic fairness axioms simultaneously!"
+    },
+    {
+      "canonical": "Stable Matching",
+      "tier": "too_clever",
+      "aliases": [
+        "gale-shapley",
+        "stable marriage"
+      ],
+      "detail": "Deferred-acceptance algorithm guaranteeing a stable pairing (used for medical residencies & Nobel Prize 2012)!"
+    },
+    {
+      "canonical": "Tragedy of the Commons",
+      "tier": "plankton",
+      "aliases": [
+        "free rider problem"
+      ],
+      "detail": "Individually rational overuse of a shared resource depletes it for everyone!"
+    },
+    {
+      "canonical": "Put-Call Parity",
+      "tier": "schooler",
+      "aliases": [
+        "c - p = s - ke^(-rt)"
+      ],
+      "detail": "Exact no-arbitrage identity linking European call and put option prices: C − P = S − K e^{−rT}!"
+    },
+    {
+      "canonical": "Cobb-Douglas Production Function",
+      "tier": "schooler",
+      "aliases": [
+        "cobb-douglas"
+      ],
+      "detail": "Y = A L^α K^β — classic power-law macroeconomic model of labor and capital!"
+    },
+    {
+      "canonical": "CAPM",
+      "tier": "schooler",
+      "aliases": [
+        "capital asset pricing model",
+        "beta"
+      ],
+      "detail": "Expected asset return scales linearly with systematic market risk β!"
+    },
+    {
+      "canonical": "Itô's Lemma",
+      "tier": "rare",
+      "aliases": [
+        "ito calculus",
+        "stochastic calculus"
+      ],
+      "detail": "Chain rule for Brownian motion with an extra ½ σ² f'' dt term because (dW)² = dt!"
+    },
+    {
+      "canonical": "Coase Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "externality bargaining"
+      ],
+      "detail": "With zero transaction costs and clear property rights, private bargaining reaches Pareto efficiency regardless of initial ownership!"
+    },
+    {
+      "canonical": "Girsanov's Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "risk-neutral measure",
+        "equivalent martingale measure"
+      ],
+      "detail": "Changes drift of Brownian motion into a risk-neutral martingale measure — mathematical backbone of quantitative finance!"
+    },
+    {
+      "canonical": "Binomial Options Pricing Model (Cox–Ross–Rubinstein)",
+      "tier": "schooler",
+      "aliases": [
+        "binomial options pricing model",
+        "binomial tree model"
+      ],
+      "detail": "Discrete-time lattice pricing options by backward induction — converges to Black–Scholes!"
+    },
+    {
+      "canonical": "Risk-Neutral Valuation",
+      "tier": "schooler",
+      "aliases": [
+        "risk-neutral pricing"
+      ],
+      "detail": "No-arbitrage pricing as discounted expected payoff under the unique martingale measure Q!"
+    },
+    {
+      "canonical": "Modigliani–Miller Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "modigliani-miller theorem",
+        "mm theorem"
+      ],
+      "detail": "In frictionless markets, a firm's total value is independent of its debt-to-equity capital structure!"
+    },
+    {
+      "canonical": "Fisher Equation (1 + i = (1 + r)(1 + π))",
+      "tier": "too_clever",
+      "aliases": [
+        "fisher equation"
+      ],
+      "detail": "Relates nominal interest rate i, real interest rate r, and inflation rate π!"
+    },
+    {
+      "canonical": "Gordon Growth Model (P = D₁ / (r − g))",
+      "tier": "too_clever",
+      "aliases": [
+        "gordon growth model",
+        "dividend discount model"
+      ],
+      "detail": "Geometric-series valuation of a stock whose dividends grow at constant rate g < r!"
+    },
+    {
+      "canonical": "Macaulay Duration",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Present-value weighted average time until a bond's cash flows are received!"
+    },
+    {
+      "canonical": "Bond Convexity",
+      "tier": "rare",
+      "aliases": [
+        "convexity (bond)",
+        "convexity"
+      ],
+      "detail": "Second derivative of bond price with respect to yield — captures curvature beyond duration!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem"
+  ]
+}

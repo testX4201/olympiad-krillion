@@ -1,0 +1,423 @@
+{
+  "id": "named-classic-cs-discrete-math-concept",
+  "title": "Name a classic discrete math or theoretical CS concept",
+  "scopeNote": "Core CS/IOI/discrete math concepts (e.g. Recursion, Dynamic Programming, Binary Search, Big-O, Turing Machine, P vs NP, RSA, FFT).",
+  "placeholder": "e.g. Dynamic Programming, Binary Search, Big-O, P vs NP, Turing Machine...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "time complexity"
+      ],
+      "detail": "Finite step-by-step computational procedure."
+    },
+    {
+      "canonical": "Big-O Notation",
+      "tier": "plankton",
+      "aliases": [
+        "big-o",
+        "asymptotic complexity"
+      ],
+      "detail": "Measures how runtime or memory scales with input size n."
+    },
+    {
+      "canonical": "Recursion",
+      "tier": "plankton",
+      "aliases": [
+        "recursive algorithm"
+      ],
+      "detail": "Solving a problem by calling the same function on smaller subproblems."
+    },
+    {
+      "canonical": "Dynamic Programming",
+      "tier": "plankton",
+      "aliases": [
+        "dp",
+        "memoization"
+      ],
+      "detail": "Caching overlapping subproblem solutions to turn exponential recursion into polynomial time!"
+    },
+    {
+      "canonical": "Binary Search",
+      "tier": "plankton",
+      "aliases": [
+        "bisection"
+      ],
+      "detail": "Halving a sorted search space in O(log n) steps."
+    },
+    {
+      "canonical": "Greedy Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "greedy"
+      ],
+      "detail": "Making the locally optimal choice at every step (e.g. Kruskal, Huffman, coin change)."
+    },
+    {
+      "canonical": "Divide and Conquer",
+      "tier": "plankton",
+      "aliases": [
+        "merge sort",
+        "quicksort"
+      ],
+      "detail": "Split input in half, solve recursively, and merge results."
+    },
+    {
+      "canonical": "Breadth-First Search",
+      "tier": "plankton",
+      "aliases": [
+        "bfs"
+      ],
+      "detail": "Layer-by-layer graph traversal finding shortest unweighted paths."
+    },
+    {
+      "canonical": "Depth-First Search",
+      "tier": "plankton",
+      "aliases": [
+        "dfs"
+      ],
+      "detail": "Backtracking graph traversal powering topological sort and cycle detection."
+    },
+    {
+      "canonical": "Dijkstra's Algorithm",
+      "tier": "too_clever",
+      "aliases": [
+        "shortest path"
+      ],
+      "detail": "Greedy priority-queue shortest paths on graphs with nonnegative edge weights."
+    },
+    {
+      "canonical": "Minimum Spanning Tree",
+      "tier": "too_clever",
+      "aliases": [
+        "mst",
+        "kruskal's algorithm",
+        "prim's algorithm"
+      ],
+      "detail": "Cheapest tree connecting all vertices of a weighted graph."
+    },
+    {
+      "canonical": "Hash Table",
+      "tier": "plankton",
+      "aliases": [
+        "hashing",
+        "hash map"
+      ],
+      "detail": "Expected O(1) key-value lookup via hash functions."
+    },
+    {
+      "canonical": "Binary Tree",
+      "tier": "plankton",
+      "aliases": [
+        "binary search tree",
+        "bst",
+        "heap"
+      ],
+      "detail": "Rooted tree where every node has at most two children."
+    },
+    {
+      "canonical": "Boolean Algebra",
+      "tier": "plankton",
+      "aliases": [
+        "logic gate",
+        "boolean logic"
+      ],
+      "detail": "AND, OR, NOT, XOR arithmetic over {0, 1}."
+    },
+    {
+      "canonical": "Turing Machine",
+      "tier": "too_clever",
+      "aliases": [
+        "universal turing machine"
+      ],
+      "detail": "Alan Turing's 1936 tape-and-state mathematical model of ALL computation!"
+    },
+    {
+      "canonical": "Halting Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "undecidability"
+      ],
+      "detail": "No algorithm can decide whether an arbitrary program halts or loops forever (Turing 1936)!"
+    },
+    {
+      "canonical": "P vs NP",
+      "tier": "plankton",
+      "aliases": [
+        "np-complete",
+        "np-hard",
+        "cook-levin theorem",
+        "np-completeness"
+      ],
+      "detail": "Millennium Prize Problem: can every easily verifiable problem also be easily solved?"
+    },
+    {
+      "canonical": "RSA Encryption",
+      "tier": "too_clever",
+      "aliases": [
+        "public-key cryptography",
+        "diffie-hellman",
+        "rsa"
+      ],
+      "detail": "Public-key cryptosystem built directly on Euler's totient theorem and integer factorization!"
+    },
+    {
+      "canonical": "Sieve of Eratosthenes",
+      "tier": "plankton",
+      "aliases": [
+        "prime sieve"
+      ],
+      "detail": "Finds all primes up to N in O(N log log N) operations!"
+    },
+    {
+      "canonical": "Finite Automaton",
+      "tier": "schooler",
+      "aliases": [
+        "dfa",
+        "nfa",
+        "regular expression",
+        "state machine"
+      ],
+      "detail": "Finite-state recognizer for regular languages."
+    },
+    {
+      "canonical": "Fast Fourier Transform",
+      "tier": "schooler",
+      "aliases": [
+        "fft",
+        "ntt"
+      ],
+      "detail": "Multiplies degree-n polynomials in O(n log n) instead of O(n²)!"
+    },
+    {
+      "canonical": "Hamming Code",
+      "tier": "schooler",
+      "aliases": [
+        "error-correcting code",
+        "hamming distance"
+      ],
+      "detail": "Single-error-correcting binary code — also solves the famous Hat Guessing Puzzle!"
+    },
+    {
+      "canonical": "Shannon Entropy",
+      "tier": "schooler",
+      "aliases": [
+        "information entropy",
+        "information theory"
+      ],
+      "detail": "H = −∑ p_i log_2 p_i — exact lower bound on bits needed for compression and weighing puzzles!"
+    },
+    {
+      "canonical": "Huffman Coding",
+      "tier": "schooler",
+      "aliases": [
+        "prefix code"
+      ],
+      "detail": "Optimal greedy prefix-free binary compression tree."
+    },
+    {
+      "canonical": "Union-Find",
+      "tier": "schooler",
+      "aliases": [
+        "disjoint set union",
+        "dsu"
+      ],
+      "detail": "Maintains connected components in near-O(1) inverse-Ackermann α(n) amortized time!"
+    },
+    {
+      "canonical": "Segment Tree",
+      "tier": "schooler",
+      "aliases": [
+        "fenwick tree",
+        "binary indexed tree",
+        "bit"
+      ],
+      "detail": "O(log n) range queries and point updates — competitive programming workhorse!"
+    },
+    {
+      "canonical": "Topological Sort",
+      "tier": "too_clever",
+      "aliases": [
+        "toposort"
+      ],
+      "detail": "Linear ordering of a DAG respecting every directed dependency edge."
+    },
+    {
+      "canonical": "Master Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "recurrence complexity"
+      ],
+      "detail": "Solves divide-and-conquer runtime recurrences T(n) = a T(n/b) + f(n) at a glance."
+    },
+    {
+      "canonical": "Zero-Knowledge Proof",
+      "tier": "rare",
+      "aliases": [
+        "zkp",
+        "interactive proof"
+      ],
+      "detail": "Prove you know a secret (like a 3-coloring) without revealing ANY information about the secret itself!"
+    },
+    {
+      "canonical": "Bloom Filter",
+      "tier": "rare",
+      "aliases": [
+        "probabilistic data structure"
+      ],
+      "detail": "Space-efficient bit array with zero false negatives and tunable low false positives."
+    },
+    {
+      "canonical": "Kolmogorov Complexity",
+      "tier": "deep_cut",
+      "aliases": [
+        "algorithmic randomness"
+      ],
+      "detail": "Length of the shortest program that outputs a given string — uncomputable!"
+    },
+    {
+      "canonical": "PCP Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "probabilistically checkable proofs"
+      ],
+      "detail": "Every NP proof can be rewritten so checking just O(1) random bits catches any false proof!"
+    },
+    {
+      "canonical": "Graph Coloring",
+      "tier": "plankton",
+      "aliases": [
+        "chromatic number",
+        "3-coloring"
+      ],
+      "detail": "Assigning colors to vertices so adjacent vertices differ — 3-coloring is a classic NP-complete problem!"
+    },
+    {
+      "canonical": "Hall's Marriage Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "hall's marriage",
+        "hall marriage theorem"
+      ],
+      "detail": "A bipartite graph has a perfect matching iff every subset S has |N(S)| ≥ |S|!"
+    },
+    {
+      "canonical": "Graph Theory",
+      "tier": "plankton",
+      "aliases": [
+        "graphs"
+      ],
+      "detail": "Study of vertices, edges, paths, trees, matchings, and colorings!"
+    },
+    {
+      "canonical": "Max-Flow Min-Cut (Network Flow)",
+      "tier": "too_clever",
+      "aliases": [
+        "max flow",
+        "network flow"
+      ],
+      "detail": "Maximum flow through a capacitated network equals the minimum separating cut!"
+    },
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "php",
+        "dirichlet box principle"
+      ],
+      "detail": "n + 1 pigeons in n holes force at least one hole with ≥ 2 pigeons!"
+    },
+    {
+      "canonical": "Modular Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "mod arithmetic"
+      ],
+      "detail": "Remainder arithmetic mod n powering hashing, cryptography, and discrete math!"
+    },
+    {
+      "canonical": "Sorting Algorithms (Mergesort / Quicksort)",
+      "tier": "plankton",
+      "aliases": [
+        "sorting algorithms",
+        "sorting"
+      ],
+      "detail": "Comparison sorting requires Ω(n log n) comparisons by the decision-tree lower bound!"
+    },
+    {
+      "canonical": "Dilworth's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "dilworth theorem"
+      ],
+      "detail": "Minimum chain cover equals maximum antichain in any finite partially ordered set!"
+    },
+    {
+      "canonical": "Kőnig's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "konig's theorem",
+        "konig theorem"
+      ],
+      "detail": "Maximum matching equals minimum vertex cover in bipartite graphs!"
+    },
+    {
+      "canonical": "Menger's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "menger theorem"
+      ],
+      "detail": "Minimum vertex/edge cut equals maximum number of internally disjoint s–t paths!"
+    },
+    {
+      "canonical": "Turán's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "turan theorem",
+        "turan's theorem"
+      ],
+      "detail": "Exact maximum edge count of a K_{r+1}-free graph on n vertices!"
+    },
+    {
+      "canonical": "Ramsey's Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "ramsey theorem"
+      ],
+      "detail": "Complete disorder is impossible: every sufficiently large 2-colored K_N contains a monochromatic K_n!"
+    },
+    {
+      "canonical": "Sperner's Lemma",
+      "tier": "schooler",
+      "aliases": [
+        "sperner lemma"
+      ],
+      "detail": "Any Sperner-colored triangulation of a simplex has an odd number of rainbow cells (proves Brouwer's fixed-point theorem)!"
+    },
+    {
+      "canonical": "Lovász Local Lemma (LLL)",
+      "tier": "rare",
+      "aliases": [
+        "lovasz local lemma",
+        "lll"
+      ],
+      "detail": "Proves non-zero probability of avoiding all bad events when each depends on only a few others!"
+    },
+    {
+      "canonical": "Matroid",
+      "tier": "schooler",
+      "aliases": [
+        "matroids"
+      ],
+      "detail": "Abstract independence structure characterizing exactly when the greedy algorithm is optimal!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "algorithm"
+  ]
+}

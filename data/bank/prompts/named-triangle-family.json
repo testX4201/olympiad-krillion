@@ -1,0 +1,213 @@
+{
+  "id": "named-triangle-family",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named triangle type or associated triangle",
+  "scopeNote": "Types of triangles (equilateral, right, ...) or derived triangles of ABC (medial, orthic, pedal, excentral, ...).",
+  "placeholder": "e.g. Orthic triangle",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "triangle"
+  ],
+  "sourceLabel": "Triangle Geometry",
+  "answers": [
+    {
+      "canonical": "Equilateral Triangle",
+      "tier": "plankton",
+      "detail": "All three sides and angles equal (60 degrees)."
+    },
+    {
+      "canonical": "Isosceles Triangle",
+      "tier": "plankton",
+      "detail": "At least two sides equal."
+    },
+    {
+      "canonical": "Right Triangle",
+      "tier": "plankton",
+      "detail": "Contains a 90-degree angle.",
+      "aliases": [
+        "Right-angled triangle"
+      ]
+    },
+    {
+      "canonical": "Scalene Triangle",
+      "tier": "plankton",
+      "detail": "All three sides have different lengths."
+    },
+    {
+      "canonical": "Medial Triangle",
+      "tier": "too_clever",
+      "detail": "Vertices are the midpoints of the sides of ABC.",
+      "aliases": [
+        "Midpoint triangle"
+      ]
+    },
+    {
+      "canonical": "Orthic Triangle",
+      "tier": "too_clever",
+      "detail": "Vertices are the feet of the three altitudes of ABC.",
+      "aliases": [
+        "Altitude triangle"
+      ]
+    },
+    {
+      "canonical": "Acute Triangle",
+      "tier": "schooler",
+      "detail": "All three angles strictly less than 90 degrees."
+    },
+    {
+      "canonical": "Obtuse Triangle",
+      "tier": "schooler",
+      "detail": "One angle strictly greater than 90 degrees."
+    },
+    {
+      "canonical": "Pedal Triangle",
+      "tier": "schooler",
+      "detail": "Feet of perpendiculars from a point P to the sidelines of ABC."
+    },
+    {
+      "canonical": "Intouch Triangle",
+      "tier": "schooler",
+      "detail": "Points of tangency of the incircle with the sides.",
+      "aliases": [
+        "Contact triangle",
+        "Gergonne triangle"
+      ]
+    },
+    {
+      "canonical": "Excentral Triangle",
+      "tier": "schooler",
+      "detail": "Vertices are the three excenters I_A, I_B, I_C."
+    },
+    {
+      "canonical": "Tangential Triangle",
+      "tier": "schooler",
+      "detail": "Bounded by tangents to the circumcircle at A, B, C."
+    },
+    {
+      "canonical": "Anticomplementary Triangle",
+      "tier": "rare",
+      "detail": "Triangle whose medial triangle is ABC.",
+      "aliases": [
+        "Antimedial triangle"
+      ]
+    },
+    {
+      "canonical": "Cevian Triangle",
+      "tier": "rare",
+      "detail": "Intersections of AP, BP, CP with opposite sidelines."
+    },
+    {
+      "canonical": "Morley Triangle",
+      "tier": "rare",
+      "detail": "Equilateral triangle formed by adjacent angle trisectors."
+    },
+    {
+      "canonical": "Napoleon Triangle",
+      "tier": "rare",
+      "detail": "Equilateral triangle of centers of equilateral triangles on the sides."
+    },
+    {
+      "canonical": "Extouch Triangle",
+      "tier": "rare",
+      "detail": "Points of tangency of the excircles with the sides.",
+      "aliases": [
+        "Nagel triangle"
+      ]
+    },
+    {
+      "canonical": "Circumcevian Triangle",
+      "tier": "deep_cut",
+      "detail": "Second intersections of AP, BP, CP with the circumcircle."
+    },
+    {
+      "canonical": "Symmedial Triangle",
+      "tier": "deep_cut",
+      "detail": "Cevian triangle of the symmedian point K."
+    },
+    {
+      "canonical": "Fuhrmann Triangle",
+      "tier": "deep_cut",
+      "detail": "Reflections of midpoints of arcs BC, CA, AB across the sides."
+    },
+    {
+      "canonical": "Brocard Triangle",
+      "tier": "krillion",
+      "detail": "First or second Brocard triangle formed from Brocard points."
+    },
+    {
+      "canonical": "Mixtilinear Triangle",
+      "tier": "krillion",
+      "detail": "Touchpoints of the three mixtilinear incircles with the circumcircle."
+    },
+    {
+      "canonical": "Feuerbach Triangle",
+      "tier": "krillion",
+      "detail": "Formed by the tangency points of the nine-point circle with the three excircles."
+    },
+    {
+      "canonical": "30-60-90 Triangle",
+      "tier": "too_clever",
+      "detail": "Half of an equilateral triangle with side ratios 1 : sqrt(3) : 2.",
+      "aliases": []
+    },
+    {
+      "canonical": "45-45-90 Triangle",
+      "tier": "too_clever",
+      "detail": "Isosceles right triangle with side ratios 1 : 1 : sqrt(2).",
+      "aliases": [
+        "Isosceles right triangle"
+      ]
+    },
+    {
+      "canonical": "Pythagorean Triangle",
+      "tier": "too_clever",
+      "detail": "Right triangle with integer side lengths (e.g. 3-4-5, 5-12-13).",
+      "aliases": [
+        "3-4-5 triangle"
+      ]
+    },
+    {
+      "canonical": "Golden Triangle",
+      "tier": "schooler",
+      "detail": "Isosceles 72°-72°-36° triangle with leg-to-base ratio phi.",
+      "aliases": []
+    },
+    {
+      "canonical": "Heronian Triangle",
+      "tier": "schooler",
+      "detail": "Triangle with integer side lengths AND integer area (e.g. 13-14-15).",
+      "aliases": []
+    },
+    {
+      "canonical": "Kepler Triangle",
+      "tier": "deep_cut",
+      "detail": "Right triangle whose sides are in geometric progression 1 : sqrt(phi) : phi.",
+      "aliases": []
+    },
+    {
+      "canonical": "Reuleaux Triangle",
+      "tier": "deep_cut",
+      "detail": "Constant-width curved triangle formed by three circular arcs.",
+      "aliases": []
+    },
+    {
+      "canonical": "Euler Triangle",
+      "tier": "deep_cut",
+      "detail": "Triangle formed by the midpoints of AH, BH, CH (congruent to the medial triangle).",
+      "aliases": []
+    },
+    {
+      "canonical": "Golden Gnomon",
+      "tier": "krillion",
+      "detail": "Obtuse 36°-36°-108° isosceles triangle with base-to-leg ratio phi.",
+      "aliases": []
+    },
+    {
+      "canonical": "Automedian Triangle",
+      "tier": "krillion",
+      "detail": "Triangle whose medians are proportional to its sides (2b^2 = a^2 + c^2).",
+      "aliases": []
+    }
+  ]
+}

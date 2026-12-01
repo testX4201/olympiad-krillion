@@ -1,0 +1,283 @@
+{
+  "id": "named-logic-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a concept, rule, or axiom in mathematical logic",
+  "scopeNote": "Logical connectives, inference rules, proof principles, and foundational axioms (contrapositive, modus ponens, De Morgan's laws, Axiom of Choice, etc.).",
+  "placeholder": "e.g. Contrapositive or Modus ponens",
+  "matchMode": "text",
+  "sourceLabel": "Mathematical Logic & Foundations",
+  "answers": [
+    {
+      "canonical": "Contrapositive",
+      "tier": "plankton",
+      "detail": "P => Q is logically equivalent to (not Q) => (not P).",
+      "aliases": []
+    },
+    {
+      "canonical": "Converse",
+      "tier": "plankton",
+      "detail": "Reversing P => Q to Q => P.",
+      "aliases": []
+    },
+    {
+      "canonical": "Contradiction",
+      "tier": "plankton",
+      "detail": "Statement that is always false (P and not P).",
+      "aliases": []
+    },
+    {
+      "canonical": "Tautology",
+      "tier": "plankton",
+      "detail": "Propositional formula true under every truth assignment.",
+      "aliases": []
+    },
+    {
+      "canonical": "Modus Ponens",
+      "tier": "too_clever",
+      "detail": "From P and (P => Q), infer Q.",
+      "aliases": []
+    },
+    {
+      "canonical": "Modus Tollens",
+      "tier": "too_clever",
+      "detail": "From (P => Q) and (not Q), infer not P.",
+      "aliases": []
+    },
+    {
+      "canonical": "De Morgan's Laws",
+      "tier": "too_clever",
+      "detail": "not(A and B) = (not A) or (not B), and dual.",
+      "aliases": [
+        "De Morgan",
+        "demorgans",
+        "demorgan"
+      ]
+    },
+    {
+      "canonical": "Axiom of Choice",
+      "tier": "too_clever",
+      "detail": "Every family of nonempty sets has a choice function.",
+      "aliases": [
+        "AC"
+      ]
+    },
+    {
+      "canonical": "Law of Excluded Middle",
+      "tier": "schooler",
+      "detail": "For every proposition P, either P or not P holds.",
+      "aliases": [
+        "Excluded middle"
+      ]
+    },
+    {
+      "canonical": "Vacuous Truth",
+      "tier": "schooler",
+      "detail": "A conditional P => Q is true whenever P is false.",
+      "aliases": []
+    },
+    {
+      "canonical": "Universal Quantifier",
+      "tier": "schooler",
+      "detail": "For all (forall).",
+      "aliases": [
+        "For all"
+      ]
+    },
+    {
+      "canonical": "Existential Quantifier",
+      "tier": "schooler",
+      "detail": "There exists (exists).",
+      "aliases": [
+        "There exists"
+      ]
+    },
+    {
+      "canonical": "Truth Table",
+      "tier": "schooler",
+      "detail": "Table enumerating truth values of a formula across all inputs.",
+      "aliases": []
+    },
+    {
+      "canonical": "Biconditional",
+      "tier": "schooler",
+      "detail": "If and only if (iff, <=>).",
+      "aliases": [
+        "If and only if",
+        "Iff"
+      ]
+    },
+    {
+      "canonical": "Zorn's Lemma",
+      "tier": "rare",
+      "detail": "Equivalent to AC: a poset where every chain has an upper bound has a maximal element.",
+      "aliases": []
+    },
+    {
+      "canonical": "Well-Ordering Principle",
+      "tier": "rare",
+      "detail": "Every nonempty subset of N has a least element (or every set can be well-ordered).",
+      "aliases": []
+    },
+    {
+      "canonical": "Continuum Hypothesis",
+      "tier": "rare",
+      "detail": "No cardinality strictly between |N| and |R|; independent of ZFC.",
+      "aliases": [
+        "CH"
+      ]
+    },
+    {
+      "canonical": "Peano Axioms",
+      "tier": "rare",
+      "detail": "Axiomatic foundation of the natural numbers and induction.",
+      "aliases": []
+    },
+    {
+      "canonical": "ZFC",
+      "tier": "rare",
+      "detail": "Zermelo-Fraenkel set theory with the Axiom of Choice.",
+      "aliases": [
+        "Zermelo-Fraenkel"
+      ]
+    },
+    {
+      "canonical": "Compactness Theorem",
+      "tier": "deep_cut",
+      "detail": "A first-order theory has a model iff every finite subset of its axioms has a model.",
+      "aliases": []
+    },
+    {
+      "canonical": "Löwenheim-Skolem Theorem",
+      "tier": "deep_cut",
+      "detail": "Any countable first-order theory with an infinite model has models of every infinite cardinality.",
+      "aliases": [
+        "Lowenheim-Skolem"
+      ]
+    },
+    {
+      "canonical": "Curry-Howard Correspondence",
+      "tier": "deep_cut",
+      "detail": "Propositions as types, proofs as programs.",
+      "aliases": [
+        "Curry-Howard"
+      ]
+    },
+    {
+      "canonical": "Craig Interpolation",
+      "tier": "krillion",
+      "detail": "If A => C in first-order logic, there exists B in their shared vocabulary with A => B => C.",
+      "aliases": []
+    },
+    {
+      "canonical": "Gentzen's Cut-Elimination",
+      "tier": "krillion",
+      "detail": "Hauptsatz: every proof in sequent calculus can be transformed into a cut-free proof.",
+      "aliases": [
+        "Cut elimination"
+      ]
+    },
+    {
+      "canonical": "Tarski's Undefinability Theorem",
+      "tier": "krillion",
+      "detail": "Arithmetical truth cannot be defined within arithmetic itself.",
+      "aliases": []
+    },
+    {
+      "canonical": "Law of Noncontradiction",
+      "tier": "schooler",
+      "detail": "No proposition can be both true and false simultaneously: not(P and not P).",
+      "aliases": []
+    },
+    {
+      "canonical": "Disjunctive Syllogism",
+      "tier": "schooler",
+      "detail": "From (P or Q) and (not P), infer Q.",
+      "aliases": []
+    },
+    {
+      "canonical": "Hypothetical Syllogism",
+      "tier": "schooler",
+      "detail": "Transitivity of implication: from (P => Q) and (Q => R), infer (P => R).",
+      "aliases": []
+    },
+    {
+      "canonical": "Gödel's Completeness Theorem",
+      "tier": "rare",
+      "detail": "Every semantically valid first-order formula is syntactically provable.",
+      "aliases": [
+        "Godel completeness theorem"
+      ]
+    },
+    {
+      "canonical": "Principle of Explosion",
+      "tier": "schooler",
+      "aliases": [
+        "ex falso quodlibet",
+        "explosion"
+      ],
+      "detail": "From a contradiction (P and not P), any statement follows."
+    },
+    {
+      "canonical": "Universal Instantiation",
+      "tier": "rare",
+      "aliases": [
+        "universal elimination"
+      ],
+      "detail": "From ∀x P(x), infer P(c) for any specific term c."
+    },
+    {
+      "canonical": "Existential Generalization",
+      "tier": "rare",
+      "aliases": [
+        "existential introduction"
+      ],
+      "detail": "From P(c), infer ∃x P(x)."
+    },
+    {
+      "canonical": "Reductio ad Absurdum",
+      "tier": "plankton",
+      "aliases": [
+        "proof by contradiction",
+        "reductio"
+      ],
+      "detail": "Assuming ¬P and deriving a contradiction proves P."
+    },
+    {
+      "canonical": "Deduction Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "conditional proof"
+      ],
+      "detail": "If A ⊢ B then ⊢ A → B."
+    },
+    {
+      "canonical": "Peirce's Law",
+      "tier": "schooler",
+      "aliases": [
+        "peirce law"
+      ],
+      "detail": "((P → Q) → P) → P — valid in classical logic, unprovable in intuitionistic logic!"
+    },
+    {
+      "canonical": "Double Negation Elimination (¬¬P ⇔ P)",
+      "tier": "plankton",
+      "aliases": [
+        "double negation"
+      ],
+      "detail": "Classical logic rule that 'not not P' is equivalent to P (rejected in intuitionistic logic!)!"
+    },
+    {
+      "canonical": "Principle of Mathematical Induction",
+      "tier": "plankton",
+      "aliases": [
+        "mathematical induction",
+        "induction"
+      ],
+      "detail": "Base case P(1) plus inductive step P(k) ⇒ P(k+1) proves P(n) for all n ∈ ℕ!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem"
+  ]
+}

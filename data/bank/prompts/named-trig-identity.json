@@ -1,0 +1,418 @@
+{
+  "id": "named-trig-identity",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a classic trigonometric function, law, identity, or concept",
+  "scopeNote": "Classic trig laws & identities (Pythagorean identity, Law of Sines, Law of Cosines, double angle, De Moivre's formula, etc.).",
+  "placeholder": "e.g. Law of Sines or Double angle formula",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "identity",
+    "formula",
+    "law",
+    "rule"
+  ],
+  "sourceLabel": "Trigonometry",
+  "answers": [
+    {
+      "canonical": "Pythagorean Identity",
+      "tier": "plankton",
+      "detail": "sin^2(x) + cos^2(x) = 1.",
+      "aliases": []
+    },
+    {
+      "canonical": "Law of Sines",
+      "tier": "plankton",
+      "detail": "a / sin A = b / sin B = c / sin C = 2R.",
+      "aliases": [
+        "Sine rule"
+      ]
+    },
+    {
+      "canonical": "Law of Cosines",
+      "tier": "plankton",
+      "detail": "c^2 = a^2 + b^2 - 2ab cos C.",
+      "aliases": [
+        "Cosine rule"
+      ]
+    },
+    {
+      "canonical": "Double Angle Formula",
+      "tier": "plankton",
+      "detail": "sin(2x) = 2 sin x cos x, cos(2x) = cos^2 x - sin^2 x.",
+      "aliases": [
+        "Double angle"
+      ]
+    },
+    {
+      "canonical": "Angle Sum Formula",
+      "tier": "too_clever",
+      "detail": "sin(a + b) = sin a cos b + cos a sin b, etc.",
+      "aliases": [
+        "Sum and difference",
+        "Addition formula",
+        "angle addition formula",
+        "tangent addition formula"
+      ]
+    },
+    {
+      "canonical": "Half Angle Formula",
+      "tier": "too_clever",
+      "detail": "sin^2(x/2) = (1 - cos x)/2, cos^2(x/2) = (1 + cos x)/2.",
+      "aliases": [
+        "Half angle"
+      ]
+    },
+    {
+      "canonical": "De Moivre's Formula",
+      "tier": "too_clever",
+      "detail": "(cos x + i sin x)^n = cos(nx) + i sin(nx).",
+      "aliases": [
+        "De Moivre"
+      ]
+    },
+    {
+      "canonical": "Euler's Formula",
+      "tier": "too_clever",
+      "detail": "e^{ix} = cos x + i sin x.",
+      "aliases": []
+    },
+    {
+      "canonical": "Sum-to-Product",
+      "tier": "schooler",
+      "detail": "sin a + sin b = 2 sin((a+b)/2) cos((a-b)/2), etc.",
+      "aliases": [
+        "Prosthaphaeresis",
+        "Sum-to-product formula",
+        "sum-to-product identities",
+        "sum-to-product identity"
+      ]
+    },
+    {
+      "canonical": "Product-to-Sum",
+      "tier": "schooler",
+      "detail": "2 sin a cos b = sin(a+b) + sin(a-b), etc.",
+      "aliases": [
+        "Product-to-sum formula",
+        "product-to-sum identities",
+        "product-to-sum identity"
+      ]
+    },
+    {
+      "canonical": "Triple Angle Formula",
+      "tier": "schooler",
+      "detail": "sin(3x) = 3 sin x - 4 sin^3 x, cos(3x) = 4 cos^3 x - 3 cos x.",
+      "aliases": [
+        "Triple angle"
+      ]
+    },
+    {
+      "canonical": "Law of Tangents",
+      "tier": "schooler",
+      "detail": "(a - b)/(a + b) = tan((A - B)/2) / tan((A + B)/2).",
+      "aliases": [
+        "Tangent rule"
+      ]
+    },
+    {
+      "canonical": "Weierstrass Substitution",
+      "tier": "rare",
+      "detail": "Tangent half-angle substitution t = tan(x/2) rationalizing trig functions.",
+      "aliases": [
+        "Tangent half-angle substitution"
+      ]
+    },
+    {
+      "canonical": "Mollweide's Formula",
+      "tier": "rare",
+      "detail": "(a + b)/c = cos((A - B)/2) / sin(C/2).",
+      "aliases": []
+    },
+    {
+      "canonical": "Tangent Sum in a Triangle",
+      "tier": "rare",
+      "detail": "tan A + tan B + tan C = tan A tan B tan C for A + B + C = pi.",
+      "aliases": [
+        "tan A + tan B + tan C"
+      ]
+    },
+    {
+      "canonical": "Morrie's Law",
+      "tier": "deep_cut",
+      "detail": "cos(20 deg) cos(40 deg) cos(80 deg) = 1/8.",
+      "aliases": []
+    },
+    {
+      "canonical": "Law of Cotangents",
+      "tier": "deep_cut",
+      "detail": "cot(A/2) / (s - a) = 1 / r in a triangle.",
+      "aliases": []
+    },
+    {
+      "canonical": "Lagrange's Trigonometric Identities",
+      "tier": "deep_cut",
+      "detail": "Closed forms for sum_{k=1}^n cos(k theta) and sin(k theta) via Dirichlet kernel.",
+      "aliases": [
+        "Lagrange's trig identities",
+        "Lagrange trig identity"
+      ]
+    },
+    {
+      "canonical": "Hermite's Cotangent Identity",
+      "tier": "krillion",
+      "detail": "sum cot(x - a_k) prod cot(a_k - a_j) identity.",
+      "aliases": []
+    },
+    {
+      "canonical": "Viète's Formula",
+      "tier": "krillion",
+      "detail": "Infinite nested-radical cosine product for 2/pi.",
+      "aliases": []
+    },
+    {
+      "canonical": "Spherical Law of Cosines",
+      "tier": "krillion",
+      "detail": "cos c = cos a cos b + sin a sin b cos C on a unit sphere.",
+      "aliases": []
+    },
+    {
+      "canonical": "Cofunction Identity",
+      "tier": "plankton",
+      "detail": "sin(pi/2 - x) = cos x, tan(pi/2 - x) = cot x.",
+      "aliases": [
+        "Cofunction"
+      ]
+    },
+    {
+      "canonical": "Power-Reduction Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "power reduction",
+        "sin^2 x = (1 - cos 2x)/2"
+      ],
+      "detail": "sin²x = (1 − cos 2x)/2 and cos²x = (1 + cos 2x)/2."
+    },
+    {
+      "canonical": "Sine",
+      "tier": "plankton",
+      "aliases": [
+        "sin"
+      ],
+      "detail": "Opposite / Hypotenuse (y-coordinate on the unit circle)."
+    },
+    {
+      "canonical": "Cosine",
+      "tier": "plankton",
+      "aliases": [
+        "cos"
+      ],
+      "detail": "Adjacent / Hypotenuse (x-coordinate on the unit circle)."
+    },
+    {
+      "canonical": "Tangent",
+      "tier": "plankton",
+      "aliases": [
+        "tan"
+      ],
+      "detail": "sin θ / cos θ = Opposite / Adjacent (slope of the terminal ray)."
+    },
+    {
+      "canonical": "Cosecant",
+      "tier": "plankton",
+      "aliases": [
+        "csc",
+        "cosec"
+      ],
+      "detail": "1 / sin θ."
+    },
+    {
+      "canonical": "Secant",
+      "tier": "plankton",
+      "aliases": [
+        "sec"
+      ],
+      "detail": "1 / cos θ."
+    },
+    {
+      "canonical": "Cotangent",
+      "tier": "plankton",
+      "aliases": [
+        "cot"
+      ],
+      "detail": "cos θ / sin θ = 1 / tan θ."
+    },
+    {
+      "canonical": "Unit Circle",
+      "tier": "plankton",
+      "aliases": [
+        "trigonometric circle"
+      ],
+      "detail": "x² + y² = 1 with point (cos θ, sin θ)."
+    },
+    {
+      "canonical": "Radian",
+      "tier": "plankton",
+      "aliases": [
+        "radians"
+      ],
+      "detail": "Natural angle unit where a full circle is 2π radians."
+    },
+    {
+      "canonical": "Arcsine",
+      "tier": "plankton",
+      "aliases": [
+        "inverse sine",
+        "arcsin"
+      ],
+      "detail": "Principal inverse of sin on [−π/2, π/2]."
+    },
+    {
+      "canonical": "Arccosine",
+      "tier": "plankton",
+      "aliases": [
+        "inverse cosine",
+        "arccos"
+      ],
+      "detail": "Principal inverse of cos on [0, π]."
+    },
+    {
+      "canonical": "Arctangent",
+      "tier": "plankton",
+      "aliases": [
+        "inverse tangent",
+        "arctan"
+      ],
+      "detail": "Principal inverse of tan on (−π/2, π/2) — stars in Machin's formula for π!"
+    },
+    {
+      "canonical": "De Moivre's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "cis theta"
+      ],
+      "detail": "(cos θ + i sin θ)^n = cos(nθ) + i sin(nθ)."
+    },
+    {
+      "canonical": "Trig Ceva",
+      "tier": "schooler",
+      "aliases": [
+        "trigonometric ceva"
+      ],
+      "detail": "∏ (sin ∠PAB / sin ∠PAC) = 1 iff AP, BP, CP concur — #1 trig-bash theorem!"
+    },
+    {
+      "canonical": "Amplitude",
+      "tier": "plankton",
+      "aliases": [
+        "period",
+        "phase shift",
+        "frequency"
+      ],
+      "detail": "Peak height A of the wave A sin(ωx + φ)."
+    },
+    {
+      "canonical": "Reference Angle",
+      "tier": "plankton",
+      "aliases": [
+        "coterminal angle",
+        "sohcahtoa"
+      ],
+      "detail": "Acute angle formed with the x-axis."
+    },
+    {
+      "canonical": "Hyperbolic Functions",
+      "tier": "schooler",
+      "aliases": [
+        "sinh",
+        "cosh",
+        "tanh"
+      ],
+      "detail": "cosh² x − sinh² x = 1 — hyperbola analogue of sine and cosine."
+    },
+    {
+      "canonical": "Small-Angle Approximation",
+      "tier": "too_clever",
+      "aliases": [
+        "sin x ~ x"
+      ],
+      "detail": "sin θ ≈ θ and cos θ ≈ 1 − θ²/2 as θ → 0."
+    },
+    {
+      "canonical": "Harmonic Addition",
+      "tier": "schooler",
+      "aliases": [
+        "r cos(x - phi)",
+        "auxiliary angle"
+      ],
+      "detail": "a cos θ + b sin θ = √(a² + b²) cos(θ − φ)."
+    },
+    {
+      "canonical": "Niven's Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "rational values of sine"
+      ],
+      "detail": "The ONLY rational values of sin(rπ) for rational r are 0, ±1/2, and ±1!"
+    },
+    {
+      "canonical": "Versine",
+      "tier": "krillion",
+      "aliases": [
+        "haversine",
+        "exsecant"
+      ],
+      "detail": "versin θ = 1 − cos θ (and haversine = (1 − cos θ)/2, classic spherical navigation formula!)."
+    },
+    {
+      "canonical": "Reciprocal Identities (csc = 1/sin, sec = 1/cos, cot = 1/tan)",
+      "tier": "plankton",
+      "aliases": [
+        "reciprocal identities",
+        "reciprocal trig identities"
+      ],
+      "detail": "Defining cosecant, secant, and cotangent as reciprocals of sine, cosine, and tangent!"
+    },
+    {
+      "canonical": "Prosthaphaeresis Formulas (Sum-to-Product)",
+      "tier": "rare",
+      "aliases": [
+        "prosthaphaeresis formulas",
+        "prosthaphaeresis"
+      ],
+      "detail": "Pre-logarithm 16th-century astronomical trick turning products into sums via cos A cos B = ½(cos(A−B) + cos(A+B))!"
+    },
+    {
+      "canonical": "Werner Formulas (Product-to-Sum)",
+      "tier": "rare",
+      "aliases": [
+        "werner formulas",
+        "werner's formulas"
+      ],
+      "detail": "sin A cos B = ½(sin(A+B) + sin(A−B)) — inverse of prosthaphaeresis!"
+    },
+    {
+      "canonical": "Napier's Analogies (Spherical Trigonometry)",
+      "tier": "deep_cut",
+      "aliases": [
+        "napier's analogies",
+        "napiers analogies"
+      ],
+      "detail": "Four half-angle identities relating sides and angles of any spherical triangle!"
+    },
+    {
+      "canonical": "Prosthaphaeresis Identities",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Sum-to-product trig formulas sin A + sin B = 2 sin((A+B)/2) cos((A−B)/2)!"
+    },
+    {
+      "canonical": "Machin's Formula (π/4 = 4 arctan(1/5) − arctan(1/239))",
+      "tier": "schooler",
+      "aliases": [
+        "machin's formula",
+        "machin formula"
+      ],
+      "detail": "John Machin's 1706 arctangent identity used to compute π to 100 digits by hand!"
+    }
+  ]
+}

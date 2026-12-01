@@ -1,0 +1,258 @@
+{
+  "id": "named-classic-math-publication",
+  "title": "Name a famous math magazine, journal, problem column, or olympiad publication",
+  "scopeNote": "Beloved math & olympiad periodicals and sites (e.g. Crux Mathematicorum, KöMaL, Kvant, Parabola, Mathematical Reflections, AMM, Quanta, AoPS Wiki, OEIS).",
+  "placeholder": "e.g. Crux Mathematicorum, KöMaL, Kvant, Quanta Magazine, AoPS Wiki, OEIS...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Crux Mathematicorum",
+      "tier": "too_clever",
+      "aliases": [
+        "crux"
+      ],
+      "detail": "Legendary Canadian olympiad problem-solving journal — goldmine of Olympiad Corner problems!"
+    },
+    {
+      "canonical": "KöMaL",
+      "tier": "too_clever",
+      "aliases": [
+        "komal",
+        "hungarian high school math journal"
+      ],
+      "detail": "Hungary's iconic high-school math & physics journal (founded 1893!) that trained Erdős, Lovász, and generations of IMO gold medalists!"
+    },
+    {
+      "canonical": "Kvant",
+      "tier": "too_clever",
+      "aliases": [
+        "quantum magazine"
+      ],
+      "detail": "Legendary Russian math & physics magazine founded by Kolmogorov and Kikoin (English edition: Quantum)!"
+    },
+    {
+      "canonical": "American Mathematical Monthly",
+      "tier": "plankton",
+      "aliases": [
+        "amm",
+        "the monthly"
+      ],
+      "detail": "MAA's flagship journal — its Problems & Solutions section is the gold standard of collegiate math!"
+    },
+    {
+      "canonical": "Quanta Magazine",
+      "tier": "plankton",
+      "aliases": [
+        "quanta"
+      ],
+      "detail": "Simons Foundation magazine covering modern math breakthroughs in crystal-clear prose."
+    },
+    {
+      "canonical": "AoPS Wiki",
+      "tier": "plankton",
+      "aliases": [
+        "art of problem solving",
+        "aops"
+      ],
+      "detail": "The encyclopedia of AMC/AIME/USAMO/IMO problems, solutions, and olympiad lore."
+    },
+    {
+      "canonical": "OEIS",
+      "tier": "plankton",
+      "aliases": [
+        "online encyclopedia of integer sequences",
+        "sloane's encyclopedia"
+      ],
+      "detail": "Neil Sloane's legendary database of 375,000+ integer sequences — #1 olympiad pattern-checking secret weapon!"
+    },
+    {
+      "canonical": "arXiv",
+      "tier": "plankton",
+      "aliases": [
+        "arxiv.org"
+      ],
+      "detail": "Open-access preprint server hosting modern mathematics and physics papers."
+    },
+    {
+      "canonical": "MathWorld",
+      "tier": "plankton",
+      "aliases": [
+        "wolfram mathworld"
+      ],
+      "detail": "Eric Weisstein's huge online mathematics reference."
+    },
+    {
+      "canonical": "Mathematical Reflections",
+      "tier": "schooler",
+      "aliases": [
+        "xyz press reflections"
+      ],
+      "detail": "Titu Andreescu's free bimonthly olympiad problem journal (J, O, U, S sections)!"
+    },
+    {
+      "canonical": "Parabola",
+      "tier": "schooler",
+      "aliases": [
+        "unsw parabola"
+      ],
+      "detail": "UNSW Sydney's long-running Australian high-school math magazine (founded 1964)!"
+    },
+    {
+      "canonical": "Mathematical Excalibur",
+      "tier": "schooler",
+      "aliases": [
+        "excalibur",
+        "hkust excalibur"
+      ],
+      "detail": "Hong Kong olympiad math newsletter famous for Problem Corner gems!"
+    },
+    {
+      "canonical": "Math Horizons",
+      "tier": "too_clever",
+      "aliases": [
+        "maa math horizons"
+      ],
+      "detail": "Accessible undergraduate math magazine published by the MAA."
+    },
+    {
+      "canonical": "Mathematics Magazine",
+      "tier": "too_clever",
+      "aliases": [
+        "college mathematics journal"
+      ],
+      "detail": "MAA journal famous for Proofs Without Words and expository gems."
+    },
+    {
+      "canonical": "Plus Magazine",
+      "tier": "too_clever",
+      "aliases": [
+        "cambridge plus"
+      ],
+      "detail": "University of Cambridge's free online math magazine."
+    },
+    {
+      "canonical": "Chalkdust Magazine",
+      "tier": "schooler",
+      "aliases": [
+        "chalkdust"
+      ],
+      "detail": "Playful UK math magazine 'for the mathematically curious' from UCL."
+    },
+    {
+      "canonical": "The Mathematical Gazette",
+      "tier": "too_clever",
+      "aliases": [
+        "mathematical gazette"
+      ],
+      "detail": "Historic UK math journal (founded 1894) packed with short geometry and calculus notes."
+    },
+    {
+      "canonical": "Cut-the-Knot",
+      "tier": "schooler",
+      "aliases": [
+        "cut the knot",
+        "bogomolny"
+      ],
+      "detail": "Alexander Bogomolny's legendary interactive math site (100+ proofs of the Pythagorean theorem!)."
+    },
+    {
+      "canonical": "Annals of Mathematics",
+      "tier": "too_clever",
+      "aliases": [
+        "annals"
+      ],
+      "detail": "Princeton/IAS flagship research journal (published Wiles's proof of Fermat's Last Theorem!)."
+    },
+    {
+      "canonical": "Inventiones Mathematicae",
+      "tier": "schooler",
+      "aliases": [
+        "inventiones"
+      ],
+      "detail": "Top-tier international mathematics research journal."
+    },
+    {
+      "canonical": "Notices of the AMS",
+      "tier": "too_clever",
+      "aliases": [
+        "bulletin of the ams"
+      ],
+      "detail": "Accessible survey articles and news from the American Mathematical Society."
+    },
+    {
+      "canonical": "Eureka",
+      "tier": "rare",
+      "aliases": [
+        "archimedeans eureka"
+      ],
+      "detail": "Journal of the Cambridge University Mathematical Society (published early Martin Gardner, Conway, and Hawking!)."
+    },
+    {
+      "canonical": "Gazeta Matematică",
+      "tier": "rare",
+      "aliases": [
+        "gazeta matematica"
+      ],
+      "detail": "Romania's historic problem journal (founded 1895!) that helped birth the very first IMO in 1959!"
+    },
+    {
+      "canonical": "Delta",
+      "tier": "rare",
+      "aliases": [
+        "polish delta magazine"
+      ],
+      "detail": "Poland's beloved popular math, physics, and CS monthly magazine."
+    },
+    {
+      "canonical": "Pi in the Sky",
+      "tier": "schooler",
+      "aliases": [
+        "pims pi in the sky"
+      ],
+      "detail": "Canadian high-school math magazine published by PIMS."
+    },
+    {
+      "canonical": "Scientific American Mathematical Games",
+      "tier": "plankton",
+      "aliases": [
+        "martin gardner column",
+        "mathematical games"
+      ],
+      "detail": "Martin Gardner's legendary 25-year column that inspired a whole generation of mathematicians!"
+    },
+    {
+      "canonical": "ProofWiki",
+      "tier": "too_clever",
+      "aliases": [
+        "nlab"
+      ],
+      "detail": "Community-built online compendium of step-by-step formal mathematical proofs."
+    },
+    {
+      "canonical": "Brilliant.org",
+      "tier": "plankton",
+      "aliases": [
+        "brilliant"
+      ],
+      "detail": "Interactive problem-solving platform popular with contest students."
+    },
+    {
+      "canonical": "Wurzel",
+      "tier": "deep_cut",
+      "aliases": [
+        "die wurzel"
+      ],
+      "detail": "Germany's Jena-based high-school olympiad mathematics magazine (since 1967)!"
+    },
+    {
+      "canonical": "Forum Geometricorum",
+      "tier": "krillion",
+      "aliases": [
+        "paul yiu forum geometricorum"
+      ],
+      "detail": "Paul Yiu's legendary open-access journal dedicated purely to classical Euclidean & triangle geometry!"
+    }
+  ]
+}

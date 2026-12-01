@@ -1,0 +1,377 @@
+{
+  "id": "named-classic-function-family",
+  "title": "Name a classic type or family of mathematical functions",
+  "scopeNote": "Named function families from Linear, Quadratic, and Exponential to Floor, Gaussian, Gamma, Riemann Zeta, and Weierstrass.",
+  "placeholder": "e.g. Linear Function, Quadratic, Exponential, Logarithm, Gamma Function...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Linear Function",
+      "tier": "plankton",
+      "aliases": [
+        "linear",
+        "affine function"
+      ],
+      "detail": "f(x) = mx + b."
+    },
+    {
+      "canonical": "Quadratic Function",
+      "tier": "plankton",
+      "aliases": [
+        "quadratic",
+        "parabola"
+      ],
+      "detail": "f(x) = ax² + bx + c."
+    },
+    {
+      "canonical": "Cubic Function",
+      "tier": "plankton",
+      "aliases": [
+        "cubic"
+      ],
+      "detail": "Degree-3 polynomial f(x) = ax³ + bx² + cx + d."
+    },
+    {
+      "canonical": "Polynomial Function",
+      "tier": "plankton",
+      "aliases": [
+        "polynomial"
+      ],
+      "detail": "Finite sum ∑ a_k x^k."
+    },
+    {
+      "canonical": "Rational Function",
+      "tier": "plankton",
+      "aliases": [
+        "ratio of polynomials",
+        "rational"
+      ],
+      "detail": "P(x) / Q(x)."
+    },
+    {
+      "canonical": "Exponential Function",
+      "tier": "plankton",
+      "aliases": [
+        "exponential",
+        "e^x"
+      ],
+      "detail": "f(x) = a^x (its own derivative when base = e!)."
+    },
+    {
+      "canonical": "Logarithmic Function",
+      "tier": "plankton",
+      "aliases": [
+        "logarithm",
+        "natural log",
+        "ln",
+        "logarithmic",
+        "log",
+        "log function"
+      ],
+      "detail": "Inverse of exponentiation — turns multiplication into addition!"
+    },
+    {
+      "canonical": "Trigonometric Function",
+      "tier": "plankton",
+      "aliases": [
+        "sine",
+        "cosine",
+        "tangent",
+        "trig function",
+        "trigonometric",
+        "trig"
+      ],
+      "detail": "Periodic circular functions sin, cos, tan."
+    },
+    {
+      "canonical": "Absolute Value Function",
+      "tier": "plankton",
+      "aliases": [
+        "absolute value",
+        "|x|"
+      ],
+      "detail": "V-shaped continuous function with a corner at 0."
+    },
+    {
+      "canonical": "Floor Function",
+      "tier": "plankton",
+      "aliases": [
+        "greatest integer function",
+        "step function",
+        "floor"
+      ],
+      "detail": "⌊x⌋ — rounds down to the nearest integer."
+    },
+    {
+      "canonical": "Ceiling Function",
+      "tier": "plankton",
+      "aliases": [
+        "least integer function"
+      ],
+      "detail": "⌈x⌉ — rounds up to the nearest integer."
+    },
+    {
+      "canonical": "Piecewise Function",
+      "tier": "plankton",
+      "aliases": [
+        "piecewise"
+      ],
+      "detail": "Defined by different formulas on different parts of its domain."
+    },
+    {
+      "canonical": "Constant Function",
+      "tier": "plankton",
+      "aliases": [
+        "constant"
+      ],
+      "detail": "f(x) = c everywhere."
+    },
+    {
+      "canonical": "Identity Function",
+      "tier": "plankton",
+      "aliases": [
+        "identity"
+      ],
+      "detail": "f(x) = x."
+    },
+    {
+      "canonical": "Power Function",
+      "tier": "plankton",
+      "aliases": [
+        "monomial"
+      ],
+      "detail": "f(x) = c x^k."
+    },
+    {
+      "canonical": "Square Root Function",
+      "tier": "plankton",
+      "aliases": [
+        "radical function",
+        "sqrt(x)"
+      ],
+      "detail": "f(x) = √x."
+    },
+    {
+      "canonical": "Reciprocal Function",
+      "tier": "plankton",
+      "aliases": [
+        "1/x",
+        "inverse proportion"
+      ],
+      "detail": "f(x) = 1/x."
+    },
+    {
+      "canonical": "Hyperbolic Function",
+      "tier": "too_clever",
+      "aliases": [
+        "sinh",
+        "cosh",
+        "tanh"
+      ],
+      "detail": "Exponential combinations (e^x ± e^{−x})/2."
+    },
+    {
+      "canonical": "Gaussian Function",
+      "tier": "too_clever",
+      "aliases": [
+        "bell curve",
+        "e^(-x^2)",
+        "gaussian"
+      ],
+      "detail": "e^{−x²} — iconic bell curve with ∫_{−∞}^∞ e^{−x²} dx = √π!"
+    },
+    {
+      "canonical": "Sigmoid Function",
+      "tier": "too_clever",
+      "aliases": [
+        "logistic function",
+        "1/(1+e^-x)"
+      ],
+      "detail": "S-shaped curve 1 / (1 + e^{−x}) mapping R to (0, 1)."
+    },
+    {
+      "canonical": "Gamma Function",
+      "tier": "schooler",
+      "aliases": [
+        "euler gamma function",
+        "gamma"
+      ],
+      "detail": "Γ(n) = (n − 1)! — smooth extension of factorial to all complex numbers (with Γ(1/2) = √π!)."
+    },
+    {
+      "canonical": "Riemann Zeta Function",
+      "tier": "schooler",
+      "aliases": [
+        "zeta function",
+        "zeta(s)"
+      ],
+      "detail": "∑ 1/n^s = ∏ (1 − p^{−s})⁻¹ — bridges primes and complex analysis!"
+    },
+    {
+      "canonical": "Euler Totient Function",
+      "tier": "too_clever",
+      "aliases": [
+        "phi(n)",
+        "totient"
+      ],
+      "detail": "Counts integers in 1..n coprime to n."
+    },
+    {
+      "canonical": "Generating Function",
+      "tier": "too_clever",
+      "aliases": [
+        "formal power series"
+      ],
+      "detail": "Encodes an entire integer sequence as coefficients of a single function."
+    },
+    {
+      "canonical": "Sinc Function",
+      "tier": "schooler",
+      "aliases": [
+        "sin(x)/x"
+      ],
+      "detail": "sin(x)/x — fundamental to Fourier analysis and signal sampling!"
+    },
+    {
+      "canonical": "Dirichlet Function",
+      "tier": "schooler",
+      "aliases": [
+        "indicator of rationals"
+      ],
+      "detail": "1 on Q, 0 on R\\Q — discontinuous at every single real number!"
+    },
+    {
+      "canonical": "Error Function",
+      "tier": "schooler",
+      "aliases": [
+        "erf(x)"
+      ],
+      "detail": "Normalized integral of the Gaussian bell curve."
+    },
+    {
+      "canonical": "Lambert W Function",
+      "tier": "rare",
+      "aliases": [
+        "product logarithm",
+        "omega function"
+      ],
+      "detail": "Inverse of f(w) = w e^w — solves x^x = c in closed form!"
+    },
+    {
+      "canonical": "Weierstrass Function",
+      "tier": "rare",
+      "aliases": [
+        "nowhere differentiable function"
+      ],
+      "detail": "Continuous EVERYWHERE yet differentiable NOWHERE — shocked 19th-century calculus!"
+    },
+    {
+      "canonical": "Cantor Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "devil's staircase"
+      ],
+      "detail": "Continuous non-decreasing function climbing from 0 to 1 while having derivative 0 almost everywhere!"
+    },
+    {
+      "canonical": "Ackermann Function",
+      "tier": "rare",
+      "aliases": [
+        "ackermann-peter function"
+      ],
+      "detail": "Total computable function growing astronomically faster than any primitive recursive function!"
+    },
+    {
+      "canonical": "Minkowski Question-Mark Function",
+      "tier": "krillion",
+      "aliases": [
+        "question mark function",
+        "?(x)"
+      ],
+      "detail": "Maps quadratic irrationals to rationals and rationals to dyadic rationals via continued fractions!"
+    },
+    {
+      "canonical": "Bessel Function (J_ν, Y_ν)",
+      "tier": "schooler",
+      "aliases": [
+        "bessel function",
+        "bessel functions"
+      ],
+      "detail": "Solutions of Bessel's ODE describing vibrating circular drumheads and cylindrical waves!"
+    },
+    {
+      "canonical": "Legendre Polynomial (P_n(x))",
+      "tier": "schooler",
+      "aliases": [
+        "legendre polynomial",
+        "legendre polynomials"
+      ],
+      "detail": "Orthogonal polynomials on [−1, 1] generating spherical harmonics and Gaussian quadrature!"
+    },
+    {
+      "canonical": "Chebyshev Polynomial (T_n, U_n)",
+      "tier": "too_clever",
+      "aliases": [
+        "chebyshev polynomial",
+        "chebyshev polynomials"
+      ],
+      "detail": "T_n(cos θ) = cos(nθ) — minimizes the maximum deviation from 0 on [−1, 1]!"
+    },
+    {
+      "canonical": "Elliptic Function (Weierstrass ℘ / Jacobi sn, cn, dn)",
+      "tier": "rare",
+      "aliases": [
+        "elliptic function",
+        "elliptic functions"
+      ],
+      "detail": "Doubly periodic meromorphic functions on ℂ — generalize trig functions to tori!"
+    },
+    {
+      "canonical": "Hypergeometric Function (₂F₁)",
+      "tier": "rare",
+      "aliases": [
+        "hypergeometric function"
+      ],
+      "detail": "Master series unifying logs, arctan, Bessel, Chebyshev, and Legendre functions!"
+    },
+    {
+      "canonical": "Airy Function (Ai(x), Bi(x))",
+      "tier": "deep_cut",
+      "aliases": [
+        "airy function"
+      ],
+      "detail": "Solutions of y'' − xy = 0 governing rainbow caustics and quantum tunneling!"
+    },
+    {
+      "canonical": "Hermite Polynomials (H_n(x))",
+      "tier": "schooler",
+      "aliases": [
+        "hermite polynomials",
+        "hermite polynomial"
+      ],
+      "detail": "Orthogonal polynomials under Gaussian weight e^{-x²} — eigenfunctions of the quantum harmonic oscillator!"
+    },
+    {
+      "canonical": "Laguerre Polynomials (L_n(x))",
+      "tier": "schooler",
+      "aliases": [
+        "laguerre polynomials",
+        "laguerre polynomial"
+      ],
+      "detail": "Orthogonal polynomials on [0, ∞) with weight e^{-x} — radial wavefunctions of the hydrogen atom!"
+    },
+    {
+      "canonical": "Jacobi Elliptic Functions (sn, cn, dn)",
+      "tier": "rare",
+      "aliases": [
+        "jacobi elliptic functions"
+      ],
+      "detail": "Doubly periodic generalizations of sin and cos solving the exact nonlinear pendulum equation!"
+    }
+  ],
+  "stripSuffixes": [
+    "function"
+  ]
+}

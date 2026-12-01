@@ -1,0 +1,347 @@
+{
+  "id": "named-cryptography-concept",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named cipher, cryptographic algorithm, or concept",
+  "scopeNote": "Classical ciphers and modern mathematical cryptography (Caesar cipher, RSA, Diffie-Hellman, AES, zero-knowledge proof, Shamir secret sharing, etc.).",
+  "placeholder": "e.g. RSA or Caesar cipher",
+  "matchMode": "text",
+  "sourceLabel": "Cryptography",
+  "answers": [
+    {
+      "canonical": "RSA",
+      "tier": "plankton",
+      "detail": "Public-key cryptosystem based on integer factorization and Euler's theorem.",
+      "aliases": []
+    },
+    {
+      "canonical": "Caesar Cipher",
+      "tier": "plankton",
+      "detail": "Monoalphabetic shift cipher (shift by k mod 26).",
+      "aliases": []
+    },
+    {
+      "canonical": "Hash Function",
+      "tier": "plankton",
+      "detail": "One-way compression mapping arbitrary data to a fixed-size digest.",
+      "aliases": [
+        "Cryptographic hash"
+      ]
+    },
+    {
+      "canonical": "Public-Key Cryptography",
+      "tier": "plankton",
+      "detail": "Asymmetric encryption using separate public and private keys.",
+      "aliases": [
+        "Asymmetric encryption"
+      ]
+    },
+    {
+      "canonical": "Diffie-Hellman",
+      "tier": "too_clever",
+      "detail": "Key exchange protocol based on the discrete logarithm problem.",
+      "aliases": [
+        "Diffie-Hellman key exchange"
+      ]
+    },
+    {
+      "canonical": "AES",
+      "tier": "too_clever",
+      "detail": "Advanced Encryption Standard (Rijndael) symmetric block cipher.",
+      "aliases": [
+        "Rijndael"
+      ]
+    },
+    {
+      "canonical": "Vigenère Cipher",
+      "tier": "too_clever",
+      "detail": "Polyalphabetic shift cipher using a repeating keyword.",
+      "aliases": []
+    },
+    {
+      "canonical": "One-Time Pad",
+      "tier": "too_clever",
+      "detail": "Information-theoretically unbreakable XOR with a truly random key of equal length.",
+      "aliases": [
+        "OTP"
+      ]
+    },
+    {
+      "canonical": "SHA-256",
+      "tier": "schooler",
+      "detail": "Standard 256-bit cryptographic hash function in the SHA-2 family.",
+      "aliases": [
+        "SHA"
+      ]
+    },
+    {
+      "canonical": "Digital Signature",
+      "tier": "schooler",
+      "detail": "Cryptographic proof of message authenticity and integrity.",
+      "aliases": []
+    },
+    {
+      "canonical": "Elliptic-Curve Cryptography",
+      "tier": "schooler",
+      "detail": "Public-key crypto over the group of points on an elliptic curve.",
+      "aliases": [
+        "ECC"
+      ]
+    },
+    {
+      "canonical": "Zero-Knowledge Proof",
+      "tier": "schooler",
+      "detail": "Proving a statement is true without revealing any secret witness.",
+      "aliases": [
+        "ZKP",
+        "zk-SNARK"
+      ]
+    },
+    {
+      "canonical": "Enigma",
+      "tier": "schooler",
+      "detail": "WWII electro-mechanical rotor cipher broken by Polish & Bletchley Park mathematicians.",
+      "aliases": []
+    },
+    {
+      "canonical": "Substitution Cipher",
+      "tier": "schooler",
+      "detail": "Replacing each plaintext letter by a fixed permutation of the alphabet.",
+      "aliases": []
+    },
+    {
+      "canonical": "Shamir's Secret Sharing",
+      "tier": "rare",
+      "detail": "Polynomial interpolation over a finite field splitting a secret into k-of-n shares.",
+      "aliases": [
+        "Secret sharing"
+      ]
+    },
+    {
+      "canonical": "Merkle Tree",
+      "tier": "rare",
+      "detail": "Hash tree enabling O(log n) inclusion proofs.",
+      "aliases": []
+    },
+    {
+      "canonical": "ElGamal",
+      "tier": "rare",
+      "detail": "Discrete-log public-key encryption and signature scheme.",
+      "aliases": []
+    },
+    {
+      "canonical": "Homomorphic Encryption",
+      "tier": "rare",
+      "detail": "Allows computation directly on ciphertexts without decrypting.",
+      "aliases": []
+    },
+    {
+      "canonical": "Lattice-Based Cryptography",
+      "tier": "deep_cut",
+      "detail": "Post-quantum cryptography built on Shortest Vector / Learning With Errors.",
+      "aliases": [
+        "LWE",
+        "Learning with errors"
+      ]
+    },
+    {
+      "canonical": "Playfair Cipher",
+      "tier": "deep_cut",
+      "detail": "Classical 5x5 digraph substitution cipher.",
+      "aliases": []
+    },
+    {
+      "canonical": "Hill Cipher",
+      "tier": "deep_cut",
+      "detail": "Polygraphic cipher multiplying plaintext vectors by an invertible matrix mod 26.",
+      "aliases": []
+    },
+    {
+      "canonical": "Fiat-Shamir Heuristic",
+      "tier": "krillion",
+      "detail": "Converts an interactive zero-knowledge proof into a non-interactive one using a hash.",
+      "aliases": []
+    },
+    {
+      "canonical": "Paillier Cryptosystem",
+      "tier": "krillion",
+      "detail": "Additively homomorphic public-key scheme based on composite residuosity.",
+      "aliases": []
+    },
+    {
+      "canonical": "Oblivious Transfer",
+      "tier": "krillion",
+      "detail": "Fundamental secure-multiparty primitive where sender doesn't learn which item receiver chose.",
+      "aliases": []
+    },
+    {
+      "canonical": "DES",
+      "tier": "too_clever",
+      "detail": "Data Encryption Standard: classic 56-bit Feistel block cipher.",
+      "aliases": [
+        "Data Encryption Standard",
+        "3DES"
+      ]
+    },
+    {
+      "canonical": "Atbash Cipher",
+      "tier": "plankton",
+      "aliases": [
+        "reverse alphabet cipher"
+      ],
+      "detail": "Maps A ↔ Z, B ↔ Y, C ↔ X (affine cipher with a = −1)."
+    },
+    {
+      "canonical": "Rail Fence Cipher",
+      "tier": "plankton",
+      "aliases": [
+        "zigzag cipher",
+        "transposition cipher"
+      ],
+      "detail": "Writes plaintext in a zigzag across rails and reads off row by row."
+    },
+    {
+      "canonical": "Enigma Machine",
+      "tier": "plankton",
+      "aliases": [
+        "enigma cipher"
+      ],
+      "detail": "WWII electromechanical rotor cipher broken by Marian Rejewski and Alan Turing at Bletchley Park!"
+    },
+    {
+      "canonical": "ElGamal Encryption",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Asymmetric encryption scheme built on the Diffie-Hellman discrete-log hardness!"
+    },
+    {
+      "canonical": "Parity Bit",
+      "tier": "plankton",
+      "aliases": [
+        "checksum",
+        "check digit",
+        "luhn algorithm",
+        "isbn check digit"
+      ],
+      "detail": "Single extra bit or mod-10/mod-11 check digit detecting single-symbol errors!"
+    },
+    {
+      "canonical": "Hamming Code",
+      "tier": "too_clever",
+      "aliases": [
+        "hamming(7,4)",
+        "error-correcting code"
+      ],
+      "detail": "Adds just 3 parity bits to 4 data bits to locate and CORRECT any single-bit flip!"
+    },
+    {
+      "canonical": "Reed-Solomon Code",
+      "tier": "schooler",
+      "aliases": [
+        "reed-solomon",
+        "polynomial error correction"
+      ],
+      "detail": "Oversampling a polynomial over GF(2^m) — why scratched CDs, QR codes, and Voyager spacecraft survive data loss!"
+    },
+    {
+      "canonical": "Huffman Coding",
+      "tier": "plankton",
+      "aliases": [
+        "huffman tree",
+        "prefix-free code"
+      ],
+      "detail": "Optimal greedy binary tree giving shorter bitstrings to more frequent symbols!"
+    },
+    {
+      "canonical": "Morse Code",
+      "tier": "plankton",
+      "aliases": [
+        "dots and dashes"
+      ],
+      "detail": "Classic variable-length telegraph code assigning 'E' a single dot!"
+    },
+    {
+      "canonical": "Gray Code",
+      "tier": "too_clever",
+      "aliases": [
+        "reflected binary code"
+      ],
+      "detail": "Orders all 2^n binary strings so consecutive strings differ in EXACTLY one bit (Hamiltonian cycle on Q_n!)!"
+    },
+    {
+      "canonical": "Affine Cipher",
+      "tier": "too_clever",
+      "aliases": [
+        "ax + b mod 26"
+      ],
+      "detail": "E(x) = (ax + b) mod 26 with gcd(a, 26) = 1."
+    },
+    {
+      "canonical": "Golay Code",
+      "tier": "deep_cut",
+      "aliases": [
+        "binary golay code",
+        "g24"
+      ],
+      "detail": "Miraculous perfect (23, 12, 7) code correcting up to 3 bit errors — connected to the Mathieu group M_24 and Leech lattice!"
+    },
+    {
+      "canonical": "Rabin Cryptosystem",
+      "tier": "krillion",
+      "aliases": [
+        "squaring mod pq"
+      ],
+      "detail": "Encryption c = m² mod pq — provably as hard to break as integer factorization itself!"
+    },
+    {
+      "canonical": "BCH Code",
+      "tier": "rare",
+      "aliases": [
+        "bose-chaudhuri-hocquenghem code"
+      ],
+      "detail": "Cyclic polynomial error-correcting code generalizing Reed-Solomon over finite fields!"
+    },
+    {
+      "canonical": "LDPC Code",
+      "tier": "rare",
+      "aliases": [
+        "low-density parity-check code",
+        "gallager code"
+      ],
+      "detail": "Sparse bipartite-graph error-correcting code approaching the Shannon capacity limit (used in Wi-Fi & 5G!)!"
+    },
+    {
+      "canonical": "Feistel Network",
+      "tier": "schooler",
+      "aliases": [
+        "feistel cipher"
+      ],
+      "detail": "Reversible two-half symmetric block-cipher architecture powering DES — decryption uses the EXACT same circuit in reverse!"
+    },
+    {
+      "canonical": "ElGamal Cryptosystem",
+      "tier": "schooler",
+      "aliases": [
+        "elgamal"
+      ],
+      "detail": "Public-key encryption and signatures based on the discrete logarithm / Diffie-Hellman problem!"
+    },
+    {
+      "canonical": "Merkle–Hellman Knapsack Cryptosystem",
+      "tier": "deep_cut",
+      "aliases": [
+        "merkle hellman knapsack",
+        "merkle-hellman knapsack cryptosystem"
+      ],
+      "detail": "Early subset-sum public-key scheme famously broken in 1982 by Shamir using LLL lattice reduction!"
+    },
+    {
+      "canonical": "Blum Blum Shub (BBS PRNG)",
+      "tier": "deep_cut",
+      "aliases": [
+        "blum blum shub"
+      ],
+      "detail": "Cryptographically secure pseudorandom generator x_{n+1} = x_n² mod M based on quadratic residuosity!"
+    }
+  ]
+}

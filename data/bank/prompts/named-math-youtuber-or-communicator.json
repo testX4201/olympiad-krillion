@@ -1,0 +1,362 @@
+{
+  "id": "named-math-youtuber-or-communicator",
+  "title": "Name a famous math YouTuber, blogger, or popular math communicator",
+  "scopeNote": "Beloved math educators, YouTube channels, olympiad bloggers, and popular math writers (e.g. 3Blue1Brown, Numberphile, Evan Chen, Martin Gardner).",
+  "placeholder": "e.g. 3Blue1Brown, Numberphile, Evan Chen, Martin Gardner...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "3Blue1Brown",
+      "tier": "plankton",
+      "aliases": [
+        "grant sanderson",
+        "3b1b"
+      ],
+      "detail": "Grant Sanderson's iconic Manim-animated visual mathematics channel."
+    },
+    {
+      "canonical": "Numberphile",
+      "tier": "plankton",
+      "aliases": [
+        "brady haran"
+      ],
+      "detail": "Brady Haran's legendary YouTube channel featuring mathematicians on brown paper."
+    },
+    {
+      "canonical": "Evan Chen",
+      "tier": "plankton",
+      "aliases": [
+        "vEnhance",
+        "otis"
+      ],
+      "detail": "Olympiad coach, EGMO author, OTIS founder, and prolific math blogger."
+    },
+    {
+      "canonical": "Khan Academy",
+      "tier": "plankton",
+      "aliases": [
+        "sal khan"
+      ],
+      "detail": "Sal Khan's free global math education platform."
+    },
+    {
+      "canonical": "Veritasium",
+      "tier": "plankton",
+      "aliases": [
+        "derek muller"
+      ],
+      "detail": "Science & math explainer channel (Collatz, Gödel, imaginary numbers, chaos)."
+    },
+    {
+      "canonical": "Vsauce",
+      "tier": "plankton",
+      "aliases": [
+        "michael stevens"
+      ],
+      "detail": "Michael Stevens's mind-bending math/philosophy videos (Banach-Tarski, supertasks)."
+    },
+    {
+      "canonical": "Stand-up Maths",
+      "tier": "too_clever",
+      "aliases": [
+        "matt parker"
+      ],
+      "detail": "Matt Parker — 'stand-up mathematician' and author of Humble Pi."
+    },
+    {
+      "canonical": "BlackPenRedPen",
+      "tier": "too_clever",
+      "aliases": [
+        "steve chow",
+        "bprp"
+      ],
+      "detail": "Calculus, integration marathons, and infectious enthusiasm with black and red markers."
+    },
+    {
+      "canonical": "Mathologer",
+      "tier": "too_clever",
+      "aliases": [
+        "burkard polster"
+      ],
+      "detail": "Monash University's Burkard Polster — deep visual proofs of Ramanujan, cubics, and juggling."
+    },
+    {
+      "canonical": "Martin Gardner",
+      "tier": "too_clever",
+      "aliases": [
+        "mathematical games"
+      ],
+      "detail": "Legendary Scientific American 'Mathematical Games' columnist who inspired generations of mathematicians."
+    },
+    {
+      "canonical": "Terence Tao",
+      "tier": "plankton",
+      "aliases": [
+        "what's new blog"
+      ],
+      "detail": "Fields Medalist and author of the famous 'What's New' math blog."
+    },
+    {
+      "canonical": "Vi Hart",
+      "tier": "too_clever",
+      "aliases": [
+        "vihart"
+      ],
+      "detail": "Doodling in Math Class, hexaflexagons, and Fibonacci spirals."
+    },
+    {
+      "canonical": "MindYourDecisions",
+      "tier": "too_clever",
+      "aliases": [
+        "presh talwalkar"
+      ],
+      "detail": "Viral math riddles, olympiad quickies, and game theory puzzles."
+    },
+    {
+      "canonical": "Michael Penn",
+      "tier": "too_clever",
+      "aliases": [
+        "michael penn math"
+      ],
+      "detail": "Daily chalkboard videos on Putnam, IMO, number theory, and integrals."
+    },
+    {
+      "canonical": "Eddie Woo",
+      "tier": "too_clever",
+      "aliases": [
+        "wootube"
+      ],
+      "detail": "Australia's beloved high-school math teacher and WooTube creator."
+    },
+    {
+      "canonical": "Po-Shen Loh",
+      "tier": "too_clever",
+      "aliases": [
+        "expii"
+      ],
+      "detail": "Former US IMO head coach, CMU professor, and creator of the symmetric quadratic method."
+    },
+    {
+      "canonical": "Richard Rusczyk",
+      "tier": "schooler",
+      "aliases": [
+        "aops founder"
+      ],
+      "detail": "Founder of Art of Problem Solving (AoPS) and co-author of the AoPS textbook series."
+    },
+    {
+      "canonical": "Quanta Magazine",
+      "tier": "too_clever",
+      "aliases": [
+        "quanta"
+      ],
+      "detail": "Premier magazine covering breakthroughs in modern mathematics and theoretical CS."
+    },
+    {
+      "canonical": "Hannah Fry",
+      "tier": "schooler",
+      "aliases": [
+        "fry"
+      ],
+      "detail": "UCL/Cambridge mathematician, author, and Numberphile regular."
+    },
+    {
+      "canonical": "Steven Strogatz",
+      "tier": "schooler",
+      "aliases": [
+        "strogatz"
+      ],
+      "detail": "Cornell mathematician, Joy of x / Infinite Powers author, and Quanta podcast host."
+    },
+    {
+      "canonical": "The Organic Chemistry Tutor",
+      "tier": "plankton",
+      "aliases": [
+        "organic chemistry tutor"
+      ],
+      "detail": "Calm late-night savior of high-school and college math students everywhere."
+    },
+    {
+      "canonical": "SyberMath",
+      "tier": "schooler",
+      "aliases": [
+        "syber math"
+      ],
+      "detail": "Daily algebra, functional equation, and olympiad-style problem videos."
+    },
+    {
+      "canonical": "James Grime",
+      "tier": "schooler",
+      "aliases": [
+        "singingbanana"
+      ],
+      "detail": "Numberphile regular and creator of SingingBanana (non-transitive Grime dice!)."
+    },
+    {
+      "canonical": "Jordan Ellenberg",
+      "tier": "schooler",
+      "aliases": [
+        "how not to be wrong"
+      ],
+      "detail": "Author of 'How Not to Be Wrong' and 'Shape'."
+    },
+    {
+      "canonical": "Timothy Gowers",
+      "tier": "schooler",
+      "aliases": [
+        "gowers's weblog"
+      ],
+      "detail": "Fields Medalist, Polymath Project founder, and author of 'Mathematics: A Very Short Introduction'."
+    },
+    {
+      "canonical": "Tom Rocks Maths",
+      "tier": "rare",
+      "aliases": [
+        "tom crawford"
+      ],
+      "detail": "Oxford mathematician Tom Crawford's outreach channel."
+    },
+    {
+      "canonical": "Zach Star",
+      "tier": "schooler",
+      "aliases": [
+        "zach star math"
+      ],
+      "detail": "Applied math, engineering, and visual intuition videos."
+    },
+    {
+      "canonical": "Flammable Maths",
+      "tier": "rare",
+      "aliases": [
+        "papa flammy"
+      ],
+      "detail": "Chaotic German math memes, integrals, and physics humor."
+    },
+    {
+      "canonical": "Welch Labs",
+      "tier": "rare",
+      "aliases": [
+        "stephen welch"
+      ],
+      "detail": "Cinematic visual series on imaginary numbers and neural networks."
+    },
+    {
+      "canonical": "Ian Stewart",
+      "tier": "rare",
+      "aliases": [
+        "ian stewart math"
+      ],
+      "detail": "Prolific British popular math author (Does God Play Dice?, 17 Equations That Changed the World)."
+    },
+    {
+      "canonical": "Alex Bellos",
+      "tier": "rare",
+      "aliases": [
+        "alex's adventures in numberland"
+      ],
+      "detail": "Guardian puzzle columnist and author of 'Alex's Adventures in Numberland'."
+    },
+    {
+      "canonical": "Marcus du Sautoy",
+      "tier": "rare",
+      "aliases": [
+        "music of the primes"
+      ],
+      "detail": "Oxford Simonyi Professor and author of 'The Music of the Primes'."
+    },
+    {
+      "canonical": "Ben Sparks",
+      "tier": "deep_cut",
+      "aliases": [
+        "ben sparks math"
+      ],
+      "detail": "Numberphile regular famous for GeoGebra demos of the Mandelbrot set and musical math."
+    },
+    {
+      "canonical": "Professor Leonard",
+      "tier": "schooler",
+      "aliases": [
+        "prof leonard"
+      ],
+      "detail": "Full-length whiteboard calculus lectures beloved by students worldwide."
+    },
+    {
+      "canonical": "Aleph 0",
+      "tier": "deep_cut",
+      "aliases": [
+        "aleph zero"
+      ],
+      "detail": "Clean animated explainers on p-adics, category theory, and analysis."
+    },
+    {
+      "canonical": "Dr. Trefor Bazett",
+      "tier": "deep_cut",
+      "aliases": [
+        "trefor bazett"
+      ],
+      "detail": "University of Victoria professor making crisp linear algebra, discrete math, and calculus videos."
+    },
+    {
+      "canonical": "Paul Lockhart",
+      "tier": "krillion",
+      "aliases": [
+        "a mathematician's lament"
+      ],
+      "detail": "Author of the iconic essay 'A Mathematician's Lament' comparing math to music and art."
+    },
+    {
+      "canonical": "William Dunham",
+      "tier": "krillion",
+      "aliases": [
+        "journey through genius"
+      ],
+      "detail": "Historian of mathematics and author of 'Journey Through Genius' and 'Euler: The Master of Us All'."
+    },
+    {
+      "canonical": "Tadashi Tokieda",
+      "tier": "krillion",
+      "aliases": [
+        "tokieda"
+      ],
+      "detail": "Stanford mathematician famous for mind-blowing tabletop math-physics toys on Numberphile!"
+    },
+    {
+      "canonical": "Ben Orlin (Math with Bad Drawings)",
+      "tier": "too_clever",
+      "aliases": [
+        "ben orlin",
+        "math with bad drawings"
+      ],
+      "detail": "Beloved math teacher, cartoonist, and author of 'Math with Bad Drawings' & 'Change Is the Only Constant'!"
+    },
+    {
+      "canonical": "James Tanton (Exploding Dots / Global Math Project)",
+      "tier": "too_clever",
+      "aliases": [
+        "james tanton",
+        "exploding dots"
+      ],
+      "detail": "MAA Mathematician-at-Large famous for Exploding Dots and joyous school/olympiad problem solving!"
+    },
+    {
+      "canonical": "Tanya Khovanova",
+      "tier": "schooler",
+      "aliases": [
+        "khovanova"
+      ],
+      "detail": "MIT PRIMES head mentor, former IMO medalist, and prolific math-puzzle blogger!"
+    },
+    {
+      "canonical": "Alexander Bogomolny (Cut-the-Knot)",
+      "tier": "schooler",
+      "aliases": [
+        "alexander bogomolny",
+        "cut the knot",
+        "cut-the-knot"
+      ],
+      "detail": "Creator of Cut-the-Knot.org, housing over 100 proofs of the Pythagorean theorem and thousands of geometry gems!"
+    }
+  ]
+}

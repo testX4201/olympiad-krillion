@@ -1,0 +1,81 @@
+{
+  "id": "num-seventy-two-divisors",
+  "title": "Write down a positive integer with exactly 72 positive divisors",
+  "scopeNote": "Smallest is 10080 = 2⁵ × 3² × 5 × 7 (the EXACT number of minutes in one week: 7 × 24 × 60!)!",
+  "placeholder": "e.g. 10080, 15840, 16800, 18720, 22176...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "seventy_two_divisors",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "n ≤ 25000 (10080 = minutes in a week!, 15840, 16800, 18720, 22176)",
+    "too_clever": "25001..100000",
+    "schooler": "100001..1000000",
+    "rare": "1000001..10000000",
+    "deep_cut": "10000001..200000000",
+    "krillion": "n > 200000000"
+  },
+  "answers": [
+    {
+      "canonical": "10080",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ × 3² × 5 × 7 (exact minutes in one week — smallest integer with 72 divisors!)."
+    },
+    {
+      "canonical": "15840",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ × 3² × 5 × 11."
+    },
+    {
+      "canonical": "18720",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ × 3² × 5 × 13 (6×3×2×2 = 72!)."
+    },
+    {
+      "canonical": "16800",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ × 3 × 5² × 7 (6×2×3×2 = 72!)."
+    },
+    {
+      "canonical": "22176",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁵ × 3² × 7 × 11."
+    },
+    {
+      "canonical": "34020",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "2² × 3⁵ × 5 × 7 (3×6×2×2 = 72!)."
+    },
+    {
+      "canonical": "497664",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "2¹¹ × 3⁵."
+    },
+    {
+      "canonical": "1966080",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "2¹⁷ × 3 × 5."
+    },
+    {
+      "canonical": "75497472",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2²³ × 3²."
+    },
+    {
+      "canonical": "103079215104",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "2³⁵ × 3 (36 × 2 = 72 divisors!)."
+    }
+  ]
+}

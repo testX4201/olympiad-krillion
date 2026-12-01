@@ -1,0 +1,40 @@
+[
+  {
+    "canonical": "Modular Arithmetic",
+    "tier": "plankton",
+    "aliases": [
+      "mod",
+      "congruences",
+      "working modulo n"
+    ],
+    "detail": "Reducing an integer problem modulo a well-chosen m to rule out solutions or find invariants.",
+    "source": "https://en.wikipedia.org/wiki/Modular_arithmetic"
+  },
+  {
+    "canonical": "Without Loss of Generality",
+    "tier": "plankton",
+    "aliases": [
+      "wlog"
+    ],
+    "detail": "Assume a symmetry-breaking ordering (e.g. a ≤ b ≤ c) without losing generality.",
+    "source": "https://artofproblemsolving.com/wiki/index.php/Without_loss_of_generality"
+  },
+  {
+    "canonical": "Angle Chasing",
+    "tier": "plankton",
+    "aliases": [
+      "angle chase"
+    ],
+    "detail": "Systematically tracking equal and supplementary angles around cyclic quads and triangles.",
+    "source": "https://artofproblemsolving.com/wiki/index.php/Angle_chasing"
+  },
+  {
+    "canonical": "Power of a Point",
+    "tier": "plankton",
+    "aliases": [
+      "pop"
+    ],
+    "detail": "Using PA · PB = PC · PD = PT² to prove concyclicity, tangency, or length identities.",
+    "source": "https://artofproblemsolving.com/wiki/index.php/Power_of_a_Point_Theorem"
+  }
+]

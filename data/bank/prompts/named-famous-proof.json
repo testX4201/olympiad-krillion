@@ -1,0 +1,369 @@
+{
+  "id": "named-famous-proof",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a famous specific proof in the history of mathematics",
+  "scopeNote": "Iconic named proofs (Euclid's proof of infinite primes, Cantor's diagonal argument, Wiles's proof of FLT, Furstenberg's topological proof, etc.).",
+  "placeholder": "e.g. Cantor's diagonal argument or Euclid's proof",
+  "matchMode": "text",
+  "sourceLabel": "Proofs from THE BOOK",
+  "answers": [
+    {
+      "canonical": "Euclid's Proof of Infinite Primes",
+      "tier": "plankton",
+      "detail": "Consider p_1 p_2 ... p_k + 1 (~300 BCE).",
+      "aliases": [
+        "Euclid's proof",
+        "Infinitude of primes",
+        "Euclid's proof of infinitely many primes",
+        "euclids proof of inf primes",
+        "euclid's proof of inf primes"
+      ]
+    },
+    {
+      "canonical": "Cantor's Diagonal Argument",
+      "tier": "plankton",
+      "detail": "Proves the real numbers are uncountable by flipping diagonal digits.",
+      "aliases": [
+        "Diagonalization",
+        "Cantor's diagonalization",
+        "Cantor's proof of uncountability of the reals"
+      ]
+    },
+    {
+      "canonical": "Irrationality of sqrt(2)",
+      "tier": "plankton",
+      "detail": "Classic Pythagorean proof by infinite descent / parity contradiction.",
+      "aliases": [
+        "Proof that sqrt(2) is irrational",
+        "Pythagoras's proof of irrationality of sqrt(2)",
+        "Pythagorean proof of irrationality of sqrt(2)",
+        "hippasus proof sqrt2 is irrational",
+        "hippasus proof",
+        "hippasus sqrt2 irrational proof"
+      ]
+    },
+    {
+      "canonical": "Königsberg Bridges Proof",
+      "tier": "too_clever",
+      "detail": "Euler's 1736 birth of graph theory via odd vertex degrees.",
+      "aliases": [
+        "Konigsberg bridges",
+        "Euler's Konigsberg proof",
+        "euler's proof of infinitely many primes"
+      ]
+    },
+    {
+      "canonical": "Wiles's Proof of Fermat's Last Theorem",
+      "tier": "too_clever",
+      "detail": "1995 proof via modularity of semistable elliptic curves.",
+      "aliases": [
+        "Wiles's proof",
+        "Proof of Fermat's Last Theorem",
+        "wiles proof of flt",
+        "wiles's proof of flt"
+      ]
+    },
+    {
+      "canonical": "Four Color Theorem Proof",
+      "tier": "too_clever",
+      "detail": "Appel & Haken (1976): first major computer-assisted proof.",
+      "aliases": [
+        "Appel-Haken proof"
+      ]
+    },
+    {
+      "canonical": "Garfield's Proof of Pythagoras",
+      "tier": "schooler",
+      "detail": "US President James Garfield's 1876 trapezoid-area proof of the Pythagorean theorem.",
+      "aliases": [
+        "Garfield's proof"
+      ]
+    },
+    {
+      "canonical": "Bhaskara's Proof of Pythagoras",
+      "tier": "schooler",
+      "detail": "Classic 4-triangle square dissection ('Behold!').",
+      "aliases": [
+        "Bhaskara's proof"
+      ]
+    },
+    {
+      "canonical": "Perelman's Proof of Poincaré",
+      "tier": "schooler",
+      "detail": "2003 proof of the Poincaré & Geometrization conjectures via Ricci flow with surgery.",
+      "aliases": [
+        "Perelman's proof",
+        "perelman's proof of poincaré conjecture",
+        "ricci flow with surgery"
+      ]
+    },
+    {
+      "canonical": "Erdős's Proof of Ramsey Lower Bound",
+      "tier": "schooler",
+      "detail": "1947 birth of the probabilistic method: R(k, k) > 2^{k/2}.",
+      "aliases": [
+        "Probabilistic proof of Ramsey"
+      ]
+    },
+    {
+      "canonical": "Euler's Proof of Infinite Primes",
+      "tier": "rare",
+      "detail": "Divergence of sum 1/p via the Euler product of the harmonic series.",
+      "aliases": [
+        "euler's proof of infinitude of primes",
+        "euler product proof"
+      ]
+    },
+    {
+      "canonical": "Furstenberg's Proof of Infinite Primes",
+      "tier": "rare",
+      "detail": "1955 one-paragraph topological proof using arithmetic progressions as a basis.",
+      "aliases": [
+        "Furstenberg's proof",
+        "Furstenberg's topological proof of infinitely many primes",
+        "Furstenberg's topological proof",
+        "furstenberg's topological proof of infinite primes",
+        "furstenberg proof",
+        "furstenbergs topological proof of inf primes",
+        "furstenbergs topological proof of infinite primes"
+      ]
+    },
+    {
+      "canonical": "Zagier's One-Sentence Proof",
+      "tier": "rare",
+      "detail": "1990 involution proof of Fermat's theorem on sums of two squares.",
+      "aliases": [
+        "Zagier's proof"
+      ]
+    },
+    {
+      "canonical": "Niven's Proof of Irrationality of pi",
+      "tier": "rare",
+      "detail": "1947 elementary one-page calculus proof that pi is irrational.",
+      "aliases": [
+        "Niven's proof",
+        "niven's proof that pi is irrational"
+      ]
+    },
+    {
+      "canonical": "Turing's Proof of the Halting Problem",
+      "tier": "rare",
+      "detail": "1936 self-referential diagonalization proving undecidability of halting.",
+      "aliases": [
+        "Halting problem proof",
+        "turing's proof of the undecidability of the halting problem",
+        "turing halting problem proof"
+      ]
+    },
+    {
+      "canonical": "Erdős's Proof of Bertrand's Postulate",
+      "tier": "deep_cut",
+      "detail": "1932 elementary binomial-coefficient proof published when Erdős was 19.",
+      "aliases": [
+        "Bertrand's postulate proof"
+      ]
+    },
+    {
+      "canonical": "Apéry's Proof of Irrationality of zeta(3)",
+      "tier": "deep_cut",
+      "detail": "1978 stunningly fast rational approximation proving zeta(3) is irrational.",
+      "aliases": [
+        "Apery's proof"
+      ]
+    },
+    {
+      "canonical": "Viazovska's E8 Sphere Packing Proof",
+      "tier": "deep_cut",
+      "detail": "2016 modular-forms magic function solving 8D sphere packing.",
+      "aliases": [
+        "Viazovska's proof"
+      ]
+    },
+    {
+      "canonical": "Kelly's Proof of Sylvester-Gallai",
+      "tier": "deep_cut",
+      "detail": "Minimal point-line distance extremal proof of the Sylvester-Gallai theorem."
+    },
+    {
+      "canonical": "Brouwer Fixed-Point via Sperner's Lemma",
+      "tier": "krillion",
+      "detail": "Combinatorial triangulation proof of Brouwer's fixed-point theorem.",
+      "aliases": [
+        "Sperner proof of Brouwer"
+      ]
+    },
+    {
+      "canonical": "Kneser's Conjecture via Borsuk-Ulam",
+      "tier": "krillion",
+      "detail": "Lovász's 1978 topological combinatorics breakthrough.",
+      "aliases": [
+        "Lovasz's proof of Kneser"
+      ]
+    },
+    {
+      "canonical": "Dehn's Proof of Hilbert's Third Problem",
+      "tier": "krillion",
+      "detail": "1900 Dehn invariant proving a regular tetrahedron is not equidecomposable to a cube.",
+      "aliases": [
+        "Dehn invariant proof"
+      ]
+    },
+    {
+      "canonical": "Euler's Proof of the Basel Problem",
+      "tier": "too_clever",
+      "detail": "Euler's 1735 infinite product of sin(x)/x proving sum 1/n^2 = pi^2/6.",
+      "aliases": [
+        "Basel problem proof",
+        "eulers basel proof",
+        "euler's basel proof"
+      ]
+    },
+    {
+      "canonical": "Gauss's Proof of Quadratic Reciprocity",
+      "tier": "schooler",
+      "detail": "Gauss published 8 distinct proofs of his 'golden theorem'.",
+      "aliases": [
+        "Quadratic reciprocity proof"
+      ]
+    },
+    {
+      "canonical": "Gödel's Incompleteness Proof",
+      "tier": "too_clever",
+      "detail": "1931 Gödel numbering & self-referential sentence G proving incompleteness."
+    },
+    {
+      "canonical": "Euler's Proof of the Polyhedron Formula",
+      "tier": "schooler",
+      "detail": "Cauchy/Euler planar-graph triangulation proof of V - E + F = 2.",
+      "aliases": [
+        "Polyhedron formula proof",
+        "Euler polyhedron proof"
+      ]
+    },
+    {
+      "canonical": "Hales's Proof of the Kepler Conjecture",
+      "tier": "deep_cut",
+      "detail": "1998 computer-verified proof (later Flyspeck-formalized in 2014) of optimal 3D sphere packing.",
+      "aliases": [
+        "Kepler conjecture proof",
+        "Hales's proof"
+      ]
+    },
+    {
+      "canonical": "Gauss's Proof of FTA",
+      "tier": "schooler",
+      "aliases": [
+        "gauss's proof of fundamental theorem of algebra",
+        "gauss fundamental theorem of algebra",
+        "gauss's first proof of the fundamental theorem of algebra",
+        "gauss fundamental theorem of algebra proof"
+      ],
+      "detail": "Gauss's 1799 dissertation proving every nonconstant complex polynomial has a root."
+    },
+    {
+      "canonical": "Lindemann's Transcendence of π",
+      "tier": "rare",
+      "aliases": [
+        "lindemann's proof of pi's transcendence",
+        "lindemann-weierstrass proof",
+        "lindemann-weierstrass proof of the transcendence of pi",
+        "lindemann's proof that pi is transcendental"
+      ],
+      "detail": "1882 proof that π is transcendental, settling squaring the circle forever."
+    },
+    {
+      "canonical": "Appel-Haken Four Color Proof",
+      "tier": "too_clever",
+      "aliases": [
+        "appel-haken proof of four color theorem",
+        "four color computer proof"
+      ],
+      "detail": "1976 first major computer-assisted proof, checking 1,936 reducible configurations."
+    },
+    {
+      "canonical": "Euler's Solution to the Basel Problem",
+      "tier": "plankton",
+      "aliases": [
+        "euler basel problem proof"
+      ],
+      "detail": "Expanding sin(x)/x as an infinite product to prove ∑ 1/n² = π²/6!"
+    },
+    {
+      "canonical": "Lindemann's Proof that π Is Transcendental",
+      "tier": "too_clever",
+      "aliases": [
+        "lindemann's proof",
+        "transcendence of pi"
+      ],
+      "detail": "1882 proof settling the 2,000-year-old problem of squaring the circle!"
+    },
+    {
+      "canonical": "Appel-Haken Proof of the Four Color Theorem",
+      "tier": "plankton",
+      "detail": "1976 landmark first major computer-assisted mathematical proof (1,834 reducible configurations)!"
+    },
+    {
+      "canonical": "Perelman's Proof of the Poincaré Conjecture",
+      "tier": "plankton",
+      "aliases": [
+        "poincare conjecture proof",
+        "perelmans poincare proof",
+        "perelman's poincare proof"
+      ],
+      "detail": "Ricci flow with surgery settling the only solved Clay Millennium Prize Problem (2003)!"
+    },
+    {
+      "canonical": "Gauss's Proof of the Fundamental Theorem of Algebra",
+      "tier": "too_clever",
+      "aliases": [
+        "fundamental theorem of algebra proof"
+      ],
+      "detail": "Gauss's 1799 doctoral dissertation proving every nonconstant complex polynomial has a root!"
+    },
+    {
+      "canonical": "Euclid's Proof of the Pythagorean Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "euclids proof of pythagoras",
+        "windmill proof",
+        "bride's chair proof"
+      ],
+      "detail": "Euclid Book I, Prop. 47 — the iconic 'windmill' area-shearing proof!"
+    },
+    {
+      "canonical": "Abel-Ruffini Proof (Unsolvability of the Quintic)",
+      "tier": "too_clever",
+      "aliases": [
+        "abel-ruffini proof",
+        "unsolvability of the quintic"
+      ],
+      "detail": "No general radical formula exists for degree ≥ 5 polynomials because S₅ is not solvable!"
+    },
+    {
+      "canonical": "Gödel's Incompleteness Theorem Proof",
+      "tier": "plankton",
+      "aliases": [
+        "godel incompleteness proof",
+        "godel numbering proof"
+      ],
+      "detail": "1931 Gödel-numbering diagonalization proving no consistent strong system can prove all arithmetic truths!"
+    },
+    {
+      "canonical": "Euler's Proof of Infinitely Many Primes (Harmonic Series)",
+      "tier": "too_clever",
+      "detail": "Showing ∑ 1/p diverges via the Euler product of the harmonic series!"
+    },
+    {
+      "canonical": "Niven's One-Page Proof That π Is Irrational",
+      "tier": "too_clever",
+      "detail": "Ivan Niven's 1947 one-page calculus integration-by-parts proof!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "conjecture",
+    "problem",
+    "proof"
+  ]
+}

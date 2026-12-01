@@ -1,0 +1,470 @@
+{
+  "id": "named-classic-contest-exam-strategy",
+  "title": "Name a classic exam-day strategy or tactic for math competitions",
+  "scopeNote": "Contest tactics for AMC/AIME/USAMO/IMO (e.g. Skip and Come Back, Read All Problems First, Plug In Choices, Draw a Big Diagram, Try Small Cases, Work Backwards).",
+  "placeholder": "e.g. Skip and Come Back, Plug In Choices, Try Small Cases, Work Backwards...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Skip and Come Back",
+      "tier": "plankton",
+      "aliases": [
+        "skip hard problems",
+        "triage",
+        "move on when stuck",
+        "skip and come back",
+        "skip n come back",
+        "skp n come back"
+      ],
+      "detail": "Never sink 20 minutes into AMC #14 when #16–#20 are sitting there waiting!"
+    },
+    {
+      "canonical": "Read All Problems First",
+      "tier": "plankton",
+      "aliases": [
+        "scan the paper",
+        "read all 3 problems",
+        "read all problems first",
+        "read all probs first",
+        "write down givens"
+      ],
+      "detail": "On a 4.5-hour olympiad, read P1, P2, P3 first so your subconscious chews on P2/P3 while you write up P1!"
+    },
+    {
+      "canonical": "Try Small Cases First",
+      "tier": "plankton",
+      "aliases": [
+        "small cases",
+        "test n=1 2 3",
+        "try small cases",
+        "test simple numbers",
+        "test simple nums",
+        "plug in small numbers"
+      ],
+      "detail": "Compute n = 1, 2, 3, 4 by hand to spot the pattern before trying a general proof!"
+    },
+    {
+      "canonical": "Work Backwards",
+      "tier": "plankton",
+      "aliases": [
+        "reverse engineer",
+        "start from the goal"
+      ],
+      "detail": "Rewrite what you Want To Show into simpler equivalent statements until it meets the hypotheses!"
+    },
+    {
+      "canonical": "Draw a Big Accurate Diagram",
+      "tier": "plankton",
+      "aliases": [
+        "draw a diagram",
+        "big diagram",
+        "use compass and ruler",
+        "draw a big diagram"
+      ],
+      "detail": "A huge, neat compass-and-straightedge drawing reveals hidden collinearities and cyclic quads instantly!"
+    },
+    {
+      "canonical": "Plug In Answer Choices",
+      "tier": "plankton",
+      "aliases": [
+        "backsolve",
+        "test the choices",
+        "eliminate choices",
+        "process of elimination",
+        "plug in choices",
+        "eliminate answer choices",
+        "eliminate ans choices"
+      ],
+      "detail": "AMC multiple-choice superpower: plug in (C) or eliminate impossible parity/magnitude options!"
+    },
+    {
+      "canonical": "Guess and Check",
+      "tier": "plankton",
+      "aliases": [
+        "trial and error",
+        "guess and induct"
+      ],
+      "detail": "Guess the closed form from small cases, then prove it cleanly by induction!"
+    },
+    {
+      "canonical": "Check Your Work",
+      "tier": "plankton",
+      "aliases": [
+        "double check",
+        "check arithmetic",
+        "verify answer"
+      ],
+      "detail": "Re-derive easy problems by a SECOND independent method to eliminate silly arithmetic mistakes!"
+    },
+    {
+      "canonical": "Budget Your Time",
+      "tier": "plankton",
+      "aliases": [
+        "time management",
+        "pacing",
+        "watch the clock"
+      ],
+      "detail": "Reserve the last 30–45 minutes of an olympiad strictly for clean, airtight writeups!"
+    },
+    {
+      "canonical": "Don't Guess Randomly on AMC",
+      "tier": "plankton",
+      "aliases": [
+        "leave blank on amc",
+        "1.5 points for blank"
+      ],
+      "detail": "AMC 10/12 gives 1.5 points for a blank vs 6 for right — only guess if you can eliminate at least 1–2 choices!"
+    },
+    {
+      "canonical": "Look for Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "use symmetry",
+        "wlog"
+      ],
+      "detail": "Symmetry collapses variables and halves the casework immediately."
+    },
+    {
+      "canonical": "Look for Invariants",
+      "tier": "too_clever",
+      "aliases": [
+        "find an invariant",
+        "check parity"
+      ],
+      "detail": "In any 'is it possible?' combo problem, immediately hunt for a quantity that never changes (or only decreases)!"
+    },
+    {
+      "canonical": "Switch Approaches When Stuck",
+      "tier": "too_clever",
+      "aliases": [
+        "switch from synthetic to bash",
+        "try another method"
+      ],
+      "detail": "If synthetic geo stalls after 45 minutes, pivot to complex/bary/trig bash (or vice versa)!"
+    },
+    {
+      "canonical": "Write Down Partial Progress",
+      "tier": "too_clever",
+      "aliases": [
+        "claim 1 claim 2",
+        "partial credit",
+        "modularize proof"
+      ],
+      "detail": "Clearly box intermediate lemmas so coordinators can award 1–4 partial points even without a full solve!"
+    },
+    {
+      "canonical": "Test Special Cases",
+      "tier": "plankton",
+      "aliases": [
+        "plug in equilateral triangle",
+        "set x = 0",
+        "degenerate case",
+        "check special cases",
+        "substitute simple numbers"
+      ],
+      "detail": "On AMC/AIME, if the answer doesn't depend on the triangle's shape, make it equilateral or a 3-4-5 right triangle!"
+    },
+    {
+      "canonical": "Re-Read the Question",
+      "tier": "plankton",
+      "aliases": [
+        "reread carefully",
+        "check what is asked"
+      ],
+      "detail": "Did AIME ask for m + n, 100a + b, or the remainder mod 1000? Re-read the final sentence!"
+    },
+    {
+      "canonical": "Estimate Numerically",
+      "tier": "plankton",
+      "aliases": [
+        "ballpark estimate",
+        "order of magnitude",
+        "estimate the answer"
+      ],
+      "detail": "Rough mental estimation catches off-by-10× or sign errors before you bubble your answer!"
+    },
+    {
+      "canonical": "Take a Short Reset Break",
+      "tier": "too_clever",
+      "aliases": [
+        "take a break",
+        "walk to bathroom",
+        "reset brain"
+      ],
+      "detail": "Stepping away for 2 minutes breaks tunnel vision on a stuck olympiad problem!"
+    },
+    {
+      "canonical": "Solve P1 and P4 Cleanly First",
+      "tier": "too_clever",
+      "aliases": [
+        "lock in p1 and p4",
+        "secure easy problems first",
+        "do easy ones first",
+        "easy ones first"
+      ],
+      "detail": "Classic IMO/USAMO rule: two spotless 7s on P1/P4 beat four messy half-baked attempts!"
+    },
+    {
+      "canonical": "Box Your Final Answer",
+      "tier": "plankton",
+      "aliases": [
+        "highlight answer",
+        "clean writeup"
+      ],
+      "detail": "Make your final answer and proof structure effortless for graders to read."
+    },
+    {
+      "canonical": "Coordinate / Complex Bash as Backup",
+      "tier": "too_clever",
+      "aliases": [
+        "bash it",
+        "trig bash",
+        "bary bash"
+      ],
+      "detail": "Keep a reliable computational sledgehammer ready when synthetic insight won't come!"
+    },
+    {
+      "canonical": "Never Erase Working Until Replaced",
+      "tier": "too_clever",
+      "aliases": [
+        "cross out neatly",
+        "keep scratch work"
+      ],
+      "detail": "Scratching a clean line through dead ends preserves useful calculations you might revisit!"
+    },
+    {
+      "canonical": "Check Units and Dimensions",
+      "tier": "plankton",
+      "aliases": [
+        "dimensional analysis",
+        "homogeneity check"
+      ],
+      "detail": "Area formulas must have degree 2, volumes degree 3 — eliminates wrong AMC options on sight!"
+    },
+    {
+      "canonical": "Bubble Sheet Check",
+      "tier": "plankton",
+      "aliases": [
+        "check bubbling",
+        "grid in carefully"
+      ],
+      "detail": "Verify you didn't shift a row on the AMC Scantron or drop a leading zero on AIME (042, not 420)!"
+    },
+    {
+      "canonical": "Check Edge Cases",
+      "tier": "plankton",
+      "aliases": [
+        "boundary cases",
+        "check n=1"
+      ],
+      "detail": "Verify your proof doesn't secretly fail for n = 1, p = 2, or collinear points!"
+    },
+    {
+      "canonical": "Translate to Graph Theory",
+      "tier": "schooler",
+      "aliases": [
+        "model as a graph",
+        "reformulate"
+      ],
+      "detail": "Turn friendships, tournaments, or grid moves into vertices and edges to unlock standard graph theorems!"
+    },
+    {
+      "canonical": "Simplify the Problem",
+      "tier": "plankton",
+      "aliases": [
+        "solve a simpler version",
+        "drop a constraint"
+      ],
+      "detail": "Drop one constraint or shrink 3D to 2D to understand the core mechanism first (Pólya's rule!)!"
+    },
+    {
+      "canonical": "Look for a Bijection",
+      "tier": "schooler",
+      "aliases": [
+        "double counting",
+        "count two ways"
+      ],
+      "detail": "When a combo sum looks ugly, ask what discrete set BOTH sides count!"
+    },
+    {
+      "canonical": "Leave Time for Proof Checking",
+      "tier": "too_clever",
+      "aliases": [
+        "proofread solution",
+        "check gaps"
+      ],
+      "detail": "Re-read your own olympiad solution like a hostile IMO coordinator hunting for a 1-point gap!"
+    },
+    {
+      "canonical": "Fake-Solve Audit",
+      "tier": "rare",
+      "aliases": [
+        "check for fake solve",
+        "verify every implication"
+      ],
+      "detail": "Before celebrating a 'solve', check every 'obviously' and 'clearly' — that's where fake solves hide!"
+    },
+    {
+      "canonical": "Problem Selection by Subject Strength",
+      "tier": "deep_cut",
+      "aliases": [
+        "play to strengths",
+        "p2 vs p3 choice"
+      ],
+      "detail": "After finishing P1/P4, pick P2 vs P3 based on whether you're stronger at A/C/G/N rather than problem number alone!"
+    },
+    {
+      "canonical": "Coordination-Proof Writeup",
+      "tier": "krillion",
+      "aliases": [
+        "write for coordinators",
+        "explicit case split"
+      ],
+      "detail": "Explicitly state every degenerate case, configuration, and direction of 'iff' so your team leader can defend a full 7/7 at IMO Coordination!"
+    },
+    {
+      "canonical": "Look for Patterns",
+      "tier": "plankton",
+      "aliases": [
+        "pattern finding",
+        "small cases and patterns"
+      ],
+      "detail": "Computing n = 1, 2, 3, 4 by hand to spot the hidden formula or invariant!"
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "extremal",
+        "choose the extreme",
+        "test edge cases",
+        "edge cases"
+      ],
+      "detail": "Pick the largest, smallest, or closest object in the configuration!"
+    },
+    {
+      "canonical": "Invariants & Monovariants",
+      "tier": "too_clever",
+      "aliases": [
+        "invariants",
+        "invariant",
+        "monovariant"
+      ],
+      "detail": "Track a quantity that stays constant (or strictly decreases) under every move!"
+    },
+    {
+      "canonical": "Manage Your Time",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Don't burn 2 hours on P2 when P1 is still unfinished — allocate time deliberately!"
+    },
+    {
+      "canonical": "Don't Get Stuck (Move On & Return)",
+      "tier": "plankton",
+      "aliases": [
+        "don't get stuck",
+        "dont get stuck",
+        "skip and return"
+      ],
+      "detail": "Golden contest rule: never burn 40 minutes on one stubborner problem while easy points sit untouched!"
+    },
+    {
+      "canonical": "Test Extreme & Boundary Cases",
+      "tier": "plankton",
+      "aliases": [
+        "test extreme cases",
+        "extreme cases"
+      ],
+      "detail": "Push variables to 0, 1, or ∞ to immediately spot the right bound or counterexample!"
+    },
+    {
+      "canonical": "Skip Hard Problems and Come Back",
+      "tier": "plankton",
+      "aliases": [
+        "skip and come back",
+        "skip n come back"
+      ],
+      "detail": "Never burn 40 minutes on one AMC/AIME problem while easy points sit untouched!"
+    },
+    {
+      "canonical": "Two-Pass Strategy",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Solve all fast problems on Pass 1, then return to hard problems on Pass 2!"
+    },
+    {
+      "canonical": "Time Boxing",
+      "tier": "plankton",
+      "aliases": [
+        "time-boxing"
+      ],
+      "detail": "Cap how long you spend stuck on a single problem before switching!"
+    },
+    {
+      "canonical": "Difficulty Tagging (Triage)",
+      "tier": "too_clever",
+      "aliases": [
+        "difficulty tagging"
+      ],
+      "detail": "Skim all problems first and rank them easy / medium / hard before diving in!"
+    },
+    {
+      "canonical": "Back-Substitute to Verify",
+      "tier": "plankton",
+      "aliases": [
+        "back-substitution",
+        "plug answer back in"
+      ],
+      "detail": "Plug your final answer straight back into the original problem statement!"
+    },
+    {
+      "canonical": "Sanity Check Magnitude (Order of Magnitude)",
+      "tier": "plankton",
+      "aliases": [
+        "sanity check magnitude"
+      ],
+      "detail": "Verify your answer has the right sign, size, and ballpark before bubbling or boxing!"
+    },
+    {
+      "canonical": "Edge Case Testing",
+      "tier": "plankton",
+      "aliases": [
+        "test edge cases"
+      ],
+      "detail": "Test n = 0, 1, 2 and boundary values to kill false conjectures instantly!"
+    },
+    {
+      "canonical": "Symmetry Reduction",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Exploit symmetry to cut casework or search space by a factor of n!"
+    },
+    {
+      "canonical": "Modular / Parity Check",
+      "tier": "plankton",
+      "aliases": [
+        "modular/parity check",
+        "parity check"
+      ],
+      "detail": "Check your formula mod 2, mod 3, or mod 9 to catch arithmetic slips in seconds!"
+    },
+    {
+      "canonical": "Consider the Extremes",
+      "tier": "plankton",
+      "aliases": [
+        "extreme cases"
+      ],
+      "detail": "Push parameters to 0, 1, or ∞ to guess the right closed form or bound!"
+    },
+    {
+      "canonical": "Draw a Table / Organize Small Cases",
+      "tier": "plankton",
+      "aliases": [
+        "draw a table"
+      ],
+      "detail": "Tabulate n = 1, 2, 3, 4, 5 cleanly so the pattern jumps right off the page!"
+    }
+  ]
+}

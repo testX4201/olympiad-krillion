@@ -1,0 +1,83 @@
+[
+  {
+    "canonical": "Excircle",
+    "tier": "plankton",
+    "detail": "Circle tangent to one side and the extensions of the other two sides.",
+    "aliases": [
+      "Escribed circle"
+    ],
+    "source": "MathWorld"
+  },
+  {
+    "canonical": "Bevan Circle",
+    "tier": "schooler",
+    "detail": "Circumcircle of the excentral triangle.",
+    "aliases": [
+      "Bevan"
+    ],
+    "source": "MathWorld"
+  },
+  {
+    "canonical": "Spieker Circle",
+    "tier": "schooler",
+    "detail": "Incircle of the medial triangle.",
+    "aliases": [
+      "Spieker"
+    ],
+    "source": "MathWorld"
+  },
+  {
+    "canonical": "Brocard Circle",
+    "tier": "schooler",
+    "detail": "Circle with diameter joining the circumcenter O and symmedian point K.",
+    "aliases": [
+      "Brocard"
+    ],
+    "source": "MathWorld"
+  },
+  {
+    "canonical": "Polar Circle",
+    "tier": "rare",
+    "detail": "Circle centered at H with squared radius -4R^2 cos A cos B cos C.",
+    "aliases": [
+      "Polar"
+    ],
+    "source": "MathWorld"
+  },
+  {
+    "canonical": "Simson Parabola",
+    "tier": "rare",
+    "detail": "Inscribed parabola with focus on the circumcircle whose directrix passes through H.",
+    "aliases": [
+      "Steiner parabola"
+    ],
+    "source": "MathWorld"
+  },
+  {
+    "canonical": "Thomson Conic",
+    "tier": "deep_cut",
+    "detail": "Circumconic centered at the centroid or related to Thomson cubic.",
+    "aliases": [
+      "Thomson"
+    ],
+    "source": "MathWorld"
+  },
+  {
+    "canonical": "Parry Reflection Conic",
+    "tier": "deep_cut",
+    "detail": "Conic passing through the Parry reflection point.",
+    "aliases": [
+      "Parry conic"
+    ],
+    "source": "ETC"
+  },
+  {
+    "canonical": "Yiu Conic",
+    "tier": "krillion",
+    "detail": "Conic associated with Paul Yiu's circle configurations.",
+    "aliases": [
+      "Yiu"
+    ],
+    "source": "ETC"
+  }
+]

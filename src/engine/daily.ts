@@ -26,6 +26,7 @@ export function pickSeeded<T>(arr: T[], rand: () => number): T {
 }
 
 const SUBJECT_ROTATION = ['geo-theorem', 'alg-theorem', 'combo-theorem', 'nt-theorem'];
+const THEORY_PACK_ROTATION = ['theory', 'theorems', 'numbers'] as const;
 
 function dayIndex(dateStr: string): number {
   // days since epoch from YYYY-MM-DD in local terms
@@ -56,6 +57,11 @@ export function getDailyDive(prompts: Prompt[], dateStr?: string): Prompt[] {
         out.push(exact);
         continue;
       }
+    }
+    if (slot === 'theory') {
+      const wantPack = THEORY_PACK_ROTATION[di % THEORY_PACK_ROTATION.length];
+      const byPack = pool.filter(p => p.pack === wantPack);
+      if (byPack.length > 0) pool = byPack;
     }
     if (pool.length === 0) continue;
     out.push(pickSeeded(pool, rand));

@@ -1,0 +1,239 @@
+{
+  "id": "named-function-property",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named property or class of functions",
+  "scopeNote": "Function properties used in olympiad algebra, functional equations, and analysis (injective, surjective, continuous, monotone, convex, periodic, etc.).",
+  "placeholder": "e.g. Injective or Convex",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "function",
+    "functions",
+    "map"
+  ],
+  "sourceLabel": "Algebra & Analysis",
+  "answers": [
+    {
+      "canonical": "Continuous",
+      "tier": "plankton",
+      "detail": "Small changes in input produce small changes in output.",
+      "aliases": [
+        "Continuity"
+      ]
+    },
+    {
+      "canonical": "Injective",
+      "tier": "plankton",
+      "detail": "One-to-one: f(x) = f(y) implies x = y.",
+      "aliases": [
+        "One-to-one"
+      ]
+    },
+    {
+      "canonical": "Surjective",
+      "tier": "plankton",
+      "detail": "Onto: every element of the codomain is hit.",
+      "aliases": [
+        "Onto"
+      ]
+    },
+    {
+      "canonical": "Bijective",
+      "tier": "plankton",
+      "detail": "Both injective and surjective (invertible).",
+      "aliases": [
+        "Bijection"
+      ]
+    },
+    {
+      "canonical": "Even",
+      "tier": "plankton",
+      "detail": "f(-x) = f(x) for all x.",
+      "aliases": []
+    },
+    {
+      "canonical": "Odd",
+      "tier": "plankton",
+      "detail": "f(-x) = -f(x) for all x.",
+      "aliases": []
+    },
+    {
+      "canonical": "Monotone",
+      "tier": "too_clever",
+      "detail": "Entirely non-decreasing or non-increasing.",
+      "aliases": [
+        "Monotonic",
+        "Increasing",
+        "Decreasing"
+      ]
+    },
+    {
+      "canonical": "Periodic",
+      "tier": "too_clever",
+      "detail": "f(x + T) = f(x) for some nonzero period T.",
+      "aliases": []
+    },
+    {
+      "canonical": "Differentiable",
+      "tier": "too_clever",
+      "detail": "Has a derivative at every point in its domain.",
+      "aliases": []
+    },
+    {
+      "canonical": "Convex",
+      "tier": "too_clever",
+      "detail": "f(tx + (1-t)y) <= t f(x) + (1-t) f(y); Jensen's inequality applies.",
+      "aliases": [
+        "Concave"
+      ]
+    },
+    {
+      "canonical": "Bounded",
+      "tier": "schooler",
+      "detail": "|f(x)| <= M for some constant M over the domain.",
+      "aliases": []
+    },
+    {
+      "canonical": "Linear",
+      "tier": "schooler",
+      "detail": "f(ax + by) = a f(x) + b f(y).",
+      "aliases": []
+    },
+    {
+      "canonical": "Additive",
+      "tier": "schooler",
+      "detail": "Satisfies Cauchy's functional equation f(x + y) = f(x) + f(y).",
+      "aliases": []
+    },
+    {
+      "canonical": "Multiplicative",
+      "tier": "schooler",
+      "detail": "f(mn) = f(m)f(n) (for coprime m, n in number theory).",
+      "aliases": [
+        "Completely multiplicative"
+      ]
+    },
+    {
+      "canonical": "Involution",
+      "tier": "schooler",
+      "detail": "Self-inverse function satisfying f(f(x)) = x.",
+      "aliases": []
+    },
+    {
+      "canonical": "Idempotent",
+      "tier": "rare",
+      "detail": "Satisfies f(f(x)) = f(x).",
+      "aliases": []
+    },
+    {
+      "canonical": "Lipschitz",
+      "tier": "rare",
+      "detail": "|f(x) - f(y)| <= L |x - y| for a global constant L.",
+      "aliases": [
+        "Lipschitz continuous"
+      ]
+    },
+    {
+      "canonical": "Uniformly Continuous",
+      "tier": "rare",
+      "detail": "Delta depends only on epsilon, not on the point x.",
+      "aliases": []
+    },
+    {
+      "canonical": "Smooth",
+      "tier": "rare",
+      "detail": "Infinitely differentiable (C^infinity).",
+      "aliases": []
+    },
+    {
+      "canonical": "Analytic",
+      "tier": "rare",
+      "detail": "Locally given by a convergent power series.",
+      "aliases": []
+    },
+    {
+      "canonical": "Holomorphic",
+      "tier": "deep_cut",
+      "detail": "Complex-differentiable on an open subset of C.",
+      "aliases": []
+    },
+    {
+      "canonical": "Harmonic",
+      "tier": "deep_cut",
+      "detail": "Twice continuously differentiable with Laplacian Delta f = 0.",
+      "aliases": []
+    },
+    {
+      "canonical": "Subadditive",
+      "tier": "deep_cut",
+      "detail": "f(x + y) <= f(x) + f(y) (Fekete's lemma).",
+      "aliases": []
+    },
+    {
+      "canonical": "Homogeneous",
+      "tier": "deep_cut",
+      "detail": "f(tx) = t^k f(x) for degree k.",
+      "aliases": []
+    },
+    {
+      "canonical": "Hölder Continuous",
+      "tier": "krillion",
+      "detail": "|f(x) - f(y)| <= C |x - y|^alpha.",
+      "aliases": []
+    },
+    {
+      "canonical": "Measurable",
+      "tier": "krillion",
+      "detail": "Preimages of measurable sets are measurable.",
+      "aliases": []
+    },
+    {
+      "canonical": "Equicontinuous",
+      "tier": "krillion",
+      "detail": "Family of functions sharing a common modulus of continuity.",
+      "aliases": []
+    },
+    {
+      "canonical": "Superadditive (f(x+y) ≥ f(x) + f(y))",
+      "tier": "schooler",
+      "aliases": [
+        "superadditive"
+      ],
+      "detail": "Fekete's lemma guarantees lim f(n)/n = sup f(n)/n for every superadditive sequence!"
+    },
+    {
+      "canonical": "Submultiplicative (f(xy) ≤ f(x)f(y))",
+      "tier": "schooler",
+      "aliases": [
+        "submultiplicative"
+      ],
+      "detail": "Defining inequality for matrix norms ‖AB‖ ≤ ‖A‖‖B‖!"
+    },
+    {
+      "canonical": "Supermultiplicative (f(xy) ≥ f(x)f(y))",
+      "tier": "rare",
+      "aliases": [
+        "supermultiplicative"
+      ],
+      "detail": "Opposite of submultiplicative — e.g. the divisor-sum function on coprime/general products!"
+    },
+    {
+      "canonical": "Isometry (Distance-Preserving)",
+      "tier": "plankton",
+      "aliases": [
+        "isometry",
+        "isometric"
+      ],
+      "detail": "Bijection preserving every pairwise distance d(f(x), f(y)) = d(x, y)!"
+    },
+    {
+      "canonical": "Darboux Property (Intermediate Value Property)",
+      "tier": "rare",
+      "aliases": [
+        "darboux property",
+        "darboux function"
+      ],
+      "detail": "Every derivative f'(x) satisfies the intermediate value property even when f' is discontinuous!"
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "id": "named-olympiad-algebra-technique",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name an olympiad algebra or inequality technique",
+  "scopeNote": "Go-to olympiad algebra methods (completing the square, homogenization, Ravi substitution, Vieta jumping, SOS, smoothing, UVW, tangent line method, etc.).",
+  "placeholder": "e.g. Homogenization or Vieta jumping",
+  "matchMode": "text",
+  "sourceLabel": "Olympiad Algebra",
+  "answers": [
+    {
+      "canonical": "Completing the Square",
+      "tier": "plankton",
+      "detail": "Rewriting ax^2 + bx + c as a(x + b/2a)^2 + const."
+    },
+    {
+      "canonical": "Substitution",
+      "tier": "plankton",
+      "detail": "Changing variables to simplify an equation or inequality.",
+      "aliases": [
+        "Change of variables"
+      ]
+    },
+    {
+      "canonical": "Factoring",
+      "tier": "plankton",
+      "detail": "Decomposing a polynomial or expression into a product of factors.",
+      "aliases": [
+        "Factorization"
+      ]
+    },
+    {
+      "canonical": "Symmetry",
+      "tier": "plankton",
+      "detail": "Exploiting symmetry (e.g. WLOG a >= b >= c).",
+      "aliases": [
+        "WLOG"
+      ]
+    },
+    {
+      "canonical": "Homogenization",
+      "tier": "too_clever",
+      "detail": "Using a constraint like abc = 1 or a + b + c = 1 to make all terms equal degree."
+    },
+    {
+      "canonical": "Vieta Jumping",
+      "tier": "too_clever",
+      "detail": "Root flipping on a quadratic Diophantine equation (IMO 1988 P6!).",
+      "aliases": [
+        "Root flipping"
+      ]
+    },
+    {
+      "canonical": "Ravi Substitution",
+      "tier": "too_clever",
+      "detail": "Setting a = y + z, b = z + x, c = x + y to eliminate triangle inequality constraints."
+    },
+    {
+      "canonical": "Trigonometric Substitution",
+      "tier": "too_clever",
+      "detail": "Substituting tan, sin, or cos to simplify algebraic constraints (e.g. ab + bc + ca = 1).",
+      "aliases": [
+        "Trig substitution"
+      ]
+    },
+    {
+      "canonical": "Telescoping",
+      "tier": "schooler",
+      "detail": "Canceling consecutive terms in a sum or product."
+    },
+    {
+      "canonical": "Tangent Line Method",
+      "tier": "schooler",
+      "detail": "Bounding f(x) >= f(x_0) + f'(x_0)(x - x_0) to decouple a symmetric inequality."
+    },
+    {
+      "canonical": "Smoothing",
+      "tier": "schooler",
+      "detail": "Moving variables closer together (or to extremes) while improving the objective.",
+      "aliases": [
+        "Mixing variables"
+      ]
+    },
+    {
+      "canonical": "Sum of Squares",
+      "tier": "schooler",
+      "detail": "SOS: writing an inequality as S_a(b-c)^2 + S_b(c-a)^2 + S_c(a-b)^2 >= 0.",
+      "aliases": [
+        "SOS",
+        "sos method"
+      ]
+    },
+    {
+      "canonical": "Normalization",
+      "tier": "schooler",
+      "detail": "Scaling variables using homogeneity (e.g. assume a + b + c = 1 or abc = 1)."
+    },
+    {
+      "canonical": "Polynomial Interpolation",
+      "tier": "schooler",
+      "detail": "Reconstructing a degree-d polynomial from d + 1 values (Lagrange / Newton)."
+    },
+    {
+      "canonical": "Roots of Unity Filter",
+      "tier": "rare",
+      "detail": "Extracting every k-th term of a polynomial/series by averaging over k-th roots of unity.",
+      "aliases": [
+        "Multisection"
+      ]
+    },
+    {
+      "canonical": "UVW Method",
+      "tier": "rare",
+      "detail": "Expressing symmetric 3-variable polynomials via u = (a+b+c)/3, v^2 = (ab+bc+ca)/3, w^3 = abc.",
+      "aliases": [
+        "uvw"
+      ]
+    },
+    {
+      "canonical": "Bunching",
+      "tier": "rare",
+      "detail": "Muirhead's inequality / comparing majorized exponent vectors.",
+      "aliases": [
+        "Majorization"
+      ]
+    },
+    {
+      "canonical": "pqr Method",
+      "tier": "rare",
+      "detail": "Parametrizing 3-variable symmetric inequalities via p = a+b+c, q = ab+bc+ca, r = abc.",
+      "aliases": [
+        "pqr"
+      ]
+    },
+    {
+      "canonical": "Isolated Fudging",
+      "tier": "rare",
+      "detail": "Finding a clean separable bound f(a) >= g(a) that holds term-by-term."
+    },
+    {
+      "canonical": "Cauchy-Schwarz in Engel Form",
+      "tier": "deep_cut",
+      "detail": "Titu's lemma: sum x_i^2 / a_i >= (sum x_i)^2 / (sum a_i).",
+      "aliases": [
+        "Titu's lemma"
+      ]
+    },
+    {
+      "canonical": "Abel's Summation Trick",
+      "tier": "deep_cut",
+      "detail": "Summation by parts to handle monotone weights in inequalities/series."
+    },
+    {
+      "canonical": "abc Method",
+      "tier": "deep_cut",
+      "detail": "Using convexity in c to reduce symmetric inequalities to two equal variables or one zero."
+    },
+    {
+      "canonical": "n-1 EV Theorem",
+      "tier": "krillion",
+      "detail": "Equal Variable theorem: extremum of symmetric sum occurs when n-1 variables are equal."
+    },
+    {
+      "canonical": "Buffalo Way",
+      "tier": "krillion",
+      "detail": "Expanding a 3-variable inequality after setting a = min and writing b = a+x, c = a+x+y."
+    },
+    {
+      "canonical": "SOS-Schur",
+      "tier": "krillion",
+      "detail": "Combining Schur's inequality with SOS decomposition for degree-4+ symmetric inequalities.",
+      "aliases": [
+        "sos method"
+      ]
+    },
+    {
+      "canonical": "AM-GM",
+      "tier": "plankton",
+      "detail": "Arithmetic Mean >= Geometric Mean inequality.",
+      "aliases": [
+        "AM-GM inequality"
+      ]
+    },
+    {
+      "canonical": "Cauchy-Schwarz",
+      "tier": "plankton",
+      "detail": "(sum a_i^2)(sum b_i^2) >= (sum a_i b_i)^2.",
+      "aliases": [
+        "Cauchy-Schwarz inequality"
+      ]
+    },
+    {
+      "canonical": "Schur's Inequality",
+      "tier": "schooler",
+      "detail": "a^r(a-b)(a-c) + b^r(b-c)(b-a) + c^r(c-a)(c-b) >= 0.",
+      "aliases": [
+        "Schur"
+      ]
+    },
+    {
+      "canonical": "Jensen's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "jensen",
+        "convexity"
+      ],
+      "detail": "For convex f, average of f(x_i) ≥ f(average of x_i)."
+    },
+    {
+      "canonical": "Power Mean Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "qm-am-gm-hm",
+        "rms-am-gm-hm"
+      ],
+      "detail": "QM ≥ AM ≥ GM ≥ HM!"
+    },
+    {
+      "canonical": "Hölder's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "holder's inequality",
+        "holder"
+      ],
+      "detail": "3+ bracket generalization of Cauchy-Schwarz — destroys cyclic radical inequalities in 1 line!"
+    },
+    {
+      "canonical": "Rearrangement Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "rearrangement"
+      ],
+      "detail": "Dot product is maximized when both sequences are sorted the SAME way and minimized when opposite!"
+    },
+    {
+      "canonical": "Chebyshev's Sum Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "chebyshev inequality",
+        "chebyshev"
+      ],
+      "detail": "For similarly sorted sequences, n ∑ a_i b_i ≥ (∑ a_i)(∑ b_i)!"
+    },
+    {
+      "canonical": "Muirhead's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "muirhead"
+      ],
+      "detail": "Majorized exponent vectors dominate: [a] ≻ [b] ⇒ ∑_sym x^a ≥ ∑_sym x^b!"
+    },
+    {
+      "canonical": "Karamata's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "karamata"
+      ],
+      "detail": "Convex-function generalization of Muirhead for ANY majorized real vectors!"
+    },
+    {
+      "canonical": "Tangent Line Trick",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Bound f(x) ≥ f(c) + f'(c)(x − c) locally around the equality point c, then sum!"
+    },
+    {
+      "canonical": "Minkowski's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "minkowski",
+        "lp triangle inequality"
+      ],
+      "detail": "Generalizes the triangle inequality to L^p norms: (∑(a_i + b_i)^p)^{1/p} ≤ (∑ a_i^p)^{1/p} + (∑ b_i^p)^{1/p}!"
+    },
+    {
+      "canonical": "Bernoulli's Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "bernoulli"
+      ],
+      "detail": "(1 + x)^n ≥ 1 + nx for x ≥ −1!"
+    },
+    {
+      "canonical": "Young's Inequality",
+      "tier": "schooler",
+      "aliases": [
+        "young"
+      ],
+      "detail": "ab ≤ a^p / p + b^q / q for 1/p + 1/q = 1 (proves Hölder in 2 lines!)."
+    },
+    {
+      "canonical": "Lagrange Multipliers",
+      "tier": "too_clever",
+      "aliases": [
+        "calculus optimization"
+      ],
+      "detail": "Find stationary points of constrained smooth inequalities directly via ∇f = λ∇g!"
+    },
+    {
+      "canonical": "Induction on Variables",
+      "tier": "plankton",
+      "aliases": [
+        "induction"
+      ],
+      "detail": "Prove an n-variable inequality by peeling off the extremal variable!"
+    },
+    {
+      "canonical": "Popoviciu's Inequality",
+      "tier": "rare",
+      "aliases": [
+        "popoviciu"
+      ],
+      "detail": "For convex f: f(a)+f(b)+f(c)+3f((a+b+c)/3) ≥ 2[f((a+b)/2)+f((b+c)/2)+f((c+a)/2)]!"
+    },
+    {
+      "canonical": "Vasc's Inequality",
+      "tier": "deep_cut",
+      "aliases": [
+        "vasc",
+        "(a^2+b^2+c^2)^2 >= 3(a^3b+b^3c+c^3a)"
+      ],
+      "detail": "(a² + b² + c²)² ≥ 3(a³b + b³c + c³a) — sharp cyclic inequality with non-trivial equality point!"
+    },
+    {
+      "canonical": "n-1 Equal Variables Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "ev theorem",
+        "cirtoaje ev"
+      ],
+      "detail": "Vasile Cîrtoaje's theorem pinning down when extrema of symmetric inequalities occur with n − 1 equal variables!"
+    },
+    {
+      "canonical": "Triangle Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "triangle",
+        "|a+b| <= |a|+|b|"
+      ],
+      "detail": "|x + y| ≤ |x| + |y| (and side-length bounds in a triangle)."
+    },
+    {
+      "canonical": "QM-AM-GM-HM Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "power mean"
+      ],
+      "detail": "Quadratic ≥ Arithmetic ≥ Geometric ≥ Harmonic mean."
+    },
+    {
+      "canonical": "Sum of Squares (SOS)",
+      "tier": "rare",
+      "aliases": [
+        "sos method"
+      ],
+      "detail": "Rewriting a symmetric inequality as S_a(b-c)^2 + S_b(c-a)^2 + S_c(a-b)^2 ≥ 0."
+    },
+    {
+      "canonical": "Nesbitt's Inequality",
+      "tier": "rare",
+      "aliases": [
+        "nesbitt"
+      ],
+      "detail": "a/(b+c) + b/(c+a) + c/(a+b) ≥ 3/2 for positive reals."
+    },
+    {
+      "canonical": "Radon's Inequality",
+      "tier": "deep_cut",
+      "aliases": [
+        "radon"
+      ],
+      "detail": "Higher-power version of Titu's Lemma: Σ a_i^{p+1}/b_i^p ≥ (Σ a_i)^{p+1}/(Σ b_i)^p."
+    },
+    {
+      "canonical": "Aczél's Inequality",
+      "tier": "krillion",
+      "aliases": [
+        "aczel"
+      ],
+      "detail": "Lorentzian cousin of Cauchy-Schwarz for a_1^2 - Σ a_i^2 > 0."
+    },
+    {
+      "canonical": "Shapiro's Inequality",
+      "tier": "krillion",
+      "aliases": [
+        "shapiro"
+      ],
+      "detail": "Cyclic n-variable generalization of Nesbitt's inequality (holds for n ≤ 12 and odd n ≤ 23!)."
+    },
+    {
+      "canonical": "Chebyshev's Inequality",
+      "tier": "too_clever",
+      "aliases": [
+        "chebyshev sum inequality"
+      ],
+      "detail": "Sorted sequences satisfy n ∑ a_i b_i ≥ (∑ a_i)(∑ b_i)."
+    },
+    {
+      "canonical": "Symmetric Substitution",
+      "tier": "schooler",
+      "aliases": [
+        "abc = 1 substitution",
+        "a = x/y"
+      ],
+      "detail": "When abc = 1, set a = x/y, b = y/z, c = z/x to destroy the constraint!"
+    },
+    {
+      "canonical": "Discriminant Method",
+      "tier": "too_clever",
+      "aliases": [
+        "quadratic discriminant"
+      ],
+      "detail": "View a quadratic in one variable and prove Δ ≤ 0!"
+    },
+    {
+      "canonical": "Telescoping Bound",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Bound each term a_k by b_k − b_{k+1} so the entire sum collapses!"
+    },
+    {
+      "canonical": "Vasc's EV Theorem",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Vasile Cirtoaje's theorem reducing n-variable constrained extrema to at most 2 distinct variable values!"
+    },
+    {
+      "canonical": "Suranyi / Turkevici Inequality",
+      "tier": "krillion",
+      "aliases": [
+        "vasc's lcf theorem"
+      ],
+      "detail": "Deep symmetric polynomial inequality tools from Vasile Cirtoaje's Algebraic Inequalities!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "inequality",
+    "method",
+    "trick"
+  ]
+}

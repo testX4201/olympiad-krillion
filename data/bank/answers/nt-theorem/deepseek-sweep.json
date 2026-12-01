@@ -1,0 +1,20 @@
+[
+  {
+    "canonical": "Van der Waerden's Theorem",
+    "tier": "too_clever",
+    "aliases": [
+      "van der waerden",
+      "van der waerden theorem"
+    ],
+    "detail": "Any finite coloring of the positive integers contains arbitrarily long monochromatic arithmetic progressions!"
+  },
+  {
+    "canonical": "Szemerédi's Theorem",
+    "tier": "schooler",
+    "aliases": [
+      "szemeredi's theorem",
+      "szemeredi theorem"
+    ],
+    "detail": "Any subset of the integers with positive upper density contains arbitrarily long arithmetic progressions!"
+  }
+]

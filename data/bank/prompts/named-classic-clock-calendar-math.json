@@ -1,0 +1,349 @@
+{
+  "id": "named-classic-clock-calendar-math",
+  "title": "Name a classic clock, calendar, or time-arithmetic math concept or problem",
+  "scopeNote": "Calendar algorithms, leap-year rules, clock-angle puzzles, astronomical cycles, or modular time concepts.",
+  "sourceLabel": "Curated calendar & time math bank",
+  "placeholder": "e.g. Doomsday Algorithm",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Doomsday Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "conway doomsday",
+        "doomsday rule",
+        "doomsday alg"
+      ],
+      "detail": "John Conway's mental-math algorithm finding the weekday of ANY date in seconds!"
+    },
+    {
+      "canonical": "Zeller's Congruence",
+      "tier": "too_clever",
+      "aliases": [
+        "zeller formula",
+        "zeller",
+        "day of week formula",
+        "day-of-week formula"
+      ],
+      "detail": "Closed-form modular formula computing the day of the week for any Gregorian or Julian date!"
+    },
+    {
+      "canonical": "Leap Year Rule",
+      "tier": "plankton",
+      "aliases": [
+        "leap year",
+        "february 29",
+        "400 year cycle"
+      ],
+      "detail": "Divisible by 4, except centuries unless divisible by 400 (average year = 365.2425 days)!"
+    },
+    {
+      "canonical": "Clock Angle Problem",
+      "tier": "plankton",
+      "aliases": [
+        "angle between clock hands",
+        "clock angle",
+        "clock angle probability"
+      ],
+      "detail": "Classic AMC formula |30H − 5.5M| degrees between hour and minute hands!"
+    },
+    {
+      "canonical": "Clock Hands Overlapping",
+      "tier": "plankton",
+      "aliases": [
+        "hands coincide",
+        "11 times in 12 hours",
+        "hands overlap problem",
+        "clock hands overlap"
+      ],
+      "detail": "Hour and minute hands overlap exactly 11 times every 12 hours (every 12/11 hours)!"
+    },
+    {
+      "canonical": "Modular Arithmetic (Clock Arithmetic)",
+      "tier": "plankton",
+      "aliases": [
+        "clock arithmetic",
+        "mod 12",
+        "mod 7",
+        "modular arithmetic modulo 12",
+        "mod time arithmetic"
+      ],
+      "detail": "Wrapping around every 12 hours or 7 days — every student's first encounter with ℤ/nℤ!"
+    },
+    {
+      "canonical": "Gregorian Calendar",
+      "tier": "plankton",
+      "aliases": [
+        "gregorian",
+        "gregorian calendar reform"
+      ],
+      "detail": "Pope Gregory XIII's 1582 reform dropping 10 days & fixing the 400-year leap-day cycle!"
+    },
+    {
+      "canonical": "Julian Calendar",
+      "tier": "plankton",
+      "aliases": [
+        "julian"
+      ],
+      "detail": "Julius Caesar's 45 BC calendar with a leap day every 4 years (drifts 3 days per 400 years)!"
+    },
+    {
+      "canonical": "Friday the 13th",
+      "tier": "too_clever",
+      "aliases": [
+        "thirteenth on friday"
+      ],
+      "detail": "Over the 400-year Gregorian cycle, the 13th falls on Friday slightly MORE often than any other weekday!"
+    },
+    {
+      "canonical": "Easter Computus (Gauss's Algorithm)",
+      "tier": "schooler",
+      "aliases": [
+        "computus",
+        "gauss easter algorithm",
+        "easter date",
+        "easter computus"
+      ],
+      "detail": "Gauss's modular arithmetic algorithm computing the date of Easter Sunday!"
+    },
+    {
+      "canonical": "Hourglass Puzzle",
+      "tier": "plankton",
+      "aliases": [
+        "sand timer puzzle",
+        "7 and 11 minute hourglass"
+      ],
+      "detail": "Measure exact durations (like 9 minutes) by flipping two coprime hourglasses!"
+    },
+    {
+      "canonical": "Burning Rope Puzzle",
+      "tier": "plankton",
+      "aliases": [
+        "45 minutes two ropes",
+        "burning fuse puzzle"
+      ],
+      "detail": "Light one 60-min rope at BOTH ends and a second at one end to measure exactly 45 minutes!"
+    },
+    {
+      "canonical": "Sidereal Day",
+      "tier": "too_clever",
+      "aliases": [
+        "sidereal time"
+      ],
+      "detail": "Earth's true 360° rotation period (23h 56m 4s) — 1 extra rotation per year vs solar days!"
+    },
+    {
+      "canonical": "Solar Day",
+      "tier": "plankton",
+      "aliases": [
+        "mean solar day"
+      ],
+      "detail": "24-hour noon-to-noon cycle — 4 minutes longer than a sidereal day due to Earth's orbit!"
+    },
+    {
+      "canonical": "Leap Second",
+      "tier": "too_clever",
+      "aliases": [
+        "utc leap second"
+      ],
+      "detail": "Occasional 1-second adjustment keeping UTC within 0.9s of Earth's slowing rotation!"
+    },
+    {
+      "canonical": "Unix Epoch (1970)",
+      "tier": "plankton",
+      "aliases": [
+        "unix time",
+        "posix time",
+        "year 2038 problem"
+      ],
+      "detail": "Seconds elapsed since 00:00:00 UTC on 1 Jan 1970 — overflows signed 32-bit int on Jan 19, 2038!"
+    },
+    {
+      "canonical": "Metonic Cycle (19 Years)",
+      "tier": "schooler",
+      "aliases": [
+        "metonic cycle",
+        "19 year lunar cycle"
+      ],
+      "detail": "19 solar years ≈ 235 synodic months to within 2 hours — basis of lunisolar calendars!"
+    },
+    {
+      "canonical": "Saros Cycle",
+      "tier": "rare",
+      "aliases": [
+        "eclipse cycle"
+      ],
+      "detail": "18 years, 11 days, 8 hours — period after which solar and lunar eclipses repeat in near-identical geometry!"
+    },
+    {
+      "canonical": "Equation of Time",
+      "tier": "schooler",
+      "aliases": [
+        "analemma"
+      ],
+      "detail": "Up-to-16-minute gap between sundial time and mean clock time from orbital eccentricity & axial tilt!"
+    },
+    {
+      "canonical": "Sundial (Gnomon)",
+      "tier": "plankton",
+      "aliases": [
+        "sundial",
+        "gnomon"
+      ],
+      "detail": "Shadow-casting style aligned with Earth's polar axis!"
+    },
+    {
+      "canonical": "24-Hour Clock",
+      "tier": "plankton",
+      "aliases": [
+        "military time",
+        "mod 24"
+      ],
+      "detail": "Unambiguous 00:00–23:59 timekeeping modulo 24!"
+    },
+    {
+      "canonical": "Coordinated Universal Time (UTC)",
+      "tier": "plankton",
+      "aliases": [
+        "utc",
+        "gmt",
+        "greenwich mean time"
+      ],
+      "detail": "Global primary time standard anchored at the Prime Meridian!"
+    },
+    {
+      "canonical": "International Date Line",
+      "tier": "plankton",
+      "aliases": [
+        "date line"
+      ],
+      "detail": "180° meridian boundary where crossing west skips a calendar day (Phileas Fogg's 80-day trick!)!"
+    },
+    {
+      "canonical": "Perpetual Calendar",
+      "tier": "too_clever",
+      "aliases": [
+        "14 calendars"
+      ],
+      "detail": "Only 14 distinct annual calendars exist (7 starting weekdays × leap/non-leap)!"
+    },
+    {
+      "canonical": "Atomic Clock (Cesium-133)",
+      "tier": "too_clever",
+      "aliases": [
+        "atomic clock",
+        "cesium second"
+      ],
+      "detail": "Defines 1 SI second as 9,192,631,770 oscillations of cesium-133!"
+    },
+    {
+      "canonical": "ISO Week Date",
+      "tier": "schooler",
+      "aliases": [
+        "iso 8601 week"
+      ],
+      "detail": "52- or 53-week Monday-starting calendar year used in finance and software!"
+    },
+    {
+      "canonical": "Julian Day Number",
+      "tier": "rare",
+      "aliases": [
+        "julian date",
+        "jdn"
+      ],
+      "detail": "Continuous integer day count since noon on January 1, 4713 BC used by astronomers!"
+    },
+    {
+      "canonical": "Mayan Long Count",
+      "tier": "rare",
+      "aliases": [
+        "mayan calendar",
+        "baktun"
+      ],
+      "detail": "Modified base-20 positional calendar counting days from 3114 BC!"
+    },
+    {
+      "canonical": "Sexagesimal Time (Base 60)",
+      "tier": "plankton",
+      "aliases": [
+        "base 60",
+        "babylonian base 60"
+      ],
+      "detail": "60 seconds/minute and 60 minutes/hour inherited from Babylonian highly-composite base 60!"
+    },
+    {
+      "canonical": "Sakamoto's Algorithm",
+      "tier": "deep_cut",
+      "aliases": [
+        "tomohiko sakamoto"
+      ],
+      "detail": "Famous 3-line C weekday algorithm using magic month offsets {0,3,2,5,0,3,5,1,4,6,2,4}!"
+    },
+    {
+      "canonical": "Dominical Letter",
+      "tier": "krillion",
+      "aliases": [
+        "sunday letter"
+      ],
+      "detail": "Medieval A–G letter encoding the first Sunday of the year (and double letters for leap years)!"
+    },
+    {
+      "canonical": "Chinese Remainder Theorem for Calendar Cycles",
+      "tier": "too_clever",
+      "aliases": [
+        "crt calendar",
+        "chinese remainder calendar",
+        "chinese remainder theorem",
+        "crt"
+      ],
+      "detail": "Finding when lunar, solar, and weekday cycles realign via simultaneous congruences!"
+    },
+    {
+      "canonical": "Calendar Odd Days Method",
+      "tier": "too_clever",
+      "aliases": [
+        "calendar odd days",
+        "odd days"
+      ],
+      "detail": "Counting days mod 7 across centuries (100 yrs = 5, 200 = 3, 300 = 1, 400 = 0 odd days)!"
+    },
+    {
+      "canonical": "Golden Number (Metonic Cycle Year)",
+      "tier": "rare",
+      "aliases": [
+        "golden number"
+      ],
+      "detail": "(Year mod 19) + 1 — indexes the 19-year lunar-solar Metonic cycle for Easter computus!"
+    },
+    {
+      "canonical": "Epact (Age of the Moon on Jan 1)",
+      "tier": "deep_cut",
+      "aliases": [
+        "epact"
+      ],
+      "detail": "Excess of the solar year over 12 lunar months (~11 days), used in Gregorian Easter tables!"
+    },
+    {
+      "canonical": "28-Year Solar Cycle",
+      "tier": "schooler",
+      "aliases": [
+        "solar cycle"
+      ],
+      "detail": "Julian calendar repeats exact day-of-week alignments every 4 × 7 = 28 years!"
+    },
+    {
+      "canonical": "Clock Angle Formula (|30H − 5.5M|)",
+      "tier": "plankton",
+      "aliases": [
+        "clock angle formula"
+      ],
+      "detail": "Instant angle in degrees between the hour and minute hands at H:M!"
+    }
+  ],
+  "stripSuffixes": [
+    "algorithm",
+    "puzzle"
+  ]
+}

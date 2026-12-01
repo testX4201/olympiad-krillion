@@ -1,0 +1,391 @@
+{
+  "id": "named-classic-number-theory-concept",
+  "title": "Name a classic concept or theorem in elementary number theory",
+  "scopeNote": "Core AMC/AIME/USAMO/IMO number theory concepts and theorems (e.g. Modular Arithmetic, Chinese Remainder Theorem, Primitive Root, LTE).",
+  "placeholder": "e.g. Modular Arithmetic, Fermat's Little Theorem, Primitive Root...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Prime Number",
+      "tier": "plankton",
+      "aliases": [
+        "primes"
+      ],
+      "detail": "Integer > 1 whose only positive divisors are 1 and itself."
+    },
+    {
+      "canonical": "Modular Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "congruence",
+        "mod",
+        "mod arithmetic"
+      ],
+      "detail": "Arithmetic of remainders a ≡ b (mod m)."
+    },
+    {
+      "canonical": "Greatest Common Divisor",
+      "tier": "plankton",
+      "aliases": [
+        "gcd"
+      ],
+      "detail": "Largest positive integer dividing both a and b."
+    },
+    {
+      "canonical": "Least Common Multiple",
+      "tier": "plankton",
+      "aliases": [
+        "lcm"
+      ],
+      "detail": "Smallest positive integer divisible by both a and b."
+    },
+    {
+      "canonical": "Coprime",
+      "tier": "plankton",
+      "aliases": [
+        "relatively prime",
+        "mutually prime"
+      ],
+      "detail": "Two integers with gcd(a, b) = 1."
+    },
+    {
+      "canonical": "Fundamental Theorem of Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "unique prime factorization"
+      ],
+      "detail": "Every integer > 1 factors uniquely into primes."
+    },
+    {
+      "canonical": "Fermat's Little Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "flt",
+        "fermat little theorem"
+      ],
+      "detail": "a^{p−1} ≡ 1 (mod p) for prime p ∤ a."
+    },
+    {
+      "canonical": "Chinese Remainder Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "crt"
+      ],
+      "detail": "Simultaneous congruences mod pairwise coprime moduli have a unique solution mod their product."
+    },
+    {
+      "canonical": "Euler's Totient Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "euler's theorem",
+        "totient theorem",
+        "euler phi function",
+        "euler phi"
+      ],
+      "detail": "a^{φ(n)} ≡ 1 (mod n) whenever gcd(a, n) = 1."
+    },
+    {
+      "canonical": "Bézout's Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "bezout's lemma",
+        "bezout"
+      ],
+      "detail": "There exist integers x, y with ax + by = gcd(a, b)."
+    },
+    {
+      "canonical": "Wilson's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "wilson"
+      ],
+      "detail": "(p − 1)! ≡ −1 (mod p) iff p is prime."
+    },
+    {
+      "canonical": "Euclidean Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "euclid's algorithm"
+      ],
+      "detail": "Computes gcd(a, b) via repeated division with remainder."
+    },
+    {
+      "canonical": "Infinite Descent",
+      "tier": "too_clever",
+      "aliases": [
+        "fermat's method of descent"
+      ],
+      "detail": "Proving no positive integer solution exists by constructing a strictly smaller one."
+    },
+    {
+      "canonical": "Quadratic Residue",
+      "tier": "schooler",
+      "aliases": [
+        "qr",
+        "square mod p"
+      ],
+      "detail": "Residue a ≡ x² (mod p) for some integer x."
+    },
+    {
+      "canonical": "Quadratic Reciprocity",
+      "tier": "schooler",
+      "aliases": [
+        "law of quadratic reciprocity"
+      ],
+      "detail": "Gauss's golden theorem relating (p/q) and (q/p)."
+    },
+    {
+      "canonical": "Legendre Symbol",
+      "tier": "schooler",
+      "aliases": [
+        "jacobi symbol"
+      ],
+      "detail": "(a/p) ∈ {−1, 0, 1} indicating whether a is a square mod odd prime p."
+    },
+    {
+      "canonical": "Primitive Root",
+      "tier": "schooler",
+      "aliases": [
+        "generator mod p"
+      ],
+      "detail": "Element g mod n whose powers generate the entire multiplicative group (Z/nZ)*."
+    },
+    {
+      "canonical": "Multiplicative Order",
+      "tier": "schooler",
+      "aliases": [
+        "order mod n",
+        "ord_n(a)"
+      ],
+      "detail": "Smallest positive k with a^k ≡ 1 (mod n) — divides φ(n)!"
+    },
+    {
+      "canonical": "Lifting the Exponent",
+      "tier": "schooler",
+      "aliases": [
+        "lte",
+        "lte lemma",
+        "lte lifting the exponent"
+      ],
+      "detail": "Exact formula for v_p(a^n − b^n) and v_p(a^n + b^n)."
+    },
+    {
+      "canonical": "p-adic Valuation",
+      "tier": "schooler",
+      "aliases": [
+        "v_p(n)",
+        "legendre's formula"
+      ],
+      "detail": "Highest exponent k such that p^k | n (computed on n! via Legendre's formula!)."
+    },
+    {
+      "canonical": "Pell's Equation",
+      "tier": "schooler",
+      "aliases": [
+        "pell equation"
+      ],
+      "detail": "x² − Dy² = 1 — solved via continued fractions of √D."
+    },
+    {
+      "canonical": "Pythagorean Triple",
+      "tier": "plankton",
+      "aliases": [
+        "primitive pythagorean triple"
+      ],
+      "detail": "Integer solution (m² − n², 2mn, m² + n²) to a² + b² = c²."
+    },
+    {
+      "canonical": "Euler's Totient Function",
+      "tier": "too_clever",
+      "aliases": [
+        "phi(n)",
+        "totient"
+      ],
+      "detail": "φ(n) counts integers in {1, …, n} coprime to n."
+    },
+    {
+      "canonical": "Divisor Function",
+      "tier": "too_clever",
+      "aliases": [
+        "tau(n)",
+        "sigma(n)",
+        "number of divisors"
+      ],
+      "detail": "τ(n) counts positive divisors; σ(n) sums them."
+    },
+    {
+      "canonical": "Lucas's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "lucas theorem"
+      ],
+      "detail": "Computes C(n, k) mod p from the base-p digits of n and k!"
+    },
+    {
+      "canonical": "Kummer's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "kummer carry theorem"
+      ],
+      "detail": "v_p(C(n, k)) equals the number of carries when adding k and n − k in base p!"
+    },
+    {
+      "canonical": "Zsigmondy's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "zsigmondy"
+      ],
+      "detail": "a^n − b^n has a primitive prime divisor for almost all n ≥ 2!"
+    },
+    {
+      "canonical": "Hensel's Lemma",
+      "tier": "rare",
+      "aliases": [
+        "hensel lifting"
+      ],
+      "detail": "Lifts a simple root mod p to a unique root mod p^k for every k ≥ 1!"
+    },
+    {
+      "canonical": "Möbius Inversion",
+      "tier": "rare",
+      "aliases": [
+        "mobius inversion"
+      ],
+      "detail": "Recovers f from g(n) = ∑_{d|n} f(d) via f(n) = ∑_{d|n} μ(d) g(n/d)."
+    },
+    {
+      "canonical": "Dirichlet's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "primes in arithmetic progression"
+      ],
+      "detail": "Infinitely many primes ≡ a (mod m) whenever gcd(a, m) = 1."
+    },
+    {
+      "canonical": "Continued Fraction",
+      "tier": "schooler",
+      "aliases": [
+        "convergents"
+      ],
+      "detail": "Best rational approximations to irrationals via [a_0; a_1, a_2, …]."
+    },
+    {
+      "canonical": "Farey Sequence",
+      "tier": "rare",
+      "aliases": [
+        "mediant"
+      ],
+      "detail": "Sorted reduced fractions with denominator ≤ n; consecutive terms satisfy bc − ad = 1!"
+    },
+    {
+      "canonical": "Thue's Lemma",
+      "tier": "deep_cut",
+      "aliases": [
+        "pigeonhole modular lemma"
+      ],
+      "detail": "For any a mod m, there exist nonzero x, y with |x|, |y| ≤ √m and ax ≡ ±y (mod m)!"
+    },
+    {
+      "canonical": "Kobayashi's Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "prime divisors of sequence"
+      ],
+      "detail": "Any infinite set of integers with bounded prime divisors has rich additive structure."
+    },
+    {
+      "canonical": "Chevalley-Warning Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "chevalley-warning"
+      ],
+      "detail": "Polynomials over F_p whose degree sum < number of variables have #roots divisible by p!"
+    },
+    {
+      "canonical": "Prime Factorization",
+      "tier": "plankton",
+      "aliases": [
+        "unique factorization"
+      ],
+      "detail": "Every integer > 1 factors uniquely into primes up to order!"
+    },
+    {
+      "canonical": "Divisibility Rules",
+      "tier": "plankton",
+      "aliases": [
+        "divisibility tests"
+      ],
+      "detail": "Fast mod-9, mod-11, mod-8, mod-3 digit rules for mental arithmetic and AMC!"
+    },
+    {
+      "canonical": "GCD and LCM (gcd(a,b) · lcm(a,b) = ab)",
+      "tier": "plankton",
+      "aliases": [
+        "gcd and lcm",
+        "gcd",
+        "lcm"
+      ],
+      "detail": "Greatest common divisor and least common multiple — computed in O(log n) by Euclid's algorithm!"
+    },
+    {
+      "canonical": "Order of an Integer Modulo n (ord_n(a))",
+      "tier": "too_clever",
+      "aliases": [
+        "order of an integer modulo n",
+        "multiplicative order",
+        "order of an element modulo n"
+      ],
+      "detail": "Smallest positive k with a^k ≡ 1 (mod n) — always divides φ(n)!"
+    },
+    {
+      "canonical": "Carmichael Function (λ(n))",
+      "tier": "schooler",
+      "aliases": [
+        "carmichael function"
+      ],
+      "detail": "Exponent of (ℤ/nℤ)* — smallest m such that a^m ≡ 1 (mod n) for all coprime a!"
+    },
+    {
+      "canonical": "Primitive Root Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "primitive root theorem modulo prime powers"
+      ],
+      "detail": "(ℤ/nℤ)* is cyclic if and only if n ∈ {1, 2, 4, p^k, 2p^k} for an odd prime p!"
+    },
+    {
+      "canonical": "Fermat's Sum of Two Squares Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "sum of two squares theorem",
+        "fermat two squares"
+      ],
+      "detail": "An odd prime p = x² + y² if and only if p ≡ 1 (mod 4)!"
+    },
+    {
+      "canonical": "Euler's Criterion (a^{(p-1)/2} ≡ (a/p) mod p)",
+      "tier": "too_clever",
+      "aliases": [
+        "euler's criterion",
+        "euler criterion"
+      ],
+      "detail": "Determines quadratic residuosity modulo an odd prime p in a single modular exponentiation!"
+    },
+    {
+      "canonical": "Gauss's Lemma (Quadratic Residues)",
+      "tier": "schooler",
+      "aliases": [
+        "gauss's lemma",
+        "gauss lemma"
+      ],
+      "detail": "Counts how many residues of a, 2a, ..., ((p−1)/2)a exceed p/2 to prove Quadratic Reciprocity!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "function"
+  ]
+}

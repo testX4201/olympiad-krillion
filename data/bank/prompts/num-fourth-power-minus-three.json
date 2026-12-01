@@ -1,0 +1,81 @@
+{
+  "id": "num-fourth-power-minus-three",
+  "title": "Write down a number of the form k⁴ − 3 (k ≥ 2)",
+  "scopeNote": "13, 78, 253, 622, 1293, 2398, 4093, 6558, 9997, …",
+  "placeholder": "e.g. 13, 78, 253, 622, 1293, 2398, 9997...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "fourth_power_minus_three",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 5 (13, 78, 253, 622)",
+    "too_clever": "6 ≤ k ≤ 12",
+    "schooler": "13 ≤ k ≤ 30",
+    "rare": "31 ≤ k ≤ 100",
+    "deep_cut": "101 ≤ k ≤ 500",
+    "krillion": "k > 500"
+  },
+  "answers": [
+    {
+      "canonical": "13",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁴ − 3 (prime!)."
+    },
+    {
+      "canonical": "78",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3⁴ − 3."
+    },
+    {
+      "canonical": "253",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4⁴ − 3."
+    },
+    {
+      "canonical": "622",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5⁴ − 3."
+    },
+    {
+      "canonical": "1293",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "6⁴ − 3."
+    },
+    {
+      "canonical": "9997",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "10⁴ − 3."
+    },
+    {
+      "canonical": "159997",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "20⁴ − 3."
+    },
+    {
+      "canonical": "6249997",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "50⁴ − 3."
+    },
+    {
+      "canonical": "1599999997",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "200⁴ − 3."
+    },
+    {
+      "canonical": "999999999997",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1000⁴ − 3."
+    }
+  ]
+}

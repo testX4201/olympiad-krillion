@@ -1,0 +1,572 @@
+{
+  "id": "olympiad-website",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a math olympiad website, forum, or online math resource",
+  "scopeNote": "Sites, archives, encyclopedias, and channels used by math students and olympiad contestants.",
+  "placeholder": "e.g. AoPS or OEIS",
+  "matchMode": "text",
+  "sourceLabel": "Math Community",
+  "answers": [
+    {
+      "canonical": "Art of Problem Solving",
+      "tier": "plankton",
+      "detail": "The main math olympiad forum, wiki, and contest archive.",
+      "aliases": [
+        "AoPS"
+      ]
+    },
+    {
+      "canonical": "OEIS",
+      "tier": "plankton",
+      "detail": "Online Encyclopedia of Integer Sequences.",
+      "aliases": [
+        "Online Encyclopedia of Integer Sequences"
+      ]
+    },
+    {
+      "canonical": "3Blue1Brown",
+      "tier": "plankton",
+      "detail": "Grant Sanderson's visual math channel.",
+      "aliases": [
+        "3b1b"
+      ]
+    },
+    {
+      "canonical": "Brilliant",
+      "tier": "plankton",
+      "detail": "Interactive problem-solving site.",
+      "aliases": [
+        "Brilliant.org"
+      ]
+    },
+    {
+      "canonical": "Alcumus",
+      "tier": "too_clever",
+      "detail": "AoPS adaptive practice system.",
+      "aliases": []
+    },
+    {
+      "canonical": "Project Euler",
+      "tier": "too_clever",
+      "detail": "Classic math + programming problem archive.",
+      "aliases": []
+    },
+    {
+      "canonical": "IMO Official",
+      "tier": "too_clever",
+      "detail": "imo-official.org, the official IMO results and statistics archive.",
+      "aliases": [
+        "imo-official.org",
+        "imo official website"
+      ]
+    },
+    {
+      "canonical": "Evan Chen's Website",
+      "tier": "schooler",
+      "detail": "web.evanchen.cc — handouts, Napkin, OTIS, and olympiad advice.",
+      "aliases": [
+        "evanchen.cc",
+        "web.evanchen.cc",
+        "Evan Chen's site",
+        "Evan Chen",
+        "OTIS"
+      ]
+    },
+    {
+      "canonical": "MathOverflow",
+      "tier": "schooler",
+      "detail": "Q&A site for research mathematicians.",
+      "aliases": [
+        "MO"
+      ]
+    },
+    {
+      "canonical": "Math StackExchange",
+      "tier": "schooler",
+      "detail": "Q&A site for mathematics at all levels.",
+      "aliases": [
+        "MathSE",
+        "MSE",
+        "Math.SE"
+      ]
+    },
+    {
+      "canonical": "Wolfram MathWorld",
+      "tier": "schooler",
+      "detail": "Extensive online mathematics encyclopedia.",
+      "aliases": [
+        "MathWorld"
+      ]
+    },
+    {
+      "canonical": "For the Win",
+      "tier": "schooler",
+      "detail": "AoPS real-time countdown math game.",
+      "aliases": [
+        "FTW"
+      ]
+    },
+    {
+      "canonical": "Numberphile",
+      "tier": "schooler",
+      "detail": "Popular math video channel hosted by Brady Haran.",
+      "aliases": []
+    },
+    {
+      "canonical": "Encyclopedia of Triangle Centers",
+      "tier": "rare",
+      "detail": "Clark Kimberling's catalog of 70,000+ triangle centers.",
+      "aliases": [
+        "ETC"
+      ]
+    },
+    {
+      "canonical": "Cut-the-Knot",
+      "tier": "rare",
+      "detail": "Alexander Bogomolny's classic interactive math miscellany.",
+      "aliases": []
+    },
+    {
+      "canonical": "ProofWiki",
+      "tier": "rare",
+      "detail": "Collaborative compendium of mathematical proofs.",
+      "aliases": []
+    },
+    {
+      "canonical": "Mathigon",
+      "tier": "rare",
+      "detail": "Interactive mathematics textbook and Polypad.",
+      "aliases": []
+    },
+    {
+      "canonical": "nLab",
+      "tier": "deep_cut",
+      "detail": "Wiki for category theory, homotopy theory, and higher math.",
+      "aliases": []
+    },
+    {
+      "canonical": "LMFDB",
+      "tier": "deep_cut",
+      "detail": "L-functions and Modular Forms Database.",
+      "aliases": []
+    },
+    {
+      "canonical": "Stacks Project",
+      "tier": "deep_cut",
+      "detail": "Open-source algebraic geometry textbook and reference.",
+      "aliases": []
+    },
+    {
+      "canonical": "IMO Compendium",
+      "tier": "deep_cut",
+      "detail": "Archive of IMO and shortlist problems (also a famous book).",
+      "aliases": []
+    },
+    {
+      "canonical": "Cubic in the Triangle Plane",
+      "tier": "krillion",
+      "detail": "Bernard Gibert's catalogue of triangle cubics (CTC).",
+      "aliases": [
+        "CTC",
+        "Bernard Gibert"
+      ]
+    },
+    {
+      "canonical": "E-Maxx / CP-Algorithms",
+      "tier": "krillion",
+      "detail": "Standard algorithms reference often used by math/IOI crossovers.",
+      "aliases": [
+        "CP-Algorithms"
+      ]
+    },
+    {
+      "canonical": "MathCounts Trainer",
+      "tier": "krillion",
+      "detail": "AoPS MATHCOUNTS training tool.",
+      "aliases": []
+    },
+    {
+      "canonical": "Khan Academy",
+      "tier": "plankton",
+      "detail": "Free online math lessons and practice exercises.",
+      "aliases": []
+    },
+    {
+      "canonical": "MAA AMC",
+      "tier": "schooler",
+      "detail": "Mathematical Association of America competition portal.",
+      "aliases": [
+        "MAA"
+      ]
+    },
+    {
+      "canonical": "Yufei Zhao's Website",
+      "tier": "rare",
+      "detail": "MIT professor's classic olympiad geometry and combinatorics handouts.",
+      "aliases": [
+        "Yufei Zhao's site",
+        "yufeizhao.com"
+      ]
+    },
+    {
+      "canonical": "Imomath",
+      "tier": "rare",
+      "detail": "Olympiad training site by Dušan Djukić and Serbian IMO team.",
+      "aliases": [
+        "imomath.com"
+      ]
+    },
+    {
+      "canonical": "Desmos",
+      "tier": "plankton",
+      "detail": "Interactive online graphing calculator.",
+      "aliases": []
+    },
+    {
+      "canonical": "WolframAlpha",
+      "tier": "plankton",
+      "detail": "Computational knowledge engine by Wolfram Research.",
+      "aliases": [
+        "Wolfram Alpha"
+      ]
+    },
+    {
+      "canonical": "GeoGebra",
+      "tier": "plankton",
+      "detail": "Interactive geometry, algebra, and olympiad diagram tool.",
+      "aliases": []
+    },
+    {
+      "canonical": "arXiv",
+      "tier": "too_clever",
+      "detail": "Open-access preprint repository for mathematics, physics, and CS.",
+      "aliases": []
+    },
+    {
+      "canonical": "Overleaf",
+      "tier": "schooler",
+      "detail": "Collaborative cloud LaTeX editor.",
+      "aliases": []
+    },
+    {
+      "canonical": "Quanta Magazine",
+      "tier": "schooler",
+      "detail": "Simons Foundation science and math journalism site.",
+      "aliases": []
+    },
+    {
+      "canonical": "Polymath Project",
+      "tier": "rare",
+      "detail": "Tim Gowers's massively collaborative online math research platform.",
+      "aliases": [
+        "Polymath"
+      ]
+    },
+    {
+      "canonical": "MathGenealogy",
+      "tier": "deep_cut",
+      "detail": "Mathematics Genealogy Project tracking PhD advisor-student trees.",
+      "aliases": [
+        "Mathematics Genealogy Project"
+      ]
+    },
+    {
+      "canonical": "Erdős Problems",
+      "tier": "krillion",
+      "detail": "Thomas Bloom's curated tracker of Paul Erdős's open and solved problems.",
+      "aliases": [
+        "erdosproblems.com"
+      ]
+    },
+    {
+      "canonical": "Zulip Lean",
+      "tier": "krillion",
+      "detail": "Leanprover Zulip chat coordinating mathlib formalization.",
+      "aliases": [
+        "Lean Zulip"
+      ]
+    },
+    {
+      "canonical": "MathSciNet",
+      "tier": "krillion",
+      "detail": "AMS bibliographic database of mathematical reviews.",
+      "aliases": []
+    },
+    {
+      "canonical": "LaTeX",
+      "tier": "plankton",
+      "aliases": [
+        "tex"
+      ],
+      "detail": "Donald Knuth / Leslie Lamport's mathematical typesetting standard."
+    },
+    {
+      "canonical": "Asymptote",
+      "tier": "schooler",
+      "aliases": [
+        "asy"
+      ],
+      "detail": "Vector graphics language used to draw crisp AoPS & olympiad geometry diagrams!"
+    },
+    {
+      "canonical": "Mathematica",
+      "tier": "too_clever",
+      "aliases": [
+        "wolfram mathematica"
+      ],
+      "detail": "Symbolic computation system powering heavy algebraic exploration."
+    },
+    {
+      "canonical": "MATLAB",
+      "tier": "too_clever",
+      "aliases": [
+        "octave"
+      ],
+      "detail": "Matrix & numerical computing environment."
+    },
+    {
+      "canonical": "SymPy",
+      "tier": "schooler",
+      "aliases": [
+        "python sympy"
+      ],
+      "detail": "Open-source Python library for symbolic math."
+    },
+    {
+      "canonical": "SageMath",
+      "tier": "schooler",
+      "aliases": [
+        "sage"
+      ],
+      "detail": "Open-source computer algebra system unifying PARI/GP, GAP, Maxima, and Python."
+    },
+    {
+      "canonical": "Lean",
+      "tier": "schooler",
+      "aliases": [
+        "lean 4",
+        "mathlib"
+      ],
+      "detail": "Interactive theorem prover used to formalize modern mathematics and olympiad proofs!"
+    },
+    {
+      "canonical": "Math Stack Exchange",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Q&A site for math students and enthusiasts at every level."
+    },
+    {
+      "canonical": "Paul's Online Math Notes",
+      "tier": "too_clever",
+      "aliases": [
+        "pauls online math notes"
+      ],
+      "detail": "Paul Dawkins's classic free calculus and differential equations notes."
+    },
+    {
+      "canonical": "PARI/GP",
+      "tier": "rare",
+      "aliases": [
+        "pari"
+      ],
+      "detail": "Blazing-fast open-source computer algebra system specialized for number theory."
+    },
+    {
+      "canonical": "GAP",
+      "tier": "deep_cut",
+      "aliases": [
+        "groups algorithms programming"
+      ],
+      "detail": "Computational discrete algebra system for finite groups and combinatorics."
+    },
+    {
+      "canonical": "Coq",
+      "tier": "rare",
+      "aliases": [
+        "rocq",
+        "isabelle"
+      ],
+      "detail": "Classic proof assistant used to verify the Four Color Theorem and Feit-Thompson Theorem!"
+    },
+    {
+      "canonical": "Maple",
+      "tier": "too_clever",
+      "aliases": [
+        "maplesoft"
+      ],
+      "detail": "Symbolic & numeric computer algebra system."
+    },
+    {
+      "canonical": "Symbolab",
+      "tier": "plankton",
+      "aliases": [
+        "photomath"
+      ],
+      "detail": "Step-by-step algebra and calculus solver popular with high-school students."
+    },
+    {
+      "canonical": "MathDash",
+      "tier": "deep_cut",
+      "aliases": [
+        "mathdash.live"
+      ],
+      "detail": "Competitive live speed-math and olympiad problem arena."
+    },
+    {
+      "canonical": "Python",
+      "tier": "plankton",
+      "aliases": [
+        "python3"
+      ],
+      "detail": "Go-to programming language for math exploration, brute-force checks, and Project Euler."
+    },
+    {
+      "canonical": "TikZ",
+      "tier": "schooler",
+      "detail": "LaTeX package for programmatic diagrams.",
+      "aliases": [
+        "PGF/TikZ"
+      ]
+    },
+    {
+      "canonical": "Magma",
+      "tier": "rare",
+      "detail": "Computational algebra system for algebra, number theory, and geometry.",
+      "aliases": []
+    },
+    {
+      "canonical": "Julia",
+      "tier": "deep_cut",
+      "detail": "High-performance numerical and scientific programming language.",
+      "aliases": []
+    },
+    {
+      "canonical": "Maxima",
+      "tier": "deep_cut",
+      "detail": "Open-source computer algebra system descended from Macsyma.",
+      "aliases": []
+    },
+    {
+      "canonical": "Agda",
+      "tier": "deep_cut",
+      "detail": "Dependently typed functional language and proof assistant.",
+      "aliases": []
+    },
+    {
+      "canonical": "Cinderella",
+      "tier": "krillion",
+      "detail": "Dynamic geometry software supporting hyperbolic and elliptic planes.",
+      "aliases": []
+    },
+    {
+      "canonical": "Macaulay2",
+      "tier": "krillion",
+      "detail": "Software system for algebraic geometry and commutative algebra.",
+      "aliases": []
+    },
+    {
+      "canonical": "FLINT",
+      "tier": "krillion",
+      "detail": "Fast Library for Number Theory in C.",
+      "aliases": []
+    },
+    {
+      "canonical": "Metamath",
+      "tier": "deep_cut",
+      "detail": "Minimalist formal proof verifier and database of formalized proofs.",
+      "aliases": []
+    },
+    {
+      "canonical": "Kalva (John Scholes's Archive)",
+      "tier": "too_clever",
+      "aliases": [
+        "kalva",
+        "john scholes"
+      ],
+      "detail": "Legendary pre-AoPS archive of IMO, Putnam, and national olympiad problems & solutions!"
+    },
+    {
+      "canonical": "MathLinks",
+      "tier": "too_clever",
+      "aliases": [
+        "mathlinks.ro"
+      ],
+      "detail": "The iconic European/international mirror of the AoPS olympiad community forums!"
+    },
+    {
+      "canonical": "AoPS Wiki",
+      "tier": "plankton",
+      "aliases": [
+        "aops wiki",
+        "artofproblemsolving wiki",
+        "art of problem solving wiki"
+      ],
+      "detail": "Community-edited encyclopedia of olympiad theorems, AMC/AIME/IMO problems, and solutions!"
+    },
+    {
+      "canonical": "AoPS Forums",
+      "tier": "plankton",
+      "aliases": [
+        "aops forums",
+        "artofproblemsolving",
+        "aops community"
+      ],
+      "detail": "The global forum where olympiad students post solutions, mock contests, and blogs!"
+    },
+    {
+      "canonical": "IMO Official Site (imo-official.org)",
+      "tier": "plankton",
+      "aliases": [
+        "imo official site"
+      ],
+      "detail": "Official database of every IMO contestant, country ranking, and problem since 1959!"
+    },
+    {
+      "canonical": "Kalva Archive (John Scholes's Olympiad Problems)",
+      "tier": "schooler",
+      "aliases": [
+        "kalva",
+        "kalva archive"
+      ],
+      "detail": "Classic plain-HTML archive of IMO, Putnam, and national olympiad problems & solutions!"
+    },
+    {
+      "canonical": "Yufei Zhao's Olympiad Handouts Page",
+      "tier": "too_clever",
+      "aliases": [
+        "yufei zhao",
+        "yufei zhao's olympiad page"
+      ],
+      "detail": "MIT professor & former IMO medalist's iconic page of projective geometry, polynomials, and combo handouts!"
+    },
+    {
+      "canonical": "NRICH (University of Cambridge)",
+      "tier": "too_clever",
+      "aliases": [
+        "nrich",
+        "nrich.maths.org"
+      ],
+      "detail": "Cambridge's free library of rich problem-solving tasks and STEP/olympiad prep!"
+    },
+    {
+      "canonical": "Mathematics Stack Exchange (math.stackexchange.com)",
+      "tier": "plankton",
+      "aliases": [
+        "math stack exchange",
+        "mathematics stack exchange",
+        "math.se",
+        "mse"
+      ],
+      "detail": "Massive Q&A community for olympiad, undergraduate, and competition math!"
+    },
+    {
+      "canonical": "PlanetMath",
+      "tier": "rare",
+      "aliases": [
+        "planetmath.org"
+      ],
+      "detail": "Collaborative free math encyclopedia written in LaTeX by mathematicians!"
+    }
+  ]
+}

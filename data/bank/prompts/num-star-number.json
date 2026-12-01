@@ -1,0 +1,87 @@
+{
+  "id": "num-star-number",
+  "title": "Write down a 6-pointed star number 6k(k − 1) + 1",
+  "scopeNote": "Centered 12-gonal / hexagram numbers: 1, 13, 37, 73, 121 (Chinese Checkers board!), 181, 253, 337, …",
+  "placeholder": "e.g. 1, 13, 37, 73, 121, 181...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "star_number",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 5 (1, 13, 37, 73, 121)",
+    "too_clever": "6 ≤ k ≤ 12 (181..793)",
+    "schooler": "13 ≤ k ≤ 30",
+    "rare": "31 ≤ k ≤ 100",
+    "deep_cut": "101 ≤ k ≤ 500",
+    "krillion": "k > 500"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 1."
+    },
+    {
+      "canonical": "13",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 2."
+    },
+    {
+      "canonical": "37",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 3 (also centered hexagonal!)."
+    },
+    {
+      "canonical": "73",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 4."
+    },
+    {
+      "canonical": "121",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 5 (= 11² — holes on a standard Chinese Checkers board!)."
+    },
+    {
+      "canonical": "181",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "k = 6."
+    },
+    {
+      "canonical": "253",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "k = 7 (also triangular T_22!)."
+    },
+    {
+      "canonical": "2281",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "k = 20."
+    },
+    {
+      "canonical": "59401",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "k = 100."
+    },
+    {
+      "canonical": "1497001",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "k = 500."
+    },
+    {
+      "canonical": "5994001",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "k = 1000."
+    }
+  ]
+}

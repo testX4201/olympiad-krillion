@@ -1,0 +1,77 @@
+{
+  "id": "num-sphenic",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a sphenic number (product of 3 distinct primes)",
+  "scopeNote": "A positive integer equal to p * q * r for three distinct primes (30, 42, 66, 70, 78, 102, 105, ...).",
+  "placeholder": "e.g. 30 or 105",
+  "matchMode": "number",
+  "rule": "sphenic",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "<= 70",
+    "too_clever": "71..130",
+    "schooler": "131..500",
+    "rare": "501..5000",
+    "deep_cut": "5001..100,000",
+    "krillion": "> 100,000"
+  },
+  "sourceLabel": "Number Theory (verified live)",
+  "answers": [
+    {
+      "canonical": "30",
+      "tier": "plankton",
+      "detail": "2 x 3 x 5"
+    },
+    {
+      "canonical": "42",
+      "tier": "plankton",
+      "detail": "2 x 3 x 7"
+    },
+    {
+      "canonical": "66",
+      "tier": "plankton",
+      "detail": "2 x 3 x 11"
+    },
+    {
+      "canonical": "70",
+      "tier": "plankton",
+      "detail": "2 x 5 x 7"
+    },
+    {
+      "canonical": "78",
+      "tier": "too_clever",
+      "detail": "2 x 3 x 13"
+    },
+    {
+      "canonical": "105",
+      "tier": "too_clever",
+      "detail": "3 x 5 x 7"
+    },
+    {
+      "canonical": "165",
+      "tier": "schooler",
+      "detail": "3 x 5 x 11"
+    },
+    {
+      "canonical": "231",
+      "tier": "schooler",
+      "detail": "3 x 7 x 11"
+    },
+    {
+      "canonical": "1001",
+      "tier": "rare",
+      "detail": "7 x 11 x 13"
+    },
+    {
+      "canonical": "10153",
+      "tier": "deep_cut",
+      "detail": "11 x 13 x 71"
+    },
+    {
+      "canonical": "102131",
+      "tier": "krillion",
+      "detail": "41 x 47 x 53"
+    }
+  ]
+}

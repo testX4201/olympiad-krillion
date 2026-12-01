@@ -1,0 +1,329 @@
+{
+  "id": "named-classic-function-or-relation-property",
+  "title": "Name a classic property of a mathematical function or relation",
+  "scopeNote": "Core properties used in FEs, algebra, and discrete math (e.g. Injective, Surjective, Bijective, Continuous, Monotonic, Convex, Symmetric, Transitive, Periodic).",
+  "placeholder": "e.g. Injective, Surjective, Bijective, Continuous, Monotonic, Convex...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Injective",
+      "tier": "plankton",
+      "aliases": [
+        "one-to-one",
+        "1-1",
+        "injectivity"
+      ],
+      "detail": "f(a) = f(b) ⇒ a = b."
+    },
+    {
+      "canonical": "Surjective",
+      "tier": "plankton",
+      "aliases": [
+        "onto",
+        "surjectivity"
+      ],
+      "detail": "Every element of the codomain is hit by at least one input."
+    },
+    {
+      "canonical": "Bijective",
+      "tier": "plankton",
+      "aliases": [
+        "one-to-one correspondence",
+        "bijectivity",
+        "invertible"
+      ],
+      "detail": "Both injective and surjective — has a unique two-sided inverse f⁻¹!"
+    },
+    {
+      "canonical": "Continuous",
+      "tier": "plankton",
+      "aliases": [
+        "continuity"
+      ],
+      "detail": "Small changes in x produce arbitrarily small changes in f(x) (no jumps!)."
+    },
+    {
+      "canonical": "Differentiable",
+      "tier": "plankton",
+      "aliases": [
+        "differentiability"
+      ],
+      "detail": "Has a well-defined tangent slope f'(x) at every point."
+    },
+    {
+      "canonical": "Monotonic",
+      "tier": "plankton",
+      "aliases": [
+        "increasing",
+        "decreasing",
+        "strictly increasing",
+        "monotone"
+      ],
+      "detail": "Preserves (or reverses) order: x ≤ y ⇒ f(x) ≤ f(y)."
+    },
+    {
+      "canonical": "Bounded",
+      "tier": "plankton",
+      "aliases": [
+        "bounded above",
+        "bounded below"
+      ],
+      "detail": "|f(x)| ≤ M for some constant M across the domain."
+    },
+    {
+      "canonical": "Periodic",
+      "tier": "plankton",
+      "aliases": [
+        "periodicity"
+      ],
+      "detail": "f(x + T) = f(x) for some period T > 0 (like sin x and {x}!)."
+    },
+    {
+      "canonical": "Even",
+      "tier": "plankton",
+      "aliases": [
+        "even function",
+        "f(-x) = f(x)"
+      ],
+      "detail": "f(−x) = f(x) — symmetric across the y-axis."
+    },
+    {
+      "canonical": "Odd",
+      "tier": "plankton",
+      "aliases": [
+        "odd function",
+        "f(-x) = -f(x)"
+      ],
+      "detail": "f(−x) = −f(x) — 180° rotational symmetry around the origin."
+    },
+    {
+      "canonical": "Convex",
+      "tier": "too_clever",
+      "aliases": [
+        "concave",
+        "convexity",
+        "concave up"
+      ],
+      "detail": "Chord lies ABOVE the graph: f((x+y)/2) ≤ (f(x)+f(y))/2 — powers Jensen's Inequality!"
+    },
+    {
+      "canonical": "Linear",
+      "tier": "plankton",
+      "aliases": [
+        "linearity",
+        "additive"
+      ],
+      "detail": "f(ax + by) = a f(x) + b f(y)."
+    },
+    {
+      "canonical": "Multiplicative",
+      "tier": "too_clever",
+      "aliases": [
+        "completely multiplicative"
+      ],
+      "detail": "f(mn) = f(m) f(n) for coprime m, n (like φ(n), τ(n), σ(n), μ(n)!)."
+    },
+    {
+      "canonical": "Reflexive",
+      "tier": "plankton",
+      "aliases": [
+        "reflexivity"
+      ],
+      "detail": "a ~ a for every element a."
+    },
+    {
+      "canonical": "Symmetric",
+      "tier": "plankton",
+      "aliases": [
+        "symmetry"
+      ],
+      "detail": "a ~ b ⇒ b ~ a."
+    },
+    {
+      "canonical": "Transitive",
+      "tier": "plankton",
+      "aliases": [
+        "transitivity"
+      ],
+      "detail": "a ~ b and b ~ c ⇒ a ~ c."
+    },
+    {
+      "canonical": "Antisymmetric",
+      "tier": "too_clever",
+      "aliases": [
+        "antisymmetry"
+      ],
+      "detail": "a ~ b and b ~ a ⇒ a = b (defining axiom of partial orders like ≤ and divisibility!)."
+    },
+    {
+      "canonical": "Equivalence Relation",
+      "tier": "plankton",
+      "aliases": [
+        "equivalence"
+      ],
+      "detail": "Reflexive + symmetric + transitive — partitions a set into disjoint equivalence classes!"
+    },
+    {
+      "canonical": "Partial Order",
+      "tier": "too_clever",
+      "aliases": [
+        "total order",
+        "linear order"
+      ],
+      "detail": "Reflexive + antisymmetric + transitive relation (like ⊆ or divisibility!)."
+    },
+    {
+      "canonical": "Homogeneous",
+      "tier": "too_clever",
+      "aliases": [
+        "homogeneity"
+      ],
+      "detail": "f(tx) = t^d f(x) — scales uniformly with degree d."
+    },
+    {
+      "canonical": "Involution",
+      "tier": "too_clever",
+      "aliases": [
+        "self-inverse",
+        "f(f(x)) = x"
+      ],
+      "detail": "f(f(x)) = x — applying it twice returns you to the start!"
+    },
+    {
+      "canonical": "Idempotent",
+      "tier": "too_clever",
+      "aliases": [
+        "f(f(x)) = f(x)"
+      ],
+      "detail": "f(f(x)) = f(x) — applying it twice does nothing extra (like projections and |x|!)."
+    },
+    {
+      "canonical": "Smooth",
+      "tier": "too_clever",
+      "aliases": [
+        "infinitely differentiable",
+        "c infinity"
+      ],
+      "detail": "Has derivatives of ALL orders (C^∞)."
+    },
+    {
+      "canonical": "Analytic",
+      "tier": "schooler",
+      "aliases": [
+        "holomorphic",
+        "real analytic"
+      ],
+      "detail": "Locally equal to its own convergent Taylor power series!"
+    },
+    {
+      "canonical": "Uniformly Continuous",
+      "tier": "schooler",
+      "aliases": [
+        "uniform continuity"
+      ],
+      "detail": "A single δ works simultaneously across the ENTIRE domain (automatic on compact sets!)."
+    },
+    {
+      "canonical": "Lipschitz Continuous",
+      "tier": "schooler",
+      "aliases": [
+        "lipschitz",
+        "contraction mapping"
+      ],
+      "detail": "|f(x) − f(y)| ≤ K |x − y| — bounded rate of change everywhere!"
+    },
+    {
+      "canonical": "Subadditive",
+      "tier": "schooler",
+      "aliases": [
+        "superadditive",
+        "fekete's lemma"
+      ],
+      "detail": "f(x + y) ≤ f(x) + f(y) — guarantees lim f(n)/n exists by Fekete's Lemma!"
+    },
+    {
+      "canonical": "Harmonic",
+      "tier": "rare",
+      "aliases": [
+        "satisfies laplace's equation"
+      ],
+      "detail": "∇² f = 0 — value at every point equals the average on every surrounding circle/sphere!"
+    },
+    {
+      "canonical": "Measurable",
+      "tier": "rare",
+      "aliases": [
+        "lebesgue measurable",
+        "borel measurable"
+      ],
+      "detail": "Preimage of every open set is measurable — prerequisite for Lebesgue integration."
+    },
+    {
+      "canonical": "Equicontinuous",
+      "tier": "deep_cut",
+      "aliases": [
+        "arzela-ascoli property"
+      ],
+      "detail": "A whole family of functions sharing a single uniform ε-δ modulus of continuity!"
+    },
+    {
+      "canonical": "Darboux Property",
+      "tier": "krillion",
+      "aliases": [
+        "intermediate value property"
+      ],
+      "detail": "Hits every value between f(a) and f(b) — held by EVERY derivative even when discontinuous (like sin(1/x)!)!"
+    },
+    {
+      "canonical": "Total Relation (Serial / Complete)",
+      "tier": "schooler",
+      "aliases": [
+        "total",
+        "total relation"
+      ],
+      "detail": "Every element of the domain is related to at least one element (or every pair is comparable)!"
+    },
+    {
+      "canonical": "Nilpotent (f^k = 0)",
+      "tier": "schooler",
+      "aliases": [
+        "nilpotent"
+      ],
+      "detail": "Operator or element whose k-th power/iterate vanishes!"
+    },
+    {
+      "canonical": "Submultiplicative",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Satisfies f(xy) ≤ f(x) f(y) for all x, y!"
+    },
+    {
+      "canonical": "Quasiconvex",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Every sublevel set {x : f(x) ≤ c} is convex!"
+    },
+    {
+      "canonical": "Log-Convex",
+      "tier": "rare",
+      "aliases": [
+        "logarithmically convex"
+      ],
+      "detail": "log f(x) is convex (like the Gamma function Γ(x) on x > 0)!"
+    },
+    {
+      "canonical": "Submodular",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Set function with diminishing marginal returns: f(A ∪ B) + f(A ∩ B) ≤ f(A) + f(B)!"
+    },
+    {
+      "canonical": "Well-Founded",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Relation with no infinite descending chain — permits structural induction!"
+    }
+  ]
+}

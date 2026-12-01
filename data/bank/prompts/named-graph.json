@@ -1,0 +1,353 @@
+{
+  "id": "named-graph",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a named graph or graph family",
+  "scopeNote": "Classic graphs and families in graph theory (e.g. Petersen graph, Tree, Hypercube).",
+  "placeholder": "e.g. Petersen graph",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "graph"
+  ],
+  "sourceLabel": "Graph Theory",
+  "answers": [
+    {
+      "canonical": "Complete Graph",
+      "tier": "plankton",
+      "detail": "K_n: every pair of vertices is adjacent.",
+      "aliases": [
+        "K_n",
+        "Clique",
+        "kn"
+      ]
+    },
+    {
+      "canonical": "Tree",
+      "tier": "plankton",
+      "detail": "Connected acyclic graph.",
+      "aliases": [
+        "binary tree",
+        "forest"
+      ]
+    },
+    {
+      "canonical": "Bipartite Graph",
+      "tier": "plankton",
+      "detail": "2-colorable graph with no odd cycles.",
+      "aliases": [
+        "Bipartite"
+      ]
+    },
+    {
+      "canonical": "Cycle Graph",
+      "tier": "plankton",
+      "detail": "C_n: a single closed loop of n vertices.",
+      "aliases": [
+        "C_n",
+        "Cycle",
+        "cn"
+      ]
+    },
+    {
+      "canonical": "Petersen Graph",
+      "tier": "too_clever",
+      "detail": "10-vertex 3-regular non-planar graph, the classic counterexample.",
+      "aliases": [
+        "Petersen"
+      ]
+    },
+    {
+      "canonical": "Complete Bipartite Graph",
+      "tier": "too_clever",
+      "detail": "K_{m,n}, including K_{3,3}.",
+      "aliases": [
+        "K_{m,n}",
+        "K3,3",
+        "K_3,3"
+      ]
+    },
+    {
+      "canonical": "Hypercube Graph",
+      "tier": "schooler",
+      "detail": "Q_n: vertices are n-bit strings differing in 1 bit.",
+      "aliases": [
+        "Hypercube",
+        "Q_n",
+        "cube graph"
+      ]
+    },
+    {
+      "canonical": "Path Graph",
+      "tier": "schooler",
+      "detail": "P_n: a single chain of n vertices.",
+      "aliases": [
+        "P_n",
+        "pn",
+        "path"
+      ]
+    },
+    {
+      "canonical": "Star Graph",
+      "tier": "schooler",
+      "detail": "K_{1,n}: one center connected to n leaves.",
+      "aliases": [
+        "Star",
+        "s_n",
+        "k_1,n"
+      ]
+    },
+    {
+      "canonical": "Wheel Graph",
+      "tier": "schooler",
+      "detail": "W_n: a cycle with a universal hub vertex.",
+      "aliases": [
+        "Wheel",
+        "w_n"
+      ]
+    },
+    {
+      "canonical": "Planar Graph",
+      "tier": "schooler",
+      "detail": "Graph embeddable in the plane without edge crossings.",
+      "aliases": []
+    },
+    {
+      "canonical": "Turán Graph",
+      "tier": "rare",
+      "detail": "Complete multipartite graph maximizing edges with no K_{r+1}.",
+      "aliases": [
+        "t(n,r)"
+      ]
+    },
+    {
+      "canonical": "Heawood Graph",
+      "tier": "rare",
+      "detail": "14-vertex 3-regular bipartite graph, Levi graph of the Fano plane.",
+      "aliases": [
+        "Heawood"
+      ]
+    },
+    {
+      "canonical": "Moser Spindle",
+      "tier": "rare",
+      "detail": "7-vertex unit-distance graph with chromatic number 4.",
+      "aliases": [
+        "moser"
+      ]
+    },
+    {
+      "canonical": "Kneser Graph",
+      "tier": "rare",
+      "detail": "KG(n,k): vertices are k-subsets, edges for disjoint pairs.",
+      "aliases": [
+        "Kneser",
+        "kg(n,k)"
+      ]
+    },
+    {
+      "canonical": "De Bruijn Graph",
+      "tier": "rare",
+      "detail": "Directed graph of overlaps of length-n words.",
+      "aliases": [
+        "De Bruijn"
+      ]
+    },
+    {
+      "canonical": "Coxeter Graph",
+      "tier": "deep_cut",
+      "detail": "28-vertex 3-regular symmetric non-Hamiltonian graph.",
+      "aliases": [
+        "Coxeter"
+      ]
+    },
+    {
+      "canonical": "Desargues Graph",
+      "tier": "deep_cut",
+      "detail": "20-vertex 3-regular bipartite generalized Petersen graph G(10,3).",
+      "aliases": [
+        "Desargues"
+      ]
+    },
+    {
+      "canonical": "Hoffman-Singleton Graph",
+      "tier": "deep_cut",
+      "detail": "Unique 50-vertex 7-regular Moore graph of girth 5.",
+      "aliases": [
+        "Hoffman-Singleton"
+      ]
+    },
+    {
+      "canonical": "Clebsch Graph",
+      "tier": "deep_cut",
+      "detail": "16-vertex 5-regular triangle-free graph.",
+      "aliases": [
+        "Clebsch"
+      ]
+    },
+    {
+      "canonical": "Tutte Graph",
+      "tier": "krillion",
+      "detail": "46-vertex 3-connected cubic planar non-Hamiltonian graph.",
+      "aliases": [
+        "Tutte"
+      ]
+    },
+    {
+      "canonical": "Grötzsch Graph",
+      "tier": "krillion",
+      "detail": "11-vertex triangle-free graph with chromatic number 4.",
+      "aliases": [
+        "grotzsch"
+      ]
+    },
+    {
+      "canonical": "Higman-Sims Graph",
+      "tier": "krillion",
+      "detail": "100-vertex 22-regular strongly regular graph.",
+      "aliases": [
+        "Higman-Sims"
+      ]
+    },
+    {
+      "canonical": "Paley Graph",
+      "tier": "rare",
+      "detail": "Cayley graph of quadratic residues mod q = 1 (mod 4).",
+      "aliases": [
+        "Paley"
+      ]
+    },
+    {
+      "canonical": "Shrikhande Graph",
+      "tier": "deep_cut",
+      "detail": "16-vertex 6-regular strongly regular graph cospectral with the 4x4 rook graph.",
+      "aliases": [
+        "Shrikhande"
+      ]
+    },
+    {
+      "canonical": "Grid Graph",
+      "tier": "too_clever",
+      "detail": "P_m x P_n: 2D lattice graph of an m x n grid.",
+      "aliases": [
+        "Lattice graph",
+        "mesh graph"
+      ]
+    },
+    {
+      "canonical": "Utility Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "k33",
+        "three utilities"
+      ],
+      "detail": "K_{3,3} — one of Kuratowski's two forbidden non-planar minors (alongside K_5)."
+    },
+    {
+      "canonical": "Ladder Graph",
+      "tier": "schooler",
+      "aliases": [
+        "prism graph"
+      ],
+      "detail": "Cartesian product P_n □ K_2 (or C_n □ K_2 for prism graphs)."
+    },
+    {
+      "canonical": "Platonic Graphs",
+      "tier": "schooler",
+      "aliases": [
+        "dodecahedral graph",
+        "icosahedral graph",
+        "octahedral graph"
+      ],
+      "detail": "Vertex-edge skeletons of the five Platonic solids."
+    },
+    {
+      "canonical": "Cayley Graph",
+      "tier": "schooler",
+      "aliases": [
+        "cayley"
+      ],
+      "detail": "Graph encoding a group G with respect to a generating set S."
+    },
+    {
+      "canonical": "Friendship Graph",
+      "tier": "schooler",
+      "aliases": [
+        "windmill graph",
+        "dutch windmill"
+      ],
+      "detail": "n triangles sharing a single common vertex (Friendship Theorem!)."
+    },
+    {
+      "canonical": "Caterpillar Tree",
+      "tier": "rare",
+      "aliases": [
+        "caterpillar"
+      ],
+      "detail": "Tree where every vertex is within distance 1 of a central spine path."
+    },
+    {
+      "canonical": "Circulant Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "circulant"
+      ],
+      "detail": "Cayley graph of a cyclic group Z/nZ."
+    },
+    {
+      "canonical": "Johnson Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "johnson"
+      ],
+      "detail": "k-subsets of [n] adjacent when they intersect in k-1 elements."
+    },
+    {
+      "canonical": "Pappus Graph",
+      "tier": "krillion",
+      "aliases": [
+        "pappus"
+      ],
+      "detail": "18-vertex 3-regular bipartite Levi graph of the Pappus configuration."
+    },
+    {
+      "canonical": "Line Graph",
+      "tier": "rare",
+      "aliases": [
+        "edge graph"
+      ],
+      "detail": "Graph whose vertices are the edges of G, adjacent when they share an endpoint."
+    },
+    {
+      "canonical": "Rado Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "random graph",
+        "erdos-renyi infinite graph"
+      ],
+      "detail": "The unique countable universal homogeneous graph — almost surely obtained by flipping a coin for every edge!"
+    },
+    {
+      "canonical": "Chvátal Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "chvatal graph"
+      ],
+      "detail": "12-vertex, 24-edge 4-regular triangle-free graph with chromatic number 4!"
+    },
+    {
+      "canonical": "Möbius–Kantor Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "mobius-kantor graph",
+        "mobius kantor graph"
+      ],
+      "detail": "16-vertex 3-regular symmetric graph GP(8, 3)!"
+    },
+    {
+      "canonical": "Franklin Graph",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "12-vertex 3-regular bipartite graph showing Heawood's bound is tight on the Klein bottle (6 colors)!"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "num-deficient",
+  "title": "Write down a deficient number (σ(n) < 2n)",
+  "scopeNote": "Any positive integer whose proper divisors sum to less than n (includes all primes and prime powers).",
+  "placeholder": "e.g. 8, 15, 21, 97...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "tierNotes": {
+    "plankton": "n ≤ 10",
+    "too_clever": "11 ≤ n ≤ 50",
+    "schooler": "51 ≤ n ≤ 500",
+    "rare": "501 ≤ n ≤ 5000",
+    "deep_cut": "5001 ≤ n ≤ 100000",
+    "krillion": "n > 100000"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "σ(1) = 1 < 2."
+    },
+    {
+      "canonical": "8",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "σ(8) = 15 < 16 (almost perfect)."
+    },
+    {
+      "canonical": "15",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "σ(15) = 24 < 30."
+    },
+    {
+      "canonical": "27",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "σ(27) = 40 < 54."
+    },
+    {
+      "canonical": "97",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Prime: σ(97) = 98 < 194."
+    },
+    {
+      "canonical": "256",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Power of 2: σ(256) = 511 < 512."
+    },
+    {
+      "canonical": "1001",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "7·11·13: σ(1001) = 1344 < 2002."
+    },
+    {
+      "canonical": "10007",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Prime: σ(10007) = 10008 < 20014."
+    },
+    {
+      "canonical": "100003",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Large deficient prime."
+    },
+    {
+      "canonical": "4",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "σ(4) = 7 < 8."
+    },
+    {
+      "canonical": "21",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "σ(21) = 32 < 42."
+    }
+  ],
+  "rule": "deficient",
+  "expressions": true
+}

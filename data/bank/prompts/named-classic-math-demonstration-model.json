@@ -1,0 +1,305 @@
+{
+  "id": "named-classic-math-demonstration-model",
+  "title": "Name a famous hands-on math demonstration, physical model, or classroom experiment",
+  "scopeNote": "Iconic physical math demos (e.g. Möbius Strip Cutting, Buffon's Needle, Galton Board, Soap Film Minimal Surfaces, Brachistochrone Ramp, Elliptical Pool Table, Double Pendulum).",
+  "placeholder": "e.g. Möbius Strip Cutting, Buffon's Needle, Galton Board, Brachistochrone Ramp...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Möbius Strip Cutting",
+      "tier": "plankton",
+      "aliases": [
+        "mobius strip",
+        "cutting a mobius strip"
+      ],
+      "detail": "Cut a Möbius strip down the center line and you get ONE giant double-length loop instead of two!"
+    },
+    {
+      "canonical": "Buffon's Needle",
+      "tier": "plankton",
+      "aliases": [
+        "buffon's needle experiment",
+        "dropping needles for pi"
+      ],
+      "detail": "Tossing toothpicks onto lined floorboards physically computes 2L/(πD) → π!"
+    },
+    {
+      "canonical": "Galton Board",
+      "tier": "plankton",
+      "aliases": [
+        "quincunx",
+        "bean machine"
+      ],
+      "detail": "Hundreds of steel balls bouncing through pegs build a physical Gaussian bell curve!"
+    },
+    {
+      "canonical": "Soap Film Minimal Surfaces",
+      "tier": "plankton",
+      "aliases": [
+        "soap films",
+        "plateau's soap bubbles",
+        "minimal surface wire"
+      ],
+      "detail": "Dipping a bent wire frame in soapy water instantaneously solves Plateau's variational minimal-area PDE!"
+    },
+    {
+      "canonical": "Brachistochrone Ramp",
+      "tier": "too_clever",
+      "aliases": [
+        "cycloid ramp",
+        "tautochrone ramp"
+      ],
+      "detail": "A marble rolling down a dipped CYCLOID curve beats a straight ramp every single time (Bernoulli 1696)!"
+    },
+    {
+      "canonical": "Elliptical Pool Table",
+      "tier": "plankton",
+      "aliases": [
+        "whispering gallery",
+        "elliptical billiard"
+      ],
+      "detail": "Every ball struck through one focus bounces off the cushion STRAIGHT into the other focus!"
+    },
+    {
+      "canonical": "Parabolic Dish",
+      "tier": "plankton",
+      "aliases": [
+        "parabolic reflector",
+        "solar concentrator"
+      ],
+      "detail": "Every incoming parallel ray bounces directly into the parabola's single focus!"
+    },
+    {
+      "canonical": "Double Pendulum",
+      "tier": "plankton",
+      "aliases": [
+        "chaotic pendulum"
+      ],
+      "detail": "Two linked rods displaying breathtaking deterministic chaos from tiny changes in initial angle!"
+    },
+    {
+      "canonical": "Chladni Plates",
+      "tier": "too_clever",
+      "aliases": [
+        "chladni figures",
+        "sand vibration patterns"
+      ],
+      "detail": "Drawing a violin bow across a sand-dusted metal plate reveals crisp nodal eigenfunctions of the Laplacian!"
+    },
+    {
+      "canonical": "Pythagorean Water Wheel",
+      "tier": "plankton",
+      "aliases": [
+        "liquid pythagorean proof",
+        "pythagorean water demo"
+      ],
+      "detail": "Spinning water-filled squares on legs a and b pours out to fill the c² square to the exact brim!"
+    },
+    {
+      "canonical": "Tower of Hanoi Model",
+      "tier": "plankton",
+      "aliases": [
+        "tower of hanoi"
+      ],
+      "detail": "Wooden pegs and stacked rings physically demonstrating 2^n − 1 recursion!"
+    },
+    {
+      "canonical": "Klein Bottle Glass Model",
+      "tier": "plankton",
+      "aliases": [
+        "klein bottle"
+      ],
+      "detail": "Cliff Stoll's hand-blown glass one-sided non-orientable bottle with zero inside or outside!"
+    },
+    {
+      "canonical": "Coffee Mug to Donut",
+      "tier": "plankton",
+      "aliases": [
+        "torus coffee mug",
+        "clay topology"
+      ],
+      "detail": "Molding a clay coffee cup smoothly into a torus proves both have genus 1!"
+    },
+    {
+      "canonical": "Reuleaux Triangle Rollers",
+      "tier": "too_clever",
+      "aliases": [
+        "constant width rollers",
+        "square wheel bike"
+      ],
+      "detail": "A wooden board rolls completely flat across triangular Reuleaux rollers (constant width!)!"
+    },
+    {
+      "canonical": "String Art Parabola",
+      "tier": "plankton",
+      "aliases": [
+        "string art envelope",
+        "bezier string art"
+      ],
+      "detail": "Straight threads linking evenly spaced axis ticks magically sculpt a smooth parabolic envelope!"
+    },
+    {
+      "canonical": "Paper-Folding Dragon Curve",
+      "tier": "too_clever",
+      "aliases": [
+        "dragon curve fold",
+        "paper folding fractal"
+      ],
+      "detail": "Fold a strip of paper in half 10 times and unfold every crease to 90° to reveal the Heighway Dragon!"
+    },
+    {
+      "canonical": "Hexaflexagon",
+      "tier": "too_clever",
+      "aliases": [
+        "flexagon"
+      ],
+      "detail": "Arthur Stone & Richard Feynman's folded paper hexagon that flips inside-out to reveal hidden faces!"
+    },
+    {
+      "canonical": "Origami Angle Trisection",
+      "tier": "too_clever",
+      "aliases": [
+        "paper folding trisection"
+      ],
+      "detail": "Just 3 crisp origami folds trisect ANY angle — beating compass-and-straightedge!"
+    },
+    {
+      "canonical": "Monty Hall Simulation",
+      "tier": "plankton",
+      "aliases": [
+        "three doors experiment"
+      ],
+      "detail": "Running 100 classroom trials with 3 cups convinces skeptics that switching wins 2/3 of the time!"
+    },
+    {
+      "canonical": "Birthday Paradox Poll",
+      "tier": "plankton",
+      "aliases": [
+        "classroom birthday check"
+      ],
+      "detail": "Asking just 23 students in a lecture hall for their birthdays produces a match >50% of the time!"
+    },
+    {
+      "canonical": "Geodesic Dome",
+      "tier": "plankton",
+      "aliases": [
+        "buckminster fuller dome"
+      ],
+      "detail": "Triangulated spherical truss distributing huge loads across ultra-light struts!"
+    },
+    {
+      "canonical": "Tensegrity Structure",
+      "tier": "too_clever",
+      "aliases": [
+        "floating compression table"
+      ],
+      "detail": "Isolated rigid struts suspended in mid-air purely by tension cables!"
+    },
+    {
+      "canonical": "Gömböc",
+      "tier": "schooler",
+      "aliases": [
+        "gomboc"
+      ],
+      "detail": "Domokos & Várkonyi's 2006 homogeneous convex solid with ONLY ONE stable and ONE unstable balance point (self-rights like a turtle shell!)!"
+    },
+    {
+      "canonical": "Oloid",
+      "tier": "schooler",
+      "aliases": [
+        "wobbling roller"
+      ],
+      "detail": "Paul Schatz's mesmerizing 3D solid whose ENTIRE surface touches the table as it rolls!"
+    },
+    {
+      "canonical": "Hyperbolic Crochet",
+      "tier": "schooler",
+      "aliases": [
+        "crochet hyperbolic plane"
+      ],
+      "detail": "Daina Taimiņa's ruffled yarn models making exponential hyperbolic circumference physically touchable!"
+    },
+    {
+      "canonical": "Foucault Pendulum",
+      "tier": "plankton",
+      "aliases": [
+        "earth rotation pendulum"
+      ],
+      "detail": "Giant swinging pendulum whose plane rotates by 360° sin(latitude) per day, proving Earth's spin!"
+    },
+    {
+      "canonical": "Spirograph Curves",
+      "tier": "plankton",
+      "aliases": [
+        "spirograph",
+        "geared roulette"
+      ],
+      "detail": "Rolling toothed plastic circles tracing epitrochoids and hypotrochoids!"
+    },
+    {
+      "canonical": "Prince Rupert's Cube",
+      "tier": "rare",
+      "aliases": [
+        "cube through a cube"
+      ],
+      "detail": "A wooden cube with a slanted square tunnel wide enough for a STRICTLY LARGER cube (up to 1.06×!) to slide clean through!"
+    },
+    {
+      "canonical": "Peaucellier-Lipkin Linkage",
+      "tier": "deep_cut",
+      "aliases": [
+        "straight line linkage"
+      ],
+      "detail": "7-bar hinged mechanical linkage that converts circular motion into EXACT straight-line motion via circle inversion!"
+    },
+    {
+      "canonical": "Rattleback",
+      "tier": "krillion",
+      "aliases": [
+        "celt stone",
+        "anagyre"
+      ],
+      "detail": "Asymmetric spinning canoe-shaped stone that refuses to spin clockwise — shudders to a halt and reverses counterclockwise!"
+    },
+    {
+      "canonical": "Pendulum Wave",
+      "tier": "plankton",
+      "aliases": [
+        "pendulum wave machine"
+      ],
+      "detail": "Row of pendulums with tuned lengths oscillating in and out of mesmerizing phase patterns!"
+    },
+    {
+      "canonical": "Conic Sections Flashlight",
+      "tier": "plankton",
+      "aliases": [
+        "flashlight conics",
+        "cone of light"
+      ],
+      "detail": "Tilting a flashlight beam against a wall projects a circle, ellipse, parabola, and hyperbola!"
+    },
+    {
+      "canonical": "Spaghetti Trigonometry",
+      "tier": "too_clever",
+      "aliases": [
+        "spaghetti sine curve",
+        "breaking spaghetti triangle"
+      ],
+      "detail": "Transferring unit-circle heights with dry spaghetti strands traces out y = sin x (or breaking spaghetti randomly gives P(triangle) = 1/4!)!"
+    },
+    {
+      "canonical": "Tangram (7-Piece Dissection Puzzle)",
+      "tier": "plankton",
+      "aliases": [
+        "tangram",
+        "tangrams"
+      ],
+      "detail": "Ancient Chinese 7-tans square dissection forming 13 convex polygons and thousands of silhouettes!"
+    }
+  ],
+  "stripSuffixes": [
+    "model"
+  ]
+}

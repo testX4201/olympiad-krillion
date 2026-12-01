@@ -1,0 +1,215 @@
+{
+  "id": "famous-math-media",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a famous math movie, YouTube channel, or publication",
+  "scopeNote": "Well-known math films, documentaries, YouTube channels, and math media (Good Will Hunting, 3Blue1Brown, Numberphile, Quanta Magazine, etc.).",
+  "placeholder": "e.g. 3Blue1Brown or Good Will Hunting",
+  "matchMode": "text",
+  "sourceLabel": "Math Culture & Media",
+  "answers": [
+    {
+      "canonical": "3Blue1Brown",
+      "tier": "plankton",
+      "detail": "Grant Sanderson's iconic visual math YouTube channel (Manim).",
+      "aliases": [
+        "3b1b"
+      ]
+    },
+    {
+      "canonical": "Numberphile",
+      "tier": "plankton",
+      "detail": "Brady Haran's long-running math YouTube channel.",
+      "aliases": []
+    },
+    {
+      "canonical": "Good Will Hunting",
+      "tier": "plankton",
+      "detail": "1997 film about a self-taught MIT janitor solving graph theory problems.",
+      "aliases": []
+    },
+    {
+      "canonical": "A Beautiful Mind",
+      "tier": "plankton",
+      "detail": "2001 Oscar-winning biopic of John Nash.",
+      "aliases": []
+    },
+    {
+      "canonical": "The Imitation Game",
+      "tier": "too_clever",
+      "detail": "2014 film about Alan Turing and Enigma at Bletchley Park.",
+      "aliases": []
+    },
+    {
+      "canonical": "Hidden Figures",
+      "tier": "too_clever",
+      "detail": "2016 film celebrating NASA mathematicians Katherine Johnson, Dorothy Vaughan, and Mary Jackson.",
+      "aliases": []
+    },
+    {
+      "canonical": "The Man Who Knew Infinity",
+      "tier": "too_clever",
+      "detail": "2015 film about Srinivasa Ramanujan and G. H. Hardy at Cambridge.",
+      "aliases": []
+    },
+    {
+      "canonical": "Stand-up Maths",
+      "tier": "too_clever",
+      "detail": "Matt Parker's comedy-math YouTube channel.",
+      "aliases": [
+        "Matt Parker"
+      ]
+    },
+    {
+      "canonical": "Mathologer",
+      "tier": "schooler",
+      "detail": "Burkard Polster's deep visual math YouTube channel.",
+      "aliases": []
+    },
+    {
+      "canonical": "Veritasium",
+      "tier": "schooler",
+      "detail": "Derek Muller's science & math video channel (Collatz, Gödel, complex numbers).",
+      "aliases": []
+    },
+    {
+      "canonical": "Quanta Magazine",
+      "tier": "schooler",
+      "detail": "Simons Foundation publication covering breakthroughs in math and physics.",
+      "aliases": []
+    },
+    {
+      "canonical": "Blackpenredpen",
+      "tier": "schooler",
+      "detail": "Steve Chow's calculus and problem-solving YouTube channel.",
+      "aliases": [
+        "bprp"
+      ]
+    },
+    {
+      "canonical": "Stand and Deliver",
+      "tier": "schooler",
+      "detail": "1988 film about Jaime Escalante's AP Calculus students.",
+      "aliases": []
+    },
+    {
+      "canonical": "Donald in Mathmagic Land",
+      "tier": "schooler",
+      "detail": "1959 Disney animated classic on the golden ratio, billiards, and music.",
+      "aliases": []
+    },
+    {
+      "canonical": "Michael Penn",
+      "tier": "rare",
+      "detail": "Prolific math YouTube channel covering olympiad, Putnam, and number theory.",
+      "aliases": []
+    },
+    {
+      "canonical": "Evan Chen",
+      "tier": "rare",
+      "detail": "Olympiad geometry handouts, OTIS, and YouTube walkthroughs.",
+      "aliases": []
+    },
+    {
+      "canonical": "Vi Hart",
+      "tier": "rare",
+      "detail": "Pioneering doodling-in-math-class YouTube creator.",
+      "aliases": []
+    },
+    {
+      "canonical": "Hard Problems",
+      "tier": "rare",
+      "detail": "2008 documentary following the 2006 US IMO team to Slovenia.",
+      "aliases": []
+    },
+    {
+      "canonical": "Proof",
+      "tier": "rare",
+      "detail": "Play and 2005 film starring Gwyneth Paltrow and Anthony Hopkins.",
+      "aliases": []
+    },
+    {
+      "canonical": "MindYourDecisions",
+      "tier": "rare",
+      "detail": "Presh Talwalkar's math puzzle channel.",
+      "aliases": []
+    },
+    {
+      "canonical": "X + Y",
+      "tier": "deep_cut",
+      "detail": "2014 British film (A Brilliant Young Mind) inspired by IMO medalist Daniel Lightwing.",
+      "aliases": [
+        "A Brilliant Young Mind"
+      ]
+    },
+    {
+      "canonical": "Pi",
+      "tier": "deep_cut",
+      "detail": "Darren Aronofsky's 1998 psychological thriller about a number theorist.",
+      "aliases": []
+    },
+    {
+      "canonical": "N is a Number",
+      "tier": "deep_cut",
+      "detail": "1993 documentary portrait of Paul Erdős.",
+      "aliases": []
+    },
+    {
+      "canonical": "Crux Mathematicorum",
+      "tier": "krillion",
+      "detail": "Canadian Mathematical Society's classic olympiad problem journal.",
+      "aliases": []
+    },
+    {
+      "canonical": "Kvant",
+      "tier": "krillion",
+      "detail": "Legendary Soviet/Russian math and physics magazine for high schoolers.",
+      "aliases": []
+    },
+    {
+      "canonical": "KöMaL",
+      "tier": "krillion",
+      "detail": "Hungarian high-school math and physics journal running since 1894.",
+      "aliases": []
+    },
+    {
+      "canonical": "Khan Academy",
+      "tier": "plankton",
+      "detail": "Sal Khan's free online math education platform and YouTube library.",
+      "aliases": []
+    },
+    {
+      "canonical": "Annals of Mathematics",
+      "tier": "schooler",
+      "aliases": [
+        "annals"
+      ],
+      "detail": "Premier pure mathematics research journal published by Princeton University and IAS."
+    },
+    {
+      "canonical": "Math Horizons",
+      "tier": "rare",
+      "aliases": [
+        "maa math horizons"
+      ],
+      "detail": "MAA's accessible undergraduate and high-school mathematics magazine."
+    },
+    {
+      "canonical": "American Mathematical Monthly",
+      "tier": "too_clever",
+      "aliases": [
+        "the monthly",
+        "amm"
+      ],
+      "detail": "MAA's iconic problem-solving journal since 1894 (home of the famous Monthly Problems section!)!"
+    },
+    {
+      "canonical": "Flatland",
+      "tier": "plankton",
+      "aliases": [
+        "flatland a romance of many dimensions"
+      ],
+      "detail": "Edwin Abbott's 1884 satirical novella about A. Square discovering the 3rd dimension!"
+    }
+  ]
+}

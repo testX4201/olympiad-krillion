@@ -1,0 +1,87 @@
+{
+  "id": "num-sum-of-two-squares",
+  "title": "Write down a sum of two positive squares (a² + b²)",
+  "scopeNote": "Any integer expressible as a² + b² with positive integers a, b. Multi-way sums (3+ ways) hit Krillion!",
+  "placeholder": "e.g. 5, 13, 25, 65, 1105...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "tierNotes": {
+    "plankton": "n ≤ 20 (2, 5, 8, 10, 13, 17, 18, 20)",
+    "too_clever": "21 ≤ n ≤ 65 (25, 29, 50, 65)",
+    "schooler": "66 ≤ n ≤ 500",
+    "rare": "501 ≤ n ≤ 5000",
+    "deep_cut": "5001 ≤ n ≤ 100000",
+    "krillion": "n > 100000 or expressible in 3+ ways (e.g. 325, 1105)"
+  },
+  "answers": [
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1² + 1²."
+    },
+    {
+      "canonical": "5",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1² + 2²."
+    },
+    {
+      "canonical": "13",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2² + 3²."
+    },
+    {
+      "canonical": "25",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "3² + 4²."
+    },
+    {
+      "canonical": "65",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "1² + 8² = 4² + 7²."
+    },
+    {
+      "canonical": "100",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "6² + 8²."
+    },
+    {
+      "canonical": "221",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "5² + 14² = 10² + 11²."
+    },
+    {
+      "canonical": "1009",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "15² + 28²."
+    },
+    {
+      "canonical": "10001",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "1² + 100² = 65² + 76²."
+    },
+    {
+      "canonical": "325",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1² + 18² = 6² + 17² = 10² + 15² (3 ways!)."
+    },
+    {
+      "canonical": "1105",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "5·13·17 — expressible in 4 ways!"
+    }
+  ],
+  "rule": "sum_of_two_squares",
+  "expressions": true
+}

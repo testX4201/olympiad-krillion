@@ -1,0 +1,308 @@
+{
+  "id": "named-classic-magic-square-latin-grid",
+  "title": "Name a classic magic square, Latin square, or combinatorial grid construction",
+  "scopeNote": "Named magic squares, Latin/orthogonal squares, grid designs, or classic number-grid puzzles.",
+  "sourceLabel": "Curated combinatorial grids bank",
+  "placeholder": "e.g. Lo Shu Magic Square",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Lo Shu Magic Square (3×3)",
+      "tier": "plankton",
+      "aliases": [
+        "lo shu",
+        "lo shu square",
+        "3x3 magic square",
+        "lo shu magic square"
+      ],
+      "detail": "Ancient Chinese 3×3 magic square (magic sum 15) — unique up to rotation and reflection!"
+    },
+    {
+      "canonical": "Dürer's Magic Square (4×4)",
+      "tier": "too_clever",
+      "aliases": [
+        "durer magic square",
+        "melencolia square",
+        "albrecht durer square",
+        "durer 4x4",
+        "dürer 4x4"
+      ],
+      "detail": "4×4 magic square in Dürer's 1514 engraving with '15' and '14' side-by-side in the bottom row!"
+    },
+    {
+      "canonical": "Sudoku Grid",
+      "tier": "plankton",
+      "aliases": [
+        "sudoku"
+      ],
+      "detail": "9×9 Latin square partitioned into nine 3×3 boxes — 6.67 × 10²¹ valid grids, min 17 clues!"
+    },
+    {
+      "canonical": "Latin Square",
+      "tier": "plankton",
+      "aliases": [
+        "latin squares"
+      ],
+      "detail": "n × n grid where each of n symbols appears once per row and once per column!"
+    },
+    {
+      "canonical": "Graeco-Latin Square (Euler's 36 Officers)",
+      "tier": "too_clever",
+      "aliases": [
+        "graeco-latin square",
+        "orthogonal latin squares",
+        "mols",
+        "36 officers problem",
+        "euler's 36 officers square",
+        "euler's 36 officers problem"
+      ],
+      "detail": "Two orthogonal Latin squares exist for EVERY order n ≠ 2, 6 (Bose-Shrikhande-Parker disproved Euler!)!"
+    },
+    {
+      "canonical": "Hadamard Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "sylvester matrix",
+        "walsh-hadamard matrix"
+      ],
+      "detail": "n × n matrix of ±1 entries with mutually orthogonal rows — conjectured for every multiple of 4!"
+    },
+    {
+      "canonical": "Pascal's Triangle",
+      "tier": "plankton",
+      "aliases": [
+        "yang hui triangle",
+        "tartaglia triangle"
+      ],
+      "detail": "Triangular array of binomial coefficients C(n, k) bursting with Fibonacci, Sierpinski & Hockey-Stick patterns!"
+    },
+    {
+      "canonical": "Cayley Table",
+      "tier": "too_clever",
+      "aliases": [
+        "multiplication table",
+        "group table"
+      ],
+      "detail": "Every finite group's multiplication table is automatically a Latin square!"
+    },
+    {
+      "canonical": "Parker Square",
+      "tier": "too_clever",
+      "aliases": [
+        "matt parker square"
+      ],
+      "detail": "Matt Parker's famously ALMOST-magic 3×3 square of squares (repeating 23² and missing one diagonal)!"
+    },
+    {
+      "canonical": "Siamese Method (De la Loubère)",
+      "tier": "schooler",
+      "aliases": [
+        "siamese method",
+        "de la loubere method"
+      ],
+      "detail": "Diagonal up-right stepping rule building an n × n magic square for ANY odd n!"
+    },
+    {
+      "canonical": "Panmagic Square (Diabolic Square)",
+      "tier": "schooler",
+      "aliases": [
+        "panmagic square",
+        "pandiagonal magic square",
+        "diabolic magic square"
+      ],
+      "detail": "Magic square where ALL broken diagonals also sum to the magic constant!"
+    },
+    {
+      "canonical": "Bimagic Square",
+      "tier": "rare",
+      "aliases": [
+        "multimagic square"
+      ],
+      "detail": "Magic square that STAYS magic even after you square every single entry!"
+    },
+    {
+      "canonical": "Antimagic Square",
+      "tier": "schooler",
+      "aliases": [
+        "heterosquare"
+      ],
+      "detail": "n × n grid whose row, column, and diagonal sums form consecutive distinct integers!"
+    },
+    {
+      "canonical": "Ben Franklin's 8×8 Magic Square",
+      "tier": "rare",
+      "aliases": [
+        "franklin magic square",
+        "bent diagonal square",
+        "benjamin franklin magic square"
+      ],
+      "detail": "Benjamin Franklin's 8×8 semi-magic square with bent diagonals and 2×2 sub-squares summing to 260!"
+    },
+    {
+      "canonical": "Knight's Tour Magic Square",
+      "tier": "schooler",
+      "aliases": [
+        "euler knight's tour square"
+      ],
+      "detail": "Numbering a chessboard 1..64 along a knight's tour so rows & columns all sum to 260!"
+    },
+    {
+      "canonical": "Sator Square",
+      "tier": "too_clever",
+      "aliases": [
+        "sator arepo tenet opera rotas"
+      ],
+      "detail": "Ancient Roman 5×5 four-way palindromic word square found at Pompeii!"
+    },
+    {
+      "canonical": "Magic Hexagon (Order 3)",
+      "tier": "schooler",
+      "aliases": [
+        "magic hexagon"
+      ],
+      "detail": "19-cell hexagon using 1..19 with every line summing to 38 — proven UNIQUE up to symmetry!"
+    },
+    {
+      "canonical": "Magic Cube",
+      "tier": "too_clever",
+      "aliases": [
+        "perfect magic cube"
+      ],
+      "detail": "3D n × n × n array whose rows, columns, pillars, and space diagonals share the magic sum!"
+    },
+    {
+      "canonical": "Magic Star (Hexagram)",
+      "tier": "too_clever",
+      "aliases": [
+        "magic star"
+      ],
+      "detail": "Star polygon whose vertices hold 1..2n with equal sums along every edge!"
+    },
+    {
+      "canonical": "KenKen (Calcudoku)",
+      "tier": "plankton",
+      "aliases": [
+        "kenken",
+        "calcudoku"
+      ],
+      "detail": "Latin square augmented with arithmetic cages (+, −, ×, ÷)!"
+    },
+    {
+      "canonical": "Kakuro",
+      "tier": "plankton",
+      "aliases": [
+        "cross sums"
+      ],
+      "detail": "Crossword-style sum-partition puzzle using distinct digits 1–9 per run!"
+    },
+    {
+      "canonical": "Nonogram (Picross)",
+      "tier": "plankton",
+      "aliases": [
+        "nonogram",
+        "picross",
+        "griddler"
+      ],
+      "detail": "Binary grid reconstruction from run-length clues on every row and column!"
+    },
+    {
+      "canonical": "Killer Sudoku",
+      "tier": "plankton",
+      "aliases": [
+        "sum sudoku"
+      ],
+      "detail": "Sudoku combined with Kakuro sum cages (using the 45-rule!)!"
+    },
+    {
+      "canonical": "Futoshiki",
+      "tier": "too_clever",
+      "aliases": [
+        "inequality sudoku"
+      ],
+      "detail": "Latin square constrained by < and > inequality signs between adjacent cells!"
+    },
+    {
+      "canonical": "Golomb Ruler",
+      "tier": "schooler",
+      "aliases": [
+        "sidon set"
+      ],
+      "detail": "Set of integer marks with ALL pairwise distances strictly distinct!"
+    },
+    {
+      "canonical": "Costas Array",
+      "tier": "rare",
+      "aliases": [
+        "costas permutation"
+      ],
+      "detail": "n × n permutation matrix where all C(n, 2) displacement vectors between 1s are distinct (sonar/radar!)!"
+    },
+    {
+      "canonical": "Steiner Triple System",
+      "tier": "rare",
+      "aliases": [
+        "kirkman schoolgirl problem",
+        "sts(n)",
+        "kirkman's schoolgirl design"
+      ],
+      "detail": "3-element subsets covering every pair of n elements exactly once (exists iff n ≡ 1 or 3 mod 6)!"
+    },
+    {
+      "canonical": "Fano Plane Incidence Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "fano plane",
+        "pg(2,2)"
+      ],
+      "detail": "7×7 binary incidence matrix of the smallest finite projective plane (7 points, 7 lines)!"
+    },
+    {
+      "canonical": "Room Square",
+      "tier": "deep_cut",
+      "aliases": [
+        "howell design"
+      ],
+      "detail": "Combinatorial round-robin schedule placing every pair of 2n teams once in a (2n−1)×(2n−1) grid!"
+    },
+    {
+      "canonical": "De Bruijn Torus",
+      "tier": "krillion",
+      "aliases": [
+        "2d de bruijn array"
+      ],
+      "detail": "2D cyclic binary grid containing EVERY possible r × c submatrix exactly once!"
+    },
+    {
+      "canonical": "Most-Perfect Magic Square",
+      "tier": "rare",
+      "aliases": [
+        "most-perfect panmagic square"
+      ],
+      "detail": "4k×4k panmagic square where EVERY 2×2 sub-block sums to 2S/n and opposite pairs equal n²+1!"
+    },
+    {
+      "canonical": "Strachey's Method (Singly-Even Magic Squares)",
+      "tier": "rare",
+      "aliases": [
+        "strachey's method",
+        "strachey method"
+      ],
+      "detail": "Classic quadrant-swapping algorithm building magic squares of order 4k + 2 (like 6×6, 10×10)!"
+    },
+    {
+      "canonical": "Semi-Magic Square",
+      "tier": "plankton",
+      "aliases": [
+        "semi magic square",
+        "semimagic square"
+      ],
+      "detail": "Grid whose rows and columns all share the magic sum, without requiring the diagonals to match!"
+    }
+  ],
+  "stripSuffixes": [
+    "matrix",
+    "square"
+  ]
+}

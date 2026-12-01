@@ -1,0 +1,81 @@
+{
+  "id": "num-palindromic-prime",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Write down a palindromic prime",
+  "scopeNote": "A prime number that reads the same forwards and backwards in base 10. Longer palindromes score higher.",
+  "placeholder": "e.g. 131",
+  "matchMode": "number",
+  "rule": "palindromic_prime",
+  "sourceLabel": "Computed primality",
+  "tierNotes": {
+    "plankton": "Single-digit primes or 11",
+    "too_clever": "101 or 131",
+    "schooler": "3-digit palindromic primes",
+    "rare": "Less common 3-digit palindromic primes",
+    "deep_cut": "5-digit palindromic primes",
+    "krillion": "7+ digit palindromic primes"
+  },
+  "answers": [
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "detail": "Single-digit palindromic prime."
+    },
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "detail": "Single-digit palindromic prime."
+    },
+    {
+      "canonical": "11",
+      "tier": "plankton",
+      "detail": "The only palindromic prime with an even number of digits."
+    },
+    {
+      "canonical": "101",
+      "tier": "too_clever",
+      "detail": "Smallest 3-digit palindromic prime."
+    },
+    {
+      "canonical": "131",
+      "tier": "too_clever",
+      "detail": "3-digit palindromic prime."
+    },
+    {
+      "canonical": "151",
+      "tier": "schooler",
+      "detail": "3-digit palindromic prime."
+    },
+    {
+      "canonical": "313",
+      "tier": "schooler",
+      "detail": "3-digit palindromic prime."
+    },
+    {
+      "canonical": "727",
+      "tier": "rare",
+      "detail": "3-digit palindromic prime."
+    },
+    {
+      "canonical": "929",
+      "tier": "rare",
+      "detail": "Largest 3-digit palindromic prime."
+    },
+    {
+      "canonical": "10301",
+      "tier": "deep_cut",
+      "detail": "Smallest 5-digit palindromic prime."
+    },
+    {
+      "canonical": "12421",
+      "tier": "deep_cut",
+      "detail": "5-digit palindromic prime."
+    },
+    {
+      "canonical": "1003001",
+      "tier": "krillion",
+      "detail": "Smallest 7-digit palindromic prime."
+    }
+  ]
+}

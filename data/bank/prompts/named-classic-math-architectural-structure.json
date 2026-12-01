@@ -1,0 +1,284 @@
+{
+  "id": "named-classic-math-architectural-structure",
+  "title": "Name a famous building, bridge, or monument famous for its geometry or math",
+  "scopeNote": "Iconic structures known for catenaries, parabolas, geodesic domes, wallpaper tilings, hyperboloids, magic squares, or golden proportions (e.g. Gateway Arch, Sagrada Família, Alhambra, Sydney Opera House, Beijing Water Cube).",
+  "sourceLabel": "Mathematical architecture & engineering",
+  "placeholder": "e.g. Gateway Arch, Alhambra, Sagrada Família, Beijing Water Cube",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Great Pyramid of Giza",
+      "tier": "plankton",
+      "aliases": [
+        "pyramids of giza",
+        "giza pyramid",
+        "pyramid of khufu"
+      ],
+      "detail": "Square pyramid whose slant-height-to-half-base ratio is ~1.618 (close to φ) and perimeter/height ≈ 2π!"
+    },
+    {
+      "canonical": "Parthenon (Athens)",
+      "tier": "plankton",
+      "aliases": [
+        "parthenon",
+        "the parthenon"
+      ],
+      "detail": "Classical Greek temple famous for optical curvature (entasis) and golden-rectangle facade lore!"
+    },
+    {
+      "canonical": "Eiffel Tower (Paris)",
+      "tier": "plankton",
+      "aliases": [
+        "eiffel tower"
+      ],
+      "detail": "Exponential wind-load curve designed so bending moment from wind vanishes at every height!"
+    },
+    {
+      "canonical": "Gateway Arch (St. Louis)",
+      "tier": "plankton",
+      "aliases": [
+        "st louis arch",
+        "st. louis arch",
+        "gateway arch"
+      ],
+      "detail": "630-foot weighted flattened catenary y = −127.7 cosh(x/127.7) + 757.7 — pure compression!"
+    },
+    {
+      "canonical": "Golden Gate Bridge (San Francisco)",
+      "tier": "plankton",
+      "aliases": [
+        "golden gate bridge",
+        "golden gate"
+      ],
+      "detail": "Main suspension cables form a parabola under uniform deck load (and a catenary before the deck is hung)!"
+    },
+    {
+      "canonical": "Taj Mahal (Agra)",
+      "tier": "plankton",
+      "aliases": [
+        "taj mahal"
+      ],
+      "detail": "Bilateral reflective symmetry, octagonal plan, and modular grid proportions across tomb and gardens!"
+    },
+    {
+      "canonical": "Pantheon Dome (Rome)",
+      "tier": "plankton",
+      "aliases": [
+        "pantheon",
+        "the pantheon",
+        "pantheon dome"
+      ],
+      "detail": "43.3 m unreinforced concrete hemisphere — an exact 43.3 m sphere fits snugly inside the rotunda!"
+    },
+    {
+      "canonical": "Louvre Pyramid (Paris)",
+      "tier": "plankton",
+      "aliases": [
+        "louvre pyramid"
+      ],
+      "detail": "I. M. Pei's glass-and-steel square pyramid of 603 rhombuses and 70 triangles!"
+    },
+    {
+      "canonical": "Sydney Opera House",
+      "tier": "plankton",
+      "aliases": [
+        "opera house"
+      ],
+      "detail": "Jørn Utzon's iconic sails are all precast segments cut from a SINGLE 75.2-meter-radius sphere!"
+    },
+    {
+      "canonical": "Leaning Tower of Pisa",
+      "tier": "plankton",
+      "aliases": [
+        "tower of pisa",
+        "pisa tower"
+      ],
+      "detail": "Center of gravity stayed inside the base circle at ~3.97° tilt — classic statics & Galileo drop lore!"
+    },
+    {
+      "canonical": "Sagrada Família (Barcelona)",
+      "tier": "too_clever",
+      "aliases": [
+        "sagrada familia",
+        "gaudi sagrada familia"
+      ],
+      "detail": "Gaudí's masterpiece of ruled hyperboloids, paraboloids, hanging catenary chains, and a 4×4 magic square summing to 33!"
+    },
+    {
+      "canonical": "Alhambra (Granada)",
+      "tier": "too_clever",
+      "aliases": [
+        "the alhambra",
+        "alhambra palace"
+      ],
+      "detail": "Nasrid palace famous for its Islamic tilework — inspired M. C. Escher and displays wallpaper symmetry groups!"
+    },
+    {
+      "canonical": "Spaceship Earth (Epcot Geodesic Sphere)",
+      "tier": "too_clever",
+      "aliases": [
+        "spaceship earth",
+        "epcot",
+        "epcot ball"
+      ],
+      "detail": "180-foot Buckminster Fuller geodesic sphere clad in 11,324 triangular aluminum-composite facets!"
+    },
+    {
+      "canonical": "Stonehenge",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Neolithic megalithic ring aligned precisely to the summer solstice sunrise and winter solstice sunset!"
+    },
+    {
+      "canonical": "Chichén Itzá (El Castillo)",
+      "tier": "too_clever",
+      "aliases": [
+        "chichen itza",
+        "el castillo"
+      ],
+      "detail": "91 steps × 4 sides + 1 top platform = 365 days of the solar year, plus equinox serpent shadows!"
+    },
+    {
+      "canonical": "Guggenheim Museum Bilbao",
+      "tier": "too_clever",
+      "aliases": [
+        "guggenheim bilbao",
+        "bilbao guggenheim"
+      ],
+      "detail": "Frank Gehry's titanium-clad developable surfaces computed with aerospace CATIA spline geometry!"
+    },
+    {
+      "canonical": "Beijing Water Cube (National Aquatics Center)",
+      "tier": "schooler",
+      "aliases": [
+        "water cube",
+        "beijing water cube"
+      ],
+      "detail": "Steel-and-ETFE facade sliced directly from the Weaire–Phelan minimal-surface foam (beating Lord Kelvin's conjecture)!"
+    },
+    {
+      "canonical": "Eden Project (Geodesic Biomes)",
+      "tier": "schooler",
+      "aliases": [
+        "eden project"
+      ],
+      "detail": "Interlocking hexagonal and pentagonal geodesic domes forming the world's largest indoor rainforest!"
+    },
+    {
+      "canonical": "30 St Mary Axe (The Gherkin, London)",
+      "tier": "schooler",
+      "aliases": [
+        "the gherkin",
+        "gherkin",
+        "30 st mary axe"
+      ],
+      "detail": "Norman Foster's diagrid tower whose spiraling triangular trusses eliminate interior columns!"
+    },
+    {
+      "canonical": "Montréal Biosphère (Expo 67 Dome)",
+      "tier": "schooler",
+      "aliases": [
+        "montreal biosphere",
+        "biosphere",
+        "buckminster fuller dome"
+      ],
+      "detail": "Buckminster Fuller's 76-meter steel geodesic dome — icon of triangular icosahedral subdivision!"
+    },
+    {
+      "canonical": "St. Paul's Cathedral Whispering Gallery",
+      "tier": "schooler",
+      "aliases": [
+        "whispering gallery",
+        "st pauls whispering gallery"
+      ],
+      "detail": "Circular/elliptical acoustic dome where sound waves hug the curved wall via total internal reflection!"
+    },
+    {
+      "canonical": "Hyperboloid Cooling Tower",
+      "tier": "schooler",
+      "aliases": [
+        "cooling tower",
+        "hyperboloid tower"
+      ],
+      "detail": "Doubly ruled surface of revolution built entirely from straight steel rebar beams yet ultra-rigid against wind!"
+    },
+    {
+      "canonical": "Hagia Sophia (Pendentive Dome)",
+      "tier": "schooler",
+      "aliases": [
+        "hagia sophia"
+      ],
+      "detail": "Designed by mathematicians Anthemius of Tralles and Isidore of Miletus — pioneered spherical pendentives!"
+    },
+    {
+      "canonical": "Burj Khalifa (Y-Shaped Buttressed Core)",
+      "tier": "schooler",
+      "aliases": [
+        "burj khalifa"
+      ],
+      "detail": "Spiral 27-tier setback pattern confuses vortex shedding so wind never resonates with the 828 m tower!"
+    },
+    {
+      "canonical": "Shukhov Tower (Moscow Hyperboloid)",
+      "tier": "rare",
+      "aliases": [
+        "shukhov tower",
+        "shabolovka tower"
+      ],
+      "detail": "Vladimir Shukhov's 1922 stacked steel diagrid hyperboloids — world's first hyperboloid lattice tower!"
+    },
+    {
+      "canonical": "Lucky Knot Bridge (Changsha Möbius Bridge)",
+      "tier": "rare",
+      "aliases": [
+        "lucky knot bridge",
+        "mobius bridge"
+      ],
+      "detail": "185-meter pedestrian steel bridge whose intersecting walkways trace a Möbius-like Chinese knot!"
+    },
+    {
+      "canonical": "Kobe Port Tower",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "108-meter red steel hyperboloid lattice tower modeled on a Japanese tsuzumi drum!"
+    },
+    {
+      "canonical": "Canton Tower (Guangzhou)",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "604-meter twisted hyperboloid formed by rotating two ellipses 45° relative to each other!"
+    },
+    {
+      "canonical": "Millau Viaduct",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "World's tallest cable-stayed bridge (343 m), engineered for minimal wind drag across the Tarn gorge!"
+    },
+    {
+      "canonical": "Klein Bottle House (Victoria, Australia)",
+      "tier": "deep_cut",
+      "aliases": [
+        "klein bottle house"
+      ],
+      "detail": "McBride Charles Ryan's origami-folded non-orientable-inspired beach house on the Mornington Peninsula!"
+    },
+    {
+      "canonical": "Philips Pavilion (Expo 58, Xenakis & Le Corbusier)",
+      "tier": "deep_cut",
+      "aliases": [
+        "philips pavilion"
+      ],
+      "detail": "Nine intersecting hyperbolic paraboloids designed by composer-mathematician Iannis Xenakis!"
+    },
+    {
+      "canonical": "Palazzetto dello Sport (Pier Luigi Nervi)",
+      "tier": "krillion",
+      "aliases": [
+        "palazzetto dello sport"
+      ],
+      "detail": "60-meter ribbed concrete dome whose intersecting spiral ribs trace exact isostatic stress trajectories!"
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "fields-medalist",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a Fields Medalist",
+  "scopeNote": "Winners of the Fields Medal (1936–2022), awarded every four years at the ICM.",
+  "placeholder": "e.g. Terence Tao",
+  "matchMode": "person",
+  "sourceLabel": "International Mathematical Union",
+  "answers": [
+    {
+      "canonical": "Terence Tao",
+      "tier": "plankton",
+      "detail": "2006 Fields Medalist (and 1988 IMO Gold).",
+      "aliases": []
+    },
+    {
+      "canonical": "Maryam Mirzakhani",
+      "tier": "plankton",
+      "detail": "2014 Fields Medalist (and 1994–95 IMO Gold).",
+      "aliases": []
+    },
+    {
+      "canonical": "Grigori Perelman",
+      "tier": "plankton",
+      "detail": "2006 Fields Medalist (declined); proved the Poincaré conjecture.",
+      "aliases": [
+        "Grisha Perelman"
+      ]
+    },
+    {
+      "canonical": "Peter Scholze",
+      "tier": "too_clever",
+      "detail": "2018 Fields Medalist (and 3x IMO Gold); perfectoid spaces.",
+      "aliases": []
+    },
+    {
+      "canonical": "June Huh",
+      "tier": "too_clever",
+      "detail": "2022 Fields Medalist; Hodge theory in combinatorics.",
+      "aliases": []
+    },
+    {
+      "canonical": "Maryna Viazovska",
+      "tier": "too_clever",
+      "detail": "2022 Fields Medalist; sphere packing in dimensions 8 and 24.",
+      "aliases": []
+    },
+    {
+      "canonical": "James Maynard",
+      "tier": "schooler",
+      "detail": "2022 Fields Medalist; bounded gaps between primes.",
+      "aliases": []
+    },
+    {
+      "canonical": "Akshay Venkatesh",
+      "tier": "schooler",
+      "detail": "2018 Fields Medalist (and 1994 IMO Bronze); analytic number theory.",
+      "aliases": []
+    },
+    {
+      "canonical": "Timothy Gowers",
+      "tier": "schooler",
+      "detail": "1998 Fields Medalist (and 1981 IMO Gold); combinatorics & Banach spaces.",
+      "aliases": [
+        "Tim Gowers"
+      ]
+    },
+    {
+      "canonical": "Cédric Villani",
+      "tier": "schooler",
+      "detail": "2010 Fields Medalist; optimal transport and Boltzmann equation.",
+      "aliases": []
+    },
+    {
+      "canonical": "Alexander Grothendieck",
+      "tier": "schooler",
+      "detail": "1966 Fields Medalist; algebraic geometry.",
+      "aliases": []
+    },
+    {
+      "canonical": "Jean-Pierre Serre",
+      "tier": "schooler",
+      "detail": "1954 Fields Medalist; youngest winner at age 27.",
+      "aliases": []
+    },
+    {
+      "canonical": "Ngô Bảo Châu",
+      "tier": "rare",
+      "detail": "2010 Fields Medalist (and 2x IMO Gold); Fundamental Lemma.",
+      "aliases": []
+    },
+    {
+      "canonical": "Artur Avila",
+      "tier": "rare",
+      "detail": "2014 Fields Medalist (and 1995 IMO Gold); dynamical systems.",
+      "aliases": []
+    },
+    {
+      "canonical": "Manjul Bhargava",
+      "tier": "rare",
+      "detail": "2014 Fields Medalist; higher composition laws and geometry of numbers.",
+      "aliases": []
+    },
+    {
+      "canonical": "Hugo Duminil-Copin",
+      "tier": "rare",
+      "detail": "2022 Fields Medalist; statistical physics and percolation.",
+      "aliases": []
+    },
+    {
+      "canonical": "Alessio Figalli",
+      "tier": "rare",
+      "detail": "2018 Fields Medalist; optimal transport and Monge-Ampère.",
+      "aliases": []
+    },
+    {
+      "canonical": "Michael Atiyah",
+      "tier": "rare",
+      "detail": "1966 Fields Medalist; Atiyah-Singer index theorem.",
+      "aliases": []
+    },
+    {
+      "canonical": "John Milnor",
+      "tier": "deep_cut",
+      "detail": "1962 Fields Medalist; exotic 7-spheres.",
+      "aliases": []
+    },
+    {
+      "canonical": "Paul Cohen",
+      "tier": "deep_cut",
+      "detail": "1966 Fields Medalist; independence of Continuum Hypothesis via forcing.",
+      "aliases": []
+    },
+    {
+      "canonical": "Alan Baker",
+      "tier": "deep_cut",
+      "detail": "1970 Fields Medalist; linear forms in logarithms.",
+      "aliases": []
+    },
+    {
+      "canonical": "Enrico Bombieri",
+      "tier": "deep_cut",
+      "detail": "1974 Fields Medalist; Bombieri-Vinogradov theorem.",
+      "aliases": []
+    },
+    {
+      "canonical": "Caucher Birkar",
+      "tier": "deep_cut",
+      "detail": "2018 Fields Medalist; birational geometry.",
+      "aliases": []
+    },
+    {
+      "canonical": "Lars Ahlfors",
+      "tier": "krillion",
+      "detail": "1936 Fields Medalist (inaugural winner); complex analysis.",
+      "aliases": []
+    },
+    {
+      "canonical": "Jesse Douglas",
+      "tier": "krillion",
+      "detail": "1936 Fields Medalist (inaugural winner); Plateau's problem.",
+      "aliases": []
+    },
+    {
+      "canonical": "Kunihiko Kodaira",
+      "tier": "krillion",
+      "detail": "1954 Fields Medalist; harmonic integrals and complex manifolds.",
+      "aliases": []
+    },
+    {
+      "canonical": "Klaus Roth",
+      "tier": "deep_cut",
+      "detail": "1958 Fields Medalist; Roth's theorem on Diophantine approximation.",
+      "aliases": []
+    },
+    {
+      "canonical": "Heisuke Hironaka",
+      "tier": "deep_cut",
+      "detail": "1970 Fields Medalist; resolution of singularities in characteristic 0.",
+      "aliases": []
+    },
+    {
+      "canonical": "Laurent Lafforgue",
+      "tier": "rare",
+      "detail": "2002 Fields Medalist (and 2x IMO Silver); Langlands correspondence for function fields.",
+      "aliases": []
+    },
+    {
+      "canonical": "Maxim Kontsevich",
+      "tier": "rare",
+      "detail": "1998 Fields Medalist; deformation quantization and Witten's conjecture.",
+      "aliases": []
+    },
+    {
+      "canonical": "Martin Hairer",
+      "tier": "rare",
+      "aliases": [
+        "hairer"
+      ],
+      "detail": "2014 Fields Medalist for his theory of regularity structures in stochastic PDEs."
+    },
+    {
+      "canonical": "Elon Lindenstrauss",
+      "tier": "rare",
+      "aliases": [
+        "lindenstrauss"
+      ],
+      "detail": "2010 Fields Medalist for measure rigidity in ergodic theory and number theory."
+    },
+    {
+      "canonical": "Pierre Deligne",
+      "tier": "too_clever",
+      "aliases": [
+        "deligne"
+      ],
+      "detail": "1978 Fields Medalist — proved the Weil Conjectures (Riemann Hypothesis over finite fields)!"
+    },
+    {
+      "canonical": "Edward Witten",
+      "tier": "plankton",
+      "aliases": [
+        "witten"
+      ],
+      "detail": "1990 Fields Medalist — the ONLY physicist ever to win the Fields Medal!"
+    },
+    {
+      "canonical": "Vladimir Voevodsky",
+      "tier": "too_clever",
+      "aliases": [
+        "voevodsky"
+      ],
+      "detail": "2002 Fields Medalist — proved the Milnor Conjecture & founded Univalent Foundations!"
+    },
+    {
+      "canonical": "Atle Selberg",
+      "tier": "too_clever",
+      "aliases": [
+        "selberg"
+      ],
+      "detail": "1950 Fields Medalist — elementary proof of the Prime Number Theorem, Selberg sieve & trace formula!"
+    },
+    {
+      "canonical": "Andrei Okounkov",
+      "tier": "schooler",
+      "aliases": [
+        "okounkov"
+      ],
+      "detail": "2006 Fields Medalist — bridges probability, representation theory, and algebraic geometry!"
+    },
+    {
+      "canonical": "Stanislav Smirnov",
+      "tier": "schooler",
+      "aliases": [
+        "stas smirnov"
+      ],
+      "detail": "2010 Fields Medalist (and 2× IMO Gold Medalist!) for conformal invariance of percolation and the 2D Ising model!"
+    }
+  ]
+}

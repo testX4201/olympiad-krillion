@@ -1,0 +1,87 @@
+{
+  "id": "num-power-of-seven",
+  "title": "Write down a positive power of 7 (7^k)",
+  "scopeNote": "Any exact power of 7 (1, 7, 49, 343, 2401, 16807, …). Expressions like 7^10 work too!",
+  "placeholder": "e.g. 7, 49, 343, 2401, 16807...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "power_of_seven",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "7^0..7^3 (1, 7, 49, 343)",
+    "too_clever": "7^4, 7^5 (2401, 16807)",
+    "schooler": "7^6..7^8",
+    "rare": "7^9..7^12",
+    "deep_cut": "7^13..7^18",
+    "krillion": "7^19 or larger"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "7^0."
+    },
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "7^1."
+    },
+    {
+      "canonical": "49",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "7^2."
+    },
+    {
+      "canonical": "343",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "7^3."
+    },
+    {
+      "canonical": "2401",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "7^4."
+    },
+    {
+      "canonical": "16807",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "7^5."
+    },
+    {
+      "canonical": "117649",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "7^6."
+    },
+    {
+      "canonical": "5764801",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "7^8."
+    },
+    {
+      "canonical": "282475249",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "7^10."
+    },
+    {
+      "canonical": "96889010407",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "7^13."
+    },
+    {
+      "canonical": "11398895185373143",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "7^19."
+    }
+  ]
+}

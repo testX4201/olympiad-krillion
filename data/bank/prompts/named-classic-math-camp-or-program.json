@@ -1,0 +1,284 @@
+{
+  "id": "named-classic-math-camp-or-program",
+  "title": "Name a famous math camp, summer program, or math circle for olympiad students",
+  "scopeNote": "Well-known math camps & programs worldwide (e.g. MOP, PROMYS, Ross, Mathcamp, SUMaC, HCSSiM, AwesomeMath, MIT PRIMES, RSI, OTIS, AMOC School of Excellence).",
+  "placeholder": "e.g. MOP, PROMYS, Ross, Mathcamp, SUMaC, AwesomeMath, MIT PRIMES...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "MOP",
+      "tier": "plankton",
+      "aliases": [
+        "mosp",
+        "math olympiad program",
+        "math olympiad summer program"
+      ],
+      "detail": "USA's legendary 3-week IMO training camp (Black, Blue, Green, Red groups!) at Carnegie Mellon!"
+    },
+    {
+      "canonical": "PROMYS",
+      "tier": "plankton",
+      "aliases": [
+        "program in mathematics for young scientists"
+      ],
+      "detail": "6-week Boston University number-theory immersion founded by Glenn Stevens ('Think deeply of simple things!')!"
+    },
+    {
+      "canonical": "Ross Mathematics Program",
+      "tier": "plankton",
+      "aliases": [
+        "ross",
+        "ross program"
+      ],
+      "detail": "Arnold Ross's legendary 6-week number-theory summer program (founded 1957)!"
+    },
+    {
+      "canonical": "Canada/USA Mathcamp",
+      "tier": "plankton",
+      "aliases": [
+        "mathcamp",
+        "usa/canada mathcamp"
+      ],
+      "detail": "5-week eclectic summer math camp famous for its Quilt, Relay, and wild elective classes!"
+    },
+    {
+      "canonical": "SUMaC",
+      "tier": "plankton",
+      "aliases": [
+        "stanford university mathematics camp"
+      ],
+      "detail": "Stanford's 4-week summer program with Program I (abstract algebra/NT) and Program II (algebraic topology)!"
+    },
+    {
+      "canonical": "HCSSiM",
+      "tier": "too_clever",
+      "aliases": [
+        "hampshire college summer studies in mathematics",
+        "hampshire"
+      ],
+      "detail": "6-week Hampshire College summer camp famously obsessed with the number 17 (Yellow Pigs' Day: July 17!)!"
+    },
+    {
+      "canonical": "AwesomeMath",
+      "tier": "plankton",
+      "aliases": [
+        "awesomemath summer program"
+      ],
+      "detail": "Titu Andreescu's popular summer olympiad training program."
+    },
+    {
+      "canonical": "MIT PRIMES",
+      "tier": "plankton",
+      "aliases": [
+        "primes",
+        "primes-usa"
+      ],
+      "detail": "MIT's year-long high-school mathematics research program."
+    },
+    {
+      "canonical": "RSI",
+      "tier": "plankton",
+      "aliases": [
+        "research science institute"
+      ],
+      "detail": "Ultra-selective 6-week MIT summer STEM research program (CEE)."
+    },
+    {
+      "canonical": "OTIS",
+      "tier": "too_clever",
+      "aliases": [
+        "olympiad training for individual study"
+      ],
+      "detail": "Evan Chen's proof-olympiad training program with units, diamonds, and AoPS/Discord community!"
+    },
+    {
+      "canonical": "Idea Math",
+      "tier": "too_clever",
+      "aliases": [
+        "ideamath"
+      ],
+      "detail": "Zuming Feng's competition math summer program."
+    },
+    {
+      "canonical": "MathPath",
+      "tier": "plankton",
+      "aliases": [
+        "math path"
+      ],
+      "detail": "4-week national summer camp for mathematically gifted middle-schoolers (ages 11–14)!"
+    },
+    {
+      "canonical": "MathILy",
+      "tier": "schooler",
+      "aliases": [
+        "mathily-er"
+      ],
+      "detail": "5-week inquiry-based summer math program at Bryn Mawr College!"
+    },
+    {
+      "canonical": "AMOC School of Excellence",
+      "tier": "schooler",
+      "aliases": [
+        "amoc december school",
+        "australian maths olympiad camp",
+        "amoc selection school"
+      ],
+      "detail": "Australia's IMO/EGMO training camps run by the Australian Maths Trust (AMT)!"
+    },
+    {
+      "canonical": "UKMT National Maths Summer School",
+      "tier": "schooler",
+      "aliases": [
+        "ukmt summer school",
+        "oxford trinity camp"
+      ],
+      "detail": "UK Mathematics Trust summer camps and BMO/IMO training squads!"
+    },
+    {
+      "canonical": "IMOTC",
+      "tier": "schooler",
+      "aliases": [
+        "imo training camp india",
+        "hbcse camp"
+      ],
+      "detail": "India's 4-week IMO Training Camp at HBCSE Mumbai!"
+    },
+    {
+      "canonical": "CMO Winter Camp",
+      "tier": "schooler",
+      "aliases": [
+        "canadian imo camp"
+      ],
+      "detail": "Canadian Mathematical Society's winter training camp at York University!"
+    },
+    {
+      "canonical": "Berkeley Math Circle",
+      "tier": "too_clever",
+      "aliases": [
+        "bmc"
+      ],
+      "detail": "One of the oldest and largest US math circles (founded 1998 at UC Berkeley by Zvezdelina Stankova!)."
+    },
+    {
+      "canonical": "Euler Circle",
+      "tier": "schooler",
+      "aliases": [
+        "simon rubinstein-salzedo"
+      ],
+      "detail": "Bay Area advanced mathematics circle & research program."
+    },
+    {
+      "canonical": "AlphaStar Academy",
+      "tier": "too_clever",
+      "aliases": [
+        "alphastar"
+      ],
+      "detail": "Well-known USAMC/USAMO/USACO training academy."
+    },
+    {
+      "canonical": "Art of Problem Solving Online School",
+      "tier": "plankton",
+      "aliases": [
+        "aops online",
+        "woot"
+      ],
+      "detail": "AoPS's WOOT (Worldwide Online Olympiad Training) and live math classes!"
+    },
+    {
+      "canonical": "SPARC",
+      "tier": "schooler",
+      "aliases": [
+        "summer program for applied rationality and cognition"
+      ],
+      "detail": "2-week Bay Area summer camp with huge MOPper/olympiad overlap!"
+    },
+    {
+      "canonical": "ESPR",
+      "tier": "rare",
+      "aliases": [
+        "european summer program on rationality"
+      ],
+      "detail": "European sister camp to SPARC popular among European IMO/IOI medalists!"
+    },
+    {
+      "canonical": "PROMYS Europe",
+      "tier": "schooler",
+      "aliases": [
+        "promys india"
+      ],
+      "detail": "Oxford and Bengaluru sister programs of Boston's PROMYS!"
+    },
+    {
+      "canonical": "Everaise Academy",
+      "tier": "schooler",
+      "aliases": [
+        "everaise"
+      ],
+      "detail": "Student-founded online olympiad math, physics, and astronomy summer academy."
+    },
+    {
+      "canonical": "Momentum Learning",
+      "tier": "too_clever",
+      "aliases": [
+        "random math",
+        "star league"
+      ],
+      "detail": "Popular US competition-math coaching programs."
+    },
+    {
+      "canonical": "Mathworks Honors Summer Math Camp",
+      "tier": "schooler",
+      "aliases": [
+        "hsmc",
+        "texas state hsmc"
+      ],
+      "detail": "6-week Texas State University summer math & research camp!"
+    },
+    {
+      "canonical": "EGMO Training Camp",
+      "tier": "too_clever",
+      "aliases": [
+        "egmo camp",
+        "math prize for girls camp"
+      ],
+      "detail": "National training camps preparing squads for the European Girls' Mathematical Olympiad!"
+    },
+    {
+      "canonical": "Kvant / Sirius Math Shift",
+      "tier": "rare",
+      "aliases": [
+        "sirius sochi",
+        "dubna summer school"
+      ],
+      "detail": "Russia's intensive olympiad math shifts at Sirius (Sochi) and Dubna!"
+    },
+    {
+      "canonical": "Hungarian-Polish / MEMO Camp",
+      "tier": "deep_cut",
+      "aliases": [
+        "camp budapest",
+        "abacus camp"
+      ],
+      "detail": "Central European olympiad math training camps (Hungary, Poland, Romania)!"
+    },
+    {
+      "canonical": "San Jose Math Circle",
+      "tier": "rare",
+      "aliases": [
+        "math circle"
+      ],
+      "detail": "Long-running Silicon Valley olympiad math circle."
+    },
+    {
+      "canonical": "Kolmogorov School (AESC MSU)",
+      "tier": "krillion",
+      "aliases": [
+        "sunc mgu",
+        "school 18"
+      ],
+      "detail": "Andrey Kolmogorov's legendary boarding school at Moscow State University that produced dozens of IMO gold medalists!"
+    }
+  ]
+}

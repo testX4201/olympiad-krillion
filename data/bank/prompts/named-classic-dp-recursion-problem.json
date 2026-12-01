@@ -1,0 +1,341 @@
+{
+  "id": "named-classic-dp-recursion-problem",
+  "title": "Name a classic dynamic programming or recursion problem in combinatorics and CS",
+  "scopeNote": "Iconic DP & recurrence classics (e.g. Fibonacci, Climbing Stairs, Coin Change, Knapsack, LIS, LCS, Edit Distance, Grid Paths, Tower of Hanoi, Kadane's Algorithm).",
+  "placeholder": "e.g. Fibonacci, Climbing Stairs, Coin Change, Knapsack, LIS, LCS, Tower of Hanoi...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Fibonacci Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "fibonacci"
+      ],
+      "detail": "F_n = F_{n−1} + F_{n−2} — the 'Hello World' of recursion and memoization!"
+    },
+    {
+      "canonical": "Climbing Stairs",
+      "tier": "plankton",
+      "aliases": [
+        "staircase problem"
+      ],
+      "detail": "Ways to climb n stairs taking 1 or 2 steps at a time = F_{n+1}!"
+    },
+    {
+      "canonical": "Coin Change",
+      "tier": "plankton",
+      "aliases": [
+        "making change",
+        "minimum coins"
+      ],
+      "detail": "Fewest coins (or number of ways!) to sum to target amount N."
+    },
+    {
+      "canonical": "0-1 Knapsack",
+      "tier": "plankton",
+      "aliases": [
+        "knapsack",
+        "unbounded knapsack"
+      ],
+      "detail": "Maximize total value of items fitting within capacity W."
+    },
+    {
+      "canonical": "Longest Increasing Subsequence",
+      "tier": "plankton",
+      "aliases": [
+        "lis"
+      ],
+      "detail": "Classic O(n log n) DP / patience sorting problem — also powers the Erdős-Szekeres Theorem!"
+    },
+    {
+      "canonical": "Longest Common Subsequence",
+      "tier": "plankton",
+      "aliases": [
+        "lcs"
+      ],
+      "detail": "Longest sequence appearing in order inside both strings A and B!"
+    },
+    {
+      "canonical": "Edit Distance",
+      "tier": "too_clever",
+      "aliases": [
+        "levenshtein distance"
+      ],
+      "detail": "Minimum insertions, deletions, and substitutions to transform string A into string B!"
+    },
+    {
+      "canonical": "Grid Paths",
+      "tier": "plankton",
+      "aliases": [
+        "lattice paths",
+        "unique paths"
+      ],
+      "detail": "dp[i][j] = dp[i−1][j] + dp[i][j−1] — counts monotone paths from (0,0) to (m,n) = C(m+n, m)!"
+    },
+    {
+      "canonical": "Tower of Hanoi",
+      "tier": "plankton",
+      "aliases": [
+        "hanoi"
+      ],
+      "detail": "T_n = 2 T_{n−1} + 1 = 2^n − 1 moves to transfer n disks!"
+    },
+    {
+      "canonical": "Maximum Subarray",
+      "tier": "plankton",
+      "aliases": [
+        "kadane's algorithm",
+        "kadane",
+        "max subarray sum"
+      ],
+      "detail": "O(n) DP: dp[i] = max(a[i], dp[i−1] + a[i])!"
+    },
+    {
+      "canonical": "Subset Sum",
+      "tier": "plankton",
+      "aliases": [
+        "partition problem"
+      ],
+      "detail": "Does any subset of given integers sum to target T?"
+    },
+    {
+      "canonical": "Matrix Chain Multiplication",
+      "tier": "too_clever",
+      "aliases": [
+        "matrix chain",
+        "interval dp"
+      ],
+      "detail": "Optimal parenthesization of A_1 A_2 … A_n — textbook O(n³) interval DP!"
+    },
+    {
+      "canonical": "Rod Cutting",
+      "tier": "too_clever",
+      "aliases": [
+        "cutting a rod"
+      ],
+      "detail": "Maximize revenue by slicing a rod of length n into priced pieces."
+    },
+    {
+      "canonical": "Egg Dropping Puzzle",
+      "tier": "too_clever",
+      "aliases": [
+        "two eggs problem",
+        "egg drop"
+      ],
+      "detail": "Minimum worst-case drops to find the critical floor with k eggs and n floors!"
+    },
+    {
+      "canonical": "Polygon Triangulation",
+      "tier": "too_clever",
+      "aliases": [
+        "catalan dp",
+        "minimum weight triangulation"
+      ],
+      "detail": "Counting (or minimizing cost of) triangulations of a convex n-gon via Catalan recurrence!"
+    },
+    {
+      "canonical": "Derangements",
+      "tier": "too_clever",
+      "aliases": [
+        "hat check recurrence"
+      ],
+      "detail": "D_n = (n − 1)(D_{n−1} + D_{n−2}) — permutations with zero fixed points!"
+    },
+    {
+      "canonical": "Domino Tiling",
+      "tier": "plankton",
+      "aliases": [
+        "tiling a 2xn board",
+        "broken profile dp"
+      ],
+      "detail": "2 × n domino tilings give Fibonacci F_{n+1}; 3 × 2n gives a_n = 4 a_{n−1} − a_{n−2}!"
+    },
+    {
+      "canonical": "Josephus Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "josephus recurrence"
+      ],
+      "detail": "J(n, k) = (J(n − 1, k) + k) mod n — survivor in a circle eliminating every k-th person!"
+    },
+    {
+      "canonical": "Pascal's Triangle Recurrence",
+      "tier": "plankton",
+      "aliases": [
+        "binomial coefficients dp",
+        "pascal's identity"
+      ],
+      "detail": "C(n, k) = C(n − 1, k − 1) + C(n − 1, k)."
+    },
+    {
+      "canonical": "Integer Partitions",
+      "tier": "too_clever",
+      "aliases": [
+        "partition recurrence",
+        "euler pentagonal recurrence"
+      ],
+      "detail": "Counting ways to write n as an unordered sum of positive integers."
+    },
+    {
+      "canonical": "Catalan Parentheses",
+      "tier": "plankton",
+      "aliases": [
+        "balanced parentheses",
+        "dyck paths",
+        "catalan numbers"
+      ],
+      "detail": "C_n = ∑ C_i C_{n−1−i} valid bracketings of n pairs of parentheses!"
+    },
+    {
+      "canonical": "Traveling Salesman Bitmask DP",
+      "tier": "schooler",
+      "aliases": [
+        "held-karp algorithm",
+        "bitmask dp",
+        "tsp dp"
+      ],
+      "detail": "O(n² 2^n) bitmask DP beating brute-force O(n!) on the Traveling Salesman Problem!"
+    },
+    {
+      "canonical": "House Robber",
+      "tier": "plankton",
+      "aliases": [
+        "maximum independent set on a path",
+        "non-adjacent sum"
+      ],
+      "detail": "Max sum of non-adjacent elements: dp[i] = max(dp[i−1], dp[i−2] + a[i])!"
+    },
+    {
+      "canonical": "Word Break",
+      "tier": "too_clever",
+      "aliases": [
+        "palindrome partitioning"
+      ],
+      "detail": "Can a string be segmented into valid dictionary words (or minimum palindromes)?"
+    },
+    {
+      "canonical": "Shortest Path in a DAG",
+      "tier": "too_clever",
+      "aliases": [
+        "dag dp",
+        "longest path in a dag"
+      ],
+      "detail": "Relax edges in topological order for O(V + E) exact shortest/longest paths!"
+    },
+    {
+      "canonical": "Tree Diameter / Tree DP",
+      "tier": "schooler",
+      "aliases": [
+        "rerooting dp",
+        "tree independent set"
+      ],
+      "detail": "Bottom-up subtree DP solving diameter, max independent set, and vertex cover on trees in O(n)!"
+    },
+    {
+      "canonical": "Digit DP",
+      "tier": "schooler",
+      "aliases": [
+        "counting numbers with digit constraint"
+      ],
+      "detail": "Count integers in [0, N] satisfying a digit-sum or forbidden-digit property digit by digit!"
+    },
+    {
+      "canonical": "Optimal Binary Search Tree",
+      "tier": "rare",
+      "aliases": [
+        "knuth optimization"
+      ],
+      "detail": "Minimize expected search cost — Knuth's Quadrangle Inequality speeds it from O(n³) to O(n²)!"
+    },
+    {
+      "canonical": "Viterbi Algorithm",
+      "tier": "rare",
+      "aliases": [
+        "hmm decoding"
+      ],
+      "detail": "DP finding the most likely hidden state sequence in a Hidden Markov Model!"
+    },
+    {
+      "canonical": "CYK Algorithm",
+      "tier": "deep_cut",
+      "aliases": [
+        "cocke-younger-kasami"
+      ],
+      "detail": "O(n³) interval DP testing membership in any Chomsky-Normal-Form context-free grammar!"
+    },
+    {
+      "canonical": "SOS DP",
+      "tier": "krillion",
+      "aliases": [
+        "sum over subsets dp",
+        "zeta transform on hypercube"
+      ],
+      "detail": "Computes ∑_{S ⊆ mask} A[S] for ALL 2^n masks simultaneously in O(n 2^n) instead of O(3^n)!"
+    },
+    {
+      "canonical": "Egg Dropping Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "egg dropping",
+        "two eggs 100 floors"
+      ],
+      "detail": "Minimize worst-case drops with k eggs and n floors via DP or binomial sums!"
+    },
+    {
+      "canonical": "Longest Palindromic Subsequence (LPS)",
+      "tier": "plankton",
+      "aliases": [
+        "longest palindromic subsequence",
+        "lps"
+      ],
+      "detail": "Interval DP (or LCS with reversed string) in O(n²)!"
+    },
+    {
+      "canonical": "Weighted Interval Scheduling",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Select maximum-weight non-overlapping intervals in O(n log n) via binary search + 1D DP!"
+    },
+    {
+      "canonical": "Held–Karp Algorithm (Bitmask DP TSP)",
+      "tier": "schooler",
+      "aliases": [
+        "held-karp tsp",
+        "held karp tsp",
+        "held-karp"
+      ],
+      "detail": "Exact Traveling Salesman Problem in O(n² 2^n) via subset bitmask DP!"
+    },
+    {
+      "canonical": "Derangement Recurrence (D_n = (n−1)(D_{n-1} + D_{n-2}))",
+      "tier": "too_clever",
+      "aliases": [
+        "derangement recurrence",
+        "derangements"
+      ],
+      "detail": "Counts permutations with no fixed points — D_n ≈ n!/e!"
+    },
+    {
+      "canonical": "Catalan Polygon Triangulation",
+      "tier": "too_clever",
+      "aliases": [
+        "polygon triangulation"
+      ],
+      "detail": "Number of ways to triangulate a convex (n+2)-gon is the Catalan recurrence C_n = Σ C_i C_{n-1-i}!"
+    },
+    {
+      "canonical": "Stirling Numbers of the Second Kind Recurrence",
+      "tier": "schooler",
+      "aliases": [
+        "stirling numbers of the second kind"
+      ],
+      "detail": "S(n, k) = k · S(n−1, k) + S(n−1, k−1)!"
+    }
+  ],
+  "stripSuffixes": [
+    "algorithm",
+    "problem"
+  ]
+}

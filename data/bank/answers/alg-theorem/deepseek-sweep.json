@@ -1,0 +1,23 @@
+[
+  {
+    "canonical": "Newton's Inequalities",
+    "tier": "too_clever",
+    "aliases": [
+      "newtons inequality",
+      "newton's inequality",
+      "maclaurin-newton"
+    ],
+    "detail": "Log-concavity of elementary symmetric averages e_k² ≥ e_{k−1} e_{k+1} for real-rooted polynomials!"
+  },
+  {
+    "canonical": "Bergström's Inequality (Titu's Lemma / Engel Form)",
+    "tier": "too_clever",
+    "aliases": [
+      "bergstrom's inequality",
+      "bergstrom inequality",
+      "titu's lemma",
+      "engel form"
+    ],
+    "detail": "Σ a_i² / b_i ≥ (Σ a_i)² / (Σ b_i) for positive b_i — the most-used Cauchy-Schwarz corollary at the IMO!"
+  }
+]

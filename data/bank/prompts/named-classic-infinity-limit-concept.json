@@ -1,0 +1,367 @@
+{
+  "id": "named-classic-infinity-limit-concept",
+  "title": "Name a classic concept involving infinity, limits, or convergence in mathematics",
+  "scopeNote": "From Limit, Infinity, Convergent/Divergent, Geometric & Harmonic Series to Cauchy Sequence, Asymptote, Hilbert's Hotel, Cantor's Diagonal, and Point at Infinity.",
+  "placeholder": "e.g. Limit, Infinity, Convergent, Divergent, Harmonic Series, Cauchy Sequence...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Limit",
+      "tier": "plankton",
+      "aliases": [
+        "epsilon-delta",
+        "limit of a function",
+        "limit of a sequence"
+      ],
+      "detail": "Value f(x) or a_n approaches arbitrarily closely as x → c or n → ∞."
+    },
+    {
+      "canonical": "Infinity",
+      "tier": "plankton",
+      "aliases": [
+        "infinite",
+        "positive infinity",
+        "negative infinity"
+      ],
+      "detail": "Unboundedness (∞) — and Georg Cantor showed infinities come in STRICTLY different sizes!"
+    },
+    {
+      "canonical": "Convergent",
+      "tier": "plankton",
+      "aliases": [
+        "convergence",
+        "convergent sequence",
+        "convergent series"
+      ],
+      "detail": "Approaches a single finite limit L as n → ∞."
+    },
+    {
+      "canonical": "Divergent",
+      "tier": "plankton",
+      "aliases": [
+        "divergence",
+        "divergent sequence",
+        "divergent series"
+      ],
+      "detail": "Fails to approach any finite limit (blows up to ∞ or oscillates forever!)."
+    },
+    {
+      "canonical": "Geometric Series",
+      "tier": "plankton",
+      "aliases": [
+        "infinite geometric series"
+      ],
+      "detail": "∑ a r^n = a / (1 − r) converges iff |r| < 1!"
+    },
+    {
+      "canonical": "Harmonic Series",
+      "tier": "plankton",
+      "aliases": [
+        "1 + 1/2 + 1/3 + ..."
+      ],
+      "detail": "∑ 1/n DIVERGES to ∞ even though its terms shrink to 0 (Oresme's 1350 grouping proof!)!"
+    },
+    {
+      "canonical": "Telescoping Series",
+      "tier": "plankton",
+      "aliases": [
+        "telescoping sum"
+      ],
+      "detail": "Consecutive terms cancel pairwise, leaving only the first and last terms!"
+    },
+    {
+      "canonical": "P-Series",
+      "tier": "plankton",
+      "aliases": [
+        "zeta series",
+        "1/n^p"
+      ],
+      "detail": "∑ 1/n^p converges iff p > 1 (p = 2 gives the Basel sum π²/6!)!"
+    },
+    {
+      "canonical": "Alternating Series",
+      "tier": "plankton",
+      "aliases": [
+        "alternating harmonic series",
+        "leibniz test"
+      ],
+      "detail": "∑ (−1)^n a_n converges whenever a_n decreases monotonically to 0!"
+    },
+    {
+      "canonical": "Power Series",
+      "tier": "plankton",
+      "aliases": [
+        "taylor series",
+        "maclaurin series"
+      ],
+      "detail": "Infinite polynomial ∑ c_n (x − a)^n representing smooth functions."
+    },
+    {
+      "canonical": "Radius of Convergence",
+      "tier": "too_clever",
+      "aliases": [
+        "interval of convergence"
+      ],
+      "detail": "Distance R from the center within which a power series converges (1/R = limsup |c_n|^{1/n}!)."
+    },
+    {
+      "canonical": "Asymptote",
+      "tier": "plankton",
+      "aliases": [
+        "horizontal asymptote",
+        "vertical asymptote",
+        "slant asymptote"
+      ],
+      "detail": "Line a curve approaches arbitrarily closely at infinity or near a pole."
+    },
+    {
+      "canonical": "Indeterminate Form",
+      "tier": "plankton",
+      "aliases": [
+        "0/0",
+        "infinity/infinity",
+        "1^infinity"
+      ],
+      "detail": "Limit shapes like 0/0, ∞/∞, 0·∞, ∞−∞, 1^∞ whose true limit depends on relative growth rates!"
+    },
+    {
+      "canonical": "Cauchy Sequence",
+      "tier": "too_clever",
+      "aliases": [
+        "cauchy criterion",
+        "completeness"
+      ],
+      "detail": "Terms eventually get arbitrarily close to EACH OTHER — in ℝ, every Cauchy sequence converges!"
+    },
+    {
+      "canonical": "Monotone Convergence",
+      "tier": "too_clever",
+      "aliases": [
+        "monotone convergence theorem",
+        "bounded monotone sequence"
+      ],
+      "detail": "Every bounded increasing (or decreasing) sequence of real numbers MUST converge!"
+    },
+    {
+      "canonical": "Subsequence",
+      "tier": "too_clever",
+      "aliases": [
+        "bolzano-weierstrass",
+        "limit point",
+        "accumulation point"
+      ],
+      "detail": "Every bounded real sequence has a convergent subsequence (Bolzano-Weierstrass)!"
+    },
+    {
+      "canonical": "Limit Superior",
+      "tier": "schooler",
+      "aliases": [
+        "limsup",
+        "liminf",
+        "limit inferior",
+        "limit superior and limit inferior"
+      ],
+      "detail": "Largest (and smallest) subsequential limit — ALWAYS exists even when the ordinary limit doesn't!"
+    },
+    {
+      "canonical": "Absolute Convergence",
+      "tier": "too_clever",
+      "aliases": [
+        "conditional convergence",
+        "riemann rearrangement"
+      ],
+      "detail": "∑|a_n| < ∞ guarantees every rearrangement has the SAME sum (unlike conditional convergence!)!"
+    },
+    {
+      "canonical": "Uniform Convergence",
+      "tier": "schooler",
+      "aliases": [
+        "pointwise convergence"
+      ],
+      "detail": "Single N works simultaneously for ALL x — preserves continuity and lets you swap limits with integrals!"
+    },
+    {
+      "canonical": "Countable Infinity",
+      "tier": "plankton",
+      "aliases": [
+        "aleph-null",
+        "aleph_0",
+        "denumerable"
+      ],
+      "detail": "|ℕ| = |ℤ| = |ℚ| = ℵ_0 — smallest infinite cardinality!"
+    },
+    {
+      "canonical": "Uncountable Infinity",
+      "tier": "plankton",
+      "aliases": [
+        "continuum",
+        "cardinality of the reals"
+      ],
+      "detail": "|ℝ| = 2^{ℵ_0} > ℵ_0 — strictly larger than the natural numbers!"
+    },
+    {
+      "canonical": "Cantor's Diagonal Argument",
+      "tier": "plankton",
+      "aliases": [
+        "diagonalization",
+        "cantor's diagonal"
+      ],
+      "detail": "Flipping the n-th digit of the n-th real proves ℝ is uncountable in 3 lines!"
+    },
+    {
+      "canonical": "Hilbert's Hotel",
+      "tier": "plankton",
+      "aliases": [
+        "hilbert's grand hotel"
+      ],
+      "detail": "Full hotel with infinitely many rooms still fits infinitely many new guests by shifting room n → 2n!"
+    },
+    {
+      "canonical": "Point at Infinity",
+      "tier": "too_clever",
+      "aliases": [
+        "line at infinity",
+        "ideal point",
+        "projective infinity"
+      ],
+      "detail": "One extra point per parallel direction turning Euclidean geometry into Projective Geometry!"
+    },
+    {
+      "canonical": "Infinitesimal",
+      "tier": "too_clever",
+      "aliases": [
+        "dx",
+        "hyperreal numbers"
+      ],
+      "detail": "Nonzero quantity smaller than every positive real — formalized in Abraham Robinson's Nonstandard Analysis!"
+    },
+    {
+      "canonical": "Ordinal Number",
+      "tier": "schooler",
+      "aliases": [
+        "omega",
+        "transfinite ordinal",
+        "cardinal number"
+      ],
+      "detail": "Order types of well-ordered sets: 0, 1, 2, …, ω, ω+1, …, ω², …, ω^ω, …!"
+    },
+    {
+      "canonical": "Big-O Notation",
+      "tier": "plankton",
+      "aliases": [
+        "asymptotic notation",
+        "little-o",
+        "asymptotic equivalence"
+      ],
+      "detail": "Compares growth rates as n → ∞ (e.g. π(x) ~ x / ln x!)."
+    },
+    {
+      "canonical": "Cesàro Summation",
+      "tier": "rare",
+      "aliases": [
+        "cesaro sum",
+        "grandi's series"
+      ],
+      "detail": "Average of partial sums assigns 1 − 1 + 1 − 1 + … the value 1/2!"
+    },
+    {
+      "canonical": "Analytic Continuation",
+      "tier": "rare",
+      "aliases": [
+        "ramanujan summation",
+        "-1/12"
+      ],
+      "detail": "Unique complex-analytic extension of ζ(s) giving the famous ζ(−1) = −1/12!"
+    },
+    {
+      "canonical": "Compactness",
+      "tier": "deep_cut",
+      "aliases": [
+        "heine-borel",
+        "sequentially compact"
+      ],
+      "detail": "Every open cover has a finite subcover — 'next best thing to finite' in analysis and topology!"
+    },
+    {
+      "canonical": "Tauberian Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "hardy-littlewood tauberian"
+      ],
+      "detail": "Converse to Abel summation: recovers ordinary convergence of ∑ a_n from its power-series limit plus a growth bound!"
+    },
+    {
+      "canonical": "Stolz–Cesàro Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "stolz cesaro theorem",
+        "stolz-cesaro theorem"
+      ],
+      "detail": "Discrete L'Hôpital's rule for sequence ratios!"
+    },
+    {
+      "canonical": "Cauchy Condensation Test",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "For decreasing a_n ≥ 0, Σ a_n converges iff Σ 2^k a_{2^k} converges!"
+    },
+    {
+      "canonical": "Dirichlet's Test (Series Convergence)",
+      "tier": "rare",
+      "aliases": [
+        "dirichlet's test",
+        "dirichlet test"
+      ],
+      "detail": "Bounded partial sums times monotone sequence tending to 0 converges!"
+    },
+    {
+      "canonical": "Abel's Test (Series Convergence)",
+      "tier": "rare",
+      "aliases": [
+        "abel's test",
+        "abel test"
+      ],
+      "detail": "Convergent series times bounded monotone sequence still converges!"
+    },
+    {
+      "canonical": "limsup and liminf (Limit Superior & Inferior)",
+      "tier": "too_clever",
+      "aliases": [
+        "limsup and liminf",
+        "limsup",
+        "liminf"
+      ],
+      "detail": "Largest and smallest subsequential limit points — exist in [−∞, +∞] for EVERY sequence!"
+    },
+    {
+      "canonical": "Extended Real Line ([−∞, +∞])",
+      "tier": "too_clever",
+      "aliases": [
+        "extended real line"
+      ],
+      "detail": "ℝ ∪ {−∞, +∞} — two-point compactification of the real numbers!"
+    },
+    {
+      "canonical": "Bolzano–Weierstrass Theorem",
+      "tier": "plankton",
+      "aliases": [
+        "bolzano-weierstrass theorem",
+        "bolzano weierstrass"
+      ],
+      "detail": "Every bounded sequence in ℝ^n has a convergent subsequence!"
+    },
+    {
+      "canonical": "Alternating Series Test (Leibniz Criterion)",
+      "tier": "plankton",
+      "aliases": [
+        "alternating series test"
+      ],
+      "detail": "Σ (−1)^n a_n converges whenever a_n decreases monotonically to 0!"
+    }
+  ],
+  "stripSuffixes": [
+    "series"
+  ]
+}

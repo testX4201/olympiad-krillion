@@ -1,0 +1,93 @@
+{
+  "id": "num-zuckerman",
+  "title": "Write down a positive integer divisible by the product of its digits (Zuckerman number)",
+  "scopeNote": "No zero digits, and the product of its base-10 digits divides n (1..9, 11, 12, 15, 24, 36, 111, 112, 128, 132, 135, 144, …).",
+  "placeholder": "e.g. 12, 15, 24, 36, 128, 144...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "zuckerman",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "n ≤ 36 (1..9, 11, 12, 15, 24, 36)",
+    "too_clever": "37..315 (111, 112, 128, 132, 135, 144, 216, …)",
+    "schooler": "316..2000",
+    "rare": "2001..50000",
+    "deep_cut": "50001..1000000",
+    "krillion": "n > 1000000"
+  },
+  "answers": [
+    {
+      "canonical": "12",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "12 / (1×2) = 6."
+    },
+    {
+      "canonical": "15",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "15 / (1×5) = 3."
+    },
+    {
+      "canonical": "24",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "24 / (2×4) = 3."
+    },
+    {
+      "canonical": "36",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "36 / (3×6) = 2."
+    },
+    {
+      "canonical": "112",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "112 / (1×1×2) = 56."
+    },
+    {
+      "canonical": "128",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "128 / (1×2×8) = 8."
+    },
+    {
+      "canonical": "144",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "144 / (1×4×4) = 9."
+    },
+    {
+      "canonical": "384",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "384 / (3×8×4) = 4."
+    },
+    {
+      "canonical": "1112",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "1112 / 2 = 556."
+    },
+    {
+      "canonical": "11112",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "11112 / 2 = 5556."
+    },
+    {
+      "canonical": "111112",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "111112 / 2 = 55556."
+    },
+    {
+      "canonical": "1111112",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "1111112 / 2 = 555556."
+    }
+  ]
+}

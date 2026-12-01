@@ -1,0 +1,281 @@
+{
+  "id": "named-classic-math-law-axiom",
+  "title": "Name a classic algebraic law, arithmetic property, or foundational math axiom",
+  "scopeNote": "Core laws & axioms (e.g. Commutative, Associative, Distributive, Identity, Inverse, Zero Product Property, Well-Ordering Principle, Parallel Postulate, Peano Axioms).",
+  "placeholder": "e.g. Commutative, Associative, Distributive, Zero Product Property, Well-Ordering...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Commutative Property",
+      "tier": "plankton",
+      "aliases": [
+        "commutative",
+        "commutativity",
+        "commutative law"
+      ],
+      "detail": "a + b = b + a and a × b = b × a (fails for matrix multiplication!)."
+    },
+    {
+      "canonical": "Associative Property",
+      "tier": "plankton",
+      "aliases": [
+        "associative",
+        "associativity",
+        "associative law"
+      ],
+      "detail": "(a + b) + c = a + (b + c) and (ab)c = a(bc)."
+    },
+    {
+      "canonical": "Distributive Property",
+      "tier": "plankton",
+      "aliases": [
+        "distributive",
+        "distributivity",
+        "distributive law"
+      ],
+      "detail": "a(b + c) = ab + ac — links addition and multiplication!"
+    },
+    {
+      "canonical": "Identity Property",
+      "tier": "plankton",
+      "aliases": [
+        "additive identity",
+        "multiplicative identity",
+        "identity"
+      ],
+      "detail": "a + 0 = a and a × 1 = a."
+    },
+    {
+      "canonical": "Inverse Property",
+      "tier": "plankton",
+      "aliases": [
+        "additive inverse",
+        "multiplicative inverse",
+        "inverse"
+      ],
+      "detail": "a + (−a) = 0 and a × (1/a) = 1 for a ≠ 0."
+    },
+    {
+      "canonical": "Zero Product Property",
+      "tier": "plankton",
+      "aliases": [
+        "zero-product property",
+        "null factor law"
+      ],
+      "detail": "ab = 0 ⇒ a = 0 or b = 0 (true in every integral domain, false mod 6!)."
+    },
+    {
+      "canonical": "Closure Property",
+      "tier": "plankton",
+      "aliases": [
+        "closure"
+      ],
+      "detail": "Combining two elements of a set stays inside the same set."
+    },
+    {
+      "canonical": "Reflexive Property",
+      "tier": "plankton",
+      "aliases": [
+        "symmetric property",
+        "transitive property",
+        "substitution property"
+      ],
+      "detail": "Core equality axioms: a = a, (a = b ⇒ b = a), and (a = b, b = c ⇒ a = c)."
+    },
+    {
+      "canonical": "Trichotomy Law",
+      "tier": "too_clever",
+      "aliases": [
+        "trichotomy"
+      ],
+      "detail": "For any two real numbers a, b, EXACTLY ONE of a < b, a = b, or a > b holds!"
+    },
+    {
+      "canonical": "Well-Ordering Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "well-ordering",
+        "least element principle"
+      ],
+      "detail": "Every nonempty set of positive integers has a SMALLEST element — equivalent to Mathematical Induction!"
+    },
+    {
+      "canonical": "Archimedean Property",
+      "tier": "too_clever",
+      "aliases": [
+        "archimedean axiom"
+      ],
+      "detail": "For any real x, there exists a positive integer n > x (rules out infinitesimals in ℝ!)."
+    },
+    {
+      "canonical": "Completeness Axiom",
+      "tier": "schooler",
+      "aliases": [
+        "least upper bound property",
+        "supremum axiom",
+        "dedekind completeness"
+      ],
+      "detail": "Every nonempty set of reals bounded above has a least upper bound (supremum) — what separates ℝ from ℚ!"
+    },
+    {
+      "canonical": "Euclid's Parallel Postulate",
+      "tier": "plankton",
+      "aliases": [
+        "parallel postulate",
+        "fifth postulate",
+        "playfair's axiom"
+      ],
+      "detail": "Through a point off a line, there is a UNIQUE parallel line — negating it creates hyperbolic and spherical geometry!"
+    },
+    {
+      "canonical": "Peano Axioms",
+      "tier": "too_clever",
+      "aliases": [
+        "peano arithmetic",
+        "axiom of induction"
+      ],
+      "detail": "0, successor S(n), and induction — the foundational axioms of the natural numbers ℕ!"
+    },
+    {
+      "canonical": "Group Axioms",
+      "tier": "too_clever",
+      "aliases": [
+        "field axioms",
+        "ring axioms",
+        "vector space axioms"
+      ],
+      "detail": "Closure, associativity, identity, and inverses."
+    },
+    {
+      "canonical": "Triangle Inequality",
+      "tier": "plankton",
+      "aliases": [
+        "|x + y| <= |x| + |y|"
+      ],
+      "detail": "|x + y| ≤ |x| + |y| — defining axiom of every metric space and norm!"
+    },
+    {
+      "canonical": "Laws of Exponents",
+      "tier": "plankton",
+      "aliases": [
+        "exponent rules",
+        "index laws"
+      ],
+      "detail": "a^m a^n = a^{m+n}, (a^m)^n = a^{mn}, a^0 = 1."
+    },
+    {
+      "canonical": "Laws of Logarithms",
+      "tier": "plankton",
+      "aliases": [
+        "log rules",
+        "change of base formula"
+      ],
+      "detail": "log(ab) = log a + log b and log_b a = ln a / ln b!"
+    },
+    {
+      "canonical": "De Morgan's Laws",
+      "tier": "plankton",
+      "aliases": [
+        "de morgan"
+      ],
+      "detail": "¬(A ∧ B) = ¬A ∨ ¬B and ¬(A ∨ B) = ¬A ∧ ¬B."
+    },
+    {
+      "canonical": "Cancellation Law",
+      "tier": "plankton",
+      "aliases": [
+        "cancellation property"
+      ],
+      "detail": "a + c = b + c ⇒ a = b (and ac = bc ⇒ a = b when c ≠ 0)."
+    },
+    {
+      "canonical": "Double Negation Law",
+      "tier": "plankton",
+      "aliases": [
+        "involution law"
+      ],
+      "detail": "¬(¬P) ⇔ P and −(−x) = x."
+    },
+    {
+      "canonical": "Absorption Law",
+      "tier": "too_clever",
+      "aliases": [
+        "idempotent law",
+        "boolean algebra laws"
+      ],
+      "detail": "A ∪ (A ∩ B) = A and A ∩ (A ∪ B) = A!"
+    },
+    {
+      "canonical": "Axiom of Choice",
+      "tier": "too_clever",
+      "aliases": [
+        "zfc",
+        "zermelo-fraenkel axioms"
+      ],
+      "detail": "Every family of nonempty sets has a choice function — enables Banach-Tarski and Zorn's Lemma!"
+    },
+    {
+      "canonical": "Axiom of Extensionality",
+      "tier": "schooler",
+      "aliases": [
+        "set equality axiom"
+      ],
+      "detail": "Two sets are equal if and only if they contain the exact same elements."
+    },
+    {
+      "canonical": "Kolmogorov Axioms",
+      "tier": "schooler",
+      "aliases": [
+        "probability axioms"
+      ],
+      "detail": "P(E) ≥ 0, P(Ω) = 1, and countable additivity — the rigorous foundation of modern probability!"
+    },
+    {
+      "canonical": "Hilbert's Axioms",
+      "tier": "rare",
+      "aliases": [
+        "hilbert's foundations of geometry"
+      ],
+      "detail": "David Hilbert's 1899 airtight 20-axiom repair of Euclid's Elements (fixing hidden 'betweenness' gaps!)!"
+    },
+    {
+      "canonical": "Axiom of Regularity",
+      "tier": "rare",
+      "aliases": [
+        "axiom of foundation"
+      ],
+      "detail": "Forbids sets from containing themselves (x ∈ x) or infinite descending ∈-chains!"
+    },
+    {
+      "canonical": "Pasch's Axiom",
+      "tier": "deep_cut",
+      "aliases": [
+        "pasch's theorem"
+      ],
+      "detail": "A line entering one side of a triangle (missing all vertices) MUST exit through one of the other two sides!"
+    },
+    {
+      "canonical": "Axiom of Determinacy",
+      "tier": "krillion",
+      "aliases": [
+        "ad"
+      ],
+      "detail": "Alternative to the Axiom of Choice asserting EVERY infinite two-player game has a winning strategy!"
+    },
+    {
+      "canonical": "Principle of Mathematical Induction",
+      "tier": "plankton",
+      "aliases": [
+        "mathematical induction",
+        "induction"
+      ],
+      "detail": "Peano's fifth axiom: P(0) and (P(n) ⇒ P(n+1)) implies ∀n P(n)!"
+    }
+  ],
+  "stripSuffixes": [
+    "law",
+    "property"
+  ]
+}

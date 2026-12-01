@@ -1,0 +1,298 @@
+{
+  "id": "named-math-holiday-or-event",
+  "title": "Name a math holiday, annual math event, or celebration",
+  "scopeNote": "Fun math calendar days and recurring global math gatherings/events (e.g. Pi Day, Tau Day, Fibonacci Day, ICM).",
+  "placeholder": "e.g. Pi Day, Tau Day, Fibonacci Day, ICM...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Pi Day",
+      "tier": "plankton",
+      "aliases": [
+        "march 14",
+        "3/14",
+        "international day of mathematics"
+      ],
+      "detail": "March 14 (3.14) — Einstein's birthday and UNESCO's International Day of Mathematics!"
+    },
+    {
+      "canonical": "Tau Day",
+      "tier": "plankton",
+      "aliases": [
+        "june 28",
+        "6/28"
+      ],
+      "detail": "June 28 (6.28 ≈ 2π) — celebrated with twice as much pie!"
+    },
+    {
+      "canonical": "Fibonacci Day",
+      "tier": "plankton",
+      "aliases": [
+        "november 23",
+        "11/23"
+      ],
+      "detail": "November 23 (1, 1, 2, 3)."
+    },
+    {
+      "canonical": "Pi Approximation Day",
+      "tier": "too_clever",
+      "aliases": [
+        "july 22",
+        "22/7"
+      ],
+      "detail": "July 22 (22/7 ≈ 3.142857, Archimedes' famous upper bound!)."
+    },
+    {
+      "canonical": "e Day",
+      "tier": "too_clever",
+      "aliases": [
+        "euler's number day",
+        "february 7",
+        "2/7"
+      ],
+      "detail": "February 7 (2.718…) — celebrated on 2/7."
+    },
+    {
+      "canonical": "Square Root Day",
+      "tier": "too_clever",
+      "aliases": [
+        "5/5/25",
+        "4/4/16"
+      ],
+      "detail": "Occurs 9 times per century when month = day = √(last two digits of year), e.g. 5/5/25!"
+    },
+    {
+      "canonical": "Palindrome Day",
+      "tier": "too_clever",
+      "aliases": [
+        "palindromic date"
+      ],
+      "detail": "Calendar dates reading the same forwards and backwards (like 02/02/2020 or 12/02/2021)."
+    },
+    {
+      "canonical": "Mole Day",
+      "tier": "too_clever",
+      "aliases": [
+        "october 23",
+        "avogadro day"
+      ],
+      "detail": "October 23 from 6:02 AM to 6:02 PM (6.02 × 10^23)."
+    },
+    {
+      "canonical": "World Maths Day",
+      "tier": "too_clever",
+      "aliases": [
+        "global math day"
+      ],
+      "detail": "Annual global online mental-math competition for millions of students."
+    },
+    {
+      "canonical": "International Congress of Mathematicians",
+      "tier": "schooler",
+      "aliases": [
+        "icm"
+      ],
+      "detail": "Quadrennial flagship world math congress where the Fields Medals are awarded."
+    },
+    {
+      "canonical": "Putnam Day",
+      "tier": "schooler",
+      "aliases": [
+        "putnam saturday"
+      ],
+      "detail": "First Saturday of December — 6 hours of North America's hardest undergrad math exam."
+    },
+    {
+      "canonical": "National Mathematics Day",
+      "tier": "schooler",
+      "aliases": [
+        "ramanujan day",
+        "december 22"
+      ],
+      "detail": "Celebrated across India on December 22, Srinivasa Ramanujan's birthday."
+    },
+    {
+      "canonical": "Pythagorean Theorem Day",
+      "tier": "schooler",
+      "aliases": [
+        "pythagoras day"
+      ],
+      "detail": "Dates where month² + day² = year² (like 8/15/17 or 7/24/25!)."
+    },
+    {
+      "canonical": "Joint Mathematics Meetings",
+      "tier": "schooler",
+      "aliases": [
+        "jmm"
+      ],
+      "detail": "Largest annual mathematics conference in the world (AMS + MAA + partners)."
+    },
+    {
+      "canonical": "MAA MathFest",
+      "tier": "schooler",
+      "aliases": [
+        "mathfest"
+      ],
+      "detail": "Annual summer gathering of the Mathematical Association of America."
+    },
+    {
+      "canonical": "IMO Opening Ceremony",
+      "tier": "schooler",
+      "aliases": [
+        "imo parade of nations"
+      ],
+      "detail": "Kickoff of the International Mathematical Olympiad featuring the Parade of Nations."
+    },
+    {
+      "canonical": "IMO Excursion Day",
+      "tier": "rare",
+      "aliases": [
+        "excursion day"
+      ],
+      "detail": "Post-exam sightseeing day while Leaders and Coordinators finish grading!"
+    },
+    {
+      "canonical": "IMO Closing Ceremony",
+      "tier": "rare",
+      "aliases": [
+        "imo medal ceremony"
+      ],
+      "detail": "Grand finale awarding Bronze, Silver, and Gold medals and handing the IMO flag to next year's host."
+    },
+    {
+      "canonical": "MIT Mystery Hunt",
+      "tier": "rare",
+      "aliases": [
+        "mystery hunt"
+      ],
+      "detail": "Legendary MLK-weekend puzzlehunt beloved by MOPpers and math undergrads."
+    },
+    {
+      "canonical": "Advent of Code",
+      "tier": "too_clever",
+      "aliases": [
+        "aoc"
+      ],
+      "detail": "Eric Wastl's annual December 1–25 daily algorithmic programming & math puzzle calendar."
+    },
+    {
+      "canonical": "Gathering 4 Gardner",
+      "tier": "rare",
+      "aliases": [
+        "g4g",
+        "celebration of mind"
+      ],
+      "detail": "Biennial Atlanta gathering of mathematicians, magicians, and puzzlers honoring Martin Gardner."
+    },
+    {
+      "canonical": "Bridges Conference",
+      "tier": "rare",
+      "aliases": [
+        "bridges math art"
+      ],
+      "detail": "Annual international conference on mathematical connections in art, music, and architecture."
+    },
+    {
+      "canonical": "Math Prize for Girls",
+      "tier": "schooler",
+      "aliases": [
+        "advantage testing math prize"
+      ],
+      "detail": "Annual MIT-hosted math competition and celebration for top high-school girls."
+    },
+    {
+      "canonical": "Powers of Two Day",
+      "tier": "rare",
+      "aliases": [
+        "binary day",
+        "programmer's day"
+      ],
+      "detail": "Day 256 of the year (Sept 13, or Sept 12 in leap years) celebrating 2^8!"
+    },
+    {
+      "canonical": "Sonia Kovalevsky Day",
+      "tier": "deep_cut",
+      "aliases": [
+        "sk day"
+      ],
+      "detail": "Annual university workshops inspiring middle/high-school girls in mathematics."
+    },
+    {
+      "canonical": "Julia Robinson Mathematics Festival",
+      "tier": "deep_cut",
+      "aliases": [
+        "jrmf"
+      ],
+      "detail": "Hands-on collaborative math puzzle festivals held worldwide."
+    },
+    {
+      "canonical": "Abel Prize Ceremony",
+      "tier": "deep_cut",
+      "aliases": [
+        "abel week"
+      ],
+      "detail": "Annual Oslo ceremony where the King of Norway presents the Abel Prize."
+    },
+    {
+      "canonical": "Super Pi Day",
+      "tier": "krillion",
+      "aliases": [
+        "3/14/15 9:26:53"
+      ],
+      "detail": "March 14, 2015 at 9:26:53 — once-a-century 10-digit Pi Day!"
+    },
+    {
+      "canonical": "Euler Day",
+      "tier": "krillion",
+      "aliases": [
+        "april 15",
+        "leonhard euler's birthday"
+      ],
+      "detail": "April 15 — birthday of Leonhard Euler (1707)."
+    },
+    {
+      "canonical": "Zero Day / Doomsday",
+      "tier": "krillion",
+      "aliases": [
+        "conway doomsday"
+      ],
+      "detail": "John Conway's 4/4, 6/6, 8/8, 10/10, 12/12 weekday anchors for mental calendar calculation!"
+    },
+    {
+      "canonical": "Mathematics Awareness Month",
+      "tier": "schooler",
+      "aliases": [
+        "math awareness month",
+        "mathematics and statistics awareness month"
+      ],
+      "detail": "Held every April in the US to celebrate math and statistics."
+    },
+    {
+      "canonical": "International Mathematical Olympiad",
+      "tier": "plankton",
+      "aliases": [
+        "imo"
+      ],
+      "detail": "Annual July global championship for high-school math students from 100+ countries."
+    },
+    {
+      "canonical": "Gathering for Gardner (G4G)",
+      "tier": "schooler",
+      "aliases": [
+        "gathering for gardner",
+        "g4g"
+      ],
+      "detail": "Biennial Atlanta celebration of recreational math, puzzles, magic, and Martin Gardner's legacy!"
+    },
+    {
+      "canonical": "Global Math Week (Exploding Dots)",
+      "tier": "too_clever",
+      "aliases": [
+        "global math week"
+      ],
+      "detail": "Worldwide October celebration reaching millions of students across 170+ countries!"
+    }
+  ]
+}

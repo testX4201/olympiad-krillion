@@ -1,0 +1,685 @@
+{
+  "id": "named-combinatorial-identity",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous combinatorial identity or counting formula",
+  "scopeNote": "Binomial, counting, and summation identities (Pascal's identity, Hockey-stick, Vandermonde's identity, Stars and Bars, Inclusion-Exclusion, etc.).",
+  "placeholder": "e.g. Hockey-stick identity or Vandermonde",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "identity",
+    "formula",
+    "theorem",
+    "lemma"
+  ],
+  "sourceLabel": "Combinatorics",
+  "answers": [
+    {
+      "canonical": "Binomial Theorem",
+      "tier": "plankton",
+      "detail": "(x + y)^n = sum C(n, k) x^k y^{n-k}.",
+      "aliases": [
+        "binomial expansion"
+      ]
+    },
+    {
+      "canonical": "Pascal's Identity",
+      "tier": "plankton",
+      "detail": "C(n, k) = C(n-1, k-1) + C(n-1, k).",
+      "aliases": [
+        "Pascal's rule",
+        "pascals identity",
+        "pascal rule"
+      ]
+    },
+    {
+      "canonical": "Stars and Bars",
+      "tier": "plankton",
+      "detail": "Number of nonnegative integer solutions to x_1 + ... + x_k = n is C(n+k-1, k-1).",
+      "aliases": [
+        "sticks and stones",
+        "balls and urns"
+      ]
+    },
+    {
+      "canonical": "Inclusion-Exclusion",
+      "tier": "plankton",
+      "detail": "|A_1 U ... U A_n| alternating sum over intersections.",
+      "aliases": [
+        "PIE",
+        "Principle of inclusion-exclusion"
+      ]
+    },
+    {
+      "canonical": "Hockey-Stick Identity",
+      "tier": "too_clever",
+      "detail": "sum_{i=r}^n C(i, r) = C(n+1, r+1).",
+      "aliases": [
+        "Hockey stick",
+        "Christmas stocking identity"
+      ]
+    },
+    {
+      "canonical": "Vandermonde's Identity",
+      "tier": "too_clever",
+      "detail": "sum_k C(m, k) C(n, r-k) = C(m+n, r).",
+      "aliases": [
+        "Chu-Vandermonde",
+        "Vandermonde",
+        "Chu-Vandermonde identity"
+      ]
+    },
+    {
+      "canonical": "Multinomial Theorem",
+      "tier": "too_clever",
+      "detail": "Expansion of (x_1 + ... + x_m)^n via multinomial coefficients.",
+      "aliases": [
+        "multinomial"
+      ]
+    },
+    {
+      "canonical": "Derangement Formula",
+      "tier": "schooler",
+      "detail": "D_n = n! sum_{k=0}^n (-1)^k / k!.",
+      "aliases": [
+        "derangements",
+        "subfactorial"
+      ]
+    },
+    {
+      "canonical": "Catalan Formula",
+      "tier": "schooler",
+      "detail": "C_n = C(2n, n) / (n + 1).",
+      "aliases": [
+        "Catalan number formula"
+      ]
+    },
+    {
+      "canonical": "Handshaking Lemma",
+      "tier": "schooler",
+      "detail": "Sum of vertex degrees in any graph equals 2|E|."
+    },
+    {
+      "canonical": "Euler's Polyhedral Formula",
+      "tier": "schooler",
+      "detail": "V - E + F = 2 for connected planar graphs / convex polyhedra.",
+      "aliases": [
+        "V - E + F = 2"
+      ]
+    },
+    {
+      "canonical": "Burnside's Lemma",
+      "tier": "schooler",
+      "detail": "Number of orbits equals average number of fixed points over the group.",
+      "aliases": [
+        "burnside",
+        "cauchy-frobenius"
+      ]
+    },
+    {
+      "canonical": "Lucas's Theorem",
+      "tier": "rare",
+      "detail": "C(m, n) mod p equals the product of C(m_i, n_i) over base-p digits.",
+      "aliases": [
+        "lucas theorem"
+      ]
+    },
+    {
+      "canonical": "Cayley's Formula",
+      "tier": "rare",
+      "detail": "There are n^{n-2} labeled trees on n vertices.",
+      "aliases": [
+        "cayley tree formula",
+        "prufer bijection",
+        "prufer code"
+      ]
+    },
+    {
+      "canonical": "Kummer's Theorem",
+      "tier": "rare",
+      "detail": "v_p(C(m+n, m)) equals the number of base-p carries when adding m and n.",
+      "aliases": [
+        "kummer"
+      ]
+    },
+    {
+      "canonical": "Möbius Inversion",
+      "tier": "rare",
+      "detail": "g(n) = sum_{d|n} f(d) iff f(n) = sum_{d|n} mu(d) g(n/d)."
+    },
+    {
+      "canonical": "Hook Length Formula",
+      "tier": "deep_cut",
+      "detail": "Counts standard Young tableaux of shape lambda via n! / prod h(box).",
+      "aliases": [
+        "hook length"
+      ]
+    },
+    {
+      "canonical": "Dixon's Identity",
+      "tier": "deep_cut",
+      "detail": "sum (-1)^k C(2n, n+k)^3 = (3n)! / (n!)^3."
+    },
+    {
+      "canonical": "Euler's Pentagonal Number Theorem",
+      "tier": "deep_cut",
+      "detail": "prod (1 - x^k) = sum (-1)^m x^{m(3m-1)/2}, giving the partition recurrence."
+    },
+    {
+      "canonical": "Stirling's Approximation",
+      "tier": "deep_cut",
+      "detail": "n! ~ sqrt(2 pi n) (n/e)^n."
+    },
+    {
+      "canonical": "Jacobi Triple Product",
+      "tier": "krillion",
+      "detail": "Fundamental q-series identity linking infinite products and theta series."
+    },
+    {
+      "canonical": "Rogers-Ramanujan Identities",
+      "tier": "krillion",
+      "detail": "Miraculous partition identities connecting mod-5 parts and gap-2 parts."
+    },
+    {
+      "canonical": "MacMahon Master Theorem",
+      "tier": "krillion",
+      "detail": "Generating-function identity relating permanent/determinant coefficients."
+    },
+    {
+      "canonical": "Stirling Numbers of the Second Kind",
+      "tier": "schooler",
+      "detail": "S(n, k) counts partitions of an n-set into k nonempty subsets, with S(n,k) = k S(n-1,k) + S(n-1,k-1).",
+      "aliases": [
+        "Stirling numbers",
+        "S(n,k)"
+      ]
+    },
+    {
+      "canonical": "Bell Number Formula",
+      "tier": "rare",
+      "detail": "B_{n+1} = sum C(n, k) B_k and Dobinski's formula for set partitions.",
+      "aliases": [
+        "Dobinski's formula",
+        "Bell recurrence"
+      ]
+    },
+    {
+      "canonical": "Inclusion-Exclusion Principle",
+      "tier": "plankton",
+      "detail": "|⋃ A_i| = Σ |A_i| - Σ |A_i ∩ A_j| + ..."
+    },
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "php",
+        "dirichlet box"
+      ],
+      "detail": "More pigeons than holes forces a collision."
+    },
+    {
+      "canonical": "Catalan Numbers Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "catalan numbers"
+      ],
+      "detail": "C_n = C(2n, n) / (n + 1) counts Dyck paths, triangulations, and balanced parentheses."
+    },
+    {
+      "canonical": "Double Counting",
+      "tier": "schooler",
+      "aliases": [
+        "counting in two ways"
+      ],
+      "detail": "Counting the same incidence set by rows and by columns."
+    },
+    {
+      "canonical": "Reflection Principle",
+      "tier": "schooler",
+      "aliases": [
+        "andre reflection principle"
+      ],
+      "detail": "Reflecting lattice paths across a barrier line to count Catalan/ballot paths."
+    },
+    {
+      "canonical": "Roots of Unity Filter",
+      "tier": "rare",
+      "aliases": [
+        "rouf",
+        "multisection"
+      ],
+      "detail": "Averaging f(ω^j) over k-th roots of unity to extract every k-th coefficient."
+    },
+    {
+      "canonical": "Pólya Enumeration Theorem",
+      "tier": "rare",
+      "aliases": [
+        "polya enumeration",
+        "cycle index"
+      ],
+      "detail": "Refinement of Burnside's Lemma tracking color weights via cycle index polynomials."
+    },
+    {
+      "canonical": "Matrix-Tree Theorem",
+      "tier": "rare",
+      "aliases": [
+        "kirchhoff theorem",
+        "kirchhoff matrix tree"
+      ],
+      "detail": "Number of spanning trees equals any cofactor of the graph Laplacian."
+    },
+    {
+      "canonical": "Dilworth's Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "dilworth"
+      ],
+      "detail": "Minimum chain decomposition size equals maximum antichain size in a poset."
+    },
+    {
+      "canonical": "Sperner's Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "sperner"
+      ],
+      "detail": "Maximum antichain in the Boolean lattice 2^{[n]} has size C(n, floor(n/2))."
+    },
+    {
+      "canonical": "Erdős-Ko-Rado Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "ekr",
+        "erdos-ko-rado"
+      ],
+      "detail": "Maximum intersecting family of k-subsets of [n] (n ≥ 2k) has size C(n-1, k-1)."
+    },
+    {
+      "canonical": "Lindström-Gessel-Viennot Lemma",
+      "tier": "deep_cut",
+      "aliases": [
+        "lgv",
+        "gessel-viennot"
+      ],
+      "detail": "Determinant of path counts enumerates tuples of vertex-disjoint lattice paths."
+    },
+    {
+      "canonical": "Raney's Lemma",
+      "tier": "krillion",
+      "aliases": [
+        "cycle lemma"
+      ],
+      "detail": "Exactly one cyclic shift of a sequence summing to +1 has all positive partial sums."
+    },
+    {
+      "canonical": "Dyson's Crank / Dyson's Rank",
+      "tier": "krillion",
+      "aliases": [
+        "dyson rank",
+        "crank"
+      ],
+      "detail": "Combinatorial statistics explaining Ramanujan's partition congruences mod 5, 7, 11."
+    },
+    {
+      "canonical": "Robinson-Schensted Correspondence",
+      "tier": "krillion",
+      "aliases": [
+        "rsk",
+        "robinson-schensted"
+      ],
+      "detail": "Bijection between permutations and pairs of same-shape standard Young tableaux."
+    },
+    {
+      "canonical": "Twelvefold Way",
+      "tier": "rare",
+      "aliases": [
+        "12-fold way"
+      ],
+      "detail": "Gian-Carlo Rota's 12-case classification of counting functions between labeled/unlabeled sets."
+    },
+    {
+      "canonical": "Factorial",
+      "tier": "plankton",
+      "aliases": [
+        "n!"
+      ],
+      "detail": "n! = 1 × 2 × … × n counts permutations of n distinct items."
+    },
+    {
+      "canonical": "Binomial Coefficient",
+      "tier": "plankton",
+      "aliases": [
+        "n choose k",
+        "c(n, k)",
+        "combinations formula"
+      ],
+      "detail": "C(n, k) = n! / (k!(n − k)!) counts k-element subsets of an n-element set."
+    },
+    {
+      "canonical": "Permutations Formula",
+      "tier": "plankton",
+      "aliases": [
+        "p(n, k)",
+        "falling factorial"
+      ],
+      "detail": "P(n, k) = n! / (n − k)! counts ordered k-tuples without repetition."
+    },
+    {
+      "canonical": "Sum of Binomial Coefficients",
+      "tier": "plankton",
+      "aliases": [
+        "2^n",
+        "power set size",
+        "sum of binomial coefficients = 2^n",
+        "sum of row = 2^n",
+        "sum of binomial coefficients equals 2^n"
+      ],
+      "detail": "∑_{k=0}^n C(n, k) = 2^n."
+    },
+    {
+      "canonical": "Alternating Binomial Sum",
+      "tier": "too_clever",
+      "aliases": [
+        "even subsets equal odd subsets"
+      ],
+      "detail": "∑ (−1)^k C(n, k) = 0 for every n ≥ 1!"
+    },
+    {
+      "canonical": "Multinomial Coefficient",
+      "tier": "plankton",
+      "aliases": [
+        "n! / (k1! k2! ...)"
+      ],
+      "detail": "Counts permutations of a multiset with repeated items."
+    },
+    {
+      "canonical": "Cayley's Tree Formula",
+      "tier": "schooler",
+      "aliases": [
+        "n^(n-2)"
+      ],
+      "detail": "There are n^{n−2} labeled trees on n vertices (proved via Prüfer codes!)."
+    },
+    {
+      "canonical": "Euler's Totient Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "phi(n) formula"
+      ],
+      "detail": "φ(n) = n ∏_{p|n} (1 − 1/p) via inclusion-exclusion!"
+    },
+    {
+      "canonical": "Möbius Inversion Formula",
+      "tier": "schooler",
+      "aliases": [
+        "mobius inversion"
+      ],
+      "detail": "Inverts divisor sums g(n) = ∑_{d|n} f(d) into f(n) = ∑_{d|n} μ(d) g(n/d)!"
+    },
+    {
+      "canonical": "Stirling Numbers Formula",
+      "tier": "schooler",
+      "aliases": [
+        "surjection formula"
+      ],
+      "detail": "Counts partitions of an n-element set into k nonempty subsets via PIE!"
+    },
+    {
+      "canonical": "Pick's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "lattice polygon area"
+      ],
+      "detail": "Area = I + B/2 − 1 for any simple lattice polygon!"
+    },
+    {
+      "canonical": "Euler's Formula for Planar Graphs",
+      "tier": "plankton",
+      "detail": "V − E + F = 2 for every connected planar graph."
+    },
+    {
+      "canonical": "Kirchhoff's Matrix-Tree Theorem",
+      "tier": "rare",
+      "detail": "Number of spanning trees of ANY graph equals any cofactor of its Laplacian matrix!"
+    },
+    {
+      "canonical": "Pentagonal Number Theorem",
+      "tier": "rare",
+      "aliases": [
+        "euler pentagonal theorem"
+      ],
+      "detail": "∏ (1 − x^k) = ∑ (−1)^m x^{m(3m−1)/2} — gives the fastest recurrence for partition numbers p(n)!"
+    },
+    {
+      "canonical": "BEST Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "de bruijn-van aardenne-ehrenfest-smith-tutte"
+      ],
+      "detail": "Exact formula counting Eulerian circuits in a directed graph via spanning arborescences!"
+    },
+    {
+      "canonical": "Kasteleyn's Formula",
+      "tier": "krillion",
+      "aliases": [
+        "pfaffian domino tiling"
+      ],
+      "detail": "Exact Pfaffian/determinant formula counting domino tilings of ANY planar graph (including the 8×8 chessboard: 12,988,816!)!"
+    },
+    {
+      "canonical": "Arithmetic Series",
+      "tier": "plankton",
+      "aliases": [
+        "gauss sum",
+        "sum of 1 to n",
+        "n(n+1)/2"
+      ],
+      "detail": "1 + 2 + … + n = n(n + 1)/2 — young Gauss's legendary classroom trick!"
+    },
+    {
+      "canonical": "Geometric Series",
+      "tier": "plankton",
+      "aliases": [
+        "infinite geometric series",
+        "a/(1-r)"
+      ],
+      "detail": "1 + r + r² + … + r^{n−1} = (r^n − 1)/(r − 1), and 1/(1 − r) for |r| < 1!"
+    },
+    {
+      "canonical": "Sum of First n Squares",
+      "tier": "plankton",
+      "aliases": [
+        "sum of squares formula",
+        "n(n+1)(2n+1)/6",
+        "sum of squares"
+      ],
+      "detail": "1² + 2² + … + n² = n(n + 1)(2n + 1)/6!"
+    },
+    {
+      "canonical": "Sum of First n Cubes",
+      "tier": "plankton",
+      "aliases": [
+        "nicomachus's theorem",
+        "sum of cubes formula",
+        "sum of cubes"
+      ],
+      "detail": "1³ + 2³ + … + n³ = (1 + 2 + … + n)² = [n(n+1)/2]²!"
+    },
+    {
+      "canonical": "Sum of First n Odd Numbers",
+      "tier": "plankton",
+      "aliases": [
+        "sum of odd numbers",
+        "odd sum = n^2"
+      ],
+      "detail": "1 + 3 + 5 + … + (2n − 1) = n² — visual L-shaped gnomon proof!"
+    },
+    {
+      "canonical": "Committee-Chair Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "absorption identity",
+        "k c(n,k) = n c(n-1,k-1)"
+      ],
+      "detail": "k · C(n, k) = n · C(n − 1, k − 1) — choose a committee of k with a chair, OR pick the chair first!"
+    },
+    {
+      "canonical": "Telescoping Sum",
+      "tier": "plankton",
+      "aliases": [
+        "partial fractions sum",
+        "sum of 1/(k(k+1))"
+      ],
+      "detail": "∑_{k=1}^n (a_k − a_{k+1}) = a_1 − a_{n+1} — inner terms cancel like a folding spyglass!"
+    },
+    {
+      "canonical": "Basel Problem",
+      "tier": "plankton",
+      "aliases": [
+        "sum of 1/n^2",
+        "pi^2/6"
+      ],
+      "detail": "Euler's 1734 triumph: 1 + 1/4 + 1/9 + 1/16 + … = π²/6!"
+    },
+    {
+      "canonical": "Harmonic Series",
+      "tier": "plankton",
+      "aliases": [
+        "sum of 1/n"
+      ],
+      "detail": "1 + 1/2 + 1/3 + 1/4 + … diverges to ∞ (Oresme's 1350 grouping proof!)!"
+    },
+    {
+      "canonical": "Alternating Harmonic Series",
+      "tier": "plankton",
+      "aliases": [
+        "ln 2 series",
+        "mercator series"
+      ],
+      "detail": "1 − 1/2 + 1/3 − 1/4 + … = ln 2!"
+    },
+    {
+      "canonical": "Leibniz Formula for Pi",
+      "tier": "plankton",
+      "aliases": [
+        "madhava-leibniz series",
+        "pi/4 series"
+      ],
+      "detail": "1 − 1/3 + 1/5 − 1/7 + … = π/4!"
+    },
+    {
+      "canonical": "Exponential Series",
+      "tier": "plankton",
+      "aliases": [
+        "series for e"
+      ],
+      "detail": "∑_{n=0}^∞ x^n / n! = e^x (and ∑ 1/n! = e)!"
+    },
+    {
+      "canonical": "Fibonacci Sum Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "sum of fibonacci numbers"
+      ],
+      "detail": "F_1 + F_2 + … + F_n = F_{n+2} − 1!"
+    },
+    {
+      "canonical": "Sum of Squared Fibonacci Numbers",
+      "tier": "too_clever",
+      "aliases": [
+        "f_1^2 + ... + f_n^2 = f_n f_(n+1)"
+      ],
+      "detail": "F_1² + F_2² + … + F_n² = F_n F_{n+1} — golden spiral tiling proof!"
+    },
+    {
+      "canonical": "Cassini's Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "simson's identity",
+        "d'ocagne's identity"
+      ],
+      "detail": "F_{n−1} F_{n+1} − F_n² = (−1)^n (source of the 64 = 65 missing-square optical illusion!)!"
+    },
+    {
+      "canonical": "Summation by Parts",
+      "tier": "too_clever",
+      "aliases": [
+        "abel summation",
+        "abel's transformation"
+      ],
+      "detail": "Discrete twin of integration by parts: ∑ a_k (b_{k+1} − b_k) = boundary − ∑ b_{k+1}(a_{k+1} − a_k)!"
+    },
+    {
+      "canonical": "Catalan Recurrence",
+      "tier": "too_clever",
+      "aliases": [
+        "segner recurrence",
+        "c(2n,n)/(n+1)"
+      ],
+      "detail": "C_{n+1} = ∑_{i=0}^n C_i C_{n−i} — counts binary trees, Dyck paths, and polygon triangulations!"
+    },
+    {
+      "canonical": "Brahmagupta-Fibonacci Identity",
+      "tier": "too_clever",
+      "aliases": [
+        "two-square identity"
+      ],
+      "detail": "(a² + b²)(c² + d²) = (ac − bd)² + (ad + bc)² — shows sums of two squares are closed under multiplication!"
+    },
+    {
+      "canonical": "Euler's Four-Square Identity",
+      "tier": "schooler",
+      "aliases": [
+        "four-square identity"
+      ],
+      "detail": "Product of two sums of 4 squares is a sum of 4 squares (norm of quaternions!)!"
+    },
+    {
+      "canonical": "Faulhaber's Formula",
+      "tier": "schooler",
+      "aliases": [
+        "sum of k-th powers",
+        "bernoulli power sum"
+      ],
+      "detail": "Closed-form degree-(p+1) polynomial for 1^p + 2^p + … + n^p using Bernoulli numbers!"
+    },
+    {
+      "canonical": "Pfaff-Saalschütz Identity",
+      "tier": "krillion",
+      "aliases": [
+        "saalschutz theorem"
+      ],
+      "detail": "Master terminating ₃F₂ hypergeometric summation formula generalizing Vandermonde's Identity!"
+    },
+    {
+      "canonical": "Stirling Recurrence",
+      "tier": "too_clever",
+      "aliases": [
+        "stirling number recurrence",
+        "s(n,k) = k s(n-1,k) + s(n-1,k-1)"
+      ],
+      "detail": "S(n, k) = k S(n − 1, k) + S(n − 1, k − 1) — triangular recurrence for set partitions (Stirling numbers of the 2nd kind)!"
+    },
+    {
+      "canonical": "Stirling Numbers of the Second Kind Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "stirling second kind"
+      ],
+      "detail": "S(n, k) = (1/k!) ∑ (−1)^{k−j} C(k, j) j^n counts partitions of n elements into k non-empty blocks!"
+    },
+    {
+      "canonical": "Sum of Binomial Coefficients: ∑ C(n, k) = 2ⁿ",
+      "tier": "plankton",
+      "detail": "Total number of subsets of an n-element set!"
+    },
+    {
+      "canonical": "Stirling Numbers of the Second Kind Recurrence",
+      "tier": "schooler",
+      "aliases": [
+        "stirling numbers of the second kind recurrence",
+        "stirling recurrence"
+      ],
+      "detail": "S(n, k) = k · S(n−1, k) + S(n−1, k−1) counting partitions of an n-set into k non-empty subsets!"
+    }
+  ]
+}

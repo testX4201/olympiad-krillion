@@ -1,0 +1,325 @@
+{
+  "id": "named-classic-olympiad-combinatorics-concept",
+  "title": "Name a classic concept or tool in olympiad combinatorics",
+  "scopeNote": "Core combinatorics proof tools and structures (e.g. Pigeonhole Principle, Double Counting, Invariant, Generating Function, Hall's Marriage Theorem).",
+  "placeholder": "e.g. Pigeonhole Principle, Double Counting, Invariant, Hall's Marriage Theorem...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "php",
+        "dirichlet box principle"
+      ],
+      "detail": "More pigeons than holes means at least two share a hole."
+    },
+    {
+      "canonical": "Double Counting",
+      "tier": "plankton",
+      "aliases": [
+        "counting in two ways"
+      ],
+      "detail": "Evaluating the same sum/set in two ways to force an identity or bound."
+    },
+    {
+      "canonical": "Bijection",
+      "tier": "plankton",
+      "aliases": [
+        "bijective proof",
+        "one-to-one correspondence"
+      ],
+      "detail": "Showing |A| = |B| by pairing elements one-to-one."
+    },
+    {
+      "canonical": "Invariant",
+      "tier": "plankton",
+      "aliases": [
+        "parity invariant"
+      ],
+      "detail": "A quantity that never changes under allowed moves."
+    },
+    {
+      "canonical": "Monovariant",
+      "tier": "too_clever",
+      "aliases": [
+        "semi-invariant",
+        "potential function"
+      ],
+      "detail": "A quantity that strictly increases or decreases at every step, proving termination!"
+    },
+    {
+      "canonical": "Coloring",
+      "tier": "plankton",
+      "aliases": [
+        "chessboard coloring",
+        "grid coloring"
+      ],
+      "detail": "Assigning colors to cells or vertices to obstruct tilings or walks."
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "too_clever",
+      "aliases": [
+        "extremal element"
+      ],
+      "detail": "Choosing a maximum/minimum object to force a contradiction."
+    },
+    {
+      "canonical": "Inclusion-Exclusion",
+      "tier": "plankton",
+      "aliases": [
+        "pie",
+        "principle of inclusion-exclusion"
+      ],
+      "detail": "Alternating sum correcting overcounting across overlapping sets."
+    },
+    {
+      "canonical": "Generating Function",
+      "tier": "too_clever",
+      "aliases": [
+        "ogf",
+        "egf",
+        "formal power series",
+        "generating function"
+      ],
+      "detail": "Encoding a sequence as coefficients of ∑ a_n x^n."
+    },
+    {
+      "canonical": "Recurrence Relation",
+      "tier": "plankton",
+      "aliases": [
+        "recursion",
+        "linear recurrence"
+      ],
+      "detail": "Expressing a_n in terms of earlier terms a_{n−1}, a_{n−2}, …"
+    },
+    {
+      "canonical": "Handshaking Lemma",
+      "tier": "plankton",
+      "aliases": [
+        "sum of degrees"
+      ],
+      "detail": "Sum of vertex degrees equals 2|E| — always even!"
+    },
+    {
+      "canonical": "Euler's Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "v - e + f = 2"
+      ],
+      "detail": "V − E + F = 2 for every connected planar graph."
+    },
+    {
+      "canonical": "Spanning Tree",
+      "tier": "too_clever",
+      "aliases": [
+        "minimum spanning tree"
+      ],
+      "detail": "Connected acyclic subgraph reaching all n vertices with n − 1 edges."
+    },
+    {
+      "canonical": "Bipartite Matching",
+      "tier": "too_clever",
+      "aliases": [
+        "perfect matching",
+        "matching"
+      ],
+      "detail": "Disjoint edges pairing vertices between the two sides of a bipartite graph."
+    },
+    {
+      "canonical": "Hall's Marriage Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "hall's theorem",
+        "hall's condition"
+      ],
+      "detail": "A bipartite graph has a complete matching iff |N(S)| ≥ |S| for every subset S!"
+    },
+    {
+      "canonical": "Ramsey Theory",
+      "tier": "schooler",
+      "aliases": [
+        "ramsey's theorem",
+        "r(3,3)=6"
+      ],
+      "detail": "Complete disorder is impossible — large enough colorings always contain monochromatic cliques."
+    },
+    {
+      "canonical": "Turán's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "turan's theorem",
+        "mantel's theorem"
+      ],
+      "detail": "Maximum number of edges in a K_{r+1}-free graph."
+    },
+    {
+      "canonical": "Probabilistic Method",
+      "tier": "schooler",
+      "aliases": [
+        "linearity of expectation",
+        "random coloring"
+      ],
+      "detail": "Erdős's method: prove an object exists by showing a random choice works with positive probability!"
+    },
+    {
+      "canonical": "Strategy Stealing",
+      "tier": "schooler",
+      "aliases": [
+        "strategy-stealing argument"
+      ],
+      "detail": "Non-constructive proof that the second player cannot have a winning strategy in symmetric games like Hex!"
+    },
+    {
+      "canonical": "Pairing Strategy",
+      "tier": "too_clever",
+      "aliases": [
+        "symmetry strategy",
+        "tweedledum-tweedledee"
+      ],
+      "detail": "Partitioning moves into pairs so you always reply to your opponent's move with its partner."
+    },
+    {
+      "canonical": "Sprague-Grundy Theorem",
+      "tier": "rare",
+      "aliases": [
+        "nimbers",
+        "grundy values",
+        "nim-sum"
+      ],
+      "detail": "Every finite impartial game is equivalent to a single Nim heap!"
+    },
+    {
+      "canonical": "Dilworth's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "mirsky's theorem",
+        "chains and antichains"
+      ],
+      "detail": "Minimum chain cover of a poset equals the size of its largest antichain!"
+    },
+    {
+      "canonical": "Sperner's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "sperner family",
+        "lym inequality"
+      ],
+      "detail": "Maximum antichain of subsets of [n] has size C(n, ⌊n/2⌋)."
+    },
+    {
+      "canonical": "Convex Hull",
+      "tier": "too_clever",
+      "aliases": [
+        "convex layer"
+      ],
+      "detail": "Smallest convex polygon enclosing a finite point set — classic extremal tool in combo geo!"
+    },
+    {
+      "canonical": "Greedy Algorithm",
+      "tier": "plankton",
+      "aliases": [
+        "greedy construction"
+      ],
+      "detail": "Making the locally optimal choice step by step."
+    },
+    {
+      "canonical": "Induction",
+      "tier": "plankton",
+      "aliases": [
+        "strong induction",
+        "mathematical induction"
+      ],
+      "detail": "Building an n-object solution from smaller cases."
+    },
+    {
+      "canonical": "Combinatorial Nullstellensatz",
+      "tier": "deep_cut",
+      "aliases": [
+        "alon's nullstellensatz",
+        "polynomial method"
+      ],
+      "detail": "Noga Alon's non-vanishing polynomial theorem crushing hard C6/C7 problems!"
+    },
+    {
+      "canonical": "Lovász Local Lemma",
+      "tier": "deep_cut",
+      "aliases": [
+        "lll",
+        "local lemma"
+      ],
+      "detail": "Guarantees a configuration avoiding all bad events when dependencies are sparse!"
+    },
+    {
+      "canonical": "Erdős-Ko-Rado Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "ekr theorem"
+      ],
+      "detail": "Maximum intersecting family of k-subsets of [n] (n ≥ 2k) has size C(n − 1, k − 1)!"
+    },
+    {
+      "canonical": "Kővári-Sós-Turán Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "zarankiewicz bound",
+        "k4-free bipartite"
+      ],
+      "detail": "Upper bound O(n^{2 − 1/s}) on edges in a K_{s,t}-free bipartite graph!"
+    },
+    {
+      "canonical": "Graph Coloring",
+      "tier": "plankton",
+      "aliases": [
+        "chromatic number",
+        "vertex coloring"
+      ],
+      "detail": "Assigning colors to vertices/edges with no monochromatic conflicts!"
+    },
+    {
+      "canonical": "Coloring Argument",
+      "tier": "plankton",
+      "aliases": [
+        "chessboard coloring",
+        "coloring invariant"
+      ],
+      "detail": "Coloring vertices/squares to prove impossibility (mutilated chessboard & domino tilings!)!"
+    },
+    {
+      "canonical": "Kőnig's Theorem (Bipartite Matching = Vertex Cover)",
+      "tier": "schooler",
+      "aliases": [
+        "konig's theorem",
+        "konigs theorem",
+        "koenig theorem"
+      ],
+      "detail": "In any bipartite graph, maximum matching size equals minimum vertex cover size!"
+    },
+    {
+      "canonical": "Erdős–Szekeres Theorem (Monotone Subsequence)",
+      "tier": "too_clever",
+      "aliases": [
+        "erdos-szekeres theorem",
+        "erdos szekeres"
+      ],
+      "detail": "Any sequence of mn + 1 distinct reals has an increasing subsequence of length m + 1 or decreasing of length n + 1!"
+    },
+    {
+      "canonical": "Burnside's Lemma (Orbit-Counting Theorem)",
+      "tier": "too_clever",
+      "aliases": [
+        "burnside's lemma",
+        "burnside lemma"
+      ],
+      "detail": "Number of distinct colorings under symmetry group G equals the average number of fixed points!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "principle"
+  ]
+}

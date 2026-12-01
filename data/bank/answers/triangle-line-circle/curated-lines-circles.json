@@ -1,0 +1,120 @@
+[
+  {
+    "canonical": "Altitude",
+    "tier": "plankton",
+    "detail": "Perpendicular segment/line from a vertex to the opposite sideline.",
+    "aliases": [
+      "Altitudes"
+    ],
+    "source": "Geometry"
+  },
+  {
+    "canonical": "Median",
+    "tier": "plankton",
+    "detail": "Segment/line from a vertex to the midpoint of the opposite side.",
+    "aliases": [
+      "Medians"
+    ],
+    "source": "Geometry"
+  },
+  {
+    "canonical": "Angle Bisector",
+    "tier": "plankton",
+    "detail": "Line bisecting an interior or exterior angle of the triangle.",
+    "aliases": [
+      "Internal angle bisector",
+      "External angle bisector"
+    ],
+    "source": "Geometry"
+  },
+  {
+    "canonical": "Perpendicular Bisector",
+    "tier": "plankton",
+    "detail": "Line perpendicular to a side at its midpoint.",
+    "aliases": [
+      "Perpendicular bisectors"
+    ],
+    "source": "Geometry"
+  },
+  {
+    "canonical": "Cevian",
+    "tier": "schooler",
+    "detail": "Line joining a vertex to a point on the opposite sideline.",
+    "aliases": [
+      "Cevians"
+    ],
+    "source": "Geometry"
+  },
+  {
+    "canonical": "Antiparallel",
+    "tier": "schooler",
+    "detail": "Line making equal opposite angles with two sides of the triangle.",
+    "aliases": [
+      "Antiparallels"
+    ],
+    "source": "Geometry"
+  },
+  {
+    "canonical": "Midline",
+    "tier": "schooler",
+    "detail": "Segment/line joining the midpoints of two sides of a triangle.",
+    "aliases": [
+      "Midsegment"
+    ],
+    "source": "Geometry"
+  },
+  {
+    "canonical": "Radical Axis",
+    "tier": "schooler",
+    "detail": "Locus of points having equal power with respect to two triangle circles.",
+    "aliases": [
+      "Radical line"
+    ],
+    "source": "Geometry"
+  },
+  {
+    "canonical": "Euler Reflection Line",
+    "tier": "rare",
+    "detail": "Line passing through the reflections of a point on the Euler line.",
+    "aliases": [
+      "Euler reflection"
+    ],
+    "source": "MathWorld"
+  },
+  {
+    "canonical": "de Longchamps Line",
+    "tier": "rare",
+    "detail": "Radical axis of the circumcircle and the de Longchamps circle.",
+    "aliases": [
+      "Longchamps line"
+    ],
+    "source": "MathWorld"
+  },
+  {
+    "canonical": "Gallatly Circle",
+    "tier": "deep_cut",
+    "detail": "Circle passing through the projections of the Brocard points.",
+    "aliases": [
+      "Gallatly"
+    ],
+    "source": "MathWorld"
+  },
+  {
+    "canonical": "Ehrmann Circle",
+    "tier": "deep_cut",
+    "detail": "Circle associated with Jean-Pierre Ehrmann's triangle constructions.",
+    "aliases": [
+      "Ehrmann"
+    ],
+    "source": "ETC"
+  },
+  {
+    "canonical": "Moses Circle",
+    "tier": "krillion",
+    "detail": "Circle discovered by Peter Moses in the Encyclopedia of Triangle Centers.",
+    "aliases": [
+      "Moses"
+    ],
+    "source": "ETC"
+  }
+]

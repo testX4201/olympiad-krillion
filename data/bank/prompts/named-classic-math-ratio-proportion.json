@@ -1,0 +1,304 @@
+{
+  "id": "named-classic-math-ratio-proportion",
+  "title": "Name a classic mathematical ratio, proportion, or dimensionless constant",
+  "scopeNote": "Named ratios & proportions (e.g. Pi, Golden Ratio, Silver Ratio, Slope, Sine, Cosine, Tangent, Eccentricity, Cross-Ratio, Scale Factor, Odds Ratio, Direct Proportion).",
+  "placeholder": "e.g. Pi, Golden Ratio, Silver Ratio, Slope, Eccentricity, Cross-Ratio, Scale Factor...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Pi",
+      "tier": "plankton",
+      "aliases": [
+        "circumference to diameter"
+      ],
+      "detail": "Ratio of ANY circle's circumference to its diameter: 3.14159265…!"
+    },
+    {
+      "canonical": "Tau",
+      "tier": "plankton",
+      "aliases": [
+        "2 pi"
+      ],
+      "detail": "Ratio of a circle's circumference to its RADIUS: 2π ≈ 6.283185…!"
+    },
+    {
+      "canonical": "Golden Ratio",
+      "tier": "plankton",
+      "aliases": [
+        "phi",
+        "1.618",
+        "divine proportion"
+      ],
+      "detail": "(1 + √5)/2 — limit of consecutive Fibonacci ratios F_{n+1}/F_n!"
+    },
+    {
+      "canonical": "Silver Ratio",
+      "tier": "too_clever",
+      "aliases": [
+        "1 + sqrt(2)",
+        "silver mean",
+        "pell ratio",
+        "sqrt2",
+        "sqrt(2)",
+        "root 2"
+      ],
+      "detail": "1 + √2 ≈ 2.414 — limit of consecutive Pell ratios!"
+    },
+    {
+      "canonical": "Slope",
+      "tier": "plankton",
+      "aliases": [
+        "gradient",
+        "rise over run"
+      ],
+      "detail": "Ratio Δy / Δx measuring steepness of a line."
+    },
+    {
+      "canonical": "Sine",
+      "tier": "plankton",
+      "aliases": [
+        "sin",
+        "opposite over hypotenuse"
+      ],
+      "detail": "Opposite / Hypotenuse in a right triangle."
+    },
+    {
+      "canonical": "Cosine",
+      "tier": "plankton",
+      "aliases": [
+        "cos",
+        "adjacent over hypotenuse"
+      ],
+      "detail": "Adjacent / Hypotenuse in a right triangle."
+    },
+    {
+      "canonical": "Tangent",
+      "tier": "plankton",
+      "aliases": [
+        "tan",
+        "opposite over adjacent"
+      ],
+      "detail": "Opposite / Adjacent = sin θ / cos θ."
+    },
+    {
+      "canonical": "Eccentricity",
+      "tier": "plankton",
+      "aliases": [
+        "c/a"
+      ],
+      "detail": "Ratio PF / d(P, directrix) classifying circles (0), ellipses (<1), parabolas (1), and hyperbolas (>1)!"
+    },
+    {
+      "canonical": "Cross-Ratio",
+      "tier": "too_clever",
+      "aliases": [
+        "(a,b;c,d)",
+        "anharmonic ratio"
+      ],
+      "detail": "(AC · BD)/(AD · BC) — the fundamental invariant of ALL projective transformations!"
+    },
+    {
+      "canonical": "Harmonic Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "harmonic division",
+        "cross-ratio -1"
+      ],
+      "detail": "Four collinear points with cross-ratio −1 (internal & external division in the same ratio!)."
+    },
+    {
+      "canonical": "Scale Factor",
+      "tier": "plankton",
+      "aliases": [
+        "similarity ratio",
+        "magnification ratio"
+      ],
+      "detail": "Linear ratio k between two similar figures (areas scale by k², volumes by k³!)."
+    },
+    {
+      "canonical": "Aspect Ratio",
+      "tier": "plankton",
+      "aliases": [
+        "width to height ratio",
+        "a4 ratio",
+        "sqrt(2):1"
+      ],
+      "detail": "Width : height of a screen or paper (ISO A-series uses √2 : 1 so halving preserves the exact ratio!)."
+    },
+    {
+      "canonical": "Direct Proportion",
+      "tier": "plankton",
+      "aliases": [
+        "proportionality",
+        "y = kx"
+      ],
+      "detail": "y / x = k is constant."
+    },
+    {
+      "canonical": "Inverse Proportion",
+      "tier": "plankton",
+      "aliases": [
+        "inversely proportional",
+        "xy = k"
+      ],
+      "detail": "x · y = k is constant."
+    },
+    {
+      "canonical": "Percentage",
+      "tier": "plankton",
+      "aliases": [
+        "percent",
+        "parts per million",
+        "ppm",
+        "basis points"
+      ],
+      "detail": "Dimensionless ratio scaled to 100 (or 1,000,000 for ppm!)."
+    },
+    {
+      "canonical": "Odds Ratio",
+      "tier": "too_clever",
+      "aliases": [
+        "odds",
+        "likelihood ratio",
+        "p/(1-p)"
+      ],
+      "detail": "Ratio of probability of success to probability of failure p / (1 − p)!"
+    },
+    {
+      "canonical": "Common Ratio",
+      "tier": "plankton",
+      "aliases": [
+        "geometric ratio",
+        "r"
+      ],
+      "detail": "Constant multiplier a_{n+1} / a_n of a geometric progression!"
+    },
+    {
+      "canonical": "Derivative / Rate of Change",
+      "tier": "plankton",
+      "aliases": [
+        "instantaneous rate of change",
+        "dy/dx"
+      ],
+      "detail": "Limit of the difference quotient Δy / Δx as Δx → 0."
+    },
+    {
+      "canonical": "Signal-to-Noise Ratio",
+      "tier": "too_clever",
+      "aliases": [
+        "snr",
+        "decibel ratio"
+      ],
+      "detail": "Power ratio of useful signal to background noise (measured in decibels!)."
+    },
+    {
+      "canonical": "Mach Number",
+      "tier": "plankton",
+      "aliases": [
+        "speed ratio"
+      ],
+      "detail": "Ratio of an object's speed to the local speed of sound."
+    },
+    {
+      "canonical": "Reynolds Number",
+      "tier": "too_clever",
+      "aliases": [
+        "re"
+      ],
+      "detail": "Ratio of inertial to viscous forces predicting smooth laminar vs chaotic turbulent fluid flow!"
+    },
+    {
+      "canonical": "Fine-Structure Constant",
+      "tier": "too_clever",
+      "aliases": [
+        "alpha",
+        "1/137"
+      ],
+      "detail": "Dimensionless electromagnetic coupling constant α ≈ 1/137.036!"
+    },
+    {
+      "canonical": "Plastic Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "plastic constant",
+        "padovan ratio"
+      ],
+      "detail": "Real root ρ ≈ 1.3247 of x³ = x + 1 — limit of Padovan and Perrin sequences!"
+    },
+    {
+      "canonical": "Supergolden Ratio",
+      "tier": "rare",
+      "aliases": [
+        "narayana ratio"
+      ],
+      "detail": "Real root ψ ≈ 1.4656 of x³ = x² + 1 — limit of Narayana's cows sequence!"
+    },
+    {
+      "canonical": "Feigenbaum Constant",
+      "tier": "schooler",
+      "aliases": [
+        "4.669",
+        "bifurcation ratio"
+      ],
+      "detail": "Universal period-doubling ratio δ ≈ 4.669201… in chaotic dynamical systems!"
+    },
+    {
+      "canonical": "Metallic Ratio",
+      "tier": "schooler",
+      "aliases": [
+        "bronze ratio",
+        "metallic mean"
+      ],
+      "detail": "Positive root (n + √(n² + 4))/2 of x² − nx − 1 = 0 (n=1 Golden, n=2 Silver, n=3 Bronze)!"
+    },
+    {
+      "canonical": "Compression Ratio",
+      "tier": "plankton",
+      "aliases": [
+        "gear ratio",
+        "ratio of volumes"
+      ],
+      "detail": "Uncompressed size divided by compressed size (or engine cylinder volume ratio)."
+    },
+    {
+      "canonical": "Sharpe Ratio",
+      "tier": "rare",
+      "aliases": [
+        "risk-return ratio"
+      ],
+      "detail": "Excess return per unit of volatility (standard deviation) in quantitative finance!"
+    },
+    {
+      "canonical": "Isoperimetric Quotient",
+      "tier": "deep_cut",
+      "aliases": [
+        "4 pi a / p^2",
+        "circularity"
+      ],
+      "detail": "4πA / P² ∈ (0, 1] — equals 1 if and only if the shape is a perfect CIRCLE!"
+    },
+    {
+      "canonical": "Pisot-Vijayaraghavan Ratio",
+      "tier": "krillion",
+      "aliases": [
+        "pisot number",
+        "pv number"
+      ],
+      "detail": "Real algebraic integer > 1 whose conjugates ALL lie strictly inside the unit circle — its powers approach integers exponentially fast!"
+    },
+    {
+      "canonical": "Euler's Number (e)",
+      "tier": "plankton",
+      "aliases": [
+        "e = 2.71828"
+      ],
+      "detail": "Continuous compounding limit lim (1 + 1/n)^n ≈ 2.71828…!"
+    }
+  ],
+  "stripSuffixes": [
+    "constant",
+    "number"
+  ]
+}

@@ -67,6 +67,21 @@ function buildCandidates(prompt: Prompt): Candidate[] {
     for (const f of forms) {
       const variants = new Set<string>();
       variants.add(f);
+      // possessive-agnostic, apostrophe-omitted, parenthetical-free & leading-"the"-agnostic variants for text mode
+      const noPoss = f.replace(/['’]s\b/gi, '');
+      if (noPoss !== f) variants.add(noPoss);
+      const noApos = f.replace(/['’]s\b/gi, 's');
+      if (noApos !== f) variants.add(noApos);
+      const noParen = f.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+      if (noParen !== f && noParen.length >= 4) {
+        variants.add(noParen);
+        const npNoPoss = noParen.replace(/['’]s\b/gi, '');
+        if (npNoPoss !== noParen) variants.add(npNoPoss);
+        const npNoApos = noParen.replace(/['’]s\b/gi, 's');
+        if (npNoApos !== noParen) variants.add(npNoApos);
+      }
+      const noThe = f.replace(/^the\s+/i, '');
+      if (noThe !== f && noThe.length >= 3) variants.add(noThe);
       // suffix-stripped variants for text mode
       if (prompt.stripSuffixes) {
         let base = f.toLowerCase().replace(/^the\s+/, '');
@@ -75,7 +90,7 @@ function buildCandidates(prompt: Prompt): Candidate[] {
           if (base.endsWith(' ' + sfx)) {
             const cut = base.slice(0, base.length - sfx.length).trim();
             variants.add(cut);
-            variants.add(cut.replace(/'s$/, ''));
+            variants.add(cut.replace(/['’]s$/, ''));
             variants.add(cut.replace(/s$/, ''));
           }
         }
@@ -151,13 +166,131 @@ function matchText(prompt: Prompt, rawInput: string): MatchResult {
   const nIn = normalizeText(rawInput);
   const rIn = rawLower(rawInput);
   if (!nIn && !rIn) return { status: 'rejected', hint: 'Type an answer first!' };
-  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized
+  const expandedRaw = rawInput
+    .replace(/['’]s\b/gi, '')
+    .replace(/^the\s+/i, '')
+    .replace(/\bthms\b/gi, 'theorems')
+    .replace(/\bthm\b/gi, 'theorem')
+    .replace(/\bsq\b/gi, 'square')
+    .replace(/\bineqs\b/gi, 'inequalities')
+    .replace(/\bineq\b/gi, 'inequality')
+    .replace(/\blem\b/gi, 'lemma')
+    .replace(/\bconj\b/gi, 'conjecture')
+    .replace(/\beqn\b/gi, 'equation')
+    .replace(/\balgo\b/gi, 'algorithm')
+    .replace(/\bcoords\b/gi, 'coordinates')
+    .replace(/\bcoord\b/gi, 'coordinate')
+    .replace(/\bintro\b/gi, 'introduction')
+    .replace(/\bapprox\b/gi, 'approximation')
+    .replace(/\bpts\b/gi, 'points')
+    .replace(/\bpt\b/gi, 'point')
+    .replace(/\binterp\b/gi, 'interpolation')
+    .replace(/\bprob\b/gi, 'probability')
+    .replace(/\bperp\b/gi, 'perpendicular')
+    .replace(/\bnums\b/gi, 'numbers')
+    .replace(/\bnum\b/gi, 'number')
+    .replace(/\bdiv\b/gi, 'division')
+    .replace(/\bvert\b/gi, 'vertical')
+    .replace(/\bhoriz\b/gi, 'horizontal')
+    .replace(/\bprod\b/gi, 'product')
+    .replace(/\bdiff\b/gi, 'difference')
+    .replace(/\bequiv\b/gi, 'equivalence')
+    .replace(/\bdist\b/gi, 'distance')
+    .replace(/\bdev\b/gi, 'deviation')
+    .replace(/\bmult\b/gi, 'multiply')
+    .replace(/\beq\b/gi, 'equation')
+    .replace(/\bfn\b/gi, 'function')
+    .replace(/\bfuncs\b/gi, 'functions')
+    .replace(/\bfunc\b/gi, 'function')
+    .replace(/\belim\b/gi, 'elimination')
+    .replace(/\bdecomp\b/gi, 'decomposition')
+    .replace(/\barith\b/gi, 'arithmetic')
+    .replace(/\bcoeffs\b/gi, 'coefficients')
+    .replace(/\bcoeff\b/gi, 'coefficient')
+    .replace(/\bseq\b/gi, 'sequence')
+    .replace(/\bpolys\b/gi, 'polynomials')
+    .replace(/\bpoly\b/gi, 'polynomial')
+    .replace(/\bsymm\b/gi, 'symmetric')
+    .replace(/\bthru\b/gi, 'through')
+    .replace(/\buniv\b/gi, 'university')
+    .replace(/\bcrit\b/gi, 'criterion')
+    .replace(/\bdbl\b/gi, 'double')
+    .replace(/\bchar\b/gi, 'characteristic')
+    .replace(/\bmech\b/gi, 'mechanism')
+    .replace(/\bgen\b/gi, 'generating')
+    .replace(/\bbin\b/gi, 'binary')
+    .replace(/\bptrs\b/gi, 'pointers')
+    .replace(/\bmin\b/gi, 'minimum')
+    .replace(/\bmax\b/gi, 'maximum')
+    .replace(/\bcal\b/gi, 'calendar')
+    .replace(/\binfo\b/gi, 'information')
+    .replace(/\bsynth\b/gi, 'synthetic')
+    .replace(/\bgeo\b/gi, 'geometry')
+    .replace(/\bisos\b/gi, 'isosceles')
+    .replace(/\bquad\b/gi, 'quadrilateral')
+    .replace(/\bprinc\b/gi, 'principle')
+    .replace(/\balg\b/gi, 'algorithm')
+    .replace(/\bsub\b/gi, 'substitution')
+    .replace(/\bvol\b/gi, 'volume')
+    .replace(/\btri\b/gi, 'triangle')
+    .replace(/\bgeom\b/gi, 'geometry')
+    .replace(/\bsym\b/gi, 'symbol')
+    .replace(/\bident\b/gi, 'identity')
+    .replace(/\bsim\b/gi, 'similarity')
+    .replace(/\bconst\b/gi, 'constant')
+    .replace(/\beqns\b/gi, 'equations')
+    .replace(/\btopo\b/gi, 'topological')
+    .replace(/\bstd\b/gi, 'standard')
+    .replace(/\bfund\b/gi, 'fundamental')
+    .replace(/\bcont\b/gi, 'continuity')
+    .replace(/\b1st\b/gi, 'first')
+    .replace(/\b2nd\b/gi, 'second')
+    .replace(/\b3rd\b/gi, 'third');
+  const altIn = normalizeText(expandedRaw);
+  const altInProb = /\bprob\b/i.test(rawInput) ? normalizeText(expandedRaw.replace(/\bprobability\b/gi, 'problem')) : '';
+  const colonPrefix = rawInput.includes(':') ? normalizeText(expandedRaw.split(':')[0]) : '';
+  const eqPrefix = rawInput.includes('=') ? normalizeText(expandedRaw.split('=')[0]) : '';
+  const parenStripped = /\([^)]*\)/.test(expandedRaw) ? normalizeText(expandedRaw.replace(/\s*\([^)]*\)\s*/g, ' ')) : '';
+  let suffixStripped = '';
+  if (prompt.stripSuffixes?.length) {
+    let s = altIn;
+    for (const suf of prompt.stripSuffixes) {
+      const esc = suf.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const re = new RegExp(`(?:\\s+${esc})+$`, 'i');
+      s = s.replace(re, '').trim();
+    }
+    if (s !== altIn && s.length >= 3) suffixStripped = s;
+  }
+  // exact: raw-symbolic first (v|^, f(x^2)=f(x)^2), then normalized, then shorthand/possessive/leading-the/colon-prefix/eq-prefix/paren-stripped/suffix-stripped normalized
   for (const c of cands) {
-    if (c.raw === rIn || c.key === nIn) {
+    if (
+      c.raw === rIn ||
+      c.key === nIn ||
+      (altIn.length >= 3 && c.key === altIn) ||
+      (altInProb.length >= 3 && c.key === altInProb) ||
+      (colonPrefix.length >= 5 && c.key === colonPrefix) ||
+      (eqPrefix.length >= 6 && c.key === eqPrefix) ||
+      (parenStripped.length >= 4 && c.key === parenStripped) ||
+      (suffixStripped.length >= 3 && c.key === suffixStripped)
+    ) {
       return { status: 'accepted', entry: c.entry, matchKind: 'exact' };
     }
   }
-  return fuzzyText(prompt, nIn, cands);
+  const r1 = fuzzyText(prompt, altIn.length >= 4 ? altIn : nIn, cands);
+  if (r1.status === 'accepted') return r1;
+  if (altInProb) {
+    const r2 = fuzzyText(prompt, altInProb, cands);
+    if (r2.status === 'accepted') return r2;
+  }
+  if (colonPrefix.length >= 5) {
+    const r3 = fuzzyText(prompt, colonPrefix, cands);
+    if (r3.status === 'accepted') return r3;
+  }
+  if (parenStripped.length >= 4) {
+    const r4 = fuzzyText(prompt, parenStripped, cands);
+    if (r4.status === 'accepted') return r4;
+  }
+  return r1;
 }
 
 function personKeys(prompt: Prompt): Candidate[] {
@@ -230,6 +363,14 @@ function matchPerson(prompt: Prompt, rawInput: string): MatchResult {
     return { status: 'accepted', entry: prompt.answers[idx], matchKind: 'typo' };
   }
   if (bestIdxs.size > 1) return { status: 'close', hint: 'Close — check your spelling!' };
+  // If the player typed only a surname (e.g. "Perelman" or "Tao"), nudge them instead of saying "Not a matching name"
+  if (!nIn.includes(' ') && nIn.length >= 3) {
+    const surnameHit = prompt.answers.some((a) => {
+      const toks = normalizeText(a.canonical.replace(/\([^)]*\)/g, ' ')).split(' ').filter(Boolean);
+      return toks.length >= 2 && toks[toks.length - 1] === nIn;
+    });
+    if (surnameHit) return { status: 'close', hint: 'Include their first name too!' };
+  }
   return { status: 'rejected', hint: 'Not a matching name — try again!' };
 }
 
@@ -346,8 +487,8 @@ function matchImoslCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup
 /** Parse an IMO/USAMO-style problem code: "2011 P6", "2011/6", "IMO 2011 #6". */
 export function parseProbCode(rawInput: string): { year: number; num: number } | null {
   let t = rawInput.trim().toUpperCase();
-  t = t.replace(/\b(IMO|USAMO|USAJMO|JMO|PROBLEM)\b/g, ' ');
-  t = t.replace(/[\s#/]+/g, ' ').replace(/\s+/g, ' ').trim();
+  t = t.replace(/(?:USAMO|USAJMO|JMO|IMO|PROBLEM)/g, ' ');
+  t = t.replace(/[\s#/.\-–—]+/g, ' ').replace(/\s+/g, ' ').trim();
   // patterns: "2011 P6", "2011 6", "P6 2011", "6 2011"
   let m = t.match(/^(\d{4})\s*P?\s*(\d)$/);
   if (!m) m = t.match(/^P?\s*(\d)\s+(\d{4})$/);
@@ -378,7 +519,7 @@ function matchImoCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup):
   if (entry) return { status: 'accepted', entry, matchKind: 'exact' };
   const le = lookup?.imo?.[canonical];
   if (le) {
-    if (le.perfectSolves != null) {
+    if (le.perfectSolves != null && (prompt.id === 'test' || prompt.id.includes('hard') || prompt.title.includes('15') || prompt.scopeNote.includes('15'))) {
       return { status: 'rejected', hint: `IMO ${canonical} had ${le.perfectSolves} perfect scores (need < 15).` };
     }
     return { status: 'rejected', hint: `IMO ${canonical} doesn't match this prompt's criteria.` };
@@ -400,7 +541,10 @@ function matchUsamoCode(prompt: Prompt, rawInput: string, lookup?: ProblemLookup
   if (entry) return { status: 'accepted', entry, matchKind: 'exact' };
   const le = lookup?.usamo?.[canonical];
   if (le) {
-    return { status: 'rejected', hint: `USAMO ${canonical} doesn't contain 'prime' in its statement — try another!` };
+    if (prompt.id === 'test' || prompt.id.includes('prime') || prompt.title.toLowerCase().includes('prime')) {
+      return { status: 'rejected', hint: `USAMO ${canonical} doesn't contain 'prime' in its statement — try another!` };
+    }
+    return { status: 'rejected', hint: `USAMO ${canonical} doesn't match this prompt's criteria — try another!` };
   }
   return { status: 'rejected', hint: `${canonical} isn't in the USAMO bank (1972–2025).` };
 }

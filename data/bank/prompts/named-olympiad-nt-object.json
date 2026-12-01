@@ -1,0 +1,338 @@
+{
+  "id": "named-olympiad-nt-object",
+  "title": "Name a classic object, function, or tool in Number Theory",
+  "scopeNote": "Core arithmetic functions, symbols, rings, and objects in elementary & olympiad number theory.",
+  "placeholder": "e.g. Euler's totient, Legendre symbol, p-adic valuation, Pell's equation...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "function",
+    "symbol",
+    "tool",
+    "object"
+  ],
+  "answers": [
+    {
+      "canonical": "Greatest Common Divisor",
+      "tier": "plankton",
+      "aliases": [
+        "gcd",
+        "hcf"
+      ],
+      "detail": "Largest positive integer dividing both a and b."
+    },
+    {
+      "canonical": "Least Common Multiple",
+      "tier": "plankton",
+      "aliases": [
+        "lcm"
+      ],
+      "detail": "Smallest positive integer divisible by both a and b."
+    },
+    {
+      "canonical": "Euler's Totient Function",
+      "tier": "plankton",
+      "aliases": [
+        "totient",
+        "phi(n)",
+        "euler phi"
+      ],
+      "detail": "φ(n) counts integers in 1..n coprime to n."
+    },
+    {
+      "canonical": "Divisor Function",
+      "tier": "plankton",
+      "aliases": [
+        "tau(n)",
+        "d(n)",
+        "number of divisors"
+      ],
+      "detail": "d(n) = τ(n) counts the positive divisors of n."
+    },
+    {
+      "canonical": "Sum of Divisors Function",
+      "tier": "plankton",
+      "aliases": [
+        "sigma(n)",
+        "divisor sum"
+      ],
+      "detail": "σ(n) sums all positive divisors of n."
+    },
+    {
+      "canonical": "Quadratic Residue",
+      "tier": "too_clever",
+      "aliases": [
+        "quadratic residues",
+        "qr"
+      ],
+      "detail": "Residue class a mod p that is congruent to a perfect square."
+    },
+    {
+      "canonical": "Legendre Symbol",
+      "tier": "too_clever",
+      "aliases": [
+        "legendre"
+      ],
+      "detail": "(a/p) ∈ {-1, 0, 1} indicating whether a is a quadratic residue mod odd prime p."
+    },
+    {
+      "canonical": "Primitive Root",
+      "tier": "too_clever",
+      "aliases": [
+        "primitive roots",
+        "generator mod p"
+      ],
+      "detail": "Integer g whose powers generate all nonzero residues modulo p."
+    },
+    {
+      "canonical": "Multiplicative Order",
+      "tier": "too_clever",
+      "aliases": [
+        "order mod m",
+        "ord_m(a)"
+      ],
+      "detail": "Smallest positive k with a^k ≡ 1 (mod m)."
+    },
+    {
+      "canonical": "p-adic Valuation",
+      "tier": "too_clever",
+      "aliases": [
+        "v_p(n)",
+        "padic valuation",
+        "exponent of p"
+      ],
+      "detail": "Highest power of prime p dividing n."
+    },
+    {
+      "canonical": "Möbius Function",
+      "tier": "schooler",
+      "aliases": [
+        "mobius",
+        "mu(n)"
+      ],
+      "detail": "μ(n) = (-1)^k for squarefree n with k primes, 0 otherwise."
+    },
+    {
+      "canonical": "Continued Fraction",
+      "tier": "schooler",
+      "aliases": [
+        "continued fractions",
+        "convergents"
+      ],
+      "detail": "Nested fraction [a_0; a_1, a_2, ...] giving best rational approximations and Pell solutions."
+    },
+    {
+      "canonical": "Pell's Equation",
+      "tier": "schooler",
+      "aliases": [
+        "pell equation"
+      ],
+      "detail": "Diophantine equation x^2 - D y^2 = 1."
+    },
+    {
+      "canonical": "Gaussian Integers",
+      "tier": "schooler",
+      "aliases": [
+        "z[i]",
+        "gaussian integer"
+      ],
+      "detail": "UFD ring Z[i] = {a + bi : a, b ∈ Z} used to prove Fermat's two-square theorem."
+    },
+    {
+      "canonical": "Cyclotomic Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "phi_n(x)",
+        "cyclotomic"
+      ],
+      "detail": "Minimal polynomial Φ_n(x) of primitive n-th roots of unity."
+    },
+    {
+      "canonical": "Prime-Counting Function",
+      "tier": "schooler",
+      "aliases": [
+        "pi(x)"
+      ],
+      "detail": "π(x) counts primes ≤ x; asymptotically x / ln x."
+    },
+    {
+      "canonical": "Jacobi Symbol",
+      "tier": "rare",
+      "aliases": [
+        "jacobi"
+      ],
+      "detail": "Multiplicative generalization of the Legendre symbol to odd composite moduli."
+    },
+    {
+      "canonical": "Dirichlet Convolution",
+      "tier": "rare",
+      "aliases": [
+        "convolution",
+        "mobius inversion"
+      ],
+      "detail": "(f * g)(n) = Σ_{d|n} f(d) g(n/d) — algebra of arithmetic functions."
+    },
+    {
+      "canonical": "Eisenstein Integers",
+      "tier": "rare",
+      "aliases": [
+        "z[omega]",
+        "eisenstein"
+      ],
+      "detail": "Ring Z[ω] where ω = e^{2πi/3}; used for cubic reciprocity and x^3 + y^3 = z^3."
+    },
+    {
+      "canonical": "Farey Sequence",
+      "tier": "rare",
+      "aliases": [
+        "farey",
+        "mediant"
+      ],
+      "detail": "Sorted reduced fractions in [0, 1] with denominator ≤ n."
+    },
+    {
+      "canonical": "Bernoulli Numbers",
+      "tier": "rare",
+      "aliases": [
+        "bernoulli"
+      ],
+      "detail": "Rational sequence B_n appearing in Faulhaber power sums and ζ(2k)."
+    },
+    {
+      "canonical": "Carmichael Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "lambda(n)",
+        "carmichael"
+      ],
+      "detail": "λ(n) is the smallest exponent such that a^{λ(n)} ≡ 1 (mod n) for all coprime a."
+    },
+    {
+      "canonical": "Von Mangoldt Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "mangoldt",
+        "lambda(n) mangoldt"
+      ],
+      "detail": "Λ(n) = ln p if n = p^k, else 0; logarithmic derivative of ζ(s)."
+    },
+    {
+      "canonical": "Liouville Function",
+      "tier": "deep_cut",
+      "aliases": [
+        "liouville lambda"
+      ],
+      "detail": "λ(n) = (-1)^{Ω(n)} where Ω(n) counts prime factors with multiplicity."
+    },
+    {
+      "canonical": "Ford Circles",
+      "tier": "deep_cut",
+      "aliases": [
+        "ford circle"
+      ],
+      "detail": "Tangent circles of radius 1/(2q^2) centered at (p/q, 1/(2q^2)) for reduced p/q."
+    },
+    {
+      "canonical": "Kronecker Symbol",
+      "tier": "krillion",
+      "aliases": [
+        "kronecker"
+      ],
+      "detail": "Extension of the Jacobi symbol to all integers (including 2 and negatives)."
+    },
+    {
+      "canonical": "Dedekind Eta Function",
+      "tier": "krillion",
+      "aliases": [
+        "dedekind eta"
+      ],
+      "detail": "Modular form η(τ) = q^{1/24} Π (1 - q^n) central to partitions and modular arithmetic."
+    },
+    {
+      "canonical": "Ramanujan Sum",
+      "tier": "krillion",
+      "aliases": [
+        "c_q(n)"
+      ],
+      "detail": "Sum of n-th powers of primitive q-th roots of unity — always an integer!"
+    },
+    {
+      "canonical": "Prime Number",
+      "tier": "plankton",
+      "aliases": [
+        "primes",
+        "prime factorization"
+      ],
+      "detail": "Building block of the integers via the Fundamental Theorem of Arithmetic."
+    },
+    {
+      "canonical": "Modular Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "congruences",
+        "mod"
+      ],
+      "detail": "Arithmetic on residue classes Z/mZ."
+    },
+    {
+      "canonical": "Divisibility",
+      "tier": "plankton",
+      "aliases": [
+        "euclidean algorithm",
+        "division algorithm"
+      ],
+      "detail": "Fundamental relation a | b and the Euclidean algorithm for computing gcd."
+    },
+    {
+      "canonical": "Chinese Remainder Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "crt"
+      ],
+      "detail": "Solving simultaneous congruences modulo pairwise coprime moduli."
+    },
+    {
+      "canonical": "Fermat's Little Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "flt",
+        "fermat little"
+      ],
+      "detail": "a^{p-1} ≡ 1 (mod p) for prime p not dividing a."
+    },
+    {
+      "canonical": "Wilson's Theorem",
+      "tier": "schooler",
+      "aliases": [
+        "wilson"
+      ],
+      "detail": "(p-1)! ≡ -1 (mod p) iff p is prime."
+    },
+    {
+      "canonical": "Quadratic Reciprocity",
+      "tier": "schooler",
+      "aliases": [
+        "law of quadratic reciprocity",
+        "qr law"
+      ],
+      "detail": "Gauss's golden theorem relating (p/q) and (q/p) for odd primes p, q."
+    },
+    {
+      "canonical": "Riemann Zeta Function",
+      "tier": "plankton",
+      "aliases": [
+        "zeta function"
+      ],
+      "detail": "ζ(s) = ∑ n^{−s} = ∏ (1 − p^{−s})⁻¹ linking primes to complex analysis!"
+    },
+    {
+      "canonical": "Dirichlet Character",
+      "tier": "schooler",
+      "aliases": [
+        "dirichlet characters"
+      ],
+      "detail": "Completely multiplicative periodic arithmetic function χ(n) proving primes in APs!"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "num-power-of-fifteen",
+  "title": "Write down a positive power of 15 (15^k)",
+  "scopeNote": "1, 15, 225, 3375, 50625, 759375, … — expressions like 15^8 work too!",
+  "placeholder": "e.g. 15, 225, 3375, 50625, 759375...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "power_of_fifteen",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "15^0..15^3 (1, 15, 225, 3375)",
+    "too_clever": "15^4..15^5 (50625, 759375)",
+    "schooler": "15^6..15^8",
+    "rare": "15^9..15^12",
+    "deep_cut": "15^13..15^20",
+    "krillion": "15^21 or larger"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "15^0."
+    },
+    {
+      "canonical": "15",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "15^1."
+    },
+    {
+      "canonical": "225",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "15^2 = 1³ + 2³ + 3³ + 4³ + 5³!"
+    },
+    {
+      "canonical": "3375",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "15^3."
+    },
+    {
+      "canonical": "50625",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "15^4."
+    },
+    {
+      "canonical": "759375",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "15^5."
+    },
+    {
+      "canonical": "11390625",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "15^6."
+    },
+    {
+      "canonical": "38443359375",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "15^9."
+    },
+    {
+      "canonical": "1946195068359375",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "15^13."
+    },
+    {
+      "canonical": "4987885095119476318359375",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "15^21."
+    }
+  ]
+}

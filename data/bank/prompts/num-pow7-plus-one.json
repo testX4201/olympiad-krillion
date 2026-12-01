@@ -1,0 +1,104 @@
+{
+  "id": "num-pow7-plus-one",
+  "title": "Name a positive integer of the form 7^k + 1 (k ≥ 1)",
+  "scopeNote": "Any integer 7^k + 1 for k ≥ 1 (8, 50, 344, 2402, 16808, …). Expressions like 7^6+1 accepted.",
+  "sourceLabel": "Computed BigInt rule",
+  "placeholder": "e.g. 344",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "pow7_plus_one",
+  "expressions": true,
+  "answers": [
+    {
+      "canonical": "8",
+      "tier": "plankton",
+      "detail": "7^1 + 1 = 8!"
+    },
+    {
+      "canonical": "50",
+      "tier": "plankton",
+      "detail": "7^2 + 1 = 50!"
+    },
+    {
+      "canonical": "344",
+      "tier": "plankton",
+      "detail": "7^3 + 1 = 344!"
+    },
+    {
+      "canonical": "2402",
+      "tier": "too_clever",
+      "detail": "7^4 + 1 = 2402!"
+    },
+    {
+      "canonical": "16808",
+      "tier": "too_clever",
+      "detail": "7^5 + 1 = 16808!"
+    },
+    {
+      "canonical": "117650",
+      "tier": "too_clever",
+      "detail": "7^6 + 1 = 117650!"
+    },
+    {
+      "canonical": "823544",
+      "tier": "schooler",
+      "detail": "7^7 + 1 = 823544!"
+    },
+    {
+      "canonical": "5764802",
+      "tier": "schooler",
+      "detail": "7^8 + 1 = 5764802!"
+    },
+    {
+      "canonical": "40353608",
+      "tier": "schooler",
+      "detail": "7^9 + 1 = 40353608!"
+    },
+    {
+      "canonical": "282475250",
+      "tier": "schooler",
+      "detail": "7^10 + 1 = 282475250!"
+    },
+    {
+      "canonical": "1977326744",
+      "tier": "rare",
+      "detail": "7^11 + 1 = 1977326744!"
+    },
+    {
+      "canonical": "13841287202",
+      "tier": "rare",
+      "detail": "7^12 + 1 = 13841287202!"
+    },
+    {
+      "canonical": "96889010408",
+      "tier": "rare",
+      "detail": "7^13 + 1 = 96889010408!"
+    },
+    {
+      "canonical": "678223072850",
+      "tier": "rare",
+      "detail": "7^14 + 1 = 678223072850!"
+    },
+    {
+      "canonical": "4747561509944",
+      "tier": "deep_cut",
+      "detail": "7^15 + 1 = 4747561509944!"
+    },
+    {
+      "canonical": "33232930569602",
+      "tier": "deep_cut",
+      "detail": "7^16 + 1 = 33232930569602!"
+    },
+    {
+      "canonical": "232630513987208",
+      "tier": "deep_cut",
+      "detail": "7^17 + 1 = 232630513987208!"
+    },
+    {
+      "canonical": "1628413597910450",
+      "tier": "krillion",
+      "detail": "7^18 + 1 = 1628413597910450!"
+    }
+  ]
+}

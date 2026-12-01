@@ -1,0 +1,296 @@
+{
+  "id": "named-classic-knot-braid-concept",
+  "title": "Name a classic knot, link, or braid concept in topology and combinatorics",
+  "scopeNote": "Famous knots/links, knot invariants, Reidemeister moves, or braid group concepts.",
+  "sourceLabel": "Curated knot theory & topology bank",
+  "placeholder": "e.g. Trefoil Knot",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Unknot",
+      "tier": "plankton",
+      "aliases": [
+        "trivial knot",
+        "0_1"
+      ],
+      "detail": "Simple unknotted loop — deciding if a diagram is the unknot is a famous problem in NP ∩ co-NP!"
+    },
+    {
+      "canonical": "Trefoil Knot",
+      "tier": "plankton",
+      "aliases": [
+        "trefoil",
+        "3_1",
+        "overhand knot"
+      ],
+      "detail": "Simplest nontrivial knot (3 crossings) — chiral, tricolorably distinct from its mirror image!"
+    },
+    {
+      "canonical": "Figure-Eight Knot",
+      "tier": "plankton",
+      "aliases": [
+        "figure 8 knot",
+        "4_1",
+        "listing's knot"
+      ],
+      "detail": "Unique 4-crossing knot — simplest amphicheiral & hyperbolic knot!"
+    },
+    {
+      "canonical": "Cinquefoil Knot",
+      "tier": "too_clever",
+      "aliases": [
+        "solomon's seal knot",
+        "5_1",
+        "torus knot (2,5)"
+      ],
+      "detail": "5-crossing (2, 5)-torus knot!"
+    },
+    {
+      "canonical": "Hopf Link",
+      "tier": "plankton",
+      "aliases": [
+        "hopf",
+        "simplest link"
+      ],
+      "detail": "Two linked circles with linking number ±1 and 2 crossings!"
+    },
+    {
+      "canonical": "Borromean Rings",
+      "tier": "plankton",
+      "aliases": [
+        "borromean link"
+      ],
+      "detail": "Three linked rings where removing ANY one leaves the other two completely unlinked!"
+    },
+    {
+      "canonical": "Whitehead Link",
+      "tier": "schooler",
+      "aliases": [
+        "whitehead"
+      ],
+      "detail": "Two-component link with linking number 0 that is STILL inextricably linked!"
+    },
+    {
+      "canonical": "Square Knot (Reef Knot)",
+      "tier": "plankton",
+      "aliases": [
+        "square knot",
+        "reef knot"
+      ],
+      "detail": "Connected sum of a left-handed and right-handed trefoil!"
+    },
+    {
+      "canonical": "Granny Knot",
+      "tier": "plankton",
+      "aliases": [
+        "granny"
+      ],
+      "detail": "Connected sum of two identical trefoils — distinct from the square knot!"
+    },
+    {
+      "canonical": "Reidemeister Moves",
+      "tier": "plankton",
+      "aliases": [
+        "reidemeister",
+        "type i ii iii moves"
+      ],
+      "detail": "Three local diagram moves (twist, poke, slide) that generate ALL knot equivalences!"
+    },
+    {
+      "canonical": "Tricolorability",
+      "tier": "plankton",
+      "aliases": [
+        "3-colorability",
+        "fox 3-coloring"
+      ],
+      "detail": "Elementary 3-color invariant proving the trefoil cannot be untied into the unknot!"
+    },
+    {
+      "canonical": "Crossing Number",
+      "tier": "plankton",
+      "aliases": [
+        "minimum crossings"
+      ],
+      "detail": "Minimum number of crossings in any planar diagram of a knot!"
+    },
+    {
+      "canonical": "Jones Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "jones invariant",
+        "vaughan jones"
+      ],
+      "detail": "1984 Fields Medal-winning Laurent polynomial distinguishing left- and right-handed trefoils!"
+    },
+    {
+      "canonical": "Alexander Polynomial",
+      "tier": "too_clever",
+      "aliases": [
+        "alexander-conway polynomial",
+        "conway polynomial"
+      ],
+      "detail": "First polynomial knot invariant (1923), computed via skein relations!"
+    },
+    {
+      "canonical": "HOMFLY Polynomial",
+      "tier": "schooler",
+      "aliases": [
+        "homfly-pt",
+        "homflypt"
+      ],
+      "detail": "Two-variable knot polynomial generalizing both Alexander and Jones polynomials!"
+    },
+    {
+      "canonical": "Kauffman Bracket",
+      "tier": "schooler",
+      "aliases": [
+        "kauffman polynomial"
+      ],
+      "detail": "State-sum diagram smoothing that gives a 1-page elementary definition of the Jones polynomial!"
+    },
+    {
+      "canonical": "Skein Relation",
+      "tier": "schooler",
+      "aliases": [
+        "conway skein relation"
+      ],
+      "detail": "Linear relation linking over-crossing, under-crossing, and smoothed diagrams!"
+    },
+    {
+      "canonical": "Linking Number",
+      "tier": "plankton",
+      "aliases": [
+        "gauss linking integral"
+      ],
+      "detail": "Half the signed sum of crossings between two oriented link components!"
+    },
+    {
+      "canonical": "Braid Group B_n",
+      "tier": "too_clever",
+      "aliases": [
+        "braid group",
+        "artin braid group",
+        "braid"
+      ],
+      "detail": "Group of n interwoven strands satisfying σ_i σ_{i+1} σ_i = σ_{i+1} σ_i σ_{i+1}!"
+    },
+    {
+      "canonical": "Alexander's Theorem (Braids)",
+      "tier": "schooler",
+      "aliases": [
+        "closed braid",
+        "alexander braid theorem"
+      ],
+      "detail": "Every knot or link can be represented as the closure of a braid!"
+    },
+    {
+      "canonical": "Torus Knot",
+      "tier": "too_clever",
+      "aliases": [
+        "(p,q) torus knot"
+      ],
+      "detail": "Knot winding p times longitudinally and q times meridionally on a torus (gcd(p, q) = 1)!"
+    },
+    {
+      "canonical": "Alternating Knot",
+      "tier": "too_clever",
+      "aliases": [
+        "alternating diagram"
+      ],
+      "detail": "Knot admitting a diagram whose crossings strictly alternate over-under-over-under!"
+    },
+    {
+      "canonical": "Prime Knot",
+      "tier": "too_clever",
+      "aliases": [
+        "knot factorization",
+        "schubert's theorem"
+      ],
+      "detail": "Nontrivial knot that cannot be decomposed as a connected sum of two smaller knots!"
+    },
+    {
+      "canonical": "Seifert Surface",
+      "tier": "schooler",
+      "aliases": [
+        "knot genus"
+      ],
+      "detail": "Compact orientable surface whose boundary is the given knot!"
+    },
+    {
+      "canonical": "Writhe",
+      "tier": "schooler",
+      "aliases": [
+        "signed crossing sum"
+      ],
+      "detail": "Sum of +1 / −1 crossing signs of an oriented diagram (invariant under R-II and R-III)!"
+    },
+    {
+      "canonical": "Unknotting Number",
+      "tier": "too_clever",
+      "aliases": [
+        "gordian number"
+      ],
+      "detail": "Minimum number of crossing switches needed to turn a knot into the unknot!"
+    },
+    {
+      "canonical": "Chirality (Mirror Knot)",
+      "tier": "too_clever",
+      "aliases": [
+        "chiral knot",
+        "amphicheiral knot",
+        "achiral knot"
+      ],
+      "detail": "Whether a knot is distinct from its mirror image (trefoil is chiral; figure-eight is amphicheiral)!"
+    },
+    {
+      "canonical": "Wild Knot",
+      "tier": "schooler",
+      "aliases": [
+        "fox-artin wild arc"
+      ],
+      "detail": "Pathological knot with infinitely many local knottings converging to a limit point!"
+    },
+    {
+      "canonical": "Khovanov Homology",
+      "tier": "deep_cut",
+      "aliases": [
+        "categorification of jones"
+      ],
+      "detail": "Bigraded homology theory whose graded Euler characteristic recovers the Jones polynomial!"
+    },
+    {
+      "canonical": "Knot Complement",
+      "tier": "schooler",
+      "aliases": [
+        "knot group",
+        "wirtinger presentation"
+      ],
+      "detail": "3-manifold S³ \\ K whose fundamental group is the knot group!"
+    },
+    {
+      "canonical": "Conway Knot",
+      "tier": "rare",
+      "aliases": [
+        "11n34"
+      ],
+      "detail": "11-crossing knot whose slice-ness was famously solved by Lisa Piccirillo in 2020!"
+    },
+    {
+      "canonical": "Vassiliev Invariant",
+      "tier": "krillion",
+      "aliases": [
+        "finite-type invariant",
+        "kontsevich integral"
+      ],
+      "detail": "Finite-type knot invariants unified by Maxim Kontsevich's universal integral!"
+    }
+  ],
+  "stripSuffixes": [
+    "number",
+    "polynomial",
+    "knot",
+    "link"
+  ]
+}

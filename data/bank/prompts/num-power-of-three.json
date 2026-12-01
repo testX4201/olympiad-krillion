@@ -1,0 +1,93 @@
+{
+  "id": "num-power-of-three",
+  "title": "Write down a power of 3 (3^k)",
+  "scopeNote": "Any exact power of three 3^k (k ≥ 0). Higher powers score higher.",
+  "placeholder": "e.g. 27, 81, 243, 729, 6561...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "tierNotes": {
+    "plankton": "3^0 .. 3^4 (1..81)",
+    "too_clever": "3^5 .. 3^6 (243, 729)",
+    "schooler": "3^7 .. 3^9 (2187..19683)",
+    "rare": "3^10 .. 3^13",
+    "deep_cut": "3^14 .. 3^18",
+    "krillion": "3^19 and beyond"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3^0."
+    },
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3^2."
+    },
+    {
+      "canonical": "27",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3^3."
+    },
+    {
+      "canonical": "81",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3^4."
+    },
+    {
+      "canonical": "243",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "3^5."
+    },
+    {
+      "canonical": "729",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "3^6 = 27² = 9³."
+    },
+    {
+      "canonical": "2187",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "3^7."
+    },
+    {
+      "canonical": "6561",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "3^8 = 81²."
+    },
+    {
+      "canonical": "19683",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "3^9."
+    },
+    {
+      "canonical": "59049",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "3^10."
+    },
+    {
+      "canonical": "4782969",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "3^14."
+    },
+    {
+      "canonical": "1162261467",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "3^19."
+    }
+  ],
+  "rule": "power_of_three",
+  "expressions": true
+}

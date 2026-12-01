@@ -1,0 +1,299 @@
+{
+  "id": "famous-olympiad-problem",
+  "pack": "imo_lore",
+  "dailySlot": "imo_history",
+  "title": "Name a famous nicknamed math olympiad problem",
+  "scopeNote": "Iconic olympiad problems known by a nickname or lore title (Vieta Jumping, Windmill, Turbo the Snail, etc.).",
+  "placeholder": "e.g. Windmill or Vieta Jumping",
+  "matchMode": "text",
+  "sourceLabel": "Olympiad Folklore",
+  "answers": [
+    {
+      "canonical": "Vieta Jumping (IMO 1988 P6)",
+      "tier": "plankton",
+      "detail": "Show (a^2+b^2)/(ab+1) is a perfect square — the most famous IMO P6.",
+      "aliases": [
+        "Vieta Jumping",
+        "IMO 1988 P6",
+        "1988 P6"
+      ]
+    },
+    {
+      "canonical": "Windmill (IMO 2011 P2)",
+      "tier": "plankton",
+      "detail": "Geoff Smith's rotating line through points in the plane.",
+      "aliases": [
+        "Windmill",
+        "IMO 2011 P2",
+        "2011 P2"
+      ]
+    },
+    {
+      "canonical": "Turbo the Snail (IMO 2024 P5)",
+      "tier": "plankton",
+      "detail": "Snail crossing a grid with hidden monsters.",
+      "aliases": [
+        "Turbo",
+        "Turbo the Snail",
+        "IMO 2024 P5",
+        "2024 P5"
+      ]
+    },
+    {
+      "canonical": "Grasshopper (IMO 2009 P6)",
+      "tier": "too_clever",
+      "detail": "Grasshopper jumping on a line avoiding n-1 mines.",
+      "aliases": [
+        "Grasshopper",
+        "IMO 2009 P6",
+        "2009 P6"
+      ]
+    },
+    {
+      "canonical": "Hunter and Rabbit (IMO 2017 P3)",
+      "tier": "too_clever",
+      "detail": "The killer tracking game where only 2 contestants scored 7/7.",
+      "aliases": [
+        "Hunter and Rabbit",
+        "Rabbit",
+        "IMO 2017 P3",
+        "2017 P3"
+      ]
+    },
+    {
+      "canonical": "Pentagon Problem (IMO 1986 P3)",
+      "tier": "schooler",
+      "detail": "Negating negative numbers around a pentagon — classic monovariant.",
+      "aliases": [
+        "Pentagon",
+        "IMO 1986 P3",
+        "1986 P3"
+      ]
+    },
+    {
+      "canonical": "Bank of Oslo (IMO 2022 P1)",
+      "tier": "schooler",
+      "detail": "Coin-swapping row of A and B coins.",
+      "aliases": [
+        "Bank of Oslo",
+        "IMO 2022 P1",
+        "2022 P1"
+      ]
+    },
+    {
+      "canonical": "IMO 2007 P6",
+      "tier": "schooler",
+      "detail": "Covering all lattice points of an n x n x n cube except the origin with planes.",
+      "aliases": [
+        "Cube Planes",
+        "2007 P6"
+      ]
+    },
+    {
+      "canonical": "IMO 2011 P6",
+      "tier": "schooler",
+      "detail": "Reflection of tangents to the circumcircle — legendary geometry P6.",
+      "aliases": [
+        "2011 P6"
+      ]
+    },
+    {
+      "canonical": "IMO 2019 P3",
+      "tier": "schooler",
+      "detail": "Social network friendship-triangle transformation.",
+      "aliases": [
+        "Social Network",
+        "2019 P3"
+      ]
+    },
+    {
+      "canonical": "IMO 2024 P6",
+      "tier": "rare",
+      "detail": "Aquaesulian functions: f(x + f(y)) = f(x) + f(y) or similar — only 6 perfect scores.",
+      "aliases": [
+        "Aquaesulian",
+        "2024 P6"
+      ]
+    },
+    {
+      "canonical": "IMO 2022 P6",
+      "tier": "rare",
+      "detail": "Nordic square: uphill paths in an n x n grid.",
+      "aliases": [
+        "Nordic Square",
+        "2022 P6"
+      ]
+    },
+    {
+      "canonical": "IMO 2020 P6",
+      "tier": "rare",
+      "detail": "Separating points with lines at distance >= n^{-1/3}.",
+      "aliases": [
+        "2020 P6"
+      ]
+    },
+    {
+      "canonical": "IMO 2005 P3",
+      "tier": "rare",
+      "detail": "Classic cyclic inequality (x^5 - x^2 + 3)... when xyz >= 1.",
+      "aliases": [
+        "2005 P3"
+      ]
+    },
+    {
+      "canonical": "IMO 1998 P6",
+      "tier": "deep_cut",
+      "detail": "Functional equation f(s^2 f(t)) = t f(s)^2 — iconic NT/FE hybrid.",
+      "aliases": [
+        "1998 P6"
+      ]
+    },
+    {
+      "canonical": "IMO 2003 P6",
+      "tier": "deep_cut",
+      "detail": "For every prime p, there exists prime q with n^p - p not divisible by q.",
+      "aliases": [
+        "2003 P6"
+      ]
+    },
+    {
+      "canonical": "IMO 1977 P6",
+      "tier": "deep_cut",
+      "detail": "f(n+1) > f(f(n)) implies f(n) = n.",
+      "aliases": [
+        "1977 P6"
+      ]
+    },
+    {
+      "canonical": "USAMO 2014 P6",
+      "tier": "deep_cut",
+      "detail": "Proving a set of points on a circle/line — classic USAMO killer.",
+      "aliases": [
+        "2014 USAMO P6"
+      ]
+    },
+    {
+      "canonical": "IMO 2018 P6",
+      "tier": "krillion",
+      "detail": "Convex quadrilateral with AB*CD = BC*DA and angle condition.",
+      "aliases": [
+        "2018 P6"
+      ]
+    },
+    {
+      "canonical": "IMO 1996 P6",
+      "tier": "krillion",
+      "detail": "Frog/sequence with step sizes p and q (only 6 perfect scores).",
+      "aliases": [
+        "1996 P6"
+      ]
+    },
+    {
+      "canonical": "IMO 1981 P3",
+      "tier": "krillion",
+      "detail": "Maximize m^2 + n^2 where (n^2 - mn - m^2)^2 = 1 (Fibonacci!).",
+      "aliases": [
+        "1981 P3"
+      ]
+    },
+    {
+      "canonical": "Frog (IMO 2016 P6)",
+      "tier": "schooler",
+      "aliases": [
+        "frog",
+        "frogs",
+        "imo 2016 p6",
+        "2016 p6"
+      ],
+      "detail": "Notorious IMO 2016 combinatorics problem about frogs jumping along line segments."
+    },
+    {
+      "canonical": "Anti-Pascal Triangle (IMO 2018 P3)",
+      "tier": "schooler",
+      "aliases": [
+        "anti-pascal triangle",
+        "anti pascal",
+        "imo 2018 p3",
+        "2018 p3"
+      ],
+      "detail": "Can an anti-Pascal triangle with 2018 rows contain every integer from 1 to 1+2+...+2018?"
+    },
+    {
+      "canonical": "Bank of Bath (IMO 2019 P5)",
+      "tier": "schooler",
+      "aliases": [
+        "bank of bath",
+        "imo 2019 p5",
+        "2019 p5"
+      ],
+      "detail": "Harry's coin-flipping game at the Bank of Bath (IMO 2019 in Bath, UK)."
+    },
+    {
+      "canonical": "Liar's Guessing Game (IMO 2012 P3)",
+      "tier": "rare",
+      "aliases": [
+        "liars guessing game",
+        "liar's game",
+        "imo 2012 p3",
+        "2012 p3"
+      ],
+      "detail": "Infamous Argentina IMO P3 where B may lie at most k times in a row."
+    },
+    {
+      "canonical": "Coin Boxes (IMO 2010 P5)",
+      "tier": "rare",
+      "aliases": [
+        "coin boxes",
+        "imo 2010 p5",
+        "2010 p5"
+      ],
+      "detail": "Kazakhstan IMO P5: reaching 2010^(2010^2010) coins in box 6 via two box operations."
+    },
+    {
+      "canonical": "Peaceful Rooks (IMO 2014 P2)",
+      "tier": "schooler",
+      "aliases": [
+        "peaceful rooks",
+        "imo 2014 p2",
+        "2014 p2"
+      ],
+      "detail": "Largest k such that any peaceful configuration of n rooks has an empty k x k square."
+    },
+    {
+      "canonical": "Iran 1996 Inequality",
+      "tier": "rare",
+      "aliases": [
+        "iran 1996",
+        "iran 96"
+      ],
+      "detail": "Legendary 3-variable symmetric inequality that launched modern SOS/uvw/Schur olympiad methods."
+    },
+    {
+      "canonical": "IMO 2001 P2",
+      "tier": "schooler",
+      "aliases": [
+        "2001 p2"
+      ],
+      "detail": "Iconic 3-variable inequality a/sqrt(a^2+8bc) + ... >= 1 (famous Hölder / homogenization benchmark)."
+    },
+    {
+      "canonical": "IMO 2006 P3",
+      "tier": "deep_cut",
+      "aliases": [
+        "2006 p3"
+      ],
+      "detail": "Best constant M = 9 sqrt(2) / 32 in |ab(a^2-b^2) + bc(b^2-c^2) + ca(c^2-a^2)| <= M(a^2+b^2+c^2)^2."
+    },
+    {
+      "canonical": "4n Pebbles (IMO 2020 P3)",
+      "tier": "deep_cut",
+      "aliases": [
+        "4n pebbles",
+        "pebbles",
+        "imo 2020 p3",
+        "2020 p3"
+      ],
+      "detail": "4n pebbles of weights 1..4n colored in n colors (4 of each): split into two equal-weight piles."
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+[
+  {
+    "canonical": "42",
+    "tier": "plankton",
+    "aliases": [
+      "42/42",
+      "imo 42"
+    ],
+    "detail": "The iconic perfect score at the International Mathematical Olympiad (6 problems × 7 points)!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "1729",
+    "tier": "plankton",
+    "aliases": [
+      "taxicab number",
+      "hardy-ramanujan number"
+    ],
+    "detail": "Smallest positive integer expressible as a sum of two positive cubes in two ways: 1³ + 12³ = 9³ + 10³!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "silly",
+    "tier": "plankton",
+    "aliases": [
+      "sillies",
+      "silly mistake",
+      "sillying"
+    ],
+    "detail": "Classic AoPS/AMC slang for losing points to an arithmetic blunder (like 2 × 3 = 5) on a problem you totally solved!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "cheese",
+    "tier": "plankton",
+    "aliases": [
+      "cheesing",
+      "aops cheese",
+      "aime cheese"
+    ],
+    "detail": "Solving an AMC/AIME problem by clever guessing, ruler-measuring, or plugging in extreme degenerate cases!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "overkill",
+    "tier": "plankton",
+    "aliases": [
+      "sledgehammer",
+      "nuking p1"
+    ],
+    "detail": "Using heavy machinery (like projective duality or algebraic number theory) to destroy a routine P1!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "geosnipe",
+    "tier": "too_clever",
+    "aliases": [
+      "snipe",
+      "geo snipe",
+      "sniping"
+    ],
+    "detail": "Instantly spotting a 5-line synthetic kill on a hard geometry problem!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "bary bash",
+    "tier": "plankton",
+    "aliases": [
+      "barycentric bash",
+      "bary"
+    ],
+    "detail": "Brute-forcing a geometry problem with barycentric coordinates and Conway notation!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "trig bash",
+    "tier": "plankton",
+    "aliases": [
+      "trig bashing"
+    ],
+    "detail": "Solving a geometry problem with Law of Sines, Trig Ceva, and giant product-to-sum identities!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "coord bash",
+    "tier": "plankton",
+    "aliases": [
+      "coordinate bash",
+      "cartesian bash"
+    ],
+    "detail": "Slapping (0, 0) on a triangle vertex and grinding algebra until the answer pops out!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "orz",
+    "tier": "plankton",
+    "aliases": [
+      "sto",
+      "sto orz",
+      "bowing"
+    ],
+    "detail": "Stick-figure emoticon of a person kneeling in awe of an olympiad legend on AoPS!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "OTL",
+    "tier": "too_clever",
+    "aliases": [
+      "orzz"
+    ],
+    "detail": "Classic AoPS despair/bowing emoticon after reading a 2-line official solution to a problem you spent 3 hours on!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "trivial",
+    "tier": "plankton",
+    "aliases": [
+      "clearly",
+      "by inspection"
+    ],
+    "detail": "Classic math meme for skipping 3 pages of hard algebra with one word!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "WLOG",
+    "tier": "plankton",
+    "aliases": [
+      "without loss of generality"
+    ],
+    "detail": "Olympiad favorite: 'WLOG assume a ≥ b ≥ c' (just make sure the expression is actually symmetric, not merely cyclic!)!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "DHR",
+    "tier": "plankton",
+    "aliases": [
+      "distinguished honor roll",
+      "top 1%"
+    ],
+    "detail": "Distinguished Honor Roll (top 1%) on the AMC 10/12!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "AIME floor",
+    "tier": "plankton",
+    "aliases": [
+      "aime cutoff",
+      "usamo cutoff",
+      "usamo index"
+    ],
+    "detail": "Annual AoPS forum obsession predicting the AMC → AIME and USAMO/USAJMO index cutoffs!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "7/7",
+    "tier": "plankton",
+    "aliases": [
+      "full solve",
+      "0/7",
+      "6/7",
+      "partial credit"
+    ],
+    "detail": "Full 7-point olympiad problem score (or the dreaded 6/7 for forgetting a tiny edge case!)!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "P3 and P6",
+    "tier": "plankton",
+    "aliases": [
+      "p3",
+      "p6",
+      "boss problem",
+      "imo p6"
+    ],
+    "detail": "The notorious final boss problems of Day 1 (P3) and Day 2 (P6) at IMO and USAMO!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "vEnhance",
+    "tier": "plankton",
+    "aliases": [
+      "evan chen"
+    ],
+    "detail": "Evan Chen's iconic AoPS handle — author of EGMO, OTIS, and countless olympiad memes!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "FTW",
+    "tier": "plankton",
+    "aliases": [
+      "for the win",
+      "alcumus",
+      "aops"
+    ],
+    "detail": "AoPS's real-time buzzer countdown game For The Win! (plus Alcumus XP grinding)!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "Vieta Jumping",
+    "tier": "plankton",
+    "aliases": [
+      "imo 1988 p6",
+      "legend of question six"
+    ],
+    "detail": "The legendary technique that baffled even the IMO 1988 jury on Problem 6!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  },
+  {
+    "canonical": "Windmill",
+    "tier": "too_clever",
+    "aliases": [
+      "imo 2011 p2"
+    ],
+    "detail": "Geoff Smith's beloved IMO 2011 P2 spinning-line invariant — immortalized by 3Blue1Brown!",
+    "source": "https://artofproblemsolving.com/wiki/index.php/AoPS_slang"
+  }
+]

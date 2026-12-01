@@ -1,0 +1,290 @@
+{
+  "id": "famous-ancient-mathematician",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a famous ancient or medieval mathematician (before 1600)",
+  "scopeNote": "Foundational mathematicians from antiquity through the Renaissance (Euclid, Archimedes, Pythagoras, Al-Khwarizmi, Brahmagupta, Fibonacci, etc.).",
+  "placeholder": "e.g. Euclid or Archimedes",
+  "matchMode": "person",
+  "sourceLabel": "History of Mathematics",
+  "answers": [
+    {
+      "canonical": "Euclid",
+      "tier": "plankton",
+      "detail": "Author of Elements (~300 BCE), father of axiomatic geometry.",
+      "aliases": [
+        "euclid of alexandria"
+      ]
+    },
+    {
+      "canonical": "Archimedes",
+      "tier": "plankton",
+      "detail": "Greatest mathematician of antiquity: pi bounds, levers, buoyancy, method of exhaustion.",
+      "aliases": [
+        "archimedes of syracuse"
+      ]
+    },
+    {
+      "canonical": "Pythagoras",
+      "tier": "plankton",
+      "detail": "Ancient Greek philosopher-mathematician associated with the Pythagorean theorem.",
+      "aliases": [
+        "pythagoras of samos"
+      ]
+    },
+    {
+      "canonical": "Fibonacci",
+      "tier": "plankton",
+      "detail": "Leonardo of Pisa (1170-1250), author of Liber Abaci.",
+      "aliases": [
+        "Leonardo of Pisa",
+        "leonardo fibonacci",
+        "leonardo of pisa",
+        "leonardo pisano"
+      ]
+    },
+    {
+      "canonical": "Eratosthenes",
+      "tier": "too_clever",
+      "detail": "Sieve of Eratosthenes for primes and accurate measurement of Earth's circumference.",
+      "aliases": []
+    },
+    {
+      "canonical": "Al-Khwarizmi",
+      "tier": "too_clever",
+      "detail": "9th-century Baghdad scholar whose works gave us 'algebra' and 'algorithm'.",
+      "aliases": [
+        "Khwarizmi",
+        "muhammad ibn musa al-khwarizmi",
+        "al khwarizmi"
+      ]
+    },
+    {
+      "canonical": "Thales",
+      "tier": "too_clever",
+      "detail": "Thales of Miletus (~624-546 BCE): Thales's theorem on semicircle right angles.",
+      "aliases": [
+        "Thales of Miletus"
+      ]
+    },
+    {
+      "canonical": "Diophantus",
+      "tier": "too_clever",
+      "detail": "Author of Arithmetica; father of Diophantine equations.",
+      "aliases": [
+        "diophantus of alexandria"
+      ]
+    },
+    {
+      "canonical": "Apollonius",
+      "tier": "schooler",
+      "detail": "Apollonius of Perga: Conics and circles of Apollonius.",
+      "aliases": [
+        "Apollonius of Perga"
+      ]
+    },
+    {
+      "canonical": "Aryabhata",
+      "tier": "schooler",
+      "detail": "5th-century Indian mathematician: sine tables, pi ~ 3.1416, linear Diophantine equations.",
+      "aliases": []
+    },
+    {
+      "canonical": "Brahmagupta",
+      "tier": "schooler",
+      "detail": "7th-century Indian mathematician: zero rules, cyclic quadrilateral area formula, Pell's equation.",
+      "aliases": []
+    },
+    {
+      "canonical": "Heron of Alexandria",
+      "tier": "schooler",
+      "detail": "Heron's formula for triangle area from side lengths.",
+      "aliases": [
+        "Hero of Alexandria",
+        "Heron"
+      ]
+    },
+    {
+      "canonical": "Ptolemy",
+      "tier": "schooler",
+      "detail": "Ptolemy's theorem on cyclic quadrilaterals and the Almagest.",
+      "aliases": []
+    },
+    {
+      "canonical": "Omar Khayyam",
+      "tier": "schooler",
+      "detail": "Solved cubic equations geometrically via intersecting conics.",
+      "aliases": []
+    },
+    {
+      "canonical": "Pappus",
+      "tier": "rare",
+      "detail": "Pappus of Alexandria: Pappus's hexagon theorem and centroid theorems.",
+      "aliases": [
+        "Pappus of Alexandria"
+      ]
+    },
+    {
+      "canonical": "Menelaus",
+      "tier": "rare",
+      "detail": "Menelaus's theorem on collinear points along triangle sidelines.",
+      "aliases": [
+        "Menelaus of Alexandria"
+      ]
+    },
+    {
+      "canonical": "Liu Hui",
+      "tier": "rare",
+      "detail": "3rd-century Chinese commentator on Nine Chapters; computed pi with 3072-gon.",
+      "aliases": []
+    },
+    {
+      "canonical": "Zu Chongzhi",
+      "tier": "rare",
+      "detail": "5th-century Chinese mathematician who found 355/113 for pi.",
+      "aliases": []
+    },
+    {
+      "canonical": "Gerolamo Cardano",
+      "tier": "rare",
+      "detail": "Published the algebraic solution to cubic and quartic equations in Ars Magna (1545).",
+      "aliases": [
+        "Cardano"
+      ]
+    },
+    {
+      "canonical": "François Viète",
+      "tier": "rare",
+      "detail": "Vieta's formulas and pioneer of symbolic algebra (1540-1603).",
+      "aliases": [
+        "Vieta"
+      ]
+    },
+    {
+      "canonical": "Bhaskara II",
+      "tier": "deep_cut",
+      "detail": "12th-century Indian mathematician: Chakravala method for Pell's equation and Lilavati.",
+      "aliases": [
+        "Bhaskara"
+      ]
+    },
+    {
+      "canonical": "Madhava of Sangamagrama",
+      "tier": "deep_cut",
+      "detail": "14th-century founder of the Kerala school: power series for pi, sin, cos, arctan.",
+      "aliases": [
+        "Madhava"
+      ]
+    },
+    {
+      "canonical": "Jamshid al-Kashi",
+      "tier": "deep_cut",
+      "detail": "15th-century Persian mathematician: Law of Cosines and 16 digits of pi.",
+      "aliases": [
+        "Al-Kashi"
+      ]
+    },
+    {
+      "canonical": "Niccolò Tartaglia",
+      "tier": "deep_cut",
+      "detail": "Discovered the depressed cubic formula and Tartaglia's triangle.",
+      "aliases": [
+        "Tartaglia"
+      ]
+    },
+    {
+      "canonical": "Eudoxus of Cnidus",
+      "tier": "krillion",
+      "detail": "Invented the theory of proportions and the method of exhaustion.",
+      "aliases": [
+        "Eudoxus"
+      ]
+    },
+    {
+      "canonical": "Sun Tzu (Sunzi)",
+      "tier": "krillion",
+      "detail": "Author of Sunzi Suanjing containing the earliest Chinese Remainder Theorem problem.",
+      "aliases": [
+        "Sunzi"
+      ]
+    },
+    {
+      "canonical": "Qin Jiushao",
+      "tier": "krillion",
+      "detail": "13th-century Chinese mathematician: general CRT algorithm and Horner-like root finding.",
+      "aliases": []
+    },
+    {
+      "canonical": "Hypatia",
+      "tier": "too_clever",
+      "aliases": [
+        "hypatia of alexandria"
+      ],
+      "detail": "Renowned Alexandrian mathematician, astronomer, and commentator on Diophantus and Apollonius."
+    },
+    {
+      "canonical": "Hipparchus",
+      "tier": "too_clever",
+      "aliases": [
+        "hipparchus of nicaea"
+      ],
+      "detail": "Father of Trigonometry — compiled the first chord table!"
+    },
+    {
+      "canonical": "Zeno of Elea",
+      "tier": "plankton",
+      "aliases": [
+        "zeno"
+      ],
+      "detail": "Achilles & the Tortoise paradoxes that challenged infinity and continuity for 2,000 years!"
+    },
+    {
+      "canonical": "Pingala",
+      "tier": "schooler",
+      "aliases": [
+        "acharya pingala"
+      ],
+      "detail": "Ancient Sanskrit prosody scholar who used binary patterns and Meru Prastara (Pascal's Triangle)!"
+    },
+    {
+      "canonical": "Yang Hui",
+      "tier": "too_clever",
+      "aliases": [
+        "jia xian"
+      ],
+      "detail": "13th-century Chinese mathematician behind Yang Hui's Triangle (Pascal's Triangle) and magic squares!"
+    },
+    {
+      "canonical": "Ibn al-Haytham",
+      "tier": "schooler",
+      "aliases": [
+        "alhazen"
+      ],
+      "detail": "11th-century polymath: Alhazen's billiard problem, Wilson's theorem precursor, and exact sum of 4th powers!"
+    },
+    {
+      "canonical": "Nicole Oresme",
+      "tier": "rare",
+      "aliases": [
+        "oresme"
+      ],
+      "detail": "14th-century French bishop who invented coordinate graphs AND proved the Harmonic Series diverges!"
+    },
+    {
+      "canonical": "Archytas",
+      "tier": "deep_cut",
+      "aliases": [
+        "archytas of tarentum"
+      ],
+      "detail": "4th-century BCE genius who doubled the cube by intersecting a 3D torus, cylinder, and cone!"
+    },
+    {
+      "canonical": "Al-Karaji",
+      "tier": "krillion",
+      "aliases": [
+        "al-karkhi"
+      ],
+      "detail": "10th-century Baghdad algebraist who proved ∑ k³ = (∑ k)² using one of the earliest recorded mathematical inductions!"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "famous-special-integer",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a famous specific integer known for a mathematical property",
+  "scopeNote": "Iconic integers with math lore (0, 1, 2, 6, 28, 42, 137, 163, 561, 1729, 6174, 65537, 142857, 10^9+7, etc.).",
+  "placeholder": "e.g. 1729 or 6174",
+  "matchMode": "text",
+  "sourceLabel": "Number Lore",
+  "answers": [
+    {
+      "canonical": "0",
+      "tier": "plankton",
+      "detail": "Additive identity; zero.",
+      "aliases": [
+        "Zero"
+      ]
+    },
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "Multiplicative identity; neither prime nor composite.",
+      "aliases": [
+        "One"
+      ]
+    },
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "detail": "The only even prime number.",
+      "aliases": [
+        "Two"
+      ]
+    },
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "detail": "Smallest perfect number (1 + 2 + 3 = 6 = 3!).",
+      "aliases": [
+        "Six"
+      ]
+    },
+    {
+      "canonical": "42",
+      "tier": "plankton",
+      "detail": "5th Catalan number, pronic 6x7, sum of three cubes (-80538738812075974)^3 + ..., and pop-math legend.",
+      "aliases": []
+    },
+    {
+      "canonical": "1729",
+      "tier": "too_clever",
+      "detail": "Hardy-Ramanujan taxicab number: smallest sum of two positive cubes in two ways (1^3+12^3 = 9^3+10^3).",
+      "aliases": [
+        "Taxicab number"
+      ]
+    },
+    {
+      "canonical": "28",
+      "tier": "too_clever",
+      "detail": "Second perfect number (1 + 2 + 4 + 7 + 14).",
+      "aliases": []
+    },
+    {
+      "canonical": "6174",
+      "tier": "too_clever",
+      "detail": "Kaprekar's constant for 4-digit numbers.",
+      "aliases": []
+    },
+    {
+      "canonical": "561",
+      "tier": "schooler",
+      "detail": "Smallest Carmichael number (3 x 11 x 17).",
+      "aliases": []
+    },
+    {
+      "canonical": "137",
+      "tier": "schooler",
+      "detail": "33rd prime; approximate inverse of the fine-structure constant.",
+      "aliases": []
+    },
+    {
+      "canonical": "142857",
+      "tier": "schooler",
+      "detail": "Most famous cyclic number (repeating digits of 1/7).",
+      "aliases": []
+    },
+    {
+      "canonical": "2520",
+      "tier": "schooler",
+      "detail": "lcm(1, 2, ..., 10) — smallest number divisible by 1 through 10.",
+      "aliases": []
+    },
+    {
+      "canonical": "496",
+      "tier": "schooler",
+      "detail": "Third perfect number (2^4 * 31).",
+      "aliases": []
+    },
+    {
+      "canonical": "8128",
+      "tier": "schooler",
+      "detail": "Fourth perfect number (2^6 * 127).",
+      "aliases": []
+    },
+    {
+      "canonical": "163",
+      "tier": "rare",
+      "detail": "Largest Heegner number; e^(pi sqrt(163)) is shockingly close to an integer!",
+      "aliases": []
+    },
+    {
+      "canonical": "65537",
+      "tier": "rare",
+      "detail": "Largest known Fermat prime (2^16 + 1); regular 65537-gon is constructible.",
+      "aliases": []
+    },
+    {
+      "canonical": "1000000007",
+      "tier": "rare",
+      "detail": "10^9 + 7 — competitive programming's favorite prime modulus.",
+      "aliases": [
+        "10^9+7"
+      ]
+    },
+    {
+      "canonical": "998244353",
+      "tier": "rare",
+      "detail": "119 * 2^23 + 1 — NTT-friendly prime modulus in competitive programming.",
+      "aliases": []
+    },
+    {
+      "canonical": "73",
+      "tier": "rare",
+      "detail": "Sheldon prime: 21st prime, mirror 37 is 12th prime, binary 1001001 palindrome.",
+      "aliases": []
+    },
+    {
+      "canonical": "495",
+      "tier": "rare",
+      "detail": "Kaprekar's constant for 3-digit numbers.",
+      "aliases": []
+    },
+    {
+      "canonical": "196883",
+      "tier": "deep_cut",
+      "detail": "Smallest nontrivial representation dimension of the Monster group (Monstrous Moonshine: 196884 = 196883 + 1).",
+      "aliases": [
+        "196884"
+      ]
+    },
+    {
+      "canonical": "5040",
+      "tier": "deep_cut",
+      "detail": "7! — Plato's ideal city population, superior highly composite number with 60 divisors.",
+      "aliases": []
+    },
+    {
+      "canonical": "41",
+      "tier": "deep_cut",
+      "detail": "Euler's prime-generating polynomial n^2 + n + 41 gives 40 consecutive primes.",
+      "aliases": []
+    },
+    {
+      "canonical": "1093",
+      "tier": "deep_cut",
+      "detail": "Smallest Wieferich prime (1093^2 divides 2^1092 - 1).",
+      "aliases": []
+    },
+    {
+      "canonical": "341",
+      "tier": "krillion",
+      "detail": "Smallest Fermat pseudoprime to base 2 (11 x 31).",
+      "aliases": []
+    },
+    {
+      "canonical": "641",
+      "tier": "krillion",
+      "detail": "Euler's factor of the 5th Fermat number F_5 = 2^32 + 1 = 641 x 6700417.",
+      "aliases": []
+    },
+    {
+      "canonical": "8191",
+      "tier": "krillion",
+      "detail": "5th Mersenne prime (2^13 - 1); Mersenne's 2^8191 - 1 is famously composite.",
+      "aliases": []
+    },
+    {
+      "canonical": "220 (Smallest Amicable Number, paired with 284)",
+      "tier": "too_clever",
+      "aliases": [
+        "220"
+      ],
+      "detail": "Sum of proper divisors of 220 is 284, and sum of proper divisors of 284 is 220 — known to Pythagoras!"
+    },
+    {
+      "canonical": "1001 (= 7 × 11 × 13)",
+      "tier": "plankton",
+      "aliases": [
+        "1001"
+      ],
+      "detail": "Product of three consecutive primes — gives the simultaneous 3-digit alternating divisibility test for 7, 11, and 13!"
+    },
+    {
+      "canonical": "1089 (= 33² Reverse-Subtract Magic Number)",
+      "tier": "too_clever",
+      "aliases": [
+        "1089"
+      ],
+      "detail": "Take any 3-digit abc (a > c), compute d = abc − cba, then d + rev(d) ALWAYS equals 1089!"
+    },
+    {
+      "canonical": "145 (= 1! + 4! + 5!, Factorion)",
+      "tier": "too_clever",
+      "aliases": [
+        "145"
+      ],
+      "detail": "One of only four base-10 factorions equal to the sum of the factorials of their digits!"
+    },
+    {
+      "canonical": "40585 (= 4! + 0! + 5! + 8! + 5!, Largest Factorion)",
+      "tier": "rare",
+      "aliases": [
+        "40585"
+      ],
+      "detail": "The largest of the four base-10 factorions (1, 2, 145, 40585)!"
+    },
+    {
+      "canonical": "284 (Partner of 220, Smallest Amicable Pair)",
+      "tier": "too_clever",
+      "aliases": [
+        "284"
+      ],
+      "detail": "Proper divisors of 284 sum to 220, and proper divisors of 220 sum to 284!"
+    }
+  ]
+}

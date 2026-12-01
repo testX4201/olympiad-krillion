@@ -1,0 +1,331 @@
+{
+  "id": "named-famous-math-riddle",
+  "title": "Name a classic math logic riddle or brainteaser",
+  "scopeNote": "Famous logic, weighing, prisoner, and deduction puzzles (e.g. 100 Prisoners, Blue Eyes, Cheryl's Birthday, Knights and Knaves).",
+  "placeholder": "e.g. 100 Prisoners, Knights and Knaves, Cheryl's Birthday...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Knights and Knaves",
+      "tier": "plankton",
+      "aliases": [
+        "truth tellers and liars",
+        "two doors one guard"
+      ],
+      "detail": "Raymond Smullyan's classic island where knights always tell the truth and knaves always lie."
+    },
+    {
+      "canonical": "River Crossing Puzzle",
+      "tier": "plankton",
+      "aliases": [
+        "wolf goat and cabbage",
+        "fox goose and bag of beans",
+        "missionaries and cannibals"
+      ],
+      "detail": "Classic state-space transport riddle without leaving incompatible passengers alone."
+    },
+    {
+      "canonical": "Water Jugs Problem",
+      "tier": "plankton",
+      "aliases": [
+        "die hard water jug",
+        "3 and 5 gallon jug"
+      ],
+      "detail": "Measure exact volumes using two unmarked jugs (solvable iff gcd(a, b) | target)."
+    },
+    {
+      "canonical": "100 Lightbulbs Problem",
+      "tier": "plankton",
+      "aliases": [
+        "100 lockers",
+        "locker problem"
+      ],
+      "detail": "Toggling multiples of 1..100 leaves only the perfect-square lockers open!"
+    },
+    {
+      "canonical": "100 Prisoners Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "100 prisoners riddle",
+        "loop strategy",
+        "100 prisoners"
+      ],
+      "detail": "Following permutation cycles lifts survival from 2^{-100} to 1 − ln 2 ≈ 31.1%!"
+    },
+    {
+      "canonical": "Blue Eyes Puzzle",
+      "tier": "too_clever",
+      "aliases": [
+        "green-eyed dragons",
+        "muddy children",
+        "blue-eyed islanders",
+        "blue eyes"
+      ],
+      "detail": "Common-knowledge induction classic popularized by Terence Tao & xkcd."
+    },
+    {
+      "canonical": "Cheryl's Birthday",
+      "tier": "too_clever",
+      "aliases": [
+        "albert and bernard"
+      ],
+      "detail": "2015 Singapore & Asian Schools Math Olympiad logic puzzle that went globally viral (July 16!)."
+    },
+    {
+      "canonical": "12 Coins Balance Puzzle",
+      "tier": "too_clever",
+      "aliases": [
+        "counterfeit coin",
+        "twelve coins",
+        "balance scale puzzle",
+        "12 coins"
+      ],
+      "detail": "Find the one heavier or lighter counterfeit coin among 12 in just 3 weighings (3^3 = 27 states)."
+    },
+    {
+      "canonical": "Bridge and Torch Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "four people on a bridge",
+        "flashlight bridge"
+      ],
+      "detail": "Get 1, 2, 5, 10-minute walkers across in 17 minutes by pairing the two slowest!"
+    },
+    {
+      "canonical": "Egg Dropping Puzzle",
+      "tier": "schooler",
+      "aliases": [
+        "two eggs 100 floors",
+        "egg drop"
+      ],
+      "detail": "With 2 eggs and 100 floors, triangular numbers give the optimal worst case of 14 drops."
+    },
+    {
+      "canonical": "Pirate Game",
+      "tier": "schooler",
+      "aliases": [
+        "five pirates",
+        "pirate gold"
+      ],
+      "detail": "Backward-induction game theory classic: the captain keeps 98 coins and bribes two juniors with 1 each."
+    },
+    {
+      "canonical": "Three Switches and a Bulb",
+      "tier": "schooler",
+      "aliases": [
+        "light bulb switches",
+        "three light switches"
+      ],
+      "detail": "Use heat as an extra bit of information to identify which switch controls the hidden bulb."
+    },
+    {
+      "canonical": "Burning Ropes Puzzle",
+      "tier": "schooler",
+      "aliases": [
+        "45 minute rope",
+        "two ropes puzzle"
+      ],
+      "detail": "Light one 60-min uneven rope at both ends and the second at one end to measure 45 minutes."
+    },
+    {
+      "canonical": "Ants on a Stick",
+      "tier": "schooler",
+      "aliases": [
+        "ants on a pole",
+        "colliding ants"
+      ],
+      "detail": "Elastic collisions are equivalent to ants passing right through each other!"
+    },
+    {
+      "canonical": "25 Horses Puzzle",
+      "tier": "schooler",
+      "aliases": [
+        "25 horses 5 tracks"
+      ],
+      "detail": "Find the 3 fastest horses among 25 with 5-lane races in just 7 races."
+    },
+    {
+      "canonical": "Poisoned Wine Puzzle",
+      "tier": "schooler",
+      "aliases": [
+        "1000 bottles of wine",
+        "poisoned wine"
+      ],
+      "detail": "Use binary representation across 10 tasters to pinpoint 1 poisoned bottle among 1,000."
+    },
+    {
+      "canonical": "Hat Puzzle",
+      "tier": "too_clever",
+      "aliases": [
+        "three hats",
+        "prisoner hats",
+        "hamming hat puzzle"
+      ],
+      "detail": "XOR / parity / Hamming-code deduction puzzles where prisoners guess their own hat color."
+    },
+    {
+      "canonical": "Zebra Puzzle",
+      "tier": "schooler",
+      "aliases": [
+        "einstein's riddle",
+        "einstein riddle"
+      ],
+      "detail": "5-house constraint-satisfaction logic puzzle ('Who owns the zebra?')."
+    },
+    {
+      "canonical": "Three Utilities Problem",
+      "tier": "rare",
+      "aliases": [
+        "water gas electricity"
+      ],
+      "detail": "Connect 3 houses to 3 utilities without crossings — impossible because K_{3,3} is non-planar!"
+    },
+    {
+      "canonical": "Missing Dollar Riddle",
+      "tier": "rare",
+      "aliases": [
+        "missing dollar"
+      ],
+      "detail": "Classic accounting sign-error fallacy where $27 + $2 ≠ $30."
+    },
+    {
+      "canonical": "Prisoners and Light Bulb",
+      "tier": "rare",
+      "aliases": [
+        "100 prisoners and a lightbulb",
+        "counter prisoner"
+      ],
+      "detail": "Designate one counter who turns the bulb off; every other prisoner turns it on once."
+    },
+    {
+      "canonical": "Fox and Duck Puzzle",
+      "tier": "rare",
+      "aliases": [
+        "goblin and lake",
+        "lake monster puzzle"
+      ],
+      "detail": "Can a duck escape a 4× faster fox on the shore of a circular pond? Yes (up to speed π + 1 ≈ 4.14)!"
+    },
+    {
+      "canonical": "Fair Cake Cutting",
+      "tier": "rare",
+      "aliases": [
+        "envy-free cake cutting",
+        "i cut you choose",
+        "selfridge-conway"
+      ],
+      "detail": "Divide a cake so every player believes they got the largest piece."
+    },
+    {
+      "canonical": "Hardest Logic Puzzle Ever",
+      "tier": "deep_cut",
+      "aliases": [
+        "three gods puzzle",
+        "da ja puzzle"
+      ],
+      "detail": "Raymond Smullyan & George Boolos's 3-question puzzle with True, False, and Random gods speaking 'da'/'ja'."
+    },
+    {
+      "canonical": "Impossible Puzzle",
+      "tier": "deep_cut",
+      "aliases": [
+        "sum and product puzzle",
+        "freudenthal problem"
+      ],
+      "detail": "Freudenthal's 1969 riddle where S knows the sum, P knows the product, and mutual ignorance reveals (4, 13)!"
+    },
+    {
+      "canonical": "Unexpected Hanging",
+      "tier": "deep_cut",
+      "aliases": [
+        "surprise exam"
+      ],
+      "detail": "Self-referential epistemic logic paradox about a surprise test."
+    },
+    {
+      "canonical": "Angel and Devil Problem",
+      "tier": "krillion",
+      "aliases": [
+        "conway's angel problem"
+      ],
+      "detail": "Conway's infinite chessboard escape game — proved a power-2 angel always escapes (2006)!"
+    },
+    {
+      "canonical": "100 Wise Men Infinite Hats",
+      "tier": "krillion",
+      "aliases": [
+        "axiom of choice hat puzzle",
+        "infinite hat puzzle"
+      ],
+      "detail": "Countably many prisoners can guarantee at most finitely many wrong guesses using the Axiom of Choice!"
+    },
+    {
+      "canonical": "Two Generals' Problem",
+      "tier": "krillion",
+      "aliases": [
+        "two armies problem"
+      ],
+      "detail": "Impossibility of guaranteed common knowledge over an unreliable communication channel."
+    },
+    {
+      "canonical": "Two Doors Riddle (Knights and Knaves)",
+      "tier": "plankton",
+      "aliases": [
+        "two doors",
+        "two guards two doors"
+      ],
+      "detail": "Ask one guard what the OTHER guard would say is the safe door!"
+    },
+    {
+      "canonical": "Prisoners and Hats Riddle",
+      "tier": "plankton",
+      "aliases": [
+        "prisoners and hats"
+      ],
+      "detail": "Parity / modular-sum strategy saves 99 out of 100 prisoners in a line!"
+    },
+    {
+      "canonical": "Sum and Product Puzzle (Freudenthal)",
+      "tier": "too_clever",
+      "aliases": [
+        "sum and product"
+      ],
+      "detail": "Classic 1969 epistemic logic puzzle uniquely pinning down (4, 13)!"
+    },
+    {
+      "canonical": "Monty Hall Problem",
+      "tier": "plankton",
+      "aliases": [
+        "monty hall"
+      ],
+      "detail": "Switching doors doubles your win probability from 1/3 to 2/3!"
+    },
+    {
+      "canonical": "The Hardest Logic Puzzle Ever (Three Gods)",
+      "tier": "too_clever",
+      "aliases": [
+        "three gods",
+        "three gods riddle"
+      ],
+      "detail": "Raymond Smullyan / George Boolos's iconic 3-question puzzle with True, False, and Random answering da/ja!"
+    },
+    {
+      "canonical": "12 Coins Balance Puzzle (Counterfeit Coin in 3 Weighings)",
+      "tier": "plankton",
+      "aliases": [
+        "12 coins problem",
+        "12 coins puzzle",
+        "counterfeit coin puzzle",
+        "12 balls"
+      ],
+      "detail": "Using ternary information theory (3³ = 27 outcomes), 3 balance weighings identify the odd coin and whether it's heavy or light!"
+    }
+  ],
+  "stripSuffixes": [
+    "problem",
+    "puzzle",
+    "riddle"
+  ]
+}

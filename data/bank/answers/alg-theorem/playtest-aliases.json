@@ -1,0 +1,22 @@
+[
+  {
+    "canonical": "Perron's Irreducibility Criterion",
+    "tier": "rare",
+    "detail": "Sufficient condition for a monic integer polynomial with a dominant coefficient to be irreducible.",
+    "aliases": [
+      "Perron's criterion",
+      "Perron criterion"
+    ],
+    "source": "Algebra"
+  },
+  {
+    "canonical": "Dumas's Criterion",
+    "tier": "deep_cut",
+    "detail": "Newton-polygon generalization of Eisenstein's irreducibility criterion.",
+    "aliases": [
+      "Eisenstein-Dumas criterion",
+      "Eisenstein-Dumas"
+    ],
+    "source": "Algebra"
+  }
+]

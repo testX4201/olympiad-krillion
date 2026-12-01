@@ -1,0 +1,81 @@
+{
+  "id": "num-sum-of-two-powers-of-three",
+  "title": "Write down a sum of two distinct powers of 3 (3^a + 3^b)",
+  "scopeNote": "Numbers with exactly two 1s and zero 2s in base 3 (4, 10, 12, 28, 30, 36, 82, 84, 90, 108, …).",
+  "placeholder": "e.g. 4, 10, 12, 28, 30, 84...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "sum_of_two_powers_of_three",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "highest power ≤ 3³ (4, 10, 12, 28, 30, 36)",
+    "too_clever": "highest power 3⁴ or 3⁵ (82..324)",
+    "schooler": "highest power 3⁶..3⁸",
+    "rare": "highest power 3⁹..3¹²",
+    "deep_cut": "highest power 3¹³..3¹⁸",
+    "krillion": "highest power 3¹⁹ or larger"
+  },
+  "answers": [
+    {
+      "canonical": "4",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3¹ + 3⁰."
+    },
+    {
+      "canonical": "10",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3² + 3⁰."
+    },
+    {
+      "canonical": "12",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3² + 3¹."
+    },
+    {
+      "canonical": "28",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3³ + 3⁰."
+    },
+    {
+      "canonical": "84",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "3⁴ + 3¹."
+    },
+    {
+      "canonical": "244",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "3⁵ + 3⁰."
+    },
+    {
+      "canonical": "730",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "3⁶ + 3⁰."
+    },
+    {
+      "canonical": "19684",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "3⁹ + 3⁰."
+    },
+    {
+      "canonical": "1594324",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "3¹³ + 3⁰."
+    },
+    {
+      "canonical": "1162261468",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "3¹⁹ + 3⁰."
+    }
+  ]
+}

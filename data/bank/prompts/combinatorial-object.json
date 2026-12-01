@@ -1,0 +1,465 @@
+{
+  "id": "combinatorial-object",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a classic combinatorial object or structure",
+  "scopeNote": "Structures counted or studied in combinatorics (permutations, Dyck paths, Latin squares, Young tableaux, etc.).",
+  "placeholder": "e.g. Latin square",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "structure"
+  ],
+  "sourceLabel": "Combinatorics",
+  "answers": [
+    {
+      "canonical": "Permutation",
+      "tier": "plankton",
+      "detail": "Bijection of a finite set onto itself (n! total).",
+      "aliases": [
+        "Permutations"
+      ]
+    },
+    {
+      "canonical": "Combination",
+      "tier": "plankton",
+      "detail": "Unordered k-subset of an n-element set.",
+      "aliases": [
+        "Combinations"
+      ]
+    },
+    {
+      "canonical": "Integer Partition",
+      "tier": "plankton",
+      "detail": "Writing n as an unordered sum of positive integers.",
+      "aliases": [
+        "Partition",
+        "Partitions"
+      ]
+    },
+    {
+      "canonical": "Binary Tree",
+      "tier": "plankton",
+      "detail": "Rooted tree where each node has at most two children.",
+      "aliases": [
+        "Binary trees",
+        "rooted tree",
+        "tree"
+      ]
+    },
+    {
+      "canonical": "Derangement",
+      "tier": "too_clever",
+      "detail": "Permutation with no fixed points.",
+      "aliases": [
+        "Derangements"
+      ]
+    },
+    {
+      "canonical": "Dyck Path",
+      "tier": "too_clever",
+      "detail": "Lattice path from (0,0) to (2n,0) never dipping below y=0; counted by C_n.",
+      "aliases": [
+        "Dyck paths",
+        "catalan path",
+        "lattice path"
+      ]
+    },
+    {
+      "canonical": "Latin Square",
+      "tier": "too_clever",
+      "detail": "n x n grid with each of n symbols appearing once per row and column.",
+      "aliases": [
+        "Latin squares"
+      ]
+    },
+    {
+      "canonical": "Magic Square",
+      "tier": "schooler",
+      "detail": "Grid whose rows, columns, and diagonals share the same sum.",
+      "aliases": [
+        "Magic squares",
+        "lo shu"
+      ]
+    },
+    {
+      "canonical": "Spanning Tree",
+      "tier": "schooler",
+      "detail": "Subgraph that is a tree containing every vertex.",
+      "aliases": [
+        "Spanning trees",
+        "minimum spanning tree"
+      ]
+    },
+    {
+      "canonical": "Matching",
+      "tier": "schooler",
+      "detail": "Set of pairwise vertex-disjoint edges in a graph.",
+      "aliases": [
+        "Perfect matching"
+      ]
+    },
+    {
+      "canonical": "Young Tableau",
+      "tier": "schooler",
+      "detail": "Ferrers diagram filled with weakly/strictly increasing numbers.",
+      "aliases": [
+        "Young tableaux",
+        "Standard Young tableau"
+      ]
+    },
+    {
+      "canonical": "Set Partition",
+      "tier": "schooler",
+      "detail": "Decomposition of a set into nonempty disjoint subsets (counted by Bell numbers).",
+      "aliases": [
+        "Set partitions"
+      ]
+    },
+    {
+      "canonical": "Prüfer Code",
+      "tier": "rare",
+      "detail": "Bijection between labeled trees on n vertices and sequences of length n-2.",
+      "aliases": [
+        "Prufer sequence",
+        "prufer"
+      ]
+    },
+    {
+      "canonical": "Ferrers Diagram",
+      "tier": "rare",
+      "detail": "Dot diagram representing an integer partition.",
+      "aliases": [
+        "Young diagram"
+      ]
+    },
+    {
+      "canonical": "Independent Set",
+      "tier": "rare",
+      "detail": "Set of vertices with no two adjacent.",
+      "aliases": [
+        "Stable set"
+      ]
+    },
+    {
+      "canonical": "Poset",
+      "tier": "rare",
+      "detail": "Partially ordered set.",
+      "aliases": [
+        "Partially ordered set",
+        "hasse diagram"
+      ]
+    },
+    {
+      "canonical": "Matroid",
+      "tier": "rare",
+      "detail": "Abstract structure generalizing linear independence and forest edges.",
+      "aliases": [
+        "Matroids",
+        "graphic matroid"
+      ]
+    },
+    {
+      "canonical": "Steiner Triple System",
+      "tier": "deep_cut",
+      "detail": "3-subsets of an n-set so every pair lies in exactly one triple.",
+      "aliases": [
+        "STS",
+        "Steiner system"
+      ]
+    },
+    {
+      "canonical": "Block Design",
+      "tier": "deep_cut",
+      "detail": "BIBD: regular hypergraph balancing element pairs across blocks.",
+      "aliases": [
+        "BIBD",
+        "Combinatorial design"
+      ]
+    },
+    {
+      "canonical": "De Bruijn Sequence",
+      "tier": "deep_cut",
+      "detail": "Cyclic sequence containing every length-n word over an alphabet exactly once.",
+      "aliases": [
+        "De Bruijn",
+        "de bruijn graph"
+      ]
+    },
+    {
+      "canonical": "Alternating Sign Matrix",
+      "tier": "krillion",
+      "detail": "0, +1, -1 matrix with nonzero entries alternating in each row and column.",
+      "aliases": [
+        "ASM"
+      ]
+    },
+    {
+      "canonical": "Necklace",
+      "tier": "krillion",
+      "detail": "Equivalence class of strings under cyclic rotation (counted by Burnside).",
+      "aliases": [
+        "Bracelet",
+        "Lyndon word"
+      ]
+    },
+    {
+      "canonical": "Greco-Latin Square",
+      "tier": "krillion",
+      "detail": "Pair of mutually orthogonal Latin squares (Euler's 36 officers).",
+      "aliases": [
+        "Graeco-Latin square",
+        "MOLS"
+      ]
+    },
+    {
+      "canonical": "Pascal's Triangle",
+      "tier": "plankton",
+      "detail": "Triangular array of binomial coefficients C(n, k).",
+      "aliases": [
+        "Pascals triangle"
+      ]
+    },
+    {
+      "canonical": "Hadamard Matrix",
+      "tier": "rare",
+      "detail": "+1/-1 matrix with mutually orthogonal rows.",
+      "aliases": [
+        "Hadamard matrices",
+        "hadamard"
+      ]
+    },
+    {
+      "canonical": "Finite Projective Plane",
+      "tier": "rare",
+      "detail": "Incidence geometry like the Fano plane of order q.",
+      "aliases": [
+        "Finite projective planes",
+        "Fano plane",
+        "projective plane"
+      ]
+    },
+    {
+      "canonical": "Partition Lattice",
+      "tier": "deep_cut",
+      "detail": "Lattice of set partitions ordered by refinement.",
+      "aliases": [
+        "Partition lattices"
+      ]
+    },
+    {
+      "canonical": "Complete Graph",
+      "tier": "plankton",
+      "aliases": [
+        "k_n",
+        "clique"
+      ],
+      "detail": "Graph K_n in which every pair of distinct vertices is joined by an edge."
+    },
+    {
+      "canonical": "Bipartite Graph",
+      "tier": "plankton",
+      "aliases": [
+        "complete bipartite graph"
+      ],
+      "detail": "Graph whose vertices split into two independent sets."
+    },
+    {
+      "canonical": "Planar Graph",
+      "tier": "too_clever",
+      "aliases": [
+        "planar"
+      ],
+      "detail": "Graph that can be drawn in the plane without crossing edges."
+    },
+    {
+      "canonical": "Hypercube",
+      "tier": "too_clever",
+      "aliases": [
+        "cube graph",
+        "q_n"
+      ],
+      "detail": "Graph Q_n of binary n-tuples adjacent when differing in one bit."
+    },
+    {
+      "canonical": "Tournament",
+      "tier": "schooler",
+      "aliases": [
+        "tournament graph"
+      ],
+      "detail": "Directed graph obtained by orienting every edge of a complete graph."
+    },
+    {
+      "canonical": "Polyomino",
+      "tier": "schooler",
+      "aliases": [
+        "tetromino",
+        "pentomino",
+        "domino"
+      ],
+      "detail": "Edge-connected union of unit squares on the grid."
+    },
+    {
+      "canonical": "Permutation Matrix",
+      "tier": "schooler",
+      "aliases": [
+        "doubly stochastic matrix"
+      ],
+      "detail": "0-1 matrix with a single 1 in each row and column."
+    },
+    {
+      "canonical": "Gray Code",
+      "tier": "rare",
+      "aliases": [
+        "reflected binary code"
+      ],
+      "detail": "Ordering of binary n-tuples where consecutive words differ in exactly one bit."
+    },
+    {
+      "canonical": "Simplicial Complex",
+      "tier": "deep_cut",
+      "aliases": [
+        "abstract simplicial complex"
+      ],
+      "detail": "Family of finite sets closed under taking subsets."
+    },
+    {
+      "canonical": "Petersen Graph",
+      "tier": "deep_cut",
+      "aliases": [
+        "petersen"
+      ],
+      "detail": "Iconic 10-vertex, 15-edge 3-regular graph — the universal counterexample in graph theory."
+    },
+    {
+      "canonical": "Costas Array",
+      "tier": "krillion",
+      "aliases": [
+        "costas"
+      ],
+      "detail": "Permutation matrix whose pairwise displacement vectors are all distinct."
+    },
+    {
+      "canonical": "Parking Function",
+      "tier": "krillion",
+      "aliases": [
+        "parking functions"
+      ],
+      "detail": "Preference sequence allowing n cars to park in n spots; there are (n+1)^{n-1} of them."
+    },
+    {
+      "canonical": "Ramsey Graph",
+      "tier": "rare",
+      "aliases": [
+        "ramsey"
+      ],
+      "detail": "Graph with no large clique and no large independent set, witnessing Ramsey lower bounds."
+    },
+    {
+      "canonical": "Composition",
+      "tier": "schooler",
+      "aliases": [
+        "ordered partition"
+      ],
+      "detail": "Ordered sum of positive integers adding to n (exactly 2^{n−1} total!)."
+    },
+    {
+      "canonical": "Binary String",
+      "tier": "plankton",
+      "aliases": [
+        "bitstring",
+        "0-1 sequence"
+      ],
+      "detail": "Sequence of 0s and 1s (2^n of length n)."
+    },
+    {
+      "canonical": "Chain and Antichain",
+      "tier": "schooler",
+      "aliases": [
+        "antichain",
+        "sperner family"
+      ],
+      "detail": "Totally ordered vs pairwise incomparable subsets of a poset!"
+    },
+    {
+      "canonical": "Hypergraph",
+      "tier": "schooler",
+      "aliases": [
+        "set system",
+        "uniform hypergraph"
+      ],
+      "detail": "Generalization of a graph where edges can contain any number of vertices!"
+    },
+    {
+      "canonical": "Triangulation",
+      "tier": "too_clever",
+      "aliases": [
+        "polygon triangulation"
+      ],
+      "detail": "Partitioning a convex (n+2)-gon into n triangles with non-crossing diagonals (C_n ways!)."
+    },
+    {
+      "canonical": "Graph",
+      "tier": "plankton",
+      "aliases": [
+        "simple graph",
+        "undirected graph"
+      ],
+      "detail": "Vertices connected by edges — the backbone of combinatorics!"
+    },
+    {
+      "canonical": "Noncrossing Partition",
+      "tier": "rare",
+      "aliases": [
+        "non-crossing partition"
+      ],
+      "detail": "Set partition of {1..n} on a circle with disjoint convex hulls — counted by the Catalan number C_n!"
+    },
+    {
+      "canonical": "Plane Partition",
+      "tier": "rare",
+      "aliases": [
+        "plane partitions"
+      ],
+      "detail": "2D grid of non-increasing integers (3D stacks of unit cubes in a corner) counted by MacMahon's formula!"
+    },
+    {
+      "canonical": "Langford Pairing",
+      "tier": "deep_cut",
+      "aliases": [
+        "langford sequence"
+      ],
+      "detail": "Permutation of {1,1,2,2,...,n,n} where the two k's are separated by k entries (exists iff n ≡ 0, 3 mod 4)!"
+    },
+    {
+      "canonical": "Kirkman Triple System",
+      "tier": "deep_cut",
+      "aliases": [
+        "kirkman schoolgirl problem"
+      ],
+      "detail": "Resolvable Steiner triple system S(2, 3, 6k+3) — classic 15 schoolgirls walking in 5 rows of 3 for 7 days!"
+    },
+    {
+      "canonical": "Motzkin Path",
+      "tier": "schooler",
+      "aliases": [
+        "motzkin paths"
+      ],
+      "detail": "Lattice path from (0,0) to (n,0) staying ≥ 0 using up (1,1), flat (1,0), and down (1,−1) steps!"
+    },
+    {
+      "canonical": "Alternating Permutation (Zigzag Permutation)",
+      "tier": "schooler",
+      "aliases": [
+        "alternating permutation",
+        "zigzag permutation"
+      ],
+      "detail": "Permutation with a₁ < a₂ > a₃ < a₄ > … counted by the Euler zigzag numbers (EGF sec x + tan x)!"
+    },
+    {
+      "canonical": "Stirling Permutation",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "Permutation of {1,1,2,2,…,n,n} where every number between the two copies of k is > k!"
+    }
+  ]
+}

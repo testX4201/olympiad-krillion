@@ -1,0 +1,212 @@
+{
+  "id": "famous-unsolved-problem",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name a famous unsolved problem in mathematics",
+  "scopeNote": "Open problems in math (Riemann Hypothesis, Goldbach, Twin Primes, Collatz, P vs NP, Moving Sofa, Odd Perfect Numbers, etc.).",
+  "placeholder": "e.g. Goldbach Conjecture or Collatz",
+  "matchMode": "text",
+  "sourceLabel": "Open Problems in Mathematics",
+  "answers": [
+    {
+      "canonical": "Riemann Hypothesis",
+      "tier": "plankton",
+      "detail": "All nontrivial zeros of zeta(s) lie on Re(s) = 1/2 (Millennium Prize)."
+    },
+    {
+      "canonical": "Goldbach's Conjecture",
+      "tier": "plankton",
+      "detail": "Every even integer > 2 is the sum of two primes.",
+      "aliases": [
+        "Goldbach"
+      ]
+    },
+    {
+      "canonical": "Twin Prime Conjecture",
+      "tier": "plankton",
+      "detail": "There are infinitely many primes p such that p + 2 is prime.",
+      "aliases": [
+        "Twin primes"
+      ]
+    },
+    {
+      "canonical": "Collatz Conjecture",
+      "tier": "plankton",
+      "detail": "3n + 1 / n/2 always reaches 1.",
+      "aliases": [
+        "3n+1",
+        "Collatz"
+      ]
+    },
+    {
+      "canonical": "P vs NP",
+      "tier": "plankton",
+      "detail": "Does every problem verifiable in polynomial time also have a poly-time solver?",
+      "aliases": [
+        "P = NP"
+      ]
+    },
+    {
+      "canonical": "Navier-Stokes Existence and Smoothness",
+      "tier": "too_clever",
+      "detail": "Millennium Prize problem on smooth global solutions of 3D fluid equations.",
+      "aliases": [
+        "Navier-Stokes"
+      ]
+    },
+    {
+      "canonical": "Birch and Swinnerton-Dyer Conjecture",
+      "tier": "too_clever",
+      "detail": "Rank of an elliptic curve equals order of vanishing of its L-function at s = 1.",
+      "aliases": [
+        "BSD",
+        "BSD conjecture",
+        "birch and swinnerton dyer"
+      ]
+    },
+    {
+      "canonical": "Hodge Conjecture",
+      "tier": "too_clever",
+      "detail": "Millennium Prize problem linking Hodge classes and algebraic cycles."
+    },
+    {
+      "canonical": "Yang-Mills Existence and Mass Gap",
+      "tier": "too_clever",
+      "detail": "Millennium Prize problem in mathematical quantum field theory.",
+      "aliases": [
+        "Yang-Mills",
+        "yang-mills mass gap",
+        "yang mills mass gap"
+      ]
+    },
+    {
+      "canonical": "Odd Perfect Numbers",
+      "tier": "schooler",
+      "detail": "Does any odd perfect number exist?",
+      "aliases": [
+        "Odd perfect number",
+        "odd perfect number conjecture"
+      ]
+    },
+    {
+      "canonical": "Legendre's Conjecture",
+      "tier": "schooler",
+      "detail": "Is there always a prime between n^2 and (n+1)^2?"
+    },
+    {
+      "canonical": "Inscribed Square Problem",
+      "tier": "schooler",
+      "detail": "Toeplitz's conjecture: does every Jordan curve contain the four vertices of a square?",
+      "aliases": [
+        "Toeplitz conjecture"
+      ]
+    },
+    {
+      "canonical": "Hadwiger-Nelson Problem",
+      "tier": "schooler",
+      "detail": "Chromatic number of the unit-distance graph of R^2 (currently 5, 6, or 7)."
+    },
+    {
+      "canonical": "Landau's Problems",
+      "tier": "schooler",
+      "detail": "Four 1912 prime problems (Goldbach, Twin Primes, Legendre, n^2 + 1 primes).",
+      "aliases": [
+        "n^2 + 1 primes"
+      ]
+    },
+    {
+      "canonical": "Lonely Runner Conjecture",
+      "tier": "rare",
+      "detail": "k runners at distinct speeds on a unit circle: each gets distance >= 1/k from all others."
+    },
+    {
+      "canonical": "Erdős-Straus Conjecture",
+      "tier": "rare",
+      "detail": "4/n = 1/x + 1/y + 1/z in positive integers for all n >= 2.",
+      "aliases": [
+        "Erdos-Straus"
+      ]
+    },
+    {
+      "canonical": "Brocard's Problem",
+      "tier": "rare",
+      "detail": "Are (4,5), (5,11), (7,71) the only integer solutions to n! + 1 = m^2?"
+    },
+    {
+      "canonical": "Singmaster's Conjecture",
+      "tier": "rare",
+      "detail": "Is there a finite upper bound on how many times an integer > 1 appears in Pascal's triangle?"
+    },
+    {
+      "canonical": "Schanuel's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Deep transcendence conjecture implying algebraic independence of e and pi."
+    },
+    {
+      "canonical": "Lehmer's Totient Problem",
+      "tier": "deep_cut",
+      "detail": "Is there a composite n such that phi(n) divides n - 1?"
+    },
+    {
+      "canonical": "Chromatic Number of the Plane",
+      "tier": "deep_cut",
+      "detail": "Same open question as Hadwiger-Nelson; or Hadwiger's conjecture on K_t minors."
+    },
+    {
+      "canonical": "Hadwiger's Conjecture",
+      "tier": "deep_cut",
+      "detail": "Every k-chromatic graph contains K_k as a minor."
+    },
+    {
+      "canonical": "Beal's Conjecture",
+      "tier": "deep_cut",
+      "detail": "If A^x + B^y = C^z with x,y,z > 2, must A, B, C share a prime factor?"
+    },
+    {
+      "canonical": "Union-Closed Sets Conjecture",
+      "tier": "krillion",
+      "detail": "Frankl's conjecture: in a finite union-closed family, some element lies in >= half the sets.",
+      "aliases": [
+        "Frankl's conjecture"
+      ]
+    },
+    {
+      "canonical": "Invariant Subspace Problem",
+      "tier": "krillion",
+      "detail": "Does every bounded linear operator on a separable Hilbert space have a nontrivial closed invariant subspace?"
+    },
+    {
+      "canonical": "Gilbreath's Conjecture",
+      "tier": "krillion",
+      "detail": "Iterated absolute differences of the prime sequence always start with 1."
+    },
+    {
+      "canonical": "Moving Sofa Problem",
+      "tier": "schooler",
+      "detail": "Maximum area of a 2D rigid shape that can turn a unit-width L-shaped corner (Baek 2024 preprint claims Gerver's sofa).",
+      "aliases": [
+        "Sofa problem"
+      ]
+    },
+    {
+      "canonical": "abc Conjecture",
+      "tier": "rare",
+      "detail": "Deep Diophantine conjecture relating a + b = c to rad(abc).",
+      "aliases": [
+        "Oesterle-Masser conjecture"
+      ]
+    },
+    {
+      "canonical": "Odd Perfect Number Problem",
+      "tier": "plankton",
+      "aliases": [
+        "existence of odd perfect numbers"
+      ],
+      "detail": "Oldest unsolved problem in math (2,000+ years): does ANY odd perfect number exist?!"
+    }
+  ],
+  "stripSuffixes": [
+    "conjecture",
+    "problem"
+  ]
+}

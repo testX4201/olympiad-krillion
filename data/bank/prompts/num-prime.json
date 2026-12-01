@@ -1,0 +1,106 @@
+{
+  "id": "num-prime",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Write down a prime number",
+  "scopeNote": "Any prime up to 10^24. Expressions like 2^31 - 1 or 10^9 + 7 are accepted. Bigger or less-famous primes score higher.",
+  "placeholder": "e.g. 97 or 10^9+7",
+  "matchMode": "number",
+  "rule": "prime",
+  "expressions": true,
+  "sourceLabel": "Computed primality (Miller-Rabin)",
+  "tierNotes": {
+    "plankton": "Primes under 20",
+    "too_clever": "Famous primes (97, 101, 10^9+7, 2^31-1)",
+    "schooler": "Other 2-digit primes",
+    "rare": "3-digit primes",
+    "deep_cut": "4- or 5-digit primes",
+    "krillion": "6+ digit primes"
+  },
+  "answers": [
+    {
+      "canonical": "2",
+      "tier": "plankton",
+      "detail": "The only even prime."
+    },
+    {
+      "canonical": "3",
+      "tier": "plankton",
+      "detail": "The 2nd prime."
+    },
+    {
+      "canonical": "5",
+      "tier": "plankton",
+      "detail": "The 3rd prime."
+    },
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "detail": "The 4th prime."
+    },
+    {
+      "canonical": "97",
+      "tier": "too_clever",
+      "detail": "The largest 2-digit prime."
+    },
+    {
+      "canonical": "1000000007",
+      "tier": "too_clever",
+      "detail": "10^9 + 7, the competitive programming modulus.",
+      "aliases": [
+        "10^9+7"
+      ]
+    },
+    {
+      "canonical": "2147483647",
+      "tier": "too_clever",
+      "detail": "2^31 - 1, the 8th Mersenne prime.",
+      "aliases": [
+        "2^31-1"
+      ]
+    },
+    {
+      "canonical": "43",
+      "tier": "schooler",
+      "detail": "The 14th prime."
+    },
+    {
+      "canonical": "73",
+      "tier": "schooler",
+      "detail": "The 21st prime."
+    },
+    {
+      "canonical": "257",
+      "tier": "rare",
+      "detail": "The 4th Fermat prime (2^8 + 1)."
+    },
+    {
+      "canonical": "997",
+      "tier": "rare",
+      "detail": "The largest 3-digit prime."
+    },
+    {
+      "canonical": "10007",
+      "tier": "deep_cut",
+      "detail": "The smallest 5-digit prime."
+    },
+    {
+      "canonical": "65537",
+      "tier": "deep_cut",
+      "detail": "The largest known Fermat prime (2^16 + 1)."
+    },
+    {
+      "canonical": "998244353",
+      "tier": "krillion",
+      "detail": "NTT prime 119 * 2^23 + 1."
+    },
+    {
+      "canonical": "2305843009213693951",
+      "tier": "krillion",
+      "detail": "2^61 - 1, the 9th Mersenne prime.",
+      "aliases": [
+        "2^61-1"
+      ]
+    }
+  ]
+}

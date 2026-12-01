@@ -1,0 +1,342 @@
+{
+  "id": "named-classic-proof-phrase",
+  "title": "Name a classic phrase, abbreviation, or shorthand written in math proofs",
+  "scopeNote": "Everyday proof-writing staples (e.g. Q.E.D., WLOG, Iff, Contradiction, Base Case, Claim, Lemma, Halmos Box, WTS, By Symmetry).",
+  "placeholder": "e.g. Q.E.D., WLOG, Iff, Base Case, Claim, By Symmetry...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Q.E.D.",
+      "tier": "plankton",
+      "aliases": [
+        "qed",
+        "quod erat demonstrandum"
+      ],
+      "detail": "'Which was to be demonstrated' — classic end-of-proof sign-off!"
+    },
+    {
+      "canonical": "WLOG",
+      "tier": "plankton",
+      "aliases": [
+        "without loss of generality"
+      ],
+      "detail": "Assume a symmetry-breaking ordering like a ≤ b ≤ c without losing generality!"
+    },
+    {
+      "canonical": "Iff",
+      "tier": "plankton",
+      "aliases": [
+        "if and only if"
+      ],
+      "detail": "Two-way logical equivalence ⇔."
+    },
+    {
+      "canonical": "Contradiction",
+      "tier": "plankton",
+      "aliases": [
+        "bwoc",
+        "ftsoc",
+        "assume for the sake of contradiction",
+        "suppose not"
+      ],
+      "detail": "Assume the opposite and derive an impossibility (symbolized by ⇒⇐!)."
+    },
+    {
+      "canonical": "Base Case",
+      "tier": "plankton",
+      "aliases": [
+        "induction base"
+      ],
+      "detail": "Anchoring step n = 1 (or n = 0) of a mathematical induction proof."
+    },
+    {
+      "canonical": "Inductive Hypothesis",
+      "tier": "plankton",
+      "aliases": [
+        "ih",
+        "induction hypothesis"
+      ],
+      "detail": "Assuming the claim holds for n = k (or all m < k) to prove k + 1."
+    },
+    {
+      "canonical": "Inductive Step",
+      "tier": "plankton",
+      "aliases": [
+        "induction step"
+      ],
+      "detail": "Deriving P(k + 1) from the inductive hypothesis."
+    },
+    {
+      "canonical": "Claim",
+      "tier": "plankton",
+      "aliases": [
+        "we claim that"
+      ],
+      "detail": "Self-contained mini-theorem inside a proof — coordinators LOVE well-labeled Claims!"
+    },
+    {
+      "canonical": "Lemma",
+      "tier": "plankton",
+      "aliases": [
+        "helper theorem"
+      ],
+      "detail": "Reusable stepping-stone result proved en route to the main theorem."
+    },
+    {
+      "canonical": "Corollary",
+      "tier": "plankton",
+      "aliases": [
+        "immediate consequence"
+      ],
+      "detail": "Result following almost immediately from a theorem just proved."
+    },
+    {
+      "canonical": "By Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "similarly",
+        "analogously"
+      ],
+      "detail": "Saves you from repeating the exact same argument for b and c!"
+    },
+    {
+      "canonical": "It Suffices to Show",
+      "tier": "plankton",
+      "aliases": [
+        "wts",
+        "want to show",
+        "suffices to prove"
+      ],
+      "detail": "Reduces the problem cleanly to a simpler equivalent target!"
+    },
+    {
+      "canonical": "Therefore",
+      "tier": "plankton",
+      "aliases": [
+        "hence",
+        "thus",
+        "consequently"
+      ],
+      "detail": "Connects premises to the next logical deduction (symbol ∴)."
+    },
+    {
+      "canonical": "Such That",
+      "tier": "plankton",
+      "aliases": [
+        "s.t."
+      ],
+      "detail": "Introduces the defining condition on an existential object ('there exists x s.t. …')."
+    },
+    {
+      "canonical": "For All",
+      "tier": "plankton",
+      "aliases": [
+        "for every",
+        "universal quantifier"
+      ],
+      "detail": "Universal quantifier ∀."
+    },
+    {
+      "canonical": "There Exists",
+      "tier": "plankton",
+      "aliases": [
+        "existential quantifier"
+      ],
+      "detail": "Existential quantifier ∃ (and ∃! for 'there exists a unique')."
+    },
+    {
+      "canonical": "Casework",
+      "tier": "plankton",
+      "aliases": [
+        "case 1",
+        "case 2",
+        "split into cases"
+      ],
+      "detail": "Exhaustively partitioning all possibilities into clean, disjoint cases."
+    },
+    {
+      "canonical": "Equality Holds Iff",
+      "tier": "too_clever",
+      "aliases": [
+        "equality case",
+        "with equality when"
+      ],
+      "detail": "Mandatory final sentence of any complete olympiad inequality proof!"
+    },
+    {
+      "canonical": "Observe That",
+      "tier": "plankton",
+      "aliases": [
+        "note that",
+        "notice that"
+      ],
+      "detail": "Polite math-speak for introducing the key insight of the proof."
+    },
+    {
+      "canonical": "Halmos Box",
+      "tier": "too_clever",
+      "aliases": [
+        "tombstone",
+        "qed box",
+        "black square"
+      ],
+      "detail": "The solid/hollow square ■ / □ introduced by Paul Halmos to mark the end of a proof!"
+    },
+    {
+      "canonical": "Clearly",
+      "tier": "plankton",
+      "aliases": [
+        "obviously",
+        "trivially",
+        "it is easy to see"
+      ],
+      "detail": "Dangerous word in olympiad write-ups — often hides the exact step the grader wants to see!"
+    },
+    {
+      "canonical": "Left as an Exercise",
+      "tier": "too_clever",
+      "aliases": [
+        "exercise for the reader"
+      ],
+      "detail": "Classic textbook phrase when the author doesn't feel like typing 2 pages of algebra!"
+    },
+    {
+      "canonical": "By Pigeonhole",
+      "tier": "plankton",
+      "aliases": [
+        "by php"
+      ],
+      "detail": "Instant invocation of the Pigeonhole Principle."
+    },
+    {
+      "canonical": "Proposition",
+      "tier": "plankton",
+      "aliases": [
+        "remark",
+        "theorem"
+      ],
+      "detail": "Standard formal statement header in math papers."
+    },
+    {
+      "canonical": "Well-Defined",
+      "tier": "too_clever",
+      "aliases": [
+        "independent of choice"
+      ],
+      "detail": "Confirming a definition doesn't secretly depend on which representative you picked!"
+    },
+    {
+      "canonical": "Mutatis Mutandis",
+      "tier": "rare",
+      "aliases": [
+        "changing what needs to be changed"
+      ],
+      "detail": "Latin for 'the exact same proof works after making the obvious tweaks'!"
+    },
+    {
+      "canonical": "Abuse of Notation",
+      "tier": "schooler",
+      "aliases": [
+        "by abuse of notation"
+      ],
+      "detail": "Using a slightly sloppy but crystal-clear shorthand (like writing f(S) for the image of set S)!"
+    },
+    {
+      "canonical": "Up to Isomorphism",
+      "tier": "schooler",
+      "aliases": [
+        "unique up to",
+        "modulo symmetry"
+      ],
+      "detail": "Unique once you ignore relabeling or symmetry."
+    },
+    {
+      "canonical": "Reductio ad Absurdum",
+      "tier": "schooler",
+      "aliases": [
+        "proof by absurdity"
+      ],
+      "detail": "Classical Latin name for proof by contradiction."
+    },
+    {
+      "canonical": "Q.E.F.",
+      "tier": "deep_cut",
+      "aliases": [
+        "quod erat faciendum"
+      ],
+      "detail": "'Which was to be constructed' — Euclid's sign-off for geometric CONSTRUCTIONS (vs Q.E.D. for theorems)!"
+    },
+    {
+      "canonical": "Finitary / Handwaving",
+      "tier": "krillion",
+      "aliases": [
+        "handwave",
+        "vibes proof"
+      ],
+      "detail": "Skipping technical ε-δ or boundary details hoping the reader's intuition fills the gap!"
+    },
+    {
+      "canonical": "TFAE (The Following Are Equivalent)",
+      "tier": "plankton",
+      "aliases": [
+        "tfae",
+        "the following are equivalent"
+      ],
+      "detail": "Standard shorthand introducing a cycle of equivalent conditions (1) ⇒ (2) ⇒ … ⇒ (1)!"
+    },
+    {
+      "canonical": "NTS (Need To Show)",
+      "tier": "plankton",
+      "aliases": [
+        "nts",
+        "need to show"
+      ],
+      "detail": "Olympiad write-up abbreviation stating the next subgoal!"
+    },
+    {
+      "canonical": "STS (Suffices To Show)",
+      "tier": "plankton",
+      "aliases": [
+        "sts",
+        "suffices to show"
+      ],
+      "detail": "Olympiad write-up abbreviation for a clean reduction step!"
+    },
+    {
+      "canonical": "Contrapositive (¬Q ⇒ ¬P)",
+      "tier": "plankton",
+      "aliases": [
+        "contrapositive",
+        "by contrapositive"
+      ],
+      "detail": "Logically equivalent formulation of P ⇒ Q!"
+    },
+    {
+      "canonical": "Sufficiency (⇐ Direction)",
+      "tier": "plankton",
+      "aliases": [
+        "sufficiency"
+      ],
+      "detail": "Proving that the condition is enough to guarantee the conclusion!"
+    },
+    {
+      "canonical": "Necessity (⇒ Direction)",
+      "tier": "plankton",
+      "aliases": [
+        "necessity"
+      ],
+      "detail": "Proving that the condition must hold whenever the conclusion holds!"
+    },
+    {
+      "canonical": "Assume to the Contrary",
+      "tier": "plankton",
+      "aliases": [
+        "assume the contrary",
+        "for the sake of contradiction"
+      ],
+      "detail": "Opening line of every proof by contradiction!"
+    }
+  ]
+}

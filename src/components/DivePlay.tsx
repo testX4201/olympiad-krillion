@@ -13,6 +13,7 @@ export interface RoundResult {
   prompt: Prompt;
   tier: OutcomeTier;
   answer?: string;
+  detail?: string;
   matchKind?: 'exact' | 'typo';
 }
 
@@ -144,7 +145,7 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
     if (phase !== 'guessing') return;
     const res: MatchResult = matchAnswer(prompt, input, lookup ?? undefined);
     if (res.status === 'accepted') {
-      finishRound({ prompt, tier: res.entry.tier, answer: res.entry.canonical, matchKind: res.matchKind });
+      finishRound({ prompt, tier: res.entry.tier, answer: res.entry.canonical, detail: res.entry.detail, matchKind: res.matchKind });
     } else {
       setHint({ text: res.hint, close: res.status === 'close' });
       if (res.status === 'rejected') playReject();
@@ -262,18 +263,19 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
             <div className="stamp-tagline">{meta.tagline}</div>
           </div>
 
-          <RevealDetails prompt={prompt} answerCanon={current.answer} tier={current.tier} />
+          <RevealDetails prompt={prompt} answerCanon={current.answer} fallbackDetail={current.detail} tier={current.tier} />
 
           <div className="ladder">
             {tierSamples(prompt).map(row => {
               const m = TIER_META[row.tier];
               const mine = current.answer && row.tier === current.tier;
+              const note = prompt.tierNotes?.[row.tier];
               return (
                 <div key={row.tier} className={'ladder-row' + (mine ? ' mine' : '')}>
                   <span className="ladder-tier" data-tier={row.tier}>{m.label} +{m.points}</span>
-                  <span className="ladder-examples">{row.samples.join(' · ')}</span>
+                  <span className="ladder-examples">{note ? `${note} (e.g. ${row.samples.join(', ')})` : row.samples.join(' · ')}</span>
                   {mine && <span className="your-pick">YOUR PICK</span>}
-                  <span className="ladder-count">{row.count}</span>
+                  <span className="ladder-count">{prompt.matchMode === 'number' ? '∞' : row.count}</span>
                 </div>
               );
             })}
@@ -317,13 +319,13 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
   );
 }
 
-function RevealDetails({ prompt, answerCanon, tier }: { prompt: Prompt; answerCanon?: string; tier: OutcomeTier }) {
+function RevealDetails({ prompt, answerCanon, fallbackDetail, tier }: { prompt: Prompt; answerCanon?: string; fallbackDetail?: string; tier: OutcomeTier }) {
   const entry = useMemo(() => {
     if (!answerCanon) return null;
     return prompt.answers.find(a => a.canonical === answerCanon) ?? null;
   }, [prompt, answerCanon]);
 
-  const detail = entry?.detail;
+  const detail = entry?.detail ?? fallbackDetail;
   const statement = entry?.statement;
   const aops = entry?.aopsQuery;
 

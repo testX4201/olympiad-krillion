@@ -1,0 +1,87 @@
+{
+  "id": "num-pythagorean-hypotenuse",
+  "title": "Write down the hypotenuse of a Pythagorean triple",
+  "scopeNote": "Any positive integer c with a² + b² = c² (a, b > 0) — equivalently, any integer with a prime factor p ≡ 1 (mod 4)!",
+  "placeholder": "e.g. 5, 13, 17, 25, 65...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "tierNotes": {
+    "plankton": "c ≤ 25 (5, 10, 13, 15, 17, 20, 25)",
+    "too_clever": "26 ≤ c ≤ 65 (29, 34, 37, 41, 50, 65)",
+    "schooler": "66 ≤ c ≤ 250",
+    "rare": "251 ≤ c ≤ 2000 (e.g. 1105 = 5·13·17)",
+    "deep_cut": "2001 ≤ c ≤ 50000",
+    "krillion": "c > 50000"
+  },
+  "answers": [
+    {
+      "canonical": "5",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3² + 4² = 5²."
+    },
+    {
+      "canonical": "13",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5² + 12² = 13²."
+    },
+    {
+      "canonical": "17",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "8² + 15² = 17²."
+    },
+    {
+      "canonical": "25",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "7² + 24² = 15² + 20² = 25²."
+    },
+    {
+      "canonical": "29",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "20² + 21² = 29²."
+    },
+    {
+      "canonical": "41",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "9² + 40² = 41²."
+    },
+    {
+      "canonical": "65",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "5 × 13 — smallest hypotenuse of 4 distinct Pythagorean triangles!"
+    },
+    {
+      "canonical": "85",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "5 × 17."
+    },
+    {
+      "canonical": "1105",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "5 × 13 × 17 — hypotenuse of 13 distinct right triangles!"
+    },
+    {
+      "canonical": "5525",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "5² × 13 × 17."
+    },
+    {
+      "canonical": "65537",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "Fermat prime ≡ 1 (mod 4)."
+    }
+  ],
+  "rule": "pythagorean_hypotenuse",
+  "expressions": true
+}

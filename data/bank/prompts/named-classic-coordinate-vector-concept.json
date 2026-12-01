@@ -1,0 +1,495 @@
+{
+  "id": "named-classic-coordinate-vector-concept",
+  "title": "Name a classic formula or concept in coordinate geometry and vectors",
+  "scopeNote": "Core analytic geo & vector tools (e.g. Distance Formula, Midpoint Formula, Slope, Slope-Intercept Form, Shoelace Formula, Point-to-Line Distance, Unit Vector).",
+  "placeholder": "e.g. Distance Formula, Midpoint Formula, Slope, Shoelace Formula, Unit Vector...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Distance Formula",
+      "tier": "plankton",
+      "aliases": [
+        "euclidean distance"
+      ],
+      "detail": "√((x_2 − x_1)² + (y_2 − y_1)²) — Pythagoras on the coordinate plane!"
+    },
+    {
+      "canonical": "Midpoint Formula",
+      "tier": "plankton",
+      "aliases": [
+        "midpoint"
+      ],
+      "detail": "((x_1 + x_2)/2, (y_1 + y_2)/2)."
+    },
+    {
+      "canonical": "Slope",
+      "tier": "plankton",
+      "aliases": [
+        "gradient",
+        "rise over run"
+      ],
+      "detail": "m = (y_2 − y_1)/(x_2 − x_1) — parallel lines have equal slopes; perpendicular slopes multiply to −1!"
+    },
+    {
+      "canonical": "Slope-Intercept Form",
+      "tier": "plankton",
+      "aliases": [
+        "y = mx + b",
+        "y = mx + c"
+      ],
+      "detail": "Line with slope m and y-intercept b."
+    },
+    {
+      "canonical": "Point-Slope Form",
+      "tier": "plankton",
+      "aliases": [
+        "y - y1 = m(x - x1)"
+      ],
+      "detail": "Line through (x_1, y_1) with slope m."
+    },
+    {
+      "canonical": "Standard Form",
+      "tier": "plankton",
+      "aliases": [
+        "ax + by = c",
+        "general form of a line",
+        "intercept form"
+      ],
+      "detail": "Ax + By + C = 0 (or x/a + y/b = 1) — handles vertical lines effortlessly!"
+    },
+    {
+      "canonical": "Section Formula",
+      "tier": "plankton",
+      "aliases": [
+        "internal division",
+        "weighted average",
+        "external division"
+      ],
+      "detail": "Point dividing AB in ratio m : n is (nA + mB)/(m + n)!"
+    },
+    {
+      "canonical": "Point-to-Line Distance",
+      "tier": "plankton",
+      "aliases": [
+        "distance from point to line",
+        "point to line distance"
+      ],
+      "detail": "|Ax_0 + By_0 + C| / √(A² + B²) — #1 analytic geo bash formula!"
+    },
+    {
+      "canonical": "Shoelace Formula",
+      "tier": "plankton",
+      "aliases": [
+        "gauss area formula",
+        "surveyor's formula"
+      ],
+      "detail": "Instant area of ANY simple polygon from its vertex coordinates (x_i, y_i)!"
+    },
+    {
+      "canonical": "Circle Equation",
+      "tier": "plankton",
+      "aliases": [
+        "(x-h)^2 + (y-k)^2 = r^2",
+        "equation of a circle"
+      ],
+      "detail": "(x − h)² + (y − k)² = r²."
+    },
+    {
+      "canonical": "Unit Vector",
+      "tier": "plankton",
+      "aliases": [
+        "normalized vector",
+        "i j k"
+      ],
+      "detail": "Vector v / |v| of length 1 pointing in the direction of v."
+    },
+    {
+      "canonical": "Vector Magnitude",
+      "tier": "plankton",
+      "aliases": [
+        "norm",
+        "vector length",
+        "euclidean norm"
+      ],
+      "detail": "|v| = √(v_x² + v_y² + v_z²)."
+    },
+    {
+      "canonical": "Vector Projection",
+      "tier": "plankton",
+      "aliases": [
+        "orthogonal projection",
+        "scalar projection"
+      ],
+      "detail": "proj_u(v) = ((v · u)/(u · u)) u — drops a perpendicular onto vector u!"
+    },
+    {
+      "canonical": "Normal Vector",
+      "tier": "plankton",
+      "aliases": [
+        "plane normal"
+      ],
+      "detail": "(A, B, C) is perpendicular to the plane Ax + By + Cz = D!"
+    },
+    {
+      "canonical": "Plane Equation",
+      "tier": "plankton",
+      "aliases": [
+        "ax + by + cz = d",
+        "equation of a plane"
+      ],
+      "detail": "n · (r − r_0) = 0 defines a flat 3D plane."
+    },
+    {
+      "canonical": "Parametric Line",
+      "tier": "plankton",
+      "aliases": [
+        "vector equation of a line"
+      ],
+      "detail": "r(t) = r_0 + t d — works identically in 2D, 3D, and ℝ^n!"
+    },
+    {
+      "canonical": "Scalar Triple Product",
+      "tier": "too_clever",
+      "aliases": [
+        "triple scalar product",
+        "box product",
+        "parallelepiped volume"
+      ],
+      "detail": "a · (b × c) = det[a, b, c] — signed volume of the 3D parallelepiped (0 iff coplanar!)!"
+    },
+    {
+      "canonical": "Vector Triple Product",
+      "tier": "schooler",
+      "aliases": [
+        "bac-cab rule"
+      ],
+      "detail": "a × (b × c) = b(a · c) − c(a · b)!"
+    },
+    {
+      "canonical": "Centroid Coordinates",
+      "tier": "plankton",
+      "aliases": [
+        "(a+b+c)/3"
+      ],
+      "detail": "Average of triangle vertices: ((x_1+x_2+x_3)/3, (y_1+y_2+y_3)/3)!"
+    },
+    {
+      "canonical": "Incenter Coordinates",
+      "tier": "too_clever",
+      "aliases": [
+        "(aa + bb + cc)/(a+b+c)"
+      ],
+      "detail": "Side-length weighted average (aA + bB + cC)/(a + b + c)!"
+    },
+    {
+      "canonical": "Polar-to-Cartesian",
+      "tier": "plankton",
+      "aliases": [
+        "x = r cos theta",
+        "polar conversion"
+      ],
+      "detail": "x = r cos θ, y = r sin θ, r² = x² + y²."
+    },
+    {
+      "canonical": "Rotation Matrix",
+      "tier": "too_clever",
+      "aliases": [
+        "2d rotation matrix",
+        "reflection matrix"
+      ],
+      "detail": "[[cos θ, −sin θ], [sin θ, cos θ]] rotates any 2D vector counterclockwise by θ!"
+    },
+    {
+      "canonical": "Direction Cosines",
+      "tier": "too_clever",
+      "aliases": [
+        "cos^2 alpha + cos^2 beta + cos^2 gamma = 1"
+      ],
+      "detail": "Cosines of angles a 3D vector makes with the x, y, z axes — their squares ALWAYS sum to 1!"
+    },
+    {
+      "canonical": "Angle Between Two Lines",
+      "tier": "plankton",
+      "aliases": [
+        "tan theta = (m2-m1)/(1+m1m2)",
+        "angle between vectors"
+      ],
+      "detail": "cos θ = (u · v)/(|u||v|) or tan θ = |(m_2 − m_1)/(1 + m_1 m_2)|!"
+    },
+    {
+      "canonical": "Zero Vector",
+      "tier": "plankton",
+      "aliases": [
+        "null vector",
+        "position vector"
+      ],
+      "detail": "Vector of length 0 (additive identity of vector addition)."
+    },
+    {
+      "canonical": "Orthogonal Vectors",
+      "tier": "plankton",
+      "aliases": [
+        "perpendicular vectors",
+        "parallel vectors",
+        "collinear vectors"
+      ],
+      "detail": "u ⊥ v iff u · v = 0; u ∥ v iff u × v = 0!"
+    },
+    {
+      "canonical": "Skew Line Distance",
+      "tier": "schooler",
+      "aliases": [
+        "distance between skew lines"
+      ],
+      "detail": "|(p_2 − p_1) · (d_1 × d_2)| / |d_1 × d_2|!"
+    },
+    {
+      "canonical": "Barycentric Coordinates",
+      "tier": "schooler",
+      "aliases": [
+        "bary",
+        "areal coordinates"
+      ],
+      "detail": "Weighted masses (x : y : z) at vertices A, B, C — #1 olympiad triangle-geometry coordinate bash!"
+    },
+    {
+      "canonical": "Homogeneous Coordinates",
+      "tier": "rare",
+      "aliases": [
+        "projective coordinates"
+      ],
+      "detail": "(x : y : z) represents 2D points + points at infinity (z = 0) uniformly — powers ALL 3D computer graphics!"
+    },
+    {
+      "canonical": "Rodrigues' Rotation Formula",
+      "tier": "deep_cut",
+      "aliases": [
+        "3d axis-angle rotation"
+      ],
+      "detail": "Rotates any 3D vector v around unit axis k by angle θ in one vector formula!"
+    },
+    {
+      "canonical": "Plücker Line Coordinates",
+      "tier": "krillion",
+      "aliases": [
+        "plucker coordinates"
+      ],
+      "detail": "6-vector (d, p × d) encoding any 3D line on the Klein quadric!"
+    },
+    {
+      "canonical": "Dot Product",
+      "tier": "plankton",
+      "aliases": [
+        "scalar product",
+        "inner product"
+      ],
+      "detail": "u · v = |u||v| cos θ — instant angle and orthogonality formula!"
+    },
+    {
+      "canonical": "Cross Product",
+      "tier": "plankton",
+      "aliases": [
+        "vector product"
+      ],
+      "detail": "3D vector u × v perpendicular to both u and v with magnitude equal to parallelogram area!"
+    },
+    {
+      "canonical": "Slope Formula",
+      "tier": "plankton",
+      "aliases": [
+        "gradient formula"
+      ],
+      "detail": "m = (y_2 − y_1) / (x_2 − x_1)."
+    },
+    {
+      "canonical": "Standard Form of a Line",
+      "tier": "plankton",
+      "aliases": [
+        "general line equation",
+        "standard line equation"
+      ],
+      "detail": "Ax + By + C = 0."
+    },
+    {
+      "canonical": "Ellipse Equation",
+      "tier": "plankton",
+      "aliases": [
+        "equation of an ellipse"
+      ],
+      "detail": "(x − h)²/a² + (y − k)²/b² = 1."
+    },
+    {
+      "canonical": "Parabola Equation",
+      "tier": "plankton",
+      "aliases": [
+        "vertex form",
+        "y = ax^2 + bx + c"
+      ],
+      "detail": "y = a(x − h)² + k or y² = 4px."
+    },
+    {
+      "canonical": "Hyperbola Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "equation of a hyperbola"
+      ],
+      "detail": "x²/a² − y²/b² = 1."
+    },
+    {
+      "canonical": "Sphere Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "equation of a sphere"
+      ],
+      "detail": "(x − h)² + (y − k)² + (z − l)² = r²."
+    },
+    {
+      "canonical": "Perpendicular Slopes",
+      "tier": "plankton",
+      "aliases": [
+        "negative reciprocal slopes",
+        "m1 m2 = -1"
+      ],
+      "detail": "Two non-vertical lines are perpendicular iff m_1 · m_2 = −1."
+    },
+    {
+      "canonical": "Dot Product Angle Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "cos theta = u.v/(|u||v|)"
+      ],
+      "detail": "u · v = |u||v| cos θ."
+    },
+    {
+      "canonical": "Tangent to a Circle",
+      "tier": "schooler",
+      "aliases": [
+        "xx0 + yy0 = r^2"
+      ],
+      "detail": "Tangent at (x_0, y_0) on x² + y² = r² is simply x x_0 + y y_0 = r²!"
+    },
+    {
+      "canonical": "Conic Discriminant",
+      "tier": "schooler",
+      "aliases": [
+        "b^2 - 4ac conic"
+      ],
+      "detail": "B² − 4AC < 0 ellipse, = 0 parabola, > 0 hyperbola."
+    },
+    {
+      "canonical": "Parametric Line Equation",
+      "tier": "schooler",
+      "aliases": [
+        "vector line equation"
+      ],
+      "detail": "r(t) = P + t v."
+    },
+    {
+      "canonical": "Collinearity Determinant",
+      "tier": "schooler",
+      "aliases": [
+        "triangle area determinant"
+      ],
+      "detail": "Three points are collinear iff det [[x_1,y_1,1],[x_2,y_2,1],[x_3,y_3,1]] = 0."
+    },
+    {
+      "canonical": "Radical Axis Equation",
+      "tier": "rare",
+      "aliases": [
+        "c1 - c2 = 0"
+      ],
+      "detail": "Subtracting two normalized circle equations C_1(x,y) − C_2(x,y) = 0 gives their radical axis!"
+    },
+    {
+      "canonical": "Polar Conic Equation",
+      "tier": "rare",
+      "aliases": [
+        "r = ed/(1 + e cos theta)"
+      ],
+      "detail": "r = ed / (1 + e cos θ) unifies ellipses, parabolas, and hyperbolas in polar coordinates!"
+    },
+    {
+      "canonical": "Point-to-Plane Distance",
+      "tier": "schooler",
+      "aliases": [
+        "distance from point to plane"
+      ],
+      "detail": "|Ax_0 + By_0 + Cz_0 + D| / √(A² + B² + C²)."
+    },
+    {
+      "canonical": "Barycentric Distance Formula",
+      "tier": "deep_cut",
+      "aliases": [
+        "conway barycentric distance"
+      ],
+      "detail": "|PQ|² = −(a² yz + b² zx + c² xy) for displacement vector (x, y, z) with x + y + z = 0!"
+    },
+    {
+      "canonical": "Complex Reflection Formula",
+      "tier": "krillion",
+      "aliases": [
+        "foot of altitude complex"
+      ],
+      "detail": "Foot of z onto chord ab on the unit circle is ½(a + b + z − ab z̄) — complex-bash gold!"
+    },
+    {
+      "canonical": "Point-to-Line Distance Formula",
+      "tier": "plankton",
+      "aliases": [
+        "point line distance",
+        "pt-line distance",
+        "distance from point to line"
+      ],
+      "detail": "|Ax₀ + By₀ + C| / √(A² + B²) — the #1 coordinate-bash distance formula!"
+    },
+    {
+      "canonical": "Parametric Form of a Line (r(t) = r₀ + tv)",
+      "tier": "plankton",
+      "aliases": [
+        "parametric form of a line",
+        "parametric line"
+      ],
+      "detail": "Traces every point on a 2D/3D line as a linear function of scalar parameter t!"
+    },
+    {
+      "canonical": "Normal Form of a Line (x cos α + y sin α = p)",
+      "tier": "schooler",
+      "aliases": [
+        "normal form of a line",
+        "hesse normal form"
+      ],
+      "detail": "Hesse normal form encoding perpendicular distance p from the origin directly!"
+    },
+    {
+      "canonical": "Angle Bisector Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "angle bisector equation"
+      ],
+      "detail": "(A₁x+B₁y+C₁)/√(A₁²+B₁²) = ±(A₂x+B₂y+C₂)/√(A₂²+B₂²) — locus equidistant from two lines!"
+    },
+    {
+      "canonical": "Shortest Distance Between Skew Lines",
+      "tier": "schooler",
+      "aliases": [
+        "distance between skew lines"
+      ],
+      "detail": "|(p₂ − p₁) · (d₁ × d₂)| / ‖d₁ × d₂‖!"
+    },
+    {
+      "canonical": "Foot of Perpendicular Formula",
+      "tier": "too_clever",
+      "aliases": [
+        "foot of perpendicular"
+      ],
+      "detail": "Exact coordinates of the orthogonal projection of a point onto a line or plane!"
+    }
+  ],
+  "stripSuffixes": [
+    "formula",
+    "equation",
+    "distance"
+  ]
+}

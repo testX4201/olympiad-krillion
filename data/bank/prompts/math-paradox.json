@@ -1,0 +1,344 @@
+{
+  "id": "math-paradox",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a famous mathematical paradox or counterintuitive result",
+  "scopeNote": "Classic paradoxes in logic, probability, set theory, geometry, and game theory.",
+  "placeholder": "e.g. Monty Hall problem",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "paradox",
+    "problem"
+  ],
+  "sourceLabel": "Standard mathematics",
+  "answers": [
+    {
+      "canonical": "Monty Hall Problem",
+      "tier": "plankton",
+      "detail": "Switching doors doubles your probability of winning from 1/3 to 2/3.",
+      "aliases": [
+        "Monty Hall"
+      ]
+    },
+    {
+      "canonical": "Birthday Paradox",
+      "tier": "plankton",
+      "detail": "Only 23 people are needed for a >50% chance of a shared birthday.",
+      "aliases": [
+        "Birthday problem"
+      ]
+    },
+    {
+      "canonical": "Russell's Paradox",
+      "tier": "plankton",
+      "detail": "Does the set of all sets that do not contain themselves contain itself?",
+      "aliases": [
+        "Russell"
+      ]
+    },
+    {
+      "canonical": "Hilbert's Hotel",
+      "tier": "plankton",
+      "detail": "A fully occupied infinite hotel can still accommodate infinitely many new guests.",
+      "aliases": [
+        "Hilbert's paradox of the Grand Hotel",
+        "Grand Hotel",
+        "infinite hotel"
+      ]
+    },
+    {
+      "canonical": "Banach-Tarski Paradox",
+      "tier": "too_clever",
+      "detail": "A solid ball can be decomposed into finitely many pieces and reassembled into two identical balls.",
+      "aliases": [
+        "Banach-Tarski"
+      ]
+    },
+    {
+      "canonical": "Zeno's Paradox",
+      "tier": "too_clever",
+      "detail": "Achilles and the tortoise: infinitely many subdivisions can have finite sum.",
+      "aliases": [
+        "Zeno",
+        "Achilles and the tortoise",
+        "dichotomy paradox"
+      ]
+    },
+    {
+      "canonical": "Simpson's Paradox",
+      "tier": "schooler",
+      "detail": "A trend appearing in every group reverses when the groups are combined.",
+      "aliases": [
+        "Simpson",
+        "yule-simpson effect"
+      ]
+    },
+    {
+      "canonical": "Gabriel's Horn",
+      "tier": "schooler",
+      "detail": "y = 1/x rotated around the x-axis has finite volume pi but infinite surface area.",
+      "aliases": [
+        "Torricelli's trumpet"
+      ]
+    },
+    {
+      "canonical": "St. Petersburg Paradox",
+      "tier": "schooler",
+      "detail": "Coin-flip lottery with infinite expected value that people pay little to enter.",
+      "aliases": [
+        "Saint Petersburg paradox"
+      ]
+    },
+    {
+      "canonical": "Barber Paradox",
+      "tier": "schooler",
+      "detail": "Pop-culture version of Russell's paradox about a barber who shaves everyone who doesn't shave themselves.",
+      "aliases": [
+        "Barber"
+      ]
+    },
+    {
+      "canonical": "Bertrand's Paradox",
+      "tier": "rare",
+      "detail": "Random chord of a circle has probability 1/2, 1/3, or 1/4 depending on the distribution.",
+      "aliases": [
+        "Bertrand",
+        "bertrand chord paradox"
+      ]
+    },
+    {
+      "canonical": "Braess's Paradox",
+      "tier": "rare",
+      "detail": "Adding a fast road to a traffic network can increase travel time for everyone.",
+      "aliases": [
+        "Braess",
+        "braess paradox"
+      ]
+    },
+    {
+      "canonical": "Two Envelopes Paradox",
+      "tier": "rare",
+      "detail": "Naive expected-value calculation seems to say you should always switch envelopes.",
+      "aliases": [
+        "Two envelopes",
+        "Two envelopes problem",
+        "exchange paradox"
+      ]
+    },
+    {
+      "canonical": "Newcomb's Paradox",
+      "tier": "rare",
+      "detail": "Decision theory puzzle involving a near-perfect predictor and two boxes.",
+      "aliases": [
+        "Newcomb",
+        "newcomb's problem"
+      ]
+    },
+    {
+      "canonical": "Parrondo's Paradox",
+      "tier": "deep_cut",
+      "detail": "Alternating between two losing games can produce a winning strategy.",
+      "aliases": [
+        "Parrondo",
+        "two losing games make a winning game"
+      ]
+    },
+    {
+      "canonical": "Smale's Sphere Eversion",
+      "tier": "deep_cut",
+      "detail": "A sphere can be turned inside out smoothly in R^3 without creasing.",
+      "aliases": [
+        "Sphere eversion"
+      ]
+    },
+    {
+      "canonical": "Cramer's Paradox",
+      "tier": "deep_cut",
+      "detail": "Two cubics intersect in 9 points, yet 9 points uniquely determine a cubic.",
+      "aliases": [
+        "Cramer",
+        "euler-cramer paradox"
+      ]
+    },
+    {
+      "canonical": "Burali-Forti Paradox",
+      "tier": "deep_cut",
+      "detail": "The set of all ordinal numbers cannot exist.",
+      "aliases": [
+        "Burali-Forti"
+      ]
+    },
+    {
+      "canonical": "Coastline Paradox",
+      "tier": "deep_cut",
+      "detail": "Measured length of a fractal coastline diverges as the ruler shrinks.",
+      "aliases": [
+        "mandelbrot coastline"
+      ]
+    },
+    {
+      "canonical": "Skolem's Paradox",
+      "tier": "krillion",
+      "detail": "Every consistent first-order set theory has a countable model despite proving uncountable sets exist.",
+      "aliases": [
+        "Skolem",
+        "lowenheim-skolem paradox"
+      ]
+    },
+    {
+      "canonical": "Berry Paradox",
+      "tier": "krillion",
+      "detail": "'The smallest positive integer not definable in fewer than twelve words.'",
+      "aliases": [
+        "Berry"
+      ]
+    },
+    {
+      "canonical": "Intransitive Dice",
+      "tier": "krillion",
+      "detail": "Dice A, B, C where A beats B, B beats C, and C beats A more than half the time.",
+      "aliases": [
+        "Efron's dice"
+      ]
+    },
+    {
+      "canonical": "Prisoner's Dilemma",
+      "tier": "plankton",
+      "detail": "Two rational players defect even though mutual cooperation is better for both.",
+      "aliases": [
+        "Prisoners dilemma"
+      ]
+    },
+    {
+      "canonical": "Liar Paradox",
+      "tier": "plankton",
+      "detail": "'This statement is false' — self-referential truth paradox.",
+      "aliases": [
+        "epimenides paradox",
+        "this sentence is false"
+      ]
+    },
+    {
+      "canonical": "Sleeping Beauty Problem",
+      "tier": "rare",
+      "detail": "1/3 vs 1/2 credence debate in probability and decision theory."
+    },
+    {
+      "canonical": "Unexpected Hanging Paradox",
+      "tier": "rare",
+      "aliases": [
+        "unexpected hanging",
+        "surprise examination paradox",
+        "surprise test paradox"
+      ],
+      "detail": "Backward-induction paradox about a surprise exam/hanging that cannot happen on Friday, yet still surprises."
+    },
+    {
+      "canonical": "Monty Hall Paradox",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Switching doors doubles your win probability from 1/3 to 2/3."
+    },
+    {
+      "canonical": "Friendship Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "friends have more friends"
+      ],
+      "detail": "In any graph, your friends have on average more friends than you do (Cauchy-Schwarz / ∑ d² ≥ (∑ d)²/n)!"
+    },
+    {
+      "canonical": "Boy or Girl Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "two child problem",
+        "tuesday birthday problem"
+      ],
+      "detail": "Exact conditioning changes the probability from 1/2 to 1/3 (or 13/27 if born on Tuesday!)."
+    },
+    {
+      "canonical": "Potato Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "99 percent water potato"
+      ],
+      "detail": "100 lb of 99%-water potatoes drying to 98% water weighs ONLY 50 lb!"
+    },
+    {
+      "canonical": "Missing Square Puzzle",
+      "tier": "plankton",
+      "aliases": [
+        "curry's paradox",
+        "64 = 65 paradox"
+      ],
+      "detail": "Rearranging triangle pieces seems to create a 1×1 hole — the 'hypotenuse' is actually bent!"
+    },
+    {
+      "canonical": "All Horses Are the Same Color",
+      "tier": "too_clever",
+      "aliases": [
+        "horse paradox",
+        "polya horse induction"
+      ],
+      "detail": "Classic induction fallacy where the n = 1 → n = 2 step has zero overlap!"
+    },
+    {
+      "canonical": "All Triangles Are Isosceles",
+      "tier": "schooler",
+      "aliases": [
+        "isosceles triangle fallacy"
+      ],
+      "detail": "Lewis Carroll's geometric proof fallacy hiding an intersection point that actually lies outside the triangle!"
+    },
+    {
+      "canonical": "1 = 2 Fallacy",
+      "tier": "plankton",
+      "aliases": [
+        "division by zero fallacy",
+        "0 = 1 fallacy"
+      ],
+      "detail": "Canceling (a − b) when a = b secretly divides by zero."
+    },
+    {
+      "canonical": "Galileo's Paradox",
+      "tier": "too_clever",
+      "aliases": [
+        "squares and integers bijection"
+      ],
+      "detail": "There are just as many perfect squares as positive integers, even though squares are a tiny subset!"
+    },
+    {
+      "canonical": "Inspection Paradox",
+      "tier": "rare",
+      "aliases": [
+        "waiting time paradox",
+        "bus paradox"
+      ],
+      "detail": "Arriving at a random time makes you disproportionately likely to land in a LONGER interval!"
+    },
+    {
+      "canonical": "Condorcet Paradox",
+      "tier": "schooler",
+      "aliases": [
+        "voting paradox",
+        "arrow's paradox"
+      ],
+      "detail": "Majority preferences can cycle A > B > C > A even when every voter is completely rational!"
+    },
+    {
+      "canonical": "Smale's Paradox",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "A sphere in R³ can be smoothly turned inside-out without creasing or pinching!"
+    },
+    {
+      "canonical": "Ross–Littlewood Paradox (Infinite Vase)",
+      "tier": "schooler",
+      "aliases": [
+        "ross-littlewood paradox",
+        "ross littlewood paradox"
+      ],
+      "detail": "Insert balls 1..10 and remove ball 1 at 1/2 min, insert 11..20 and remove 2 at 3/4 min — at 1 min the vase is EMPTY!"
+    }
+  ]
+}

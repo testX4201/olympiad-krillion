@@ -1,0 +1,286 @@
+{
+  "id": "named-geometry-line-segment-part",
+  "title": "Name a part, segment, line, or radius of a triangle or polygon",
+  "scopeNote": "Standard Euclidean geometry parts of triangles, circles, and polygons (e.g. Altitude, Median, Symmedian, Apothem).",
+  "placeholder": "e.g. Altitude, Median, Angle Bisector, Symmedian...",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Altitude",
+      "tier": "plankton",
+      "aliases": [
+        "height"
+      ],
+      "detail": "Segment from a vertex perpendicular to the opposite side; the three meet at the orthocenter H."
+    },
+    {
+      "canonical": "Median",
+      "tier": "plankton",
+      "aliases": [
+        "triangle median"
+      ],
+      "detail": "Segment from a vertex to the midpoint of the opposite side; the three meet at the centroid G."
+    },
+    {
+      "canonical": "Angle Bisector",
+      "tier": "plankton",
+      "aliases": [
+        "internal angle bisector",
+        "bisector"
+      ],
+      "detail": "Ray splitting an angle into two equal halves; internal bisectors meet at the incenter I."
+    },
+    {
+      "canonical": "Perpendicular Bisector",
+      "tier": "plankton",
+      "aliases": [
+        "mediatrix"
+      ],
+      "detail": "Line perpendicular to a side at its midpoint; the three meet at the circumcenter O."
+    },
+    {
+      "canonical": "Hypotenuse",
+      "tier": "plankton",
+      "aliases": [
+        "longest side"
+      ],
+      "detail": "Side opposite the right angle in a right triangle."
+    },
+    {
+      "canonical": "Diagonal",
+      "tier": "plankton",
+      "aliases": [
+        "polygon diagonal"
+      ],
+      "detail": "Segment joining two non-adjacent vertices of a polygon."
+    },
+    {
+      "canonical": "Perimeter",
+      "tier": "plankton",
+      "aliases": [
+        "circumference"
+      ],
+      "detail": "Total boundary length of a polygon."
+    },
+    {
+      "canonical": "Midsegment",
+      "tier": "too_clever",
+      "aliases": [
+        "midline"
+      ],
+      "detail": "Segment connecting midpoints of two sides — parallel to and half the length of the third side."
+    },
+    {
+      "canonical": "Semiperimeter",
+      "tier": "too_clever",
+      "aliases": [
+        "half perimeter"
+      ],
+      "detail": "s = (a + b + c)/2, ubiquitous in Heron's formula and incircle touchpoint lengths."
+    },
+    {
+      "canonical": "Inradius",
+      "tier": "too_clever",
+      "aliases": [
+        "inscribed radius"
+      ],
+      "detail": "Radius r of the incircle, satisfying K = rs."
+    },
+    {
+      "canonical": "Circumradius",
+      "tier": "too_clever",
+      "aliases": [
+        "circumscribed radius"
+      ],
+      "detail": "Radius R of the circumcircle, satisfying a / sin A = 2R."
+    },
+    {
+      "canonical": "Cevian",
+      "tier": "too_clever",
+      "aliases": [
+        "cevian segment"
+      ],
+      "detail": "Any segment from a triangle vertex to the opposite side (or its extension)."
+    },
+    {
+      "canonical": "Apothem",
+      "tier": "too_clever",
+      "aliases": [
+        "inradius of regular polygon"
+      ],
+      "detail": "Perpendicular segment from the center of a regular polygon to the midpoint of a side."
+    },
+    {
+      "canonical": "External Angle Bisector",
+      "tier": "schooler",
+      "aliases": [
+        "exterior angle bisector"
+      ],
+      "detail": "Perpendicular to the internal bisector; meets two others at the excenters."
+    },
+    {
+      "canonical": "Symmedian",
+      "tier": "schooler",
+      "aliases": [
+        "isogonal of median"
+      ],
+      "detail": "Reflection of a median across the angle bisector; the three meet at the Lemoine/symmedian point K!"
+    },
+    {
+      "canonical": "Exradius",
+      "tier": "schooler",
+      "aliases": [
+        "escribed radius"
+      ],
+      "detail": "Radius r_a of the A-excircle, satisfying K = r_a(s − a)."
+    },
+    {
+      "canonical": "Base",
+      "tier": "plankton",
+      "aliases": [
+        "triangle base"
+      ],
+      "detail": "Chosen reference side of a triangle or trapezoid."
+    },
+    {
+      "canonical": "Vertex",
+      "tier": "plankton",
+      "aliases": [
+        "corner"
+      ],
+      "detail": "Point where two sides of a polygon meet."
+    },
+    {
+      "canonical": "Midpoint",
+      "tier": "plankton",
+      "aliases": [
+        "side midpoint"
+      ],
+      "detail": "Point bisecting a segment into two equal halves."
+    },
+    {
+      "canonical": "Foot of Altitude",
+      "tier": "schooler",
+      "aliases": [
+        "altitude foot"
+      ],
+      "detail": "Intersection of an altitude with the opposite side; the three feet form the orthic triangle."
+    },
+    {
+      "canonical": "Interior Angle",
+      "tier": "plankton",
+      "aliases": [
+        "internal angle"
+      ],
+      "detail": "Angle inside a polygon at a vertex (sum = (n − 2)·180°)."
+    },
+    {
+      "canonical": "Exterior Angle",
+      "tier": "too_clever",
+      "aliases": [
+        "external angle"
+      ],
+      "detail": "Supplementary angle formed by extending a side (sum = 360° for any convex polygon)."
+    },
+    {
+      "canonical": "Incircle Touchpoint",
+      "tier": "rare",
+      "aliases": [
+        "intouch point",
+        "contact point"
+      ],
+      "detail": "Point where the incircle is tangent to a side (at distance s − a from vertex A)."
+    },
+    {
+      "canonical": "Excircle Touchpoint",
+      "tier": "rare",
+      "aliases": [
+        "extouch point"
+      ],
+      "detail": "Point where an excircle is tangent to a side; isotomic conjugate of the intouch point!"
+    },
+    {
+      "canonical": "Isogonal Conjugate",
+      "tier": "rare",
+      "aliases": [
+        "isogonal line"
+      ],
+      "detail": "Reflection of a cevian across the angle bisector."
+    },
+    {
+      "canonical": "Isotomic Conjugate",
+      "tier": "rare",
+      "aliases": [
+        "isotomic cevian"
+      ],
+      "detail": "Reflection of a cevian's foot across the side's midpoint."
+    },
+    {
+      "canonical": "A-Queue / Mixtilinear Touchpoint",
+      "tier": "deep_cut",
+      "aliases": [
+        "mixtilinear touchpoint"
+      ],
+      "detail": "Point where the A-mixtilinear incircle touches the circumcircle."
+    },
+    {
+      "canonical": "Antiparallel",
+      "tier": "schooler",
+      "aliases": [
+        "antiparallel line"
+      ],
+      "detail": "Line forming equal opposite angles with two sides of an angle (like the orthic triangle sides!)."
+    },
+    {
+      "canonical": "Radical Axis",
+      "tier": "schooler",
+      "aliases": [
+        "power line"
+      ],
+      "detail": "Locus of points having equal power with respect to two circles."
+    },
+    {
+      "canonical": "Nagel Line",
+      "tier": "deep_cut",
+      "aliases": [
+        "nagel cevian"
+      ],
+      "detail": "Line through the incenter I, centroid G, Spieker center, and Nagel point."
+    },
+    {
+      "canonical": "Gergonne Cevian",
+      "tier": "krillion",
+      "aliases": [
+        "intouch cevian"
+      ],
+      "detail": "Cevian from a vertex to the opposite incircle touchpoint; the three meet at the Gergonne point."
+    },
+    {
+      "canonical": "Philo Line",
+      "tier": "krillion",
+      "aliases": [
+        "philon line"
+      ],
+      "detail": "Shortest segment through a given point inside an angle with endpoints on its two rays."
+    },
+    {
+      "canonical": "Cleaver",
+      "tier": "krillion",
+      "aliases": [
+        "triangle cleaver",
+        "splitter"
+      ],
+      "detail": "Perimeter-bisecting segment parallel to an angle bisector through a side midpoint (meets at Spieker center!)."
+    },
+    {
+      "canonical": "Euler Line",
+      "tier": "too_clever",
+      "aliases": [
+        "euler's line"
+      ],
+      "detail": "Line passing through the orthocenter H, nine-point center N, centroid G, and circumcenter O."
+    }
+  ]
+}

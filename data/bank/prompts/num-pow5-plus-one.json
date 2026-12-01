@@ -1,0 +1,114 @@
+{
+  "id": "num-pow5-plus-one",
+  "title": "Name a positive integer of the form 5^k + 1 (k ≥ 1)",
+  "scopeNote": "Any integer 5^k + 1 for k ≥ 1 (6, 26, 126, 626, 3126, 15626, …). Expressions like 5^8+1 accepted.",
+  "sourceLabel": "Computed BigInt rule",
+  "placeholder": "e.g. 126",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "pow5_plus_one",
+  "expressions": true,
+  "answers": [
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "detail": "5^1 + 1 = 6!"
+    },
+    {
+      "canonical": "26",
+      "tier": "plankton",
+      "detail": "5^2 + 1 = 26!"
+    },
+    {
+      "canonical": "126",
+      "tier": "plankton",
+      "detail": "5^3 + 1 = 126!"
+    },
+    {
+      "canonical": "626",
+      "tier": "plankton",
+      "detail": "5^4 + 1 = 626!"
+    },
+    {
+      "canonical": "3126",
+      "tier": "too_clever",
+      "detail": "5^5 + 1 = 3126!"
+    },
+    {
+      "canonical": "15626",
+      "tier": "too_clever",
+      "detail": "5^6 + 1 = 15626!"
+    },
+    {
+      "canonical": "78126",
+      "tier": "too_clever",
+      "detail": "5^7 + 1 = 78126!"
+    },
+    {
+      "canonical": "390626",
+      "tier": "schooler",
+      "detail": "5^8 + 1 = 390626!"
+    },
+    {
+      "canonical": "1953126",
+      "tier": "schooler",
+      "detail": "5^9 + 1 = 1953126!"
+    },
+    {
+      "canonical": "9765626",
+      "tier": "schooler",
+      "detail": "5^10 + 1 = 9765626!"
+    },
+    {
+      "canonical": "48828126",
+      "tier": "schooler",
+      "detail": "5^11 + 1 = 48828126!"
+    },
+    {
+      "canonical": "244140626",
+      "tier": "rare",
+      "detail": "5^12 + 1 = 244140626!"
+    },
+    {
+      "canonical": "1220703126",
+      "tier": "rare",
+      "detail": "5^13 + 1 = 1220703126!"
+    },
+    {
+      "canonical": "6103515626",
+      "tier": "rare",
+      "detail": "5^14 + 1 = 6103515626!"
+    },
+    {
+      "canonical": "30517578126",
+      "tier": "rare",
+      "detail": "5^15 + 1 = 30517578126!"
+    },
+    {
+      "canonical": "152587890626",
+      "tier": "rare",
+      "detail": "5^16 + 1 = 152587890626!"
+    },
+    {
+      "canonical": "762939453126",
+      "tier": "deep_cut",
+      "detail": "5^17 + 1 = 762939453126!"
+    },
+    {
+      "canonical": "3814697265626",
+      "tier": "deep_cut",
+      "detail": "5^18 + 1 = 3814697265626!"
+    },
+    {
+      "canonical": "19073486328126",
+      "tier": "deep_cut",
+      "detail": "5^19 + 1 = 19073486328126!"
+    },
+    {
+      "canonical": "95367431640626",
+      "tier": "krillion",
+      "detail": "5^20 + 1 = 95367431640626!"
+    }
+  ]
+}

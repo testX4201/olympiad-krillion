@@ -1,0 +1,417 @@
+{
+  "id": "famous-math-institution",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a famous mathematics university, institute, or research center",
+  "scopeNote": "Iconic universities and dedicated math research institutes known across olympiad and research math (MIT, Princeton, IAS, Cambridge, ETH Zurich, etc.).",
+  "placeholder": "e.g. MIT or IAS Princeton",
+  "matchMode": "text",
+  "sourceLabel": "Mathematical Institutions",
+  "answers": [
+    {
+      "canonical": "MIT",
+      "tier": "plankton",
+      "detail": "Massachusetts Institute of Technology — top destination for IMO medalists.",
+      "aliases": [
+        "Massachusetts Institute of Technology"
+      ]
+    },
+    {
+      "canonical": "Harvard",
+      "tier": "plankton",
+      "detail": "Harvard University — home to Putnam powerhouse teams.",
+      "aliases": [
+        "Harvard University"
+      ]
+    },
+    {
+      "canonical": "Princeton",
+      "tier": "plankton",
+      "detail": "Princeton University — Fine Hall, historic center of pure math.",
+      "aliases": [
+        "Princeton University"
+      ]
+    },
+    {
+      "canonical": "Cambridge",
+      "tier": "plankton",
+      "detail": "University of Cambridge — Trinity College & the Mathematical Tripos.",
+      "aliases": [
+        "University of Cambridge"
+      ]
+    },
+    {
+      "canonical": "Oxford",
+      "tier": "plankton",
+      "detail": "University of Oxford — Andrew Wiles Building.",
+      "aliases": [
+        "University of Oxford"
+      ]
+    },
+    {
+      "canonical": "Stanford",
+      "tier": "too_clever",
+      "detail": "Stanford University — major hub for math, CS, and olympiad alumni.",
+      "aliases": [
+        "Stanford University"
+      ]
+    },
+    {
+      "canonical": "Caltech",
+      "tier": "too_clever",
+      "detail": "California Institute of Technology.",
+      "aliases": [
+        "California Institute of Technology"
+      ]
+    },
+    {
+      "canonical": "ETH Zurich",
+      "tier": "too_clever",
+      "detail": "Swiss Federal Institute of Technology in Zurich.",
+      "aliases": [
+        "ETH"
+      ]
+    },
+    {
+      "canonical": "UC Berkeley",
+      "tier": "too_clever",
+      "detail": "University of California, Berkeley.",
+      "aliases": [
+        "Berkeley"
+      ]
+    },
+    {
+      "canonical": "University of Chicago",
+      "tier": "schooler",
+      "detail": "UChicago — renowned pure mathematics department.",
+      "aliases": [
+        "UChicago"
+      ]
+    },
+    {
+      "canonical": "Institute for Advanced Study",
+      "tier": "schooler",
+      "detail": "IAS Princeton — Einstein, Gödel, von Neumann, Erdős, Voevodsky.",
+      "aliases": [
+        "IAS",
+        "IAS Princeton"
+      ]
+    },
+    {
+      "canonical": "École Normale Supérieure",
+      "tier": "schooler",
+      "detail": "ENS Paris — unmatched Fields Medal per-capita producer.",
+      "aliases": [
+        "ENS",
+        "ENS Paris"
+      ]
+    },
+    {
+      "canonical": "Peking University",
+      "tier": "schooler",
+      "detail": "PKU — premier Chinese math olympiad alumni hub.",
+      "aliases": [
+        "PKU"
+      ]
+    },
+    {
+      "canonical": "Tsinghua University",
+      "tier": "schooler",
+      "detail": "Major Chinese mathematics and Yao Class powerhouse.",
+      "aliases": [
+        "Tsinghua"
+      ]
+    },
+    {
+      "canonical": "Moscow State University",
+      "tier": "schooler",
+      "detail": "MGU / Mekhmat — legendary Russian mathematics school.",
+      "aliases": [
+        "MSU",
+        "Mekhmat"
+      ]
+    },
+    {
+      "canonical": "UCLA",
+      "tier": "schooler",
+      "detail": "University of California, Los Angeles (home to Terence Tao)."
+    },
+    {
+      "canonical": "Carnegie Mellon University",
+      "tier": "schooler",
+      "detail": "CMU — major combinatorics & Putnam powerhouse.",
+      "aliases": [
+        "CMU"
+      ]
+    },
+    {
+      "canonical": "IHÉS",
+      "tier": "rare",
+      "detail": "Institut des Hautes Études Scientifiques near Paris (Grothendieck, Deligne)."
+    },
+    {
+      "canonical": "Clay Mathematics Institute",
+      "tier": "rare",
+      "detail": "CMI — sponsor of the seven Millennium Prize Problems.",
+      "aliases": [
+        "CMI"
+      ]
+    },
+    {
+      "canonical": "University of Bonn",
+      "tier": "rare",
+      "detail": "Hausdorff Center for Mathematics (Peter Scholze, Gerd Faltings).",
+      "aliases": [
+        "Bonn"
+      ]
+    },
+    {
+      "canonical": "NYU Courant Institute",
+      "tier": "rare",
+      "detail": "Courant Institute of Mathematical Sciences at NYU.",
+      "aliases": [
+        "Courant Institute",
+        "NYU",
+        "courant",
+        "nyu courant"
+      ]
+    },
+    {
+      "canonical": "University of Waterloo",
+      "tier": "rare",
+      "detail": "Home to CEMC, Euclid/Putnam strength, and combinatorics.",
+      "aliases": [
+        "Waterloo"
+      ]
+    },
+    {
+      "canonical": "Oberwolfach",
+      "tier": "deep_cut",
+      "detail": "Mathematisches Forschungsinstitut Oberwolfach in the Black Forest.",
+      "aliases": [
+        "MFO"
+      ]
+    },
+    {
+      "canonical": "SLMath",
+      "tier": "deep_cut",
+      "detail": "Simons Laufer Mathematical Sciences Institute (formerly MSRI) in Berkeley.",
+      "aliases": [
+        "MSRI"
+      ]
+    },
+    {
+      "canonical": "Steklov Institute",
+      "tier": "deep_cut",
+      "detail": "Steklov Institute of Mathematics in Moscow / St. Petersburg."
+    },
+    {
+      "canonical": "University of Göttingen",
+      "tier": "deep_cut",
+      "detail": "Gauss, Riemann, Dirichlet, Hilbert, and Emmy Noether's historic center.",
+      "aliases": [
+        "Gottingen"
+      ]
+    },
+    {
+      "canonical": "Fields Institute",
+      "tier": "deep_cut",
+      "detail": "Fields Institute for Research in Mathematical Sciences in Toronto."
+    },
+    {
+      "canonical": "Budapest Semesters in Mathematics",
+      "tier": "krillion",
+      "detail": "BSM — famous Hungarian problem-solving study-abroad program.",
+      "aliases": [
+        "BSM"
+      ]
+    },
+    {
+      "canonical": "Banach Center",
+      "tier": "krillion",
+      "detail": "Stefan Banach International Mathematical Center in Warsaw."
+    },
+    {
+      "canonical": "Tata Institute of Fundamental Research",
+      "tier": "krillion",
+      "detail": "TIFR Mumbai — India's premier pure mathematics institute.",
+      "aliases": [
+        "TIFR"
+      ]
+    },
+    {
+      "canonical": "Isaac Newton Institute",
+      "tier": "rare",
+      "aliases": [
+        "newton institute",
+        "ini cambridge"
+      ],
+      "detail": "National mathematics research institute in Cambridge where Wiles announced his proof of FLT."
+    },
+    {
+      "canonical": "University of Toronto",
+      "tier": "plankton",
+      "aliases": [
+        "u of t",
+        "utoronto"
+      ],
+      "detail": "Home of the Fields Institute and Coxeter's geometry legacy!"
+    },
+    {
+      "canonical": "UNSW Sydney",
+      "tier": "too_clever",
+      "aliases": [
+        "unsw",
+        "university of new south wales"
+      ],
+      "detail": "Publisher of Parabola magazine and major Australian math olympiad hub!"
+    },
+    {
+      "canonical": "University of Melbourne",
+      "tier": "too_clever",
+      "aliases": [
+        "unimelb",
+        "melbourne"
+      ],
+      "detail": "Leading Australian math research & AMOC competition hub."
+    },
+    {
+      "canonical": "University of Sydney",
+      "tier": "too_clever",
+      "aliases": [
+        "usyd"
+      ],
+      "detail": "Home of Geordie Williamson and the Sydney Mathematical Research Institute (SMRI)!"
+    },
+    {
+      "canonical": "Columbia University",
+      "tier": "plankton",
+      "aliases": [
+        "columbia"
+      ],
+      "detail": "NYC math powerhouses (Courant Institute is #1 in applied math & PDEs!)."
+    },
+    {
+      "canonical": "Yale University",
+      "tier": "plankton",
+      "aliases": [
+        "yale",
+        "cornell",
+        "duke"
+      ],
+      "detail": "Hosts MMATHS / Duke Math Meet (DMM) and strong Putnam teams!"
+    },
+    {
+      "canonical": "National University of Singapore",
+      "tier": "too_clever",
+      "aliases": [
+        "nus"
+      ],
+      "detail": "Singapore's flagship IMO/SMO math university."
+    },
+    {
+      "canonical": "KAIST",
+      "tier": "schooler",
+      "aliases": [
+        "seoul national university",
+        "snu"
+      ],
+      "detail": "South Korea's premier STEM & math olympiad universities."
+    },
+    {
+      "canonical": "University of Tokyo",
+      "tier": "too_clever",
+      "aliases": [
+        "todai",
+        "kyoto university"
+      ],
+      "detail": "Japan's flagship mathematics universities (Kunihiko Kodaira, Heisuke Hironaka, Shinichi Mochizuki)."
+    },
+    {
+      "canonical": "Chennai Mathematical Institute",
+      "tier": "schooler",
+      "aliases": [
+        "isi",
+        "indian statistical institute"
+      ],
+      "detail": "India's elite undergraduate & graduate hubs for INMO/IMO medalists!"
+    },
+    {
+      "canonical": "Eötvös Loránd University",
+      "tier": "deep_cut",
+      "aliases": [
+        "elte"
+      ],
+      "detail": "Hungary's historic math university & Budapest Semesters in Mathematics (combinatorics mecca)!"
+    },
+    {
+      "canonical": "Steklov Mathematical Institute",
+      "tier": "krillion",
+      "aliases": [
+        "steklov",
+        "independent university of moscow"
+      ],
+      "detail": "Russia's iconic pure-math research institute (Moscow & St. Petersburg)!"
+    },
+    {
+      "canonical": "Courant Institute of Mathematical Sciences (NYU)",
+      "tier": "too_clever",
+      "detail": "NYU's powerhouse applied-math & PDE institute founded by Richard Courant!"
+    },
+    {
+      "canonical": "Institut des Hautes Études Scientifiques (IHÉS)",
+      "tier": "schooler",
+      "aliases": [
+        "ihes",
+        "institut des hautes etudes scientifiques"
+      ],
+      "detail": "Paris-area research institute where Grothendieck, Deligne, Connes, and Kontsevich reshaped modern math!"
+    },
+    {
+      "canonical": "Isaac Newton Institute for Mathematical Sciences (Cambridge)",
+      "tier": "schooler",
+      "aliases": [
+        "isaac newton institute",
+        "newton institute"
+      ],
+      "detail": "Cambridge's national research institute where Andrew Wiles first announced the proof of Fermat's Last Theorem in 1993!"
+    },
+    {
+      "canonical": "Max Planck Institute for Mathematics (Bonn)",
+      "tier": "schooler",
+      "aliases": [
+        "mpim",
+        "max planck institute for mathematics"
+      ],
+      "detail": "Founded by Friedrich Hirzebruch in Bonn — world hub for number theory, geometry, and topology!"
+    },
+    {
+      "canonical": "Hausdorff Center for Mathematics (Bonn)",
+      "tier": "rare",
+      "aliases": [
+        "hausdorff center",
+        "hausdorff center for mathematics"
+      ],
+      "detail": "Bonn's Cluster of Excellence home to Peter Scholze and the Hausdorff Research Institute!"
+    },
+    {
+      "canonical": "Research Institute for Mathematical Sciences (RIMS, Kyoto)",
+      "tier": "rare",
+      "aliases": [
+        "rims",
+        "rims kyoto",
+        "research institute for mathematical sciences"
+      ],
+      "detail": "Kyoto University's premier math institute home to Sato, Kashiwara, Mori, and Mochizuki!"
+    },
+    {
+      "canonical": "Euler International Mathematical Institute (St. Petersburg)",
+      "tier": "deep_cut",
+      "aliases": [
+        "euler institute",
+        "euler international mathematical institute"
+      ],
+      "detail": "St. Petersburg branch of the Steklov Institute founded by Ludwig Faddeev!"
+    }
+  ]
+}

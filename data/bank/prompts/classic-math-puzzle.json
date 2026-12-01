@@ -1,0 +1,390 @@
+{
+  "id": "classic-math-puzzle",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a classic mathematical puzzle or recreational math problem",
+  "scopeNote": "Iconic puzzles and recreational math classics (Tower of Hanoi, Seven Bridges, Eight Queens, Nim, etc.).",
+  "placeholder": "e.g. Tower of Hanoi",
+  "matchMode": "text",
+  "stripSuffixes": [
+    "puzzle",
+    "problem"
+  ],
+  "sourceLabel": "Recreational Mathematics",
+  "answers": [
+    {
+      "canonical": "Rubik's Cube",
+      "tier": "plankton",
+      "detail": "3x3x3 twisty puzzle with 4.3 x 10^19 states.",
+      "aliases": [
+        "Rubiks Cube"
+      ]
+    },
+    {
+      "canonical": "Sudoku",
+      "tier": "plankton",
+      "detail": "9x9 Latin square with 3x3 box constraints."
+    },
+    {
+      "canonical": "Tower of Hanoi",
+      "tier": "plankton",
+      "detail": "Move n disks between 3 pegs in 2^n - 1 moves.",
+      "aliases": [
+        "Towers of Hanoi"
+      ]
+    },
+    {
+      "canonical": "Seven Bridges of Königsberg",
+      "tier": "too_clever",
+      "detail": "Euler's 1736 problem that founded graph theory.",
+      "aliases": [
+        "Konigsberg bridges",
+        "Bridges of Konigsberg"
+      ]
+    },
+    {
+      "canonical": "Eight Queens Puzzle",
+      "tier": "too_clever",
+      "detail": "Place 8 non-attacking queens on a chessboard (92 solutions).",
+      "aliases": [
+        "N-Queens",
+        "8 Queens"
+      ]
+    },
+    {
+      "canonical": "Nim",
+      "tier": "too_clever",
+      "detail": "Take-away heap game solved by XOR (Sprague-Grundy).",
+      "aliases": [
+        "Game of Nim"
+      ]
+    },
+    {
+      "canonical": "Knight's Tour",
+      "tier": "schooler",
+      "detail": "Sequence of knight moves visiting every square of a chessboard once.",
+      "aliases": [
+        "Knights tour"
+      ]
+    },
+    {
+      "canonical": "15 Puzzle",
+      "tier": "schooler",
+      "detail": "4x4 sliding tile puzzle; solvability depends on permutation parity.",
+      "aliases": [
+        "Fifteen puzzle"
+      ]
+    },
+    {
+      "canonical": "Tangram",
+      "tier": "schooler",
+      "detail": "7-piece Chinese dissection puzzle."
+    },
+    {
+      "canonical": "Josephus Problem",
+      "tier": "schooler",
+      "detail": "Eliminating every k-th person in a circle; classic recurrence.",
+      "aliases": [
+        "Josephus"
+      ]
+    },
+    {
+      "canonical": "Water Jug Puzzle",
+      "tier": "schooler",
+      "detail": "Measure an exact volume using two unmarked jugs (Bézout's identity).",
+      "aliases": [
+        "Die Hard water jug"
+      ]
+    },
+    {
+      "canonical": "River Crossing Puzzle",
+      "tier": "schooler",
+      "detail": "Wolf, goat, and cabbage (or missionaries and cannibals).",
+      "aliases": [
+        "Fox goose and bag of beans"
+      ]
+    },
+    {
+      "canonical": "Lights Out",
+      "tier": "rare",
+      "detail": "5x5 toggle grid solved via linear algebra over F_2."
+    },
+    {
+      "canonical": "Peg Solitaire",
+      "tier": "rare",
+      "detail": "Jump pegs on a cross-shaped board; analyzed via Klein four-group invariants."
+    },
+    {
+      "canonical": "Mutilated Chessboard Problem",
+      "tier": "rare",
+      "detail": "Remove opposite corners of an 8x8 board — impossible to tile with dominoes.",
+      "aliases": [
+        "Mutilated chessboard"
+      ]
+    },
+    {
+      "canonical": "Soma Cube",
+      "tier": "rare",
+      "detail": "Piet Hein's 7-piece 3D polycube dissection puzzle."
+    },
+    {
+      "canonical": "Hexaflexagon",
+      "tier": "deep_cut",
+      "detail": "Folded paper hexagon revealing hidden faces when flexed."
+    },
+    {
+      "canonical": "Conway's Soldiers",
+      "tier": "deep_cut",
+      "detail": "Peg-jumping into a half-plane; golden-ratio potential proves row 5 is unreachable.",
+      "aliases": [
+        "Conways soldiers"
+      ]
+    },
+    {
+      "canonical": "100 Prisoners Problem",
+      "tier": "deep_cut",
+      "detail": "Cycle-following strategy yields >31% survival rate instead of 2^{-100}.",
+      "aliases": [
+        "100 prisoners"
+      ]
+    },
+    {
+      "canonical": "Blue-Eyed Islanders",
+      "tier": "deep_cut",
+      "detail": "Common-knowledge induction puzzle on an island of logicians.",
+      "aliases": [
+        "Blue eyes puzzle",
+        "Muddy children"
+      ]
+    },
+    {
+      "canonical": "Angel Problem",
+      "tier": "krillion",
+      "detail": "Can an angel of power k escape a devil eating squares on Z^2? (Solved for k=2 in 2006).",
+      "aliases": [
+        "Angel and Devil"
+      ]
+    },
+    {
+      "canonical": "Langford Pairing",
+      "tier": "krillion",
+      "detail": "Arrange pairs 1..n so k numbers sit between the two k's.",
+      "aliases": [
+        "Langford's problem"
+      ]
+    },
+    {
+      "canonical": "Mrs. Perkins's Quilt",
+      "tier": "krillion",
+      "detail": "Dissecting an n x n square into the minimum number of smaller integer squares."
+    },
+    {
+      "canonical": "Monty Hall Problem",
+      "tier": "plankton",
+      "detail": "Three-door probability puzzle where switching doubles win probability.",
+      "aliases": [
+        "Monty Hall"
+      ]
+    },
+    {
+      "canonical": "Bulgarian Solitaire",
+      "tier": "deep_cut",
+      "detail": "Card-pile redistribution always converging to triangular partitions."
+    },
+    {
+      "canonical": "Sylver Coinage",
+      "tier": "krillion",
+      "detail": "Conway's Frobenius-coin-problem impartial game."
+    },
+    {
+      "canonical": "Wolf, Goat and Cabbage",
+      "tier": "plankton",
+      "detail": "Classic river-crossing puzzle dating to Alcuin (~800 CE).",
+      "aliases": [
+        "wolf goat cabbage"
+      ]
+    },
+    {
+      "canonical": "Missionaries and Cannibals",
+      "tier": "too_clever",
+      "detail": "Classic 3-and-3 river-crossing state-space puzzle.",
+      "aliases": [
+        "Jealous husbands"
+      ]
+    },
+    {
+      "canonical": "Magic Square",
+      "tier": "plankton",
+      "detail": "Grid of distinct numbers with equal row, column, and diagonal sums."
+    },
+    {
+      "canonical": "Conway's Game of Life",
+      "tier": "too_clever",
+      "detail": "John Conway's 1970 Turing-complete 2D cellular automaton.",
+      "aliases": [
+        "Game of Life"
+      ]
+    },
+    {
+      "canonical": "Twelve Coins Puzzle",
+      "tier": "schooler",
+      "aliases": [
+        "12 coins weighing",
+        "counterfeit coin puzzle"
+      ],
+      "detail": "Find the 1 fake coin (heavier or lighter) among 12 in just 3 balance weighings!"
+    },
+    {
+      "canonical": "Cheryl's Birthday",
+      "tier": "too_clever",
+      "aliases": [
+        "singapore math olympiad birthday",
+        "birthday problem"
+      ],
+      "detail": "Viral 2015 SASMO deduction puzzle ('July 16!')."
+    },
+    {
+      "canonical": "Knights and Knaves",
+      "tier": "too_clever",
+      "aliases": [
+        "truth-tellers and liars"
+      ],
+      "detail": "Raymond Smullyan's island of perpetual truth-tellers and perpetual liars."
+    },
+    {
+      "canonical": "Three Utilities Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "water gas electricity",
+        "k33 puzzle"
+      ],
+      "detail": "Connect 3 houses to 3 utilities without crossing lines — impossible because K_{3,3} is non-planar!"
+    },
+    {
+      "canonical": "Pentominoes",
+      "tier": "schooler",
+      "aliases": [
+        "polyominoes"
+      ],
+      "detail": "12 shapes of 5 unit squares — tile a 6×10 rectangle in 2,339 ways!"
+    },
+    {
+      "canonical": "Four Fours",
+      "tier": "too_clever",
+      "aliases": [
+        "4 fours"
+      ],
+      "detail": "Express every positive integer using exactly four 4s and standard math operations."
+    },
+    {
+      "canonical": "24 Game",
+      "tier": "plankton",
+      "aliases": [
+        "twenty-four game"
+      ],
+      "detail": "Combine four numbers with +, −, ×, ÷ to make 24 (try 3, 3, 8, 8!)."
+    },
+    {
+      "canonical": "Minesweeper",
+      "tier": "plankton",
+      "aliases": [
+        "minesweeper puzzle"
+      ],
+      "detail": "Grid logic game whose consistency problem is famously NP-complete!"
+    },
+    {
+      "canonical": "Nonogram",
+      "tier": "schooler",
+      "aliases": [
+        "picross",
+        "griddlers"
+      ],
+      "detail": "Fill grid cells from row/column run-length clues to reveal a pixel picture."
+    },
+    {
+      "canonical": "Kakuro",
+      "tier": "schooler",
+      "aliases": [
+        "cross sums"
+      ],
+      "detail": "Number crossword where each run of distinct digits 1–9 sums to a clue."
+    },
+    {
+      "canonical": "KenKen",
+      "tier": "schooler",
+      "aliases": [
+        "calcudoku"
+      ],
+      "detail": "Latin square with arithmetic cage clues."
+    },
+    {
+      "canonical": "Angel and Devil Problem",
+      "tier": "deep_cut",
+      "aliases": [
+        "conway's angel problem"
+      ],
+      "detail": "Can a power-k angel escape a devil who eats one square per turn? Solved in 2006 (yes for k ≥ 2)!"
+    },
+    {
+      "canonical": "Eternity Puzzle",
+      "tier": "krillion",
+      "aliases": [
+        "eternity ii"
+      ],
+      "detail": "209-piece polydrafter tiling puzzle with a £1,000,000 prize (solved in 2000!)."
+    },
+    {
+      "canonical": "Hat Guessing Puzzle",
+      "tier": "schooler",
+      "aliases": [
+        "prisoners and hats",
+        "hamming code hats"
+      ],
+      "detail": "Line of prisoners guessing their own hat color — parity or Hamming codes save almost everyone!"
+    },
+    {
+      "canonical": "Wolf, Goat, and Cabbage Problem",
+      "tier": "plankton",
+      "detail": "Classic Alcuin of York river-crossing puzzle (8th century)!"
+    },
+    {
+      "canonical": "Missionaries and Cannibals Problem",
+      "tier": "plankton",
+      "aliases": [
+        "jealous husbands problem"
+      ],
+      "detail": "Classic state-space graph river-crossing puzzle!"
+    },
+    {
+      "canonical": "Water Jug Problem (Die Hard 3 & 5 Gallon)",
+      "tier": "plankton",
+      "aliases": [
+        "water jug problem",
+        "water pouring puzzle"
+      ],
+      "detail": "Measure exact volumes using two coprime jugs — Bézout's Identity in disguise!"
+    },
+    {
+      "canonical": "Birthday Paradox",
+      "tier": "plankton",
+      "detail": "Just 23 people give a >50% chance that two share a birthday!"
+    },
+    {
+      "canonical": "Monkey and the Coconuts",
+      "tier": "schooler",
+      "aliases": [
+        "monkey and coconuts",
+        "the monkey and the coconuts"
+      ],
+      "detail": "Ben Ames Williams / Martin Gardner classic solved effortlessly with −4 'blue coconuts' modulo 5⁵!"
+    },
+    {
+      "canonical": "Kirkman's Schoolgirl Problem",
+      "tier": "rare",
+      "aliases": [
+        "kirkman schoolgirl problem"
+      ],
+      "detail": "15 schoolgirls walking in 5 rows of 3 for 7 days so every pair walks together exactly once!"
+    }
+  ]
+}

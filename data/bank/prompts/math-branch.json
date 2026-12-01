@@ -1,0 +1,359 @@
+{
+  "id": "math-branch",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "title": "Name a branch or subfield of mathematics",
+  "scopeNote": "Major areas and subfields of pure and applied mathematics.",
+  "placeholder": "e.g. Number Theory or Topology",
+  "matchMode": "text",
+  "sourceLabel": "Mathematics",
+  "answers": [
+    {
+      "canonical": "Algebra",
+      "tier": "plankton",
+      "detail": "Study of mathematical symbols, equations, and algebraic structures."
+    },
+    {
+      "canonical": "Geometry",
+      "tier": "plankton",
+      "detail": "Study of shapes, sizes, angles, and spaces."
+    },
+    {
+      "canonical": "Number Theory",
+      "tier": "plankton",
+      "detail": "Study of integers and prime numbers."
+    },
+    {
+      "canonical": "Combinatorics",
+      "tier": "plankton",
+      "detail": "Study of counting, arrangements, and discrete structures."
+    },
+    {
+      "canonical": "Calculus",
+      "tier": "too_clever",
+      "detail": "Study of continuous change: derivatives and integrals."
+    },
+    {
+      "canonical": "Linear Algebra",
+      "tier": "too_clever",
+      "detail": "Vector spaces, matrices, and linear transformations."
+    },
+    {
+      "canonical": "Probability",
+      "tier": "too_clever",
+      "detail": "Mathematical study of randomness and likelihood.",
+      "aliases": [
+        "Probability Theory"
+      ]
+    },
+    {
+      "canonical": "Topology",
+      "tier": "schooler",
+      "detail": "Properties of space preserved under continuous deformations."
+    },
+    {
+      "canonical": "Graph Theory",
+      "tier": "schooler",
+      "detail": "Study of vertices and edges."
+    },
+    {
+      "canonical": "Real Analysis",
+      "tier": "schooler",
+      "detail": "Rigorous study of real numbers, limits, and continuity."
+    },
+    {
+      "canonical": "Complex Analysis",
+      "tier": "schooler",
+      "detail": "Holomorphic functions, contour integration, and residues."
+    },
+    {
+      "canonical": "Group Theory",
+      "tier": "schooler",
+      "detail": "Study of symmetry and algebraic groups."
+    },
+    {
+      "canonical": "Game Theory",
+      "tier": "schooler",
+      "detail": "Mathematical models of strategic interaction."
+    },
+    {
+      "canonical": "Statistics",
+      "tier": "schooler",
+      "detail": "Collection, analysis, and inference from data."
+    },
+    {
+      "canonical": "Abstract Algebra",
+      "tier": "rare",
+      "detail": "Groups, rings, fields, and modules."
+    },
+    {
+      "canonical": "Set Theory",
+      "tier": "rare",
+      "detail": "Foundations of collections, ordinals, and cardinals."
+    },
+    {
+      "canonical": "Mathematical Logic",
+      "tier": "rare",
+      "detail": "Formal proofs, model theory, and computability.",
+      "aliases": [
+        "Logic"
+      ]
+    },
+    {
+      "canonical": "Differential Equations",
+      "tier": "rare",
+      "detail": "ODEs and PDEs modeling rates of change."
+    },
+    {
+      "canonical": "Cryptography",
+      "tier": "rare",
+      "detail": "Mathematical foundations of secure communication."
+    },
+    {
+      "canonical": "Algebraic Geometry",
+      "tier": "deep_cut",
+      "detail": "Geometry of zero sets of polynomials."
+    },
+    {
+      "canonical": "Category Theory",
+      "tier": "deep_cut",
+      "detail": "Objects, morphisms, functors, and natural transformations."
+    },
+    {
+      "canonical": "Harmonic Analysis",
+      "tier": "deep_cut",
+      "detail": "Fourier series, transforms, and representations on groups."
+    },
+    {
+      "canonical": "Ramsey Theory",
+      "tier": "deep_cut",
+      "detail": "Complete disorder is impossible: guaranteed structure in large systems."
+    },
+    {
+      "canonical": "Additive Combinatorics",
+      "tier": "krillion",
+      "detail": "Sumsets, arithmetic progressions, and structure vs randomness."
+    },
+    {
+      "canonical": "Symplectic Geometry",
+      "tier": "krillion",
+      "detail": "Even-dimensional geometry underlying Hamiltonian mechanics."
+    },
+    {
+      "canonical": "Descriptive Set Theory",
+      "tier": "krillion",
+      "detail": "Study of definable subsets of Polish spaces (Borel, analytic sets)."
+    },
+    {
+      "canonical": "Model Theory",
+      "tier": "rare",
+      "detail": "Study of mathematical structures using first-order logic."
+    },
+    {
+      "canonical": "Homological Algebra",
+      "tier": "deep_cut",
+      "detail": "Chain complexes, homology, cohomology, and derived functors."
+    },
+    {
+      "canonical": "p-adic Analysis",
+      "tier": "deep_cut",
+      "detail": "Analysis over the p-adic numbers Q_p."
+    },
+    {
+      "canonical": "Noncommutative Geometry",
+      "tier": "krillion",
+      "detail": "Alain Connes's framework extending geometry to noncommutative algebras."
+    },
+    {
+      "canonical": "Analysis",
+      "tier": "plankton",
+      "detail": "Study of limits, continuity, differentiation, integration, and infinite series."
+    },
+    {
+      "canonical": "Numerical Analysis",
+      "tier": "too_clever",
+      "detail": "Design and analysis of numerical algorithms for continuous mathematics."
+    },
+    {
+      "canonical": "Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "elementary arithmetic"
+      ],
+      "detail": "Addition, subtraction, multiplication, division, and properties of numbers."
+    },
+    {
+      "canonical": "Trigonometry",
+      "tier": "plankton",
+      "aliases": [
+        "trig"
+      ],
+      "detail": "Angles, triangles, and circular functions sin, cos, tan."
+    },
+    {
+      "canonical": "Discrete Mathematics",
+      "tier": "plankton",
+      "aliases": [
+        "discrete math"
+      ],
+      "detail": "Countable/finite math spanning logic, combinatorics, graphs, and algorithms."
+    },
+    {
+      "canonical": "Projective Geometry",
+      "tier": "too_clever",
+      "aliases": [
+        "non-euclidean geometry",
+        "hyperbolic geometry",
+        "spherical geometry"
+      ],
+      "detail": "Geometry with points at infinity where parallel lines meet — #1 modern IMO geo weapon!"
+    },
+    {
+      "canonical": "Differential Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "riemannian geometry"
+      ],
+      "detail": "Curvature of curves, surfaces, and manifolds — language of Einstein's General Relativity!"
+    },
+    {
+      "canonical": "Information Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "shannon theory"
+      ],
+      "detail": "Entropy, compression, and channel capacity (founded by Claude Shannon in 1948!)."
+    },
+    {
+      "canonical": "Optimization",
+      "tier": "plankton",
+      "aliases": [
+        "operations research",
+        "convex optimization"
+      ],
+      "detail": "Finding the best solution subject to constraints."
+    },
+    {
+      "canonical": "Dynamical Systems",
+      "tier": "too_clever",
+      "aliases": [
+        "chaos theory",
+        "ergodic theory"
+      ],
+      "detail": "Long-term behavior of iterated maps, orbits, and attractors."
+    },
+    {
+      "canonical": "Measure Theory",
+      "tier": "schooler",
+      "aliases": [
+        "lebesgue integration"
+      ],
+      "detail": "Rigorous notion of length, area, volume, and probability."
+    },
+    {
+      "canonical": "Functional Analysis",
+      "tier": "schooler",
+      "aliases": [
+        "hilbert spaces",
+        "banach spaces"
+      ],
+      "detail": "Infinite-dimensional vector spaces of functions — mathematical home of quantum mechanics!"
+    },
+    {
+      "canonical": "Representation Theory",
+      "tier": "rare",
+      "aliases": [
+        "character theory"
+      ],
+      "detail": "Studying abstract groups by realizing their elements as matrices!"
+    },
+    {
+      "canonical": "Knot Theory",
+      "tier": "too_clever",
+      "aliases": [
+        "low-dimensional topology"
+      ],
+      "detail": "Classifying tangled 1D loops in 3D space via invariants like the Jones Polynomial!"
+    },
+    {
+      "canonical": "Arithmetic Geometry",
+      "tier": "krillion",
+      "aliases": [
+        "diophantine geometry",
+        "langlands program"
+      ],
+      "detail": "Applying algebraic geometry to solve Diophantine equations (Faltings's Theorem & Wiles's proof of FLT!)!"
+    },
+    {
+      "canonical": "Extremal Combinatorics",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Turán, Erdős–Ko–Rado, and Ramsey-type bounds on how large a discrete structure can be!"
+    },
+    {
+      "canonical": "Algebraic Combinatorics",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Symmetric functions, Young tableaux, matroids, and linear-algebra methods in counting!"
+    },
+    {
+      "canonical": "Geometric Group Theory",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Studying finitely generated groups via Cayley graphs, word metrics, and Gromov hyperbolicity!"
+    },
+    {
+      "canonical": "Discrete Geometry",
+      "tier": "schooler",
+      "aliases": [
+        "combinatorial geometry"
+      ],
+      "detail": "Convex polytopes, Sylvester–Gallai, Szemerédi–Trotter, and Helly-type incidence theorems!"
+    },
+    {
+      "canonical": "Operator Theory",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Spectral theory of linear operators on Hilbert and Banach spaces!"
+    },
+    {
+      "canonical": "Analytic Number Theory",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "Uses complex analysis, ζ(s), and sieve methods to study primes and arithmetic functions!"
+    },
+    {
+      "canonical": "Probabilistic Combinatorics",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Erdős's probabilistic method, random graphs G(n, p), and threshold phenomena!"
+    },
+    {
+      "canonical": "Analytic Combinatorics",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Flajolet–Sedgewick singularity analysis of generating functions for exact asymptotics!"
+    },
+    {
+      "canonical": "Spectral Graph Theory",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Links adjacency/Laplacian eigenvalues to expanders, cuts, and random-walk mixing!"
+    },
+    {
+      "canonical": "Arithmetic Combinatorics (Additive Combinatorics)",
+      "tier": "schooler",
+      "aliases": [
+        "arithmetic combinatorics",
+        "additive combinatorics"
+      ],
+      "detail": "Sumsets, Roth/Szemerédi progressions, Freiman's theorem, and Green–Tao!"
+    },
+    {
+      "canonical": "Diophantine Approximation",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "How closely irrational numbers can be approximated by rationals (Dirichlet, Hurwitz, Roth, Continued Fractions)!"
+    }
+  ]
+}

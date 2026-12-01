@@ -1,0 +1,471 @@
+{
+  "id": "named-olympiad-nt-technique",
+  "pack": "theorems",
+  "dailySlot": "theory",
+  "title": "Name an olympiad number theory technique or tool",
+  "scopeNote": "Go-to olympiad NT tools (modular arithmetic, FLT, CRT, LTE, Vieta jumping, infinite descent, order mod n, quadratic reciprocity, Zsigmondy, p-adic valuation, etc.).",
+  "placeholder": "e.g. Lifting the exponent or Infinite descent",
+  "matchMode": "text",
+  "sourceLabel": "Olympiad Number Theory",
+  "answers": [
+    {
+      "canonical": "Modular Arithmetic",
+      "tier": "plankton",
+      "detail": "Working with remainders modulo m (especially mod 2, 3, 4, 8, 9).",
+      "aliases": [
+        "Mods",
+        "Congruences"
+      ]
+    },
+    {
+      "canonical": "Prime Factorization",
+      "tier": "plankton",
+      "detail": "Unique decomposition into prime powers (Fundamental Theorem of Arithmetic).",
+      "aliases": []
+    },
+    {
+      "canonical": "Euclidean Algorithm",
+      "tier": "plankton",
+      "detail": "gcd(a, b) = gcd(b, a mod b).",
+      "aliases": []
+    },
+    {
+      "canonical": "Parity",
+      "tier": "plankton",
+      "detail": "Even/odd analysis mod 2.",
+      "aliases": []
+    },
+    {
+      "canonical": "Fermat's Little Theorem",
+      "tier": "too_clever",
+      "detail": "a^{p-1} ≡ 1 (mod p) for prime p not dividing a.",
+      "aliases": [
+        "FLT"
+      ]
+    },
+    {
+      "canonical": "Chinese Remainder Theorem",
+      "tier": "too_clever",
+      "detail": "Solving simultaneous congruences with pairwise coprime moduli.",
+      "aliases": [
+        "CRT"
+      ]
+    },
+    {
+      "canonical": "Infinite Descent",
+      "tier": "too_clever",
+      "detail": "Fermat's minimal-solution contradiction method.",
+      "aliases": []
+    },
+    {
+      "canonical": "Bounding",
+      "tier": "too_clever",
+      "detail": "Squeezing an integer between two consecutive squares/powers.",
+      "aliases": [
+        "Squeezing"
+      ]
+    },
+    {
+      "canonical": "Lifting the Exponent",
+      "tier": "schooler",
+      "detail": "LTE lemma computing v_p(x^n +- y^n) cleanly.",
+      "aliases": [
+        "LTE",
+        "LTE lemma"
+      ]
+    },
+    {
+      "canonical": "Euler's Totient Theorem",
+      "tier": "schooler",
+      "detail": "a^{phi(n)} ≡ 1 (mod n) for gcd(a, n) = 1.",
+      "aliases": [
+        "Euler's theorem"
+      ]
+    },
+    {
+      "canonical": "Vieta Jumping",
+      "tier": "schooler",
+      "detail": "Generating a smaller solution to a quadratic Diophantine equation via Vieta's formulas.",
+      "aliases": []
+    },
+    {
+      "canonical": "Order of an Element",
+      "tier": "schooler",
+      "detail": "Smallest k > 0 with a^k ≡ 1 (mod n); divides any exponent m with a^m ≡ 1.",
+      "aliases": [
+        "Multiplicative order",
+        "Orders",
+        "Order mod n",
+        "Order mod p"
+      ]
+    },
+    {
+      "canonical": "p-adic Valuation",
+      "tier": "schooler",
+      "detail": "Tracking v_p(n), the highest power of prime p dividing n.",
+      "aliases": [
+        "Valuation",
+        "v_p"
+      ]
+    },
+    {
+      "canonical": "Bézout's Identity",
+      "tier": "schooler",
+      "detail": "ax + by = gcd(a, b) has integer solutions.",
+      "aliases": []
+    },
+    {
+      "canonical": "Legendre's Formula",
+      "tier": "schooler",
+      "detail": "v_p(n!) = sum floor(n / p^k).",
+      "aliases": []
+    },
+    {
+      "canonical": "Quadratic Reciprocity",
+      "tier": "rare",
+      "detail": "Law relating Legendre symbols (p/q) and (q/p) for odd primes.",
+      "aliases": [
+        "QR"
+      ]
+    },
+    {
+      "canonical": "Primitive Roots",
+      "tier": "rare",
+      "detail": "Generators of (Z/pZ)* turning multiplication into addition mod p - 1.",
+      "aliases": [
+        "Primitive root"
+      ]
+    },
+    {
+      "canonical": "Wilson's Theorem",
+      "tier": "rare",
+      "detail": "(p - 1)! ≡ -1 (mod p) iff p is prime.",
+      "aliases": []
+    },
+    {
+      "canonical": "Zsigmondy's Theorem",
+      "tier": "rare",
+      "detail": "Existence of a primitive prime divisor of a^n - b^n (except 2^6 - 1 and n=2 powers of 2).",
+      "aliases": [
+        "Zsigmondy"
+      ]
+    },
+    {
+      "canonical": "Hensel's Lemma",
+      "tier": "rare",
+      "detail": "Lifting a polynomial root mod p to mod p^k.",
+      "aliases": []
+    },
+    {
+      "canonical": "Lucas's Theorem",
+      "tier": "deep_cut",
+      "detail": "C(m, n) mod p from base-p digit expansions.",
+      "aliases": []
+    },
+    {
+      "canonical": "Thue's Lemma",
+      "tier": "deep_cut",
+      "detail": "Pigeonhole existence of small x, y with ax ≡ +-y (mod m) and |x|, |y| <= sqrt(m).",
+      "aliases": []
+    },
+    {
+      "canonical": "Pell Equation",
+      "tier": "deep_cut",
+      "detail": "x^2 - Dy^2 = 1 solved via continued fractions, giving infinitely many solutions.",
+      "aliases": []
+    },
+    {
+      "canonical": "Cyclotomic Polynomials",
+      "tier": "deep_cut",
+      "detail": "Factoring x^n - 1 = prod Phi_d(x) and prime divisors of Phi_n(a) being 1 mod n.",
+      "aliases": []
+    },
+    {
+      "canonical": "Kummer's Theorem",
+      "tier": "krillion",
+      "detail": "v_p(C(m+n, m)) equals the number of carries adding m and n in base p.",
+      "aliases": []
+    },
+    {
+      "canonical": "Dirichlet's Theorem on Primes",
+      "tier": "krillion",
+      "detail": "Infinitely many primes in any coprime arithmetic progression a + kd.",
+      "aliases": []
+    },
+    {
+      "canonical": "Chebotarev Density Theorem",
+      "tier": "krillion",
+      "detail": "Analytic generalization of Frobenius / primes splitting in polynomial extensions.",
+      "aliases": []
+    },
+    {
+      "canonical": "Divisibility",
+      "tier": "plankton",
+      "detail": "Basic divisibility rules and factor analysis.",
+      "aliases": []
+    },
+    {
+      "canonical": "Greatest Common Divisor",
+      "tier": "plankton",
+      "detail": "gcd(a, b) properties and coprimality reductions.",
+      "aliases": [
+        "GCD"
+      ]
+    },
+    {
+      "canonical": "Order Modulo n",
+      "tier": "schooler",
+      "aliases": [
+        "multiplicative order",
+        "order of an element",
+        "ord_n"
+      ],
+      "detail": "Using ord_n(a) | k whenever a^k ≡ 1 (mod n)."
+    },
+    {
+      "canonical": "Modular Reduction",
+      "tier": "plankton",
+      "aliases": [
+        "check mod 3",
+        "check mod 4",
+        "check mod 8",
+        "take mod p"
+      ],
+      "detail": "Test mod 3, 4, 8, or a smart prime p to kill Diophantine equations in two lines!"
+    },
+    {
+      "canonical": "Parity Argument",
+      "tier": "plankton",
+      "aliases": [
+        "check mod 2",
+        "even and odd"
+      ],
+      "detail": "Compare even vs odd sides to eliminate half of all cases immediately."
+    },
+    {
+      "canonical": "Factor Both Sides",
+      "tier": "plankton",
+      "aliases": [
+        "factorization",
+        "simon's favorite factoring trick"
+      ],
+      "detail": "Rewrite as A · B = C so A and B must be divisors of C!"
+    },
+    {
+      "canonical": "Size Bounding",
+      "tier": "plankton",
+      "aliases": [
+        "sandwiching between consecutive squares"
+      ],
+      "detail": "Trap an expression strictly between k² and (k+1)² so it can NEVER be a perfect square!"
+    },
+    {
+      "canonical": "Order Bounding",
+      "tier": "schooler",
+      "aliases": [
+        "ord_p(a)"
+      ],
+      "detail": "If p | a^n − 1, then ord_p(a) divides BOTH n and p − 1 (classic IMO P3/P6 opener!)!"
+    },
+    {
+      "canonical": "Smallest Prime Factor",
+      "tier": "too_clever",
+      "aliases": [
+        "take smallest prime divisor",
+        "minimal prime factor"
+      ],
+      "detail": "Pick the SMALLEST prime p dividing n so gcd(n, p − 1) is forced tiny!"
+    },
+    {
+      "canonical": "Chinese Remainder Construction",
+      "tier": "too_clever",
+      "aliases": [
+        "crt construction",
+        "build with crt"
+      ],
+      "detail": "Construct numbers with prescribed prime factors at k consecutive shifts using CRT!"
+    },
+    {
+      "canonical": "Quadratic Residues",
+      "tier": "too_clever",
+      "aliases": [
+        "legendre symbol"
+      ],
+      "detail": "Prove a prime p | x² + d must satisfy (−d / p) = +1!"
+    },
+    {
+      "canonical": "GCD Reduction",
+      "tier": "plankton",
+      "aliases": [
+        "divide out the gcd",
+        "coprime reduction"
+      ],
+      "detail": "Write a = d a', b = d b' with gcd(a', b') = 1 so coprime factors of a power are powers themselves!"
+    },
+    {
+      "canonical": "Pell's Equation",
+      "tier": "schooler",
+      "aliases": [
+        "x^2 - d y^2 = 1"
+      ],
+      "detail": "Generates infinitely many integer solutions to x² − D y² = 1 from one fundamental unit!"
+    },
+    {
+      "canonical": "Gaussian Integers",
+      "tier": "schooler",
+      "aliases": [
+        "factor in z[i]"
+      ],
+      "detail": "Factor x² + y² = (x + yi)(x − yi) in Z[i] to solve sums-of-two-squares Diophantines!"
+    },
+    {
+      "canonical": "Bertrand's Postulate",
+      "tier": "too_clever",
+      "aliases": [
+        "prime between n and 2n"
+      ],
+      "detail": "There is ALWAYS a prime strictly between n and 2n for every n > 1 — kills factorial equations!"
+    },
+    {
+      "canonical": "Sophie Germain Factoring",
+      "tier": "too_clever",
+      "aliases": [
+        "a^4 + 4b^4"
+      ],
+      "detail": "Factors n^4 + 4 into two factors > 1 for every n > 1!"
+    },
+    {
+      "canonical": "Schur's Theorem (Prime Divisors)",
+      "tier": "schooler",
+      "aliases": [
+        "infinitely many prime divisors of polynomial"
+      ],
+      "detail": "Every nonconstant integer polynomial P(x) has infinitely many distinct prime divisors!"
+    },
+    {
+      "canonical": "Kobayashi's Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "prime divisors of shifted sequence"
+      ],
+      "detail": "If P(n) has only finitely many prime factors, then P(n) + c (c ≠ 0) has INFINITELY many!"
+    },
+    {
+      "canonical": "Mihăilescu / Catalan's Theorem",
+      "tier": "deep_cut",
+      "aliases": [
+        "x^a - y^b = 1"
+      ],
+      "detail": "The ONLY consecutive perfect powers are 8 = 2³ and 9 = 3²!"
+    },
+    {
+      "canonical": "Frobenius Coin Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "chicken mcnugget theorem",
+        "ab - a - b"
+      ],
+      "detail": "Largest integer NOT representable as ax + by (x, y ≥ 0, gcd(a,b)=1) is ab − a − b!"
+    },
+    {
+      "canonical": "Chebotarev / Frobenius Density",
+      "tier": "krillion",
+      "aliases": [
+        "splitting primes density"
+      ],
+      "detail": "Deep algebraic NT hammer governing the density of primes modulo which a polynomial splits completely!"
+    },
+    {
+      "canonical": "Order Modulo p",
+      "tier": "too_clever",
+      "aliases": [
+        "order"
+      ],
+      "detail": "Smallest k ≥ 1 with a^k ≡ 1 (mod m) — MUST divide every exponent n with a^n ≡ 1 (mod m)!"
+    },
+    {
+      "canonical": "Bounding Between Squares",
+      "tier": "plankton",
+      "aliases": [
+        "squeeze between squares"
+      ],
+      "detail": "Show k² < f(n) < (k + 1)² for all large n so only finitely many small cases remain!"
+    },
+    {
+      "canonical": "Möbius Inversion",
+      "tier": "schooler",
+      "aliases": [
+        "mobius inversion",
+        "mu(n)"
+      ],
+      "detail": "Inverts divisor sums g(n) = ∑_{d|n} f(d) back to f(n) = ∑_{d|n} μ(d) g(n/d)!"
+    },
+    {
+      "canonical": "Dirichlet's Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "primes in arithmetic progression"
+      ],
+      "detail": "Infinitely many primes of the form an + b whenever gcd(a, b) = 1!"
+    },
+    {
+      "canonical": "Wolstenholme's Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "c(2p-1, p-1) = 1 mod p^3"
+      ],
+      "detail": "For every prime p ≥ 5, the numerator of H_{p−1} = 1 + 1/2 + … + 1/(p−1) is divisible by p²!"
+    },
+    {
+      "canonical": "Fundamental Theorem of Arithmetic",
+      "tier": "plankton",
+      "aliases": [
+        "unique prime factorization"
+      ],
+      "detail": "Every integer > 1 factors uniquely into primes."
+    },
+    {
+      "canonical": "Lifting the Exponent Lemma",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "v_p(x^n − y^n) = v_p(x − y) + v_p(n) for odd prime p | x − y — #1 olympiad NT hammer!"
+    },
+    {
+      "canonical": "Fermat's Two-Square Theorem",
+      "tier": "too_clever",
+      "aliases": [
+        "sum of two squares theorem",
+        "x^2 + y^2 mod p"
+      ],
+      "detail": "p | a² + b² with p ≡ 3 (mod 4) forces p | a and p | b!"
+    },
+    {
+      "canonical": "Schur's Theorem (Primes)",
+      "tier": "rare",
+      "aliases": [
+        "infinitely many prime divisors of a polynomial"
+      ],
+      "detail": "Every nonconstant integer polynomial P(x) has infinitely many prime divisors across P(Z)!"
+    },
+    {
+      "canonical": "Sophie Germain Identity",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "a⁴ + 4b⁴ = (a² − 2ab + 2b²)(a² + 2ab + 2b²)."
+    },
+    {
+      "canonical": "Primitive Root Modulo n",
+      "tier": "too_clever",
+      "aliases": [
+        "primitive root",
+        "primitive roots"
+      ],
+      "detail": "Generator g of (ℤ/pℤ)* turning multiplicative congruences into additive exponent congruences!"
+    }
+  ],
+  "stripSuffixes": [
+    "theorem",
+    "lemma",
+    "identity"
+  ]
+}

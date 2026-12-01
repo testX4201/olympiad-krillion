@@ -1,0 +1,121 @@
+[
+  {
+    "canonical": "Silent S in MOSP",
+    "tier": "schooler",
+    "aliases": [
+      "mosp",
+      "silent s"
+    ],
+    "detail": "For years the official name was MOSP, but everyone pronounced it MOP until MAA officially dropped the S in 2017.",
+    "source": "https://web.evanchen.cc/mop.html"
+  },
+  {
+    "canonical": "TSTST",
+    "tier": "plankton",
+    "aliases": [
+      "team selection test selection test"
+    ],
+    "detail": "The real official name of the Team Selection Test Selection Test at the end of MOP.",
+    "source": "https://web.evanchen.cc/faq-rules.html"
+  },
+  {
+    "canonical": "OTIS Diamonds",
+    "tier": "too_clever",
+    "aliases": [
+      "diamonds",
+      "otis easter eggs"
+    ],
+    "detail": "Hidden Easter eggs scattered across Evan Chen's OTIS web platform and handouts.",
+    "source": "https://blog.evanchen.cc/otis/"
+  },
+  {
+    "canonical": "Hogwarts Houses for Subjects",
+    "tier": "rare",
+    "aliases": [
+      "slytherin geo",
+      "hufflepuff algebra",
+      "ravenclaw nt",
+      "gryffindor combo"
+    ],
+    "detail": "Evan Chen's subject-to-Hogwarts mapping: Algebra=Hufflepuff, Combo=Gryffindor, Geo=Slytherin, NT=Ravenclaw.",
+    "source": "https://web.evanchen.cc/olympiad.html"
+  },
+  {
+    "canonical": "MOP T-shirt",
+    "tier": "schooler",
+    "aliases": [
+      "black on grey",
+      "mop shirt"
+    ],
+    "detail": "Traditionally black ink on a grey shirt with every MOPper's signature printed on the back.",
+    "source": "https://web.evanchen.cc/mop.html"
+  },
+  {
+    "canonical": "Dummy Unit",
+    "tier": "rare",
+    "aliases": [
+      "otis dummy unit"
+    ],
+    "detail": "Position 0 in the OTIS catalog — a blank test unit that 800+ students unlock anyway.",
+    "source": "https://catalog.evanchen.cc/M/dummy/"
+  },
+  {
+    "canonical": "Evan Is Old Point",
+    "tier": "deep_cut",
+    "aliases": [
+      "evan is old"
+    ],
+    "detail": "Tongue-in-cheek nickname in Evan Chen's 'Lemmas in AoPS Geometry' handout.",
+    "source": "https://web.evanchen.cc/handouts/GeoSlang/GeoSlang.pdf"
+  },
+  {
+    "canonical": "Fact 5 filename",
+    "tier": "schooler",
+    "aliases": [
+      "fact5.pdf",
+      "fact 5"
+    ],
+    "detail": "The Incenter/Excenter Lemma is called 'Fact 5' solely because Evan Chen named the PDF Fact5.pdf.",
+    "source": "https://web.evanchen.cc/handouts/GeoSlang/GeoSlang.pdf"
+  },
+  {
+    "canonical": "Left as an exercise",
+    "tier": "plankton",
+    "aliases": [
+      "trivial by inspection",
+      "reader can check"
+    ],
+    "detail": "Classic math textbook/handout cop-out mocked across olympiad blogs.",
+    "source": "https://blog.evanchen.cc/otis/"
+  },
+  {
+    "canonical": "ELMO backronym",
+    "tier": "too_clever",
+    "aliases": [
+      "elmo acronym",
+      "experimental lincoln math olympiad"
+    ],
+    "detail": "Every year's returning MOPpers invent a new ridiculous backronym for ELMO.",
+    "source": "https://artofproblemsolving.com/wiki/index.php/ELMO"
+  },
+  {
+    "canonical": "Discord MOP",
+    "tier": "schooler",
+    "aliases": [
+      "online mop",
+      "mop 2020",
+      "mop 2021"
+    ],
+    "detail": "In 2020 and 2021, MOP ran entirely on Discord with virtual puzzle hunts and mock coordinations.",
+    "source": "https://web.evanchen.cc/mop.html"
+  },
+  {
+    "canonical": "Assistant Academic Director",
+    "tier": "deep_cut",
+    "aliases": [
+      "no academic director"
+    ],
+    "detail": "Evan Chen's MOP title was 'Assistant Academic Director' even though there was no Academic Director.",
+    "source": "https://web.evanchen.cc/mop.html"
+  }
+]

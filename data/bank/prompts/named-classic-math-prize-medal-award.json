@@ -1,0 +1,288 @@
+{
+  "id": "named-classic-math-prize-medal-award",
+  "title": "Name a prestigious mathematics prize, medal, or competition award worldwide",
+  "scopeNote": "Top math & contest honors (e.g. Fields Medal, Abel Prize, Wolf Prize, Breakthrough Prize, Millennium Prize, Turing Award, Gödel Prize, Putnam Fellow, IMO Gold Medal, Clay Olympiad Scholar, Ramanujan Prize).",
+  "placeholder": "e.g. Fields Medal, Abel Prize, Wolf Prize, Turing Award, Putnam Fellow, IMO Gold Medal, Ramanujan Prize...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Fields Medal",
+      "tier": "plankton",
+      "aliases": [
+        "fields prize"
+      ],
+      "detail": "Awarded every 4 years at the ICM to mathematicians under 40 — Terence Tao, Maryam Mirzakhani, Peter Scholze, June Huh!"
+    },
+    {
+      "canonical": "Abel Prize",
+      "tier": "plankton",
+      "aliases": [
+        "norwegian abel prize"
+      ],
+      "detail": "Annual lifetime-achievement 'Nobel Prize of Mathematics' awarded by the King of Norway!"
+    },
+    {
+      "canonical": "Wolf Prize in Mathematics",
+      "tier": "plankton",
+      "aliases": [
+        "wolf prize"
+      ],
+      "detail": "Prestigious Israeli prize often predicting future Abel winners — Paul Erdős, Andrew Wiles, Terence Tao!"
+    },
+    {
+      "canonical": "Breakthrough Prize in Mathematics",
+      "tier": "plankton",
+      "aliases": [
+        "breakthrough prize"
+      ],
+      "detail": "$3 million prize founded in 2013 — largest cash award in pure mathematics!"
+    },
+    {
+      "canonical": "Clay Millennium Prize",
+      "tier": "plankton",
+      "aliases": [
+        "millennium prize",
+        "millennium prize problems"
+      ],
+      "detail": "$1 million each for 7 legendary problems — only Grigori Perelman solved one (Poincaré Conjecture) and declined the cash!"
+    },
+    {
+      "canonical": "Turing Award",
+      "tier": "plankton",
+      "aliases": [
+        "acm turing award"
+      ],
+      "detail": "'Nobel Prize of Computer Science' — Donald Knuth, Alan Kay, Adi Shamir, Avi Wigderson!"
+    },
+    {
+      "canonical": "Gödel Prize",
+      "tier": "too_clever",
+      "aliases": [
+        "godel prize"
+      ],
+      "detail": "Top prize for outstanding papers in theoretical computer science!"
+    },
+    {
+      "canonical": "IMU Abacus Medal",
+      "tier": "schooler",
+      "aliases": [
+        "nevanlinna prize",
+        "rolf nevanlinna prize"
+      ],
+      "detail": "ICM's under-40 medal for mathematical aspects of information science (renamed from Nevanlinna Prize in 2022)!"
+    },
+    {
+      "canonical": "Chern Medal",
+      "tier": "too_clever",
+      "aliases": [
+        "chern medal award"
+      ],
+      "detail": "Lifetime achievement medal awarded every 4 years at the ICM!"
+    },
+    {
+      "canonical": "Gauss Prize",
+      "tier": "too_clever",
+      "aliases": [
+        "carl friedrich gauss prize"
+      ],
+      "detail": "ICM's flagship medal for mathematical breakthroughs with massive real-world impact!"
+    },
+    {
+      "canonical": "Shaw Prize in Mathematical Sciences",
+      "tier": "too_clever",
+      "aliases": [
+        "shaw prize"
+      ],
+      "detail": "$1.2 million Hong Kong 'Nobel of the East' for mathematics!"
+    },
+    {
+      "canonical": "Crafoord Prize",
+      "tier": "schooler",
+      "aliases": [
+        "crafoord prize in mathematics"
+      ],
+      "detail": "Royal Swedish Academy prize explicitly created to fill gaps left by the Nobel Prizes!"
+    },
+    {
+      "canonical": "Putnam Fellow",
+      "tier": "plankton",
+      "aliases": [
+        "putnam fellowship"
+      ],
+      "detail": "Top 5 individual scorers on the grueling 12-problem William Lowell Putnam Mathematical Competition!"
+    },
+    {
+      "canonical": "Elizabeth Lowell Putnam Prize",
+      "tier": "too_clever",
+      "aliases": [
+        "elizabeth lowell putnam"
+      ],
+      "detail": "Prestigious prize for top female scorers on the Putnam Exam!"
+    },
+    {
+      "canonical": "IMO Gold Medal",
+      "tier": "plankton",
+      "aliases": [
+        "imo silver medal",
+        "imo bronze medal",
+        "imo medal"
+      ],
+      "detail": "Top ~1/12 of all contestants at the International Mathematical Olympiad!"
+    },
+    {
+      "canonical": "IMO Perfect Score",
+      "tier": "plankton",
+      "aliases": [
+        "42/42",
+        "imo 42"
+      ],
+      "detail": "Flawless 42 out of 42 across all 6 IMO problems!"
+    },
+    {
+      "canonical": "IMO Honorable Mention",
+      "tier": "plankton",
+      "aliases": [
+        "imo hm"
+      ],
+      "detail": "Awarded to any non-medalist who earns a perfect 7/7 on at least one IMO problem!"
+    },
+    {
+      "canonical": "USAMO Winner",
+      "tier": "plankton",
+      "aliases": [
+        "usamo gold",
+        "usamo honor roll"
+      ],
+      "detail": "Top 12 scorers on the USA Mathematical Olympiad (honored at the US State Department!)!"
+    },
+    {
+      "canonical": "Clay Olympiad Scholar Award",
+      "tier": "too_clever",
+      "aliases": [
+        "clay olympiad scholar",
+        "most creative usamo solution"
+      ],
+      "detail": "Awarded for the single most creative and original proof on the USAMO/USAJMO!"
+    },
+    {
+      "canonical": "Ramanujan Prize",
+      "tier": "plankton",
+      "aliases": [
+        "sastra ramanujan prize",
+        "ictp ramanujan prize"
+      ],
+      "detail": "SASTRA prize for mathematicians aged ≤ 32 (Ramanujan's lifespan!) and ICTP prize for developing countries!"
+    },
+    {
+      "canonical": "Steele Prize",
+      "tier": "too_clever",
+      "aliases": [
+        "leroy p. steele prize"
+      ],
+      "detail": "AMS's premier triple honor: Lifetime Achievement, Seminal Contribution, and Mathematical Exposition!"
+    },
+    {
+      "canonical": "Cole Prize",
+      "tier": "schooler",
+      "aliases": [
+        "frank nelson cole prize"
+      ],
+      "detail": "AMS's historic twin prizes in Algebra and Number Theory (won by Yitang Zhang & James Maynard!)!"
+    },
+    {
+      "canonical": "Bôcher Memorial Prize",
+      "tier": "schooler",
+      "aliases": [
+        "bocher prize"
+      ],
+      "detail": "AMS's oldest prize (1923), honoring breakthroughs in mathematical analysis!"
+    },
+    {
+      "canonical": "Veblen Prize",
+      "tier": "schooler",
+      "aliases": [
+        "oswald veblen prize"
+      ],
+      "detail": "AMS's top honor in geometry and topology!"
+    },
+    {
+      "canonical": "Fulkerson Prize",
+      "tier": "schooler",
+      "aliases": [
+        "discrete math fulkerson prize"
+      ],
+      "detail": "Premier award for landmark papers in discrete mathematics and combinatorics!"
+    },
+    {
+      "canonical": "Maryam Mirzakhani Prize",
+      "tier": "too_clever",
+      "aliases": [
+        "mirzakhani new frontiers prize",
+        "nas mirzakhani prize"
+      ],
+      "detail": "Honoring the first woman Fields Medalist — celebrates rising women mathematicians and major NAS achievements!"
+    },
+    {
+      "canonical": "Morgan Prize",
+      "tier": "too_clever",
+      "aliases": [
+        "ams-maa-siam morgan prize"
+      ],
+      "detail": "Top North American award for outstanding undergraduate mathematics research!"
+    },
+    {
+      "canonical": "B. H. Neumann Award",
+      "tier": "rare",
+      "aliases": [
+        "bh neumann award"
+      ],
+      "detail": "Australian Mathematics Trust's prestigious honor for enriching Australian olympiad mathematics!"
+    },
+    {
+      "canonical": "Paul Erdős Award",
+      "tier": "rare",
+      "aliases": [
+        "wfnmc erdos award"
+      ],
+      "detail": "World Federation of National Mathematics Competitions award for legendary olympiad problem-writers & coaches!"
+    },
+    {
+      "canonical": "Salem Prize",
+      "tier": "deep_cut",
+      "aliases": [
+        "raphael salem prize"
+      ],
+      "detail": "Uncanny Fields-Medal predictor awarded to young analysts in Fourier analysis (Tao, Bourgain, Smirnov, Guth)!"
+    },
+    {
+      "canonical": "EMS Prize",
+      "tier": "schooler",
+      "aliases": [
+        "european mathematical society prize"
+      ],
+      "detail": "10 quadrennial prizes for Europe's brightest young mathematicians under 35!"
+    },
+    {
+      "canonical": "Rollo Davidson Prize",
+      "tier": "krillion",
+      "aliases": [
+        "cambridge probability prize"
+      ],
+      "detail": "Prestigious early-career Cambridge award for breakthroughs in probability theory!"
+    },
+    {
+      "canonical": "Clay Research Award",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Annual Clay Mathematics Institute award honoring major breakthroughs (Wiles, Tao, Scholze, Maynard)!"
+    },
+    {
+      "canonical": "Ostrowski Prize",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Biennial Swiss prize for outstanding achievements in pure and numerical mathematics!"
+    }
+  ]
+}

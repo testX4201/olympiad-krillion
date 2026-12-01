@@ -1,0 +1,82 @@
+{
+  "id": "num-kaprekar",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "title": "Name a Kaprekar number",
+  "scopeNote": "A positive integer n whose square can be split into two parts (right part > 0) summing to n (1, 9, 45, 55, 99, 297, 703, 999, ...).",
+  "placeholder": "e.g. 45 or 297",
+  "matchMode": "number",
+  "rule": "kaprekar",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "<= 55",
+    "too_clever": "56..99",
+    "schooler": "100..999",
+    "rare": "1000..9999",
+    "deep_cut": "10000..100000",
+    "krillion": "> 100000"
+  },
+  "sourceLabel": "Number Theory (verified live)",
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "detail": "1^2 = 1"
+    },
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "detail": "9^2 = 81, 8+1=9"
+    },
+    {
+      "canonical": "45",
+      "tier": "plankton",
+      "detail": "45^2 = 2025, 20+25=45"
+    },
+    {
+      "canonical": "55",
+      "tier": "plankton",
+      "detail": "55^2 = 3025, 30+25=55"
+    },
+    {
+      "canonical": "99",
+      "tier": "too_clever",
+      "detail": "99^2 = 9801, 98+01=99"
+    },
+    {
+      "canonical": "297",
+      "tier": "schooler",
+      "detail": "297^2 = 88209, 88+209=297"
+    },
+    {
+      "canonical": "703",
+      "tier": "schooler",
+      "detail": "703^2 = 494209, 494+209=703"
+    },
+    {
+      "canonical": "999",
+      "tier": "schooler",
+      "detail": "999^2 = 998001"
+    },
+    {
+      "canonical": "2223",
+      "tier": "rare",
+      "detail": "2223^2 = 4941729"
+    },
+    {
+      "canonical": "4950",
+      "tier": "rare",
+      "detail": "4950^2 = 24502500"
+    },
+    {
+      "canonical": "99999",
+      "tier": "deep_cut",
+      "detail": "99999^2"
+    },
+    {
+      "canonical": "999999",
+      "tier": "krillion",
+      "detail": "999999^2"
+    }
+  ]
+}

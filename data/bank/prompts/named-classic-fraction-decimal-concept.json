@@ -1,0 +1,289 @@
+{
+  "id": "named-classic-fraction-decimal-concept",
+  "title": "Name a classic concept involving fractions, decimals, or rational numbers",
+  "scopeNote": "Core fraction & decimal ideas (e.g. Proper Fraction, Improper Fraction, Mixed Number, Unit Fraction, Lowest Terms, Reciprocal, Repeating Decimal, Egyptian Fraction, Continued Fraction, Farey Sequence).",
+  "placeholder": "e.g. Proper Fraction, Unit Fraction, Reciprocal, Repeating Decimal, Continued Fraction...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Proper Fraction",
+      "tier": "plankton",
+      "aliases": [
+        "improper fraction"
+      ],
+      "detail": "Numerator strictly smaller than denominator (or ≥ denominator for improper!)."
+    },
+    {
+      "canonical": "Mixed Number",
+      "tier": "plankton",
+      "aliases": [
+        "mixed fraction"
+      ],
+      "detail": "Integer part plus proper fraction (e.g. 2 1/3 = 7/3)."
+    },
+    {
+      "canonical": "Unit Fraction",
+      "tier": "plankton",
+      "aliases": [
+        "1/n"
+      ],
+      "detail": "Fraction with numerator 1 (1/2, 1/3, 1/4, …)."
+    },
+    {
+      "canonical": "Lowest Terms",
+      "tier": "plankton",
+      "aliases": [
+        "reduced fraction",
+        "irreducible fraction",
+        "simplest form"
+      ],
+      "detail": "p/q with gcd(p, q) = 1."
+    },
+    {
+      "canonical": "Common Denominator",
+      "tier": "plankton",
+      "aliases": [
+        "lcd",
+        "least common denominator"
+      ],
+      "detail": "Shared multiple of denominators needed to add or subtract fractions."
+    },
+    {
+      "canonical": "Reciprocal",
+      "tier": "plankton",
+      "aliases": [
+        "multiplicative inverse",
+        "flip a fraction"
+      ],
+      "detail": "b/a is the reciprocal of a/b (product equals 1!)."
+    },
+    {
+      "canonical": "Equivalent Fractions",
+      "tier": "plankton",
+      "aliases": [
+        "equal fractions"
+      ],
+      "detail": "Different representations of the exact same rational number (2/4 = 3/6 = 1/2)."
+    },
+    {
+      "canonical": "Repeating Decimal",
+      "tier": "plankton",
+      "aliases": [
+        "recurring decimal",
+        "0.999... = 1"
+      ],
+      "detail": "Decimal expansion that eventually loops forever — characterizes ALL rational numbers!"
+    },
+    {
+      "canonical": "Terminating Decimal",
+      "tier": "plankton",
+      "aliases": [
+        "finite decimal"
+      ],
+      "detail": "Occurs iff the reduced denominator has ONLY prime factors 2 and 5!"
+    },
+    {
+      "canonical": "Non-Repeating Decimal",
+      "tier": "plankton",
+      "aliases": [
+        "irrational decimal"
+      ],
+      "detail": "Infinite decimal that never settles into a repeating block — characterizes irrational numbers!"
+    },
+    {
+      "canonical": "Egyptian Fraction",
+      "tier": "too_clever",
+      "aliases": [
+        "distinct unit fractions",
+        "greedy algorithm for fractions"
+      ],
+      "detail": "Sum of DISTINCT unit fractions (e.g. 2/3 = 1/2 + 1/6 — Fibonacci's greedy algorithm ALWAYS terminates!)!"
+    },
+    {
+      "canonical": "Continued Fraction",
+      "tier": "too_clever",
+      "aliases": [
+        "simple continued fraction",
+        "convergents"
+      ],
+      "detail": "a_0 + 1/(a_1 + 1/(a_2 + …)) — periodic iff the number is a quadratic irrational (Lagrange's Theorem!)!"
+    },
+    {
+      "canonical": "Partial Fraction",
+      "tier": "plankton",
+      "aliases": [
+        "partial fraction decomposition"
+      ],
+      "detail": "Splits 1/(n(n+1)) = 1/n − 1/(n+1) for instant telescoping sums and integrals!"
+    },
+    {
+      "canonical": "Complex Fraction",
+      "tier": "plankton",
+      "aliases": [
+        "compound fraction",
+        "nested fraction"
+      ],
+      "detail": "A fraction whose numerator or denominator itself contains a fraction."
+    },
+    {
+      "canonical": "Scientific Notation",
+      "tier": "plankton",
+      "aliases": [
+        "standard form",
+        "significant figures"
+      ],
+      "detail": "Writes numbers as a × 10^k with 1 ≤ |a| < 10."
+    },
+    {
+      "canonical": "Rounding",
+      "tier": "plankton",
+      "aliases": [
+        "truncation",
+        "floor",
+        "ceiling"
+      ],
+      "detail": "Approximating a decimal to the nearest place value."
+    },
+    {
+      "canonical": "Mediant",
+      "tier": "too_clever",
+      "aliases": [
+        "freshman's addition",
+        "(a+c)/(b+d)"
+      ],
+      "detail": "(a + c)/(b + d) ALWAYS lies strictly between a/b and c/d!"
+    },
+    {
+      "canonical": "Farey Sequence",
+      "tier": "too_clever",
+      "aliases": [
+        "farey fractions"
+      ],
+      "detail": "All reduced fractions in [0, 1] with denominator ≤ n in order — adjacent fractions ALWAYS satisfy bc − ad = 1!"
+    },
+    {
+      "canonical": "Stern-Brocot Tree",
+      "tier": "schooler",
+      "aliases": [
+        "calkin-wilf tree"
+      ],
+      "detail": "Infinite binary tree built by repeated mediants containing EVERY positive rational in lowest terms EXACTLY ONCE!"
+    },
+    {
+      "canonical": "Ford Circles",
+      "tier": "schooler",
+      "aliases": [
+        "ford circle"
+      ],
+      "detail": "Tangent circle of radius 1/(2q²) resting at p/q — two Ford circles touch iff p/q and r/s are Farey neighbors!"
+    },
+    {
+      "canonical": "Dyadic Rational",
+      "tier": "schooler",
+      "aliases": [
+        "binary fraction",
+        "a / 2^k"
+      ],
+      "detail": "Fraction whose denominator is a power of 2 — exact numbers representable in binary floating-point!"
+    },
+    {
+      "canonical": "Repeating Period",
+      "tier": "too_clever",
+      "aliases": [
+        "repetend",
+        "full reptend prime",
+        "1/7 = 0.142857"
+      ],
+      "detail": "Length of 1/p's repeating decimal block equals the multiplicative order of 10 mod p!"
+    },
+    {
+      "canonical": "Numerator",
+      "tier": "plankton",
+      "aliases": [
+        "denominator"
+      ],
+      "detail": "Top (count) and bottom (size of parts) of a fraction p/q."
+    },
+    {
+      "canonical": "Density of Rationals",
+      "tier": "too_clever",
+      "aliases": [
+        "dense in r"
+      ],
+      "detail": "Between ANY two distinct real numbers there are infinitely many rational numbers!"
+    },
+    {
+      "canonical": "Best Rational Approximation",
+      "tier": "schooler",
+      "aliases": [
+        "22/7",
+        "355/113",
+        "dirichlet approximation"
+      ],
+      "detail": "Continued-fraction convergents like 355/113 approximate π to 7 digits with tiny denominator!"
+    },
+    {
+      "canonical": "Percentage",
+      "tier": "plankton",
+      "aliases": [
+        "per mille",
+        "basis point"
+      ],
+      "detail": "Fraction with implicit denominator 100 (or 1,000 / 10,000)."
+    },
+    {
+      "canonical": "Midy's Theorem",
+      "tier": "rare",
+      "aliases": [
+        "midy property"
+      ],
+      "detail": "Split the even repeating block of 1/p in half and add: for 1/7 = 0.142857, 142 + 857 = 999!"
+    },
+    {
+      "canonical": "Erdős-Straus Conjecture",
+      "tier": "rare",
+      "aliases": [
+        "4/n = 1/x + 1/y + 1/z"
+      ],
+      "detail": "Famous unsolved problem: can 4/n ALWAYS be written as a sum of three unit fractions for every n ≥ 2?"
+    },
+    {
+      "canonical": "Sylvester's Sequence",
+      "tier": "deep_cut",
+      "aliases": [
+        "1/2 + 1/3 + 1/7 + 1/43"
+      ],
+      "detail": "2, 3, 7, 43, 1807, … — greedy Egyptian fraction expansion of 1 whose partial sums approach 1 faster than ANY other unit-fraction sum!"
+    },
+    {
+      "canonical": "Hurwitz's Approximation Constant",
+      "tier": "krillion",
+      "aliases": [
+        "1 / sqrt(5)",
+        "markov spectrum"
+      ],
+      "detail": "Every irrational has infinitely many rationals within 1/(√5 q²) — and √5 is sharp ONLY because of the golden ratio φ!"
+    },
+    {
+      "canonical": "Decimal Expansion",
+      "tier": "plankton",
+      "aliases": [
+        "base 10 expansion"
+      ],
+      "detail": "Representation of a real number in base 10 (terminating, repeating, or non-repeating!)."
+    },
+    {
+      "canonical": "Semiconvergent (Intermediate Fraction)",
+      "tier": "deep_cut",
+      "aliases": [
+        "semiconvergent"
+      ],
+      "detail": "Mediant fractions between consecutive continued-fraction convergents giving best one-sided rational approximations!"
+    }
+  ],
+  "stripSuffixes": [
+    "sequence"
+  ]
+}

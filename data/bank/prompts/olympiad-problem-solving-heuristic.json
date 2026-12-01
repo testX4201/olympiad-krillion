@@ -1,0 +1,402 @@
+{
+  "id": "olympiad-problem-solving-heuristic",
+  "title": "Name a classic problem-solving heuristic or first-step strategy",
+  "scopeNote": "Pólya-style and olympiad problem-solving instincts (e.g. Try Small Cases, Work Backwards, Draw a Diagram, Wishful Thinking, Plug in 0 and 1).",
+  "placeholder": "e.g. Try Small Cases, Work Backwards, Draw a Diagram, Wishful Thinking...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Try Small Cases",
+      "tier": "plankton",
+      "aliases": [
+        "small cases",
+        "test n=1 2 3",
+        "check small values",
+        "make a table"
+      ],
+      "detail": "Compute n = 1, 2, 3, 4 by hand to spot the pattern before proving anything!"
+    },
+    {
+      "canonical": "Work Backwards",
+      "tier": "plankton",
+      "aliases": [
+        "working backwards",
+        "reverse engineering"
+      ],
+      "detail": "Start from the desired conclusion and ask what simpler fact would imply it."
+    },
+    {
+      "canonical": "Draw a Diagram",
+      "tier": "plankton",
+      "aliases": [
+        "draw a big accurate diagram",
+        "sketch a figure"
+      ],
+      "detail": "Use a compass and ruler — a clean diagram often reveals hidden concyclic points immediately!"
+    },
+    {
+      "canonical": "Look for Symmetry",
+      "tier": "plankton",
+      "aliases": [
+        "exploit symmetry",
+        "symmetry",
+        "use symmetry"
+      ],
+      "detail": "Symmetric problems usually have symmetric extrema or WLOG orderings."
+    },
+    {
+      "canonical": "Wishful Thinking",
+      "tier": "too_clever",
+      "aliases": [
+        "guess the answer",
+        "conjecture first"
+      ],
+      "detail": "Ask 'what lemma WOULD finish the problem right now?' — then try to prove that lemma!"
+    },
+    {
+      "canonical": "Plug in Special Values",
+      "tier": "plankton",
+      "aliases": [
+        "plug in 0 and 1",
+        "substitute values",
+        "test x=0"
+      ],
+      "detail": "First 10 seconds of any functional equation: plug in 0, 1, −1, and x = y!"
+    },
+    {
+      "canonical": "Look for Patterns",
+      "tier": "plankton",
+      "aliases": [
+        "pattern recognition",
+        "find a pattern",
+        "look for a pattern"
+      ],
+      "detail": "Tabulate outputs and check differences, ratios, and factorizations."
+    },
+    {
+      "canonical": "Simplify the Problem",
+      "tier": "plankton",
+      "aliases": [
+        "solve a simpler version",
+        "specialize"
+      ],
+      "detail": "Solve the 1D, 2-variable, or prime-number version first to see the mechanism."
+    },
+    {
+      "canonical": "Strengthen the Hypothesis",
+      "tier": "too_clever",
+      "aliases": [
+        "generalize the problem",
+        "strengthen induction",
+        "generalize"
+      ],
+      "detail": "Paradoxically, proving a STRONGER claim often makes the inductive step way easier!"
+    },
+    {
+      "canonical": "Look for Invariants",
+      "tier": "plankton",
+      "aliases": [
+        "find an invariant",
+        "check parity",
+        "look for an invariant"
+      ],
+      "detail": "Ask what stays unchanged (or mod 2 / mod 3) after every move."
+    },
+    {
+      "canonical": "Check Boundary Cases",
+      "tier": "plankton",
+      "aliases": [
+        "edge cases",
+        "extreme cases",
+        "degenerate cases",
+        "check extremes"
+      ],
+      "detail": "Test n = 0, equality cases, collinear points, or sending a variable to 0 or ∞!"
+    },
+    {
+      "canonical": "Check Equality Cases",
+      "tier": "too_clever",
+      "aliases": [
+        "equality case analysis"
+      ],
+      "detail": "Every tight inequality step MUST preserve equality at the exact equality case!"
+    },
+    {
+      "canonical": "Extremal Element",
+      "tier": "too_clever",
+      "aliases": [
+        "pick the max or min",
+        "take the largest",
+        "consider extreme cases",
+        "extreme cases",
+        "check extreme cases"
+      ],
+      "detail": "Focus on the maximum, minimum, leftmost, or closest object."
+    },
+    {
+      "canonical": "Split into Cases",
+      "tier": "plankton",
+      "aliases": [
+        "casework",
+        "divide and conquer"
+      ],
+      "detail": "Break a messy condition into clean exhaustive subcases."
+    },
+    {
+      "canonical": "Add Auxiliary Lines",
+      "tier": "plankton",
+      "aliases": [
+        "auxiliary construction",
+        "add a line"
+      ],
+      "detail": "Introduce a midpoint, reflection, parallel line, or phantom point to unlock the geometry!"
+    },
+    {
+      "canonical": "Reframe the Problem",
+      "tier": "too_clever",
+      "aliases": [
+        "restate as a graph",
+        "change representation"
+      ],
+      "detail": "Translate algebra to geometry, grids to bipartite graphs, or moves to binary numbers."
+    },
+    {
+      "canonical": "Find a Counterexample",
+      "tier": "plankton",
+      "aliases": [
+        "try to break it",
+        "disprove"
+      ],
+      "detail": "Try to break your own conjecture early — counterexamples teach you the true condition!"
+    },
+    {
+      "canonical": "Dimensional Analysis",
+      "tier": "schooler",
+      "aliases": [
+        "check homogeneity",
+        "units check"
+      ],
+      "detail": "Check degrees/units on both sides to catch algebra slips and guide homogenization."
+    },
+    {
+      "canonical": "Guess and Check",
+      "tier": "plankton",
+      "aliases": [
+        "trial and error"
+      ],
+      "detail": "Plug in candidates to build intuition before formalizing."
+    },
+    {
+      "canonical": "Normalize",
+      "tier": "too_clever",
+      "aliases": [
+        "wlog scaling",
+        "scale to 1"
+      ],
+      "detail": "Scale homogeneous variables so a + b + c = 1 or radius R = 1."
+    },
+    {
+      "canonical": "Estimate and Bound",
+      "tier": "plankton",
+      "aliases": [
+        "bounding",
+        "order of magnitude"
+      ],
+      "detail": "Compare growth rates (exponential vs polynomial) to see why large solutions can't exist."
+    },
+    {
+      "canonical": "Solve the Prime Case First",
+      "tier": "schooler",
+      "aliases": [
+        "reduce to primes",
+        "minimal prime divisor"
+      ],
+      "detail": "In number theory, look at the SMALLEST prime divisor p of n — forces gcd(p−1, n) = 1!"
+    },
+    {
+      "canonical": "Relax a Constraint",
+      "tier": "schooler",
+      "aliases": [
+        "drop a condition"
+      ],
+      "detail": "Temporarily drop one condition, solve the relaxed problem, then add the condition back."
+    },
+    {
+      "canonical": "Phantom Point",
+      "tier": "schooler",
+      "aliases": [
+        "redefine the point"
+      ],
+      "detail": "Define X' with the desired property and prove X' = X instead of chasing X directly!"
+    },
+    {
+      "canonical": "Perturbation",
+      "tier": "rare",
+      "aliases": [
+        "general position",
+        "wiggle slightly"
+      ],
+      "detail": "Slightly nudge points/numbers to break ties or avoid degenerate coincidences, then take a limit!"
+    },
+    {
+      "canonical": "Dualize",
+      "tier": "rare",
+      "aliases": [
+        "projective duality",
+        "planar dual"
+      ],
+      "detail": "Swap points and lines (or vertices and faces) to turn an unfamiliar setup into a classic one!"
+    },
+    {
+      "canonical": "Look at Degrees of Freedom",
+      "tier": "schooler",
+      "aliases": [
+        "count degrees of freedom"
+      ],
+      "detail": "Count free parameters vs constraints to predict whether solutions are unique, finite, or a family!"
+    },
+    {
+      "canonical": "Switch to Coordinates",
+      "tier": "too_clever",
+      "aliases": [
+        "bash it",
+        "analytic approach"
+      ],
+      "detail": "When synthetic insight stalls, drop in Cartesian, complex, or barycentric coordinates!"
+    },
+    {
+      "canonical": "Look at the Dual / Complement",
+      "tier": "too_clever",
+      "aliases": [
+        "complementary graph",
+        "pass to complement"
+      ],
+      "detail": "Inspect the missing edges or unchosen elements when the graph is dense."
+    },
+    {
+      "canonical": "Moving Points Method",
+      "tier": "deep_cut",
+      "aliases": [
+        "animate a point",
+        "projective animation"
+      ],
+      "detail": "Fix all but one point, let it glide along a line/circle, and verify a degree-2 identity at 3 special positions!"
+    },
+    {
+      "canonical": "Hensel / Local-to-Global Thinking",
+      "tier": "krillion",
+      "aliases": [
+        "local-global principle",
+        "check mod p"
+      ],
+      "detail": "Check solvability mod p and over R first before hunting for global integer solutions!"
+    },
+    {
+      "canonical": "Proof by Contradiction",
+      "tier": "plankton",
+      "aliases": [
+        "assume the contrary",
+        "reductio ad absurdum"
+      ],
+      "detail": "Assume the claim fails and derive an impossibility — often reveals what's actually blocking a counterexample!"
+    },
+    {
+      "canonical": "Extremal Principle",
+      "tier": "plankton",
+      "aliases": [
+        "extremal",
+        "minimal counterexample"
+      ],
+      "detail": "Consider the largest, smallest, or closest object in the setup!"
+    },
+    {
+      "canonical": "Invariants",
+      "tier": "plankton",
+      "aliases": [
+        "invariant",
+        "monovariant"
+      ],
+      "detail": "Find a quantity unchanged (or strictly monotone) under every legal move!"
+    },
+    {
+      "canonical": "Assume WLOG",
+      "tier": "plankton",
+      "aliases": [
+        "wlog",
+        "without loss of generality"
+      ],
+      "detail": "Exploit symmetry to order variables (e.g. a ≥ b ≥ c) or fix a coordinate!"
+    },
+    {
+      "canonical": "Use Pigeonhole Principle",
+      "tier": "plankton",
+      "aliases": [
+        "use pigeonhole",
+        "apply pigeonhole"
+      ],
+      "detail": "Partition objects into fewer boxes than items to force a collision!"
+    },
+    {
+      "canonical": "Invariant Hunting",
+      "tier": "plankton",
+      "aliases": [
+        "invariant",
+        "invariants"
+      ],
+      "detail": "Find a quantity unchanged by every legal move to prove impossibility!"
+    },
+    {
+      "canonical": "Monovariant Argument",
+      "tier": "too_clever",
+      "aliases": [
+        "monovariant"
+      ],
+      "detail": "Find a quantity that strictly increases/decreases at each step to prove termination!"
+    },
+    {
+      "canonical": "Double Counting (Count in Two Ways)",
+      "tier": "plankton",
+      "aliases": [
+        "double counting"
+      ],
+      "detail": "Count the same set of pairs by rows and by columns to get an instant identity or inequality!"
+    },
+    {
+      "canonical": "Infinite Descent",
+      "tier": "plankton",
+      "aliases": [
+        "fermat descent"
+      ],
+      "detail": "Assume a minimal positive integer solution and build an even smaller one!"
+    },
+    {
+      "canonical": "Construct a Bijection",
+      "tier": "too_clever",
+      "aliases": [
+        "bijection",
+        "bijective proof"
+      ],
+      "detail": "Pair elements of two sets 1-to-1 to prove they have the exact same cardinality!"
+    },
+    {
+      "canonical": "Complementary Counting",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "Count the total minus the forbidden cases instead of slogging through casework!"
+    },
+    {
+      "canonical": "Without Loss of Generality via Symmetry (WLOG)",
+      "tier": "plankton",
+      "aliases": [
+        "without loss of generality via symmetry",
+        "wlog"
+      ],
+      "detail": "Exploit symmetry to assume a ≤ b ≤ c or fix one coordinate without losing generality!"
+    }
+  ],
+  "stripSuffixes": [
+    "problem"
+  ]
+}

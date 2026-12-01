@@ -1,0 +1,87 @@
+{
+  "id": "num-heptagonal",
+  "title": "Write down a heptagonal number k(5k − 3)/2",
+  "scopeNote": "7-sided figurate numbers: 1, 7, 18, 34, 55, 81, 112, 148, 189, 235, …",
+  "placeholder": "e.g. 1, 7, 18, 34, 55, 81, 112...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "heptagonal",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 5 (1, 7, 18, 34, 55)",
+    "too_clever": "6 ≤ k ≤ 12 (81..342)",
+    "schooler": "13 ≤ k ≤ 30",
+    "rare": "31 ≤ k ≤ 100",
+    "deep_cut": "101 ≤ k ≤ 500",
+    "krillion": "k > 500"
+  },
+  "answers": [
+    {
+      "canonical": "1",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 1."
+    },
+    {
+      "canonical": "7",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 2."
+    },
+    {
+      "canonical": "18",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 3."
+    },
+    {
+      "canonical": "34",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 4."
+    },
+    {
+      "canonical": "55",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "k = 5 (Fibonacci AND triangular AND heptagonal!)."
+    },
+    {
+      "canonical": "81",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "k = 6 (= 9²!)."
+    },
+    {
+      "canonical": "112",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "k = 7."
+    },
+    {
+      "canonical": "970",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "k = 20."
+    },
+    {
+      "canonical": "24850",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "k = 100."
+    },
+    {
+      "canonical": "624250",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "k = 500."
+    },
+    {
+      "canonical": "2498500",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "k = 1000."
+    }
+  ]
+}

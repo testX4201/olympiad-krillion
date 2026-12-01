@@ -1,0 +1,81 @@
+{
+  "id": "num-square-plus-eight",
+  "title": "Write down a number of the form k² + 8 (k ≥ 1)",
+  "scopeNote": "9, 12, 17, 24, 33, 44, 57, 72, 89, 108, … — any positive integer k² + 8!",
+  "placeholder": "e.g. 9, 12, 17, 24, 33, 44, 57, 72, 89...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "square_plus_eight",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 10 (9..108)",
+    "too_clever": "11 ≤ k ≤ 25",
+    "schooler": "26 ≤ k ≤ 100",
+    "rare": "101 ≤ k ≤ 1000",
+    "deep_cut": "1001 ≤ k ≤ 10000",
+    "krillion": "k > 10000"
+  },
+  "answers": [
+    {
+      "canonical": "9",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "1² + 8 = 3²."
+    },
+    {
+      "canonical": "17",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3² + 8 (Fermat prime!)."
+    },
+    {
+      "canonical": "33",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5² + 8."
+    },
+    {
+      "canonical": "89",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "9² + 8 (Fibonacci prime!)."
+    },
+    {
+      "canonical": "108",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "10² + 8."
+    },
+    {
+      "canonical": "408",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "20² + 8."
+    },
+    {
+      "canonical": "2508",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "50² + 8."
+    },
+    {
+      "canonical": "160008",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "400² + 8."
+    },
+    {
+      "canonical": "4000008",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2000² + 8."
+    },
+    {
+      "canonical": "10000000008",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "100000² + 8."
+    }
+  ]
+}

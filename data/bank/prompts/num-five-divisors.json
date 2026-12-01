@@ -1,0 +1,87 @@
+{
+  "id": "num-five-divisors",
+  "title": "Write down a positive integer with exactly 5 positive divisors (p⁴)",
+  "scopeNote": "Only fourth powers of primes p⁴ have τ(n) = 5 (16, 81, 625, 2401, 14641, 28561, …).",
+  "placeholder": "e.g. 16, 81, 625, 2401, 14641...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "five_divisors",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "2⁴, 3⁴, 5⁴ (16, 81, 625)",
+    "too_clever": "7⁴, 11⁴ (2401, 14641)",
+    "schooler": "13⁴..23⁴ (28561, 83521, 130321, 279841)",
+    "rare": "29⁴..67⁴",
+    "deep_cut": "71⁴..241⁴",
+    "krillion": "251⁴ or larger"
+  },
+  "answers": [
+    {
+      "canonical": "16",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "2⁴ (divisors 1, 2, 4, 8, 16)."
+    },
+    {
+      "canonical": "81",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "3⁴ (divisors 1, 3, 9, 27, 81)."
+    },
+    {
+      "canonical": "625",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5⁴."
+    },
+    {
+      "canonical": "2401",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "7⁴."
+    },
+    {
+      "canonical": "14641",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "11⁴ (palindrome!)."
+    },
+    {
+      "canonical": "28561",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "13⁴."
+    },
+    {
+      "canonical": "83521",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "17⁴."
+    },
+    {
+      "canonical": "130321",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "19⁴."
+    },
+    {
+      "canonical": "707281",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "29⁴."
+    },
+    {
+      "canonical": "104060401",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "101⁴."
+    },
+    {
+      "canonical": "3969126001",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "251⁴."
+    }
+  ]
+}

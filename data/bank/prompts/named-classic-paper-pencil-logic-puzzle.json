@@ -1,0 +1,321 @@
+{
+  "id": "named-classic-paper-pencil-logic-puzzle",
+  "title": "Name a classic paper-and-pencil logic, grid, or math puzzle",
+  "scopeNote": "Beloved math & logic puzzles (e.g. Sudoku, KenKen, Kakuro, Nonogram, Minesweeper, Slitherlink, Nurikabe, 24 Game, Cryptarithm, Tangram, Pentominoes, Tower of Hanoi, 15-Puzzle, Zebra Puzzle).",
+  "placeholder": "e.g. Sudoku, KenKen, Kakuro, Nonogram, Minesweeper, Slitherlink, 24 Game, Tower of Hanoi...",
+  "pack": "culture",
+  "dailySlot": "culture",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Sudoku",
+      "tier": "plankton",
+      "aliases": [
+        "killer sudoku",
+        "number place"
+      ],
+      "detail": "9×9 Latin-square + 3×3-box logic classic (minimum clues for a unique solution is proven to be 17!)!"
+    },
+    {
+      "canonical": "KenKen",
+      "tier": "plankton",
+      "aliases": [
+        "calcudoku",
+        "kendoku"
+      ],
+      "detail": "Arithmetic Latin-square cages with +, −, ×, ÷ targets!"
+    },
+    {
+      "canonical": "Kakuro",
+      "tier": "plankton",
+      "aliases": [
+        "cross sums"
+      ],
+      "detail": "Number crossword where each run sums to its clue with no repeated digits!"
+    },
+    {
+      "canonical": "Nonogram",
+      "tier": "plankton",
+      "aliases": [
+        "picross",
+        "griddlers",
+        "paint by numbers"
+      ],
+      "detail": "Shade grid cells from row/column run-length clues to reveal pixel art!"
+    },
+    {
+      "canonical": "Minesweeper",
+      "tier": "plankton",
+      "aliases": [
+        "mine sweeper"
+      ],
+      "detail": "Classic grid deduction puzzle — proven NP-Complete by Richard Kaye!"
+    },
+    {
+      "canonical": "Slitherlink",
+      "tier": "too_clever",
+      "aliases": [
+        "fences",
+        "loop the loop"
+      ],
+      "detail": "Draw one single non-intersecting loop around numbered cells indicating how many sides are used!"
+    },
+    {
+      "canonical": "Nurikabe",
+      "tier": "too_clever",
+      "aliases": [
+        "islands in the stream"
+      ],
+      "detail": "Shade one connected 2×2-free sea separating islands of each given area!"
+    },
+    {
+      "canonical": "Hashiwokakero",
+      "tier": "too_clever",
+      "aliases": [
+        "bridges",
+        "hashi"
+      ],
+      "detail": "Connect numbered islands with 1 or 2 bridges so every island has its exact degree!"
+    },
+    {
+      "canonical": "Masyu",
+      "tier": "schooler",
+      "aliases": [
+        "pearls loop"
+      ],
+      "detail": "Draw a single closed loop turning at black pearls and going straight through white pearls!"
+    },
+    {
+      "canonical": "Akari",
+      "tier": "schooler",
+      "aliases": [
+        "light up"
+      ],
+      "detail": "Place light bulbs illuminating every white square without any two bulbs shining on each other!"
+    },
+    {
+      "canonical": "Hitori",
+      "tier": "too_clever",
+      "aliases": [
+        "alone"
+      ],
+      "detail": "Shade duplicate numbers so no two shaded cells touch and all unshaded cells stay connected!"
+    },
+    {
+      "canonical": "Futoshiki",
+      "tier": "too_clever",
+      "aliases": [
+        "unequal"
+      ],
+      "detail": "Latin square with < and > inequality signs between adjacent cells!"
+    },
+    {
+      "canonical": "Star Battle",
+      "tier": "too_clever",
+      "aliases": [
+        "two not touch"
+      ],
+      "detail": "Place k stars in every row, column, and region with no two stars touching even diagonally!"
+    },
+    {
+      "canonical": "Shikaku",
+      "tier": "schooler",
+      "aliases": [
+        "divide by boxes"
+      ],
+      "detail": "Partition a grid into rectangles each containing one number equal to its exact area!"
+    },
+    {
+      "canonical": "24 Game",
+      "tier": "plankton",
+      "aliases": [
+        "make 24",
+        "game of 24"
+      ],
+      "detail": "Combine 4 numbers with +, −, ×, ÷ to hit 24 (classic math-club obsession: 3, 3, 8, 8 → 8/(3 − 8/3)!)!"
+    },
+    {
+      "canonical": "Countdown Numbers Game",
+      "tier": "too_clever",
+      "aliases": [
+        "countdown"
+      ],
+      "detail": "Reach a random 3-digit target using 6 tiles and basic arithmetic!"
+    },
+    {
+      "canonical": "Cryptarithm",
+      "tier": "plankton",
+      "aliases": [
+        "alphametic",
+        "send + more = money"
+      ],
+      "detail": "Replace letters with distinct digits to make a valid sum (SEND + MORE = MONEY ⇒ 9567 + 1085 = 10652!)!"
+    },
+    {
+      "canonical": "Magic Square",
+      "tier": "plankton",
+      "aliases": [
+        "lo shu square"
+      ],
+      "detail": "n×n grid of 1..n² where every row, column, and diagonal sums to n(n²+1)/2!"
+    },
+    {
+      "canonical": "Latin Square",
+      "tier": "plankton",
+      "aliases": [
+        "graeco-latin square",
+        "euler square"
+      ],
+      "detail": "n×n grid where every symbol appears exactly once per row and column!"
+    },
+    {
+      "canonical": "Tangram",
+      "tier": "plankton",
+      "aliases": [
+        "seven pieces puzzle"
+      ],
+      "detail": "7 dissection polygons reassembled into thousands of silhouettes!"
+    },
+    {
+      "canonical": "Pentominoes",
+      "tier": "plankton",
+      "aliases": [
+        "polyominoes"
+      ],
+      "detail": "The 12 five-square shapes (F, I, L, N, P, T, U, V, W, X, Y, Z) tiling a 6×10 rectangle in 2,339 ways!"
+    },
+    {
+      "canonical": "Tower of Hanoi",
+      "tier": "plankton",
+      "aliases": [
+        "towers of hanoi"
+      ],
+      "detail": "Move n stacked disks between 3 pegs in exactly 2^n − 1 moves!"
+    },
+    {
+      "canonical": "15-Puzzle",
+      "tier": "plankton",
+      "aliases": [
+        "fifteen puzzle",
+        "sliding puzzle"
+      ],
+      "detail": "Sam Loyd's famous sliding puzzle — swapping 14 and 15 is impossible by permutation parity!"
+    },
+    {
+      "canonical": "Rubik's Cube",
+      "tier": "plankton",
+      "aliases": [
+        "magic cube"
+      ],
+      "detail": "Ernő Rubik's 3×3×3 twisty puzzle — God's Number is proven to be exactly 20 moves!"
+    },
+    {
+      "canonical": "Mastermind",
+      "tier": "plankton",
+      "aliases": [
+        "bulls and cows"
+      ],
+      "detail": "Code-breaking deduction game — Knuth proved 5 guesses ALWAYS suffice!"
+    },
+    {
+      "canonical": "Wordle",
+      "tier": "plankton",
+      "aliases": [
+        "nerdlegame",
+        "nerdle"
+      ],
+      "detail": "5-letter (or equation!) color-feedback deduction game beloved by information theorists!"
+    },
+    {
+      "canonical": "Zebra Puzzle",
+      "tier": "plankton",
+      "aliases": [
+        "einstein's riddle",
+        "logic grid puzzle"
+      ],
+      "detail": "Deductive constraint-satisfaction table ('Who owns the zebra?')!"
+    },
+    {
+      "canonical": "Knight's Tour",
+      "tier": "plankton",
+      "aliases": [
+        "knights tour"
+      ],
+      "detail": "Visit all 64 chessboard squares exactly once with a knight (Warnsdorff's rule!)!"
+    },
+    {
+      "canonical": "Eight Queens",
+      "tier": "plankton",
+      "aliases": [
+        "n-queens",
+        "8 queens"
+      ],
+      "detail": "Place 8 non-attacking queens on a chessboard (92 solutions, 12 up to symmetry!)!"
+    },
+    {
+      "canonical": "River Crossing Puzzle",
+      "tier": "plankton",
+      "aliases": [
+        "wolf goat cabbage",
+        "missionaries and cannibals"
+      ],
+      "detail": "Classic state-space transport puzzle dating back to Alcuin of York (~800 CE)!"
+    },
+    {
+      "canonical": "Tapa",
+      "tier": "rare",
+      "aliases": [
+        "turkish art paint"
+      ],
+      "detail": "Shade one 2×2-free wall whose lengths around each clue cell match its ring of numbers!"
+    },
+    {
+      "canonical": "Yajilin",
+      "tier": "deep_cut",
+      "aliases": [
+        "arrow ring"
+      ],
+      "detail": "Combine non-adjacent black cells counted by directional arrows with a single loop visiting every remaining cell!"
+    },
+    {
+      "canonical": "Eternity II",
+      "tier": "krillion",
+      "aliases": [
+        "edge-matching puzzle"
+      ],
+      "detail": "256-piece $2,000,000 edge-matching tiling puzzle that remains UNSOLVED after nearly two decades!"
+    },
+    {
+      "canonical": "Heyawake",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "Nikoli room-shading puzzle: no adjacent black cells, white cells connected, no straight white line crossing 3 rooms!"
+    },
+    {
+      "canonical": "Fillomino",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "Divide the grid into polyominoes where every cell displays the area of its own polyomino!"
+    },
+    {
+      "canonical": "Kuromasu (Where Is Black Cells)",
+      "tier": "deep_cut",
+      "aliases": [
+        "kuromasu"
+      ],
+      "detail": "Each numbered white cell sees exactly that many white cells orthogonally in all four directions!"
+    },
+    {
+      "canonical": "Skyscrapers",
+      "tier": "too_clever",
+      "aliases": [
+        "skyscraper puzzle"
+      ],
+      "detail": "Latin-square puzzle with edge clues giving how many buildings of heights 1..n are visible from each side!"
+    }
+  ],
+  "stripSuffixes": [
+    "puzzle",
+    "square"
+  ]
+}

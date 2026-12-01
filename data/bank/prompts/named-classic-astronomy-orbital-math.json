@@ -1,0 +1,319 @@
+{
+  "id": "named-classic-astronomy-orbital-math",
+  "title": "Name a classic mathematical concept or parameter in astronomy and orbital mechanics",
+  "scopeNote": "Celestial & orbital math (e.g. Eccentricity, Semi-Major Axis, Perihelion, Aphelion, Escape Velocity, Orbital Velocity, Lagrange Points, Hohmann Transfer, Roche Limit, Schwarzschild Radius, Parallax, Three-Body Problem).",
+  "placeholder": "e.g. Eccentricity, Semi-Major Axis, Perihelion, Aphelion, Escape Velocity, Lagrange Points, Parallax...",
+  "pack": "theory",
+  "dailySlot": "theory",
+  "matchMode": "text",
+  "answers": [
+    {
+      "canonical": "Eccentricity",
+      "tier": "plankton",
+      "aliases": [
+        "orbital eccentricity"
+      ],
+      "detail": "0 for a circle, 0 < e < 1 for an ellipse, 1 for a parabola, > 1 for a hyperbola!"
+    },
+    {
+      "canonical": "Semi-Major Axis",
+      "tier": "plankton",
+      "aliases": [
+        "semimajor axis",
+        "mean orbital radius"
+      ],
+      "detail": "Half the longest diameter of an elliptical orbit — sets orbital period via T² = a³!"
+    },
+    {
+      "canonical": "Perihelion",
+      "tier": "plankton",
+      "aliases": [
+        "perigee",
+        "periapsis"
+      ],
+      "detail": "Closest point in an orbit to the Sun (or central body): r_min = a(1 − e)!"
+    },
+    {
+      "canonical": "Aphelion",
+      "tier": "plankton",
+      "aliases": [
+        "apogee",
+        "apoapsis"
+      ],
+      "detail": "Farthest point in an orbit from the Sun: r_max = a(1 + e)!"
+    },
+    {
+      "canonical": "Orbital Period",
+      "tier": "plankton",
+      "aliases": [
+        "sidereal period",
+        "synodic period"
+      ],
+      "detail": "Time for one full revolution — linked to semi-major axis by Kepler's 3rd Law!"
+    },
+    {
+      "canonical": "Escape Velocity",
+      "tier": "plankton",
+      "aliases": [
+        "v_esc = sqrt(2gm/r)"
+      ],
+      "detail": "v = √(2GM/r) — exact speed needed to break free of gravity forever (11.2 km/s from Earth!)!"
+    },
+    {
+      "canonical": "Orbital Velocity",
+      "tier": "plankton",
+      "aliases": [
+        "circular orbit speed",
+        "vis-viva equation"
+      ],
+      "detail": "v = √(GM/r) for a circle, or v² = GM(2/r − 1/a) along ANY Kepler orbit!"
+    },
+    {
+      "canonical": "Lagrange Points",
+      "tier": "plankton",
+      "aliases": [
+        "l1 l2 l3 l4 l5",
+        "libration points"
+      ],
+      "detail": "Five gravitational equilibrium spots in a two-body system (JWST orbits L2; Trojan asteroids sit at L4/L5!)!"
+    },
+    {
+      "canonical": "Hohmann Transfer Orbit",
+      "tier": "too_clever",
+      "aliases": [
+        "hohmann transfer",
+        "transfer ellipse"
+      ],
+      "detail": "Fuel-optimal two-burn elliptical path connecting two circular orbits (how rockets reach Mars!)!"
+    },
+    {
+      "canonical": "Roche Limit",
+      "tier": "too_clever",
+      "aliases": [
+        "tidal disruption radius"
+      ],
+      "detail": "Closest distance a moon can orbit before tidal forces rip it into planetary rings!"
+    },
+    {
+      "canonical": "Schwarzschild Radius",
+      "tier": "plankton",
+      "aliases": [
+        "event horizon radius",
+        "r_s = 2gm/c^2"
+      ],
+      "detail": "r_s = 2GM/c² — radius at which escape velocity hits the speed of light c (a black hole!)!"
+    },
+    {
+      "canonical": "Parallax",
+      "tier": "plankton",
+      "aliases": [
+        "stellar parallax",
+        "parsec"
+      ],
+      "detail": "Triangulating star distances from opposite sides of Earth's orbit (1 arcsecond = 1 parsec = 3.26 ly!)!"
+    },
+    {
+      "canonical": "Astronomical Unit",
+      "tier": "plankton",
+      "aliases": [
+        "au"
+      ],
+      "detail": "Mean Earth-Sun distance ≈ 1.496 × 10¹¹ meters!"
+    },
+    {
+      "canonical": "Light-Year",
+      "tier": "plankton",
+      "aliases": [
+        "light year"
+      ],
+      "detail": "Distance light travels in one Julian year ≈ 9.46 × 10¹⁵ meters!"
+    },
+    {
+      "canonical": "Three-Body Problem",
+      "tier": "plankton",
+      "aliases": [
+        "n-body problem",
+        "two-body problem"
+      ],
+      "detail": "Poincaré proved no general closed-form solution exists for 3 gravitating bodies — birth of chaos theory!"
+    },
+    {
+      "canonical": "Gravity Assist",
+      "tier": "plankton",
+      "aliases": [
+        "gravitational slingshot"
+      ],
+      "detail": "Stealing a tiny fraction of a planet's orbital momentum to boost a spacecraft for free!"
+    },
+    {
+      "canonical": "Equinox and Solstice",
+      "tier": "plankton",
+      "aliases": [
+        "vernal equinox",
+        "ecliptic",
+        "axial tilt"
+      ],
+      "detail": "Intersections and extrema of Earth's tilted equator against the Sun's ecliptic path!"
+    },
+    {
+      "canonical": "Right Ascension and Declination",
+      "tier": "too_clever",
+      "aliases": [
+        "celestial coordinates",
+        "celestial sphere"
+      ],
+      "detail": "Longitude and latitude on the sky sphere!"
+    },
+    {
+      "canonical": "Inclination",
+      "tier": "plankton",
+      "aliases": [
+        "orbital inclination",
+        "orbital elements"
+      ],
+      "detail": "Tilt angle between an orbital plane and the reference plane!"
+    },
+    {
+      "canonical": "Precession",
+      "tier": "too_clever",
+      "aliases": [
+        "precession of the equinoxes",
+        "apsidal precession"
+      ],
+      "detail": "Slow wobble of Earth's spin axis (25,772-year cycle) or Mercury's relativistic perihelion advance!"
+    },
+    {
+      "canonical": "Tidal Locking",
+      "tier": "plankton",
+      "aliases": [
+        "synchronous rotation",
+        "orbital resonance"
+      ],
+      "detail": "Spin period matches orbital period (why we always see the same face of the Moon!)!"
+    },
+    {
+      "canonical": "Redshift",
+      "tier": "plankton",
+      "aliases": [
+        "cosmological redshift",
+        "z = delta lambda / lambda"
+      ],
+      "detail": "Stretching of light wavelength from cosmic expansion or recession!"
+    },
+    {
+      "canonical": "Kepler's Equation",
+      "tier": "schooler",
+      "aliases": [
+        "mean anomaly",
+        "eccentric anomaly",
+        "true anomaly",
+        "kepler's laws"
+      ],
+      "detail": "M = E − e sin E — transcendental equation linking time to exact orbital position!"
+    },
+    {
+      "canonical": "Hill Sphere",
+      "tier": "schooler",
+      "aliases": [
+        "roche lobe"
+      ],
+      "detail": "Region around a planet where its gravity dominates the Sun's — where moons can safely orbit!"
+    },
+    {
+      "canonical": "Apparent and Absolute Magnitude",
+      "tier": "too_clever",
+      "aliases": [
+        "magnitude scale",
+        "pogson's ratio"
+      ],
+      "detail": "Logarithmic brightness scale where 5 magnitudes = exact factor of 100 in luminosity!"
+    },
+    {
+      "canonical": "Drake Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "fermi paradox"
+      ],
+      "detail": "Probabilistic product estimating the number of communicative civilizations in the Milky Way!"
+    },
+    {
+      "canonical": "Tsiolkovsky Rocket Equation",
+      "tier": "too_clever",
+      "aliases": [
+        "rocket equation",
+        "delta-v"
+      ],
+      "detail": "Δv = v_e ln(m_0 / m_f) — the ruthless exponential tyranny of rocket fuel!"
+    },
+    {
+      "canonical": "Specific Angular Momentum",
+      "tier": "schooler",
+      "aliases": [
+        "h = r x v",
+        "areal velocity"
+      ],
+      "detail": "Conserved orbital vector h = r × v guaranteeing planar orbits and Kepler's 2nd Law!"
+    },
+    {
+      "canonical": "Laplace-Runge-Lenz Vector",
+      "tier": "rare",
+      "aliases": [
+        "runge-lenz vector"
+      ],
+      "detail": "Hidden conserved vector pointing toward perihelion — proves 1/r² orbits close into perfect ellipses!"
+    },
+    {
+      "canonical": "Kozai-Lidov Mechanism",
+      "tier": "deep_cut",
+      "aliases": [
+        "lidov-kozai oscillations"
+      ],
+      "detail": "Secular three-body resonance trading orbital inclination for extreme eccentricity!"
+    },
+    {
+      "canonical": "KAM Theorem",
+      "tier": "krillion",
+      "aliases": [
+        "kolmogorov-arnold-moser theorem"
+      ],
+      "detail": "Explains why most quasi-periodic planetary orbits survive small mutual gravitational perturbations instead of going chaotic!"
+    },
+    {
+      "canonical": "Argument of Periapsis (ω)",
+      "tier": "schooler",
+      "aliases": [
+        "argument of periapsis",
+        "argument of perigee"
+      ],
+      "detail": "Keplerian orbital angle from the ascending node to the point of closest approach!"
+    },
+    {
+      "canonical": "Longitude of Ascending Node (Ω)",
+      "tier": "schooler",
+      "aliases": [
+        "longitude of ascending node"
+      ],
+      "detail": "Keplerian angle orienting where an orbit crosses the reference plane going north!"
+    },
+    {
+      "canonical": "Specific Orbital Energy (ε = −μ / (2a))",
+      "tier": "too_clever",
+      "aliases": [
+        "specific orbital energy"
+      ],
+      "detail": "v²/2 − μ/r = −μ/(2a) — depends solely on the semi-major axis a!"
+    },
+    {
+      "canonical": "Jacobi Integral (Tisserand Constant)",
+      "tier": "deep_cut",
+      "aliases": [
+        "jacobi integral",
+        "jacobi constant"
+      ],
+      "detail": "The only conserved quantity in the circular restricted three-body problem!"
+    }
+  ],
+  "stripSuffixes": [
+    "equation"
+  ]
+}

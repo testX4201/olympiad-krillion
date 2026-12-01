@@ -1,0 +1,81 @@
+{
+  "id": "num-square-minus-ten",
+  "title": "Write down a number of the form k² − 10 (k ≥ 4)",
+  "scopeNote": "6, 15, 26, 39, 54, 71, 90, 111, … — any positive integer k² − 10!",
+  "placeholder": "e.g. 6, 15, 26, 39, 54, 71, 90...",
+  "pack": "numbers",
+  "dailySlot": "theory",
+  "matchMode": "number",
+  "rule": "square_minus_ten",
+  "expressions": true,
+  "tierNotes": {
+    "plankton": "k ≤ 10 (6..90)",
+    "too_clever": "11 ≤ k ≤ 25",
+    "schooler": "26 ≤ k ≤ 100",
+    "rare": "101 ≤ k ≤ 1000",
+    "deep_cut": "1001 ≤ k ≤ 10000",
+    "krillion": "k > 10000"
+  },
+  "answers": [
+    {
+      "canonical": "6",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "4² − 10."
+    },
+    {
+      "canonical": "15",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "5² − 10."
+    },
+    {
+      "canonical": "26",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "6² − 10."
+    },
+    {
+      "canonical": "71",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "9² − 10 (prime!)."
+    },
+    {
+      "canonical": "90",
+      "tier": "plankton",
+      "aliases": [],
+      "detail": "10² − 10."
+    },
+    {
+      "canonical": "390",
+      "tier": "too_clever",
+      "aliases": [],
+      "detail": "20² − 10."
+    },
+    {
+      "canonical": "2490",
+      "tier": "schooler",
+      "aliases": [],
+      "detail": "50² − 10."
+    },
+    {
+      "canonical": "159990",
+      "tier": "rare",
+      "aliases": [],
+      "detail": "400² − 10."
+    },
+    {
+      "canonical": "3999990",
+      "tier": "deep_cut",
+      "aliases": [],
+      "detail": "2000² − 10."
+    },
+    {
+      "canonical": "9999999990",
+      "tier": "krillion",
+      "aliases": [],
+      "detail": "100000² − 10."
+    }
+  ]
+}
