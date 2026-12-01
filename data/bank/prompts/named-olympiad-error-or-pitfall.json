@@ -413,6 +413,42 @@
       "aliases": [
         "existence assumed"
       ]
+    },
+    {
+      "canonical": "Configuration Issues",
+      "tier": "rare",
+      "detail": "Geometry proof only valid for acute triangles or one point order, broken in other cases.",
+      "aliases": [
+        "config issues",
+        "configuration bug"
+      ]
+    },
+    {
+      "canonical": "Bluffing a Step",
+      "tier": "schooler",
+      "detail": "Writing 'it is easy to see' over an unproven claim, costing major points.",
+      "aliases": [
+        "bluffing",
+        "proof by clearly"
+      ]
+    },
+    {
+      "canonical": "Misreading the Question",
+      "tier": "schooler",
+      "detail": "Solving a slightly different problem than what was actually asked on the exam.",
+      "aliases": [
+        "misread problem",
+        "misreading"
+      ]
+    },
+    {
+      "canonical": "Incomplete Proof",
+      "tier": "schooler",
+      "detail": "Leaving an unproved gap in the main argument—the #1 cause of unexpected 1s and 2s.",
+      "aliases": [
+        "gap in proof",
+        "incomplete solution"
+      ]
     }
   ]
 }

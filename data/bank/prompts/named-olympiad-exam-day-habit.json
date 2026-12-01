@@ -372,6 +372,39 @@
         "Geometry Template"
       ],
       "detail": "Geometric drawing template beloved in Australian classrooms — banned at the IMO alongside protractors."
+    },
+    {
+      "canonical": "Five-Minute Problem Triage",
+      "tier": "rare",
+      "detail": "Quickly scanning all problems early to decide which to attack first.",
+      "aliases": [
+        "problem triage",
+        "triage"
+      ]
+    },
+    {
+      "canonical": "Reverse Order Strategy",
+      "tier": "rare",
+      "detail": "Trying problems in reverse order (P3/P6 first) for 20 minutes each before committing.",
+      "aliases": [
+        "reverse order"
+      ]
+    },
+    {
+      "canonical": "One Problem Per Page",
+      "tier": "schooler",
+      "detail": "Starting each solution on a fresh numbered sheet so graders never miss work.",
+      "aliases": [
+        "fresh page per problem"
+      ]
+    },
+    {
+      "canonical": "Strike Out Mistakes",
+      "tier": "schooler",
+      "detail": "Drawing a clean single line through crossed-out work instead of scribbling.",
+      "aliases": [
+        "clean strikeout"
+      ]
     }
   ]
 }

@@ -328,6 +328,23 @@
         "aliases": [
           "United Kingdom Mathematics Trust"
         ]
+      },
+      {
+        "canonical": "MMATHS",
+        "tier": "rare",
+        "detail": "Multi-site high school math tournament hosted simultaneously at major US universities.",
+        "aliases": [
+          "Math Majors of America Tournament"
+        ]
+      },
+      {
+        "canonical": "HMMT November",
+        "tier": "schooler",
+        "detail": "Fall Harvard-MIT Mathematics Tournament featuring General, Theme, Team, and Guts rounds.",
+        "aliases": [
+          "HMMT Nov",
+          "HMNT"
+        ]
       }
     ],
     "special-quadrilateral": [
@@ -387,6 +404,238 @@
         "detail": "Circle with diameter joining orthocenter and centroid",
         "aliases": [
           "orthocentroidal circles"
+        ]
+      }
+    ],
+    "oly-slang-degen": [
+      {
+        "canonical": "James Bond",
+        "tier": "rare",
+        "detail": "Score distribution 0-0-7 on a 3-problem olympiad exam.",
+        "aliases": [
+          "007",
+          "007 score"
+        ]
+      },
+      {
+        "canonical": "0+ solution",
+        "tier": "rare",
+        "detail": "USAMO grading shorthand for a partial solution missing a main idea.",
+        "aliases": [
+          "0+",
+          "zero plus"
+        ]
+      },
+      {
+        "canonical": "7- solution",
+        "tier": "rare",
+        "detail": "USAMO grading shorthand for a complete solution with minor slips.",
+        "aliases": [
+          "7-",
+          "seven minus"
+        ]
+      },
+      {
+        "canonical": "bluffing",
+        "tier": "schooler",
+        "detail": "Writing 'clearly' or 'it is easy to see' without proving a step.",
+        "aliases": [
+          "bluff",
+          "proof by clearly"
+        ]
+      },
+      {
+        "canonical": "pocket change",
+        "tier": "deep_cut",
+        "detail": "Small partial-credit points (1s and 2s) beyond complete solves.",
+        "aliases": [
+          "pocket change points"
+        ]
+      },
+      {
+        "canonical": "geo main",
+        "tier": "schooler",
+        "detail": "Student who specializes heavily in Euclidean geometry over other subjects.",
+        "aliases": [
+          "geo mains",
+          "algebra main",
+          "combo main",
+          "nt main"
+        ]
+      },
+      {
+        "canonical": "blue cutoff",
+        "tier": "rare",
+        "detail": "Informal USAMO/MOP slang for the 11th-grade MOP invitation threshold.",
+        "aliases": [
+          "MOP color",
+          "color group"
+        ]
+      },
+      {
+        "canonical": "shout for contrib",
+        "tier": "rare",
+        "detail": "Classic AoPS blogroll phrase asking readers to comment to be added as contributors.",
+        "aliases": [
+          "contrib",
+          "contribs"
+        ]
+      },
+      {
+        "canonical": "postbanned",
+        "tier": "rare",
+        "detail": "AoPS community slang for being temporarily banned from posting on forums or blogs.",
+        "aliases": [
+          "postban"
+        ]
+      },
+      {
+        "canonical": "sillying",
+        "tier": "schooler",
+        "detail": "AoPS/contest verb for losing points to silly arithmetic or misreading mistakes.",
+        "aliases": [
+          "silly a problem"
+        ]
+      },
+      {
+        "canonical": "mocks",
+        "tier": "schooler",
+        "detail": "Self-timed practice exams (mock AMC/AIME/USAMO/IMO) logged on AoPS blogs.",
+        "aliases": [
+          "mocking",
+          "mock contest"
+        ]
+      },
+      {
+        "canonical": "unspammable",
+        "tier": "rare",
+        "detail": "Olympiad problem that resists casework/pattern-bashing and demands a real idea.",
+        "aliases": [
+          "pattern spam"
+        ]
+      }
+    ],
+    "oly-memes-lore": [
+      {
+        "canonical": "2+2=7",
+        "tier": "deep_cut",
+        "detail": "Grader jargon for a two-part rubric where either half alone earns 2 points.",
+        "aliases": [
+          "3+5=7",
+          "1+1=7"
+        ]
+      },
+      {
+        "canonical": "organized fight",
+        "tier": "deep_cut",
+        "detail": "Evan Chen's affectionate nickname for IMO coordination between leaders and coordinators.",
+        "aliases": [
+          "IMO coordination fight"
+        ]
+      },
+      {
+        "canonical": "MOP Singing Troupe",
+        "tier": "rare",
+        "detail": "Tradition started at MOP (~2010) performing math-parody songs at closing ceremony.",
+        "aliases": [
+          "Singing Troupe",
+          "K-MOP"
+        ]
+      },
+      {
+        "canonical": "Finite Simple Group of Order Two",
+        "tier": "rare",
+        "detail": "Classic math-folk song by the Klein Four Group, a staple of MOP singing.",
+        "aliases": [
+          "Group of Order Two",
+          "Klein Four Group"
+        ]
+      },
+      {
+        "canonical": "AoPS Blogroll",
+        "tier": "schooler",
+        "detail": "The live c88 feed of student math blogs, contest recaps, and mock logs on AoPS.",
+        "aliases": [
+          "c88",
+          "blogroll"
+        ]
+      },
+      {
+        "canonical": "AoPS Emoticons",
+        "tier": "rare",
+        "detail": "Iconic custom AoPS forum/blog smileys like :coolspeak:, :thonk:, :stretcher:, and :heli:.",
+        "aliases": [
+          "coolspeak",
+          "stretcher",
+          "thonk"
+        ]
+      },
+      {
+        "canonical": "Shower Math",
+        "tier": "rare",
+        "detail": "Evan Chen's famous observation that thinking about problems in the shower predicts contest success.",
+        "aliases": [
+          "think about math in the shower",
+          "shower time"
+        ]
+      },
+      {
+        "canonical": "N >= G >= C > A >> FE",
+        "tier": "deep_cut",
+        "detail": "Evan Chen's famous subject-preference meme ranking NT/Geo/Combo far above functional equations.",
+        "aliases": [
+          "Evan Chen subject ranking"
+        ]
+      }
+    ],
+    "camp-games": [
+      {
+        "canonical": "Live-Action Mafia",
+        "tier": "rare",
+        "detail": "Camp-wide real-time version of Mafia famously played at MOP.",
+        "aliases": [
+          "LA Mafia"
+        ]
+      },
+      {
+        "canonical": "Double-Elimination Fish",
+        "tier": "rare",
+        "detail": "Recurring MOP free-time tournament of the card game Literature/Fish.",
+        "aliases": [
+          "fish tournament"
+        ]
+      },
+      {
+        "canonical": "Estimathon",
+        "tier": "schooler",
+        "detail": "Jane Street team Fermi-estimation contest held on Friday nights at HMMT and math camps.",
+        "aliases": [
+          "Jane Street Estimathon"
+        ]
+      },
+      {
+        "canonical": "Integration Bee",
+        "tier": "schooler",
+        "detail": "Speed-integration knockout tournament popularized at MIT and HMMT.",
+        "aliases": [
+          "MIT Integration Bee"
+        ]
+      },
+      {
+        "canonical": "Puzzle Hunts",
+        "tier": "rare",
+        "detail": "Team puzzle-solving hunts (MIT Mystery Hunt, OPAL, Galactic) huge in olympiad circles.",
+        "aliases": [
+          "puzzle hunt",
+          "MIT Mystery Hunt"
+        ]
+      },
+      {
+        "canonical": "Jumping Chalk",
+        "tier": "rare",
+        "detail": "Drawing dotted lines rapidly on a chalkboard—classic math-camp hallway skill.",
+        "aliases": [
+          "dotted line chalk"
         ]
       }
     ]

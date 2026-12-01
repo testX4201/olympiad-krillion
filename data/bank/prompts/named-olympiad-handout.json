@@ -397,6 +397,46 @@
         "Zeitz",
         "Art and Craft of Problem Solving"
       ]
+    },
+    {
+      "canonical": "Evan Chen's Directed Angles Handout",
+      "tier": "rare",
+      "detail": "Classic olympiad geometry handout teaching modulo-180 directed angles to kill configuration issues.",
+      "aliases": [
+        "directed angles handout",
+        "directed angles notes"
+      ]
+    },
+    {
+      "canonical": "Evan Chen's English Handout",
+      "tier": "rare",
+      "detail": "Widely read guide on writing clean, readable olympiad proofs and citing theorems.",
+      "aliases": [
+        "English handout",
+        "Evan's English handout"
+      ]
+    },
+    {
+      "canonical": "Lemmas in Euclidean Geometry (Yufei Zhao)",
+      "tier": "rare",
+      "detail": "Yufei Zhao's famous collection of recurring olympiad geometry configurations.",
+      "aliases": [
+        "Lemmas in Euclidean Geometry",
+        "Yufei Zhao lemmas"
+      ]
+    },
+    {
+      "canonical": "IMO Longlist",
+      "tier": "deep_cut",
+      "detail": "The full confidential set of ~150+ proposed problems before trimming to the IMO Shortlist.",
+      "aliases": [
+        "longlist"
+      ]
+    },
+    {
+      "canonical": "Geometry Unbound (Kedlaya)",
+      "tier": "rare",
+      "detail": "Kiran Kedlaya's classic olympiad geometry text and handout collection."
     }
   ]
 }
