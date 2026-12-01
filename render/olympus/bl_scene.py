@@ -386,6 +386,37 @@ def animate_camera(n_frames, shutter=0.5):
     log("camera: %d keys, shutter %.2f" % (n_frames, shutter))
 
 
+def animate_all_for_blend(n_frames, shutter=0.0):
+    """Bake camera, sky, sun, moon, exposure, and cloud_sea visibility into Blender keyframes for standalone rendering."""
+    scene = bpy.context.scene
+    animate_camera(n_frames, shutter=shutter)
+    scene.render.fps = 30
+    scene.render.filepath = "//f#####"
+    world_nodes = STATE["world"].node_tree.nodes
+    sun, moon, cloud_sea = STATE["sun"], STATE["moon"], STATE["cloud_sea"]
+    for k in range(n_frames):
+        u = k / (n_frames - 1)
+        sk = sky_state(u)
+        for nm, val in (("sky_mix", sk["above"]), ("dusk_gain", sk["dusk_gain"]), ("star_gain", sk["star_gain"])):
+            sock = world_nodes[nm].outputs[0]
+            sock.default_value = val
+            sock.keyframe_insert("default_value", frame=k)
+        scene.view_settings.exposure = sk["exposure"]
+        scene.view_settings.keyframe_insert("exposure", frame=k)
+        _aim(sun, SUN_AZIMUTH, math.radians(15.0 if sk["sun_phase"] == "morning" else 5.5))
+        sun.keyframe_insert("rotation_euler", frame=k)
+        sun.data.color = sk["sun_color"]
+        sun.data.keyframe_insert("color", frame=k)
+        sun.data.energy = sk["sun_energy"]
+        sun.data.keyframe_insert("energy", frame=k)
+        moon.data.energy = sk["moon_energy"]
+        moon.data.keyframe_insert("energy", frame=k)
+        cloud_sea.hide_render = u < 0.40
+        cloud_sea.keyframe_insert("hide_render", frame=k)
+    scene.frame_set(0)
+    log("blend export: keyframed all %d frames (camera + sky + sun + moon + exposure + cloud_sea)" % n_frames)
+
+
 def apply_state(u, mode="lean"):
     """Everything that depends on progress u: camera, sky, key light, exposure, which cloud layer is live.
     Only values that really change are written, and no material is touched, so between two frames of the
@@ -459,13 +490,16 @@ def setup_render(width, height, samples, backend="OPTIX"):
     r.image_settings.color_depth = "8"
     r.image_settings.compression = 15
     r.use_persistent_data = True
-    used = _use_devices(backend)
-    if not used and backend != "CUDA":
-        log("WARN no %s device; falling back to CUDA" % backend)
-        backend = "CUDA"
+    if backend == "CPU":
+        used = ["CPU-export"]
+    else:
         used = _use_devices(backend)
-    if not used:
-        raise RuntimeError("no GPU device visible to Cycles")
+        if not used and backend != "CUDA":
+            log("WARN no %s device; falling back to CUDA" % backend)
+            backend = "CUDA"
+            used = _use_devices(backend)
+        if not used:
+            raise RuntimeError("no GPU device visible to Cycles")
     STATE["backend"] = backend
     c = scene.cycles
     c.device = "GPU"

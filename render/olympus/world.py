@@ -363,20 +363,16 @@ def camera_state(u):
     u = np.clip(np.asarray(u, dtype=np.float64), 0.0, 1.0)
     x = X_CAM0 + u * (X_CAM1 - X_CAM0)
     sway = smoothstep(u, 0.07, 0.16) * (1.0 - smoothstep(u, 0.84, 0.94))
-    y = _ctrl_s(u, [(0.0, 0.0), (0.05, 0.0), (0.13, -15.5), (0.30, -15.5), (0.36, -11.5), (0.47, -11.5),
-                    (0.53, -14.5), (0.86, -15.0), (0.93, -11.0), (1.0, -5.0)])
-    y = y - 1.8 * np.sin(2.0 * np.pi * (2.0 * u + 0.1)) * sway
-    clear = _ctrl_s(u, [(0.0, 2.3), (0.012, 2.5), (0.05, 8.5), (0.10, 11.0), (0.30, 11.0), (0.36, 7.0),
-                        (0.47, 7.0), (0.52, 10.0), (0.88, 10.5), (0.95, 9.0), (1.0, 5.6)], sigma=0.010)
+    y = np.zeros_like(u)
+    clear = _ctrl_s(u, [(0.0, 2.3), (0.012, 2.5), (0.05, 8.5), (0.12, 13.0), (0.30, 14.0), (0.45, 13.5),
+                        (0.60, 16.0), (0.78, 17.5), (0.90, 14.5), (0.96, 9.0), (1.0, 6.2)], sigma=0.012)
     blend = smoothstep(u, 0.0, 0.05)                 # start standing on the forecourt, then lift off
     blend = blend * (1.0 - smoothstep(u, 0.895, 0.955))   # and settle back onto the true profile at the top
     z = (route_z(x) * (1.0 - blend) + route_z_cam(x) * blend) + clear
     # yaw is measured from +x, positive towards +y (left, the mountain side)
-    yaw = np.radians(_ctrl_s(u, [(0.0, 0.0), (0.05, 0.0), (0.13, -7.0), (0.30, -7.0), (0.36, -3.0), (0.47, -3.0),
-                                 (0.52, -7.5), (0.86, -8.0), (0.93, -5.0), (1.0, 4.0)]))
-    yaw = yaw + np.radians(2.0) * np.sin(2.0 * np.pi * (2.0 * u + 0.38)) * sway
-    pitch = np.radians(_ctrl_s(u, [(0.0, 4.5), (0.05, 6.0), (0.12, 8.0), (0.30, 8.5), (0.48, 7.5), (0.52, 7.0),
-                                   (0.70, 8.0), (0.88, 8.0), (0.95, 4.0), (1.0, 2.2)]))
+    yaw = np.zeros_like(u)
+    pitch = np.radians(_ctrl_s(u, [(0.0, 4.5), (0.05, 6.0), (0.12, 8.5), (0.30, 8.5), (0.48, 8.0), (0.55, 8.5),
+                                   (0.75, 11.5), (0.88, 10.0), (0.95, 4.0), (1.0, 2.0)]))
     fx = np.cos(pitch) * np.cos(yaw)
     fy = np.cos(pitch) * np.sin(yaw)
     fz = np.sin(pitch)

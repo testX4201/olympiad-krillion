@@ -372,6 +372,16 @@ def main():
         if JOB.get("mode") == "anim":
             step_collect_anim(result)
             REPORT["ok"] = "render_error" not in REPORT
+        elif JOB.get("mode") == "export_blend":
+            binfo = result.get("blend") or {}
+            src_blend = binfo.get("path")
+            if src_blend and os.path.exists(src_blend):
+                dst_blend = os.path.join(WORK, os.path.basename(src_blend))
+                shutil.copy(src_blend, dst_blend)
+                REPORT["steps"]["export_blend"] = binfo
+                REPORT["ok"] = "render_error" not in REPORT
+            else:
+                REPORT["error"] = "export_blend produced no .blend file"
         else:
             step_collect(result)
             REPORT["ok"] = True
