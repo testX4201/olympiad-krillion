@@ -60,6 +60,18 @@
       {
         "canonical": "Kleitman's Theorem",
         "alias": "Kleitman"
+      },
+      {
+        "canonical": "Sprague-Grundy Theorem",
+        "alias": "fundamental theorem of combinatorial games"
+      },
+      {
+        "canonical": "Sprague-Grundy Theorem",
+        "alias": "fundamental theorem of combinatorial game theory"
+      },
+      {
+        "canonical": "Sprague-Grundy Theorem",
+        "alias": "fundamental theorem of combinatorial game"
       }
     ],
     "geo-theorem": [
@@ -204,6 +216,44 @@
       {
         "canonical": "Antiparallel",
         "alias": "anti-parallel"
+      }
+    ],
+    "math-camp-traditions": [
+      {
+        "canonical": "MOP Singing Troupe",
+        "alias": "kmop"
+      },
+      {
+        "canonical": "MOP Singing Troupe",
+        "alias": "k-mop"
+      },
+      {
+        "canonical": "MOP Singing Troupe",
+        "alias": "K-MOP"
+      }
+    ],
+    "imo-recent-gold": [
+      {
+        "canonical": "Yung Ho Kwan",
+        "alias": "Culver Kwan"
+      },
+      {
+        "canonical": "Yung Ho Kwan",
+        "alias": "Kwan Yung Ho"
+      },
+      {
+        "canonical": "Yung Ho Kwan",
+        "alias": "Kwan Yung-ho"
+      }
+    ],
+    "named-polyhedron": [
+      {
+        "canonical": "Great Rhombicosidodecahedron (Truncated Icosidodecahedron)",
+        "alias": "Truncated Icosidodecahedron"
+      },
+      {
+        "canonical": "Great Rhombicosidodecahedron (Truncated Icosidodecahedron)",
+        "alias": "truncated icosidodecahedron"
       }
     ]
   },
@@ -1642,6 +1692,19 @@
         "tier": "schooler",
         "aliases": [],
         "detail": "Heron's formula gives a triangle's area from its side lengths: A = √(s(s−a)(s−b)(s−c)), often proved via trigonometry."
+      },
+      {
+        "canonical": "Triangle Cosine Identity",
+        "tier": "schooler",
+        "detail": "In a triangle, cos^2 A + cos^2 B + cos^2 C + 2 cos A cos B cos C = 1.",
+        "aliases": [
+          "cos squared identity",
+          "cos^2 A + cos^2 B + cos^2 C + 2 cos A cos B cos C = 1",
+          "cos^2 A + cos^2 B + cos^2 C + 2cosAcosBcosC = 1",
+          "cos^2A+cos^2B+cos^2C+2cosAcosBcosC=1",
+          "cos²A+cos²B+cos²C+2cosAcosBcosC=1",
+          "cos^2A + cos^2B + cos^2C + 2 cosA cosB cosC = 1"
+        ]
       }
     ],
     "named-classic-math-ratio-proportion": [
@@ -1918,6 +1981,16 @@
           "American Mathematics Competitions 12"
         ],
         "detail": "The AMC 12 is a 25-question, 75-minute multiple-choice contest run by the MAA for students in grade 12 and below, the first stage of the US olympiad pathway."
+      },
+      {
+        "canonical": "University of Melbourne School Mathematics Competition",
+        "tier": "deep_cut",
+        "detail": "Australian secondary-school competition run by the University of Melbourne since 1972.",
+        "aliases": [
+          "Melbourne School Mathematics Competition",
+          "University of Melbourne Mathematics Competition",
+          "SMC"
+        ]
       }
     ],
     "named-classic-infinity-limit-concept": [
@@ -3175,6 +3248,16 @@
         "tier": "plankton",
         "aliases": [],
         "detail": "The circle passing through all three vertices of a triangle."
+      },
+      {
+        "canonical": "Newton-Gauss Line",
+        "tier": "rare",
+        "detail": "The line through the midpoints of the two diagonals of a complete quadrilateral; the three such lines concur.",
+        "aliases": [
+          "Newton line",
+          "Gauss line",
+          "Newton-Gauss"
+        ]
       }
     ],
     "named-classic-geometric-locus": [
@@ -4090,6 +4173,36 @@
         "tier": "schooler",
         "aliases": [],
         "detail": "British mathematician who proved Fermat's Last Theorem and received a special Fields Medal in 1998 (age limit waived)."
+      },
+      {
+        "canonical": "Hong Wang",
+        "tier": "schooler",
+        "detail": "2026 Fields Medalist; works in harmonic analysis and geometric measure theory.",
+        "aliases": [
+          "Hongyu Wang",
+          "Wang Hong"
+        ]
+      },
+      {
+        "canonical": "Yu Deng",
+        "tier": "schooler",
+        "detail": "2026 Fields Medalist; works on algebraic geometry and mirror symmetry.",
+        "aliases": [
+          "Deng Yu"
+        ]
+      },
+      {
+        "canonical": "John Pardon",
+        "tier": "schooler",
+        "detail": "2026 Fields Medalist; works in symplectic geometry and low-dimensional topology.",
+        "aliases": [
+          "John Douglas Pardon"
+        ]
+      },
+      {
+        "canonical": "Jacob Tsimerman",
+        "tier": "schooler",
+        "detail": "2026 Fields Medalist; works in complex dynamics and arithmetic geometry."
       }
     ],
     "named-classic-origami-paper-math": [
@@ -4816,6 +4929,15 @@
         "tier": "schooler",
         "aliases": [],
         "detail": "The relativistic wave equation for spin-0 scalar fields, a cornerstone of quantum field theory."
+      },
+      {
+        "canonical": "Sophie Germain's Identity",
+        "tier": "schooler",
+        "detail": "The factorization a^4 + 4b^4 = (a^2 + 2b^2 - 2ab)(a^2 + 2b^2 + 2ab), useful for Diophantine sums.",
+        "aliases": [
+          "Sophie Germain identity",
+          "a^4+4b^4"
+        ]
       }
     ],
     "named-classic-math-word-problem": [
@@ -5562,6 +5684,16 @@
         "tier": "rare",
         "aliases": [],
         "detail": "Factoring xⁿ−1 as ∏(x−ζᵏ) over the n-th roots of unity ζᵏ."
+      },
+      {
+        "canonical": "Hermite's Identity",
+        "tier": "rare",
+        "detail": "Sum of floors identity: for real x and positive integer n, sum of floor(x + k/n) over k=0..n-1 equals floor(nx).",
+        "aliases": [
+          "Hermite identity",
+          "floor sum identity",
+          "Hermite's floor identity"
+        ]
       }
     ],
     "named-classic-number-representation": [
@@ -5740,6 +5872,25 @@
         "tier": "schooler",
         "aliases": [],
         "detail": "The non-increasing list of vertex degrees of a graph, central to graphical-sequence characterization (Erdős–Gallai)."
+      },
+      {
+        "canonical": "DFS Tree",
+        "tier": "rare",
+        "detail": "A spanning tree obtained by depth-first search; every non-tree edge joins a vertex to an ancestor.",
+        "aliases": [
+          "depth-first search tree",
+          "depth first search tree",
+          "DFS spanning tree"
+        ]
+      },
+      {
+        "canonical": "Kempe Chains",
+        "tier": "rare",
+        "detail": "Maximal connected subgraphs using only two colours, used in the proof of the four-colour theorem.",
+        "aliases": [
+          "Kempe chain",
+          "Kempe equivalence"
+        ]
       }
     ],
     "named-classic-olympiad-problem-move": [
@@ -5993,6 +6144,14 @@
         "tier": "plankton",
         "aliases": [],
         "detail": "The unique integer in {0,1,...,n-1} congruent to a given integer modulo n."
+      },
+      {
+        "canonical": "Arithmetic Functions",
+        "tier": "schooler",
+        "detail": "Functions on positive integers defined by divisibility properties, such as the divisor-sum and Euler phi functions.",
+        "aliases": [
+          "arithmetic function"
+        ]
       }
     ],
     "named-famous-math-conjecture-proved": [
@@ -6328,6 +6487,33 @@
         "tier": "rare",
         "aliases": [],
         "detail": "A monohedral tiling by congruent pentagons arranged in flower-like clusters of six around each vertex, a known pentagonal tiling type."
+      }
+    ],
+    "imo-contest-structure-or-lore": [
+      {
+        "canonical": "IMO Hymn",
+        "tier": "deep_cut",
+        "detail": "The official song of the International Mathematical Olympiad, introduced at IMO 1997 in Argentina.",
+        "aliases": [
+          "IMO anthem",
+          "International Mathematical Olympiad hymn",
+          "In Love We Are One",
+          "hymn",
+          "the hymn",
+          "imo song"
+        ]
+      }
+    ],
+    "famous-female-mathematician": [
+      {
+        "canonical": "Esther Szekeres",
+        "tier": "rare",
+        "detail": "Hungarian-Australian mathematician; co-proved the happy ending theorem in combinatorial geometry.",
+        "aliases": [
+          "Esther Klein",
+          "Eszter Szekeres",
+          "Esther Szekeres-Klein"
+        ]
       }
     ]
   },
