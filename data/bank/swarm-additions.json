@@ -1220,7 +1220,6 @@
         "aliases": [
           "RELMO",
           "ELMO Revenge",
-          "Revenge",
           "RELSMO"
         ]
       },
@@ -1240,7 +1239,9 @@
         "aliases": [
           "Podasips",
           "Prove or Disprove and Salvage if Possible",
-          "Prove or Disprove"
+          "Prove or Disprove",
+          "PDA",
+          "PDAs"
         ]
       },
       {
@@ -1250,7 +1251,6 @@
         "aliases": [
           "Family Group",
           "Ross Family Groups",
-          "Family Time",
           "Joint Family Time"
         ]
       },
@@ -1271,8 +1271,6 @@
         "detail": "Ross sets forbid induction (only the Well-Ordering Principle) until a counselor's Induction Set unlocks it.",
         "aliases": [
           "Induction Ban",
-          "No Induction",
-          "Induction Set",
           "Banning Induction",
           "Well-Ordering Only"
         ]
@@ -1283,8 +1281,7 @@
         "detail": "Ross's first problem set: rebuild the integers from axioms, with two-column proofs justifying every step.",
         "aliases": [
           "Ross Axiom Set",
-          "Two-Column Proofs",
-          "Set 1"
+          "Two-Column Proofs"
         ]
       },
       {
