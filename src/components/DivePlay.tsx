@@ -440,7 +440,7 @@ export default function DivePlay({ dive, lookup, timed, onFinish, onQuit, onProg
                   <span className="ladder-tier" data-tier={row.tier}>{m.label} +{m.points}</span>
                   <span className="ladder-examples">{note ? `${note} (e.g. ${row.samples.join(', ')})` : row.samples.join(' · ')}</span>
                   {mine && <span className="your-pick">YOUR PICK</span>}
-                  <span className="ladder-count">{prompt.matchMode === 'number' ? '∞' : row.count}</span>
+                  {prompt.matchMode !== 'number' && <span className="ladder-count">{row.count}</span>}
                 </div>
               );
             })}

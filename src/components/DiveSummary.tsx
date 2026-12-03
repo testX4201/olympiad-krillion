@@ -115,7 +115,7 @@ function RoundDetail({ r }: { r: RoundResult }) {
                 {note ? `${note} (${xs.slice(0, 2).map(a => a.canonical).join(', ')})` : xs.slice(0, 3).map(a => a.canonical).join(' · ')}
               </span>
               {mine && <span className="your-pick">YOUR PICK</span>}
-              <span className="ladder-count">{r.prompt.matchMode === 'number' ? '∞' : xs.length}</span>
+              {r.prompt.matchMode !== 'number' && <span className="ladder-count">{xs.length}</span>}
             </div>
           );
         })}

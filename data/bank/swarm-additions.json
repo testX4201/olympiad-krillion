@@ -230,6 +230,14 @@
       {
         "canonical": "MOP Singing Troupe",
         "alias": "K-MOP"
+      },
+      {
+        "canonical": "Think Deeply of Simple Things",
+        "alias": "Think Deeply About Simple Things"
+      },
+      {
+        "canonical": "Think Deeply of Simple Things",
+        "alias": "think deeply about simple things"
       }
     ],
     "imo-recent-gold": [
@@ -1204,6 +1212,132 @@
         "canonical": "Say Yes Whenever Possible",
         "tier": "deep_cut",
         "detail": "Mathcamp's signature campus-life philosophy empowering student-run events."
+      },
+      {
+        "canonical": "Revenge ELMO",
+        "tier": "rare",
+        "detail": "MOP rookies' mock olympiad (since 2022) written as 'revenge' on the returners who write the ELMO.",
+        "aliases": [
+          "RELMO",
+          "ELMO Revenge",
+          "Revenge",
+          "RELSMO"
+        ]
+      },
+      {
+        "canonical": "Plank Countdown",
+        "tier": "rare",
+        "detail": "Countdown-round math duels answered while holding a plank; a side event at BMT, CCA Math Bonanza, HMI and I2MC.",
+        "aliases": [
+          "Planking Countdown",
+          "Plank Countdown Round"
+        ]
+      },
+      {
+        "canonical": "PODASIP",
+        "tier": "schooler",
+        "detail": "Ross problem-set staple: \"Prove Or Disprove And Salvage If Possible.\"",
+        "aliases": [
+          "Podasips",
+          "Prove or Disprove and Salvage if Possible",
+          "Prove or Disprove"
+        ]
+      },
+      {
+        "canonical": "Family Groups",
+        "tier": "schooler",
+        "detail": "Daily Ross small-group sessions of a few first-years led by a counselor.",
+        "aliases": [
+          "Family Group",
+          "Ross Family Groups",
+          "Family Time",
+          "Joint Family Time"
+        ]
+      },
+      {
+        "canonical": "Junior Counselors",
+        "tier": "schooler",
+        "detail": "Returning Ross students (JCs) who revisit lectures and help first-years with problem sets.",
+        "aliases": [
+          "JC",
+          "JCs",
+          "Ross JCs",
+          "Ross Counselors"
+        ]
+      },
+      {
+        "canonical": "Ross Induction Ban",
+        "tier": "rare",
+        "detail": "Ross sets forbid induction (only the Well-Ordering Principle) until a counselor's Induction Set unlocks it.",
+        "aliases": [
+          "Induction Ban",
+          "No Induction",
+          "Induction Set",
+          "Banning Induction",
+          "Well-Ordering Only"
+        ]
+      },
+      {
+        "canonical": "Axiom Set",
+        "tier": "rare",
+        "detail": "Ross's first problem set: rebuild the integers from axioms, with two-column proofs justifying every step.",
+        "aliases": [
+          "Ross Axiom Set",
+          "Two-Column Proofs",
+          "Set 1"
+        ]
+      },
+      {
+        "canonical": "Ross Redos",
+        "tier": "rare",
+        "detail": "Counselors hand back problem-set writeups for revision until every proof is fully rigorous.",
+        "aliases": [
+          "Redos",
+          "Redo",
+          "Set Redos"
+        ]
+      },
+      {
+        "canonical": "Numericals",
+        "tier": "deep_cut",
+        "detail": "The computational-exercise section of every Ross problem set, alongside explorations and PODASIPs.",
+        "aliases": [
+          "Ross Numericals",
+          "Numerical Problems"
+        ]
+      },
+      {
+        "canonical": "Ross Explorations",
+        "tier": "deep_cut",
+        "detail": "Open-ended problem-set section at Ross where campers find patterns and form conjectures.",
+        "aliases": [
+          "Explorations",
+          "Exploration Problems"
+        ]
+      },
+      {
+        "canonical": "Last-Night All-Nighter",
+        "tier": "deep_cut",
+        "detail": "Unwritten Ross rule that everyone stays up all night on the final night of camp.",
+        "aliases": [
+          "All-Nighter",
+          "Last Night All Nighter",
+          "Ross All-Nighter"
+        ]
+      },
+      {
+        "canonical": "Ross Trivia Night",
+        "tier": "deep_cut",
+        "detail": "Camp trivia night at the Ross Program, with questions on Arnold Ross and camp lore.",
+        "aliases": [
+          "Trivia Night"
+        ]
+      },
+      {
+        "canonical": "Ross Talent Show",
+        "tier": "deep_cut",
+        "detail": "End-of-program talent show performed by Ross campers and counselors.",
+        "aliases": []
       }
     ],
     "named-olympiad-handout": [

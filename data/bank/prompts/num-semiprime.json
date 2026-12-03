@@ -3,10 +3,11 @@
   "pack": "numbers",
   "dailySlot": "theory",
   "title": "Write down a semiprime",
-  "scopeNote": "A positive integer that is the product of two primes (not necessarily distinct), up to 10^12. Larger semiprimes score higher.",
+  "scopeNote": "A positive integer that is the product of two primes (not necessarily distinct), up to 10^12; expressions like 2^32+1 are accepted. Larger semiprimes score higher.",
   "placeholder": "Type a number…",
   "matchMode": "number",
   "rule": "semiprime",
+  "expressions": true,
   "sourceLabel": "Computed factorization",
   "tierNotes": {
     "plankton": "Up to 25 (4, 6, 9, 10, 14, 15, 21, 22, 25)",
