@@ -363,6 +363,20 @@
         "aliases": [
           "Mordell conjecture"
         ]
+      },
+      {
+        "canonical": "Collatz Conjecture",
+        "tier": "schooler",
+        "detail": "The 3x+1 problem: iterating n -> n/2 (even) or 3n+1 (odd) is conjectured to always reach 1.",
+        "aliases": [
+          "3x+1 problem",
+          "3n+1 problem",
+          "Collatz problem",
+          "Hailstone conjecture",
+          "Syracuse problem",
+          "Ulam conjecture",
+          "Kakutani problem"
+        ]
       }
     ],
     "olympiad-contest": [
@@ -2120,7 +2134,33 @@
         "aliases": [
           "Melbourne School Mathematics Competition",
           "University of Melbourne Mathematics Competition",
-          "SMC"
+          "SMC",
+          "University of Melbourne School Maths Competition",
+          "Melbourne School Maths Competition",
+          "Melbourne Maths Competition",
+          "Melbourne Uni Maths Competition"
+        ]
+      },
+      {
+        "canonical": "Online Monmouth Math Competition",
+        "tier": "rare",
+        "detail": "Student-run annual online team competition for high schoolers, with a main round and proof-writing final.",
+        "aliases": [
+          "OMMC",
+          "ommc",
+          "Monmouth math competition"
+        ]
+      },
+      {
+        "canonical": "Penchick Open Math Olympiad",
+        "tier": "deep_cut",
+        "detail": "Student-run Philippine online olympiad series with junior, main, and proof-contest tracks, started 2025.",
+        "aliases": [
+          "POMO",
+          "pomo",
+          "JPOMO",
+          "Penchick Online Math Olympiad",
+          "Penchick"
         ]
       }
     ],
@@ -2509,6 +2549,16 @@
         "tier": "schooler",
         "aliases": [],
         "detail": "A Catalan solid dual to the truncated cube, with 24 isosceles triangle faces."
+      },
+      {
+        "canonical": "Quasirhombicosidodecahedron",
+        "tier": "deep_cut",
+        "detail": "Nonconvex uniform polyhedron U67 with 62 faces (20 triangles, 30 squares, 12 pentagrams) and 60 vertices.",
+        "aliases": [
+          "nonconvex great rhombicosidodecahedron",
+          "uniform great rhombicosidodecahedron",
+          "qrid"
+        ]
       }
     ],
     "named-chessboard-puzzle": [
@@ -3700,6 +3750,16 @@
         "tier": "plankton",
         "aliases": [],
         "detail": "Universal quantifier phrase asserting that every object satisfies a property."
+      },
+      {
+        "canonical": "FTSOC (For the Sake of Contradiction)",
+        "tier": "schooler",
+        "detail": "Standard AoPS-era abbreviation opening a proof by contradiction.",
+        "aliases": [
+          "FTSOC",
+          "for the sake of contradiction",
+          "ftsoc"
+        ]
       }
     ],
     "named-classic-famous-number-curiosity": [
@@ -3950,6 +4010,18 @@
           "Dirichlet's box principle"
         ],
         "detail": "The combinatorial principle that placing more than n items into n boxes forces at least one box to hold two or more items."
+      },
+      {
+        "canonical": "Lost Boarding Pass Problem",
+        "tier": "schooler",
+        "detail": "100 passengers board and the first sits randomly; the last passenger gets their own seat with probability 1/2.",
+        "aliases": [
+          "airplane seating problem",
+          "airplane problem",
+          "lost boarding pass",
+          "100 passengers problem",
+          "drunken passenger problem"
+        ]
       }
     ],
     "named-prime-family": [
@@ -4514,6 +4586,17 @@
         "tier": "rare",
         "aliases": [],
         "detail": "A method using gradients and a multiplier to find extrema of a function subject to equality constraints, occasionally used to justify olympiad inequality bounds."
+      },
+      {
+        "canonical": "Eisenstein's Criterion",
+        "tier": "schooler",
+        "detail": "Prime-based irreducibility test for integer polynomials over the rationals.",
+        "aliases": [
+          "eisenstein",
+          "eisenstein criterion",
+          "eisenstein irreducibility criterion",
+          "Eisenstein's irreducibility criterion"
+        ]
       }
     ],
     "named-graph-algorithm": [
@@ -5695,6 +5778,19 @@
         "tier": "schooler",
         "aliases": [],
         "detail": "States that |⟨u,v⟩| ≤ ‖u‖‖v‖ in any inner product space, a cornerstone inequality used throughout real analysis and calculus."
+      },
+      {
+        "canonical": "Completeness of the Real Numbers",
+        "tier": "rare",
+        "detail": "Every nonempty set of reals bounded above has a least upper bound; the foundation of real analysis.",
+        "aliases": [
+          "completeness axiom",
+          "completeness of the reals",
+          "least upper bound property",
+          "supremum property",
+          "Dedekind completeness",
+          "completeness of real numbers"
+        ]
       }
     ],
     "olympiad-book-author": [
@@ -5736,6 +5832,17 @@
         "tier": "schooler",
         "aliases": [],
         "detail": "A long-running math circle program in the Boston area offering enrichment for interested K-12 students."
+      },
+      {
+        "canonical": "Maths Beyond Limits",
+        "tier": "rare",
+        "detail": "International math camp programme held annually in Poland since 2016, with Balkans and Sweden editions.",
+        "aliases": [
+          "MBL",
+          "Math Beyond Limits",
+          "MBL Poland",
+          "MBL Balkans"
+        ]
       }
     ],
     "named-classic-math-law-axiom": [
@@ -6644,6 +6751,23 @@
           "Esther Klein",
           "Eszter Szekeres",
           "Esther Szekeres-Klein"
+        ]
+      }
+    ],
+    "math-branch": [
+      {
+        "canonical": "Type Theory",
+        "tier": "deep_cut",
+        "detail": "Foundational framework in which every object has a type; the basis of proof assistants like Lean and Coq.",
+        "aliases": []
+      },
+      {
+        "canonical": "Homotopy Type Theory",
+        "tier": "krillion",
+        "detail": "Voevodsky's univalent foundations: types behave as homotopy spaces and equalities as paths.",
+        "aliases": [
+          "HoTT",
+          "univalent foundations"
         ]
       }
     ]
