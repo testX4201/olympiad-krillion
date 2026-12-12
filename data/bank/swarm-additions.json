@@ -263,6 +263,24 @@
         "canonical": "Great Rhombicosidodecahedron (Truncated Icosidodecahedron)",
         "alias": "truncated icosidodecahedron"
       }
+    ],
+    "named-famous-circle-geometry": [
+      {
+        "canonical": "Apollonius Circle",
+        "alias": "Apollonius"
+      },
+      {
+        "canonical": "Apollonius Circle",
+        "alias": "Apollonius's circle"
+      },
+      {
+        "canonical": "Apollonius Circle",
+        "alias": "Apollonius' circle"
+      },
+      {
+        "canonical": "Apollonius Circle",
+        "alias": "Apollonian circle"
+      }
     ]
   },
   "newAnswers": {
@@ -332,6 +350,16 @@
         "canonical": "Aharoni-Haxell Theorem",
         "tier": "deep_cut",
         "detail": "Generalization of Hall's theorem to hypergraph matchings"
+      },
+      {
+        "canonical": "Bondy-Simonovits Theorem",
+        "tier": "deep_cut",
+        "detail": "Extremal graph theory bound: an n-vertex graph with no 2k-cycle has at most O(n^{1+1/k}) edges (1974).",
+        "aliases": [
+          "Bondy-Simonovits",
+          "Bondy-Simonovits even cycle theorem",
+          "Even Cycle Theorem"
+        ]
       }
     ],
     "nt-theorem": [
@@ -4339,6 +4367,15 @@
         "tier": "deep_cut",
         "aliases": [],
         "detail": "The journal of the Pi Mu Epsilon mathematics honor society, publishing student papers."
+      },
+      {
+        "canonical": "Journal of the Australian Mathematical Society",
+        "tier": "deep_cut",
+        "detail": "Flagship research journal of the Australian Mathematical Society, published by Cambridge University Press since 1959.",
+        "aliases": [
+          "J. Aust. Math. Soc.",
+          "Journal of the AustMS"
+        ]
       }
     ],
     "named-classic-math-symbol-meaning": [
@@ -5431,6 +5468,15 @@
         "tier": "schooler",
         "aliases": [],
         "detail": "Charles Seife's popular history of the number zero and its conceptual controversies."
+      },
+      {
+        "canonical": "Basic Category Theory",
+        "tier": "deep_cut",
+        "detail": "Widely read introductory textbook on category theory by Tom Leinster (Cambridge University Press, 2014).",
+        "aliases": [
+          "Basic Category Theory (Leinster)",
+          "Leinster Basic Category Theory"
+        ]
       }
     ],
     "famous-math-media": [
@@ -5441,6 +5487,14 @@
           "AoPS"
         ],
         "detail": "Art of Problem Solving is a well-known math education company and online community whose forums and resources are central to olympiad training."
+      },
+      {
+        "canonical": "Numberblocks",
+        "tier": "rare",
+        "detail": "BAFTA-winning BBC/CBeebies animated math TV series and official YouTube channel teaching arithmetic and number sense.",
+        "aliases": [
+          "Number Blocks"
+        ]
       }
     ],
     "combinatorial-object": [
@@ -6779,6 +6833,18 @@
         "aliases": [
           "HoTT",
           "univalent foundations"
+        ]
+      }
+    ],
+    "named-math-operation-or-operator": [
+      {
+        "canonical": "Arithmetic Derivative",
+        "tier": "deep_cut",
+        "detail": "Number-theoretic operator defined by p' = 1 for primes and the Leibniz rule (ab)' = a'b + ab'.",
+        "aliases": [
+          "arithmetic differentiation",
+          "number derivative",
+          "Lagarias arithmetic derivative"
         ]
       }
     ]
