@@ -4974,6 +4974,17 @@
         "tier": "schooler",
         "aliases": [],
         "detail": "Zeno's paradox arguing that swift Achilles can never overtake a slow tortoise because each time he reaches the tortoise's prior position, it has moved further."
+      },
+      {
+        "canonical": "15 Puzzle",
+        "tier": "schooler",
+        "aliases": [
+          "Fifteen Puzzle",
+          "14-15 Puzzle",
+          "Sam Loyd's 15 Puzzle",
+          "Loyd's 15 Puzzle"
+        ],
+        "detail": "Classic 4x4 sliding-tile brainteaser popularized by Sam Loyd's impossible 14-15 swap challenge (proved unsolvable via permutation parity)."
       }
     ],
     "named-math-instrument-tool": [
